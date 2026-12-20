@@ -1,0 +1,134 @@
+﻿# Da World Inc. player pack installer
+# Adds everything a player needs to join the Da World Inc. ATM10 server:
+#   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
+#   - the required extra mods, downloaded from CurseForge (Lucky Block 0.5.0 only exists on Modrinth)
+#     and checked against the exact files the server runs (SHA-512)
+#   - optionally, two client-only mods (mob health bars, hotbar durability)
+# Older versions of these same mods are moved to a backup folder, never deleted.
+
+param(
+    [string]$InstancePath = '',
+    [switch]$Optional,
+    [switch]$NoOptional,
+    [switch]$NoPause
+)
+
+$ErrorActionPreference = 'Stop'
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+$here = Split-Path -Parent $MyInvocation.MyCommand.Path
+
+$required = @(
+    @{ Name = 'Create Slice & Dice 4.3.4'; Prefix = 'sliceanddice-'; File = 'sliceanddice-4.3.4-neoforge.jar';
+       Url = 'https://mediafilez.forgecdn.net/files/8929/365/sliceanddice-4.3.4-neoforge.jar';
+       Sha512 = '18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3' },
+    @{ Name = "Pufferfish's Skills 0.19.2"; Prefix = 'puffish_skills-'; File = 'puffish_skills-0.19.2-1.21-neoforge.jar';
+       Url = 'https://mediafilez.forgecdn.net/files/9101/377/puffish_skills-0.19.2-1.21-neoforge.jar';
+       Sha512 = '0dd07a6ca391ce00975f5b6c147cd993ce83d4ab3dde634885bc124f2d7fdfdcb631425539e2dbfdf7e0925795737c27bd4560aa5a6940ac0547dbd72c130b7f' },
+    @{ Name = "Pufferfish's Attributes 0.8.4"; Prefix = 'puffish_attributes-'; File = 'puffish_attributes-0.8.4-1.21-neoforge.jar';
+       Url = 'https://mediafilez.forgecdn.net/files/9780/58/puffish_attributes-0.8.4-1.21-neoforge.jar';
+       Sha512 = 'cbf9c8445238f2cb60b5949708ff30e903f2192e54944f0401bbf62518ee451d9707909fb2a9a5345008d51c5c6038e988b9b22039670b6f4ba6695b6396abc0' },
+    @{ Name = 'Lucky Block 0.5.0'; Prefix = 'luckyblock-'; File = 'luckyblock-1.21.1-neoforge-0.5.0.jar';
+       Url = 'https://cdn.modrinth.com/data/dfJwo3Hl/versions/cQF2zm3h/luckyblock-1.21.1-neoforge-0.5.0.jar';
+       Sha512 = 'a4432527c11f98189ac483aa787ac97eb66a8a748213470feb797ba55f6d5a04a8fb7c0943b3b6da98d9e9f2bfb13cb65054227baabf82a7b2d2fc6034f47305' }
+)
+$optionalMods = @(
+    @{ Name = 'ToroHealth Continued (mob health bars)'; Prefix = 'torohealth-continued-'; File = 'torohealth-continued-neoforge-1.21.1-1.4.0-beta.jar';
+       Url = 'https://mediafilez.forgecdn.net/files/7488/493/torohealth-continued-neoforge-1.21.1-1.4.0-beta.jar';
+       Sha512 = '672955474b0523aeeac3e9b98065de74fa5d7cdcfd871111b48f44372279f299b094de353a6e2b302926302455cb4ba8935309eedfbf56e8f27ef53996f428ee' },
+    @{ Name = 'DurabilityDisplay (hotbar durability %)'; Prefix = 'duradisplay-'; File = 'duradisplay-1.21.1-NeoForge-2.1.1.jar';
+       Url = 'https://mediafilez.forgecdn.net/files/8275/331/duradisplay-1.21.1-NeoForge-2.1.1.jar';
+       Sha512 = '1554411ae324cc3b197cd0336b2098cfffcb11048f28f9ca108e52d6bb091302e1f91e7b310361e62aa882c97a005c6c2b70e2caa9947ce15e73cab6073366a5' }
+)
+
+function Get-Sha512($path) { (Get-FileHash -Algorithm SHA512 -LiteralPath $path).Hash.ToLower() }
+
+function Find-Instance {
+    $root = Join-Path $env:USERPROFILE 'curseforge\minecraft\Instances'
+    $found = @()
+    if (Test-Path -LiteralPath $root) {
+        $found = @(Get-ChildItem -LiteralPath $root -Directory | Where-Object {
+            ($_.Name -like '*All the Mods 10*' -or $_.Name -like '*ATM10*') -and (Test-Path -LiteralPath (Join-Path $_.FullName 'mods'))
+        })
+    }
+    if ($found.Count -eq 1) {
+        Write-Host ('Found your ATM10 install: ' + $found[0].Name)
+        $ok = Read-Host 'Install into this one? (Y/n)'
+        if ($ok -eq '' -or $ok -match '^[Yy]') { return $found[0].FullName }
+    } elseif ($found.Count -gt 1) {
+        Write-Host 'Found more than one ATM10 install. Which one do you play on?'
+        for ($i = 0; $i -lt $found.Count; $i++) { Write-Host ('  ' + ($i + 1) + ') ' + $found[$i].Name) }
+        $pick = Read-Host ('Type a number (1-' + $found.Count + '), or press Enter to type a folder yourself')
+        $n = 0
+        if ([int]::TryParse($pick, [ref]$n) -and $n -ge 1 -and $n -le $found.Count) { return $found[$n - 1].FullName }
+    } else {
+        Write-Host 'Could not find an ATM10 install in the usual CurseForge folder.'
+    }
+    Write-Host 'In CurseForge, right-click All the Mods 10 and choose Open Folder, then copy that folder path.'
+    return (Read-Host 'Paste the folder path here').Trim('"', ' ')
+}
+
+function Install-Mod($mod, $modsDir, $backupDir) {
+    $dest = Join-Path $modsDir $mod.File
+    # Move any other version of the same mod out of the way, so two copies never load together.
+    Get-ChildItem -LiteralPath $modsDir -File | Where-Object { $_.Name -like ($mod.Prefix + '*') -and $_.Name -ne $mod.File } | ForEach-Object {
+        if (-not (Test-Path -LiteralPath $backupDir)) { New-Item -ItemType Directory -Path $backupDir | Out-Null }
+        Move-Item -LiteralPath $_.FullName -Destination (Join-Path $backupDir $_.Name) -Force
+        Write-Host ('  moved old version to backup: ' + $_.Name) -ForegroundColor Yellow
+    }
+    if ((Test-Path -LiteralPath $dest) -and ((Get-Sha512 $dest) -eq $mod.Sha512)) { Write-Host ('  already installed: ' + $mod.Name) -ForegroundColor Green; return }
+    $tmp = $dest + '.download'
+    Write-Host ('  downloading ' + $mod.Name + ' ...')
+    Invoke-WebRequest -Uri $mod.Url -OutFile $tmp -UseBasicParsing -UserAgent 'DaWorld-PlayerPack'
+    if ((Get-Sha512 $tmp) -ne $mod.Sha512) {
+        Remove-Item -LiteralPath $tmp -Force
+        throw ('The download of ' + $mod.Name + ' does not match the server''s copy, so it was not installed.')
+    }
+    Move-Item -LiteralPath $tmp -Destination $dest -Force
+    Write-Host ('  installed: ' + $mod.Name) -ForegroundColor Green
+}
+
+try {
+    Write-Host ''
+    Write-Host '=== Da World Inc. player pack ===' -ForegroundColor Cyan
+    Write-Host 'Close Minecraft before continuing.'
+    Write-Host ''
+
+    if ($InstancePath -eq '') { $InstancePath = Find-Instance }
+    $modsDir = Join-Path $InstancePath 'mods'
+    if (-not (Test-Path -LiteralPath $modsDir)) { throw ('That folder has no mods folder in it: ' + $InstancePath) }
+    $backupDir = Join-Path $InstancePath 'mods_backup_daworld'
+
+    Write-Host ''
+    Write-Host 'Adding the villager files...'
+    $payload = Join-Path $here 'kubejs'
+    Get-ChildItem -LiteralPath $payload -Recurse -File | ForEach-Object {
+        $rel = $_.FullName.Substring($payload.Length).TrimStart('\')
+        $target = Join-Path (Join-Path $InstancePath 'kubejs') $rel
+        $dir = Split-Path -Parent $target
+        if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }
+        Copy-Item -LiteralPath $_.FullName -Destination $target -Force
+    }
+    Write-Host '  done: kubejs\startup_scripts\dw_villagers.js' -ForegroundColor Green
+
+    Write-Host ''
+    Write-Host 'Adding the required mods...'
+    foreach ($m in $required) { Install-Mod $m $modsDir $backupDir }
+
+    $wantOptional = $Optional
+    if (-not $Optional -and -not $NoOptional) {
+        Write-Host ''
+        Write-Host 'Optional, only changes what you see:'
+        foreach ($m in $optionalMods) { Write-Host ('  - ' + $m.Name) }
+        $ans = Read-Host 'Add these too? (y/N)'
+        $wantOptional = ($ans -match '^[Yy]')
+    }
+    if ($wantOptional) { foreach ($m in $optionalMods) { Install-Mod $m $modsDir $backupDir } }
+
+    Write-Host ''
+    Write-Host 'All set! Launch Minecraft and join Da World Inc.' -ForegroundColor Cyan
+} catch {
+    Write-Host ''
+    Write-Host ('Something went wrong: ' + $_.Exception.Message) -ForegroundColor Red
+    Write-Host 'Nothing was deleted. Send a screenshot of this window to the server owner.'
+}
+if (-not $NoPause) { Write-Host ''; Read-Host 'Press Enter to close' | Out-Null }

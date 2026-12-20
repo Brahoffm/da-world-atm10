@@ -2,9 +2,19 @@
 
 Everything you need to play on the Da World Inc. server: what to install, the mods we added on top of ATM10, and the custom files that run the server.
 
+<p align="center">
+  <a href="https://github.com/Brahoffm/da-world-atm10/releases/latest/download/DaWorld-PlayerPack.zip">
+    <img src="https://img.shields.io/badge/Download-Da%20World%20Player%20Pack-2ea44f?style=for-the-badge&logo=windows" alt="Download Da World Player Pack">
+  </a>
+</p>
+
+**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files, and downloads the required mods from CurseForge (Lucky Block from Modrinth, the only place that version exists). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
+
 **Base pack:** All the Mods 10 (ATM10) version 8.8 · Minecraft 1.21.1 · NeoForge 21.1.268
 
-## Player setup
+## Manual player setup
+
+Only needed if you skip the one-click pack, or aren't on Windows.
 
 1. Install **All the Mods 10, version 8.8** in CurseForge.
 2. In CurseForge, right-click the modpack and choose **Open Folder**.
@@ -67,6 +77,7 @@ Five trees, 310 skills in total. Skill points come at 35% of the default rate, s
 | Folder | What's in it |
 | --- | --- |
 | `player/` | Files players install |
+| `player-pack/` | Source of the one-click installer (the release zip is built from this) |
 | `server/datapacks/` | Datapacks in the server's `datapacks` folder |
 | `server/kubejs/` | Scripts in the server's `kubejs` folder |
 | `tools/` | Python scripts that build the datapacks and villager files |
