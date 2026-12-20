@@ -87,6 +87,9 @@ function guard(name, fn) {
     }
   }
 }
+// KubeJS renames DamageSource.getEntity() to getActual() and getDirectEntity() to getImmediate() for scripts
+function attackerOf(src) { return src ? (typeof src.getActual === 'function' ? src.getActual() : src.getEntity()) : null }
+function directOf(src) { return src ? (typeof src.getImmediate === 'function' ? src.getImmediate() : src.getDirectEntity()) : null }
 function on(cls, fn) { NativeEvents.onEvent(cls, guard(String(cls), fn)) }
 
 // ---------- damage taken / dealt ----------
@@ -118,7 +121,7 @@ on(EV + 'entity.living.LivingIncomingDamageEvent', event => {
     }
   }
 
-  const attacker = src.getEntity()
+  const attacker = attackerOf(src)
   if (attacker && isPlayer(attacker) && attacker != victim && !isPlayer(victim)) {
     const k = perks(attacker), s = st(attacker), t = now(victim.level)
     if (k.riposte && s.riposteUntil && t < s.riposteUntil) { amount *= 1 + k.riposte / 100; s.riposteUntil = 0 }
@@ -141,10 +144,10 @@ on(EV + 'entity.living.LivingShieldBlockEvent', event => {
   const p = event.getEntity()
   if (!isPlayer(p) || !event.getBlocked()) return
   const k = perks(p), s = st(p), t = now(p.level)
-  const attacker = event.getDamageSource().getEntity()
+  const attacker = attackerOf(event.getDamageSource())
   if (k.riposte) s.riposteUntil = t + 100
   if (k.shieldregen && (!s.regenAt || t >= s.regenAt)) { p.heal(1); s.regenAt = t + 100 }
-  if (attacker && attacker instanceof $LivingEntity && event.getDamageSource().getDirectEntity() == attacker) {
+  if (attacker && attacker instanceof $LivingEntity && directOf(event.getDamageSource()) == attacker) {
     if (k.shieldbash) attacker.knockback(0.8, p.getX() - attacker.getX(), p.getZ() - attacker.getZ())
     if (k.spiked) attacker.hurt(p.damageSources().thorns(p), event.getBlockedDamage() * k.spiked / 100)
   }
@@ -171,7 +174,7 @@ on(EV + 'entity.living.LivingDeathEvent', event => {
     }
     return
   }
-  const killer = src.getEntity()
+  const killer = attackerOf(src)
   if (killer && isPlayer(killer) && perks(killer).secondwind && roll(perks(killer).secondwind)) killer.heal(4)
 })
 
@@ -300,7 +303,7 @@ on(EV + 'entity.living.BabyEntitySpawnEvent', event => {
   }
 })
 on(EV + 'entity.living.LivingDropsEvent', event => {
-  const victim = event.getEntity(), killer = event.getSource().getEntity()
+  const victim = event.getEntity(), killer = attackerOf(event.getSource())
   if (!(victim instanceof $Animal) || !killer || !isPlayer(killer)) return
   const drops = event.getDrops()
   if (drops.isEmpty() || !roll(perks(killer).butcher)) return
