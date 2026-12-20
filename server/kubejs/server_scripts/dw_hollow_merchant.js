@@ -13,6 +13,24 @@
 //        and the FTB Ranks ranks dw_room_1..3 and hollow_touched (see ranks.snbt).
 
 ;(function () {
+
+  // KubeJS on this server hides some of Minecraft's own player methods (getUUID, closeContainer), so every player call goes
+  // through these: the KubeJS form first, then the Minecraft one. The first working form is logged once.
+  var dwSeen = {}
+  function dwNote(k, how) { if (!dwSeen[k]) { dwSeen[k] = 1; console.info('[dw_hollow_merchant] ' + k + ' via ' + how) } }
+  function uuidOf(p) {
+    try { var u = p.uuid; if (u) { dwNote('uuid', 'p.uuid'); return u } } catch (e) {}
+    dwNote('uuid', 'p.getUUID()'); return p.getUUID()
+  }
+  function invOf(p) {
+    try { var i = p.inventory; if (i && i.getContainerSize) { dwNote('inventory', 'p.inventory'); return i } } catch (e) {}
+    dwNote('inventory', 'p.getInventory()'); return p.getInventory()
+  }
+  function closeGui(p) {
+    try { p.closeMenu(); dwNote('close', 'p.closeMenu()'); return } catch (e) {}
+    try { p.closeContainer(); dwNote('close', 'p.closeContainer()'); return } catch (e) {}
+    try { p.doCloseContainer(); dwNote('close', 'p.doCloseContainer()') } catch (e) { console.warn('[dw_hollow_merchant] no way to close a window: ' + e) }
+  }
   var TAG = 'dw_hollow'
   var SPOTS = [[-2, -41], [40, 1], [1, 41], [-34, -3]]   // x/z from world spawn: Frost, Mushroom, End and Nether hubs (SpawnHub v2)
   var SHOP_RANGE = 10
@@ -210,12 +228,12 @@
   }
   function later(server, fn) { server.scheduleInTicks(1, guard('window', function () { fn() })) }
   function countHeld(p, id) {
-    var inv = p.getInventory(), n = 0
+    var inv = invOf(p), n = 0
     for (var i = 0; i < inv.getContainerSize(); i++) { var s = inv.getItem(i); if (!s.isEmpty() && String(s.id) == id) n += s.count }
     return n
   }
   function takeHeld(p, id, n) {
-    var inv = p.getInventory()
+    var inv = invOf(p)
     for (var i = 0; i < inv.getContainerSize() && n > 0; i++) {
       var s = inv.getItem(i)
       if (!s.isEmpty() && String(s.id) == id) { var k = Math.min(n, s.count); s.shrink(k); n -= k }
@@ -275,7 +293,7 @@
         })
       })
 
-      button(gui, 8, 5, icon('minecraft:barrier', null, 1, 'Leave', 'red', [['"Return when I do."', 'darkPurple']]), function () { p.closeContainer() })
+      button(gui, 8, 5, icon('minecraft:barrier', null, 1, 'Leave', 'red', [['"Return when I do."', 'darkPurple']]), function () { closeGui(p) })
     })
   }
 

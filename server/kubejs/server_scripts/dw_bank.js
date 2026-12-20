@@ -55,6 +55,24 @@
   }
   var lastDesk = {}                                       // which banker each player last spoke to, so Back returns there
 
+
+  // KubeJS on this server hides some of Minecraft's own player methods (getUUID, closeContainer), so every player call goes
+  // through these: the KubeJS form first, then the Minecraft one. The first working form is logged once.
+  var dwSeen = {}
+  function dwNote(k, how) { if (!dwSeen[k]) { dwSeen[k] = 1; console.info('[dw_bank] ' + k + ' via ' + how) } }
+  function uuidOf(p) {
+    try { var u = p.uuid; if (u) { dwNote('uuid', 'p.uuid'); return u } } catch (e) {}
+    dwNote('uuid', 'p.getUUID()'); return p.getUUID()
+  }
+  function invOf(p) {
+    try { var i = p.inventory; if (i && i.getContainerSize) { dwNote('inventory', 'p.inventory'); return i } } catch (e) {}
+    dwNote('inventory', 'p.getInventory()'); return p.getInventory()
+  }
+  function closeGui(p) {
+    try { p.closeMenu(); dwNote('close', 'p.closeMenu()'); return } catch (e) {}
+    try { p.closeContainer(); dwNote('close', 'p.closeContainer()'); return } catch (e) {}
+    try { p.doCloseContainer(); dwNote('close', 'p.doCloseContainer()') } catch (e) { console.warn('[dw_bank] no way to close a window: ' + e) }
+  }
   var lastError = 0
   function guard(name, fn) {
     return function (a, b) {
@@ -127,7 +145,7 @@
       if (!opt.isPresent()) return null
       var t = opt.get()
       if (!t.isPartyTeam()) return null
-      var r = t.getRankForPlayer(p.getUUID())
+      var r = t.getRankForPlayer(uuidOf(p))
       if (!r.isMemberOrBetter()) return null
       return { id: String(t.getId()), name: String(t.getShortName()), owner: r.isOwner(), officer: r.isOfficerOrBetter() }
     } catch (err) { return null }
@@ -163,12 +181,12 @@
 
   // ---------- inventory helpers ----------
   function countHeld(p, id) {
-    var inv = p.getInventory(), n = 0
+    var inv = invOf(p), n = 0
     for (var i = 0; i < inv.getContainerSize(); i++) { var s = inv.getItem(i); if (!s.isEmpty() && String(s.id) == id) n += s.count }
     return n
   }
   function takeHeld(p, id, n) {
-    var inv = p.getInventory()
+    var inv = invOf(p)
     for (var i = 0; i < inv.getContainerSize() && n > 0; i++) {
       var s = inv.getItem(i)
       if (!s.isEmpty() && String(s.id) == id) { var k = Math.min(n, s.count); s.shrink(k); n -= k }
@@ -176,7 +194,7 @@
   }
   // item id -> [count, display name] of everything in the player's inventory
   function snapshot(p) {
-    var inv = p.getInventory(), m = {}
+    var inv = invOf(p), m = {}
     for (var i = 0; i < inv.getContainerSize(); i++) {
       var s = inv.getItem(i)
       if (s.isEmpty()) continue
@@ -193,7 +211,10 @@
     var prov = new $SimpleMenuProvider(function (id, inv, pl) {
       return rows == 3 ? $ChestMenu.threeRows(id, inv, container) : new $ChestMenu($MenuType.GENERIC_9x5, id, inv, container, 5)
     }, title)
-    p.openMenu(prov)
+    try { p.openMenu(prov) } catch (err) {
+      console.error('[dw_bank] openMenu: ' + err)
+      tell(p.server, p.username, [{ text: 'The vault door is stuck - tell an admin (openMenu).', color: 'red' }])
+    }
     info.container = container
     info.snap = snapshot(p)
     OPEN[p.username] = info
@@ -234,7 +255,7 @@
   // ---------- buying tabs ----------
   function buyTab(p, personal, f) {
     var server = p.server
-    var node = personal ? playerNode(server, p.getUUID()) : factionNode(server, f.id)
+    var node = personal ? playerNode(server, uuidOf(p)) : factionNode(server, f.id)
     var have = tabsOwned(node, personal), costs = personal ? PERSONAL_COST : FACTION_COST
     if (have >= 6) return
     if (!personal && !f.officer) { tell(server, p.username, [{ text: 'Only your faction leader or a co-leader can unlock vault tabs.', color: 'red' }]); return }
@@ -259,7 +280,7 @@
   // mode: 'personal' (Nyx), 'faction' (Orion), or undefined for both rows (/dwbank)
   function openBank(p, mode) {
     if (mode === undefined) mode = lastDesk[p.username]
-    var server = p.server, pnode = playerNode(server, p.getUUID()), pTabs = tabsOwned(pnode, true), f = factionOf(p)
+    var server = p.server, pnode = playerNode(server, uuidOf(p)), pTabs = tabsOwned(pnode, true), f = factionOf(p)
     var title = mode ? BANKERS[mode].menu : 'The Vault'
     p.openChestGUI(titled('\uE104', title, mode ? BANKERS[mode].color : 'gold'), 6, function (gui) {
       gui.playerSlots = false
@@ -293,7 +314,7 @@
         for (var u = 0; u < 6; u++) (function (u) {
           if (u < fTabs) {
             var a = myAccess(f, fnode, u), lore = [FACTION_SLOTS + ' slots, shared with ' + f.name + '.', ['Your access: ' + ACCESS[a][0], ACCESS[a][2]]]
-            if (a == 3) lore.push(['Taken today: ' + takenToday(fnode, p.getUUID(), u) + ' of ' + limit(fnode, u) + ' stacks', 'yellow'])
+            if (a == 3) lore.push(['Taken today: ' + takenToday(fnode, uuidOf(p), u) + ' of ' + limit(fnode, u) + ' stacks', 'yellow'])
             lore.push('')
             if (a == 4) lore.push(['Click to open.', 'green'])
             if (a == 2 || a == 3) lore.push(['Left-click: deposit', 'green'])
@@ -319,15 +340,15 @@
           function () { openPerms(p, f) })
       }
       if (mode == 'faction') button(gui, 4, 1, icon('minecraft:trial_key', 1, 'Personal Bank', 'aqua', ['Talk to Nyx, the Personal Banker,', 'for your own bank tabs.']))
-      button(gui, 8, 5, icon('minecraft:barrier', 1, 'Close', 'red', []), function () { p.closeContainer() })
+      button(gui, 8, 5, icon('minecraft:barrier', 1, 'Close', 'red', []), function () { closeGui(p) })
     })
     sound(server, p, 'minecraft:block.vault.activate')
   }
 
   function openPersonal(p, t) {
     var server = p.server
-    if (t >= tabsOwned(playerNode(server, p.getUUID()), true)) return
-    var entry = liveTab(server, true, String(p.getUUID()), t)
+    if (t >= tabsOwned(playerNode(server, uuidOf(p)), true)) return
+    var entry = liveTab(server, true, String(uuidOf(p)), t)
     openChest(p, entry.c, 3, titled('\uE105', 'Personal Bank - Tab ' + (t + 1), 'gold'), { entry: entry })
   }
 
@@ -353,7 +374,7 @@
     var lim = limit(fnode, t)
     p.openChestGUI(titled('\uE104', f.name + ' Tab ' + (t + 1) + (a == 3 ? ' - Withdraw' : ' - View'), 'aqua'), 6, function (gui) {
       gui.playerSlots = false
-      var used = takenToday(fnode, p.getUUID(), t)
+      var used = takenToday(fnode, uuidOf(p), t)
       button(gui, 0, 0, icon('minecraft:arrow', 1, 'Back', 'yellow', []), function () { openBank(p) })
       button(gui, 4, 0, icon('minecraft:clock', 1, a == 3 ? 'Taken today: ' + used + ' of ' + lim + ' stacks' : 'View only', 'yellow',
         a == 3 ? ['Click a stack to take it.', 'Resets every day.'] : ['Your leader lets members look, not take.']))
@@ -365,8 +386,8 @@
           if (a != 3) return
           var take = guard('take', function () {
             var f2 = factionOf(p)
-            if (!f2 || f2.id != f.id || myAccess(f2, factionNode(server, f.id), t) != 3) { p.closeContainer(); return }
-            if (takenToday(fnode, p.getUUID(), t) >= lim) {
+            if (!f2 || f2.id != f.id || myAccess(f2, factionNode(server, f.id), t) != 3) { closeGui(p); return }
+            if (takenToday(fnode, uuidOf(p), t) >= lim) {
               tell(server, p.username, [{ text: 'You\'ve taken your ' + lim + ' stacks for today from this tab.', color: 'red' }]); return
             }
             var real = entry.c.getItem(i)                // the live stack, so two people can't take the same one
@@ -374,7 +395,7 @@
             var got = entry.c.removeItem(i, real.count)
             var n = got.count, name = String(got.hoverName.getString())
             p.give(got)
-            addTaken(fnode, p.getUUID(), t, 1)
+            addTaken(fnode, uuidOf(p), t, 1)
             log(server, f.id, t, p.username, 'took', n, name)
             sound(server, p, 'minecraft:entity.item.pickup')
             openWithdraw(p, f, t)
@@ -382,13 +403,13 @@
           slot.leftClicked = take; slot.shiftLeftClicked = take; slot.rightClicked = take
         })
       })(i)
-      button(gui, 8, 0, icon('minecraft:barrier', 1, 'Close', 'red', []), function () { p.closeContainer() })
+      button(gui, 8, 0, icon('minecraft:barrier', 1, 'Close', 'red', []), function () { closeGui(p) })
     })
   }
 
   function showLog(p, f) {
     var server = p.server, fTabs = tabsOwned(factionNode(server, f.id), false)
-    p.closeContainer()
+    closeGui(p)
     tell(server, p.username, [{ text: '--- ' + f.name + ' Vault Log ---', color: 'gold' }])
     for (var t = 0; t < fTabs; t++) {
       var lines = logLines(server, f.id, t, 10)
@@ -449,9 +470,28 @@
         ' run kill @e[type=minecraft:villager,tag=dw_banker_' + k + ',distance=3..]')
     })
   }
+  // hover effects: each banker floats on a jetpack over a glowing pad, in their own colours (Nyx cyan, Orion amber).
+  // The bankers face south-west, so their jetpacks are on the north-east side (+x, -z).
+  var HOVER = {
+    personal: ['minecraft:soul_fire_flame ~0.28 ~0.75 ~-0.28 0.04 0.12 0.04 0.004 1',
+               'minecraft:dust{color:[0.35,0.9,1.0],scale:0.8} ~ ~0.15 ~ 0.2 0.05 0.2 0 2',
+               'minecraft:end_rod ~ ~0.1 ~ 0.15 0.02 0.15 0.01 1'],
+    faction: ['minecraft:small_flame ~0.28 ~0.75 ~-0.28 0.04 0.12 0.04 0.004 1',
+              'minecraft:dust{color:[1.0,0.62,0.15],scale:0.8} ~ ~0.15 ~ 0.2 0.05 0.2 0 2',
+              'minecraft:lava ~ ~0.1 ~ 0.1 0.02 0.1 0 0']
+  }
   var bankerTick = 0
   ServerEvents.tick(function (e) {
-    if (++bankerTick % 600 != 20) return                 // every 30 seconds (and once just after start-up)
+    ++bankerTick
+    if (bankerTick % 4 == 0) guard('hover', function () {
+      Object.keys(HOVER).forEach(function (k) {
+        HOVER[k].forEach(function (pt, i) {
+          if (i == 2 && bankerTick % 40 != 0) return             // the third effect only now and then
+          e.server.runCommandSilent('execute in minecraft:overworld at @e[type=minecraft:villager,tag=dw_banker_' + k + ',limit=1] run particle ' + pt)
+        })
+      })
+    })()
+    if (bankerTick % 600 != 20) return                 // every 30 seconds (and once just after start-up)
     guard('bankers', function () { summonBankers(e.server) })()
   })
   var talk = guard('banker', function (e, target) {

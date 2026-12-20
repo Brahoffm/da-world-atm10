@@ -219,21 +219,23 @@ for x in range(VX - 7, VX + 8):                         # a curved steel counter
             put(x, 1, z, "smooth_quartz_slab[type=bottom]" if w < 0 else "polished_blackstone_slab[type=bottom]")
         elif d < 4.5: put(x, -1, z, "eternal_starlight:lunar_mosaic")            # the bankers stand on a moon mosaic
 STATIONS = {"personal": -3.0, "faction": 3.0}           # across the line: personal on one side, faction on the other
-BT = -1.6                                                # how far forward (towards the door) the bankers stand
+BT = -2.2                                                # how far forward (towards the door) the bankers stand: right behind the counter
 BANKERS = {k: at(BT, a) for k, a in STATIONS.items()}
 BANK_BLOCKS = []                                         # (the old vault blocks: the bankers replace them)
 for k, a in STATIONS.items():                            # a starlight crystal lamp on the counter in front of each banker
     n = math.hypot(BT, a); x, z = at(BT / n * 5.1, a / n * 5.1)
     put(x, 1, z, "eternal_starlight:blue_starlight_crystal_lantern" if k == "personal" else "eternal_starlight:red_starlight_crystal_lantern")
-for (x, z) in BANKERS.values():
+for k, (x, z) in BANKERS.items():
     for y in range(0, 3): clear(x, y, z)
+    # the hover pad each banker floats over (their jetpacks and pads give off particles, from dw_bank.js)
+    put(x, -1, z, "eternal_starlight:blue_starlight_crystal_block" if k == "personal" else "ad_astra:glowing_desh_pillar[axis=y]")
 for y in range(0, 3): put(VX, y, VZ, "ad_astra:glowing_steel_pillar[axis=y]")   # the divider, with the Earth on top
 put(VX, 3, VZ, "ad_astra:earth_globe[powered=false,waterlogged=false]")
 TELLER = (VX, VZ)
 
 # signs: a steel beam over each station hangs a lamp; the sign text floats on a dark panel in front (summoned at the end)
 for k, a in STATIONS.items():
-    x, z = at(BT + 0.6, a)
+    x, z = at(-1.6, a)                                   # the beam stays just behind the banker
     put(x, 5, z, "ad_astra:steel_plateblock"); put(x, 4, z, "ad_astra:small_cyan_industrial_lamp[face=ceiling,facing=north]" if k == "personal"
                                                       else "ad_astra:small_orange_industrial_lamp[face=ceiling,facing=north]")
     for y in range(6, 15): put(x, y, z, "chain")

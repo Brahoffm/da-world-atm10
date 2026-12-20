@@ -11,6 +11,24 @@
 // the window keeps the plain chest look. Edit RULES and NEWS below to change what players read.
 
 ;(function () {
+
+  // KubeJS on this server hides some of Minecraft's own player methods (getUUID, closeContainer), so every player call goes
+  // through these: the KubeJS form first, then the Minecraft one. The first working form is logged once.
+  var dwSeen = {}
+  function dwNote(k, how) { if (!dwSeen[k]) { dwSeen[k] = 1; console.info('[dw_menu] ' + k + ' via ' + how) } }
+  function uuidOf(p) {
+    try { var u = p.uuid; if (u) { dwNote('uuid', 'p.uuid'); return u } } catch (e) {}
+    dwNote('uuid', 'p.getUUID()'); return p.getUUID()
+  }
+  function invOf(p) {
+    try { var i = p.inventory; if (i && i.getContainerSize) { dwNote('inventory', 'p.inventory'); return i } } catch (e) {}
+    dwNote('inventory', 'p.getInventory()'); return p.getInventory()
+  }
+  function closeGui(p) {
+    try { p.closeMenu(); dwNote('close', 'p.closeMenu()'); return } catch (e) {}
+    try { p.closeContainer(); dwNote('close', 'p.closeContainer()'); return } catch (e) {}
+    try { p.doCloseContainer(); dwNote('close', 'p.doCloseContainer()') } catch (e) { console.warn('[dw_menu] no way to close a window: ' + e) }
+  }
   var RULES = [
     'Be kind. Everyone is here to have fun.',
     'No griefing, stealing or killing other players\' pets.',
@@ -100,7 +118,7 @@
   function warmup(p, label, go) {
     var server = p.server, left = cooldownLeft(p)
     if (left > 0) { tell(server, p.username, [{ text: 'You can travel again in ' + Math.ceil(left / 1000) + 's.', color: 'red' }]); return }
-    p.closeContainer()
+    closeGui(p)
     var x0 = p.x, y0 = p.y, z0 = p.z, name = p.username
     server.runCommandSilent('title ' + name + ' actionbar ' + JSON.stringify({ text: 'Travelling to ' + label + '... hold still', color: 'aqua' }))
     sound(server, p, 'minecraft:block.portal.trigger')
@@ -143,7 +161,7 @@
         button(gui, 1 + i, 1, icon(pl[1], 1, pl[0], pl[2], lore), function () { travelTo(p, pl) })
       })
       button(gui, 6, 1, icon('minecraft:oak_door', 1, 'Home', 'yellow', ['Your /home spot.', '', ['Click to go home.', 'green']]), function () {
-        p.closeContainer(); p.runCommand('home')
+        closeGui(p); p.runCommand('home')
       })
       button(gui, 7, 1, icon('minecraft:ender_pearl', 1, 'The Wild', 'green', ['A random spot within 500 blocks of spawn,', 'same as the portal in the main dome.', '', travelNote]), function () {
         warmup(p, 'the wild', function (q) { server.runCommandSilent('execute as ' + q.username + ' at ' + q.username + ' run function spawnhub:enter') })
@@ -168,11 +186,11 @@
       button(gui, 7, 3, icon('dwquests:hollow_mark', Math.max(1, sig), 'Hollow Sigils: ' + sig, 'gold', ['Earned from the Hollow Merchant.', 'Spend them on his wares.']))
 
       button(gui, 0, 5, icon('minecraft:filled_map', 1, 'Player Pack', 'aqua', ['The mods, menus and this window\'s look.', '', ['Click for the download link.', 'green']]), function () {
-        p.closeContainer()
+        closeGui(p)
         tell(server, p.username, [{ text: 'Da World player pack: ', color: 'aqua' },
           { text: '[Download]', color: 'gold', underlined: true, clickEvent: { action: 'open_url', value: PACK_URL } }])
       })
-      button(gui, 8, 5, icon('minecraft:barrier', 1, 'Close', 'red', []), function () { p.closeContainer() })
+      button(gui, 8, 5, icon('minecraft:barrier', 1, 'Close', 'red', []), function () { closeGui(p) })
     })
   }
 
