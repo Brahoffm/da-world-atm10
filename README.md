@@ -8,7 +8,7 @@ Everything you need to play on the Da World Inc. server: what to install, the mo
   </a>
 </p>
 
-**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files, and downloads the required mods from CurseForge (Lucky Block from Modrinth, the only place that version exists). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
+**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods from CurseForge (Lucky Block from Modrinth, the only place that version exists). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
 
 **Base pack:** All the Mods 10 (ATM10) version 8.8 · Minecraft 1.21.1 · NeoForge 21.1.268
 
@@ -57,6 +57,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | `SkillTrees.zip` | Datapack – Combat, Mining, Movement, Energy, Farming & Food trees | Yes | Not needed |
 | `DWVillagers.zip` | Datapack – villager workshops in villages | Yes | Not needed |
 | `dw_hollow_merchant.js` | Script – the Hollow Merchant's visits, requests and shop | Yes | Not needed |
+| `dw_menu.js` | Script – the Da World Menu (`/dw`): travel to the hubs, rules, news, the Merchant's whereabouts | Yes | Not needed |
 | `SpawnHub.zip` | Datapack – floating domed spawn with four themed hubs and the portal | Yes | Not needed |
 | `HollowMerchant.zip` | Datapack – the Hollow Gate fight | Yes | Not needed |
 
@@ -88,6 +89,22 @@ A wandering merchant who visits one of the four spawn hubs every other day. Each
 
 The window's themed look comes from the player pack (v1.2 or later). Without it the window still works, with the plain chest look.
 
+### Da World menus
+
+The player pack (v1.3 or later) replaces ATM10's title screen, loading screen and Esc menu with Da World ones.
+
+- **Title screen:** the spawn turns slowly above the clouds, and the Hollow Merchant drops by now and then. **Join Da World** connects straight to the server, and the line under it shows whether the server is online, how many players are on and the ping.
+- **Loading screen:** the Da World logo with a progress bar.
+- **Esc menu:** your usual buttons, plus a gold **Da World Menu** button.
+
+![Title screen](images/title_screen.png)
+
+**The Da World Menu** opens with the **;** key, the gold button in the Esc menu, or `/dw` in chat. From it you can travel to spawn, any of the four hubs, your home or the wild (stand still for 3 seconds; 30-second cooldown), read the rules and what's new, see where the Hollow Merchant is today, and check your skill points and Hollow Sigils. `/dw` works without the player pack too, with the plain chest look. You can change the key in Options › Controls › Key Binds, under "Da World Inc.".
+
+![Da World Menu](images/dw_menu.png)
+
+To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancymenu_atm10` in your ATM10 folder back into `config/fancymenu/customization`, and delete the `daworld_` files there.
+
 ## Repository layout
 
 | Folder | What's in it |
@@ -97,7 +114,7 @@ The window's themed look comes from the player pack (v1.2 or later). Without it 
 | `server/datapacks/` | Datapacks in the server's `datapacks` folder |
 | `server/kubejs/` | Scripts in the server's `kubejs` folder |
 | `tools/` | Python scripts that build the datapacks and villager files |
-| `images/` | Previews of the villager workshops and outfits |
+| `images/` | Previews of the villager workshops, outfits, spawn and menus |
 
 Mod `.jar` files are not stored here, because most mod licenses don't allow re-sharing them. Download them from the links above.
 

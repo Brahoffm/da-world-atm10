@@ -1,6 +1,7 @@
 ﻿# Da World Inc. player pack installer
 # Adds everything a player needs to join the Da World Inc. ATM10 server:
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
+#   - the Da World menus: title screen, loading screen, Esc menu, and the ; key for the Da World Menu
 #   - the required extra mods, downloaded from CurseForge (Lucky Block 0.5.0 only exists on Modrinth)
 #     and checked against the exact files the server runs (SHA-512)
 #   - optionally, two client-only mods (mob health bars, hotbar durability)
@@ -109,6 +110,43 @@ try {
         Copy-Item -LiteralPath $_.FullName -Destination $target -Force
     }
     Write-Host '  done: kubejs\startup_scripts\dw_villagers.js' -ForegroundColor Green
+
+    Write-Host ''
+    Write-Host 'Adding the Da World menus (title screen, loading screen, Esc menu)...'
+    $fm = Join-Path $InstancePath 'config\fancymenu'
+    $cfg = Join-Path $here 'config\fancymenu'
+    if ((Test-Path -LiteralPath $fm) -and (Test-Path -LiteralPath $cfg)) {
+        # ATM10's own title and loading layouts are moved to a backup (not deleted), so the two don't stack
+        $bk = Join-Path $backupDir 'fancymenu_atm10'
+        foreach ($f in @('customization\title_screen_layout.txt', 'customization\drippy_loading_overlay_layout.txt')) {
+            $src = Join-Path $fm $f
+            if (Test-Path -LiteralPath $src) {
+                if (-not (Test-Path -LiteralPath $bk)) { New-Item -ItemType Directory -Path $bk -Force | Out-Null }
+                Move-Item -LiteralPath $src -Destination (Join-Path $bk (Split-Path -Leaf $f)) -Force
+            }
+        }
+        Get-ChildItem -LiteralPath $cfg -Recurse -File | ForEach-Object {
+            $rel = $_.FullName.Substring($cfg.Length).TrimStart('\')
+            $target = Join-Path $fm $rel
+            $dir = Split-Path -Parent $target
+            if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }
+            Copy-Item -LiteralPath $_.FullName -Destination $target -Force
+        }
+        $menus = Join-Path $fm 'customizablemenus.txt'
+        if ((Test-Path -LiteralPath $menus) -and -not (Select-String -LiteralPath $menus -SimpleMatch 'net.minecraft.client.gui.screens.PauseScreen' -Quiet)) {
+            Add-Content -LiteralPath $menus -Value "`nnet.minecraft.client.gui.screens.PauseScreen {`n}"
+        }
+        # keep ATM10's menu background off the Esc menu, so the world still shows behind it
+        $uni = Join-Path $fm 'customization\universal_layout.txt'
+        if ((Test-Path -LiteralPath $uni) -and -not (Select-String -LiteralPath $uni -SimpleMatch 'universal_layout_blacklist' -Quiet)) {
+            $text = Get-Content -LiteralPath $uni -Raw
+            $text = $text -replace '(?m)^(\s*layout_index = 0)\r?$', ('$1' + "`n  universal_layout_blacklist = net.minecraft.client.gui.screens.PauseScreen;pause_screen;")
+            Set-Content -LiteralPath $uni -Value $text -NoNewline
+        }
+        Write-Host '  done: Da World title screen, loading screen and Esc menu' -ForegroundColor Green
+    } else {
+        Write-Host '  skipped: FancyMenu not found in this install' -ForegroundColor Yellow
+    }
 
     Write-Host ''
     Write-Host 'Adding the required mods...'

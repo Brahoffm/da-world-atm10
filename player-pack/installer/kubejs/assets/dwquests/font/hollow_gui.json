@@ -33,6 +33,15 @@
       "chars": [
         "\ue102"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "dwquests:font/dw_menu.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue103"
+      ]
     }
   ]
 }
