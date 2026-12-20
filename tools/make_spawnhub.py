@@ -557,10 +557,10 @@ SIGNS = {"personal": ('[{"text":"\u2726 PERSONAL BANKING \u2726","color":"aqua",
          "faction": ('[{"text":"\u2b22 FACTION VAULTS \u2b22","color":"gold","bold":true},{"text":"\\\\nOrion \u00b7 shared by your faction","color":"red","bold":false}]', -14671814)}
 ENTS = ["kill @e[tag=dw_vault_ent]"]
 for k, (bx, bz) in BANKERS.items():
-    ENTS.append(f"execute at {{C}} run summon marker ~{bx + 0.5} ~ ~{bz + 0.5} {{Tags:[\"dw_vault_ent\",\"dw_banker_spot\",\"dw_banker_{k}\"]}}")
+    ENTS.append(f"execute at {{C}} align xz run summon marker ~{bx + 0.5} ~ ~{bz + 0.5} {{Tags:[\"dw_vault_ent\",\"dw_banker_spot\",\"dw_banker_{k}\"]}}")
     sx, sz = BANKERS[k]
     txt, bg = SIGNS[k]
-    ENTS.append(f"execute at {{C}} run summon text_display ~{sx + 0.5} ~3.3 ~{sz + 0.5} {{Tags:[\"dw_vault_ent\"],Rotation:[{YAW}f,0f],billboard:\"fixed\","
+    ENTS.append(f"execute at {{C}} align xz run summon text_display ~{sx + 0.5} ~3.3 ~{sz + 0.5} {{Tags:[\"dw_vault_ent\"],Rotation:[{YAW}f,0f],billboard:\"fixed\","
                 f"background:{bg},shadow:1b,line_width:200,alignment:\"center\",brightness:{{sky:15,block:15}},"
                 f"transformation:{{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.4f,1.4f,1.4f]}},text:'{txt}'}}")
 ENTS = [e.replace("{C}", "@e[type=marker,tag=spawnhub_center,limit=1]") for e in ENTS]
