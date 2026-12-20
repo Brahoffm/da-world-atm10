@@ -221,6 +221,7 @@ for x in range(VX - 7, VX + 8):                         # a curved steel counter
 STATIONS = {"personal": -3.0, "faction": 3.0}           # across the line: personal on one side, faction on the other
 BT = -2.2                                                # how far forward (towards the door) the bankers stand: right behind the counter
 BANKERS = {k: at(BT, a) for k, a in STATIONS.items()}
+BANKERS["faction"] = (BANKERS["faction"][0] - 1, BANKERS["faction"][1])   # Orion one block west, matching Nyx (set in game 2026-12-20)
 BANK_BLOCKS = []                                         # (the old vault blocks: the bankers replace them)
 for k, a in STATIONS.items():                            # a starlight crystal lamp on the counter in front of each banker
     n = math.hypot(BT, a); x, z = at(BT / n * 5.1, a / n * 5.1)
