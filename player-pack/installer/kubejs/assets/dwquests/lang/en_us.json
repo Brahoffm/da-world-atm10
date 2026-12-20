@@ -1,5 +1,11 @@
 {
  "entity.minecraft.villager.dwquests.engineer": "Engineer",
  "entity.minecraft.villager.dwquests.network_tech": "Network Tech",
- "entity.minecraft.villager.dwquests.technician": "Technician"
+ "entity.minecraft.villager.dwquests.technician": "Technician",
+ "entity.minecraft.villager.dwquests.hollow_merchant": "The Hollow Merchant",
+ "item.dwquests.hollow_mark": "Hollow Mark",
+ "item.dwquests.emptiness": "Emptiness, the Hollow Blade",
+ "gateways.hollow_gate": "The Hollow Gate",
+ "gateways.dwquests.hollow_gate": "The Hollow Gate",
+ "dwquests.hollow_gate": "The Hollow Gate"
 }

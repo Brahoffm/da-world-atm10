@@ -1,4 +1,4 @@
-// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician)
+// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Hollow Merchant  [version 2]
 //
 // INSTALL (every player AND the server need this exact file):
 //   Put this file in   <your ATM10 instance>/kubejs/startup_scripts/dw_villagers.js
@@ -9,7 +9,8 @@
 //   Engineer      - Create   Depot
 //   Network Tech  - AE2      Inscriber
 //   Technician    - Mekanism Metallurgic Infuser
-// Trades and daily quests run on the server, so they need nothing extra on your PC.
+// Trades, quests and the Hollow Merchant's visits run on the server.
+// Version 2 adds the Hollow Merchant and his items: players on version 1 must update to join.
 
 ;(function () {
   const JOBS = [
@@ -24,11 +25,25 @@
     })
   })
 
+  StartupEvents.registry('point_of_interest_type', event => {
+    // The Hollow Merchant never takes a job; this "workstation" is a block nobody can place.
+    event.create('dwquests:hollow_merchant').block('minecraft:barrier').maxTickets(1).validRange(1)
+  })
+
   StartupEvents.registry('villager_profession', event => {
     JOBS.forEach(j => {
       event.create('dwquests:' + j.id)
         .poiType('dwquests:' + j.id)
         .workSound(j.sound)
     })
+    event.create('dwquests:hollow_merchant').poiType('dwquests:hollow_merchant').workSound('minecraft:entity.enderman.ambient')
+  })
+
+  // The Hollow Merchant's items (v2 of this file)
+  StartupEvents.registry('item', event => {
+    event.create('dwquests:hollow_mark').rarity('epic').maxStackSize(64)
+    // Emptiness: 10 attack damage (a netherite sword does 8), normal sword speed
+    event.create('dwquests:emptiness', 'sword').tier('netherite').attackDamageBaseline(5).speedBaseline(-2.4)
+      .rarity('epic').fireResistant(true)
   })
 })()

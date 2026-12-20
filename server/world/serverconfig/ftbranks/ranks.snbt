@@ -1,0 +1,41 @@
+{
+	member: {
+		name: "Member"
+		power: 1
+		condition: "always_active"
+	}
+	vip: {
+		name: "VIP"
+		power: 50
+		ftbranks.name_format: "&bVIP {name}"
+	}
+	admin: {
+		name: "Admin"
+		power: 1000
+		condition: "op"
+		ftbranks.name_format: "&2{name}"
+	}
+	dw_room_1: {
+		name: "Hollow Room I"
+		power: 20
+		ftbessentials.home.max: 2
+		ftbchunks.max_claimed: 525
+	}
+	dw_room_2: {
+		name: "Hollow Room II"
+		power: 21
+		ftbessentials.home.max: 3
+		ftbchunks.max_claimed: 550
+	}
+	dw_room_3: {
+		name: "Hollow Room III"
+		power: 22
+		ftbessentials.home.max: 4
+		ftbchunks.max_claimed: 575
+	}
+	hollow_touched: {
+		name: "Hollow-Touched"
+		power: 60
+		ftbranks.name_format: "&5[Hollow-Touched]&r {name}"
+	}
+}

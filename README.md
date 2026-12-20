@@ -51,12 +51,14 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| `dw_villagers.js` | Script – Engineer, Network Tech and Technician villager jobs | Yes | Required |
+| `dw_villagers.js` (version 2) | Script – Engineer, Network Tech, Technician and Hollow Merchant villager jobs, plus the Merchant's items | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
 | `SkillTrees.zip` | Datapack – Combat, Mining, Movement, Energy, Farming & Food trees | Yes | Not needed |
 | `DWVillagers.zip` | Datapack – villager workshops in villages | Yes | Not needed |
-| `SpawnHub.zip` | Datapack – floating spawn island and portal | Yes | Not needed |
+| `dw_hollow_merchant.js` | Script – the Hollow Merchant's visits, requests and shop | Yes | Not needed |
+| `SpawnHub.zip` | Datapack – floating domed spawn with four themed hubs and the portal | Yes | Not needed |
+| `HollowMerchant.zip` | Datapack – the Hollow Gate fight | Yes | Not needed |
 
 ### Custom villagers
 
@@ -71,6 +73,16 @@ Place the workstation next to an unemployed villager (not a nitwit). Workshops f
 ### Skill trees
 
 Five trees, 310 skills in total. Skill points come at 35% of the default rate, so every level costs about 2.86× the XP.
+
+### Spawn hub
+
+The spawn floats high above the world: a main dome (meadow, the portal to the wild, the spawn waystone) linked by glass tunnels to four themed hubs: Frost (north), Mushroom (east), End (south) and Nether (west).
+
+![Spawn hub](images/spawnhub.png)
+
+### The Hollow Merchant
+
+A wandering merchant who visits one of the four spawn hubs every other day. Each visit he asks for one mid-to-endgame item; hand it over for Hollow Sigils and a skill point. Sneak and right-click him to spend sigils in his shop. Type `/hollow` to see if he's here today.
 
 ## Repository layout
 
