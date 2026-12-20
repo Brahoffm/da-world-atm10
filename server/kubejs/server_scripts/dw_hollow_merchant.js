@@ -103,8 +103,8 @@
 
   var lastError = 0
   function guard(name, fn) {
-    return function (e) {
-      try { return fn(e) } catch (err) {
+    return function (e, a) {
+      try { return fn(e, a) } catch (err) {
         var now = Date.now()
         if (now - lastError > 60000) { lastError = now; console.error('[dw_hollow] ' + name + ': ' + err) }
       }
@@ -186,12 +186,10 @@
     tell(server, p.username, parts)
   }
 
-  ItemEvents.entityInteracted(guard('interact', function (event) {
-    var target = event.target
-    if (!target || !target.tags || !target.tags.contains(TAG)) return
+  // KubeJS ends a handler by throwing from event.cancel(), so the work runs inside the guard and the cancel happens after it.
+  var talk = guard('interact', function (event, target) {
     var p = event.player, server = p.server, data = server.persistentData
-    if (String(target.uuid) != data.getString('dw_hollow_uuid') || !data.getBoolean('dw_hollow_here')) { target.discard(); event.cancel(); return }   // stray copy
-    event.cancel()                                             // never open a trade screen
+    if (String(target.uuid) != data.getString('dw_hollow_uuid') || !data.getBoolean('dw_hollow_here')) { target.discard(); return }   // stray copy
     if (String(event.hand) != 'MAIN_HAND') return
     if (p.isShiftKeyDown()) { showShop(server, p); return }
     var day = data.getInt('dw_hollow_visit'), req = requestFor(day), tier = TIERS[req.tier]
@@ -217,7 +215,13 @@
       say(server, p.username, 'Bring me ' + req.count + ' ' + req.name + '. Hold it out to me.')
       tell(server, p.username, [{ text: tier.name + ' - worth ' + tier.sigils + ' sigil' + (tier.sigils > 1 ? 's' : '') + '. You hold ' + getSigils(p) + '. Sneak and right-click to see his wares.', color: 'gray' }])
     }
-  }))
+  })
+  ItemEvents.entityInteracted(function (event) {
+    var target = event.target
+    if (!target || !target.tags || !target.tags.contains(TAG)) return
+    talk(event, target)
+    event.cancel()                                             // never open a trade screen
+  })
 
   // ---------- buying ----------
   function nearMerchant(server, p) {

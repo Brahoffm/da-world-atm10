@@ -68,14 +68,18 @@ function perks(p) {
 }
 function st(p) { const id = String(p.uuid); return state[id] || (state[id] = {}) }
 const roll = pct => pct > 0 && Math.random() * 100 < pct
-const now = lvl => lvl.getGameTime()
+// KubeJS calls Level.getGameTime() getTime() in scripts
+const now = lvl => (typeof lvl.getTime === 'function' ? lvl.getTime() : lvl.getGameTime())
+// stack.is(tag) / state.is(tag) are ambiguous overloads in Rhino; KubeJS's hasTag(id) on the item/block is not
+const itemHas = (stack, tag) => stack.getItem().hasTag(tag.location())
+const blockHas = (state, tag) => state.getBlock().hasTag(tag.location())
 function give(p, stack) { if (!p.addItem(stack)) p.drop(stack, false) }
 function dropAt(event, stack) {
   const pos = event.getPos()
   event.getDrops().add(new $ItemEntity(event.getLevel(), pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, stack))
 }
 const isPlayer = e => e instanceof $Player
-const isBoss = e => e.getType().is($Tags.BOSSES)
+const isBoss = e => e.getType().hasTag($Tags.BOSSES.location())
 
 // Errors inside game events would crash the server, so every handler is guarded and logs at most once a minute.
 const lastErr = {}
@@ -214,17 +218,17 @@ on(EV + 'level.BlockDropsEvent', event => {
   if (k.reinforced && tool.isDamageableItem() && tool.getDamageValue() > 0 && roll(Math.min(k.reinforced, 60)))
     tool.setDamageValue(tool.getDamageValue() - 1)
 
-  if (bs.is(T_ORES)) {
+  if (blockHas(bs, T_ORES)) {
     if (k.smelt && roll(k.smelt)) {
       event.getDrops().forEach(ie => {
         const stack = ie.getItem()
-        if (!stack.is(T_RAW) && !stack.is(bs.getBlock().asItem())) return
+        if (!itemHas(stack, T_RAW) && stack.getItem() != bs.getBlock().asItem()) return
         const r = lvl.getRecipeManager().getRecipeFor($RecipeType.SMELTING, new $SingleInput(stack), lvl)
         if (r.isPresent()) ie.setItem(r.get().value().getResultItem(lvl.registryAccess()).copyWithCount(stack.getCount()))
       })
     }
     if (k.gem && roll(k.gem)) dropAt(event, Item.of(GEMS[Math.floor(Math.random() * GEMS.length)]))
-    if (k.alloy && roll(k.alloy)) ALLOYS.forEach(a => { if (bs.is(a[0])) dropAt(event, Item.of(a[1])) })
+    if (k.alloy && roll(k.alloy)) ALLOYS.forEach(a => { if (blockHas(bs, a[0])) dropAt(event, Item.of(a[1])) })
     return
   }
 
@@ -239,13 +243,13 @@ on(EV + 'level.BlockDropsEvent', event => {
   if (k.seeds && roll(k.seeds)) dropAt(event, new $ItemStack(seed, 1 + Math.floor(Math.random() * 2)))
   if (k.replant && roll(k.replant)) {
     let took = false
-    event.getDrops().forEach(ie => { if (!took && ie.getItem().is(seed)) { ie.getItem().shrink(1); took = true } })
+    event.getDrops().forEach(ie => { if (!took && ie.getItem().getItem() == seed) { ie.getItem().shrink(1); took = true } })
     if (took) {
       const pos = event.getPos().immutable()
       lvl.getServer().scheduleInTicks(1, () => { if (lvl.getBlockState(pos).isAir()) lvl.setBlockAndUpdate(pos, block.defaultBlockState()) })
     }
   }
-  if (!sickleBusy && k.sickle && p.getMainHandItem().is(itemTag('minecraft:hoes')) && roll(k.sickle)) {
+  if (!sickleBusy && k.sickle && itemHas(p.getMainHandItem(), itemTag('minecraft:hoes')) && roll(k.sickle)) {
     sickleBusy = true
     try {
       const c = event.getPos()
@@ -317,12 +321,12 @@ on(EV + 'entity.player.PlayerEvent$ItemCraftedEvent', event => {
   const p = event.getEntity()
   if (!isPlayer(p)) return
   const k = perks(p), out = event.getCrafting(), inv = event.getInventory()
-  if (out.is(T_SALVAGE) && roll((k.salvage || 0) + (k.salvagex || 0))) {
+  if (itemHas(out, T_SALVAGE) && roll((k.salvage || 0) + (k.salvagex || 0))) {
     const pool = []
     for (let i = 0; i < inv.getContainerSize(); i++) { const s = inv.getItem(i); if (!s.isEmpty() && !s.hasCraftingRemainingItem()) pool.push(s) }
     if (pool.length) give(p, pool[Math.floor(Math.random() * pool.length)].copyWithCount(1))
   }
-  if (out.is(T_DOUBLE) && roll((k.doublecraft || 0) + (k.doublecraftx || 0))) give(p, out.copy())
+  if (itemHas(out, T_DOUBLE) && roll((k.doublecraft || 0) + (k.doublecraftx || 0))) give(p, out.copy())
 })
 
 // ---------- once a second: energy refund/charging, air, regen, markers ----------
