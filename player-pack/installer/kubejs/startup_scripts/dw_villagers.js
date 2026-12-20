@@ -1,4 +1,4 @@
-// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Hollow Merchant  [version 2]
+// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Hollow Merchant + the Vault's bankers  [version 3]
 //
 // INSTALL (every player AND the server need this exact file):
 //   Put this file in   <your ATM10 instance>/kubejs/startup_scripts/dw_villagers.js
@@ -11,6 +11,7 @@
 //   Technician    - Mekanism Metallurgic Infuser
 // Trades, quests and the Hollow Merchant's visits run on the server.
 // Version 2 adds the Hollow Merchant and his items: players on version 1 must update to join.
+// Version 3 adds the Vault's two bankers, Nyx and Orion: players on version 2 must update to join.
 
 ;(function () {
   const JOBS = [
@@ -37,6 +38,9 @@
         .workSound(j.sound)
     })
     event.create('dwquests:hollow_merchant').poiType('dwquests:hollow_merchant').workSound('minecraft:entity.enderman.ambient')
+    // The Vault's bankers never take a job either: they share the Hollow Merchant's unplaceable workstation
+    event.create('dwquests:personal_banker').poiType('dwquests:hollow_merchant').workSound('minecraft:block.beacon.ambient')
+    event.create('dwquests:faction_banker').poiType('dwquests:hollow_merchant').workSound('minecraft:block.beacon.ambient')
   })
 
   // The Hollow Merchant's items (v2 of this file)

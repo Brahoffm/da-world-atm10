@@ -8,6 +8,8 @@ all on white quartz bases with dark ribs, floating high above spawn on stepped l
   Mushroom Hub (east) - mycelium, giant mushrooms
   End Hub    (south) - end stone, purpur, chorus, end rods
   Nether Hub (west)  - crimson / warped forest, basalt, lava under glass
+  The Vault (north-east) - the bank: a round vault door, the teller's counter, safe-deposit walls (v3)
+  v3: everything sits on one big floating island, with empty foundation pads (NW, SE, SW) for future hubs.
 
 Run:  python make_spawnhub.py   ->  SpawnHub.zip + preview_blocks.json next to this script.
 Then, standing at the existing spawn point (on the old platform's centre block):  /function spawnhub:build
@@ -25,6 +27,15 @@ RTP_MIN = 64
 PORTAL_Z = -12
 OLD_R = 24             # v1 platform radius (for clearing its legs)
 
+DIAG_D = 46            # distance from spawn to the diagonal hubs' centres (the Vault and the future pads)
+ISLAND_R = 66          # rough radius of the floating island
+ISLAND_DEPTH = 30      # how far the island's rocky underside hangs down
+def diag(sx, sz): return (round(sx * DIAG_D / math.sqrt(2)), round(sz * DIAG_D / math.sqrt(2)))
+VAULT = diag(1, -1)
+PADS = {"pad_nw": diag(-1, -1), "pad_se": diag(1, 1), "pad_sw": diag(-1, 1)}
+UX, UZ = 1 / math.sqrt(2), -1 / math.sqrt(2)          # direction from spawn to the Vault
+VAULT_D = math.hypot(*VAULT)
+
 random.seed(7)
 DEPTH = SPAWN_Y - LEG_BOTTOM_Y
 cmds = []
@@ -34,9 +45,11 @@ vox = {}
 HUBS = {  # name: (centre x, centre z, theme)
     "frost": (0, -HUB_D), "mushroom": (HUB_D, 0), "end": (0, HUB_D), "nether": (-HUB_D, 0)}
 THEME_GROUND = {"main": ("grass_block", "dirt"), "frost": ("snow_block", "dirt"), "mushroom": ("mycelium", "dirt"),
-                "end": ("end_stone", "end_stone"), "nether": ("netherrack", "netherrack")}
+                "end": ("end_stone", "end_stone"), "nether": ("netherrack", "netherrack"), "vault": ("polished_deepslate", "deepslate_tiles")}
 ACCENT = {"main": "lime_concrete", "frost": "light_blue_concrete", "mushroom": "red_concrete",
-          "end": "purpur_block", "nether": "crimson_planks"}
+          "end": "purpur_block", "nether": "crimson_planks", "vault": "rechiseled:gold_block_bordered"}
+GLASS = {"vault": ("tinted_glass", "black_stained_glass")}      # void glass with purple nebula panes and glowing stars set in it
+RIB = {"vault": "ad_astra:steel_plating"}
 
 
 def put(x, y, z, b): vox[(x, y, z)] = b
@@ -44,7 +57,7 @@ def get(x, y, z): return vox.get((x, y, z))
 def clear(x, y, z): vox.pop((x, y, z), None)
 
 
-DOMES = [("main", 0, 0, MAIN_R)] + [(n, cx, cz, HUB_R) for n, (cx, cz) in HUBS.items()]
+DOMES = [("main", 0, 0, MAIN_R)] + [(n, cx, cz, HUB_R) for n, (cx, cz) in HUBS.items()] + [("vault", VAULT[0], VAULT[1], HUB_R)]
 
 
 def which(x, z):
@@ -95,7 +108,10 @@ def dome(n, cx, cz, r):
                     lat = (y - 3) / (r + 1)
                     rib = min(ang % 30, 30 - ang % 30) < (1.6 if lat < 0.6 else 3.2) or any(abs(lat - b) < 0.05 for b in (0.35, 0.7))
                     if lat > (0.975 if r > 15 else 0.95): put(x, y, z, "smooth_quartz")          # small cap
-                    elif rib: put(x, y, z, "polished_blackstone")
+                    elif rib: put(x, y, z, RIB.get(n, "polished_blackstone"))
+                    elif n in GLASS:
+                        q = random.random()
+                        put(x, y, z, "eternal_starlight:glowing_voidstone" if q < 0.04 else ("purple_stained_glass" if q < 0.2 else (GLASS[n][0] if q < 0.75 else GLASS[n][1])))
                     else: put(x, y, z, "light_blue_stained_glass" if random.random() < 0.7 else "glass")
 
 
@@ -132,6 +148,157 @@ def tunnel(dx, dz):
 
 for (dx, dz) in ((0, -1), (1, 0), (0, 1), (-1, 0)):
     tunnel(dx, dz)
+
+# ---------------- the Vault (bank hub, north-east) ----------------
+VX, VZ = VAULT
+def along(x, z): return x * UX + z * UZ                 # distance along the spawn -> Vault line
+def across(x, z): return x * -UZ + z * UX                # sideways distance from that line
+
+T0, T1 = MAIN_R + 1.5, VAULT_D - HUB_R - 1.5             # the diagonal tunnel between the two drums
+for x in range(0, VX + 1):
+    for z in range(VZ, 1):
+        t, w = along(x, z), abs(across(x, z))
+        if not (T0 - 0.5 <= t <= T1 + 0.5) or w > 3.4: continue
+        frame = t < T0 + 0.7 or t > T1 - 0.7
+        if w > 2.6:
+            put(x, -1, z, "smooth_quartz"); put(x, -2, z, "quartz_pillar"); put(x, -3, z, "smooth_quartz")
+            for y in range(0, 4): put(x, y, z, "polished_blackstone" if frame or y == 0 else "light_blue_stained_glass")
+        else:
+            put(x, -1, z, "mossy_stone_bricks" if w < 0.8 else "stone_bricks"); put(x, -2, z, "smooth_quartz"); put(x, -3, z, "smooth_quartz")
+        put(x, 4, z, "polished_blackstone" if frame or w > 2.6 else "light_blue_stained_glass")
+for x in range(0, VX + 1):                               # doorways through both drums
+    for z in range(VZ, 1):
+        t, w = along(x, z), abs(across(x, z))
+        if MAIN_R - 2 <= t <= VAULT_D - HUB_R + 2 and w <= 1.6:
+            for y in range(0, 4): clear(x, y, z)
+            if get(x, -1, z) is None or t < MAIN_R: put(x, -1, z, "stone_bricks")
+for s_ in range(7, MAIN_R):                              # path across the meadow to the tunnel
+    for w in (-1, 0, 1):
+        x, z = round(s_ * UX + w * -UZ * 0.7), round(s_ * UZ + w * UX * 0.7)
+        put(x, -1, z, "mossy_stone_bricks" if w == 0 else "stone_bricks")
+        for y in range(0, 4): clear(x, y, z)
+
+DOOR_T = VAULT_D - HUB_R - 0.5                           # the round vault door in the drum, rolled open to one side
+for x in range(VX - 18, VX + 2):
+    for z in range(VZ - 2, VZ + 18):
+        for y in range(0, 6):
+            t, w = along(x, z), across(x, z)
+            r = math.hypot(w, y - 1.5)
+            if abs(t - DOOR_T) <= 0.9 and r <= 3.6:
+                if r <= 2.2: clear(x, y, z)
+                else: put(x, y, z, "create:brass_block" if 3.1 < r and abs(t - DOOR_T) <= 0.5 else "rechiseled:iron_block_reinforced")
+            r2 = math.hypot(w - 4.6, y - 1.6)
+            if abs(t - (DOOR_T + 1.6)) <= 0.6 and r2 <= 2.7:
+                spoke = min(abs(w - 4.6), abs(y - 1.6)) < 0.5
+                put(x, y, z, "create:brass_encased_cogwheel[axis=x]" if r2 < 0.8 else ("create:brass_casing" if spoke else ("rechiseled:iron_block_gears" if r2 < 2.1 else "create:brass_block")))
+
+def facing_to(x, z, tx, tz):                             # the cardinal direction from (x, z) towards (tx, tz)
+    dx, dz = tx - x, tz - z
+    return ("east" if dx > 0 else "west") if abs(dx) >= abs(dz) else ("south" if dz > 0 else "north")
+
+for x in range(VX - HUB_R, VX + HUB_R + 1):              # floor: dark tiles, a gold-tiled ring, a gold seal under the booth
+    for z in range(VZ - HUB_R, VZ + HUB_R + 1):
+        d = math.hypot(x - VX, z - VZ)
+        if get(x, -1, z) == "polished_deepslate":
+            ang = math.degrees(math.atan2(z - VZ, x - VX)) % 360
+            if 7.6 <= d <= 8.4: put(x, -1, z, "rechiseled:gold_block_small_tiles")
+            elif d < 2.2: put(x, -1, z, "rechiseled:gold_block_pattern")
+            elif d < 7.6: put(x, -1, z, "deepslate_tiles" if int(ang // 22.5) % 2 else "polished_deepslate")
+            else: put(x, -1, z, "rechiseled:quartz_block_diagonal_tiles" if int(ang // 15) % 2 else "polished_deepslate")
+
+# the bankers' booth in the middle: a round steel counter with a gap at the back, split into two stations.
+#   Nyx, the Personal Banker (cyan side)   and   Orion, the Faction Banker (amber side)
+# A glowing steel pillar with the Earth globe divides them. Each station has a sign above it (text displays, summoned in the last stage).
+def at(t, a, r=None):                                    # vault-local: t along the spawn->Vault line (negative = towards the door), a across it
+    return round(VX + t * UX + a * -UZ), round(VZ + t * UZ + a * UX)
+for x in range(VX - 7, VX + 8):                         # a curved steel counter facing the door, open behind
+    for z in range(VZ - 7, VZ + 8):
+        d = math.hypot(x - VX, z - VZ); t = along(x - VX, z - VZ); w = across(x - VX, z - VZ)
+        if 4.6 <= d <= 5.6 and t < 0.8:
+            put(x, 0, z, "ad_astra:vent" if abs(w) < 0.8 else "ad_astra:steel_plating")
+            put(x, 1, z, "smooth_quartz_slab[type=bottom]" if w < 0 else "polished_blackstone_slab[type=bottom]")
+        elif d < 4.5: put(x, -1, z, "eternal_starlight:lunar_mosaic")            # the bankers stand on a moon mosaic
+STATIONS = {"personal": -3.0, "faction": 3.0}           # across the line: personal on one side, faction on the other
+BT = -1.6                                                # how far forward (towards the door) the bankers stand
+BANKERS = {k: at(BT, a) for k, a in STATIONS.items()}
+BANK_BLOCKS = []                                         # (the old vault blocks: the bankers replace them)
+for k, a in STATIONS.items():                            # a starlight crystal lamp on the counter in front of each banker
+    n = math.hypot(BT, a); x, z = at(BT / n * 5.1, a / n * 5.1)
+    put(x, 1, z, "eternal_starlight:blue_starlight_crystal_lantern" if k == "personal" else "eternal_starlight:red_starlight_crystal_lantern")
+for (x, z) in BANKERS.values():
+    for y in range(0, 3): clear(x, y, z)
+for y in range(0, 3): put(VX, y, VZ, "ad_astra:glowing_steel_pillar[axis=y]")   # the divider, with the Earth on top
+put(VX, 3, VZ, "ad_astra:earth_globe[powered=false,waterlogged=false]")
+TELLER = (VX, VZ)
+
+# signs: a steel beam over each station hangs a lamp; the sign text floats on a dark panel in front (summoned at the end)
+for k, a in STATIONS.items():
+    x, z = at(BT + 0.6, a)
+    put(x, 5, z, "ad_astra:steel_plateblock"); put(x, 4, z, "ad_astra:small_cyan_industrial_lamp[face=ceiling,facing=north]" if k == "personal"
+                                                      else "ad_astra:small_orange_industrial_lamp[face=ceiling,facing=north]")
+    for y in range(6, 15): put(x, y, z, "chain")
+
+# safe-deposit walls: rows of safes between glowing steel posts, a void-starfield band above, gold trim on top
+for x in range(VX - HUB_R, VX + HUB_R + 1):
+    for z in range(VZ - HUB_R, VZ + HUB_R + 1):
+        d = math.hypot(x - VX, z - VZ); t = along(x - VX, z - VZ)
+        if 10.0 <= d <= 11.0 and t > -6.5:
+            ang = math.degrees(math.atan2(z - VZ, x - VX)) % 360
+            post = int(ang // 8) % 4 == 0
+            for y in range(0, 3):
+                put(x, y, z, ("ad_astra:glowing_steel_pillar[axis=y]" if y == 1 else "ad_astra:steel_pillar[axis=y]") if post
+                    else "supplementaries:safe[facing=%s]" % facing_to(x, z, VX, VZ))
+            put(x, 3, z, "rechiseled:gold_block_bordered")
+            if d >= 10.5:                                    # the drum wall behind: nebula stone with glowing stars
+                for y in range(4, 7):
+                    if get(x, y, z) is None:
+                        put(x, y, z, "eternal_starlight:glowing_voidstone" if random.random() < 0.12 else
+                            ("eternal_starlight:nebulaite" if random.random() < 0.6 else "eternal_starlight:nebulaite_bricks"))
+
+# the cost ladder: one pillar per tab tier, on the gold ring at the back (netherite -> ATM Star), on void-stone plinths
+LADDER = ["netherite_block", "allthemodium:allthemodium_block", "allthemodium:vibranium_allthemodium_alloy_block",
+          "allthemodium:unobtainium_vibranium_alloy_block", "allthetweaks:atm_star_block"]
+for i, blk in enumerate(LADDER):
+    a = math.radians(-60 + i * 30)                       # spread across the back, centred on the far side
+    bx = round(VX + 8.0 * (UX * math.cos(a) - UZ * math.sin(a))); bz = round(VZ + 8.0 * (UZ * math.cos(a) + UX * math.sin(a)))
+    put(bx, 0, bz, "eternal_starlight:chiseled_voidstone"); put(bx, 1, bz, blk)
+    put(bx, 2, bz, "end_rod")
+
+# the airlock: hazard-marked pillars and vents round the vault door, a globe on a plinth either side of the way in
+for side in (-1, 1):
+    for t in (DOOR_T - VAULT_D - 0.4,):
+        pass
+for side in (-3.0, 3.0):
+    x, z = at(-HUB_R + 1.6, side)
+    for y in range(0, 5): put(x, y, z, "ad_astra:marked_iron_pillar[axis=y]")
+    put(x, 5, z, "ad_astra:vent")
+for side, globe in ((-4.6, "ad_astra:moon_globe"), (4.6, "ad_astra:mars_globe")):
+    x, z = at(-HUB_R + 2.6, side)
+    put(x, 0, z, "eternal_starlight:chiseled_nebulaite_bricks"); put(x, 1, z, globe + "[powered=false,waterlogged=false]")
+
+# lights: a gold chandelier high over the booth, starlight lanterns round the gold ring, standing torches by the door
+for y in range(9, 16): put(VX, y, VZ, "mcwlights:golden_chain")
+put(VX, 8, VZ, "mcwlights:golden_chandelier")
+for i in range(8):
+    a = math.radians(22.5 + i * 45)
+    x, z = round(VX + 6.0 * math.cos(a)), round(VZ + 6.0 * math.sin(a))
+    if along(x - VX, z - VZ) < -4: continue                                      # keep the way in clear
+    put(x, -1, z, "eternal_starlight:blue_starlight_crystal_block" if i % 2 else "eternal_starlight:glowing_voidstone")
+for side in (-3.2, 3.2):
+    x, z = at(-9.0, side)
+    put(x, 0, z, "additional_lights:standing_torch_l_gold_block")
+
+# ---------------- future hub pads (NW, SE, SW): foundation rings flush with the island ----------------
+for n, (cx, cz) in PADS.items():
+    for x in range(cx - HUB_R - 1, cx + HUB_R + 2):
+        for z in range(cz - HUB_R - 1, cz + HUB_R + 2):
+            d = math.hypot(x - cx, z - cz)
+            if d <= HUB_R - 1:
+                put(x, -1, z, "smooth_stone" if int(d) % 4 else "polished_andesite"); put(x, -2, z, "smooth_quartz"); put(x, -3, z, "smooth_quartz")
+            elif d <= HUB_R + 1:
+                band = "polished_blackstone" if int(math.degrees(math.atan2(z - cz, x - cx)) // 8) % 2 else "quartz_pillar"
+                put(x, -1, z, "smooth_quartz"); put(x, -2, z, band); put(x, -3, z, band)
+                if int(math.degrees(math.atan2(z - cz, x - cx)) // 15) % 2 == 0 and d > HUB_R + 0.4: put(x, 0, z, "quartz_pillar")
 
 # ---------------- decorations ----------------
 def free(x, z, r=0):
@@ -240,6 +407,30 @@ for x in range(nx - 2, nx + 3):            # lava pool under a glass floor
         else: put(x, -1, z, "glass"); put(x, -2, z, "lava"); put(x, -3, z, "blackstone")
 put(nx - 2, 0, nz + 2, "soul_campfire[lit=true]"); put(nx + 2, 0, nz - 2, "soul_lantern")
 
+# ---------------- the island: grass deck between the domes, rocky underside ----------------
+def edge(a): return ISLAND_R + 3.5 * math.sin(3 * a + 1) + 2.5 * math.sin(5 * a + 2) + 1.5 * math.sin(11 * a)
+grass_spots = []
+for x in range(-ISLAND_R - 8, ISLAND_R + 9):
+    for z in range(-ISLAND_R - 8, ISLAND_R + 9):
+        a = math.atan2(z, x); d = math.hypot(x, z); e = edge(a)
+        if d > e: continue
+        if get(x, -1, z) is None:
+            rim = d > e - 1.6
+            put(x, -1, z, "mossy_stone_bricks" if rim and random.random() < 0.4 else ("stone_bricks" if rim else "grass_block"))
+            put(x, -2, z, "dirt"); put(x, -3, z, "dirt"); put(x, -4, z, "stone")
+            if not rim: grass_spots.append((x, z))
+        for k in range(5, ISLAND_DEPTH + 1):              # underside: an upside-down rocky cone
+            f = (k - 4) / (ISLAND_DEPTH - 4)
+            rk = e * (1 - f ** 0.65) + 3 * math.sin(a * 7 + k * 0.4)
+            if d <= rk and get(x, -k, z) is None:
+                put(x, -k, z, "dirt" if k < 7 else ("andesite" if random.random() < 0.25 else ("tuff" if random.random() < 0.2 else "stone")))
+random.shuffle(grass_spots)
+for (x, z) in grass_spots[:40]:                          # trees and bushes on the open deck
+    if all(get(x + a, y, z + b) is None for a in range(-3, 4) for b in range(-3, 4) for y in range(0, 3)) and \
+       all(math.hypot(x - cx, z - cz) > r + 4 for _, cx, cz, r in DOMES) and all(math.hypot(x - cx, z - cz) > HUB_R + 4 for cx, cz in PADS.values()):
+        if random.random() < 0.6: tree(x, z, random.choice(["oak_log", "birch_log"]), "oak_leaves", random.randint(4, 6))
+        else: put(x, 0, z, "oak_leaves")
+
 # ground cover
 flowers = ["poppy", "dandelion", "cornflower", "azure_bluet", "oxeye_daisy", "short_grass"]
 for (x, y, z), b in list(vox.items()):
@@ -290,13 +481,13 @@ for (sx, sz) in ((-2, -41), (40, 1), (1, 41), (-34, -3)):
             for y in range(0, 3): clear(sx + a, y, sz + b)
 
 # ---------------- emit ----------------
-EXT = HUB_D + HUB_R + 4
-add("# SpawnHub v2 build: run standing on the spawn point")
+EXT = ISLAND_R + 10
+add("# SpawnHub v3 build: run standing on the spawn point. Builds in stages over a few seconds.")
 add("kill @e[type=marker,tag=spawnhub]")
 add("summon marker ~ ~ ~ {Tags:[\"spawnhub\",\"spawnhub_center\"]}")
 add("summon marker ~ 0 ~ {Tags:[\"spawnhub\",\"spawnhub_ground\"]}")
 add("forceload add ~ ~")
-for (cx, cz) in HUBS.values(): add(f"forceload add ~{cx} ~{cz}")
+for (cx, cz) in list(HUBS.values()) + [VAULT]: add(f"forceload add ~{cx} ~{cz}")
 add("setworldspawn ~ ~ ~")
 # clear the v1 build's legs (only its own blocks, never terrain)
 TIERS = 12
@@ -316,6 +507,7 @@ for y in range(-6, MAIN_R + 14):          # clear the build area layer by layer 
     for qx in (-EXT, 0):
         add(f"fill ~{qx} ~{y} ~-{EXT} ~{qx + EXT} ~{y} ~{EXT} air")
 
+add("#SPLIT")
 late = ("snow", "poppy", "dandelion", "cornflower", "azure_bluet", "oxeye_daisy", "short_grass", "red_mushroom[", "brown_mushroom[",
         "wheat", "lantern", "soul_lantern", "end_rod", "light", "water", "lava", "crimson_roots", "warped_roots", "chorus", "soul_campfire",
         "lightning_rod", "iron_bars")
@@ -357,8 +549,45 @@ for (cx, cz) in HUBS.values():
 
 add("setblock ~ ~ ~4 waystones:waystone[facing=north,half=lower]")
 add("setblock ~ ~1 ~4 waystones:waystone[facing=north,half=upper]")
-add(f"tellraw @s {{\"text\":\"SpawnHub v2 built. Claim it with: /ftbchunks admin claim_as Spawn {EXT + 4}\",\"color\":\"green\"}}")
-build = cmds
+# ---- banker spots and signs (run at the spawn marker in the last stage) ----
+YAW = round(math.degrees(math.atan2(UX, -UZ)) + 180) % 360 if False else 45      # the signs face the door (south-west)
+SIGNS = {"personal": ('[{"text":"\u2726 PERSONAL BANKING \u2726","color":"aqua","bold":true},{"text":"\\\\nNyx \u00b7 your vault in the void","color":"gold","bold":false}]', -14671814),
+         "faction": ('[{"text":"\u2b22 FACTION VAULTS \u2b22","color":"gold","bold":true},{"text":"\\\\nOrion \u00b7 shared by your faction","color":"red","bold":false}]', -14671814)}
+ENTS = ["kill @e[tag=dw_vault_ent]"]
+for k, (bx, bz) in BANKERS.items():
+    ENTS.append(f"execute at {{C}} run summon marker ~{bx + 0.5} ~ ~{bz + 0.5} {{Tags:[\"dw_vault_ent\",\"dw_banker_spot\",\"dw_banker_{k}\"]}}")
+    sx, sz = BANKERS[k]
+    txt, bg = SIGNS[k]
+    ENTS.append(f"execute at {{C}} run summon text_display ~{sx + 0.5} ~3.3 ~{sz + 0.5} {{Tags:[\"dw_vault_ent\"],Rotation:[{YAW}f,0f],billboard:\"fixed\","
+                f"background:{bg},shadow:1b,line_width:200,alignment:\"center\",brightness:{{sky:15,block:15}},"
+                f"transformation:{{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.4f,1.4f,1.4f]}},text:'{txt}'}}")
+ENTS = [e.replace("{C}", "@e[type=marker,tag=spawnhub_center,limit=1]") for e in ENTS]
+# ---- stage the build: part 1 clears (with a barrier under the runner), then parts of ~4000 commands, 10 ticks apart ----
+C_ = "@e[type=marker,tag=spawnhub_center,limit=1]"
+cut = cmds.index("#SPLIT")
+head, rest = cmds[:cut], cmds[cut + 1:]
+AREA = EXT + 4
+head.insert(3, f"forceload add ~-{AREA} ~-{AREA} ~{AREA} ~{AREA}")     # load the whole island while it builds
+head += ["setblock ~ ~-1 ~ barrier", "effect give @a[distance=..120] slow_falling 30 0 true",
+         "tellraw @a {\"text\":\"Rebuilding spawn... hold still for a few seconds.\",\"color\":\"gold\"}"]
+CHUNK = 4000
+parts = [rest[i:i + CHUNK] for i in range(0, len(rest), CHUNK)]
+STAGES = {}
+for k, body in enumerate(parts, 1):
+    STAGES[f"build_{k}_blocks"] = body
+    nxt = [f"schedule function spawnhub:build_{k + 1} 10t"] if k < len(parts) else [
+        f"execute at {C_} run forceload remove ~-{AREA} ~-{AREA} ~{AREA} ~{AREA}",
+        f"execute at {C_} run forceload add ~ ~"] + [f"execute at {C_} run forceload add ~{cx} ~{cz}" for (cx, cz) in list(HUBS.values()) + [VAULT]] + [
+        *ENTS,
+        f"tellraw @a {{\"text\":\"Spawn rebuilt (v3). Extend the spawn claim with: /ftbchunks admin claim_as Spawn {AREA}\",\"color\":\"green\"}}"]
+    STAGES[f"build_{k}"] = [f"execute at {C_} run function spawnhub:build_{k}_blocks"] + nxt
+head.append("schedule function spawnhub:build_1 10t")
+STAGES["build_go"] = head
+# /function spawnhub:build  (from the console or in game): rebuild around the existing spawn marker, wherever you stand
+build = [f"execute unless entity {C_} run tellraw @a {{\"text\":\"No spawnhub marker found: stand on the spawn point and run /function spawnhub:build_here\",\"color\":\"red\"}}",
+         f"execute at {C_} run function spawnhub:build_go"]
+STAGES["build_here"] = ["function spawnhub:build_go"]
+print("stages:", len(parts), "head:", len(head))
 
 # ---------------- runtime functions (unchanged behaviour) ----------------
 C = "@e[type=marker,tag=spawnhub_center,limit=1]"
@@ -383,14 +612,15 @@ remove = [f"execute at {C} run forceload remove ~ ~"] + [f"execute at {C} run fo
 
 mcmeta = {"pack": {"description": "SpawnHub v2: domed hub spawn + random teleport portal", "pack_format": 48}}
 funcs = {"build": build, "load": load, "tick": tick, "enter": enter, "rtp": rtp, "remove": remove}
+funcs.update(STAGES)
 here = os.path.dirname(os.path.abspath(__file__))
-out = os.path.join(here, "SpawnHub.zip")
+out = os.path.join(here, "SpawnHub_v3.zip")
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("pack.mcmeta", json.dumps(mcmeta, indent=2))
     for name, lines in funcs.items():
         z.writestr(f"data/spawnhub/function/{name}.mcfunction", "\n".join(lines) + "\n")
     z.writestr("data/minecraft/tags/function/load.json", json.dumps({"values": ["spawnhub:load"]}))
     z.writestr("data/minecraft/tags/function/tick.json", json.dumps({"values": ["spawnhub:tick"]}))
-with open(os.path.join(here, "preview_blocks.json"), "w") as f:
-    json.dump({"vox": [[x, y, z, b.split("[")[0]] for (x, y, z), b in vox.items()], "hubs": HUBS}, f)
+with open(os.path.join(here, "preview_blocks_v3.json"), "w") as f:
+    json.dump({"vox": [[x, y, z, b.split("[")[0]] for (x, y, z), b in vox.items()], "hubs": HUBS, "vault": VAULT, "teller": TELLER, "bank_blocks": BANK_BLOCKS, "bankers": BANKERS, "signs": BANKERS}, f)
 print(f"wrote {out}  ({len(build)} build commands, {len(vox)} blocks)")

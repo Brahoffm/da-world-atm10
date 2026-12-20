@@ -3,7 +3,7 @@
 // Players open it with  /dw , the ; key, or the gold "Da World Menu" button in the Esc menu
 // (the key and the button come with the player pack, v1.3 or later). It works for everyone through /dw.
 //
-//   Travel  - spawn, the four hubs, your home and a random spot in the wild (3 second warm-up, 30 second cooldown)
+//   Travel  - spawn, the four hubs, the Vault, your home and a random spot in the wild (3 second warm-up, 30 second cooldown)
 //   Server  - rules, what's new, where the Hollow Merchant is today, the quest villagers
 //   You     - Hollow skill points waiting to be placed, Hollow Sigils
 //
@@ -22,7 +22,8 @@
     'The Da World Menu: press ; or type /dw.',
     'The Hollow Merchant has his own window now.',
     'Spawn has four new hubs: Frost, Mushroom, End, Nether.',
-    'Player pack v1.3: new title and loading screens.'
+    'Player pack v1.3: new title and loading screens.',
+    'The Vault: personal banks and faction vaults, north-east of spawn.'
   ]
   var PACK_URL = 'https://github.com/Brahoffm/da-world-atm10/releases/latest'
   var WARMUP_TICKS = 60, COOLDOWN_MS = 30000
@@ -40,6 +41,7 @@
     ['Nether Hub', 'minecraft:blaze_powder', 'gold', -29, 0, 90, ['The west dome. Nylium and a lava pool.']]
   ]
   var HUBS = ['Frost', 'Mushroom', 'End', 'Nether']
+  var VAULT = ['The Vault', 'minecraft:gold_ingot', 'gold', 26, -26, -135, ['The bank, north-east of spawn.', 'Your personal bank and your faction\'s vault.']]
 
   var lastError = 0
   function guard(name, fn) {
@@ -146,6 +148,8 @@
       button(gui, 7, 1, icon('minecraft:ender_pearl', 1, 'The Wild', 'green', ['A random spot within 500 blocks of spawn,', 'same as the portal in the main dome.', '', travelNote]), function () {
         warmup(p, 'the wild', function (q) { server.runCommandSilent('execute as ' + q.username + ' at ' + q.username + ' run function spawnhub:enter') })
       })
+
+      button(gui, 8, 1, icon(VAULT[1], 1, VAULT[0], VAULT[2], VAULT[6].concat(['', travelNote])), function () { travelTo(p, VAULT) })
 
       button(gui, 1, 3, icon('minecraft:writable_book', 1, 'Server Rules', 'gold', RULES.map(function (r, i) { return (i + 1) + '. ' + r })))
       button(gui, 2, 3, icon('minecraft:paper', 1, 'What\'s New', 'yellow', NEWS.map(function (n) { return '- ' + n })))

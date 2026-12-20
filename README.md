@@ -51,14 +51,15 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| `dw_villagers.js` (version 2) | Script – Engineer, Network Tech, Technician and Hollow Merchant villager jobs, plus the Merchant's items | Yes | Required |
+| `dw_villagers.js` (version 3) | Script – Engineer, Network Tech, Technician, Hollow Merchant and the Vault's two bankers as villager jobs, plus the Merchant's items | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
 | `SkillTrees.zip` | Datapack – Combat, Mining, Movement, Energy, Farming & Food trees | Yes | Not needed |
 | `DWVillagers.zip` | Datapack – villager workshops in villages | Yes | Not needed |
 | `dw_hollow_merchant.js` | Script – the Hollow Merchant's visits, requests and shop | Yes | Not needed |
+| `dw_bank.js` | Script – the Vault: personal banks, faction vaults and the two bankers | Yes | Not needed |
 | `dw_menu.js` | Script – the Da World Menu (`/dw`): travel to the hubs, rules, news, the Merchant's whereabouts | Yes | Not needed |
-| `SpawnHub.zip` | Datapack – floating domed spawn with four themed hubs and the portal | Yes | Not needed |
+| `SpawnHub.zip` | Datapack – floating island spawn with four themed hubs, the Vault and the portal | Yes | Not needed |
 | `HollowMerchant.zip` | Datapack – the Hollow Gate fight | Yes | Not needed |
 
 ### Custom villagers
@@ -77,9 +78,24 @@ Five trees, 310 skills in total. Skill points come at 35% of the default rate, s
 
 ### Spawn hub
 
-The spawn floats high above the world: a main dome (meadow, the portal to the wild, the spawn waystone) linked by glass tunnels to four themed hubs: Frost (north), Mushroom (east), End (south) and Nether (west).
+The spawn floats high above the world: a main dome (meadow, the portal to the wild, the spawn waystone) linked by glass tunnels to four themed hubs: Frost (north), Mushroom (east), End (south) and Nether (west), plus the Vault (north-east). Empty pads at the other corners leave room for future hubs.
 
 ![Spawn hub](images/spawnhub.png)
+
+### The Vault
+
+The bank, north-east of spawn. Two void astronauts keep your items safe in the void:
+
+- **Nyx, the Personal Banker:** your own bank. Tab 1 (27 slots) is free; up to 6 tabs, each costing more: 8 Netherite Blocks, 16 Allthemodium Ingots, 32 Vibranium–Allthemodium Alloy Ingots, 64 Unobtainium–Vibranium Alloy Ingots, then 1 ATM Star.
+- **Orion, the Faction Banker:** a shared vault for your faction (an FTB Teams party). Up to 6 tabs of 45 slots at 5× the cost; the first costs 5 Diamond Blocks. The leader (party owner) and co-leaders (officers) buy tabs; the leader chooses what members may do with each tab, from view only to a daily withdraw limit or full access. Every deposit and withdrawal is logged.
+
+Right-click a banker to open your bank. It only opens at the Vault, so carrying loot home still takes a trip. Start a faction with `/ftbteams party create <name>`.
+
+![The Vault](images/vault.png)
+
+![Nyx and Orion](images/bankers.png)
+
+The bank windows' themed look comes from the player pack (v1.4 or later). Without it they still work, with the plain chest look.
 
 ### The Hollow Merchant
 
