@@ -1,0 +1,38 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uf801": -8,
+        "\uf802": -169
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "dwquests:font/hollow_main.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue100"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "dwquests:font/hollow_tree.png",
+      "ascent": 13,
+      "height": 168,
+      "chars": [
+        "\ue101"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "dwquests:font/hollow_confirm.png",
+      "ascent": 13,
+      "height": 168,
+      "chars": [
+        "\ue102"
+      ]
+    }
+  ]
+}

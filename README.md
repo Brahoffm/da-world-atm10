@@ -82,7 +82,11 @@ The spawn floats high above the world: a main dome (meadow, the portal to the wi
 
 ### The Hollow Merchant
 
-A wandering merchant who visits one of the four spawn hubs every other day. Each visit he asks for one mid-to-endgame item; hand it over for Hollow Sigils and a skill point. Sneak and right-click him to spend sigils in his shop. Type `/hollow` to see if he's here today.
+A wandering merchant who visits one of the four spawn hubs every other day. Each visit he asks for one mid-to-endgame item. Right-click him to open his window: hand over what he seeks for Hollow Sigils and a skill point (you pick the tree), and spend sigils on his wares. Type `/hollow` to see if he's here today.
+
+![The Hollow Merchant's window](images/hollow_window.png)
+
+The window's themed look comes from the player pack (v1.2 or later). Without it the window still works, with the plain chest look.
 
 ## Repository layout
 

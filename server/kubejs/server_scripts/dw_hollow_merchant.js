@@ -4,9 +4,9 @@
 // and asks for one mid-to-end game item. Each player can deliver once per visit and is paid in
 // Hollow Sigils (kept on the player, so they can't be traded or lost), skill points and a Hollow Mark.
 //
-// Players:  right-click him         -> hear the request / hand it over (hold the item)
-//           sneak + right-click him -> the sigil shop
-//           /hollow                 -> your sigils, and whether he is here today
+// Players:  right-click him -> his window: hand over what he seeks, pick a skill tree, buy his wares
+//           /hollow         -> your sigils, and whether he is here today
+// The window's themed background comes from the player pack (kubejs/assets/dwquests/font/hollow_gui.json, v1.2).
 // Admins:   /hollow admin respawn   (puts him back during a visit; permission level 2)
 //
 // Needs: startup script dw_villagers.js v2, the HollowMerchant datapack (Hollow Gate fight),
@@ -167,23 +167,172 @@
     } else if (here) endVisit(server)
   }))
 
-  // ---------- talking to him ----------
-  function showShop(server, p) {
-    tell(server, p.username, [{ text: '--- The Hollow Merchant\'s wares --- ', color: 'dark_purple' }, { text: 'You hold ' + getSigils(p) + ' sigils', color: 'gold' }])
-    SHOP.forEach(function (s) {
-      var extra = s.id == 'room' ? ' (owned ' + p.persistentData.getInt('dw_room') + '/3)' : ''
-      tell(server, p.username, [
-        { text: '[Buy] ', color: 'green', clickEvent: { action: 'run_command', value: '/hollow buy ' + s.id }, hoverEvent: { action: 'show_text', contents: 'Spend ' + s.cost + ' sigils' } },
-        { text: s.cost + ' ', color: 'gold' }, { text: s.name, color: 'light_purple' }, { text: ' - ' + s.desc + extra, color: 'gray' }])
+  // ---------- his window ----------
+  // A KubeJS chest window. The themed background is a glyph in the font dwquests:hollow_gui (player pack v1.2):
+  // \uF801 steps back 8px, \uE100-\uE102 are the backgrounds, \uF802 steps back so the title text lands in its usual spot.
+  // Players without the pack still get a working window, just the plain chest look.
+  var $RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  var GUI_FONT = $RL.parse('dwquests:hollow_gui')
+  var BG_MAIN = '\uE100', BG_TREE = '\uE101', BG_CONFIRM = '\uE102'
+  var HUBS = ['Frost', 'Mushroom', 'End', 'Nether']          // same order as SPOTS
+  var WARE_SLOTS = [1, 2, 3, 5, 6, 7]                         // columns on row 4
+  var WARE_ITEM = {
+    veil: ['minecraft:leather_helmet[minecraft:dyed_color={rgb:1446436}]', 'minecraft:leather_helmet', 'Wear his face. Wear nothing.'],
+    room: ['minecraft:paper', 'minecraft:paper', 'The dark is roomier than it looks.'],
+    pearl: ['gateways:gate_pearl[gateways:gateway="dwquests:hollow_gate"]', 'minecraft:ender_pearl', 'Something waits on the other side. It is not me.'],
+    title: ['minecraft:name_tag', 'minecraft:name_tag', 'Let them see where you have been.'],
+    blade: ['dwquests:emptiness', 'minecraft:netherite_sword', 'The edge isn\'t sharp. It just isn\'t there.'],
+    hourglass: ['tiab:time_in_a_bottle', 'minecraft:clock', 'Time runs differently where nothing was ever made.']
+  }
+  var TREE_ITEM = { combat: 'minecraft:iron_sword', mining: 'minecraft:iron_pickaxe', movement: 'minecraft:feather', energy: 'minecraft:redstone', farming: 'minecraft:wheat' }
+  var TREE_LINE = { combat: 'Then let it settle in your hands.', mining: 'Dig. Something is always buried.', movement: 'Go further than I ever could.',
+    energy: 'Power, at least, you can make.', farming: 'Grow something. It helps.' }
+
+  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1) }
+  function line(text, color) {                                // one line of item name or lore, never italic
+    var c = Text.literal(String(text))
+    if (color) c = c[color]()
+    return c.italic(false)
+  }
+  function title(bg, text) {
+    return Text.join(Text.literal('\uF801' + bg + '\uF802').font(GUI_FONT).white(), Text.literal(text).lightPurple())
+  }
+  function icon(spec, fallback, count, name, nameColor, lore) {
+    var s
+    try { s = Item.of(spec, count || 1) } catch (e) { s = null }
+    if (!s || s.isEmpty()) s = Item.of(fallback || 'minecraft:barrier', count || 1)
+    s = s.withCustomName(line(name, nameColor || 'lightPurple'))
+    if (lore && lore.length) s = s.withLore(lore.map(function (l) { return line(l[0], l[1]) }))
+    return s
+  }
+  function sound(server, p, id) {
+    server.runCommandSilent('execute at ' + p.username + ' run playsound ' + id + ' player ' + p.username)
+  }
+  function later(server, fn) { server.scheduleInTicks(1, guard('window', function () { fn() })) }
+  function countHeld(p, id) {
+    var inv = p.getInventory(), n = 0
+    for (var i = 0; i < inv.getContainerSize(); i++) { var s = inv.getItem(i); if (!s.isEmpty() && String(s.id) == id) n += s.count }
+    return n
+  }
+  function takeHeld(p, id, n) {
+    var inv = p.getInventory()
+    for (var i = 0; i < inv.getContainerSize() && n > 0; i++) {
+      var s = inv.getItem(i)
+      if (!s.isEmpty() && String(s.id) == id) { var k = Math.min(n, s.count); s.shrink(k); n -= k }
+    }
+  }
+  function button(gui, x, y, stack, onClick) {
+    gui.slot(x, y, function (slot) {
+      slot.item = stack
+      if (onClick) {
+        var cb = guard('click', function () { onClick() })
+        slot.leftClicked = cb
+        slot.rightClicked = cb
+        slot.shiftLeftClicked = cb
+      }
     })
   }
 
-  function offerPoint(server, p) {
-    var parts = [{ text: 'Choose a tree for your skill point: ', color: 'gray' }]
-    TREES.forEach(function (t) {
-      parts.push({ text: '[' + t.charAt(0).toUpperCase() + t.slice(1) + '] ', color: 'aqua', clickEvent: { action: 'run_command', value: '/hollow point ' + t } })
+  function openMerchant(p) {
+    var server = p.server, data = server.persistentData
+    if (!data.getBoolean('dw_hollow_here')) { say(server, p.username, 'I am not here. Not today.'); return }
+    if (p.persistentData.getInt('dw_hollow_points') > 0) { openTree(p); return }
+    var day = data.getInt('dw_hollow_visit'), req = requestFor(day), tier = TIERS[req.tier]
+    var sig = getSigils(p), done = p.persistentData.getInt('dw_hollow_done') == day + 1, held = countHeld(p, req.id)
+    var hub = HUBS[Math.floor(rng(day + 7)() * SPOTS.length)]
+
+    p.openChestGUI(title(BG_MAIN, 'The Hollow Merchant'), 6, function (gui) {
+      gui.playerSlots = false
+      button(gui, 4, 0, icon('dwquests:hollow_mark', 'minecraft:amethyst_shard', Math.max(1, Math.min(64, sig)), 'Hollow Sigils: ' + sig, 'gold',
+        [['Spend them on his wares below.', 'gray'], ['Earned by bringing him what he seeks.', 'darkGray']]))
+
+      var reqLore = [['He seeks this today. (' + tier.name + ')', 'gray'], ['', 'gray'],
+        ['Reward: ' + tier.sigils + ' Hollow Sigil' + (tier.sigils > 1 ? 's' : ''), 'gold'], ['        + 1 skill point', 'gold'], ['', 'gray']]
+      if (done) reqLore.push(['You have already given him something this visit.', 'darkPurple'])
+      else if (held >= req.count) { reqLore.push(['You carry ' + held + ' of them.', 'green']); reqLore.push(['Click to hand them over.', 'aqua']) }
+      else reqLore.push(['You carry ' + held + ' - bring ' + (req.count - held) + ' more.', 'red'])
+      button(gui, 4, 2, icon(req.id, 'minecraft:barrier', req.count, req.name + ' x' + req.count, 'lightPurple', reqLore), done ? null : function () { handIn(p) })
+
+      button(gui, 1, 2, icon('minecraft:written_book', null, 1, 'Whispers of the Hollow', 'darkPurple', [
+        ['Before the first block was placed,', 'gray'], ['there was only the Hollow.', 'gray'], ['', 'gray'],
+        ['He trades for what others make,', 'gray'], ['because he has never made anything.', 'gray'], ['', 'gray'],
+        ['"' + LINES[Math.floor(Math.random() * LINES.length)] + '"', 'darkPurple']]))
+      var nextVisit = isVisitDay(day + 1) ? 'tomorrow' : 'in 2 days'
+      button(gui, 7, 2, icon('minecraft:ender_eye', null, 1, 'His visits', 'aqua', [
+        ['Today he waits in the ' + hub + ' hub.', 'gray'], ['He leaves at midnight.', 'gray'], ['He returns ' + nextVisit + ', somewhere new.', 'gray']]))
+
+      SHOP.forEach(function (s, i) {
+        var w = WARE_ITEM[s.id], status, ok = false
+        var have = p.persistentData.getInt('dw_room')
+        if (s.id == 'room' && have >= 3) status = ['You have all the room the dark can give.', 'darkPurple']
+        else if (s.id == 'title' && p.persistentData.getBoolean('dw_title')) status = ['You are already Hollow-Touched.', 'darkPurple']
+        else if (sig >= s.cost) { status = ['Click to trade.', 'green']; ok = true }
+        else status = ['You hold ' + sig + ' - you need ' + (s.cost - sig) + ' more.', 'red']
+        var lore = [[s.cost + ' sigils', 'gold'], ['', 'gray'], [s.desc + (s.id == 'room' ? ' (owned ' + have + '/3)' : ''), 'gray'], ['"' + w[2] + '"', 'darkPurple'], ['', 'gray'], status]
+        button(gui, WARE_SLOTS[i], 4, icon(w[0], w[1], 1, s.name, 'lightPurple', lore), function () {
+          if (ok) later(server, function () { openConfirm(p, s) })
+          else { sound(server, p, 'minecraft:entity.villager.no'); say(server, p.username, status[0]) }
+        })
+      })
+
+      button(gui, 8, 5, icon('minecraft:barrier', null, 1, 'Leave', 'red', [['"Return when I do."', 'darkPurple']]), function () { p.closeContainer() })
     })
-    tell(server, p.username, parts)
+  }
+
+  function handIn(p) {
+    var server = p.server, data = server.persistentData
+    var day = data.getInt('dw_hollow_visit'), req = requestFor(day), tier = TIERS[req.tier]
+    if (!data.getBoolean('dw_hollow_here') || p.persistentData.getInt('dw_hollow_done') == day + 1) return
+    if (countHeld(p, req.id) < req.count) { sound(server, p, 'minecraft:entity.villager.no'); say(server, p.username, 'Bring me ' + req.count + ' ' + req.name + '.'); return }
+    takeHeld(p, req.id, req.count)
+    p.persistentData.putInt('dw_hollow_done', day + 1)
+    addSigils(p, tier.sigils)
+    p.persistentData.putInt('dw_hollow_points', p.persistentData.getInt('dw_hollow_points') + 1)
+    var date = new Date().toDateString()
+    server.runCommandSilent('give ' + p.username + ' dwquests:hollow_mark[minecraft:lore=[' +
+      json(JSON.stringify({ text: 'Visit of ' + date, color: 'gray', italic: false })) + ',' +
+      json(JSON.stringify({ text: 'Gave: ' + req.count + ' ' + req.name, color: 'dark_purple', italic: false })) + ']]')
+    sound(server, p, 'minecraft:block.respawn_anchor.charge')
+    say(server, p.username, LINES[Math.floor(Math.random() * LINES.length)])
+    tell(server, p.username, [{ text: '+' + tier.sigils + ' Hollow Sigil' + (tier.sigils > 1 ? 's' : '') + ' (' + getSigils(p) + ' total) and a Hollow Mark.', color: 'gold' }])
+    later(server, function () { openTree(p) })
+  }
+
+  function openTree(p) {
+    var server = p.server, left = p.persistentData.getInt('dw_hollow_points')
+    if (left <= 0) { openMerchant(p); return }
+    p.openChestGUI(title(BG_TREE, 'Where should his gift settle?'), 3, function (gui) {
+      gui.playerSlots = false
+      TREES.forEach(function (t, i) {
+        button(gui, i * 2, 1, icon(TREE_ITEM[t], null, 1, cap(t), 'aqua', [['"' + TREE_LINE[t] + '"', 'darkPurple'], ['', 'gray'],
+          ['Click: +1 ' + cap(t) + ' skill point', 'gold']].concat(left > 1 ? [[left + ' points to place', 'gray']] : [])), function () {
+          var n = p.persistentData.getInt('dw_hollow_points')
+          if (n <= 0) return
+          server.runCommandSilent('puffish_skills points add ' + p.username + ' skilltrees:' + t + ' 1')
+          p.persistentData.putInt('dw_hollow_points', n - 1)
+          sound(server, p, 'minecraft:entity.player.levelup')
+          tell(server, p.username, [{ text: 'A skill point settles into ' + cap(t) + '.', color: 'aqua' }])
+          later(server, function () { if (n - 1 > 0) openTree(p); else openMerchant(p) })
+        })
+      })
+    })
+  }
+
+  function openConfirm(p, s) {
+    var server = p.server, w = WARE_ITEM[s.id]
+    p.openChestGUI(title(BG_CONFIRM, 'Trade ' + s.cost + ' sigils?'), 3, function (gui) {
+      gui.playerSlots = false
+      button(gui, 4, 1, icon(w[0], w[1], 1, s.name, 'lightPurple', [[s.desc, 'gray'], ['"' + w[2] + '"', 'darkPurple']]))
+      button(gui, 2, 1, icon('minecraft:lime_dye', null, 1, 'Accept', 'green', [['Give ' + s.cost + ' sigils for', 'gray'], [s.name, 'lightPurple']]), function () {
+        var err = buy(server, p, s.id)
+        if (err) { sound(server, p, 'minecraft:entity.villager.no'); say(server, p.username, err) }
+        else { sound(server, p, 'minecraft:entity.enderman.teleport'); say(server, p.username, 'A fair exchange.') }
+        later(server, function () { openMerchant(p) })
+      })
+      button(gui, 6, 1, icon('minecraft:red_dye', null, 1, 'Refuse', 'red', [['"Another time, then."', 'darkPurple']]), function () {
+        later(server, function () { openMerchant(p) })
+      })
+    })
   }
 
   // KubeJS ends a handler by throwing from event.cancel(), so the work runs inside the guard and the cancel happens after it.
@@ -191,36 +340,13 @@
     var p = event.player, server = p.server, data = server.persistentData
     if (String(target.uuid) != data.getString('dw_hollow_uuid') || !data.getBoolean('dw_hollow_here')) { target.discard(); return }   // stray copy
     if (String(event.hand) != 'MAIN_HAND') return
-    if (p.isShiftKeyDown()) { showShop(server, p); return }
-    var day = data.getInt('dw_hollow_visit'), req = requestFor(day), tier = TIERS[req.tier]
-    if (p.persistentData.getInt('dw_hollow_done') == day + 1) {
-      say(server, p.username, 'You have already given me something this visit. Return when I do.')
-      return
-    }
-    var held = p.mainHandItem
-    if (String(held.id) == req.id && held.count >= req.count) {
-      held.shrink(req.count)
-      p.persistentData.putInt('dw_hollow_done', day + 1)
-      addSigils(p, tier.sigils)
-      p.persistentData.putInt('dw_hollow_points', p.persistentData.getInt('dw_hollow_points') + 1)
-      var date = new Date().toDateString()
-      server.runCommandSilent('give ' + p.username + ' dwquests:hollow_mark[minecraft:lore=[' +
-        json(JSON.stringify({ text: 'Visit of ' + date, color: 'gray', italic: false })) + ',' +
-        json(JSON.stringify({ text: 'Gave: ' + req.count + ' ' + req.name, color: 'dark_purple', italic: false })) + ']]')
-      server.runCommandSilent('execute at ' + p.username + ' run playsound minecraft:block.respawn_anchor.charge player ' + p.username)
-      say(server, p.username, LINES[Math.floor(Math.random() * LINES.length)])
-      tell(server, p.username, [{ text: '+' + tier.sigils + ' Hollow Sigil' + (tier.sigils > 1 ? 's' : '') + ' (' + getSigils(p) + ' total), a Hollow Mark and a skill point.', color: 'gold' }])
-      offerPoint(server, p)
-    } else {
-      say(server, p.username, 'Bring me ' + req.count + ' ' + req.name + '. Hold it out to me.')
-      tell(server, p.username, [{ text: tier.name + ' - worth ' + tier.sigils + ' sigil' + (tier.sigils > 1 ? 's' : '') + '. You hold ' + getSigils(p) + '. Sneak and right-click to see his wares.', color: 'gray' }])
-    }
+    openMerchant(p)
   })
   ItemEvents.entityInteracted(function (event) {
     var target = event.target
     if (!target || !target.tags || !target.tags.contains(TAG)) return
     talk(event, target)
-    event.cancel()                                             // never open a trade screen
+    event.cancel()                                             // never open the villager trade screen
   })
 
   // ---------- buying ----------
@@ -272,25 +398,11 @@
         if (!p) return 1
         var here = server.persistentData.getBoolean('dw_hollow_here')
         var msg = 'You hold ' + getSigils(p) + ' Hollow Sigils. '
-        if (here) { var req = requestFor(server.persistentData.getInt('dw_hollow_visit')); msg += 'He is on the spawn island today, seeking ' + req.count + ' ' + req.name + '.' }
+        if (here) { var vd = server.persistentData.getInt('dw_hollow_visit'), req = requestFor(vd); msg += 'He is in the ' + HUBS[Math.floor(rng(vd + 7)() * SPOTS.length)] + ' hub today, seeking ' + req.count + ' ' + req.name + '. Right-click him to trade.' }
         else msg += 'He is not here today. He returns tomorrow.'
         tell(server, p.username, [{ text: msg, color: 'light_purple' }])
-        if (p.persistentData.getInt('dw_hollow_points') > 0) offerPoint(server, p)
+        if (p.persistentData.getInt('dw_hollow_points') > 0) tell(server, p.username, [{ text: 'You have a skill point from him waiting. Right-click him to place it.', color: 'aqua' }])
       }))
-      .then(Commands.literal('buy').then(Commands.argument('item', Arguments.WORD.create(event)).executes(run(function (ctx) {
-        var p = ctx.source.player, server = ctx.source.server
-        var err = buy(server, p, String(Arguments.WORD.getResult(ctx, 'item')))
-        if (err) say(server, p.username, err)
-        else { say(server, p.username, 'A fair exchange.'); tell(server, p.username, [{ text: getSigils(p) + ' sigils left.', color: 'gold' }]) }
-      }))))
-      .then(Commands.literal('point').then(Commands.argument('tree', Arguments.WORD.create(event)).executes(run(function (ctx) {
-        var p = ctx.source.player, server = ctx.source.server, t = String(Arguments.WORD.getResult(ctx, 'tree'))
-        var left = p.persistentData.getInt('dw_hollow_points')
-        if (left <= 0 || TREES.indexOf(t) < 0) return 1
-        server.runCommandSilent('puffish_skills points add ' + p.username + ' skilltrees:' + t + ' 1')
-        p.persistentData.putInt('dw_hollow_points', left - 1)
-        tell(server, p.username, [{ text: 'Skill point added to ' + t + '.', color: 'aqua' }])
-      }))))
       .then(Commands.literal('admin').requires(function (src) { return src.hasPermission(2) })
         .then(Commands.literal('respawn').executes(run(function (ctx) {   // put him back if something went wrong during a visit
           var s = ctx.source.server
