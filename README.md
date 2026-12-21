@@ -146,13 +146,13 @@ Obsidian 4x is All the Compressed's quadruple-compressed obsidian (6,561 obsidia
 
 | | Void Metal | Uru Metal | Unobtainium |
 | --- | --- | --- | --- |
-| Attack damage | 40 | 35 | 35 |
+| Attack damage | 43 | 35 | 35 |
 | Attack speed | 18.5 | 18 | 18.2 |
 | Durability | 16,000 | 15,000 | 9,500 |
 | Magic damage | 12 | 11 | – |
-| Rarity | 250 | 200 | 99 |
+| Rarity | 230 | 200 | 99 |
 
-Traits: Malleable V and Void Ward (saves you from falling into the void); the rod adds Hard V. It works in the Metal Alloyer: an alloy is the average of its metals times synergy, which drops with the rarity gap, so **Uru + Void** (about 43 damage) is the best alloy in the pack, while Void + Unobtainium (about 39) is worse than pure Void. These alloy numbers are estimates from Silent Gear's formula.
+Traits: Malleable V and Void Ward (saves you from falling into the void); the rod adds Hard V. It works in the Metal Alloyer: an alloy is the average of its metals times synergy, which drops with the rarity gap, so **Uru + Void** (about 45 damage) is the best alloy in the pack, while Void + Unobtainium (about 41) is worse than pure Void. These alloy numbers are estimates from Silent Gear's formula.
 
 The Void Ingot is a new item, so it needs `dw_villagers.js` version 4 (player pack v1.7). `tools/make_void_metal_pack.py` builds `VoidMetal.zip`; `tools/void_metal_mock.py` draws the ingot and the previews.
 

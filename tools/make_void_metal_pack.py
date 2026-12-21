@@ -1,10 +1,12 @@
 """Builds server/datapacks/VoidMetal.zip: the Void Metal for Silent Gear and the Void Ingot's recipe.
 
 Balance (from the pack's own files: Uru Metal and Unobtainium both have 35 attack damage):
-  - pure Void Metal: 40 attack damage, 18.5 speed, 16,000 durability, 12 magic damage, Unobtainium mining tier
+  - pure Void Metal: 43 attack damage, 18.5 speed, 16,000 durability, 12 magic damage, Unobtainium mining tier
   - it alloys (category "metal"); an alloy is the average of its metals x synergy (2 metals start at 119%,
-    minus 0.1% per point of rarity gap). Rarity 250 against Uru's 200 makes Uru + Void about 37.5 x 1.14 = ~43,
-    the best alloy in the pack, and Void + Unobtainium (rarity 99) about 37.5 x 1.04 = ~39.
+    minus 0.1% per point of rarity gap). Rarity 230 against Uru's 200 makes Uru + Void about 39 x 1.16 = ~45,
+    the best alloy in the pack, and Void + Unobtainium (rarity 99) about 39 x 1.06 = ~41.
+  - on a katana (blade: material x 1.15 + 4, +1 base in the tooltip): pure Void ~54.5, Uru + Void ~57,
+    against ~49 for an Uru + Unobtainium alloy.
 The Void Ingot item itself is registered in kubejs/startup_scripts/dw_villagers.js (version 4).
 Run from the repo root: python tools/make_void_metal_pack.py
 """
@@ -29,7 +31,7 @@ material = {
     },
     'properties': {
         'silentgear:main': {
-            'attack_damage': 40.0,
+            'attack_damage': 43.0,
             'attack_speed': 18.5,
             'durability': 16000.0,
             'magic_damage': 12.0,
@@ -46,7 +48,7 @@ material = {
             'draw_speed': 0.5,
             'charging_value': 1.5,
             'repair_value': 0.5,
-            'rarity': 250.0,
+            'rarity': 230.0,
             'traits': [
                 {'trait': 'silentgear:malleable', 'level': 5, 'conditions': []},
                 {'trait': 'silentgear:void_ward', 'level': 1, 'conditions': []},
