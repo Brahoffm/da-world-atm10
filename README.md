@@ -64,6 +64,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | `dw_void_mantle.js` | Script – the Void Mantle cosmetic (100 sigils from the Hollow Merchant) | Yes | Not needed |
 | `dw_hollow_rift.js` | Script – the Hollow Rift boss fight: gates, the Unmade, weekly sigils | Yes | Not needed |
 | `HollowRift.zip` | Datapack – the Hollow dimension and the Rift's builds (needs a restart the first time) | Yes | Not needed |
+| `dw_execute_fx.js` | Script – the Execute perk's void beam and tendril (skill trees) | Yes | Not needed |
 
 ### Custom villagers
 
@@ -85,7 +86,7 @@ A void gate on a ledge past the spawn island's west edge leads to the Hollow, a 
 
 ### Skill trees
 
-Five trees, 310 skills in total. Skill points come at 35% of the default rate, so every level costs about 2.86× the XP.
+Five trees, 310 skills in total. When Execute procs, a void beam hits the mob and a crying-obsidian tendril erupts beside it and stabs it (`dw_execute_fx.js`, at most once a second per player; design in `tools/execute_fx.py`). Skill points come at 35% of the default rate, so every level costs about 2.86× the XP.
 
 ### Spawn hub
 

@@ -79,7 +79,22 @@ function dropAt(event, stack) {
   event.getDrops().add(new $ItemEntity(event.getLevel(), pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, stack))
 }
 const isPlayer = e => e instanceof $Player
-const isBoss = e => e.getType().hasTag($Tags.BOSSES.location())
+// KubeJS turns entity.getType() into the id string ("minecraft:zombie"), so the boss tag is read from the registry
+// once and checked by id
+const $BuiltIn = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+let bossIds = null
+function isBoss(e) {
+  if (!bossIds) {
+    var opt = $BuiltIn.ENTITY_TYPE.getTag($Tags.BOSSES)
+    if (!opt.isPresent()) return false
+    var ids = {}
+    var it = opt.get().iterator()
+    while (it.hasNext()) ids[String(it.next().unwrapKey().get().location())] = 1
+    bossIds = ids
+    console.info('[skilltrees] ' + Object.keys(ids).length + ' boss types (c:bosses)')
+  }
+  return !!bossIds[String(e.getType())]
+}
 
 // Errors inside game events would crash the server, so every handler is guarded and logs at most once a minute.
 const lastErr = {}
@@ -130,7 +145,9 @@ on(EV + 'entity.living.LivingIncomingDamageEvent', event => {
     const k = perks(attacker), s = st(attacker), t = now(victim.level)
     if (k.riposte && s.riposteUntil && t < s.riposteUntil) { amount *= 1 + k.riposte / 100; s.riposteUntil = 0 }
     if (k.execute && !isBoss(victim) && victim.getHealth() <= victim.getMaxHealth() * 0.2 && roll(k.execute)) {
-      amount = Math.max(amount, victim.getHealth() + victim.getAbsorptionAmount() + 1)
+      // dw_execute_fx.js plays the void beam + tendril and lands the kill itself; if it can't, kill on the hit as always
+      if (!(typeof dwExecuteFx === 'function' && dwExecuteFx(attacker, victim)))
+        amount = Math.max(amount, victim.getHealth() + victim.getAbsorptionAmount() + 1)
     } else if (k.crush && roll(k.crush)) {
       const vid = String(victim.uuid)
       s.crushCd = s.crushCd || {}
