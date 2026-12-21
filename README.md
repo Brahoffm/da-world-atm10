@@ -51,7 +51,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| `dw_villagers.js` (version 4) | Script – Engineer, Network Tech, Technician, Hollow Merchant and the Vault's two bankers as villager jobs, plus the Merchant's items and the Void Ingot | Yes | Required |
+| `dw_villagers.js` (version 5) | Script – Engineer, Network Tech, Technician, Hollow Merchant and the Vault's two bankers as villager jobs, plus the Merchant's items, the Void Ingot and the Void Scythe | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
 | `SkillTrees.zip` | Datapack – Combat, Mining, Movement, Energy, Farming & Food trees | Yes | Not needed |
@@ -67,8 +67,9 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | `dw_execute_fx.js` | Script – the Execute perk's void beam and tendril (skill trees) | Yes | Not needed |
 | `Voidrend.zip` | Datapack – the Voidrend sword enchantment, I–III (needs a restart the first time) | Yes | Not needed |
 | `dw_voidrend.js` | Script – Voidrend's charge, void slash and blade effects | Yes | Not needed |
+| `dw_voidscythe.js` | Script – the Void Scythe's skills (Reap, Void Harvest, Rift Step) and its effects | Yes | Not needed |
 | `dw_voidrend_client.js` | Client script – Voidrend's inventory and hotbar aura and its tooltip | No | Optional (player pack) |
-| `VoidMetal.zip` | Datapack – the Void Metal for Silent Gear and the Void Ingot recipe (needs a restart the first time) | Yes | Not needed |
+| `VoidMetal.zip` | Datapack – the Void Metal for Silent Gear, and the Void Ingot and Void Scythe recipes (needs a restart the first time) | Yes | Not needed |
 
 ### Custom villagers
 
@@ -155,6 +156,32 @@ Obsidian 4x is All the Compressed's quadruple-compressed obsidian (6,561 obsidia
 Traits: Malleable V and Void Ward (saves you from falling into the void); the rod adds Hard V. It works in the Metal Alloyer: an alloy is the average of its metals times synergy, which drops with the rarity gap, so **Uru + Void** (about 45 damage) is the best alloy in the pack, while Void + Unobtainium (about 41) is worse than pure Void. These alloy numbers are estimates from Silent Gear's formula.
 
 The Void Ingot is a new item, so it needs `dw_villagers.js` version 4 (player pack v1.7). `tools/make_void_metal_pack.py` builds `VoidMetal.zip`; `tools/void_metal_mock.py` draws the ingot and the previews.
+
+### The Void Scythe
+
+A legendary scythe forged from the Void Metal: a 3D model with a black hole at the joint of blade and snath.
+
+```
+Void Ingot       Void Ingot   Void Ingot
+                 Hollow Mark  Void Ingot
+Unobtainium Rod
+```
+
+| | |
+| --- | --- |
+| Attack damage | 75 (a Void + Uru Silent Gear katana is about 57) |
+| Attack speed | 4.0 |
+| Durability | 16,000, repaired with netherite ingots |
+
+It's a sword-type item, so Apotheosis can roll affixes on it, and its skills scale with the holder's attack damage, buffs included.
+
+- **Reap (passive):** each melee hit also cleaves every mob in a 160° arc within 4.5 blocks for 60% of the hit.
+- **Void Harvest (right-click, 20 s cooldown):** 14 spikes of crying obsidian and void stone rise in a ring (radius 5.5) and drag mobs within 9 blocks inward; then a scythe built of blocks sweeps a full circle, hitting every mob within 6.5 blocks once for 300% of the attack damage.
+- **Rift Step (sneak + right-click, 10 s cooldown):** a dash of about 8 blocks that leaves a trail of void blocks; the trail collapses half a second later, hitting mobs within 2 blocks of it once for 200%.
+- A kill pulls the mob's soul into a floating void block that implodes; while it's held, motes spiral into the black hole and purple pixels stream off the blade.
+- Skills never hurt players, pets, villagers, armor stands or the Hollow Rift's entities, and never break blocks. The action bar shows cooldowns and when a skill is ready.
+
+The moving blocks are block display entities animated by the server, so players need nothing extra to see them. The item is registered by `dw_villagers.js` version 5 (player pack v1.8); its 3D model came in player pack v1.9: 35 cuboids, with the edge, crack, disk and photon ring full-bright (NeoForge's per-element light) and animated textures (the crack pulses toward the tip, the disk turns). `tools/make_voidscythe_model.py` writes the model and textures from the parts in `tools/voidscythe_3d_mock.py`, which also renders the animated preview; `tools/voidscythe_mock.py` drew the first design sheets.
 
 ### Da World menus
 
