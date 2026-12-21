@@ -51,7 +51,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| `dw_villagers.js` (version 3) | Script – Engineer, Network Tech, Technician, Hollow Merchant and the Vault's two bankers as villager jobs, plus the Merchant's items | Yes | Required |
+| `dw_villagers.js` (version 4) | Script – Engineer, Network Tech, Technician, Hollow Merchant and the Vault's two bankers as villager jobs, plus the Merchant's items and the Void Ingot | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
 | `SkillTrees.zip` | Datapack – Combat, Mining, Movement, Energy, Farming & Food trees | Yes | Not needed |
@@ -68,6 +68,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | `Voidrend.zip` | Datapack – the Voidrend sword enchantment, I–III (needs a restart the first time) | Yes | Not needed |
 | `dw_voidrend.js` | Script – Voidrend's charge, void slash and blade effects | Yes | Not needed |
 | `dw_voidrend_client.js` | Client script – Voidrend's inventory and hotbar aura and its tooltip | No | Optional (player pack) |
+| `VoidMetal.zip` | Datapack – the Void Metal for Silent Gear and the Void Ingot recipe (needs a restart the first time) | Yes | Not needed |
 
 ### Custom villagers
 
@@ -130,6 +131,30 @@ The Merchant is the only source of **Voidrend**, a sword enchantment (it is not 
 - With the player pack's `dw_voidrend_client.js`, the sword (and the Merchant's books) also get a pulsing void aura in inventories and on the hotbar, and a void-framed tooltip with a VOID-TOUCHED line.
 
 Design and previews: `tools/slash_fx.py` (the slash) and `tools/voidrend_ui_mock.py` (the inventory look). `tools/make_voidrend_pack.py` builds `Voidrend.zip`.
+
+### The Void Metal
+
+An end-game Silent Gear metal, the strongest in the pack. Craft a **Void Ingot** at a crafting table:
+
+```
+Echo Shard    Hollow Mark      Echo Shard
+Obsidian 4x   Netherite Ingot  Obsidian 4x
+Echo Shard    Hollow Mark      Echo Shard
+```
+
+Obsidian 4x is All the Compressed's quadruple-compressed obsidian (6,561 obsidian each).
+
+| | Void Metal | Uru Metal | Unobtainium |
+| --- | --- | --- | --- |
+| Attack damage | 40 | 35 | 35 |
+| Attack speed | 18.5 | 18 | 18.2 |
+| Durability | 16,000 | 15,000 | 9,500 |
+| Magic damage | 12 | 11 | – |
+| Rarity | 250 | 200 | 99 |
+
+Traits: Malleable V and Void Ward (saves you from falling into the void); the rod adds Hard V. It works in the Metal Alloyer: an alloy is the average of its metals times synergy, which drops with the rarity gap, so **Uru + Void** (about 43 damage) is the best alloy in the pack, while Void + Unobtainium (about 39) is worse than pure Void. These alloy numbers are estimates from Silent Gear's formula.
+
+The Void Ingot is a new item, so it needs `dw_villagers.js` version 4 (player pack v1.7). `tools/make_void_metal_pack.py` builds `VoidMetal.zip`; `tools/void_metal_mock.py` draws the ingot and the previews.
 
 ### Da World menus
 

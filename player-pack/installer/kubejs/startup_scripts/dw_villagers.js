@@ -1,4 +1,4 @@
-// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Hollow Merchant + the Vault's bankers  [version 3]
+// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Hollow Merchant + the Vault's bankers  [version 4]
 //
 // INSTALL (every player AND the server need this exact file):
 //   Put this file in   <your ATM10 instance>/kubejs/startup_scripts/dw_villagers.js
@@ -12,6 +12,7 @@
 // Trades, quests and the Hollow Merchant's visits run on the server.
 // Version 2 adds the Hollow Merchant and his items: players on version 1 must update to join.
 // Version 3 adds the Vault's two bankers, Nyx and Orion: players on version 2 must update to join.
+// Version 4 adds the Void Ingot (the Void Metal for Silent Gear): players on version 3 must update to join.
 
 ;(function () {
   const JOBS = [
@@ -49,5 +50,7 @@
     // Emptiness: 10 attack damage (a netherite sword does 8), normal sword speed
     event.create('dwquests:emptiness', 'sword').tier('netherite').attackDamageBaseline(5).speedBaseline(-2.4)
       .rarity('epic').fireResistant(true)
+    // The Void Ingot (v4): the Void Metal for Silent Gear, crafted from netherite, echo shards, Hollow Marks and obsidian 4x
+    event.create('dwquests:void_ingot').rarity('epic').fireResistant(true).maxStackSize(64)
   })
 })()
