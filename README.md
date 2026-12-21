@@ -65,6 +65,9 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | `dw_hollow_rift.js` | Script – the Hollow Rift boss fight: gates, the Unmade, weekly sigils | Yes | Not needed |
 | `HollowRift.zip` | Datapack – the Hollow dimension and the Rift's builds (needs a restart the first time) | Yes | Not needed |
 | `dw_execute_fx.js` | Script – the Execute perk's void beam and tendril (skill trees) | Yes | Not needed |
+| `Voidrend.zip` | Datapack – the Voidrend sword enchantment, I–III (needs a restart the first time) | Yes | Not needed |
+| `dw_voidrend.js` | Script – Voidrend's charge, void slash and blade effects | Yes | Not needed |
+| `dw_voidrend_client.js` | Client script – Voidrend's inventory and hotbar aura and its tooltip | No | Optional (player pack) |
 
 ### Custom villagers
 
@@ -116,6 +119,17 @@ A wandering merchant who visits one of the four spawn hubs every other day. Each
 ![The Hollow Merchant's window](images/hollow_window.png)
 
 The window's themed look comes from the player pack (v1.2 or later). Without it the window still works, with the plain chest look.
+
+#### Voidrend
+
+The Merchant is the only source of **Voidrend**, a sword enchantment (it is not in the enchanting table, loot or villager trades). He sells the books in order: I for 20 sigils, II for 35, III for 50, and III again for more swords. Put a book on any sword at an anvil.
+
+- Each melee hit on a mob charges it (10% / 12.5% / 16.7% by level, at most once every half second). The charge shows in the action bar.
+- At 100%, the next swing unleashes a void crescent: at a mob, at the air or at a block, so it works as a ranged opener. It widens to 5 blocks, flies 20 blocks, and hits every mob it passes for 150% / 200% / 250% of your attack damage. It stops at walls, breaks no blocks, and never hits players, pets, villagers or armor stands.
+- A Voidrend sword sheds dark motes while held (sparks when charged), leaves a dark arc on each swing, and mobs it kills collapse in a violet implosion. Everyone sees these.
+- With the player pack's `dw_voidrend_client.js`, the sword (and the Merchant's books) also get a pulsing void aura in inventories and on the hotbar, and a void-framed tooltip with a VOID-TOUCHED line.
+
+Design and previews: `tools/slash_fx.py` (the slash) and `tools/voidrend_ui_mock.py` (the inventory look). `tools/make_voidrend_pack.py` builds `Voidrend.zip`.
 
 ### Da World menus
 

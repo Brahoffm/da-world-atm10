@@ -70,8 +70,20 @@
     { id: 'title', cost: 15, name: 'Hollow-Touched', desc: 'Title in chat' },
     { id: 'blade', cost: 22, name: 'Emptiness, the Hollow Blade', desc: '10 attack damage, unbreakable' },
     { id: 'hourglass', cost: 36, name: 'Hourglass of the Unmade', desc: 'A Time in a Bottle' },
-    { id: 'mantle', cost: 100, name: 'The Void Mantle', desc: 'Void tendrils and a black hole crown. Cosmetic.' }
+    { id: 'mantle', cost: 100, name: 'The Void Mantle', desc: 'Void tendrils and a black hole crown. Cosmetic.' },
+    { id: 'voidrend', cost: 20, name: 'Voidrend I', desc: 'Sword enchant: hits charge a void slash' }      // cost and name per player: voidrendOffer
   ]
+  // Voidrend books: each player buys I, then II, then III; after that III stays on sale for more swords
+  var VR_COST = [20, 35, 50], VR_NUM = ['I', 'II', 'III']
+  var VR_DESC = ['Hits charge it 10% each; at full, the next hit', 'unleashes a void slash 20 blocks forward,', 'up to 5 blocks wide.']
+  var VR_DMG = ['150%', '200%', '250%']
+  function voidrendLevel(p) { return Math.min(3, p.persistentData.getInt('dw_voidrend_bought') + 1) }
+  function voidrendOffer(p, s) {
+    if (s.id != 'voidrend') return s
+    var n = voidrendLevel(p)
+    return { id: 'voidrend', cost: VR_COST[n - 1], name: 'Voidrend ' + VR_NUM[n - 1], level: n,
+      desc: 'Sword enchant book. The slash deals ' + VR_DMG[n - 1] + ' of your attack damage.' }
+  }
   var TREES = ['combat', 'mining', 'movement', 'energy', 'farming']
   var LINES = ['You built this? With hands? ...Remarkable.', 'The dark remembers your gift.',
     'A little less empty. Thank you.', 'Hold on to what you make. I never could.']
@@ -194,7 +206,7 @@
   var GUI_FONT = $RL.parse('dwquests:hollow_gui')
   var BG_MAIN = '\uE100', BG_TREE = '\uE101', BG_CONFIRM = '\uE102'
   var HUBS = ['Frost', 'Mushroom', 'End', 'Nether']          // same order as SPOTS
-  var WARE_SLOTS = [1, 2, 3, 5, 6, 7, 4]                      // columns on row 4; the Void Mantle takes the middle
+  var WARE_SLOTS = [1, 2, 3, 5, 6, 7, 4, 0]                   // columns on row 4; the Void Mantle takes the middle, Voidrend the left end
   var WARE_ITEM = {
     veil: ['minecraft:leather_helmet[minecraft:dyed_color={rgb:1446436}]', 'minecraft:leather_helmet', 'Wear his face. Wear nothing.'],
     room: ['minecraft:paper', 'minecraft:paper', 'The dark is roomier than it looks.'],
@@ -202,7 +214,13 @@
     title: ['minecraft:name_tag', 'minecraft:name_tag', 'Let them see where you have been.'],
     blade: ['dwquests:emptiness', 'minecraft:netherite_sword', 'The edge isn\'t sharp. It just isn\'t there.'],
     hourglass: ['tiab:time_in_a_bottle', 'minecraft:clock', 'Time runs differently where nothing was ever made.'],
-    mantle: ['minecraft:echo_shard[minecraft:enchantment_glint_override=true]', 'minecraft:echo_shard', 'I have never worn anything. The dark has always wanted to be worn.']
+    mantle: ['minecraft:echo_shard[minecraft:enchantment_glint_override=true]', 'minecraft:echo_shard', 'I have never worn anything. The dark has always wanted to be worn.'],
+    voidrend: ['minecraft:enchanted_book[minecraft:stored_enchantments={levels:{"dwquests:voidrend":1}}]', 'minecraft:enchanted_book', 'Cut, and the nothing follows the cut.']
+  }
+  function wareFor(s) {
+    var w = WARE_ITEM[s.id]
+    if (s.id != 'voidrend') return w
+    return ['minecraft:enchanted_book[minecraft:stored_enchantments={levels:{"dwquests:voidrend":' + s.level + '}}]', w[1], w[2]]
   }
   var TREE_ITEM = { combat: 'minecraft:iron_sword', mining: 'minecraft:iron_pickaxe', movement: 'minecraft:feather', energy: 'minecraft:redstone', farming: 'minecraft:wheat' }
   var TREE_LINE = { combat: 'Then let it settle in your hands.', mining: 'Dig. Something is always buried.', movement: 'Go further than I ever could.',
@@ -281,15 +299,20 @@
       button(gui, 7, 2, icon('minecraft:ender_eye', null, 1, 'His visits', 'aqua', [
         ['Today he waits in the ' + hub + ' hub.', 'gray'], ['He leaves at midnight.', 'gray'], ['He returns ' + nextVisit + ', somewhere new.', 'gray']]))
 
-      SHOP.forEach(function (s, i) {
-        var w = WARE_ITEM[s.id], status, ok = false
+      SHOP.forEach(function (s0, i) {
+        var s = voidrendOffer(p, s0), w = wareFor(s), status, ok = false
         var have = p.persistentData.getInt('dw_room')
         if (s.id == 'room' && have >= 3) status = ['You have all the room the dark can give.', 'darkPurple']
         else if (s.id == 'title' && p.persistentData.getBoolean('dw_title')) status = ['You are already Hollow-Touched.', 'darkPurple']
         else if (s.id == 'mantle' && p.persistentData.getBoolean('dw_mantle')) status = ['It is yours. /hollow mantle shows or hides it.', 'darkPurple']
         else if (sig >= s.cost) { status = ['Click to trade.', 'green']; ok = true }
         else status = ['You hold ' + sig + ' - you need ' + (s.cost - sig) + ' more.', 'red']
-        var lore = [[s.cost + ' sigils', 'gold'], ['', 'gray'], [s.desc + (s.id == 'room' ? ' (owned ' + have + '/3)' : ''), 'gray'], ['"' + w[2] + '"', 'darkPurple'], ['', 'gray'], status]
+        var lore = [[s.cost + ' sigils', 'gold'], ['', 'gray'], [s.desc + (s.id == 'room' ? ' (owned ' + have + '/3)' : ''), 'gray']]
+        if (s.id == 'voidrend') {
+          lore = lore.concat(VR_DESC.map(function (t) { return [t, 'gray'] }))
+          lore.push([s.level < 3 ? 'Buy I, II, then III. Each book goes on any sword.' : 'III is the deepest. Buy more for other swords.', 'darkGray'])
+        }
+        lore = lore.concat([['"' + w[2] + '"', 'darkPurple'], ['', 'gray'], status])
         button(gui, WARE_SLOTS[i], 4, icon(w[0], w[1], 1, s.name, 'lightPurple', lore), function () {
           if (ok) later(server, function () { openConfirm(p, s) })
           else { sound(server, p, 'minecraft:entity.villager.no'); say(server, p.username, status[0]) }
@@ -340,7 +363,7 @@
   }
 
   function openConfirm(p, s) {
-    var server = p.server, w = WARE_ITEM[s.id]
+    var server = p.server, w = wareFor(s)
     p.openChestGUI(title(BG_CONFIRM, 'Trade ' + s.cost + ' sigils?'), 3, function (gui) {
       gui.playerSlots = false
       button(gui, 4, 1, icon(w[0], w[1], 1, s.name, 'lightPurple', [[s.desc, 'gray'], ['"' + w[2] + '"', 'darkPurple']]))
@@ -378,7 +401,7 @@
 
   function buy(server, p, id) {
     var item = null
-    SHOP.forEach(function (s) { if (s.id == id) item = s })
+    SHOP.forEach(function (s) { if (s.id == id) item = voidrendOffer(p, s) })
     if (!item) return 'He has no such thing.'
     if (!server.persistentData.getBoolean('dw_hollow_here') || !nearMerchant(server, p)) return 'You must stand near the Hollow Merchant to trade.'
     if (getSigils(p) < item.cost) return 'You need ' + item.cost + ' sigils. You hold ' + getSigils(p) + '.'
@@ -407,6 +430,10 @@
       p.persistentData.putBoolean('dw_mantle_on', true)
       announce(server, n + ' has taken up the Void Mantle.')
       tell(server, n, [{ text: 'The Void Mantle is yours. Show or hide it with /hollow mantle or in the Da World Menu.', color: 'light_purple' }])
+    } else if (id == 'voidrend') {
+      give('minecraft:enchanted_book[minecraft:stored_enchantments={levels:{"dwquests:voidrend":' + item.level + '}},' + lore('Cut, and the nothing follows the cut.') + ']')
+      p.persistentData.putInt('dw_voidrend_bought', Math.max(p.persistentData.getInt('dw_voidrend_bought'), item.level))
+      tell(server, n, [{ text: 'Voidrend ' + VR_NUM[item.level - 1] + ' is yours. Put it on a sword at an anvil.', color: 'light_purple' }])
     } else if (id == 'hourglass') {
       give('tiab:time_in_a_bottle[minecraft:custom_name=' + json(JSON.stringify({ text: 'Hourglass of the Unmade', color: 'gold', italic: false })) + ',' +
         lore('Time runs differently where nothing was ever made.') + ']')
