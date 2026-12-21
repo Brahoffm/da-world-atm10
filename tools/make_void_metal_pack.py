@@ -1,4 +1,4 @@
-"""Builds server/datapacks/VoidMetal.zip: the Void Metal for Silent Gear and the Void Ingot's recipe.
+"""Builds server/datapacks/VoidMetal.zip: the Void Metal for Silent Gear, and the Void Ingot's and Void Scythe's recipes.
 
 Balance (from the pack's own files: Uru Metal and Unobtainium both have 35 attack damage):
   - pure Void Metal: 43 attack damage, 18.5 speed, 16,000 durability, 12 magic damage, Unobtainium mining tier
@@ -86,9 +86,16 @@ recipe = {
     'result': {'id': 'dwquests:void_ingot', 'count': 1},
 }
 files = {
-    'pack.mcmeta': {'pack': {'pack_format': 48, 'description': 'Da World Inc. - the Void Metal for Silent Gear and the Void Ingot recipe'}},
+    'pack.mcmeta': {'pack': {'pack_format': 48, 'description': 'Da World Inc. - the Void Metal for Silent Gear, and the Void Ingot and Void Scythe recipes'}},
     'data/dwquests/silentgear_materials/void_metal.json': material,
     'data/dwquests/recipe/void_ingot.json': recipe,
+    # the Void Scythe: five Void Ingots for the blade, a Hollow Mark for the black hole, an Unobtainium rod for the snath
+    'data/dwquests/recipe/void_scythe.json': {
+        'type': 'minecraft:crafting_shaped', 'category': 'equipment',
+        'pattern': ['VVV', ' MV', 'R  '],
+        'key': {'V': {'item': 'dwquests:void_ingot'}, 'M': {'item': 'dwquests:hollow_mark'},
+                'R': {'item': 'allthemodium:unobtainium_rod'}},
+        'result': {'id': 'dwquests:void_scythe', 'count': 1}},
 }
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED) as z:

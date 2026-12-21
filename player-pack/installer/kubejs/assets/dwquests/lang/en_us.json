@@ -13,5 +13,6 @@
  "entity.minecraft.villager.dwquests.personal_banker": "Personal Banker",
  "entity.minecraft.villager.dwquests.faction_banker": "Faction Banker",
  "item.dwquests.void_ingot": "Void Ingot",
- "material.dwquests.void_metal": "Void Metal"
+ "material.dwquests.void_metal": "Void Metal",
+ "item.dwquests.void_scythe": "Void Scythe"
 }
