@@ -46,6 +46,24 @@
   var $StringTag = Java.loadClass('net.minecraft.nbt.StringTag')
   var $FTB = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
   var GUI_FONT = $RL.parse('dwquests:hollow_gui')
+  // new SimpleContainer(27) picks the ItemStack... constructor here and tries to read 27 as an item, so the
+  // empty slots are handed over as ItemStacks instead (three ways; the first that works is logged once)
+  function newContainer(n) {
+    var E = $ItemStack.EMPTY, list = []
+    for (var i = 0; i < n; i++) list.push(E)
+    try {
+      var A = Java.loadClass('java.lang.reflect.Array'), arr = A.newInstance($ItemStack, n)
+      for (var j = 0; j < n; j++) arr[j] = E
+      var c1 = new $SimpleContainer(arr)
+      if (c1.getContainerSize() == n) { dwNote('container', 'ItemStack[]'); return c1 }
+    } catch (e) {}
+    try {
+      var c2 = new $SimpleContainer(list)
+      if (c2.getContainerSize() == n) { dwNote('container', 'JS array'); return c2 }
+    } catch (e) {}
+    var c3 = n == 27 ? new $SimpleContainer(E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E) : new $SimpleContainer(E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E, E)
+    dwNote('container', 'listed stacks'); return c3
+  }
 
   var BANKERS = {
     personal: { name: 'Nyx', title: 'Personal Banker', color: 'aqua', menu: 'Nyx - Personal Banking',
@@ -115,7 +133,7 @@
     if (LIVE[key]) return LIVE[key]
     var size = personal ? PERSONAL_SLOTS : FACTION_SLOTS
     var node = personal ? playerNode(server, ownerId) : factionNode(server, ownerId)
-    var c = new $SimpleContainer(size), prov = server.registryAccess()
+    var c = newContainer(size), prov = server.registryAccess()
     var list = node.getList('t' + tab, 10)
     for (var j = 0; j < list.size(); j++) {
       var t = list.getCompound(j), slot = t.getByte('Slot') & 255
@@ -366,7 +384,7 @@
     if (a == 4) { openChest(p, entry.c, 5, titled('\uE106', f.name + ' Vault - Tab ' + (t + 1), 'aqua'), { entry: entry, fid: f.id }); return }
     if (right && (a == 1 || a == 3)) { openWithdraw(p, f, t); return }
     if (!right && (a == 2 || a == 3)) {
-      var box = new $SimpleContainer(27)
+      var box = newContainer(27)
       openChest(p, box, 3, titled('\uE105', 'Deposit into ' + f.name + ' Tab ' + (t + 1), 'green'), { entry: entry, fid: f.id, box: box })
       tell(server, p.username, [{ text: 'Put items in this box; they go into the vault when you close it.', color: 'gray' }])
       return
