@@ -89,7 +89,7 @@ The bank, north-east of spawn. Two void astronauts keep your items safe in the v
 - **Nyx, the Personal Banker:** your own bank. Tab 1 (27 slots) is free; up to 6 tabs, each costing more: 8 Netherite Blocks, 16 Allthemodium Ingots, 32 Vibranium–Allthemodium Alloy Ingots, 64 Unobtainium–Vibranium Alloy Ingots, then 1 ATM Star.
 - **Orion, the Faction Banker:** a shared vault for your faction (an FTB Teams party). Up to 6 tabs of 45 slots at 5× the cost; the first costs 5 Diamond Blocks. The leader (party owner) and co-leaders (officers) buy tabs; the leader chooses what members may do with each tab, from view only to a daily withdraw limit or full access. Every deposit and withdrawal is logged.
 
-Right-click a banker to open your bank. It only opens at the Vault, so carrying loot home still takes a trip. Start a faction with `/ftbteams party create <name>`.
+Right-click a banker to open your bank. They hover over glowing pads on jetpacks, with jets of cyan (Nyx) or amber (Orion) flame. It only opens at the Vault, so carrying loot home still takes a trip. Start a faction with `/ftbteams party create <name>`.
 
 ![The Vault](images/vault.png)
 
@@ -109,11 +109,13 @@ The window's themed look comes from the player pack (v1.2 or later). Without it 
 
 The player pack (v1.3 or later) replaces ATM10's title screen, loading screen and Esc menu with Da World ones.
 
-- **Title screen:** the spawn turns slowly above the clouds, and the Hollow Merchant drops by now and then. **Join Da World** connects straight to the server, and the line under it shows whether the server is online, how many players are on and the ping.
-- **Loading screen:** the Da World logo with a progress bar.
+- **Title screen:** the spawn floats gently above the clouds. Every minute the Hollow Merchant drops by in 3D: he winks, then warps into his void. Twenty seconds later Nyx and Orion dive in on their jetpacks, wave, spin together and blast off into the distance. **Join Da World** connects straight to the server, and the line under it shows whether the server is online, how many players are on and the ping.
+- **Loading screen:** the Da World logo and progress bar over the spawn island, with Nyx, Orion and the Hollow Merchant, a tip, and cards for the Vault, the Hollow Merchant and the Da World Menu.
 - **Esc menu:** your usual buttons, plus a gold **Da World Menu** button.
 
 ![Title screen](images/title_screen.png)
+
+![Loading screen](images/loading_screen.png)
 
 **The Da World Menu** opens with the **;** key, the gold button in the Esc menu, or `/dw` in chat. From it you can travel to spawn, any of the four hubs, your home or the wild (stand still for 3 seconds; 30-second cooldown), read the rules and what's new, see where the Hollow Merchant is today, and check your skill points and Hollow Sigils. `/dw` works without the player pack too, with the plain chest look. You can change the key in Options › Controls › Key Binds, under "Da World Inc.".
 

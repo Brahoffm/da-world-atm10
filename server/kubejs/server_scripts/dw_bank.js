@@ -472,22 +472,36 @@
   }
   // hover effects: each banker floats on a jetpack over a glowing pad, in their own colours (Nyx cyan, Orion amber).
   // The bankers face south-west, so their jetpacks are on the north-east side (+x, -z).
+  // Jetpack exhaust: two nozzles on the pack (behind the shoulders, ^ = turned with the banker), each with
+  // a bright core flame fired straight down, a two-colour plume streaming onto the pad, then smoke and sparks
+  // where it hits. [every n ticks, particle]
+  function jets(core, from, to, glow, smoke, spark) {
+    var L = [], N = ['^0.14 ^0.95 ^-0.36', '^-0.14 ^0.95 ^-0.36']
+    N.forEach(function (n) {
+      L.push([2, core + ' ' + n + ' 0 -1 0 0.09 0'])                                         // core jet, fired down
+      L.push([2, 'minecraft:dust_color_transition{from_color:' + from + ',to_color:' + to + ',scale:0.9} ' +
+                 n.replace('^0.95', '^0.62') + ' 0.03 0.22 0.03 0 3'])                    // the plume
+    })
+    L.push([4, glow + ' ^ ^0.3 ^-0.3 0.1 0.15 0.1 0 2'])                                    // heat haze under the pack
+    L.push([6, smoke + ' ~ ~0.05 ~ 0.25 0.02 0.25 0.01 2'])                                // smoke rolling off the pad
+    L.push([4, 'minecraft:dust{color:' + to + ',scale:1.3} ~ ~0.08 ~ 0.3 0.01 0.3 0 3'])       // splash glow on the pad
+    L.push([30, spark + ' ~ ~0.15 ~ 0.25 0.05 0.25 0.02 2'])                               // the odd spark
+    return L
+  }
   var HOVER = {
-    personal: ['minecraft:soul_fire_flame ~0.28 ~0.75 ~-0.28 0.04 0.12 0.04 0.004 1',
-               'minecraft:dust{color:[0.35,0.9,1.0],scale:0.8} ~ ~0.15 ~ 0.2 0.05 0.2 0 2',
-               'minecraft:end_rod ~ ~0.1 ~ 0.15 0.02 0.15 0.01 1'],
-    faction: ['minecraft:small_flame ~0.28 ~0.75 ~-0.28 0.04 0.12 0.04 0.004 1',
-              'minecraft:dust{color:[1.0,0.62,0.15],scale:0.8} ~ ~0.15 ~ 0.2 0.05 0.2 0 2',
-              'minecraft:lava ~ ~0.1 ~ 0.1 0.02 0.1 0 0']
+    personal: jets('minecraft:soul_fire_flame', '[0.85,1.0,1.0]', '[0.2,0.75,1.0]', 'minecraft:dust{color:[0.5,0.95,1.0],scale:0.6}',
+                   'minecraft:white_smoke', 'minecraft:end_rod'),
+    faction: jets('minecraft:flame', '[1.0,0.92,0.45]', '[1.0,0.45,0.1]', 'minecraft:dust{color:[1.0,0.7,0.25],scale:0.6}',
+                  'minecraft:smoke', 'minecraft:lava')
   }
   var bankerTick = 0
   ServerEvents.tick(function (e) {
     ++bankerTick
-    if (bankerTick % 4 == 0) guard('hover', function () {
+    if (bankerTick % 2 == 0) guard('hover', function () {
       Object.keys(HOVER).forEach(function (k) {
-        HOVER[k].forEach(function (pt, i) {
-          if (i == 2 && bankerTick % 40 != 0) return             // the third effect only now and then
-          e.server.runCommandSilent('execute in minecraft:overworld at @e[type=minecraft:villager,tag=dw_banker_' + k + ',limit=1] run particle ' + pt)
+        HOVER[k].forEach(function (pt) {
+          if (bankerTick % pt[0] != 0) return
+          e.server.runCommandSilent('execute in minecraft:overworld as @e[type=minecraft:villager,tag=dw_banker_' + k + ',limit=1] at @s run particle ' + pt[1])
         })
       })
     })()
