@@ -61,6 +61,9 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | `dw_menu.js` | Script – the Da World Menu (`/dw`): travel to the hubs, rules, news, the Merchant's whereabouts | Yes | Not needed |
 | `SpawnHub.zip` | Datapack – floating island spawn with four themed hubs, the Vault and the portal | Yes | Not needed |
 | `HollowMerchant.zip` | Datapack – the Hollow Gate fight | Yes | Not needed |
+| `dw_void_mantle.js` | Script – the Void Mantle cosmetic (100 sigils from the Hollow Merchant) | Yes | Not needed |
+| `dw_hollow_rift.js` | Script – the Hollow Rift boss fight: gates, the Unmade, weekly sigils | Yes | Not needed |
+| `HollowRift.zip` | Datapack – the Hollow dimension and the Rift's builds (needs a restart the first time) | Yes | Not needed |
 
 ### Custom villagers
 
@@ -71,6 +74,14 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Technician | Mekanism | Metallurgic Infuser |
 
 Place the workstation next to an unemployed villager (not a nitwit). Workshops for each one also generate in new villages.
+
+### Hollow Rift
+
+A void gate on a ledge past the spawn island's west edge leads to the Hollow, a dimension of its own. Step onto the arena and the Unmade (Cataclysm's Ender Guardian) wakes after 10 seconds, with +50% health for each extra player on the arena. Everyone who fought gets 6 Hollow Sigils, once a week (resets Monday). Ten seconds after the kill everyone is sent home and the arena rebuilds itself.
+
+- Build once: `/function dwrift:build_arena` and `/function dwrift:build_ledge`. `/function dwrift:remove_ledge` puts the island back.
+- Admins: `/hollowrift status`, `/hollowrift reset`, `/hollowrift unclaim`.
+- Rebuild the datapack with `tools/make_rift_pack.py`.
 
 ### Skill trees
 
