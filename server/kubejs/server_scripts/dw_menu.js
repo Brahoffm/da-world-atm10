@@ -123,13 +123,14 @@
     server.runCommandSilent('title ' + name + ' actionbar ' + JSON.stringify({ text: 'Travelling to ' + label + '... hold still', color: 'aqua' }))
     sound(server, p, 'minecraft:block.portal.trigger')
     later(server, WARMUP_TICKS, function () {
-      var q = server.getPlayer(name)
-      if (!q) return
+      var q = p                                          // the same player object; server.getPlayer(name) finds nobody here
+      try { if (q.isRemoved() || q.hasDisconnected()) return } catch (e) {}
       if (Math.abs(q.x - x0) > 1 || Math.abs(q.y - y0) > 1 || Math.abs(q.z - z0) > 1) {
         server.runCommandSilent('title ' + name + ' actionbar ' + JSON.stringify({ text: 'Travel cancelled: you moved.', color: 'red' }))
         return
       }
       q.persistentData.putLong('dw_tp_ready', Date.now() + COOLDOWN_MS)
+      dwNote('travel', 'warm-up finished')
       go(q)
     })
   }

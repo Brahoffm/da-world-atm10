@@ -211,14 +211,20 @@
     var prov = new $SimpleMenuProvider(function (id, inv, pl) {
       return rows == 3 ? $ChestMenu.threeRows(id, inv, container) : new $ChestMenu($MenuType.GENERIC_9x5, id, inv, container, 5)
     }, title)
-    try { p.openMenu(prov) } catch (err) {
-      console.error('[dw_bank] openMenu: ' + err)
-      tell(p.server, p.username, [{ text: 'The vault door is stuck - tell an admin (openMenu).', color: 'red' }])
-    }
-    info.container = container
-    info.snap = snapshot(p)
-    OPEN[p.username] = info
-    sound(p.server, p, 'minecraft:block.vault.open_shutter')
+    // Opened a tick later, outside the click on the bank window: switching windows inside that click doesn't stick
+    // (the Hollow Merchant's windows do the same).
+    later(p.server, 1, function () {
+      try { p.openMenu(prov) } catch (err) {
+        console.error('[dw_bank] openMenu: ' + err)
+        tell(p.server, p.username, [{ text: 'The vault door is stuck - tell an admin (openMenu).', color: 'red' }])
+        return
+      }
+      try { dwNote('chest', 'openMenu -> ' + p.containerMenu.getClass().getSimpleName()) } catch (e) {}
+      info.container = container
+      info.snap = snapshot(p)
+      OPEN[p.username] = info
+      sound(p.server, p, 'minecraft:block.vault.open_shutter')
+    })
   }
   function finish(p) {
     var info = OPEN[p.username]
