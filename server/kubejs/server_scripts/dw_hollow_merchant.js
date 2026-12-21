@@ -69,7 +69,8 @@
     { id: 'pearl', cost: 8, name: 'Rift Pearl', desc: 'Opens the Hollow Gate fight' },
     { id: 'title', cost: 15, name: 'Hollow-Touched', desc: 'Title in chat' },
     { id: 'blade', cost: 22, name: 'Emptiness, the Hollow Blade', desc: '10 attack damage, unbreakable' },
-    { id: 'hourglass', cost: 36, name: 'Hourglass of the Unmade', desc: 'A Time in a Bottle' }
+    { id: 'hourglass', cost: 36, name: 'Hourglass of the Unmade', desc: 'A Time in a Bottle' },
+    { id: 'mantle', cost: 100, name: 'The Void Mantle', desc: 'Void tendrils and a black hole crown. Cosmetic.' }
   ]
   var TREES = ['combat', 'mining', 'movement', 'energy', 'farming']
   var LINES = ['You built this? With hands? ...Remarkable.', 'The dark remembers your gift.',
@@ -193,14 +194,15 @@
   var GUI_FONT = $RL.parse('dwquests:hollow_gui')
   var BG_MAIN = '\uE100', BG_TREE = '\uE101', BG_CONFIRM = '\uE102'
   var HUBS = ['Frost', 'Mushroom', 'End', 'Nether']          // same order as SPOTS
-  var WARE_SLOTS = [1, 2, 3, 5, 6, 7]                         // columns on row 4
+  var WARE_SLOTS = [1, 2, 3, 5, 6, 7, 4]                      // columns on row 4; the Void Mantle takes the middle
   var WARE_ITEM = {
     veil: ['minecraft:leather_helmet[minecraft:dyed_color={rgb:1446436}]', 'minecraft:leather_helmet', 'Wear his face. Wear nothing.'],
     room: ['minecraft:paper', 'minecraft:paper', 'The dark is roomier than it looks.'],
     pearl: ['gateways:gate_pearl[gateways:gateway="dwquests:hollow_gate"]', 'minecraft:ender_pearl', 'Something waits on the other side. It is not me.'],
     title: ['minecraft:name_tag', 'minecraft:name_tag', 'Let them see where you have been.'],
     blade: ['dwquests:emptiness', 'minecraft:netherite_sword', 'The edge isn\'t sharp. It just isn\'t there.'],
-    hourglass: ['tiab:time_in_a_bottle', 'minecraft:clock', 'Time runs differently where nothing was ever made.']
+    hourglass: ['tiab:time_in_a_bottle', 'minecraft:clock', 'Time runs differently where nothing was ever made.'],
+    mantle: ['minecraft:echo_shard[minecraft:enchantment_glint_override=true]', 'minecraft:echo_shard', 'I have never worn anything. The dark has always wanted to be worn.']
   }
   var TREE_ITEM = { combat: 'minecraft:iron_sword', mining: 'minecraft:iron_pickaxe', movement: 'minecraft:feather', energy: 'minecraft:redstone', farming: 'minecraft:wheat' }
   var TREE_LINE = { combat: 'Then let it settle in your hands.', mining: 'Dig. Something is always buried.', movement: 'Go further than I ever could.',
@@ -284,6 +286,7 @@
         var have = p.persistentData.getInt('dw_room')
         if (s.id == 'room' && have >= 3) status = ['You have all the room the dark can give.', 'darkPurple']
         else if (s.id == 'title' && p.persistentData.getBoolean('dw_title')) status = ['You are already Hollow-Touched.', 'darkPurple']
+        else if (s.id == 'mantle' && p.persistentData.getBoolean('dw_mantle')) status = ['It is yours. /hollow mantle shows or hides it.', 'darkPurple']
         else if (sig >= s.cost) { status = ['Click to trade.', 'green']; ok = true }
         else status = ['You hold ' + sig + ' - you need ' + (s.cost - sig) + ' more.', 'red']
         var lore = [[s.cost + ' sigils', 'gold'], ['', 'gray'], [s.desc + (s.id == 'room' ? ' (owned ' + have + '/3)' : ''), 'gray'], ['"' + w[2] + '"', 'darkPurple'], ['', 'gray'], status]
@@ -398,6 +401,12 @@
       give('gateways:gate_pearl[gateways:gateway="dwquests:hollow_gate"]')
     } else if (id == 'blade') {
       give('dwquests:emptiness[minecraft:unbreakable={},' + lore('The edge isn\'t sharp. It just isn\'t there.') + ']')
+    } else if (id == 'mantle') {
+      if (p.persistentData.getBoolean('dw_mantle')) return 'The dark already clings to you.'
+      p.persistentData.putBoolean('dw_mantle', true)
+      p.persistentData.putBoolean('dw_mantle_on', true)
+      announce(server, n + ' has taken up the Void Mantle.')
+      tell(server, n, [{ text: 'The Void Mantle is yours. Show or hide it with /hollow mantle or in the Da World Menu.', color: 'light_purple' }])
     } else if (id == 'hourglass') {
       give('tiab:time_in_a_bottle[minecraft:custom_name=' + json(JSON.stringify({ text: 'Hourglass of the Unmade', color: 'gold', italic: false })) + ',' +
         lore('Time runs differently where nothing was ever made.') + ']')
@@ -421,7 +430,22 @@
         tell(server, p.username, [{ text: msg, color: 'light_purple' }])
         if (p.persistentData.getInt('dw_hollow_points') > 0) tell(server, p.username, [{ text: 'You have a skill point from him waiting. Right-click him to place it.', color: 'aqua' }])
       }))
+      .then(Commands.literal('mantle').executes(run(function (ctx) {          // show or hide the Void Mantle
+        var p = ctx.source.player, server = ctx.source.server
+        if (!p) return 1
+        if (!p.persistentData.getBoolean('dw_mantle')) { tell(server, p.username, [{ text: 'The Hollow Merchant sells the Void Mantle for 100 sigils.', color: 'light_purple' }]); return 1 }
+        var on = !p.persistentData.getBoolean('dw_mantle_on')
+        p.persistentData.putBoolean('dw_mantle_on', on)
+        tell(server, p.username, [{ text: on ? 'The void unfurls.' : 'The void settles back into you.', color: 'light_purple' }])
+      })))
       .then(Commands.literal('admin').requires(function (src) { return src.hasPermission(2) })
+        .then(Commands.literal('mantle').executes(run(function (ctx) {   // give yourself the Void Mantle (to test it), or take it back
+          var p = ctx.source.player
+          if (!p) return 1
+          var has = !p.persistentData.getBoolean('dw_mantle')
+          p.persistentData.putBoolean('dw_mantle', has); p.persistentData.putBoolean('dw_mantle_on', has)
+          tell(ctx.source.server, p.username, [{ text: has ? 'Void Mantle granted.' : 'Void Mantle removed.', color: 'light_purple' }])
+        })))
         .then(Commands.literal('respawn').executes(run(function (ctx) {   // put him back if something went wrong during a visit
           var s = ctx.source.server
           if (s.persistentData.getBoolean('dw_hollow_here')) summon(s, s.persistentData.getInt('dw_hollow_visit'))

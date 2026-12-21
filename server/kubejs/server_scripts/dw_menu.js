@@ -185,6 +185,15 @@
         'Press K to open your skill trees.', pts > 0 ? [pts + ' Hollow skill point' + (pts > 1 ? 's' : '') + ' waiting.', 'gold'] : ['No Hollow skill points waiting.', 'darkGray'],
         pts > 0 ? ['Right-click the Hollow Merchant to place them.', 'aqua'] : '']))
       button(gui, 7, 3, icon('dwquests:hollow_mark', Math.max(1, sig), 'Hollow Sigils: ' + sig, 'gold', ['Earned from the Hollow Merchant.', 'Spend them on his wares.']))
+      var hasMantle = p.persistentData.getBoolean('dw_mantle'), mantleOn = p.persistentData.getBoolean('dw_mantle_on')
+      button(gui, 5, 3, icon('minecraft:echo_shard', 1, 'The Void Mantle', 'lightPurple', hasMantle
+        ? ['Void tendrils and a black hole crown.', mantleOn ? ['Showing.', 'green'] : ['Hidden.', 'gray'], '', ['Click to ' + (mantleOn ? 'hide' : 'show') + ' it.', 'aqua']]
+        : ['Void tendrils and a black hole crown.', ['The Hollow Merchant\'s rarest ware: 100 sigils.', 'gold']]),
+        hasMantle ? function () {
+          p.persistentData.putBoolean('dw_mantle_on', !mantleOn)
+          tell(server, p.username, [{ text: mantleOn ? 'The void settles back into you.' : 'The void unfurls.', color: 'light_purple' }])
+          later(server, 1, function () { openMenu(p) })
+        } : null)
 
       button(gui, 0, 5, icon('minecraft:filled_map', 1, 'Player Pack', 'aqua', ['The mods, menus and this window\'s look.', '', ['Click for the download link.', 'green']]), function () {
         closeGui(p)
