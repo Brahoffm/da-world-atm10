@@ -57,6 +57,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | **Da World: Hollow Void** 1.2.0 (`dwquests-1.2.0.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.3) |
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
 | **Starwrought** 1.0.0 (`starwrought-1.0.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with a guide book and quests | Yes | Required (player pack v2.3) |
+| **Da World: Join Fix** 1.0.0 (`dwnetfix-1.0.0.jar`, our own mod, source in `netfix-mod/`) | Mod – splits join data that is over Minecraft's 2 MB limit, which dropped players with "Packet too large" | Yes | Not needed (server only) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
@@ -230,7 +231,7 @@ The guide book, the Star Forge, cosmic armor and the quests:
 | `server/datapacks/` | Datapacks in the server's `datapacks` folder |
 | `server/kubejs/` | Scripts in the server's `kubejs` folder |
 | `server/config/` | Our own quest chapter (Starwrought) for the server's `config` folder |
-| `mod/`, `vault-mod/`, `machines-mod/` | Source of our own mods: Hollow Void, The Vault and Starwrought |
+| `mod/`, `vault-mod/`, `machines-mod/`, `netfix-mod/` | Source of our own mods: Hollow Void, The Vault, Starwrought and the server-only Join Fix |
 | `tools/` | Python scripts that build the datapacks and villager files |
 | `images/` | Previews of the villager workshops, outfits, spawn and menus |
 
