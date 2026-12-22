@@ -8,7 +8,7 @@ Everything you need to play on the Da World Inc. server: what to install, the mo
   </a>
 </p>
 
-**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods from CurseForge (Lucky Block from Modrinth, the only place that version exists). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
+**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods, including our own Hollow Void mod, from CurseForge (Lucky Block from Modrinth, the only place that version exists). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
 
 **Base pack:** All the Mods 10 (ATM10) version 8.8 · Minecraft 1.21.1 · NeoForge 21.1.268
 
@@ -23,6 +23,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2
    - [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
+   - **Da World: Hollow Void** 1.0.0: [`dwquests-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.0/dwquests-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
    `kubejs/startup_scripts/dw_villagers.js`
    - Shortcut: you can instead drop [`player/dw_villagers.js`](player/dw_villagers.js) straight into `kubejs/startup_scripts/`. That alone stops the join error; the zip adds the villager outfits and names too.
@@ -40,7 +41,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Error says | Fix |
 | --- | --- |
 | `server send registries with unknown keys ... dwquests` | `dw_villagers.js` is missing from `kubejs/startup_scripts`, or the game was open when you added it. Check the path, then fully restart Minecraft. |
-| Missing mods: `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Add the required mods from step 3. |
+| Missing mods: `dwquests`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.0 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
 ## What we added to ATM10
@@ -51,25 +52,21 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| `dw_villagers.js` (version 5) | Script – Engineer, Network Tech, Technician, Hollow Merchant and the Vault's two bankers as villager jobs, plus the Merchant's items, the Void Ingot and the Void Scythe | Yes | Required |
+| **Da World: Hollow Void** 1.0.0 (`dwquests-1.0.0.jar`, our own mod, source in `mod/`) | Mod – the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark and Emptiness | Yes | Required (player pack v2.0) |
+| `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
 | `SkillTrees.zip` | Datapack – Combat, Mining, Movement, Energy, Farming & Food trees | Yes | Not needed |
 | `DWVillagers.zip` | Datapack – villager workshops in villages | Yes | Not needed |
-| `dw_hollow_merchant.js` | Script – the Hollow Merchant's visits, requests and shop | Yes | Not needed |
 | `dw_bank.js` | Script – the Vault: personal banks, faction vaults and the two bankers | Yes | Not needed |
 | `dw_menu.js` | Script – the Da World Menu (`/dw`): travel to the hubs, rules, news, the Merchant's whereabouts | Yes | Not needed |
 | `SpawnHub.zip` | Datapack – floating island spawn with four themed hubs, the Vault and the portal | Yes | Not needed |
 | `HollowMerchant.zip` | Datapack – the Hollow Gate fight | Yes | Not needed |
 | `dw_void_mantle.js` | Script – the Void Mantle cosmetic (100 sigils from the Hollow Merchant) | Yes | Not needed |
-| `dw_hollow_rift.js` | Script – the Hollow Rift boss fight: gates, the Unmade, weekly sigils | Yes | Not needed |
-| `HollowRift.zip` | Datapack – the Hollow dimension and the Rift's builds (needs a restart the first time) | Yes | Not needed |
 | `dw_execute_fx.js` | Script – the Execute perk's void beam and tendril (skill trees) | Yes | Not needed |
 | `Voidrend.zip` | Datapack – the Voidrend sword enchantment, I–III (needs a restart the first time) | Yes | Not needed |
 | `dw_voidrend.js` | Script – Voidrend's charge, void slash and blade effects | Yes | Not needed |
-| `dw_voidscythe.js` | Script – the Void Scythe's skills (Reap, Void Harvest, Rift Step) and its effects | Yes | Not needed |
 | `dw_voidrend_client.js` | Client script – Voidrend's inventory and hotbar aura and its tooltip | No | Optional (player pack) |
-| `VoidMetal.zip` | Datapack – the Void Metal for Silent Gear, and the Void Ingot and Void Scythe recipes (needs a restart the first time) | Yes | Not needed |
 
 ### Custom villagers
 

@@ -1,0 +1,9 @@
+execute in dwquests:the_hollow positioned 0 64 0 run function dwrift:build_arena_4_blocks
+execute in dwquests:the_hollow run kill @e[type=block_display,tag=dw_rift_disc_hollow]
+execute in dwquests:the_hollow run summon block_display 0 66 -40.53 {Tags:["dw_rift","dw_rift_disc_hollow"],block_state:{Name:"minecraft:black_concrete"},brightness:{sky:15,block:15},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1f,1f,0.06f]}}
+execute in dwquests:the_hollow run summon block_display -1 67 -40.53 {Tags:["dw_rift","dw_rift_disc_hollow"],block_state:{Name:"minecraft:black_concrete"},brightness:{sky:15,block:15},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[3f,1f,0.06f]}}
+execute in dwquests:the_hollow run summon block_display -2 68 -40.53 {Tags:["dw_rift","dw_rift_disc_hollow"],block_state:{Name:"minecraft:black_concrete"},brightness:{sky:15,block:15},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[5f,1f,0.06f]}}
+execute in dwquests:the_hollow run summon block_display -1 69 -40.53 {Tags:["dw_rift","dw_rift_disc_hollow"],block_state:{Name:"minecraft:black_concrete"},brightness:{sky:15,block:15},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[3f,1f,0.06f]}}
+execute in dwquests:the_hollow run summon block_display -1 70 -40.53 {Tags:["dw_rift","dw_rift_disc_hollow"],block_state:{Name:"minecraft:black_concrete"},brightness:{sky:15,block:15},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[3f,1f,0.06f]}}
+execute in dwquests:the_hollow run forceload remove -64 -64 64 64
+tellraw @a {"text":"The Hollow is built.","color":"light_purple"}

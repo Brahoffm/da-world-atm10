@@ -1,5 +1,6 @@
 ﻿# Da World Inc. player pack installer
 # Adds everything a player needs to join the Da World Inc. ATM10 server:
+#   - the Da World: Hollow Void mod (the Void Scythe, the Hollow Merchant, the rift bosses, the Void Ingot)
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
 #   - the Da World menus: title screen, loading screen, Esc menu, and the ; key for the Da World Menu
 #   - the required extra mods, downloaded from CurseForge (Lucky Block 0.5.0 only exists on Modrinth)
@@ -19,6 +20,9 @@ $ErrorActionPreference = 'Stop'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $required = @(
+    @{ Name = 'Da World: Hollow Void 1.0.0 (the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.0.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.0/dwquests-1.0.0.jar';
+       Sha512 = '1fdc29acdc4175821fae022b231fa63732e5c54a2f4c9a4632e21c444ebed376c2440502216fc26d72bd4c8fc51d73b9de185b70d9169200cfa5ddad2c9bff84' },
     @{ Name = 'Create Slice & Dice 4.3.4'; Prefix = 'sliceanddice-'; File = 'sliceanddice-4.3.4-neoforge.jar';
        Url = 'https://mediafilez.forgecdn.net/files/8929/365/sliceanddice-4.3.4-neoforge.jar';
        Sha512 = '18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3' },
@@ -110,6 +114,15 @@ try {
         Copy-Item -LiteralPath $_.FullName -Destination $target -Force
     }
     Write-Host '  done: kubejs\startup_scripts\dw_villagers.js' -ForegroundColor Green
+    # v2.0: the Void Scythe, Void Ingot, Hollow Mark and Emptiness now come from the Hollow Void mod. Their old KubeJS
+    # models and textures would cover the mod's own, so take them out of earlier installs.
+    $kjItems = Join-Path $InstancePath 'kubejs\assets\dwquests'
+    @('models\item\void_scythe.json', 'models\item\void_scythe_3d.json', 'textures\item\emptiness.png', 'textures\item\hollow_mark.png', 'textures\item\void_ingot.png') | ForEach-Object {
+        $f = Join-Path $kjItems $_
+        if (Test-Path -LiteralPath $f) { Remove-Item -LiteralPath $f -Force }
+    }
+    $tex = Join-Path $kjItems 'textures\item'
+    if (Test-Path -LiteralPath $tex) { Get-ChildItem -LiteralPath $tex -File -Filter 'void_scythe*' | Remove-Item -Force }
 
     Write-Host ''
     Write-Host 'Adding the Da World menus (title screen, loading screen, Esc menu)...'

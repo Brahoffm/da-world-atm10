@@ -1,4 +1,4 @@
-// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Hollow Merchant + the Vault's bankers  [version 5]
+// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Vault's bankers  [version 6]
 //
 // INSTALL (every player AND the server need this exact file):
 //   Put this file in   <your ATM10 instance>/kubejs/startup_scripts/dw_villagers.js
@@ -14,18 +14,10 @@
 // Version 3 adds the Vault's two bankers, Nyx and Orion: players on version 2 must update to join.
 // Version 4 adds the Void Ingot (the Void Metal for Silent Gear): players on version 3 must update to join.
 // Version 5 adds the Void Scythe and its tool tier: players on version 4 must update to join.
+// Version 6 moves the Hollow Mark, Emptiness, the Void Ingot and the Void Scythe into the Hollow Void mod (same ids):
+//   players need the mod jar and this file together.
 
 ;(function () {
-  // The Void Scythe's tier (v5): netherite's +4 damage bonus and repair item (netherite ingots), but 16,000 durability.
-  // (Tiers are built before items are registered, so the Void Ingot can't be its repair item.)
-  ItemEvents.toolTierRegistry(event => {
-    event.addBasedOnExisting('dw_void', 'netherite', tier => {
-      tier.uses = 16000
-      tier.speed = 12
-      tier.enchantmentValue = 22
-    })
-  })
-
   const JOBS = [
     { id: 'engineer',     name: 'Engineer',     block: 'create:depot',                   sound: 'minecraft:entity.villager.work_toolsmith' },
     { id: 'network_tech', name: 'Network Tech', block: 'ae2:inscriber',                  sound: 'minecraft:entity.villager.work_cartographer' },
@@ -55,18 +47,5 @@
     event.create('dwquests:faction_banker').poiType('dwquests:hollow_merchant').workSound('minecraft:block.beacon.ambient')
   })
 
-  // The Hollow Merchant's items (v2 of this file)
-  StartupEvents.registry('item', event => {
-    event.create('dwquests:hollow_mark').rarity('epic').maxStackSize(64)
-    // Emptiness: 10 attack damage (a netherite sword does 8), normal sword speed
-    event.create('dwquests:emptiness', 'sword').tier('netherite').attackDamageBaseline(5).speedBaseline(-2.4)
-      .rarity('epic').fireResistant(true)
-    // The Void Ingot (v4): the Void Metal for Silent Gear, crafted from netherite, echo shards, Hollow Marks and obsidian 4x
-    event.create('dwquests:void_ingot').rarity('epic').fireResistant(true).maxStackSize(64)
-    // The Void Scythe (v5): 75 attack damage (70 + the tier's 4 + the player's 1) at 4.0 attack speed;
-    // its skills (Reap, Void Harvest, Rift Step) run on the server in dw_voidscythe.js
-    event.create('dwquests:void_scythe', 'sword').tier('dw_void').attackDamageBaseline(70).speedBaseline(0)
-      .rarity('epic').fireResistant(true)
-      .parentModel('dwquests:item/void_scythe_3d')   // the 3D model (player pack v1.9); only changes how it looks
-  })
+  // The Hollow Mark, Emptiness, the Void Ingot and the Void Scythe moved into the Da World: Hollow Void mod in v6.
 })()

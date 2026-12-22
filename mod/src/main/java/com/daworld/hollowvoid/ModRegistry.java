@@ -29,6 +29,20 @@ public final class ModRegistry {
             new Item.Properties().rarity(Rarity.EPIC).fireResistant()
                     .attributes(SwordItem.createAttributes(VoidTier.INSTANCE, 70, 0f))));
 
+    // moved in from KubeJS (dw_villagers.js) with the same ids, so the ones players already hold stay valid
+    /** the Void Metal for Silent Gear (its stats and recipe are in data/dwquests) */
+    public static final DeferredItem<Item> VOID_INGOT = ITEMS.registerSimpleItem("void_ingot", new Item.Properties().rarity(Rarity.EPIC).fireResistant());
+    /** the Hollow Merchant's currency, dropped by the rift bosses */
+    public static final DeferredItem<Item> HOLLOW_MARK = ITEMS.registerSimpleItem("hollow_mark", new Item.Properties().rarity(Rarity.EPIC));
+    /** Emptiness, the Hollow Blade: 10 attack damage (5 + netherite's 4 + the player's 1), sword speed */
+    public static final DeferredItem<SwordItem> EMPTINESS = ITEMS.register("emptiness", () -> new SwordItem(net.minecraft.world.item.Tiers.NETHERITE,
+            new Item.Properties().rarity(Rarity.EPIC).fireResistant().attributes(SwordItem.createAttributes(net.minecraft.world.item.Tiers.NETHERITE, 5, -2.4f))));
+
+    static void creativeTabs(net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent e) {
+        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.INGREDIENTS) { e.accept(VOID_INGOT.get()); e.accept(HOLLOW_MARK.get()); }
+        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.COMBAT) { e.accept(EMPTINESS.get()); e.accept(VOID_SCYTHE.get()); }
+    }
+
     public static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(Registries.ENTITY_TYPE, HollowVoid.MODID);
     public static final DeferredHolder<EntityType<?>, EntityType<HollowMerchant>> HOLLOW_MERCHANT = ENTITIES.register("hollow_merchant",
             () -> EntityType.Builder.<HollowMerchant>of(HollowMerchant::new, MobCategory.MISC).sized(0.7f, 2.5f).eyeHeight(2.15f)
@@ -69,6 +83,7 @@ public final class ModRegistry {
         ENTITIES.register(modBus);
         modBus.addListener(com.daworld.hollowvoid.merchant.MerchantEvents::attributes);
         ITEMS.register(modBus);
+        modBus.addListener(ModRegistry::creativeTabs);
         COMPONENTS.register(modBus);
     }
 }

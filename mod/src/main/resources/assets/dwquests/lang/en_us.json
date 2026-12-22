@@ -8,5 +8,8 @@
   "entity.dwquests.echo": "The Echo",
   "entity.dwquests.echo_clone": "Mirror of the Echo",
   "entity.dwquests.void_orb": "Void Orb",
-  "entity.dwquests.void_pool": "Void Pool"
+  "entity.dwquests.void_pool": "Void Pool",
+  "item.dwquests.void_ingot": "Void Ingot",
+  "item.dwquests.hollow_mark": "Hollow Mark",
+  "item.dwquests.emptiness": "Emptiness, the Hollow Blade"
 }

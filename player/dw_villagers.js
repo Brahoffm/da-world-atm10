@@ -1,4 +1,4 @@
-// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Hollow Merchant + the Vault's bankers  [version 3]
+// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Vault's bankers  [version 6]
 //
 // INSTALL (every player AND the server need this exact file):
 //   Put this file in   <your ATM10 instance>/kubejs/startup_scripts/dw_villagers.js
@@ -12,6 +12,10 @@
 // Trades, quests and the Hollow Merchant's visits run on the server.
 // Version 2 adds the Hollow Merchant and his items: players on version 1 must update to join.
 // Version 3 adds the Vault's two bankers, Nyx and Orion: players on version 2 must update to join.
+// Version 4 adds the Void Ingot (the Void Metal for Silent Gear): players on version 3 must update to join.
+// Version 5 adds the Void Scythe and its tool tier: players on version 4 must update to join.
+// Version 6 moves the Hollow Mark, Emptiness, the Void Ingot and the Void Scythe into the Hollow Void mod (same ids):
+//   players need the mod jar and this file together.
 
 ;(function () {
   const JOBS = [
@@ -43,11 +47,5 @@
     event.create('dwquests:faction_banker').poiType('dwquests:hollow_merchant').workSound('minecraft:block.beacon.ambient')
   })
 
-  // The Hollow Merchant's items (v2 of this file)
-  StartupEvents.registry('item', event => {
-    event.create('dwquests:hollow_mark').rarity('epic').maxStackSize(64)
-    // Emptiness: 10 attack damage (a netherite sword does 8), normal sword speed
-    event.create('dwquests:emptiness', 'sword').tier('netherite').attackDamageBaseline(5).speedBaseline(-2.4)
-      .rarity('epic').fireResistant(true)
-  })
+  // The Hollow Mark, Emptiness, the Void Ingot and the Void Scythe moved into the Da World: Hollow Void mod in v6.
 })()

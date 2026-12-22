@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "VVV",
+    " MV",
+    "R  "
+  ],
+  "key": {
+    "V": {
+      "item": "dwquests:void_ingot"
+    },
+    "M": {
+      "item": "dwquests:hollow_mark"
+    },
+    "R": {
+      "item": "allthemodium:unobtainium_rod"
+    }
+  },
+  "result": {
+    "id": "dwquests:void_scythe",
+    "count": 1
+  }
+}
