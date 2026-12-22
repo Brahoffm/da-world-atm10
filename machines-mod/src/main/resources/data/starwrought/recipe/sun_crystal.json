@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SAS",
+    " G "
+  ],
+  "key": {
+    "S": {
+      "item": "starwrought:stardust"
+    },
+    "A": {
+      "item": "minecraft:amethyst_cluster"
+    },
+    "G": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "id": "starwrought:sun_crystal",
+    "count": 1
+  }
+}

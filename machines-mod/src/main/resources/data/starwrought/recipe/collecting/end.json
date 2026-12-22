@@ -1,0 +1,11 @@
+{
+  "type": "starwrought:collecting",
+  "dimension": "minecraft:the_end",
+  "time": 300,
+  "drops": [
+    {
+      "item": "starwrought:void_matter",
+      "chance": 1
+    }
+  ]
+}

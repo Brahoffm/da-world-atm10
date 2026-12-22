@@ -1,0 +1,19 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/gold"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:ingots/silver"
+      }
+    }
+  ],
+  "result": "immersiveengineering:ingot_electrum",
+  "count": 2,
+  "time": 100,
+  "power": 120
+}

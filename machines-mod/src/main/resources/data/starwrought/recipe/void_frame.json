@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "SCS",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "starwrought:void_alloy"
+    },
+    "S": {
+      "item": "starwrought:stardust"
+    },
+    "C": {
+      "item": "starwrought:void_casing"
+    }
+  },
+  "result": {
+    "id": "starwrought:void_frame",
+    "count": 2
+  }
+}

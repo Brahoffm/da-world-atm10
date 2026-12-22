@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "starwrought:block/star_cell"
+    },
+    "facing=west": {
+      "model": "starwrought:block/star_cell",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "starwrought:block/star_cell",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "starwrought:block/star_cell",
+      "y": 270
+    }
+  }
+}

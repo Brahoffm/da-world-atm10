@@ -1,0 +1,16 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:nether_wart"
+  },
+  "time": 200,
+  "plant": "minecraft:nether_wart",
+  "drops": [
+    {
+      "item": "minecraft:nether_wart",
+      "chance": 1,
+      "min": 2,
+      "max": 3
+    }
+  ]
+}

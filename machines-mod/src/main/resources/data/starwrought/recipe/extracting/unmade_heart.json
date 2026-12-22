@@ -1,0 +1,45 @@
+{
+  "type": "starwrought:extracting",
+  "ingredient": {
+    "item": "starwrought:unmade_heart"
+  },
+  "time": 1200,
+  "drops": [
+    {
+      "item": "starwrought:rift_essence",
+      "chance": 1,
+      "min": 6,
+      "max": 9
+    },
+    {
+      "item": "starwrought:void_matter",
+      "chance": 1,
+      "min": 24,
+      "max": 48
+    },
+    {
+      "item": "minecraft:netherite_scrap",
+      "chance": 1,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "minecraft:nether_star",
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:totem_of_undying",
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:enchanted_golden_apple",
+      "chance": 0.4
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "chance": 1,
+      "min": 16,
+      "max": 32
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CAC",
+    "ORO",
+    "CAC"
+  ],
+  "key": {
+    "C": {
+      "item": "starwrought:copper_casing"
+    },
+    "A": {
+      "item": "starwrought:stellar_alloy"
+    },
+    "O": {
+      "item": "minecraft:gold_ingot"
+    },
+    "R": {
+      "item": "starwrought:rune_circuit"
+    }
+  },
+  "result": {
+    "id": "starwrought:stellar_casing",
+    "count": 4
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ingots/copper"
+    },
+    {
+      "item": "starwrought:stardust"
+    },
+    {
+      "item": "starwrought:stardust"
+    }
+  ],
+  "result": {
+    "id": "starwrought:star_alloy",
+    "count": 2
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GCG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "C": {
+      "item": "starwrought:void_casing"
+    }
+  },
+  "result": {
+    "id": "starwrought:void_lamp",
+    "count": 1
+  }
+}

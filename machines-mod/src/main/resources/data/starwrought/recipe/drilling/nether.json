@@ -1,0 +1,39 @@
+{
+  "type": "starwrought:drilling",
+  "dimension": "minecraft:the_nether",
+  "time": 100,
+  "drops": [
+    {
+      "item": "minecraft:quartz",
+      "chance": 30,
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "minecraft:gold_nugget",
+      "chance": 24,
+      "min": 3,
+      "max": 9
+    },
+    {
+      "item": "minecraft:glowstone_dust",
+      "chance": 14,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:magma_block",
+      "chance": 8,
+      "max": 2
+    },
+    {
+      "item": "starwrought:stardust",
+      "chance": 8,
+      "max": 2
+    },
+    {
+      "item": "minecraft:ancient_debris",
+      "chance": 0.3
+    }
+  ]
+}

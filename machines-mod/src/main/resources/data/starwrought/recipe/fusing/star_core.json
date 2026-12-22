@@ -1,0 +1,26 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:stardust_block"
+      },
+      "n": 2
+    },
+    {
+      "item": {
+        "item": "starwrought:sun_crystal"
+      },
+      "n": 2
+    },
+    {
+      "item": {
+        "item": "minecraft:blaze_powder"
+      },
+      "n": 8
+    }
+  ],
+  "result": "starwrought:star_core",
+  "time": 400,
+  "power": 400
+}

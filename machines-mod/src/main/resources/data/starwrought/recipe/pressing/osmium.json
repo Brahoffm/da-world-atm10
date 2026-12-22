@@ -1,0 +1,18 @@
+{
+  "type": "starwrought:pressing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/osmium"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:storage_blocks/osmium"
+      },
+      "n": 9
+    }
+  ],
+  "result": "starwrought:osmium_singularity",
+  "amount": 2048
+}

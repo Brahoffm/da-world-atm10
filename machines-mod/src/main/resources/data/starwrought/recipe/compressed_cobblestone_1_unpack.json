@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "starwrought:compressed_cobblestone_1"
+    }
+  ],
+  "result": {
+    "id": "minecraft:cobblestone",
+    "count": 8
+  }
+}

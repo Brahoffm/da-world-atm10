@@ -1,0 +1,37 @@
+{
+  "type": "starwrought:sifting",
+  "ingredient": {
+    "item": "minecraft:gravel"
+  },
+  "time": 60,
+  "drops": [
+    {
+      "item": "starwrought:stardust",
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:flint",
+      "chance": 0.35
+    },
+    {
+      "item": "minecraft:raw_iron",
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:raw_copper",
+      "chance": 0.15
+    },
+    {
+      "item": "minecraft:raw_gold",
+      "chance": 0.05
+    },
+    {
+      "item": "minecraft:coal",
+      "chance": 0.12
+    },
+    {
+      "item": "ae2:certus_quartz_crystal",
+      "chance": 0.05
+    }
+  ]
+}

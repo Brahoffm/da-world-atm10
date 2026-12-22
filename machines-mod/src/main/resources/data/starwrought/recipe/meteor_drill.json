@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AXA",
+    "PCP",
+    "ARA"
+  ],
+  "key": {
+    "A": {
+      "item": "starwrought:star_alloy"
+    },
+    "X": {
+      "item": "starwrought:sun_crystal"
+    },
+    "P": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "C": {
+      "item": "starwrought:copper_casing"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    }
+  },
+  "result": {
+    "id": "starwrought:meteor_drill",
+    "count": 1
+  }
+}

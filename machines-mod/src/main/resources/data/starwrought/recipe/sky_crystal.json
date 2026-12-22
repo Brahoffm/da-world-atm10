@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "LXL",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "starwrought:stardust"
+    },
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "X": {
+      "item": "starwrought:sun_crystal"
+    }
+  },
+  "result": {
+    "id": "starwrought:sky_crystal",
+    "count": 1
+  }
+}

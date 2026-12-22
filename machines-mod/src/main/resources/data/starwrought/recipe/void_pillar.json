@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P",
+    "A",
+    "P"
+  ],
+  "key": {
+    "P": {
+      "item": "starwrought:stellar_pillar"
+    },
+    "A": {
+      "item": "starwrought:void_alloy"
+    }
+  },
+  "result": {
+    "id": "starwrought:void_pillar",
+    "count": 2
+  }
+}

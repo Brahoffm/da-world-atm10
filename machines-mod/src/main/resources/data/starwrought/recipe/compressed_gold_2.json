@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "starwrought:compressed_gold_1"
+    }
+  },
+  "result": {
+    "id": "starwrought:compressed_gold_2",
+    "count": 1
+  }
+}

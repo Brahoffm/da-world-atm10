@@ -1,0 +1,12 @@
+{
+  "type": "starwrought:fueling",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:void_matter"
+      }
+    }
+  ],
+  "time": 400,
+  "power": 100000
+}

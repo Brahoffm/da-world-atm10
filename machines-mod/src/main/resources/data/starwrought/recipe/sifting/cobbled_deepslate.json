@@ -1,0 +1,47 @@
+{
+  "type": "starwrought:sifting",
+  "ingredient": {
+    "item": "minecraft:cobbled_deepslate"
+  },
+  "time": 80,
+  "drops": [
+    {
+      "item": "starwrought:stardust",
+      "chance": 0.35
+    },
+    {
+      "item": "minecraft:raw_iron",
+      "chance": 0.12
+    },
+    {
+      "item": "minecraft:raw_gold",
+      "chance": 0.08
+    },
+    {
+      "item": "minecraft:redstone",
+      "chance": 0.12,
+      "max": 3
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "chance": 0.06,
+      "max": 3
+    },
+    {
+      "item": "minecraft:diamond",
+      "chance": 0.01
+    },
+    {
+      "item": "mekanism:raw_osmium",
+      "chance": 0.08
+    },
+    {
+      "item": "mekanism:fluorite_gem",
+      "chance": 0.04
+    },
+    {
+      "item": "mekanism:raw_uranium",
+      "chance": 0.02
+    }
+  ]
+}

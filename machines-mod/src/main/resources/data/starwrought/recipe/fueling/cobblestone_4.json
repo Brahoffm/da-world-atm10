@@ -1,0 +1,12 @@
+{
+  "type": "starwrought:fueling",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:compressed_cobblestone_4"
+      }
+    }
+  ],
+  "time": 900,
+  "power": 160000
+}

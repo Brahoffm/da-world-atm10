@@ -1,0 +1,19 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      }
+    },
+    {
+      "item": {
+        "tag": "minecraft:coals"
+      },
+      "n": 2
+    }
+  ],
+  "result": "mekanism:ingot_steel",
+  "time": 100,
+  "power": 120
+}

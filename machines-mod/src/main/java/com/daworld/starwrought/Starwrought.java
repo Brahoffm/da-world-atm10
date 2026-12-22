@@ -1,0 +1,23 @@
+package com.daworld.starwrought;
+
+import com.mojang.logging.LogUtils;
+import net.minecraft.resources.ResourceLocation;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.loading.FMLEnvironment;
+import org.slf4j.Logger;
+
+/** Starwrought. Single blocks and multiblocks on one shared base; it stands alone, like the Vault. */
+@Mod(Starwrought.MODID)
+public final class Starwrought {
+    public static final String MODID = "starwrought";
+    public static final Logger LOG = LogUtils.getLogger();
+    public static ResourceLocation rl(String path) { return ResourceLocation.fromNamespaceAndPath(MODID, path); }
+
+    public Starwrought(IEventBus modBus) {
+        Reg.register(modBus);
+        net.minecraft.world.item.crafting.ShapedRecipePattern.setCraftingSize(9, 9);        // lets recipe files hold the Star Forge's big patterns
+        com.daworld.starwrought.gear.Relics.init();
+        if (FMLEnvironment.dist.isClient()) com.daworld.starwrought.client.ClientSetup.init(modBus);
+    }
+}

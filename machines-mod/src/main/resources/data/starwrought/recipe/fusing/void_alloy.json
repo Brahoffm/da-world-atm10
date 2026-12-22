@@ -1,0 +1,26 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:void_matter"
+      },
+      "n": 4
+    },
+    {
+      "item": {
+        "item": "starwrought:stellar_alloy"
+      },
+      "n": 2
+    },
+    {
+      "item": {
+        "tag": "c:ingots/netherite"
+      }
+    }
+  ],
+  "result": "starwrought:void_alloy",
+  "count": 2,
+  "time": 600,
+  "power": 1000
+}

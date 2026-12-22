@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SHS",
+    "HGH",
+    "SHS"
+  ],
+  "key": {
+    "S": {
+      "item": "starwrought:stardust"
+    },
+    "H": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "G": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "id": "starwrought:sun_crystal",
+    "count": 1
+  }
+}

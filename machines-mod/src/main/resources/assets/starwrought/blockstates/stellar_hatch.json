@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "port=any": {
+      "model": "starwrought:block/stellar_hatch_any"
+    },
+    "port=input": {
+      "model": "starwrought:block/stellar_hatch_input"
+    },
+    "port=output": {
+      "model": "starwrought:block/stellar_hatch_output"
+    },
+    "port=power": {
+      "model": "starwrought:block/stellar_hatch_power"
+    },
+    "port=off": {
+      "model": "starwrought:block/stellar_hatch_off"
+    }
+  }
+}

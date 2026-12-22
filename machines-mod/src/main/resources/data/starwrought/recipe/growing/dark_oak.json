@@ -1,0 +1,29 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:dark_oak_sapling"
+  },
+  "time": 300,
+  "plant": "minecraft:dark_oak_sapling",
+  "drops": [
+    {
+      "item": "minecraft:dark_oak_log",
+      "chance": 1,
+      "min": 4,
+      "max": 7
+    },
+    {
+      "item": "minecraft:dark_oak_sapling",
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:stick",
+      "chance": 0.5,
+      "max": 3
+    },
+    {
+      "item": "minecraft:apple",
+      "chance": 0.15
+    }
+  ]
+}

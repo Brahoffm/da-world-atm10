@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C",
+    "A",
+    "C"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:storage_blocks/copper"
+    },
+    "A": {
+      "item": "starwrought:star_alloy"
+    }
+  },
+  "result": {
+    "id": "starwrought:copper_pillar",
+    "count": 4
+  }
+}

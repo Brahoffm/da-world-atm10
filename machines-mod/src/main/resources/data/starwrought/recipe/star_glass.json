@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "GAG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "starwrought:dome_glass"
+    },
+    "A": {
+      "item": "starwrought:stellar_alloy"
+    }
+  },
+  "result": {
+    "id": "starwrought:star_glass",
+    "count": 8
+  }
+}

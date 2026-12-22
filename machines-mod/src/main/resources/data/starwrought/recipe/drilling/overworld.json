@@ -1,0 +1,106 @@
+{
+  "type": "starwrought:drilling",
+  "time": 100,
+  "drops": [
+    {
+      "item": "minecraft:coal",
+      "chance": 14,
+      "max": 3
+    },
+    {
+      "item": "minecraft:raw_iron",
+      "chance": 16,
+      "max": 3
+    },
+    {
+      "item": "minecraft:raw_copper",
+      "chance": 16,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:raw_gold",
+      "chance": 6,
+      "max": 2
+    },
+    {
+      "item": "minecraft:redstone",
+      "chance": 8,
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "chance": 5,
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "minecraft:diamond",
+      "chance": 1.2
+    },
+    {
+      "item": "minecraft:emerald",
+      "chance": 0.8
+    },
+    {
+      "item": "starwrought:stardust",
+      "chance": 8,
+      "max": 2
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "chance": 3,
+      "max": 3
+    },
+    {
+      "item": "mekanism:raw_osmium",
+      "chance": 7,
+      "max": 3
+    },
+    {
+      "item": "mekanism:raw_tin",
+      "chance": 7,
+      "max": 3
+    },
+    {
+      "item": "mekanism:raw_lead",
+      "chance": 5,
+      "max": 2
+    },
+    {
+      "item": "mekanism:fluorite_gem",
+      "chance": 3,
+      "max": 3
+    },
+    {
+      "item": "mekanism:raw_uranium",
+      "chance": 2
+    },
+    {
+      "item": "create:raw_zinc",
+      "chance": 6,
+      "max": 3
+    },
+    {
+      "item": "immersiveengineering:raw_aluminum",
+      "chance": 7,
+      "max": 3
+    },
+    {
+      "item": "immersiveengineering:raw_nickel",
+      "chance": 4,
+      "max": 2
+    },
+    {
+      "item": "immersiveengineering:raw_silver",
+      "chance": 4,
+      "max": 2
+    },
+    {
+      "item": "ae2:certus_quartz_crystal",
+      "chance": 4,
+      "max": 3
+    }
+  ]
+}

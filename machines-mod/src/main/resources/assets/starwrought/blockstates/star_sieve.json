@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "starwrought:block/star_sieve"
+    },
+    "facing=west": {
+      "model": "starwrought:block/star_sieve",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "starwrought:block/star_sieve",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "starwrought:block/star_sieve",
+      "y": 270
+    }
+  }
+}

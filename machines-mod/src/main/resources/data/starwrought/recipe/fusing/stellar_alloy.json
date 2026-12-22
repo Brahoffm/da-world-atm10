@@ -1,0 +1,26 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:star_alloy"
+      },
+      "n": 2
+    },
+    {
+      "item": {
+        "tag": "c:ingots/gold"
+      },
+      "n": 2
+    },
+    {
+      "item": {
+        "tag": "c:gems/diamond"
+      }
+    }
+  ],
+  "result": "starwrought:stellar_alloy",
+  "count": 2,
+  "time": 200,
+  "power": 200
+}

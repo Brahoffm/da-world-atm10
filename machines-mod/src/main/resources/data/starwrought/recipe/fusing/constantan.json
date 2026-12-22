@@ -1,0 +1,19 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/copper"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:ingots/nickel"
+      }
+    }
+  ],
+  "result": "immersiveengineering:ingot_constantan",
+  "count": 2,
+  "time": 100,
+  "power": 120
+}

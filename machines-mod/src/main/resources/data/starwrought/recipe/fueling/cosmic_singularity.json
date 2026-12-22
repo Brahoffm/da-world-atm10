@@ -1,0 +1,12 @@
+{
+  "type": "starwrought:fueling",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:cosmic_singularity"
+      }
+    }
+  ],
+  "time": 72000,
+  "power": 10000000
+}

@@ -1,0 +1,18 @@
+{
+  "type": "starwrought:pressing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:gems/lapis"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:storage_blocks/lapis"
+      },
+      "n": 9
+    }
+  ],
+  "result": "starwrought:lapis_singularity",
+  "amount": 4096
+}

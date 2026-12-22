@@ -1,0 +1,25 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:acacia_sapling"
+  },
+  "time": 300,
+  "plant": "minecraft:acacia_sapling",
+  "drops": [
+    {
+      "item": "minecraft:acacia_log",
+      "chance": 1,
+      "min": 4,
+      "max": 7
+    },
+    {
+      "item": "minecraft:acacia_sapling",
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:stick",
+      "chance": 0.5,
+      "max": 3
+    }
+  ]
+}

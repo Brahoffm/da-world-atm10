@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AXA",
+    "HCH",
+    "ARA"
+  ],
+  "key": {
+    "A": {
+      "item": "starwrought:stellar_alloy"
+    },
+    "X": {
+      "item": "starwrought:sky_crystal"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "C": {
+      "item": "starwrought:stellar_casing"
+    },
+    "R": {
+      "item": "starwrought:rune_circuit"
+    }
+  },
+  "result": {
+    "id": "starwrought:salvage_beacon",
+    "count": 1
+  }
+}

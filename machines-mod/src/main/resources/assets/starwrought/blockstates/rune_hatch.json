@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "port=any": {
+      "model": "starwrought:block/rune_hatch_any"
+    },
+    "port=input": {
+      "model": "starwrought:block/rune_hatch_input"
+    },
+    "port=output": {
+      "model": "starwrought:block/rune_hatch_output"
+    },
+    "port=power": {
+      "model": "starwrought:block/rune_hatch_power"
+    },
+    "port=off": {
+      "model": "starwrought:block/rune_hatch_off"
+    }
+  }
+}

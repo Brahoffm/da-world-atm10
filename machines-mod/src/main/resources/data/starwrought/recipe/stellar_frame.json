@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "SCS",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "starwrought:stellar_alloy"
+    },
+    "S": {
+      "item": "starwrought:stardust"
+    },
+    "C": {
+      "item": "starwrought:stellar_casing"
+    }
+  },
+  "result": {
+    "id": "starwrought:stellar_frame",
+    "count": 2
+  }
+}

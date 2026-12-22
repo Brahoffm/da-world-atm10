@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "starwrought:block/void_collector"
+    },
+    "facing=west": {
+      "model": "starwrought:block/void_collector",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "starwrought:block/void_collector",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "starwrought:block/void_collector",
+      "y": 270
+    }
+  }
+}

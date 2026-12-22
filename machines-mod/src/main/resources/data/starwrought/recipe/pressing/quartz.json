@@ -1,0 +1,18 @@
+{
+  "type": "starwrought:pressing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:gems/quartz"
+      }
+    },
+    {
+      "item": {
+        "item": "minecraft:quartz_block"
+      },
+      "n": 4
+    }
+  ],
+  "result": "starwrought:quartz_singularity",
+  "amount": 4096
+}

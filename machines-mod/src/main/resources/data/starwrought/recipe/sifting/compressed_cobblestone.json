@@ -1,0 +1,50 @@
+{
+  "type": "starwrought:sifting",
+  "ingredient": {
+    "item": "starwrought:compressed_cobblestone_1"
+  },
+  "time": 240,
+  "rolls": 8,
+  "drops": [
+    {
+      "item": "starwrought:stardust",
+      "chance": 0.25
+    },
+    {
+      "item": "minecraft:raw_copper",
+      "chance": 0.12
+    },
+    {
+      "item": "minecraft:raw_iron",
+      "chance": 0.12
+    },
+    {
+      "item": "minecraft:coal",
+      "chance": 0.1
+    },
+    {
+      "item": "mekanism:raw_tin",
+      "chance": 0.06
+    },
+    {
+      "item": "mekanism:raw_lead",
+      "chance": 0.04
+    },
+    {
+      "item": "create:raw_zinc",
+      "chance": 0.06
+    },
+    {
+      "item": "immersiveengineering:raw_aluminum",
+      "chance": 0.05
+    },
+    {
+      "item": "immersiveengineering:raw_nickel",
+      "chance": 0.03
+    },
+    {
+      "item": "immersiveengineering:raw_silver",
+      "chance": 0.03
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AXA",
+    "OKO",
+    "ERE"
+  ],
+  "key": {
+    "A": {
+      "item": "starwrought:stellar_alloy"
+    },
+    "X": {
+      "item": "starwrought:sky_crystal"
+    },
+    "O": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "K": {
+      "item": "starwrought:star_core"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "R": {
+      "item": "starwrought:rune_circuit"
+    }
+  },
+  "result": {
+    "id": "starwrought:void_collector",
+    "count": 1
+  }
+}

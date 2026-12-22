@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GDG",
+    "AFA",
+    "CXC"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "D": {
+      "item": "minecraft:daylight_detector"
+    },
+    "A": {
+      "item": "starwrought:star_alloy"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "X": {
+      "item": "starwrought:sun_crystal"
+    }
+  },
+  "result": {
+    "id": "starwrought:solar_kiln",
+    "count": 1
+  }
+}

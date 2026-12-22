@@ -1,0 +1,18 @@
+{
+  "type": "starwrought:pressing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/silver"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:storage_blocks/silver"
+      },
+      "n": 9
+    }
+  ],
+  "result": "starwrought:silver_singularity",
+  "amount": 2048
+}

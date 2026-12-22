@@ -1,0 +1,25 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:stardust"
+      },
+      "n": 2
+    },
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:ingots/copper"
+      }
+    }
+  ],
+  "result": "starwrought:star_alloy",
+  "count": 2,
+  "time": 60,
+  "power": 80
+}

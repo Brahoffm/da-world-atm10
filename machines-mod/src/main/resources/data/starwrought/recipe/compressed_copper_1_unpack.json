@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "starwrought:compressed_copper_1"
+    }
+  ],
+  "result": {
+    "id": "minecraft:copper_block",
+    "count": 8
+  }
+}

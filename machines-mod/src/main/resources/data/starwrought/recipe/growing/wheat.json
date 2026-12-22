@@ -1,0 +1,20 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:wheat_seeds"
+  },
+  "time": 200,
+  "plant": "minecraft:wheat",
+  "drops": [
+    {
+      "item": "minecraft:wheat",
+      "chance": 1,
+      "min": 2,
+      "max": 3
+    },
+    {
+      "item": "minecraft:wheat_seeds",
+      "chance": 0.4
+    }
+  ]
+}

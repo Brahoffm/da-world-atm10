@@ -1,0 +1,29 @@
+{
+  "type": "starwrought:sifting",
+  "ingredient": {
+    "item": "minecraft:sand"
+  },
+  "time": 60,
+  "drops": [
+    {
+      "item": "starwrought:stardust",
+      "chance": 0.35
+    },
+    {
+      "item": "minecraft:raw_gold",
+      "chance": 0.04
+    },
+    {
+      "item": "minecraft:redstone",
+      "chance": 0.1
+    },
+    {
+      "item": "ae2:certus_quartz_crystal",
+      "chance": 0.08
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "chance": 0.04
+    }
+  ]
+}

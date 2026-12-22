@@ -1,0 +1,28 @@
+{
+  "type": "starwrought:drilling",
+  "dimension": "minecraft:the_end",
+  "time": 100,
+  "drops": [
+    {
+      "item": "minecraft:end_stone",
+      "chance": 40,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:chorus_fruit",
+      "chance": 14,
+      "max": 3
+    },
+    {
+      "item": "starwrought:stardust",
+      "chance": 18,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "chance": 3
+    }
+  ]
+}

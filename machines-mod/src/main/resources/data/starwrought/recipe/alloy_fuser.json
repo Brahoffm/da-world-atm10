@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GXG",
+    "AFA",
+    "CPC"
+  ],
+  "key": {
+    "G": {
+      "item": "starwrought:dome_glass"
+    },
+    "X": {
+      "item": "starwrought:sun_crystal"
+    },
+    "A": {
+      "item": "starwrought:star_alloy"
+    },
+    "F": {
+      "item": "minecraft:blast_furnace"
+    },
+    "C": {
+      "item": "starwrought:copper_casing"
+    },
+    "P": {
+      "item": "starwrought:copper_pillar"
+    }
+  },
+  "result": {
+    "id": "starwrought:alloy_fuser",
+    "count": 1
+  }
+}

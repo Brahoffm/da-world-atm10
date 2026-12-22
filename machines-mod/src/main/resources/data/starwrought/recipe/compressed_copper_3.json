@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "starwrought:compressed_copper_2"
+    }
+  },
+  "result": {
+    "id": "starwrought:compressed_copper_3",
+    "count": 1
+  }
+}

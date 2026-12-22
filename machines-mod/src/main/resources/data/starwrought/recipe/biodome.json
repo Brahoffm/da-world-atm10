@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AXA",
+    "WCW",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "starwrought:star_alloy"
+    },
+    "X": {
+      "item": "starwrought:sun_crystal"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "C": {
+      "item": "starwrought:copper_casing"
+    },
+    "B": {
+      "item": "minecraft:composter"
+    }
+  },
+  "result": {
+    "id": "starwrought:biodome",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SMS",
+    "MTM",
+    "SMS"
+  ],
+  "key": {
+    "S": {
+      "item": "starwrought:stardust"
+    },
+    "M": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "T": {
+      "item": "minecraft:polished_deepslate"
+    }
+  },
+  "result": {
+    "id": "starwrought:thrift_rune",
+    "count": 1
+  }
+}

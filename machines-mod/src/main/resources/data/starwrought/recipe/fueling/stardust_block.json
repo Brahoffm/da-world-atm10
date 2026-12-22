@@ -1,0 +1,12 @@
+{
+  "type": "starwrought:fueling",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:stardust_block"
+      }
+    }
+  ],
+  "time": 100,
+  "power": 20000
+}

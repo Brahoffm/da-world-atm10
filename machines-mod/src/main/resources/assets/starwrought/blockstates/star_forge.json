@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "starwrought:block/star_forge"
+    },
+    "facing=west": {
+      "model": "starwrought:block/star_forge",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "starwrought:block/star_forge",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "starwrought:block/star_forge",
+      "y": 270
+    }
+  }
+}

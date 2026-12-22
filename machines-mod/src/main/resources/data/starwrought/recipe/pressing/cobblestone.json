@@ -1,0 +1,36 @@
+{
+  "type": "starwrought:pressing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:cobblestones"
+      }
+    },
+    {
+      "item": {
+        "item": "starwrought:compressed_cobblestone_1"
+      },
+      "n": 8
+    },
+    {
+      "item": {
+        "item": "starwrought:compressed_cobblestone_2"
+      },
+      "n": 72
+    },
+    {
+      "item": {
+        "item": "starwrought:compressed_cobblestone_3"
+      },
+      "n": 648
+    },
+    {
+      "item": {
+        "item": "starwrought:compressed_cobblestone_4"
+      },
+      "n": 5832
+    }
+  ],
+  "result": "starwrought:cobblestone_singularity",
+  "amount": 65536
+}

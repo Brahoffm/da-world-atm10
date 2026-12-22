@@ -1,0 +1,16 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:sugar_cane"
+  },
+  "time": 200,
+  "plant": "minecraft:sugar_cane",
+  "drops": [
+    {
+      "item": "minecraft:sugar_cane",
+      "chance": 1,
+      "min": 2,
+      "max": 4
+    }
+  ]
+}

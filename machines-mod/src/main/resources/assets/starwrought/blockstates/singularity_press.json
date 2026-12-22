@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "starwrought:block/singularity_press"
+    },
+    "facing=west": {
+      "model": "starwrought:block/singularity_press",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "starwrought:block/singularity_press",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "starwrought:block/singularity_press",
+      "y": 270
+    }
+  }
+}

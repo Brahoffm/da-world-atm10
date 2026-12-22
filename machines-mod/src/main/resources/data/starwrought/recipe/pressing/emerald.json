@@ -1,0 +1,18 @@
+{
+  "type": "starwrought:pressing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:gems/emerald"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:storage_blocks/emerald"
+      },
+      "n": 9
+    }
+  ],
+  "result": "starwrought:emerald_singularity",
+  "amount": 512
+}

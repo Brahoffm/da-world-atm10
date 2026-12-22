@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "starwrought:compressed_iron_1"
+    }
+  ],
+  "result": {
+    "id": "minecraft:iron_block",
+    "count": 8
+  }
+}

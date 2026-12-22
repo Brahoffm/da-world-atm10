@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "port=any": {
+      "model": "starwrought:block/void_hatch_any"
+    },
+    "port=input": {
+      "model": "starwrought:block/void_hatch_input"
+    },
+    "port=output": {
+      "model": "starwrought:block/void_hatch_output"
+    },
+    "port=power": {
+      "model": "starwrought:block/void_hatch_power"
+    },
+    "port=off": {
+      "model": "starwrought:block/void_hatch_off"
+    }
+  }
+}

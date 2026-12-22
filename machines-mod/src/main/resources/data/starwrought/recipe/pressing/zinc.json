@@ -1,0 +1,18 @@
+{
+  "type": "starwrought:pressing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/zinc"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:storage_blocks/zinc"
+      },
+      "n": 9
+    }
+  ],
+  "result": "starwrought:zinc_singularity",
+  "amount": 2048
+}

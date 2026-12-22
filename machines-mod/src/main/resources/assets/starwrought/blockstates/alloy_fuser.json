@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "starwrought:block/alloy_fuser"
+    },
+    "facing=west": {
+      "model": "starwrought:block/alloy_fuser",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "starwrought:block/alloy_fuser",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "starwrought:block/alloy_fuser",
+      "y": 270
+    }
+  }
+}

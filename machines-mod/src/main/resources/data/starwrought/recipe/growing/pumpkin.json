@@ -1,0 +1,14 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:pumpkin_seeds"
+  },
+  "time": 200,
+  "plant": "minecraft:pumpkin",
+  "drops": [
+    {
+      "item": "minecraft:pumpkin",
+      "chance": 1
+    }
+  ]
+}

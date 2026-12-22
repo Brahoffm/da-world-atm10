@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "starwrought:block/meteor_drill"
+    },
+    "facing=west": {
+      "model": "starwrought:block/meteor_drill",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "starwrought:block/meteor_drill",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "starwrought:block/meteor_drill",
+      "y": 270
+    }
+  }
+}

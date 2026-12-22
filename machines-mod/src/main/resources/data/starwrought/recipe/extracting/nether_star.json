@@ -1,0 +1,24 @@
+{
+  "type": "starwrought:extracting",
+  "ingredient": {
+    "item": "minecraft:nether_star"
+  },
+  "time": 1200,
+  "drops": [
+    {
+      "item": "starwrought:rift_essence",
+      "chance": 0.25
+    },
+    {
+      "item": "starwrought:void_matter",
+      "chance": 1,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "minecraft:netherite_scrap",
+      "chance": 0.5,
+      "max": 2
+    }
+  ]
+}

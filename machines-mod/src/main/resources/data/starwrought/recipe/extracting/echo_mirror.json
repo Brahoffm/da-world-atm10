@@ -1,0 +1,46 @@
+{
+  "type": "starwrought:extracting",
+  "ingredient": {
+    "item": "starwrought:echo_mirror"
+  },
+  "time": 1200,
+  "drops": [
+    {
+      "item": "starwrought:rift_essence",
+      "chance": 1,
+      "min": 6,
+      "max": 9
+    },
+    {
+      "item": "starwrought:void_matter",
+      "chance": 1,
+      "min": 24,
+      "max": 48
+    },
+    {
+      "item": "minecraft:netherite_scrap",
+      "chance": 1,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "minecraft:nether_star",
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:echo_shard",
+      "chance": 1,
+      "min": 4,
+      "max": 12
+    },
+    {
+      "item": "minecraft:heart_of_the_sea",
+      "chance": 0.4
+    },
+    {
+      "item": "minecraft:disc_fragment_5",
+      "chance": 0.5,
+      "max": 3
+    }
+  ]
+}

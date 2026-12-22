@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "BCB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "C": {
+      "item": "starwrought:copper_casing"
+    }
+  },
+  "result": {
+    "id": "starwrought:copper_vent",
+    "count": 1
+  }
+}

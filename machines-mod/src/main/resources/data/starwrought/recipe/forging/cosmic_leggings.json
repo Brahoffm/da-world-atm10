@@ -1,0 +1,39 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "VVVVVVVVV",
+    "VSXECEXSV",
+    "VSSSKSSSV",
+    "VSXVVVXSV",
+    "VSSV VSSV",
+    "VSXV VXSV",
+    "VSSV VSSV",
+    "VVVV VVVV"
+  ],
+  "key": {
+    "V": {
+      "item": "starwrought:void_alloy"
+    },
+    "S": {
+      "item": "starwrought:stellar_alloy"
+    },
+    "C": {
+      "item": "starwrought:cosmic_singularity"
+    },
+    "E": {
+      "item": "starwrought:rift_essence"
+    },
+    "K": {
+      "item": "starwrought:star_core"
+    },
+    "X": {
+      "item": "starwrought:void_crystal"
+    }
+  },
+  "result": {
+    "id": "starwrought:cosmic_leggings",
+    "count": 1
+  },
+  "time": 600,
+  "power": 20000
+}

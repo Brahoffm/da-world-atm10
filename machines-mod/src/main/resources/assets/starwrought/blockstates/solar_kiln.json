@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "starwrought:block/solar_kiln"
+    },
+    "facing=west": {
+      "model": "starwrought:block/solar_kiln",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "starwrought:block/solar_kiln",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "starwrought:block/solar_kiln",
+      "y": 270
+    }
+  }
+}

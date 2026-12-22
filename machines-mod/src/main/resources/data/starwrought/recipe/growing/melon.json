@@ -1,0 +1,16 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:melon_seeds"
+  },
+  "time": 200,
+  "plant": "minecraft:melon",
+  "drops": [
+    {
+      "item": "minecraft:melon_slice",
+      "chance": 1,
+      "min": 3,
+      "max": 7
+    }
+  ]
+}

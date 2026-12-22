@@ -1,0 +1,25 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:mangrove_propagule"
+  },
+  "time": 300,
+  "plant": "minecraft:mangrove_propagule",
+  "drops": [
+    {
+      "item": "minecraft:mangrove_log",
+      "chance": 1,
+      "min": 4,
+      "max": 7
+    },
+    {
+      "item": "minecraft:mangrove_propagule",
+      "chance": 0.3
+    },
+    {
+      "item": "minecraft:stick",
+      "chance": 0.5,
+      "max": 3
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:carrot"
+  },
+  "time": 200,
+  "plant": "minecraft:carrots",
+  "drops": [
+    {
+      "item": "minecraft:carrot",
+      "chance": 1,
+      "min": 2,
+      "max": 4
+    }
+  ]
+}

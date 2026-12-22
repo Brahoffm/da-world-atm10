@@ -1,0 +1,20 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/copper"
+      },
+      "n": 3
+    },
+    {
+      "item": {
+        "tag": "c:ingots/tin"
+      }
+    }
+  ],
+  "result": "mekanism:ingot_bronze",
+  "count": 4,
+  "time": 100,
+  "power": 120
+}

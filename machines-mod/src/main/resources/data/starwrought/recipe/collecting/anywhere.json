@@ -1,0 +1,10 @@
+{
+  "type": "starwrought:collecting",
+  "time": 600,
+  "drops": [
+    {
+      "item": "starwrought:void_matter",
+      "chance": 1
+    }
+  ]
+}

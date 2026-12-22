@@ -1,0 +1,16 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:bamboo"
+  },
+  "time": 200,
+  "plant": "minecraft:bamboo",
+  "drops": [
+    {
+      "item": "minecraft:bamboo",
+      "chance": 1,
+      "min": 3,
+      "max": 6
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "starwrought:fueling",
+  "in": [
+    {
+      "item": {
+        "item": "minecraft:nether_star"
+      }
+    }
+  ],
+  "time": 1200,
+  "power": 400000
+}

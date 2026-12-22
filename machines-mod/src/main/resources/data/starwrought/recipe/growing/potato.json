@@ -1,0 +1,20 @@
+{
+  "type": "starwrought:growing",
+  "ingredient": {
+    "item": "minecraft:potato"
+  },
+  "time": 200,
+  "plant": "minecraft:potatoes",
+  "drops": [
+    {
+      "item": "minecraft:potato",
+      "chance": 1,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "minecraft:poisonous_potato",
+      "chance": 0.02
+    }
+  ]
+}

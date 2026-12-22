@@ -1,0 +1,47 @@
+{
+  "type": "starwrought:extracting",
+  "ingredient": {
+    "item": "starwrought:devourer_fang"
+  },
+  "time": 1200,
+  "drops": [
+    {
+      "item": "starwrought:rift_essence",
+      "chance": 1,
+      "min": 6,
+      "max": 9
+    },
+    {
+      "item": "starwrought:void_matter",
+      "chance": 1,
+      "min": 24,
+      "max": 48
+    },
+    {
+      "item": "minecraft:netherite_scrap",
+      "chance": 1,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "minecraft:nether_star",
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:shulker_shell",
+      "chance": 0.8,
+      "min": 2,
+      "max": 6
+    },
+    {
+      "item": "minecraft:dragon_breath",
+      "chance": 1,
+      "min": 8,
+      "max": 16
+    },
+    {
+      "item": "minecraft:trident",
+      "chance": 0.3
+    }
+  ]
+}

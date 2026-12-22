@@ -1,0 +1,20 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "item": "minecraft:netherite_scrap"
+      },
+      "n": 4
+    },
+    {
+      "item": {
+        "tag": "c:ingots/gold"
+      },
+      "n": 4
+    }
+  ],
+  "result": "minecraft:netherite_ingot",
+  "time": 200,
+  "power": 200
+}

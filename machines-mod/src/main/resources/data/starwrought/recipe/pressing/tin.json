@@ -1,0 +1,18 @@
+{
+  "type": "starwrought:pressing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/tin"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:storage_blocks/tin"
+      },
+      "n": 9
+    }
+  ],
+  "result": "starwrought:tin_singularity",
+  "amount": 2048
+}

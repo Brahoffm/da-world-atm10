@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IEG",
+    "KCK",
+    "RED"
+  ],
+  "key": {
+    "I": {
+      "item": "starwrought:iron_singularity"
+    },
+    "G": {
+      "item": "starwrought:gold_singularity"
+    },
+    "R": {
+      "item": "starwrought:redstone_singularity"
+    },
+    "D": {
+      "item": "starwrought:diamond_singularity"
+    },
+    "E": {
+      "item": "starwrought:rift_essence"
+    },
+    "K": {
+      "item": "starwrought:star_core"
+    },
+    "C": {
+      "item": "starwrought:void_casing"
+    }
+  },
+  "result": {
+    "id": "starwrought:hollow_reactor",
+    "count": 1
+  }
+}

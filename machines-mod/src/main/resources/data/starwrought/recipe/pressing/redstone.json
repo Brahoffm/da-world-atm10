@@ -1,0 +1,18 @@
+{
+  "type": "starwrought:pressing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:dusts/redstone"
+      }
+    },
+    {
+      "item": {
+        "tag": "c:storage_blocks/redstone"
+      },
+      "n": 9
+    }
+  ],
+  "result": "starwrought:redstone_singularity",
+  "amount": 8192
+}

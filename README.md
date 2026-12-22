@@ -55,6 +55,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
 | **Da World: Hollow Void** 1.1.1 (`dwquests-1.1.1.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark and Emptiness | Yes | Required (player pack v2.1.1) |
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
+| **Starwrought** 1.0.0 (`starwrought-1.0.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with a guide book and quests | Not yet | Not yet: it comes with a later player pack |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
@@ -203,6 +204,18 @@ The player pack (v1.3 or later) replaces ATM10's title screen, loading screen an
 
 To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancymenu_atm10` in your ATM10 folder back into `config/fancymenu/customization`, and delete the `daworld_` files there.
 
+### Starwrought
+
+Our own machines mod, part tech and part magic. **It isn't on the server yet**, so you don't need it to join. When it goes on, a new player pack will bring it.
+
+- **Starting out:** the Star Sieve shakes ores and Stardust out of cobblestone, gravel or sand. Then come the Solar Kiln, the Meteor Drill (different finds in the Overworld, the Nether and the End) and the Biodome.
+- **Mid game:** the Alloy Fuser, Star Cell, Star Foundry and Salvage Beacon.
+- **Very late game:** the Void Collector, Singularity Press, Rift Extractor, Hollow Reactor and Star Forge, 20 singularities, and cosmic tools and armor. The Hollow Rift's three bosses drop relics for it.
+
+The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Starwrought Guide explains everything in order, and JEI shows the whole machine on its recipe pages. A chapter of 35 quests in the quest book's Tech group gives small rewards along the way; its files are in `server/config/`. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
+
+![Starwrought machines](images/starwrought.png)
+
 ## Repository layout
 
 | Folder | What's in it |
@@ -211,6 +224,8 @@ To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancym
 | `player-pack/` | Source of the one-click installer (the release zip is built from this) |
 | `server/datapacks/` | Datapacks in the server's `datapacks` folder |
 | `server/kubejs/` | Scripts in the server's `kubejs` folder |
+| `server/config/` | Our own quest chapter (Starwrought) for the server's `config` folder |
+| `mod/`, `vault-mod/`, `machines-mod/` | Source of our own mods: Hollow Void, The Vault and Starwrought |
 | `tools/` | Python scripts that build the datapacks and villager files |
 | `images/` | Previews of the villager workshops, outfits, spawn and menus |
 

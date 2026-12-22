@@ -1,0 +1,26 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "item": "minecraft:redstone"
+      },
+      "n": 4
+    },
+    {
+      "item": {
+        "item": "minecraft:quartz"
+      },
+      "n": 2
+    },
+    {
+      "item": {
+        "item": "starwrought:star_alloy"
+      }
+    }
+  ],
+  "result": "starwrought:rune_circuit",
+  "count": 2,
+  "time": 160,
+  "power": 160
+}
