@@ -222,6 +222,7 @@ STATIONS = {"personal": -3.0, "faction": 3.0}           # across the line: perso
 BT = -2.2                                                # how far forward (towards the door) the bankers stand: right behind the counter
 BANKERS = {k: at(BT, a) for k, a in STATIONS.items()}
 BANKERS["faction"] = (BANKERS["faction"][0] - 1, BANKERS["faction"][1])   # Orion one block west, matching Nyx (set in game 2026-12-20)
+BANKERS["personal"] = (BANKERS["personal"][0], BANKERS["personal"][1] + 1)  # Nyx where she stands in game (checked 2026-12-22)
 BANK_BLOCKS = []                                         # (the old vault blocks: the bankers replace them)
 for k, a in STATIONS.items():                            # a starlight crystal lamp on the counter in front of each banker
     n = math.hypot(BT, a); x, z = at(BT / n * 5.1, a / n * 5.1)
@@ -582,7 +583,7 @@ for k, body in enumerate(parts, 1):
         f"execute at {C_} run forceload remove ~-{AREA} ~-{AREA} ~{AREA} ~{AREA}",
         f"execute at {C_} run forceload add ~ ~"] + [f"execute at {C_} run forceload add ~{cx} ~{cz}" for (cx, cz) in list(HUBS.values()) + [VAULT]] + [
         *ENTS,
-        f"tellraw @a {{\"text\":\"Spawn rebuilt (v3). Extend the spawn claim with: /ftbchunks admin claim_as Spawn {AREA}\",\"color\":\"green\"}}"]
+        f"tellraw @a {{\"text\":\"Spawn rebuilt (v3). Extend the spawn claim with: /ftbchunks admin claim_as Spawn#1b583ff0 80\",\"color\":\"green\"}}"]
     STAGES[f"build_{k}"] = [f"execute at {C_} run function spawnhub:build_{k}_blocks"] + nxt
 head.append("schedule function spawnhub:build_1 10t")
 STAGES["build_go"] = head

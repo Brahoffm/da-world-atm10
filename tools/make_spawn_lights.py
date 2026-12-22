@@ -54,6 +54,31 @@ for p in spawnable:
     if p not in lit:  # the chosen spot could not reach it: light the spot itself
         lights.append(p); shine(p)
 
+# ---- the Hollow Rift's gate stands on a ledge past the west edge (dwrift:build_ledge): light that too.
+# The island's lights above stay where they are; this only adds the ones the ledge needs.
+LEDGE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "mod/src/main/resources/data/dwrift/function/build_ledge_1_blocks.mcfunction")
+n_island = len(lights)
+num = lambda t: int(t[1:] or 0)
+for l in open(LEDGE, encoding="utf-8"):
+    t = l.split()
+    if not t or t[0] not in ("setblock", "fill"): continue
+    a = [num(v) for v in t[1:4]]; b = [num(v) for v in t[4:7]] if t[0] == "fill" else a
+    block = t[7 if t[0] == "fill" else 4]
+    cells = {(x, y, z) for x in range(min(a[0], b[0]), max(a[0], b[0]) + 1) for y in range(min(a[1], b[1]), max(a[1], b[1]) + 1) for z in range(min(a[2], b[2]), max(a[2], b[2]) + 1)}
+    if block in ("air", "minecraft:air"): solid -= cells
+    else: solid |= cells
+lo = tuple(min(p[i] for p in solid) - 1 for i in range(3)); hi = tuple(max(p[i] for p in solid) + (2 if i == 1 else 1) for i in range(3))
+spawnable = sorted({(x, y + 1, z) for x, y, z in solid if air((x, y + 1, z))}, key=lambda p: (p[1], p[0], p[2]))
+SP = set(spawnable); lit.clear()
+lights = [p for p in lights if p not in solid]
+for p in lights: shine(p)
+for p in spawnable:
+    if p in lit: continue
+    cand = next((q for k in range(6, 0, -1) for q in ((p[0]+k, p[1], p[2]+k), (p[0]+k, p[1], p[2]), (p[0], p[1], p[2]+k)) if q in SP), p)
+    lights.append(cand); shine(cand)
+    if p not in lit: lights.append(p); shine(p)
+print("added for the gate ledge:", lights[n_island:])
+
 missing = [p for p in spawnable if p not in lit]
 assert not missing, missing[:5]
 
