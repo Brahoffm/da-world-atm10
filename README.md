@@ -8,7 +8,7 @@ Everything you need to play on the Da World Inc. server: what to install, the mo
   </a>
 </p>
 
-**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods, including our own Hollow Void and Vault mods (ours from this page's releases, Lucky Block from Modrinth, the rest from CurseForge). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
+**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods, including our own Hollow Void, Vault and Starwrought mods (ours from this page's releases, Lucky Block from Modrinth, the rest from CurseForge). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
 
 **Base pack:** All the Mods 10 (ATM10) version 8.8 · Minecraft 1.21.1 · NeoForge 21.1.268
 
@@ -23,7 +23,8 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2
    - [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
-   - **Da World: Hollow Void** 1.1.1: [`dwquests-1.1.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.1.1/dwquests-1.1.1.jar) (our own mod)
+   - **Da World: Hollow Void** 1.2.0: [`dwquests-1.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/dwquests-1.2.0.jar) (our own mod)
+   - **Starwrought** 1.0.0: [`starwrought-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/starwrought-1.0.0.jar) (our own mod)
    - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
    `kubejs/startup_scripts/dw_villagers.js`
@@ -42,7 +43,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Error says | Fix |
 | --- | --- |
 | `server send registries with unknown keys ... dwquests` | `dw_villagers.js` is missing from `kubejs/startup_scripts`, or the game was open when you added it. Check the path, then fully restart Minecraft. |
-| Missing mods: `dwquests`, `dwvault`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.2 or later), or add the required mods from step 3. |
+| Missing mods: `dwquests`, `dwvault`, `starwrought`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.3 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
 ## What we added to ATM10
@@ -53,9 +54,9 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| **Da World: Hollow Void** 1.1.1 (`dwquests-1.1.1.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark and Emptiness | Yes | Required (player pack v2.1.1) |
+| **Da World: Hollow Void** 1.2.0 (`dwquests-1.2.0.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.3) |
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
-| **Starwrought** 1.0.0 (`starwrought-1.0.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with a guide book and quests. It goes on together with Hollow Void 1.2.0 | Not yet | Not yet: it comes with a later player pack |
+| **Starwrought** 1.0.0 (`starwrought-1.0.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with a guide book and quests | Yes | Required (player pack v2.3) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
@@ -114,26 +115,13 @@ The Vault is its own mod (`vault-mod/`). It reads the banks the old `dw_bank.js`
 
 ![The bank windows](images/bank_window.png)
 
-### Coming in Hollow Void 1.2.0
-
-**Not on the server yet.** The source in `mod/` is already 1.2.0. It goes on together with Starwrought and ties the two mods together:
-
-- **The Void Ingot and the Void Scythe are forged in Starwrought's Star Forge**, not at a crafting table. Ingots and scythes you already have stay as they are.
-  - Void Ingot: 1 Hollow Seal, 2 Hollow Marks, 8 Void Alloy, 4 echo shards, 2 Rift Essence and 1 Star Core.
-  - Void Scythe: 6 Void Ingots, 2 Hollow Seals, 2 Hollow Marks, the relics of all three Rift bosses and 1 Cosmic Singularity. With its ingots that is 14 Marks and 64 Sigils.
-- **The Hollow Seal**, a new ware of the Merchant for 8 Sigils.
-- **The Merchant also asks for Starwrought items**, from Stellar Alloy to singularities.
-- **The Hollow Void Guide**, a book about the Merchant, the Rift's bosses and the void gear. Craft it from a book and an amethyst shard.
-
-Without Starwrought installed, the crafting table recipes below still work and the Seal isn't sold.
-
 ### The Hollow Merchant
 
-A wandering merchant who visits one of the four spawn hubs every other day. Each visit he asks for one mid-to-endgame item. Right-click him to open his window: hand over what he seeks for Hollow Sigils and a skill point (you pick the tree), and spend sigils on his wares. Type `/hollow` to see if he's here today.
+A wandering merchant who visits one of the four spawn hubs every other day. Each visit he asks for one mid-to-endgame item. Right-click him to open his window: hand over what he seeks for Hollow Sigils and a skill point (you pick the tree), and spend sigils on his wares. He sells the **Hollow Seal** (8 Sigils) for the void gear, and also asks for Starwrought items. Type `/hollow` to see if he's here today.
 
 ![The Hollow Merchant's window](images/hollow_window.png)
 
-The window's themed look comes from the player pack (v1.2 or later). Without it the window still works, with the plain chest look.
+The **Hollow Void Guide** explains him, the Rift's bosses and the void gear. Craft it from a book and an amethyst shard.
 
 #### Voidrend
 
@@ -148,15 +136,7 @@ Design and previews: `tools/slash_fx.py` (the slash) and `tools/voidrend_ui_mock
 
 ### The Void Metal
 
-An end-game Silent Gear metal, the strongest in the pack. Craft a **Void Ingot** at a crafting table (this changes in Hollow Void 1.2.0, see above):
-
-```
-Echo Shard    Hollow Mark      Echo Shard
-Obsidian 4x   Netherite Ingot  Obsidian 4x
-Echo Shard    Hollow Mark      Echo Shard
-```
-
-Obsidian 4x is All the Compressed's quadruple-compressed obsidian (6,561 obsidian each).
+An end-game Silent Gear metal, the strongest in the pack. A **Void Ingot** is forged in Starwrought's Star Forge from 1 Hollow Seal, 2 Hollow Marks, 8 Void Alloy, 4 echo shards, 2 Rift Essence and 1 Star Core. JEI and both guide books show the pattern. (If Hollow Void runs without Starwrought, the old crafting table recipe is used.)
 
 | | Void Metal | Uru Metal | Unobtainium |
 | --- | --- | --- | --- |
@@ -172,13 +152,9 @@ The Void Ingot is a new item, so it needs `dw_villagers.js` version 4 (player pa
 
 ### The Void Scythe
 
-A legendary scythe forged from the Void Metal: a 3D model with a black hole at the joint of blade and snath. This recipe changes in Hollow Void 1.2.0, see above.
+A legendary scythe forged from the Void Metal: a 3D model with a black hole at the joint of blade and snath.
 
-```
-Void Ingot       Void Ingot   Void Ingot
-                 Hollow Mark  Void Ingot
-Unobtainium Rod
-```
+It is forged in the Star Forge from 6 Void Ingots, 2 Hollow Seals, 2 Hollow Marks, the relics of all three Rift bosses and 1 Cosmic Singularity. With its ingots that is 14 Marks and 64 Sigils. Ingots and scythes made before Hollow Void 1.2.0 stay as they are.
 
 | | |
 | --- | --- |
@@ -219,7 +195,7 @@ To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancym
 
 ### Starwrought
 
-Our own machines mod, part tech and part magic. **It isn't on the server yet**, so you don't need it to join. When it goes on, a new player pack will bring it.
+Our own machines mod, part tech and part magic. You need it to join; the player pack (v2.3 or later) installs it.
 
 - **Starting out:** the Star Sieve shakes ores and Stardust out of cobblestone, gravel or sand. Then come the Solar Kiln, the Meteor Drill (different finds in the Overworld, the Nether and the End) and the Biodome.
 - **Mid game:** the Alloy Fuser, Star Cell, Star Foundry and Salvage Beacon.

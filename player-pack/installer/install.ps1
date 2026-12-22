@@ -1,6 +1,7 @@
 ﻿# Da World Inc. player pack installer
 # Adds everything a player needs to join the Da World Inc. ATM10 server:
 #   - the Da World: Hollow Void mod (the Void Scythe, the Hollow Merchant, the rift bosses, the Void Ingot)
+#   - the Da World: Vault mod (the banks) and Starwrought (the machines)
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
 #   - the Da World title and loading screens (the Esc menu, the Da World Menu and its ; key are in the mod)
 #   - the required extra mods, downloaded from CurseForge (Lucky Block 0.5.0 only exists on Modrinth)
@@ -17,16 +18,19 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.2'
+$PackVersion = '2.3'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $required = @(
-    @{ Name = 'Da World: Hollow Void 1.1.1 (the menus, the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.1.1.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.1.1/dwquests-1.1.1.jar';
-       Sha512 = '4fb874f3df4e4373a41421887e048e248b8814e46f58d5b72fd01e0969454089452561323dbfbdd44b9a51219b0d09fbd390ae38a5107bdcf75b688d70005877' },
+    @{ Name = 'Da World: Hollow Void 1.2.0 (the menus, the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.2.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/dwquests-1.2.0.jar';
+       Sha512 = 'cfe0f291d3b379f34c79fd19fc1685eb07954285edfed400b80e558568e3a1d258721887e56a0b2cd8b247004877cfeee0a2ca1f6a17c0440040f4bcc587dd91' },
+    @{ Name = 'Starwrought 1.0.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.0.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/starwrought-1.0.0.jar';
+       Sha512 = '27bc37b58bbaff5dd3123c2240a42cd4f54f4f489dd0fdf07d12ee98b4d5086b507c4b4face9760fd3eb0d5a6d310565698fa01059343f2e858f36ea722388fb' },
     @{ Name = 'Da World: The Vault 1.0.0 (Nyx, Orion and the banks)'; Prefix = 'dwvault-'; File = 'dwvault-1.0.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar';
        Sha512 = '28443bdd155b15be2ec1fe9b9a984d4adfce5b53d0c556a82b14237c17c67f48b565c35029b5f39d1d7db4133e1c870920adaefee3247b0d21091f720708d4f1' },
