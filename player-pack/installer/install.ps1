@@ -2,9 +2,10 @@
 # Adds everything a player needs to join the Da World Inc. ATM10 server:
 #   - the Da World: Hollow Void mod (the Void Scythe, the Hollow Merchant, the rift bosses, the Void Ingot)
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
-#   - the Da World menus: title screen, loading screen, Esc menu, and the ; key for the Da World Menu
+#   - the Da World title and loading screens (the Esc menu, the Da World Menu and its ; key are in the mod)
 #   - the required extra mods, downloaded from CurseForge (Lucky Block 0.5.0 only exists on Modrinth)
 #     and checked against the exact files the server runs (SHA-512)
+#   - config/daworld/pack_version.txt, so the game can tell players when a newer pack is out
 #   - optionally, two client-only mods (mob health bars, hotbar durability)
 # Older versions of these same mods are moved to a backup folder, never deleted.
 
@@ -15,14 +16,17 @@ param(
     [switch]$NoPause
 )
 
+# The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
+$PackVersion = '2.1'
+
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $required = @(
-    @{ Name = 'Da World: Hollow Void 1.0.0 (the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.0.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.0/dwquests-1.0.0.jar';
-       Sha512 = '1fdc29acdc4175821fae022b231fa63732e5c54a2f4c9a4632e21c444ebed376c2440502216fc26d72bd4c8fc51d73b9de185b70d9169200cfa5ddad2c9bff84' },
+    @{ Name = 'Da World: Hollow Void 1.1.0 (the menus, the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.1.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.1/dwquests-1.1.0.jar';
+       Sha512 = '8929623c15a494266bf6f0f5c16691424a9cf4e404dc0b9cba283b95d1fc0620ec2546f1f3e21c903247c3def046332e48f642306299b958a9718752152a2eb1' },
     @{ Name = 'Create Slice & Dice 4.3.4'; Prefix = 'sliceanddice-'; File = 'sliceanddice-4.3.4-neoforge.jar';
        Url = 'https://mediafilez.forgecdn.net/files/8929/365/sliceanddice-4.3.4-neoforge.jar';
        Sha512 = '18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3' },
@@ -123,6 +127,11 @@ try {
     }
     $tex = Join-Path $kjItems 'textures\item'
     if (Test-Path -LiteralPath $tex) { Get-ChildItem -LiteralPath $tex -File -Filter 'void_scythe*' | Remove-Item -Force }
+    # v2.1: the ; key and the Da World Menu now come from the mod, so the old KubeJS key script goes
+    foreach ($f in @('kubejs\client_scripts\dw_keys.js', 'kubejs\startup_scripts\dw_keys.js')) {
+        $old = Join-Path $InstancePath $f
+        if (Test-Path -LiteralPath $old) { Remove-Item -LiteralPath $old -Force }
+    }
 
     Write-Host ''
     Write-Host 'Adding the Da World menus (title screen, loading screen, Esc menu)...'
@@ -175,8 +184,11 @@ try {
     }
     if ($wantOptional) { foreach ($m in $optionalMods) { Install-Mod $m $modsDir $backupDir } }
 
+    $dwConfig = Join-Path $InstancePath 'config\daworld'
+    New-Item -ItemType Directory -Force -Path $dwConfig | Out-Null
+    Set-Content -LiteralPath (Join-Path $dwConfig 'pack_version.txt') -Value $PackVersion -NoNewline -Encoding ascii
     Write-Host ''
-    Write-Host 'All set! Launch Minecraft and join Da World Inc.' -ForegroundColor Cyan
+    Write-Host ('All set! Player pack v' + $PackVersion + ' is installed. Launch Minecraft and join Da World Inc.') -ForegroundColor Cyan
 } catch {
     Write-Host ''
     Write-Host ('Something went wrong: ' + $_.Exception.Message) -ForegroundColor Red

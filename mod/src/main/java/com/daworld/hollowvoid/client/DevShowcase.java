@@ -49,6 +49,7 @@ public final class DevShowcase {
         if (mc.player == null || mc.level == null) return;
         t++;
         mc.options.pauseOnLostFocus = false;
+        if ("menu".equals(System.getProperty("dwquests.showcaseMode"))) { menu(mc); return; }
         if ("devourer".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); DevBossShowcase.devourer(mc, t); return; }
         if ("echo".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); DevBossShowcase.echo(mc, t); return; }
         if ("bosses".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); DevBossShowcase.tick(mc, t); return; }
@@ -183,6 +184,60 @@ public final class DevShowcase {
     static void at(Minecraft mc, int rx, int ry) { var s = ms(mc); if (s != null) mouse(mc, s.x0 + rx, s.y0 + ry); }
     static void press(Minecraft mc, int rx, int ry) { var s = ms(mc); if (s != null) s.mouseClicked(s.x0 + rx, s.y0 + ry, 0); }
     static void release(Minecraft mc) { var s = ms(mc); if (s != null) s.mouseReleased(0, 0, 0); }
+
+    static com.daworld.hollowvoid.client.menu.DwMenuScreen dm(Minecraft mc) { return mc.screen instanceof com.daworld.hollowvoid.client.menu.DwMenuScreen s ? s : null; }
+    static void mat(Minecraft mc, int rx, int ry) { var s = dm(mc); if (s != null) mouse(mc, s.x0 + rx, s.y0 + ry); }
+    static void mpress(Minecraft mc, int rx, int ry) { var s = dm(mc); if (s != null) { mouse(mc, s.x0 + rx, s.y0 + ry); s.mouseClicked(s.x0 + rx, s.y0 + ry, 0); } }
+
+    /** -PdwShowcase=menu: the Da World Menu opened, the map hovered, the pages, a trip, then the Esc menu */
+    static void menu(Minecraft mc) {
+        if ((t < 196 || t > 252) && mc.screen instanceof com.daworld.hollowvoid.client.menu.DwPauseScreen) mc.setScreen(null);
+        if (t >= 41 && t <= 50) shot("menu_open_" + String.format("%03d", t));
+        switch (t) {
+            case 30 -> { mc.options.hideGui = false; mc.options.setCameraType(CameraType.FIRST_PERSON); server(p -> {
+                var lvl = p.serverLevel();
+                lvl.setDayTime(14000); lvl.setWeatherParameters(6000, 0, false, false);
+                var d = com.daworld.hollowvoid.merchant.KubeData.server(p.getServer());
+                d.putBoolean("dw_hollow_here", true); d.putInt("dw_hollow_visit", com.daworld.hollowvoid.merchant.MerchantData.today());
+                var pd = com.daworld.hollowvoid.merchant.KubeData.player(p);
+                pd.putInt("dw_sigils", 7); pd.putInt("dw_hollow_points", 2); pd.putBoolean("dw_mantle", true); pd.putBoolean("dw_mantle_on", true);
+                pd.putLong("dw_tp_ready", 0);
+            }); }
+            case 40 -> server(com.daworld.hollowvoid.menu.DwMenu::open);
+            case 60 -> mat(mc, 114, 61);                 // Frost Hub
+            case 64 -> shot("menu_1_hover_frost");
+            case 68 -> mat(mc, 51, 93);                  // the Rift gate
+            case 72 -> shot("menu_2_hover_rift");
+            case 76 -> mpress(mc, 236, 174);             // Rules
+            case 80 -> shot("menu_3_rules");
+            case 84 -> mpress(mc, 300, 174);             // News
+            case 88 -> shot("menu_4_news");
+            case 92 -> mpress(mc, 360, 174);             // Jobs
+            case 96 -> shot("menu_5_jobs");
+            case 100 -> { mpress(mc, 370, 31); mat(mc, 146, 93); }   // back to Today, hover the Mushroom Hub
+            case 106 -> shot("menu_6_today");
+            case 110 -> mpress(mc, 146, 93);             // travel there
+            case 114 -> shot("menu_7_travelling");
+            case 180 -> shot("menu_8_arrived");
+            case 186 -> server(com.daworld.hollowvoid.menu.DwMenu::open);
+            case 192 -> shot("menu_9_cooldown");
+            case 196 -> mc.setScreen(null);
+            case 200 -> mc.pauseGame(false);
+            case 212 -> shot("menu_10_pause");
+            case 214 -> { var s = mc.screen; if (s != null) mouse(mc, s.width / 2.0 - 60, s.height / 2.0 - 44 + 35); }
+            case 220 -> shot("menu_11_pause_hover");
+            case 222 -> mc.setScreen(new com.daworld.hollowvoid.client.menu.UpdatesScreen(mc.screen));
+            case 232 -> shot("menu_12_updates");
+            case 234 -> { var s = mc.screen; if (s != null) s.mouseScrolled(0, 0, 0, -4); }
+            case 238 -> shot("menu_13_updates_scrolled");
+            case 240 -> mc.setScreen(new net.minecraft.client.gui.screens.TitleScreen());
+            case 252 -> shot("menu_14_title");
+            case 254 -> server(com.daworld.hollowvoid.menu.DwMenu::open);
+            case 264 -> shot("menu_15_menu_outdated");
+            case 270 -> mc.stop();
+            default -> {}
+        }
+    }
 
     /** -PdwShowcase=shop: his window, opened, hovered, an offering held, a skill point placed and a ware bought */
     static void shop(Minecraft mc) {

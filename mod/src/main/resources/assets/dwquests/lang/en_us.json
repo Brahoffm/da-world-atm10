@@ -11,5 +11,7 @@
   "entity.dwquests.void_pool": "Void Pool",
   "item.dwquests.void_ingot": "Void Ingot",
   "item.dwquests.hollow_mark": "Hollow Mark",
-  "item.dwquests.emptiness": "Emptiness, the Hollow Blade"
+  "item.dwquests.emptiness": "Emptiness, the Hollow Blade",
+  "key.dwquests.menu": "Open Da World Menu",
+  "key.categories.daworld": "Da World Inc."
 }

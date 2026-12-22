@@ -18,11 +18,14 @@ public final class HollowVoid {
     public HollowVoid(IEventBus modBus, ModContainer container) {
         ModRegistry.register(modBus);
         container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, com.daworld.hollowvoid.rift.RiftConfig.SPEC);
+        container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, com.daworld.hollowvoid.menu.MenuConfig.SPEC, "dwquests-menu.toml");
         NeoForge.EVENT_BUS.register(ScytheEvents.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantEvents.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantVisits.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantCommands.class);
         modBus.addListener(com.daworld.hollowvoid.merchant.MerchantNet::register);
+        modBus.addListener(com.daworld.hollowvoid.menu.MenuNet::register);
+        NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.menu.DwMenu.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.util.Scheduler.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.rift.HollowRift.class);
         if (FMLEnvironment.dist.isClient()) { com.daworld.hollowvoid.client.ClientSetup.init(modBus); com.daworld.hollowvoid.client.DevShowcase.init(); }

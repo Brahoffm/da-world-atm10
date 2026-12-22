@@ -23,7 +23,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2
    - [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
-   - **Da World: Hollow Void** 1.0.0: [`dwquests-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.0/dwquests-1.0.0.jar) (our own mod)
+   - **Da World: Hollow Void** 1.1.0: [`dwquests-1.1.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.1/dwquests-1.1.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
    `kubejs/startup_scripts/dw_villagers.js`
    - Shortcut: you can instead drop [`player/dw_villagers.js`](player/dw_villagers.js) straight into `kubejs/startup_scripts/`. That alone stops the join error; the zip adds the villager outfits and names too.
@@ -52,14 +52,13 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| **Da World: Hollow Void** 1.0.0 (`dwquests-1.0.0.jar`, our own mod, source in `mod/`) | Mod – the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark and Emptiness | Yes | Required (player pack v2.0) |
+| **Da World: Hollow Void** 1.1.0 (`dwquests-1.1.0.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark and Emptiness | Yes | Required (player pack v2.1) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
 | `SkillTrees.zip` | Datapack – Combat, Mining, Movement, Energy, Farming & Food trees | Yes | Not needed |
 | `DWVillagers.zip` | Datapack – villager workshops in villages | Yes | Not needed |
 | `dw_bank.js` | Script – the Vault: personal banks, faction vaults and the two bankers | Yes | Not needed |
-| `dw_menu.js` | Script – the Da World Menu (`/dw`): travel to the hubs, rules, news, the Merchant's whereabouts | Yes | Not needed |
 | `SpawnHub.zip` | Datapack – floating island spawn with four themed hubs, the Vault and the portal | Yes | Not needed |
 | `HollowMerchant.zip` | Datapack – the Hollow Gate fight | Yes | Not needed |
 | `dw_void_mantle.js` | Script – the Void Mantle cosmetic (100 sigils from the Hollow Merchant) | Yes | Not needed |
@@ -186,15 +185,18 @@ The player pack (v1.3 or later) replaces ATM10's title screen, loading screen an
 
 - **Title screen:** the spawn floats gently above the clouds. Every minute the Hollow Merchant drops by in 3D: he winks, then warps into his void. Twenty seconds later Nyx and Orion dive in on their jetpacks, wave, spin together and blast off into the distance. **Join Da World** connects straight to the server, and the line under it shows whether the server is online, how many players are on and the ping.
 - **Loading screen:** the Da World logo and progress bar over the spawn island, with Nyx, Orion and the Hollow Merchant, a tip, and cards for the Vault, the Hollow Merchant and the Da World Menu.
-- **Esc menu:** your usual buttons, plus a gold **Da World Menu** button.
+- **Esc menu:** your usual buttons, a gold **Da World Menu** button, and a "Right now" card: who's online, where the Hollow Merchant is, this week's Rift boss and your sigils.
+- **Update notices:** the title screen tells you when a newer player pack is out, and **What's new** shows the release notes.
 
 ![Title screen](images/title_screen.png)
 
 ![Loading screen](images/loading_screen.png)
 
-**The Da World Menu** opens with the **;** key, the gold button in the Esc menu, or `/dw` in chat. From it you can travel to spawn, any of the four hubs, your home or the wild (stand still for 3 seconds; 30-second cooldown), read the rules and what's new, see where the Hollow Merchant is today, and check your skill points and Hollow Sigils. `/dw` works without the player pack too, with the plain chest look. You can change the key in Options › Controls › Key Binds, under "Da World Inc.".
+**The Da World Menu** opens with the **;** key, the gold button in the Esc menu, or `/dw` in chat. From it you can travel to spawn, any of the four hubs, your home or the wild (stand still for 3 seconds; 30-second cooldown), read the rules, the update log and the quest villager jobs, see where the Hollow Merchant is today and this week's Rift boss, and check your skill points and Hollow Sigils. Hover a dome on the map to read about it; click it to travel. Server owners edit the rules in `serverconfig/dwquests-menu.toml`. You can change the key in Options › Controls › Key Binds, under "Da World Inc.".
 
 ![Da World Menu](images/dw_menu.png)
+
+![Esc menu](images/pause_menu.png)
 
 To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancymenu_atm10` in your ATM10 folder back into `config/fancymenu/customization`, and delete the `daworld_` files there.
 

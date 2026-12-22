@@ -58,7 +58,7 @@ public final class HollowRift {
     static final int ARENA_Y = 64, HOME_AFTER = 200, WAKE_AFTER = 200;
     public static final Vec3 CENTRE = new Vec3(0.5, ARENA_Y + 1, 0.5);
     static final Vec3 ARRIVE = new Vec3(0.5, 65, -34.5);
-    static final Vec3 BACK = new Vec3(-74.5, 186, 37.5);
+    public static final Vec3 BACK = new Vec3(-74.5, 186, 37.5);
     static final float BACK_YAW = -90;
 
     /** a gate: the swirl's centre and the blocks of its opening (row y -> [from, to] along the gate) */
