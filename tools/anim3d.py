@@ -1,24 +1,18 @@
-"""Da World title screen v1.5: the v3 spawn bobbing gently (the original sway, no spin), and the
-3D visitors: the Hollow Merchant's visit and Nyx and Orion's jetpack flyby.
+"""The 3D visitors on the Da World title screen: the Hollow Merchant's visit and Nyx and Orion's jetpack flyby.
 
-Writes
-  menus_out/config/fancymenu/assets/daworld/domes.apng     the spawn, bobbing on a 6 s loop
-  menus_out/config/fancymenu/assets/daworld/domes_glow.png its warm glow
-  menus_out/config/fancymenu/assets/daworld/visitors.apng  480x270, shown at 960x540 GUI: a 60 s cycle with
-                                                           the Merchant at 4 s and the bankers at 24 s
-  previews/dwmenu/title_v15.gif                            preview of the whole screen (both visits)
+Writes player-pack/installer/config/fancymenu/assets/daworld/visitors.apng: 480x270, shown at 960x540 GUI, a 60 s
+cycle with the Merchant at 4 s and the bankers at 24 s. The models are the ones in the game (cast3d.py).
+The spawn island (domes.apng, domes_glow.png) is finished art in the same folder.
 """
-import contextlib, io, json, math, os, random, sys
-sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"))
-sys.path.insert(0, ".")
-from PIL import Image, ImageDraw, ImageFilter, ImageChops
-import r3d
+import math, os, random, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from PIL import Image, ImageDraw, ImageFilter
+import r3d, cast3d
 
-OUT = "menus_out/config/fancymenu/assets/daworld"
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "player-pack", "installer", "config", "fancymenu", "assets", "daworld")
 FPS = 15
 VW, VH = 480, 270                      # visitors layer: half the 960x540 GUI, shown 2x (crisp, light on memory)
-QUICK = "--quick" in sys.argv
-os.makedirs(OUT, exist_ok=True); os.makedirs("previews/dwmenu", exist_ok=True)
+
 
 
 def ease(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
@@ -26,37 +20,23 @@ def lerp(a, b, k): return a + (b - a) * k
 def lerp3(a, b, k): return tuple(lerp(x, y, k) for x, y in zip(a, b))
 
 
-# ================= the spawn, bobbing =================
-def make_domes():
-    os.environ["DW_BLOCKS"] = "preview_blocks_v3.json"
-    import render_spawnhub_colors as RC
-    RC.C.update({k: tuple(v) for k, v in json.load(open("modded_colors.json")).items()})
-    RC.C.update({"purple_stained_glass": (96, 52, 150), "ad_astra:glowing_desh_pillar": (236, 160, 70)})
-    import rot_spawn_v3 as R
-    still = R.render(math.radians(45), scale=3.6)
-    still = still.crop(still.getbbox())
-    glow, pad = R.glow_for([still])
-    return still, glow, pad
-
-
 # ================= the cast =================
-NYX = r3d.Villager("personal_banker", r3d.jetpack((28, 34, 78, 255), (214, 170, 70, 255), (90, 230, 255, 255), (60, 64, 80, 255)))
-ORI = r3d.Villager("faction_banker", r3d.jetpack((70, 74, 82, 255), (176, 130, 60, 255), (255, 170, 60, 255), (50, 50, 56, 255)))
+NYX, ORI, MER = cast3d.Actor("nyx"), cast3d.Actor("orion"), cast3d.Actor("merchant")
 
 
-def wink_eye(tex):
-    """close his left eye (viewer's right) into a bright ^ : the eye texels are single pixels on the face"""
-    p = tex.load()
-    eyes = [(x, y) for y in range(8, 18) for x in range(12, 16) if p[x, y][3] and p[x, y][2] > 150 and p[x, y][2] >= p[x, y][0]]
-    if not eyes: return
-    ex = eyes[0][0]; ey = max(y for _, y in eyes)
-    for x, y in eyes: p[x, y] = (8, 6, 14, 255)
-    for x, y in ((ex - 1, ey), (ex, ey - 1), (ex + 1, ey)): p[x, y] = (240, 220, 255, 255)
-MER = r3d.Villager("hollow_merchant")
-MER_W = r3d.Villager("hollow_merchant", wink=wink_eye)
+def pose(head=(0, 0), legs=(0, 0)):
+    """r3d-style head (yaw, pitch) and legs in radians -> extra bone turns in degrees"""
+    d = math.degrees
+    return {"head": (-d(head[1]), d(head[0]), 0), "leg_l": (-d(legs[0]), 0, 0), "leg_r": (-d(legs[1]), 0, 0)}
+
+
+def waving(actor, turn, wave):
+    if wave is not None:
+        for b, (x, y, z) in cast3d.WAVE[actor.who].items(): turn[b] = (x, y, z + math.degrees(wave))
+    return turn
 
 CAM = r3d.Cam(VW, VH, f=700, D=700)
-SC = 1.55                                  # model texel -> world units
+SC = 1.7                                  # model texel -> world units
 
 
 # ================= particles =================
@@ -92,9 +72,11 @@ def sprites(puffs):
     return out
 
 
-def draw_puffs(img, glow, puffs, glow_only=False):
+def draw_puffs(img, glow, puffs, glow_only=False, near=None):
+    """near = z: only the puffs in front of it"""
     d = ImageDraw.Draw(img, "RGBA"); g = ImageDraw.Draw(glow, "RGBA")
     for q in sorted(puffs, key=lambda q: -q.p[2]):
+        if near is not None and q.p[2] >= near: continue
         x, y, z = CAM.proj(q.p)
         k = q.age / q.life
         c = colour_at(q.cols, k)
@@ -111,11 +93,11 @@ JETS = {  # core -> plume -> fade, smoke ; sparks
 }
 
 
-def exhaust(puffs, who, m, pos, vel, power, rnd):
+def exhaust(puffs, who, m, pos, vel, power, rnd, actor):
     """two jets from the nozzles of the pack: m = the body's rotation, pos = where it is"""
     cols, spark = JETS[who]
     down = r3d.mv(m, (0, 1, 0)); back = r3d.mv(m, (0, 0, 1))
-    for nz in r3d.NOZZLES:
+    for nz in actor.nozzles:
         w = r3d.mv(m, nz); base = [pos[i] + SC * w[i] for i in range(3)]
         for _ in range(int(3 * power) + 1):
             sp = (55 + 40 * rnd.random()) * power
@@ -134,25 +116,55 @@ def merchant_motes(puffs, pos, rnd):
 
 
 # ================= the portal (the Merchant's exit, as in v1.4) =================
-_src = open("anim_title.py", encoding="utf-8").read()
-NS = {"math": math, "random": random, "Image": Image, "ImageDraw": ImageDraw}
-exec(_src[_src.index("PL = (112"):_src.index("def merchant(t)")], NS)
+PL = [(12, 6, 24), (58, 26, 104), (112, 58, 176), (176, 96, 220), (236, 190, 255)]
+STARS = [(-58, -34, 9), (62, -26, 7), (-44, 40, 7), (50, 38, 10), (4, -52, 6), (-78, 4, 6), (80, 8, 6)]
+
+
+def portal(op, spin, t, W=220, H=150):
+    """a tilted whirlpool of void: dark eye, violet arms, a bright broken rim"""
+    if op <= 0.02: return None
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); px = im.load(); P = 4                     # 4 px blocks: 2 px at the layer's size
+    for by in range(H // P):
+        for bx in range(W // P):
+            x, y = (bx + .5) * P - W / 2, (by + .5) * P - H / 2
+            x, y = x + y * 0.35, y * 1.7                                                   # tilt
+            r = math.hypot(x, y) / (92 * op)
+            if r > 1: continue
+            a = math.atan2(y, x); arm = 0.5 + 0.5 * math.sin(3 * a + 9 * r - spin * 3)
+            if r > 0.9: c = PL[4] if math.sin(5 * a + spin * 4) > 0 else PL[3]
+            elif r < 0.16: c = PL[0]
+            else: c = PL[min(3, int(arm * 3.2 + (0.8 if r < 0.4 else 0)))]
+            al = 255 if r < 0.97 else 150
+            for dy in range(P):
+                for dx in range(P):
+                    if bx * P + dx < W and by * P + dy < H: px[bx * P + dx, by * P + dy] = c + (al,)
+    return im
+
+
+def shockwave(img, k, cx, cy):
+    d = ImageDraw.Draw(img, "RGBA"); r = 30 + 190 * ease(k); a = int(230 * (1 - k))
+    for w, c in ((6, PL[3]), (2, PL[4])): d.ellipse([cx - r, cy - r * 0.55, cx + r, cy + r * 0.55], outline=c + (a,), width=w)
 
 
 def portal_at(img, cx, cy, op, spin, t):
-    pim = NS["portal"](op, spin, t)
+    pim = portal(op, spin, t)
     if pim is None: return
     pim = pim.resize((pim.width // 2, pim.height // 2), Image.NEAREST)
     img.alpha_composite(pim, (int(cx - pim.width / 2), int(cy - pim.height / 2)))
 
 
 def shock_at(img, cx, cy, k):
-    big = Image.new("RGBA", (VW * 2, VH * 2), (0, 0, 0, 0)); NS["PX"], NS["PY"] = cx * 2, cy * 2
-    NS["shockwave"](big, k); img.alpha_composite(big.resize((VW, VH), Image.NEAREST))
+    big = Image.new("RGBA", (VW * 2, VH * 2), (0, 0, 0, 0)); shockwave(big, k, cx * 2, cy * 2)
+    img.alpha_composite(big.resize((VW, VH), Image.NEAREST))
 
 
 def sparkle(img, x, y, r, col):
-    NS["sparkle"](ImageDraw.Draw(img, "RGBA"), int(x), int(y), int(r), col)
+    """a four-point star"""
+    d = ImageDraw.Draw(img, "RGBA"); x, y, r = int(x), int(y), int(r)
+    if r < 1: return
+    d.line([x - r, y, x + r, y], fill=col + (255,)); d.line([x, y - r, x, y + r], fill=col + (255,))
+    h = r // 3
+    if h: d.rectangle([x - h, y - h, x + h, y + h], fill=col + (190,)); d.point((x, y), fill=(255, 255, 255, 255))
 
 
 def aura(img, sprite_layer, col, strength):
@@ -171,7 +183,7 @@ def merchant_frames():
         t = 2 + f / FPS                        # his old timing: enters at 2 s
         img = Image.new("RGBA", (VW, VH), (0, 0, 0, 0)); glow = Image.new("RGBA", (VW, VH), (0, 0, 0, 0))
         bob = 3 * math.sin(t * 2.1)
-        show, model, yaw, roll, pitch, pos, dark, head = True, MER, 0.0, 0.0, 0.0, HOME, 0.0, (0, 0)
+        show, wink, yaw, roll, pitch, pos, head = True, False, 0.0, 0.0, 0.0, HOME, (0, 0)
         stretch, flash = (1, 1), 0.0
         if t < 5:                              # floats in from the right, over the domes, turning to face you
             k = ease((t - 2) / 3)
@@ -181,7 +193,7 @@ def merchant_frames():
         elif t < 8.1:
             pos = (HOME[0], HOME[1] + bob, 0)
             head = (0.35 * math.sin((t - 5) * 1.6) if t < 6.4 else -0.12, -0.12 if 6.4 < t < 7.5 else 0)
-            if 6.5 < t < 7.4: model = MER_W; roll = -0.18 * math.sin((t - 6.5) / 0.9 * math.pi)
+            if 6.5 < t < 7.4: wink = True; roll = -0.18 * math.sin((t - 6.5) / 0.9 * math.pi)
         elif t < 9.4:                          # warps into the void: squash, stretch into the centre, snap
             ctr = (PORT[0], PORT[1] - 7 * SC)            # where his middle ends up: the portal's eye
             if t < 8.5:                                  # gathers himself: a squash and a dip
@@ -202,7 +214,7 @@ def merchant_frames():
             img.alpha_composite(Image.new("RGBA", (VW, VH), (8, 0, 18, int(70 * op))))
             sx, sy, _ = CAM.proj(PORT)
             portal_at(img, sx, sy, op, spin, t)
-            for i, (ox, oy, r) in enumerate(NS["STARS"]):
+            for i, (ox, oy, r) in enumerate(STARS):
                 st = 7.75 + i * 0.07
                 if t < st: continue
                 kk = min(1, (t - st) / 0.25); pull = ease((t - 9.45) / 0.45)
@@ -211,9 +223,9 @@ def merchant_frames():
         if show:
             if t < 8.1: merchant_motes(puffs, pos, rnd)
             m = r3d.mm(r3d.rot(pitch, yaw, roll), ((stretch[0], 0, 0), (0, stretch[1], 0), (0, 0, stretch[0])))
-            q = r3d.place(model.pose(head_yaw=head[0], head_pitch=head[1], legs=(0.12, -0.08)), pos, m, SC)
             layer = Image.new("RGBA", (VW, VH), (0, 0, 0, 0))
-            r3d.draw(layer, CAM, q, sprites=sprites(puffs) if t < 8.1 else ())
+            if t < 8.1: draw_puffs(layer, glow, puffs)
+            cast3d.put(layer, CAM, MER, pos, m, SC, t=t / 6, wink=wink, turn=pose(head, (0.12, -0.08)))
             if flash:                          # violet light pulsing through him as he warps
                 tint = Image.new("RGBA", layer.size, (215, 170, 255, 255))
                 layer = Image.composite(Image.blend(layer, tint, min(0.9, flash)), layer, layer.split()[3])
@@ -221,7 +233,6 @@ def merchant_frames():
                 gl_ = g_.copy(); gl_.putalpha(g_.split()[3].point(lambda v: int(v * a_))); img.alpha_composite(gl_)
             if t >= 8.5: ghosts.append(layer)
             ghosts[:] = ghosts[-3:]
-            draw_puffs(img, glow, puffs, glow_only=True)
             aura(img, layer, (150, 92, 230), 1.0)
             img.alpha_composite(layer)
             if 6.5 < t < 7.6:                  # a sparkle beside the wink
@@ -298,11 +309,13 @@ def bankers_frames():
             if pos is None: continue
             m = r3d.rot(pitch, yaw, roll)
             vel = [(pos[i] - last[who][i]) * FPS if who in last else 0 for i in range(3)]; last[who] = pos
-            exhaust(puffs, who, m, pos, vel, power, rnd)
-            actors.append((pos, r3d.place(model.pose(head_yaw=head[0], head_pitch=head[1], legs=legs, wave=wave), pos, m, SC)))
+            exhaust(puffs, who, m, pos, vel, power, rnd, model)
+            actors.append((pos, model, m, waving(model, pose(head, (legs[0] * 0.5, legs[1] * 0.5)), wave)))
         # puffs behind both actors, then the actors, then puffs in front
-        draw_puffs(img, glow, puffs, glow_only=True)
-        r3d.draw(img, CAM, [qq for a in actors for qq in a[1]], sprites=sprites(puffs))
+        draw_puffs(img, glow, puffs)
+        for pos, model, m, turn in sorted(actors, key=lambda a: -a[0][2]):
+            cast3d.put(img, CAM, model, pos, m, SC, t=s / 6, turn=turn)
+            if pos[2] < 200: draw_puffs(img, glow, puffs, near=pos[2] - 3 * SC)
         for who, col, lag in (("nyx", (120, 235, 255), 0.0), ("ori", (255, 190, 80), 0.28)):
             u = s - lag
             if 10.3 < u < 11.0:                     # a twinkle where each one vanishes
@@ -329,12 +342,8 @@ def save_apng(seq, path):
 
 
 if __name__ == "__main__":
-    import time; t0 = time.time()
-    still, dglow, pad = make_domes(); print("domes", still.size, round(time.time() - t0), "s")
-    mf = merchant_frames(); print("merchant", len(mf), round(time.time() - t0), "s")
-    bf = bankers_frames(); print("bankers", len(bf), round(time.time() - t0), "s")
-
-    # visitors.apng: 60 s cycle. Merchant from 4 s (his frames start at his 2 s mark), bankers from 24 s
+    mf, bf = merchant_frames(), bankers_frames()
+    # Merchant from 4 s (his frames start at his 2 s mark), bankers from 24 s
     blank = Image.new("RGBA", (VW, VH), (0, 0, 0, 0)); step_ms = 1000 / FPS
     seq = [[blank, 4000]]
     for fr in mf: push(seq, fr, step_ms)
@@ -342,54 +351,3 @@ if __name__ == "__main__":
     for fr in bf: push(seq, fr, step_ms)
     push(seq, blank, 60000 - 24000 - len(bf) * step_ms)
     print("visitors.apng", save_apng(seq, OUT + "/visitors.apng"))
-
-    # domes.apng: the original gentle bob, 5 px over 6 s
-    BOB = 5
-    base = still.quantize(colors=220, method=Image.Quantize.FASTOCTREE).convert("RGBA")
-    cw, ch = base.width, base.height + 2 * BOB
-    dseq = []
-    for i in range(120):
-        o = int(round(BOB * math.sin(i / 20 * 2 * math.pi / 6)))
-        im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0)); im.alpha_composite(base, (0, BOB + o)); push(dseq, im, 50)
-    print("domes.apng", save_apng(dseq, OUT + "/domes.apng"))
-    dglow.save(OUT + "/domes_glow.png")
-    json.dump({"domes": [cw, ch], "glow": [dglow.width, dglow.height, pad]}, open(OUT + "/_v15_sizes.json", "w"))
-
-    # ---- preview: the whole screen at 960x540, both visits back to back ----
-    with contextlib.redirect_stdout(io.StringIO()):
-        import dw_menu_mock as M
-    W, H = 960, 540
-    sky = Image.open(OUT + "/sky.png").convert("RGBA").resize((W, H))
-    ui = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0))
-    bottom = M.logo(ui, 150, 90, 12); bx, bw, bh, gap = 150, 520, 56, 14; y = bottom + 50
-    M.button(ui, bx, y, bw, bh + 8, "Join Da World", "primary", k=3); y += bh + 56
-    for lab in ("Singleplayer", "Multiplayer", "Mods", "Options"): M.button(ui, bx, y, bw, bh, lab); y += bh + gap
-    half = (bw - gap * 2) // 3
-    for i, lab in enumerate(("Player Pack", "Guide", "Quit")): M.button(ui, bx + i * (half + gap), y, half, bh, lab)
-    M.text(ui, 20, 1080 - 34, "Da World Inc.  -  Player pack v1.5", (220, 220, 235))
-    ui = ui.resize((W, H), Image.NEAREST)
-    DW = 560; DH = round(still.height * DW / still.width)
-    dome_s = still.resize((DW, DH), Image.NEAREST); gl = dglow.resize((round(dglow.width * DW / still.width), round(dglow.height * DW / still.width)))
-    DX, DY = 400, 70; gp = round(pad * DW / still.width)
-    rnd = random.Random(3)
-    stars = [(rnd.randrange(W), rnd.randrange(int(H * 0.6)), rnd.choice((1, 1, 2)), rnd.random() * 6.28, rnd.uniform(0.6, 2.2)) for _ in range(200)]
-    clip = [blank] * int(1 * FPS) + mf + [blank] * int(1.5 * FPS) + bf
-    frames = []
-    for i, v in enumerate(clip):
-        t = i / FPS
-        img = sky.copy(); d = ImageDraw.Draw(img, "RGBA")
-        for (sx, sy, sz, ph, sp) in stars:
-            d.rectangle([sx, sy, sx + sz - 1, sy + sz - 1], fill=(255, 255, 255, max(40, int(140 + 110 * math.sin(ph + t * sp)))))
-        o = int(round(BOB * math.sin(t * 2 * math.pi / 6)))
-        img.alpha_composite(gl, (DX - gp, DY - gp + o)); img.alpha_composite(dome_s, (DX, DY + o))
-        img.alpha_composite(v.resize((W, H), Image.NEAREST))
-        img.alpha_composite(ui)
-        frames.append(img.convert("RGB"))
-    if QUICK: frames = frames[::2]
-    pal = frames[int(7 * FPS)].quantize(colors=255, method=Image.Quantize.MEDIANCUT)
-    q = [fr.quantize(palette=pal, dither=Image.Dither.NONE) for fr in frames]
-    q[0].save("previews/dwmenu/title_v15.gif", save_all=True, append_images=q[1:], duration=int(1000 / FPS), loop=0)
-    for name, k in (("merchant", int(7.2 * FPS)), ("bankers_in", len(mf) + int(1.5 * FPS + 2.0 * FPS)),
-                    ("bankers_hover", len(mf) + int(1.5 * FPS + 5.0 * FPS)), ("bankers_off", len(mf) + int(1.5 * FPS + 9.0 * FPS))):
-        frames[min(k, len(frames) - 1)].save("previews/dwmenu/v15_%s.png" % name)
-    print("preview", len(frames), "frames", os.path.getsize("previews/dwmenu/title_v15.gif") // 1024, "KB", round(time.time() - t0), "s")

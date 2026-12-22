@@ -88,6 +88,8 @@ A void gate on a ledge past the spawn island's west edge leads to the Hollow, a 
 - Admins: `/hollowrift status`, `/hollowrift reset`, `/hollowrift unclaim`.
 - Rebuild the datapack with `tools/make_rift_pack.py`.
 
+![The three Rift bosses](images/rift_bosses.png)
+
 ### Skill trees
 
 Five trees, 310 skills in total. When Execute procs, a void beam hits the mob and a crying-obsidian tendril erupts beside it and stabs it (`dw_execute_fx.js`, at most once a second per player; design in `tools/execute_fx.py`). Skill points come at 35% of the default rate, so every level costs about 2.86× the XP.
@@ -123,6 +125,8 @@ A wandering merchant who visits one of the four spawn hubs every other day. Each
 
 The **Hollow Void Guide** explains him, the Rift's bosses and the void gear. Craft it from a book and an amethyst shard.
 
+![The Hollow Void Guide](images/hollow_guide.png)
+
 #### Voidrend
 
 The Merchant is the only source of **Voidrend**, a sword enchantment (it is not in the enchanting table, loot or villager trades). He sells the books in order: I for 20 sigils, II for 35, III for 50, and III again for more swords. Put a book on any sword at an anvil.
@@ -148,11 +152,13 @@ An end-game Silent Gear metal, the strongest in the pack. A **Void Ingot** is fo
 
 Traits: Malleable V and Void Ward (saves you from falling into the void); the rod adds Hard V. It works in the Metal Alloyer: an alloy is the average of its metals times synergy, which drops with the rarity gap, so **Uru + Void** (about 45 damage) is the best alloy in the pack, while Void + Unobtainium (about 41) is worse than pure Void. These alloy numbers are estimates from Silent Gear's formula.
 
-The Void Ingot is a new item, so it needs `dw_villagers.js` version 4 (player pack v1.7). `tools/make_void_metal_pack.py` builds `VoidMetal.zip`; `tools/void_metal_mock.py` draws the ingot and the previews.
+The Void Ingot comes from the Hollow Void mod. `tools/make_void_metal_pack.py` builds `VoidMetal.zip`; `tools/void_metal_mock.py` draws the ingot and the previews.
 
 ### The Void Scythe
 
 A legendary scythe forged from the Void Metal: a 3D model with a black hole at the joint of blade and snath.
+
+![The Void Scythe](images/void_scythe.png)
 
 It is forged in the Star Forge from 6 Void Ingots, 2 Hollow Seals, 2 Hollow Marks, the relics of all three Rift bosses and 1 Cosmic Singularity. With its ingots that is 14 Marks and 64 Sigils. Ingots and scythes made before Hollow Void 1.2.0 stay as they are.
 
@@ -170,7 +176,7 @@ It's a sword-type item, so Apotheosis can roll affixes on it, and its skills sca
 - A kill pulls the mob's soul into a floating void block that implodes; while it's held, motes spiral into the black hole and purple pixels stream off the blade.
 - Skills never hurt players, pets, villagers, armor stands or the Hollow Rift's entities, and never break blocks. The action bar shows cooldowns and when a skill is ready.
 
-The moving blocks are block display entities animated by the server, so players need nothing extra to see them. The item is registered by `dw_villagers.js` version 5 (player pack v1.8); its 3D model came in player pack v1.9: 35 cuboids, with the edge, crack, disk and photon ring full-bright (NeoForge's per-element light) and animated textures (the crack pulses toward the tip, the disk turns). `tools/make_voidscythe_model.py` writes the model and textures from the parts in `tools/voidscythe_3d_mock.py`, which also renders the animated preview; `tools/voidscythe_mock.py` drew the first design sheets.
+The moving blocks are block display entities animated by the server, so players need nothing extra to see them. The scythe is part of the Hollow Void mod. Its 3D model has 35 cuboids, with the edge, crack, disk and photon ring full-bright (NeoForge's per-element light) and animated textures (the crack pulses toward the tip, the disk turns). `tools/make_voidscythe_model.py` writes the model and textures from the parts in `tools/voidscythe_3d_mock.py`, which also renders the animated preview; `tools/voidscythe_mock.py` drew the first design sheets.
 
 ### Da World menus
 
@@ -203,7 +209,17 @@ Our own machines mod, part tech and part magic. You need it to join; the player 
 
 The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Starwrought Guide explains everything in order, and JEI shows the whole machine on its recipe pages. A chapter of 38 quests in the quest book's Tech group gives small rewards along the way; its files are in `server/config/`. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
 
-![Starwrought machines](images/starwrought.png)
+The first machines: the Star Sieve, Solar Kiln, Meteor Drill and Biodome.
+
+![The first machines](images/starwrought_early.png)
+
+Mid game and later:
+
+![The later machines](images/starwrought.png)
+
+The guide book, the Star Forge, cosmic armor and the quests:
+
+![Guide, Star Forge, cosmic armor and quests](images/starwrought_more.png)
 
 ## Repository layout
 

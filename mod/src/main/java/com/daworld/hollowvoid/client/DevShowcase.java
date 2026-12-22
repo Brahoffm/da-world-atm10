@@ -28,7 +28,7 @@ public final class DevShowcase {
         if (!Boolean.getBoolean("dwquests.showcase")) return;
         NeoForge.EVENT_BUS.addListener(DevShowcase::tick);
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.client.event.RenderFrameEvent.Post e) -> {
-            if (capturing) shot("swing_" + String.format("%03d", frameNo++));
+            if (capturing && (tt < 0 || frameNo++ % 12 == 0)) shot((tt < 0 ? "swing_" : "loading_") + String.format("%03d", tt < 0 ? frameNo++ : frameNo));
         });
     }
 
@@ -57,6 +57,18 @@ public final class DevShowcase {
         if ((t - 60) % 12 == 10) shot("guide_" + String.format("%02d", c) + "_" + k);
     }
 
+    private static int tt = -1;
+    /** -PdwShowcase=title: the pack's title screen for one round of its visitors, then its loading screen (needs FancyMenu and the pack's config in run/) */
+    static void title(Minecraft mc) {
+        if (tt < 0 && (mc.getOverlay() != null || mc.screen == null || ++wait < 40)) return;
+        tt++;
+        mc.getToasts().clear();
+        if (tt == 0) { mc.options.onboardAccessibility = false; mc.getWindow().setWindowed(1920, 1080); mc.options.guiScale().set(2); mc.resizeDisplay(); mc.setScreen(new net.minecraft.client.gui.screens.TitleScreen()); }
+        if (tt >= 40 && tt < 840 && tt % 8 == 0) shot("title_" + String.format("%04d", tt));
+        if (tt == 860) { capturing = true; mc.reloadResourcePacks(); }
+        if (tt > 880 && mc.getOverlay() == null) mc.stop();
+    }
+
     static void shot(String name) {
         Minecraft mc = Minecraft.getInstance();
         Screenshot.grab(mc.gameDirectory, "dw_" + name + ".png", mc.getMainRenderTarget(), msg -> HollowVoid.LOG.info("showcase: {}", msg.getString()));
@@ -64,9 +76,15 @@ public final class DevShowcase {
 
     static void tick(ClientTickEvent.Post event) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.player == null || mc.level == null) { world(mc); return; }
-        t++;
         mc.options.pauseOnLostFocus = false;
+        if ("title".equals(System.getProperty("dwquests.showcaseMode"))) { title(mc); return; }
+        if (mc.player == null || mc.level == null) { world(mc); return; }
+        if (t < 0) {                                  // big, clean pictures: no tutorial hints, no advancement or recipe pop-ups
+            mc.getTutorial().setStep(net.minecraft.client.tutorial.TutorialSteps.NONE);
+            mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(3); mc.resizeDisplay();
+        }
+        mc.getToasts().clear();
+        t++;
         if ("menu".equals(System.getProperty("dwquests.showcaseMode"))) { menu(mc); return; }
         if ("devourer".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); DevBossShowcase.devourer(mc, t); return; }
         if ("echo".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); DevBossShowcase.echo(mc, t); return; }
