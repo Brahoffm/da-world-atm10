@@ -41,8 +41,10 @@ public class UpdatesScreen extends Screen {
         int w = W - 30;
         for (PackUpdates.Release r : PackUpdates.releases()) {
             boolean newer = PackUpdates.compare(r.tag(), PackUpdates.installed()) > 0, mine = PackUpdates.compare(r.tag(), PackUpdates.installed()) == 0;
-            String tagLine = r.name() + "   " + r.date() + (mine ? "   (you have this)" : newer ? "   NEW" : "");
-            out.add(new Row(Component.literal(tagLine).getVisualOrderText(), newer ? GOLD_L : mine ? GREEN : ICEL, 0, false));
+            int titleCol = newer ? GOLD_L : mine ? GREEN : ICEL;
+            for (FormattedCharSequence part : font().split(Component.literal(r.name()), w)) out.add(new Row(part, titleCol, 0, false));
+            String sub = r.date() + (mine ? "  -  you have this" : newer ? "  -  NEW" : "");
+            out.add(new Row(Component.literal(sub).getVisualOrderText(), mine ? GREEN : newer ? GOLD : DIM, 4, false));
             for (String l : r.lines()) {
                 boolean head = l.startsWith("#");
                 String s = head ? l.substring(1) : l;

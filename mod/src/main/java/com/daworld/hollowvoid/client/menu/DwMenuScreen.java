@@ -291,9 +291,9 @@ public class DwMenuScreen extends Screen {
     void serverButtons(GuiGraphics g) {
         int x = x0, y = y0;
         if (page.equals("home")) header(g, x + RX0, y + 152, RX1 - RX0, "SERVER", GOLD);
-        buttons.add(x + RX0, y + 164, 58, 20, "Rules", new ItemStack(Items.WRITABLE_BOOK), Kind.NAVY, page.equals("rules"), () -> page = "rules");
-        buttons.add(x + RX0 + 62, y + 164, 58, 20, PackUpdates.outdated() ? "Update!" : "Updates", new ItemStack(Items.PAPER), PackUpdates.outdated() ? Kind.GOLD : Kind.NAVY, () -> minecraft.setScreen(new UpdatesScreen(this)));
-        buttons.add(x + RX0 + 124, y + 164, RX1 - RX0 - 124, 20, "Jobs", new ItemStack(Items.EMERALD), Kind.NAVY, page.equals("jobs"), () -> page = "jobs");
+        buttons.add(x + RX0, y + 164, 54, 20, "Rules", new ItemStack(Items.WRITABLE_BOOK), Kind.NAVY, page.equals("rules"), () -> page = "rules");
+        buttons.add(x + RX0 + 57, y + 164, 66, 20, PackUpdates.outdated() ? "Update!" : "Updates", new ItemStack(Items.PAPER), PackUpdates.outdated() ? Kind.GOLD : Kind.NAVY, () -> minecraft.setScreen(new UpdatesScreen(this)));
+        buttons.add(x + RX0 + 126, y + 164, RX1 - RX0 - 126, 20, "Jobs", new ItemStack(Items.EMERALD), Kind.NAVY, page.equals("jobs"), () -> page = "jobs");
     }
 
     void pageHead(GuiGraphics g, String title) {

@@ -17,16 +17,16 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.1'
+$PackVersion = '2.1.1'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $required = @(
-    @{ Name = 'Da World: Hollow Void 1.1.0 (the menus, the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.1.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.1/dwquests-1.1.0.jar';
-       Sha512 = '8929623c15a494266bf6f0f5c16691424a9cf4e404dc0b9cba283b95d1fc0620ec2546f1f3e21c903247c3def046332e48f642306299b958a9718752152a2eb1' },
+    @{ Name = 'Da World: Hollow Void 1.1.1 (the menus, the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.1.1.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.1.1/dwquests-1.1.1.jar';
+       Sha512 = '4fb874f3df4e4373a41421887e048e248b8814e46f58d5b72fd01e0969454089452561323dbfbdd44b9a51219b0d09fbd390ae38a5107bdcf75b688d70005877' },
     @{ Name = 'Create Slice & Dice 4.3.4'; Prefix = 'sliceanddice-'; File = 'sliceanddice-4.3.4-neoforge.jar';
        Url = 'https://mediafilez.forgecdn.net/files/8929/365/sliceanddice-4.3.4-neoforge.jar';
        Sha512 = '18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3' },
