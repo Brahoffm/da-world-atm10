@@ -148,7 +148,7 @@ public final class LateTests {
         int n = held(m, Reg.ESSENCE.get()); check(h, n >= 6 && n <= 9, n + " essence"); check(h, held(m, Reg.MATTER_ITEM.get()) >= 24, "Void Matter"); eq(h, 0, held(m, Reg.HEART.get()), "hearts left"); h.succeed();
     }
     @GameTest(template = "arena") public static void forgeMakesEveryPattern(GameTestHelper h) {
-        ForgeBE m = built(h, Reg.FORGE.get(), Direction.SOUTH); var all = h.getLevel().getRecipeManager().getAllRecipesFor(Reg.FORGING.get()); eq(h, 7, all.size(), "patterns");
+        ForgeBE m = built(h, Reg.FORGE.get(), Direction.SOUTH); var all = h.getLevel().getRecipeManager().getAllRecipesFor(Reg.FORGING.get()); eq(h, net.neoforged.fml.ModList.get().isLoaded("dwquests") ? 9 : 7, all.size(), "patterns");
         for (var r : all) {
             ForgeRecipe f = r.value(); for (int k = 0; k < 81; k++) { ItemStack[] i = f.at(k).getItems(); m.items.setStackInSlot(k, i.length == 0 ? ItemStack.EMPTY : i[0].copyWithCount(1)); }
             for (int i = 0; i < f.time(); i++) { if (i % 100 == 0) full(m); m.serverTick(); }

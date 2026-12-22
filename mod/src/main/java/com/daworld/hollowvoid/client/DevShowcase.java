@@ -39,6 +39,24 @@ public final class DevShowcase {
         srv.execute(() -> { ServerPlayer p = srv.getPlayerList().getPlayer(mc.player.getUUID()); if (p != null) job.accept(p); });
     }
 
+    private static boolean made; private static int wait;
+    /** a flat world to take the pictures in, when there is none yet */
+    static void world(Minecraft mc) {
+        if (made || mc.getOverlay() != null || mc.screen == null || mc.getSingleplayerServer() != null || new java.io.File(mc.gameDirectory, "saves/showcase").exists() || ++wait < 60) return;
+        made = true; mc.options.onboardAccessibility = false;
+        mc.createWorldOpenFlows().createFreshLevel("showcase", new net.minecraft.world.level.LevelSettings("showcase", GameType.CREATIVE, false, net.minecraft.world.Difficulty.PEACEFUL, true, new net.minecraft.world.level.GameRules(), net.minecraft.world.level.WorldDataConfiguration.DEFAULT),
+                new net.minecraft.world.level.levelgen.WorldOptions(1, false, false), r -> r.registryOrThrow(net.minecraft.core.registries.Registries.WORLD_PRESET).getHolderOrThrow(net.minecraft.world.level.levelgen.presets.WorldPresets.FLAT).value().createWorldDimensions(), new net.minecraft.client.gui.screens.TitleScreen());
+    }
+    /** -PdwShowcase=guide: every page of the guide book */
+    static void guide(Minecraft mc) {
+        if (t == 5) { mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(3); mc.resizeDisplay(); }
+        if (t < 60) return;
+        int k = (t - 60) / 12, c = 0; while (c < HollowGuideScreen.chapters().size() && k >= HollowGuideScreen.pages(c)) k -= HollowGuideScreen.pages(c++);
+        if (c >= HollowGuideScreen.chapters().size()) { mc.stop(); return; }
+        if ((t - 60) % 12 == 0) HollowGuideScreen.open(c, k);
+        if ((t - 60) % 12 == 10) shot("guide_" + String.format("%02d", c) + "_" + k);
+    }
+
     static void shot(String name) {
         Minecraft mc = Minecraft.getInstance();
         Screenshot.grab(mc.gameDirectory, "dw_" + name + ".png", mc.getMainRenderTarget(), msg -> HollowVoid.LOG.info("showcase: {}", msg.getString()));
@@ -46,7 +64,7 @@ public final class DevShowcase {
 
     static void tick(ClientTickEvent.Post event) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.player == null || mc.level == null) return;
+        if (mc.player == null || mc.level == null) { world(mc); return; }
         t++;
         mc.options.pauseOnLostFocus = false;
         if ("menu".equals(System.getProperty("dwquests.showcaseMode"))) { menu(mc); return; }
@@ -54,6 +72,7 @@ public final class DevShowcase {
         if ("echo".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); DevBossShowcase.echo(mc, t); return; }
         if ("bosses".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); DevBossShowcase.tick(mc, t); return; }
         if ("shop".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); shop(mc); return; }
+        if ("guide".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); guide(mc); return; }
         if ("merchant".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); merchant(mc); return; }
         if (t >= 276 && t < 400 && (t - 276) % 4 == 0) shot("idle_" + String.format("%03d", t - 276));
         if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null);
@@ -262,7 +281,7 @@ public final class DevShowcase {
                 com.daworld.hollowvoid.merchant.MerchantVisits.place(lvl, new net.minecraft.core.BlockPos(mx, my, mz + 3), 180f);
             }); }
             case 60 -> server(p -> com.daworld.hollowvoid.merchant.MerchantShop.talk(p, com.daworld.hollowvoid.merchant.MerchantVisits.merchant(p.getServer())));
-            case 122 -> at(mc, 280, 34 + 7 * 20 + 8);                 // hover the Void Mantle
+            case 122 -> at(mc, 280, 33 + (com.daworld.hollowvoid.merchant.MerchantData.SHOP.size() - 1) * 18 + 8);                 // hover the Void Mantle
             case 130 -> shot("1_hover_mantle");
             case 134 -> at(mc, 156, 70);                              // hover his request
             case 138 -> shot("2_hover_request");
@@ -276,10 +295,10 @@ public final class DevShowcase {
             case 204 -> press(mc, 60, 100);
             case 206 -> release(mc);
             case 214 -> shot("6_after_tree");
-            case 224 -> at(mc, 260, 34 + 8);                          // hold the Veil of the Hollow to buy it
-            case 226 -> press(mc, 260, 34 + 8);
+            case 224 -> at(mc, 260, 33 + 8);                          // hold the Veil of the Hollow to buy it
+            case 226 -> press(mc, 260, 33 + 8);
             case 250 -> release(mc);
-            case 266 -> { at(mc, 260, 34 + 7 * 20 + 8); press(mc, 260, 34 + 7 * 20 + 8); }   // the Mantle: too dear
+            case 266 -> { at(mc, 260, 33 + (com.daworld.hollowvoid.merchant.MerchantData.SHOP.size() - 1) * 18 + 8); press(mc, 260, 33 + (com.daworld.hollowvoid.merchant.MerchantData.SHOP.size() - 1) * 18 + 8); }   // the Mantle: too dear
             case 268 -> shot("7_cant_afford");
             case 270 -> release(mc);
             case 290 -> shot("8_end");

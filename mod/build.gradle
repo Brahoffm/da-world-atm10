@@ -127,6 +127,8 @@ configurations {
 }
 
 dependencies {
+    // dev only: -PdwStarwrought=path/to/starwrought.jar runs with our machines mod, which moves the Void Ingot and Scythe to its Star Forge
+    if (project.hasProperty('dwStarwrought')) localRuntime files(project.dwStarwrought)
     implementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
     // Example optional mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime

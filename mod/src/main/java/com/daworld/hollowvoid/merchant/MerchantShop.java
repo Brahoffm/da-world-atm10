@@ -147,6 +147,7 @@ public final class MerchantShop {
             case "veil" -> run(s, "give " + n + " minecraft:leather_helmet[minecraft:dyed_color={rgb:1446436,show_in_tooltip:false},minecraft:unbreakable={show_in_tooltip:false},"
                     + "minecraft:custom_name=" + snbt(json("Veil of the Hollow", "dark_purple", false)) + "," + loreOf("veil") + "]");
             case "pearl" -> run(s, "give " + n + " gateways:gate_pearl[gateways:gateway=\"dwquests:hollow_gate\"]");
+            case "seal" -> run(s, "give " + n + " dwquests:hollow_seal");
             case "blade" -> run(s, "give " + n + " dwquests:emptiness[minecraft:unbreakable={}," + loreOf("blade") + "]");
             case "mantle" -> {
                 if (pd.getBoolean("dw_mantle")) return "The dark already clings to you.";
@@ -217,12 +218,13 @@ public final class MerchantShop {
         Item it = item(id);
         return new ItemStack(it == Items.AIR ? fallback : it, Math.max(1, Math.min(99, count)));
     }
-    static ItemStack wareIcon(String id) {
+    public static ItemStack wareIcon(String id) {
         return switch (id) {
             case "veil" -> { ItemStack s = new ItemStack(Items.LEATHER_HELMET); s.set(DataComponents.DYED_COLOR, new DyedItemColor(1446436, false)); yield s; }
             case "room" -> new ItemStack(Items.FILLED_MAP);
             case "pearl" -> stack("gateways:gate_pearl", Items.ENDER_PEARL, 1);
             case "title" -> new ItemStack(Items.NAME_TAG);
+            case "seal" -> stack("dwquests:hollow_seal", Items.AMETHYST_SHARD, 1);
             case "blade" -> stack("dwquests:emptiness", Items.NETHERITE_SWORD, 1);
             case "hourglass" -> stack("tiab:time_in_a_bottle", Items.CLOCK, 1);
             case "mantle" -> { ItemStack s = new ItemStack(Items.ECHO_SHARD); s.set(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true); yield s; }

@@ -10,7 +10,7 @@ import net.neoforged.neoforge.client.event.RegisterItemDecorationsEvent;
 /** Client-only setup: the scythe's two cooldowns drawn over its slot (Void Harvest as a violet sweep, Rift Step as a bar). */
 public final class ClientSetup {
     public static void init(IEventBus modBus) { modBus.addListener(ClientSetup::decorations); modBus.addListener(ScytheHand::register); ScytheSwingFx.init(); com.daworld.hollowvoid.client.menu.DwKeys.init(modBus);
-        com.daworld.hollowvoid.merchant.MerchantNet.clientShow = MerchantScreen::show;
+        com.daworld.hollowvoid.merchant.MerchantNet.clientShow = MerchantScreen::show; com.daworld.hollowvoid.HollowGuideItem.open = HollowGuideScreen::open;
         modBus.addListener((net.neoforged.neoforge.client.event.EntityRenderersEvent.RegisterRenderers e) -> e.registerEntityRenderer(ModRegistry.HOLLOW_MERCHANT.get(), HollowMerchantRenderer::new));
         modBus.addListener(com.daworld.hollowvoid.client.rift.RiftRenderers::register); }
 

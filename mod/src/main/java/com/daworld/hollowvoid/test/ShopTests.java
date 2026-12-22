@@ -99,6 +99,32 @@ public final class ShopTests {
         done(h);
     }
 
+    /** every page of the guide book has its text, and the book can be made */
+    @GameTest(template = "arena", timeoutTicks = 10)
+    public static void guideIsWhole(GameTestHelper h) {
+        var lang = net.minecraft.locale.Language.getInstance(); var pages = java.util.Map.of("start", 2, "merchant", 1, "sigils", 1, "wares", 1, "rift", 2, "unmade", 2, "devourer", 2, "echo", 2, "voidrend", 2);
+        pages.forEach((id, n) -> { for (int i = 1; i <= n; i++) ScytheTests.check(h, lang.has("dwquests.guide." + id + "." + i) && lang.has("dwquests.guide." + id), "no text for " + id + " " + i); });
+        for (String k : new String[]{"metal.1", "metal.1.table", "scythe.1", "scythe.1.table", "scythe.2", "scythe.3", "stage.1", "stage.2", "stage.3"}) ScytheTests.check(h, lang.has("dwquests.guide." + k), "no text for " + k);
+        ScytheTests.check(h, h.getLevel().getRecipeManager().byKey(net.minecraft.resources.ResourceLocation.parse("dwquests:hollow_guide")).isPresent(), "no recipe for the guide"); h.succeed();
+    }
+
+    /** with Starwrought he sells the Hollow Seal and seeks its items, and its Star Forge makes the ingot and the scythe */
+    @GameTest(template = "arena", timeoutTicks = 40)
+    public static void shopWithStarwrought(GameTestHelper h) {
+        ServerPlayer p = setup(h, 12.5); var rm = h.getLevel().getRecipeManager(); boolean on = MerchantData.STARWROUGHT;
+        KubeData.player(p).putInt("dw_sigils", 15);
+        eq(h, on ? "null" : "I have no such thing.", String.valueOf(MerchantShop.buy(p, "seal")), "buying a seal");
+        eq(h, on ? 1 : 0, h.getLevel().getServer().getPlayerList().getPlayers().stream().mapToInt(q -> MerchantShop.countHeld(q, "dwquests:hollow_seal")).sum(), "seals"); eq(h, on ? 7 : 15, MerchantShop.sigils(p), "sigils left");
+        if (on) eq(h, "You need 8 sigils. You hold 7.", MerchantShop.buy(p, "seal"), "a second seal");
+        for (String n : new String[]{"void_ingot", "void_scythe"}) eq(h, on, rm.byKey(net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("dwquests", "forging/" + n)).isPresent(), n + " in the Star Forge");
+        for (var t : MerchantData.TIERS) for (var r : t.items()) if (r.id().startsWith("starwrought:")) {
+            var i = net.minecraft.core.registries.BuiltInRegistries.ITEM.getOptional(net.minecraft.resources.ResourceLocation.parse(r.id()));
+            ScytheTests.check(h, i.isPresent(), "unknown " + r.id()); eq(h, r.name(), new ItemStack(i.get()).getHoverName().getString(), "name of " + r.id());
+        }
+        eq(h, MerchantData.SHOP.size(), MerchantShop.state(p, "open", "").getList("wares", Tag.TAG_COMPOUND).size(), "wares"); eq(h, on ? 9 : 8, MerchantData.SHOP.size(), "wares in all");
+        done(h);
+    }
+
     /** the same request and hub as the old script for the same day */
     @GameTest(template = "arena", timeoutTicks = 10)
     public static void shopSameMathsAsScript(GameTestHelper h) {
@@ -108,7 +134,7 @@ public final class ShopTests {
         eq(h, 0.9372281604446471, r.next(), "second roll for day 20440");
         eq(h, 2, MerchantData.hubIndex(20440), "hub for day 20440");
         var q = MerchantData.requestFor(20443);       // roll 52.3 -> Offering; 0.6568 * 10 -> item 6
-        eq(h, "mekanism:pellet_polonium", q.req().id(), "request for day 20443");
+        eq(h, MerchantData.STARWROUGHT ? "mekanism:supercharged_coil" : "mekanism:pellet_polonium", q.req().id(), "request for day 20443");   // 12 offerings with Starwrought
         h.succeed();
     }
 }

@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "starwrought"
+    }
+  ],
+  "type": "starwrought:forging",
+  "pattern": [
+    "  V  ",
+    " EVE ",
+    "VMSMV",
+    "VRKRV",
+    " EVE ",
+    "  V  "
+  ],
+  "key": {
+    "V": {
+      "item": "starwrought:void_alloy"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "M": {
+      "item": "dwquests:hollow_mark"
+    },
+    "S": {
+      "item": "dwquests:hollow_seal"
+    },
+    "R": {
+      "item": "starwrought:rift_essence"
+    },
+    "K": {
+      "item": "starwrought:star_core"
+    }
+  },
+  "result": {
+    "id": "dwquests:void_ingot",
+    "count": 1
+  },
+  "time": 600,
+  "power": 20000
+}

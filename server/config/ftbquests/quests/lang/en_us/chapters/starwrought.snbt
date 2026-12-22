@@ -1,5 +1,6 @@
 {
 	chapter.76F924C7A725FD7B.title: "Starwrought"
+	quest.10B770F68FAB91D0.quest_desc: ["The Hollow Merchant sells it for 8 &6Sigils&r. Bring him what he seeks, and beat the weekly boss, to earn them."]
 	quest.10E9A4BF5C5C2EEC.quest_desc: ["Gathers dropped items within 16 blocks, and sorts them into chests."]
 	quest.146267187A71BEB1.quest_desc: ["Shakes ores and &6Stardust&r out of cobblestone, gravel or sand. It works without power, only slower."]
 	quest.146BED1E944F4997.quest_desc: ["The &bAlloy Fuser&r melts up to three things together. It opens up everything that follows."]
@@ -11,6 +12,8 @@
 	quest.1B75878010297C1A.quest_desc: ["Runes make a machine faster, cheaper to run or luckier. Each machine has room for three."]
 	quest.1B75878010297C1A.title: "Runes"
 	quest.311455317836DD7D.quest_desc: ["Crushes thousands of one material into a singularity. Compressed blocks count for everything in them."]
+	quest.3632BA0EBB5C4BC1.quest_desc: ["Six Void Ingots, a relic of every Rift boss and a Cosmic Singularity. Keep one of each relic for it."]
+	quest.3632BA0EBB5C4BC1.title: "&5The Void Scythe"
 	quest.36EA22A80502820B.quest_desc: ["The &dVoid Collector&r pulls Void Matter out of nothing. It is slow, so start early, and give it Speed and Fortune Runes."]
 	quest.36EA22A80502820B.title: "&dVery late game"
 	quest.3702CD5A3CA8FAA8.quest_desc: ["Turns the relics of the Rift bosses into &dRift Essence&r and more. A Nether Star works too, but rarely gives Essence."]
@@ -38,6 +41,7 @@
 	quest.5DF2285E881038FF.quest_desc: ["All four pieces of cosmic armour. There is nothing left to build, only things to do with it."]
 	quest.5DF2285E881038FF.title: "&dStarwrought"
 	quest.5F4ADF47E8B7E63D.quest_desc: ["Calls stars down on monsters, and never on players or pets."]
+	quest.7001BF3E1E4B8F04.quest_desc: ["Forged in the Star Forge, with a Hollow Seal, two Hollow Marks and Rift Essence. The strongest metal there is."]
 	quest.7498E52DEC3F7C49.quest_desc: ["Turn Copper Casings into Stellar Casings, for the next two big machines."]
 	quest.7498E52DEC3F7C49.title: "Stellar blocks"
 	quest.7617FFF022E524C4.quest_desc: ["A tiny star that never goes out. The strongest machines are built around one."]

@@ -367,7 +367,7 @@ public class MerchantScreen extends Screen {
         if (hover) for (int k = 0; k < 4; k++) { float a = t * 0.3f + k * Mth.HALF_PI; dot(g, cx + Mth.cos(a) * 44, by0 + 9 + Mth.sin(a) * 12, GLOW); }
     }
 
-    static final int CX = 216, CY = 34, CW = 136, CH = 19;
+    static final int CX = 216, CY = 33, CW = 136, CH = 17;
 
     int cardAt(double mx, double my) {
         for (int i = 0; i < wareList().size(); i++) if (in(mx, my, CX - 3, CY + i * (CH + 1), CX + CW + 1, CY + i * (CH + 1) + CH - 1)) return i;
@@ -392,19 +392,19 @@ public class MerchantScreen extends Screen {
             float hold = holdCard == i ? Mth.clamp((t - holdStart) / HOLD_BUY, 0, 1) : 0;
             if (hold > 0) g.fill(x + 1, y + 1, x + 1 + (int) ((CW - 1) * hold), y + CH - 1, 0x88783CC8);
             if (i == flashCard && t - flashAt < 12) g.fill(x + 1, y + 1, x + CW, y + CH - 1, argb((int) (180 * (1 - (t - flashAt) / 12)), 220, 190, 255));
-            g.renderItem(stack(c.getCompound("icon")), x + 2, y + 1);
+            g.renderItem(stack(c.getCompound("icon")), x + 2, y);
             boolean can = ok || owned;
             String cost = owned ? "owned" : String.valueOf(c.getInt("cost"));
             int cw = font.width(cost);
             String name = c.getString("name"), fit = font.plainSubstrByWidth(name, CW - 21 - cw - (owned ? 10 : 20));
             if (!fit.equals(name)) fit = font.plainSubstrByWidth(name, CW - 21 - cw - (owned ? 10 : 20) - font.width("..")).trim() + "..";
-            text(g, fit, x + 21, y + 6, owned ? GRAY : can ? WHITE : 0xFFAAA0B9);
-            text(g, cost, x + CW - (owned ? 4 : 14) - cw, y + 6, owned ? 0xFF8C7AAA : sigils >= c.getInt("cost") ? GOLD_L : RED);
-            if (!owned) sigilPip(g, x + CW - 11, y + 5);
+            text(g, fit, x + 21, y + 5, owned ? GRAY : can ? WHITE : 0xFFAAA0B9);
+            text(g, cost, x + CW - (owned ? 4 : 14) - cw, y + 5, owned ? 0xFF8C7AAA : sigils >= c.getInt("cost") ? GOLD_L : RED);
+            if (!owned) sigilPip(g, x + CW - 11, y + 4);
         }
     }
 
-    void sigilPip(GuiGraphics g, int x, int y) {
+    static void sigilPip(GuiGraphics g, int x, int y) {
         g.fill(x + 2, y, x + 6, y + 8, GOLD_D); g.fill(x, y + 2, x + 8, y + 6, GOLD_D);
         g.fill(x + 2, y + 1, x + 6, y + 7, GOLD); g.fill(x + 1, y + 2, x + 7, y + 6, GOLD);
         g.fill(x + 3, y + 3, x + 5, y + 5, VIOL);

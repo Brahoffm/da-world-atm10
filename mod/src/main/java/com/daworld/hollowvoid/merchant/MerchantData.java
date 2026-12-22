@@ -1,6 +1,9 @@
 package com.daworld.hollowvoid.merchant;
 
+import net.neoforged.fml.ModList;
+
 import java.time.LocalDate;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
@@ -11,8 +14,12 @@ public final class MerchantData {
     public record Ware(String id, int cost, String name, String desc, int level) {}
     public record Request(int tier, Req req) {}
 
+    /** with our machines mod he also seeks what it makes, and sells the Hollow Seal its Star Forge needs */
+    public static final boolean STARWROUGHT = ModList.get().isLoaded("starwrought");
+    @SafeVarargs private static <T> List<T> plus(List<T> base, T... ours) { List<T> l = new ArrayList<>(base); if (STARWROUGHT) l.addAll(List.of(ours)); return List.copyOf(l); }
+
     public static final List<Tier> TIERS = List.of(
-            new Tier("Offering", 1, 55, List.of(
+            new Tier("Offering", 1, 55, plus(List.of(
                     new Req(8, "mysticalagriculture:supremium_ingot", "Supremium Ingot"),
                     new Req(4, "mekanism:ultimate_control_circuit", "Ultimate Control Circuit"),
                     new Req(1, "ae2:cell_component_256k", "256k ME Storage Component"),
@@ -22,21 +29,28 @@ public final class MerchantData {
                     new Req(16, "mekanism:pellet_polonium", "Polonium Pellet"),
                     new Req(2, "mekanism:supercharged_coil", "Supercharged Coil"),
                     new Req(8, "justdirethings:eclipsealloy_ingot", "Eclipse Alloy Ingot"),
-                    new Req(1, "irons_spellbooks:legendary_ink", "Legendary Ink"))),
-            new Tier("Tribute", 2, 30, List.of(
+                    new Req(1, "irons_spellbooks:legendary_ink", "Legendary Ink")),
+                    new Req(16, "starwrought:stellar_alloy", "Stellar Alloy Ingot"),
+                    new Req(4, "starwrought:star_core", "Star Core"))),
+            new Tier("Tribute", 2, 30, plus(List.of(
                     new Req(4, "mysticalagriculture:awakened_supremium_ingot", "Awakened Supremium Ingot"),
                     new Req(4, "mysticalagradditions:insanium_ingot", "Insanium Ingot"),
                     new Req(1, "powah:energy_cell_nitro", "Nitro Energy Cell"),
                     new Req(4, "mekanism:sps_casing", "SPS Casing"),
                     new Req(4, "allthemodium:unobtainium_ingot", "Unobtainium Ingot"),
                     new Req(1, "modern_industrialization:quantum_helmet", "Quantum Helmet"),
-                    new Req(1, "mekanism:qio_drive_supermassive", "Supermassive QIO Drive"))),
-            new Tier("Rare tribute", 3, 15, List.of(
+                    new Req(1, "mekanism:qio_drive_supermassive", "Supermassive QIO Drive")),
+                    new Req(8, "starwrought:void_alloy", "Void Alloy Ingot"),
+                    new Req(4, "starwrought:void_crystal", "Void Crystal"))),
+            new Tier("Rare tribute", 3, 15, plus(List.of(
                     new Req(1, "draconicevolution:chaotic_core", "Chaotic Core"),
                     new Req(1, "mekanism:pellet_antimatter", "Antimatter Pellet"),
-                    new Req(1, "megacells:cell_component_256m", "256M MEGA Storage Component"))));
+                    new Req(1, "megacells:cell_component_256m", "256M MEGA Storage Component")),
+                    new Req(1, "starwrought:diamond_singularity", "Diamond Singularity"),
+                    new Req(1, "starwrought:stardust_singularity", "Stardust Singularity"))));
 
-    public static final List<Ware> SHOP = List.of(
+    public static final Ware SEAL = new Ware("seal", 8, "Hollow Seal", "For the Void Ingot and the Void Scythe", 0);
+    public static final List<Ware> SHOP = plus(List.of(
             new Ware("veil", 2, "Veil of the Hollow", "Cosmetic hood", 0),
             new Ware("room", 5, "Room in the Dark", "+1 home, +25 claimable chunks (up to 3 times)", 0),
             new Ware("pearl", 8, "Rift Pearl", "Opens the Hollow Gate fight", 0),
@@ -44,7 +58,7 @@ public final class MerchantData {
             new Ware("voidrend", 20, "Voidrend I", "Sword enchant: hits charge a void slash", 1),
             new Ware("blade", 22, "Emptiness", "The Hollow Blade: 10 attack damage, unbreakable", 0),
             new Ware("hourglass", 36, "Hourglass of the Unmade", "A Time in a Bottle", 0),
-            new Ware("mantle", 100, "The Void Mantle", "Void tendrils and a black hole crown. Cosmetic.", 0));
+            new Ware("mantle", 100, "The Void Mantle", "Void tendrils and a black hole crown. Cosmetic.", 0)), SEAL).stream().sorted(java.util.Comparator.comparingInt(Ware::cost)).toList();
     static final int[] VR_COST = {20, 35, 50};
     static final String[] VR_NUM = {"I", "II", "III"}, VR_DMG = {"150%", "200%", "250%"};
     static final List<String> VR_DESC = List.of("Hits charge it 10% each; at full, the next hit", "unleashes a void slash 20 blocks forward,", "up to 5 blocks wide.");
@@ -52,6 +66,7 @@ public final class MerchantData {
             "veil", "Wear his face. Wear nothing.", "room", "The dark is roomier than it looks.",
             "pearl", "Something waits on the other side. It is not me.", "title", "Let them see where you have been.",
             "blade", "The edge isn't sharp. It just isn't there.", "hourglass", "Time runs differently where nothing was ever made.",
+            "seal", "Set it in the fire. The fire will know whose it is.",
             "mantle", "I have never worn anything. The dark has always wanted to be worn.", "voidrend", "Cut, and the nothing follows the cut.");
 
     public static final List<String> TREES = List.of("combat", "mining", "movement", "energy", "farming");

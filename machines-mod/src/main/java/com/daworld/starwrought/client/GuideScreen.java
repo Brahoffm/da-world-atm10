@@ -65,6 +65,9 @@ public final class GuideScreen extends Screen {
                     new Chapter("star_forge", Reg.FORGE, Reg.FORGE.get(), 1, pattern(), "star_forge"),
                     new Chapter("hollow_reactor", Reg.REACTOR, Reg.REACTOR.get(), 1, some(Reg.MATTER_ITEM), "hollow_reactor"),
                     new Chapter("cosmic", Reg.BLADE, null, 1, none(), "forging/starfall_blade", "forging/worldbreaker", "forging/cosmic_helmet", "forging/cosmic_chestplate", "forging/cosmic_leggings", "forging/cosmic_boots"));
+            // the Hollow Void mod's ingot and scythe, when it is there: their recipes are in that mod
+            var scythe = net.minecraft.core.registries.BuiltInRegistries.ITEM.getOptional(net.minecraft.resources.ResourceLocation.parse("dwquests:void_scythe"));
+            if (scythe.isPresent()) { rows.add(chapters.size()); chapters.add(new Chapter("void_scythe", scythe.get(), null, 1, none(), "dwquests:forging/void_ingot", "dwquests:forging/void_scythe")); }
         }
         return chapters;
     }
@@ -95,7 +98,7 @@ public final class GuideScreen extends Screen {
     private List<List<String>> crafts() {
         List<List<String>> out = new ArrayList<>(); List<String> now = new ArrayList<>();
         for (String c : now().crafts) {
-            boolean big = c.startsWith("forging/");
+            boolean big = c.contains("forging/");
             if (!now.isEmpty() && (big || now.size() >= PER)) { out.add(now); now = new ArrayList<>(); }
             now.add(c); if (big) { out.add(now); now = new ArrayList<>(); }
         }
@@ -167,7 +170,7 @@ public final class GuideScreen extends Screen {
         for (var e : need.entrySet()) { if (e.getValue() == 0) continue; item(g, new ItemStack(e.getKey()), x + 134, ty); g.drawString(font, "x" + e.getValue(), x + 154, ty + 5, MachineScreen.TEXT); ty += 18; }
     }
     private void craft(GuiGraphics g, String id, int x, int y) {
-        var r = minecraft.level.getRecipeManager().byKey(Starwrought.rl(id)).orElse(null);
+        var r = minecraft.level.getRecipeManager().byKey(id.contains(":") ? net.minecraft.resources.ResourceLocation.parse(id) : Starwrought.rl(id)).orElse(null);
         if (r == null) return;
         if (r.value() instanceof ForgeRecipe f) { forge(g, f, x - 14, y - 3); return; }
         if (r.value() instanceof MakeRecipe m) { fuse(g, m, x, y); return; }

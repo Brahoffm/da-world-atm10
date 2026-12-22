@@ -34,7 +34,7 @@ Q = {
  'salvage': (6, 5, ['scasing'], ['salvage_beacon'], 250, [('minecraft:ender_pearl', 8)], None, 'Gathers dropped items within 16 blocks, and sorts them into chests.', 'big'),
  'foundry': (6, 3.5, ['scasing', 'core'], ['star_foundry'], 250, [('speed_rune', 2)], None, 'Smelts and fuses in bulk.', 'big'),
 
- 'collector': (0, 10, ['core', 'circuit'], ['void_collector'], 250, [('void_matter', 4)], '&dVery late game', 'The &dVoid Collector&r pulls Void Matter out of nothing. It is slow, so start early, and give it Speed and Fortune Runes.', 'gear'),
+ 'collector': (0, 10, ['core', 'circuit'], ['void_collector'], 250, [('void_matter', 4), ('dwquests:hollow_guide', 1)], '&dVery late game', 'The &dVoid Collector&r pulls Void Matter out of nothing. It is slow, so start early, and give it Speed and Fortune Runes.', 'gear'),
  'valloy': (2, 10, ['collector'], [('void_alloy', 4)], 250, [('void_matter', 8)], None, 'Void Matter, Stellar Alloy and netherite, fused.'),
  'vcasing': (4, 10, ['valloy'], [('void_casing', 8)], 250, [('void_crystal', 1)], 'Void blocks', 'The last and strongest set of blocks.'),
  'press': (4, 8.5, ['valloy'], ['singularity_press'], 250, [('compressed_cobblestone_4', 1)], None, 'Crushes thousands of one material into a singularity. Compressed blocks count for everything in them.'),
@@ -49,6 +49,9 @@ Q = {
  'cosmic': (10, 10, ['forge', 'essence', 'singularity'], ['cosmic_singularity'], 2000, [('rift_essence', 2)], None, 'All twenty singularities in one. The heart of all cosmic gear.', 'big'),
  'blade': (12, 9, ['cosmic'], ['starfall_blade'], 2000, [('minecraft:enchanted_golden_apple', 1)], None, 'Calls stars down on monsters, and never on players or pets.'),
  'breaker': (12, 10, ['cosmic'], ['worldbreaker'], 2000, [('minecraft:enchanted_golden_apple', 1)], None, 'Digs 3 by 3 through anything.'),
+ 'seal': (8, 13, ['collector'], ['dwquests:hollow_seal'], 250, [('minecraft:echo_shard', 4)], None, 'The Hollow Merchant sells it for 8 &6Sigils&r. Bring him what he seeks, and beat the weekly boss, to earn them.'),
+ 'voidingot': (10, 13, ['seal', 'essence', 'forge'], ['dwquests:void_ingot'], 1000, [('void_alloy', 4)], None, 'Forged in the Star Forge, with a Hollow Seal, two Hollow Marks and Rift Essence. The strongest metal there is.', 'big'),
+ 'scythe': (12, 13, ['voidingot', 'cosmic', 'heart', 'fang', 'mirror'], ['dwquests:void_scythe'], 5000, [('minecraft:nether_star', 3)], '&5The Void Scythe', 'Six Void Ingots, a relic of every Rift boss and a Cosmic Singularity. Keep one of each relic for it.', 'big'),
  'armour': (12, 11, ['cosmic'], ['cosmic_helmet', 'cosmic_chestplate', 'cosmic_leggings', 'cosmic_boots'], 5000, [('minecraft:nether_star', 3)], '&dStarwrought', 'All four pieces of cosmic armour. There is nothing left to build, only things to do with it.', 'big'),
 }
 

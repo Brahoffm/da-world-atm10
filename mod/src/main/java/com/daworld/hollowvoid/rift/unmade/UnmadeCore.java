@@ -277,6 +277,8 @@ public class UnmadeCore extends RiftBoss {
         if (deathTime >= 70 && !level().isClientSide) remove(RemovalReason.KILLED);
     }
 
+    /** risen, for its picture in the guide book */
+    public void pose() { setState(FIGHT); }
     @Override public boolean isInvisible() { return state() == SUBMERGED || super.isInvisible(); }
     @Override public boolean isPickable() { return state() >= FIGHT; }
     @Override protected double drawReach() { return 24; }

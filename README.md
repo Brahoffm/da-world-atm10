@@ -55,7 +55,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
 | **Da World: Hollow Void** 1.1.1 (`dwquests-1.1.1.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark and Emptiness | Yes | Required (player pack v2.1.1) |
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
-| **Starwrought** 1.0.0 (`starwrought-1.0.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with a guide book and quests | Not yet | Not yet: it comes with a later player pack |
+| **Starwrought** 1.0.0 (`starwrought-1.0.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with a guide book and quests. It goes on together with Hollow Void 1.2.0 | Not yet | Not yet: it comes with a later player pack |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
@@ -81,7 +81,7 @@ Place the workstation next to an unemployed villager (not a nitwit). Workshops f
 
 ### Hollow Rift
 
-A void gate on a ledge past the spawn island's west edge leads to the Hollow, a dimension of its own. Step onto the arena and the Unmade (Cataclysm's Ender Guardian) wakes after 10 seconds, with +50% health for each extra player on the arena. Everyone who fought gets 6 Hollow Sigils, once a week (resets Monday). Ten seconds after the kill everyone is sent home and the arena rebuilds itself.
+A void gate on a ledge past the spawn island's west edge leads to the Hollow, a dimension of its own. Three bosses take turns, one a week: the Unmade, the Devourer and the Echo. Step onto the arena and the week's boss wakes after 10 seconds, with +50% health for each extra player on the arena. Everyone who fought gets 6 Hollow Sigils, once a week (resets Monday). Ten seconds after the kill everyone is sent home and the arena rebuilds itself.
 
 - Build once: `/function dwrift:build_arena` and `/function dwrift:build_ledge`. `/function dwrift:remove_ledge` puts the island back.
 - Admins: `/hollowrift status`, `/hollowrift reset`, `/hollowrift unclaim`.
@@ -114,6 +114,19 @@ The Vault is its own mod (`vault-mod/`). It reads the banks the old `dw_bank.js`
 
 ![The bank windows](images/bank_window.png)
 
+### Coming in Hollow Void 1.2.0
+
+**Not on the server yet.** The source in `mod/` is already 1.2.0. It goes on together with Starwrought and ties the two mods together:
+
+- **The Void Ingot and the Void Scythe are forged in Starwrought's Star Forge**, not at a crafting table. Ingots and scythes you already have stay as they are.
+  - Void Ingot: 1 Hollow Seal, 2 Hollow Marks, 8 Void Alloy, 4 echo shards, 2 Rift Essence and 1 Star Core.
+  - Void Scythe: 6 Void Ingots, 2 Hollow Seals, 2 Hollow Marks, the relics of all three Rift bosses and 1 Cosmic Singularity. With its ingots that is 14 Marks and 64 Sigils.
+- **The Hollow Seal**, a new ware of the Merchant for 8 Sigils.
+- **The Merchant also asks for Starwrought items**, from Stellar Alloy to singularities.
+- **The Hollow Void Guide**, a book about the Merchant, the Rift's bosses and the void gear. Craft it from a book and an amethyst shard.
+
+Without Starwrought installed, the crafting table recipes below still work and the Seal isn't sold.
+
 ### The Hollow Merchant
 
 A wandering merchant who visits one of the four spawn hubs every other day. Each visit he asks for one mid-to-endgame item. Right-click him to open his window: hand over what he seeks for Hollow Sigils and a skill point (you pick the tree), and spend sigils on his wares. Type `/hollow` to see if he's here today.
@@ -135,7 +148,7 @@ Design and previews: `tools/slash_fx.py` (the slash) and `tools/voidrend_ui_mock
 
 ### The Void Metal
 
-An end-game Silent Gear metal, the strongest in the pack. Craft a **Void Ingot** at a crafting table:
+An end-game Silent Gear metal, the strongest in the pack. Craft a **Void Ingot** at a crafting table (this changes in Hollow Void 1.2.0, see above):
 
 ```
 Echo Shard    Hollow Mark      Echo Shard
@@ -159,7 +172,7 @@ The Void Ingot is a new item, so it needs `dw_villagers.js` version 4 (player pa
 
 ### The Void Scythe
 
-A legendary scythe forged from the Void Metal: a 3D model with a black hole at the joint of blade and snath.
+A legendary scythe forged from the Void Metal: a 3D model with a black hole at the joint of blade and snath. This recipe changes in Hollow Void 1.2.0, see above.
 
 ```
 Void Ingot       Void Ingot   Void Ingot
@@ -212,7 +225,7 @@ Our own machines mod, part tech and part magic. **It isn't on the server yet**, 
 - **Mid game:** the Alloy Fuser, Star Cell, Star Foundry and Salvage Beacon.
 - **Very late game:** the Void Collector, Singularity Press, Rift Extractor, Hollow Reactor and Star Forge, 20 singularities, and cosmic tools and armor. The Hollow Rift's three bosses drop relics for it.
 
-The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Starwrought Guide explains everything in order, and JEI shows the whole machine on its recipe pages. A chapter of 35 quests in the quest book's Tech group gives small rewards along the way; its files are in `server/config/`. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
+The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Starwrought Guide explains everything in order, and JEI shows the whole machine on its recipe pages. A chapter of 38 quests in the quest book's Tech group gives small rewards along the way; its files are in `server/config/`. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
 
 ![Starwrought machines](images/starwrought.png)
 

@@ -79,6 +79,7 @@ neoForge {
         // The gametest system is also enabled by default for other run configs under the /test command.
         gameTestServer {
             type = "gameTestServer"
+            systemProperty 'dwquests.noVisits', 'true'
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
 
@@ -126,6 +127,7 @@ configurations {
 }
 
 dependencies {
+    if (project.hasProperty('dwWith')) localRuntime files(project.dwWith.split(';'))   // dev only: run with these jars too, such as our Hollow Void mod and geckolib
     if (project.hasProperty('dwShowcase')) localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"   // pictures of the JEI pages
     compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"

@@ -34,12 +34,16 @@ public final class ModRegistry {
     public static final DeferredItem<Item> VOID_INGOT = ITEMS.registerSimpleItem("void_ingot", new Item.Properties().rarity(Rarity.EPIC).fireResistant());
     /** the Hollow Merchant's currency, dropped by the rift bosses */
     public static final DeferredItem<Item> HOLLOW_MARK = ITEMS.registerSimpleItem("hollow_mark", new Item.Properties().rarity(Rarity.EPIC));
+    /** the Hollow Merchant sells it for sigils; the Star Forge's Void Ingot and Void Scythe take it (data/dwquests/recipe/forging) */
+    public static final DeferredItem<Item> HOLLOW_SEAL = ITEMS.registerSimpleItem("hollow_seal", new Item.Properties().rarity(Rarity.EPIC).fireResistant());
+    /** the guide book */
+    public static final DeferredItem<HollowGuideItem> HOLLOW_GUIDE = ITEMS.registerItem("hollow_guide", HollowGuideItem::new, new Item.Properties().rarity(Rarity.UNCOMMON));
     /** Emptiness, the Hollow Blade: 10 attack damage (5 + netherite's 4 + the player's 1), sword speed */
     public static final DeferredItem<SwordItem> EMPTINESS = ITEMS.register("emptiness", () -> new SwordItem(net.minecraft.world.item.Tiers.NETHERITE,
             new Item.Properties().rarity(Rarity.EPIC).fireResistant().attributes(SwordItem.createAttributes(net.minecraft.world.item.Tiers.NETHERITE, 5, -2.4f))));
 
     static void creativeTabs(net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent e) {
-        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.INGREDIENTS) { e.accept(VOID_INGOT.get()); e.accept(HOLLOW_MARK.get()); }
+        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.INGREDIENTS) { e.accept(VOID_INGOT.get()); e.accept(HOLLOW_MARK.get()); e.accept(HOLLOW_SEAL.get()); e.accept(HOLLOW_GUIDE.get()); }
         if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.COMBAT) { e.accept(EMPTINESS.get()); e.accept(VOID_SCYTHE.get()); }
     }
 

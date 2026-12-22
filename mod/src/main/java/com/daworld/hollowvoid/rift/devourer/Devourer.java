@@ -114,6 +114,12 @@ public class Devourer extends RiftBoss {
         for (double u = 0; u <= LENGTH + 4; u += 0.5) trail.addLast(position().add(back.scale(u)));
     }
 
+    /** facing you with its body winding away behind it, for its picture in the guide book */
+    public void pose() {
+        trail.clear(); look = new Vec3(-0.35, -0.1, -1);
+        for (double u = 0; u <= LENGTH + 4; u += 0.5) trail.addLast(position().add(9 * Math.sin(u * 0.15), 1.6 * Math.sin(u * 0.3), u * 0.55));
+    }
+
     /** client: where the head is looking, eased so it turns smoothly */
     public Vec3 look;
 
