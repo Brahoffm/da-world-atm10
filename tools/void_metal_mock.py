@@ -5,9 +5,9 @@ pack's Uru Metal and Unobtainium. Writes previews/voidmetal/void_metal.png.
 import zipfile, io, os, random
 from PIL import Image, ImageDraw
 
-MODS = 'C:/Users/bradf/curseforge/minecraft/Instances/All the Mods 10 - ATM10 (1)/mods/'
+MODS = os.path.expanduser(r'~/curseforge/minecraft/Instances/All the Mods 10 - ATM10 (1)/mods/')
 SG = zipfile.ZipFile(MODS + 'silent-gear-1.21.1-neoforge-4.2.7.jar')
-VAN = zipfile.ZipFile('C:/Users/bradf/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar')
+VAN = zipfile.ZipFile(os.path.expanduser(r'~/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar'))
 os.makedirs('previews/voidmetal', exist_ok=True)
 
 def img(z, n): return Image.open(io.BytesIO(z.read(n))).convert('RGBA')

@@ -9,7 +9,7 @@ Writes
   previews/dwmenu/title_v15.gif                            preview of the whole screen (both visits)
 """
 import contextlib, io, json, math, os, random, sys
-sys.path.insert(0, r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib")
+sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"))
 sys.path.insert(0, ".")
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 import r3d

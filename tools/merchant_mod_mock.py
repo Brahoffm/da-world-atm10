@@ -6,7 +6,7 @@ Builds the model from boxes (1 unit = 1 texel = 1/16 block, y up, he faces -z), 
   previews/merchant/merchant_closeup.gif     head and lantern close up (wink, the caged black hole)
 """
 import math, os, random, sys
-sys.path.insert(0, r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib")
+sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 

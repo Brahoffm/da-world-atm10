@@ -1,12 +1,13 @@
 """First-person textured voxel renderer: real block textures from the game and mod jars, Minecraft's face shading
 (top 1.0, north/south 0.8, east/west 0.6, bottom 0.5), a perspective camera at eye height, and particles drawn
 with the game's own particle sprites. World axes as in Minecraft: x east, y up, z south."""
+import os
 import io, json, math, random, re, sys, zipfile
-sys.path.insert(0, r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib")
+sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"))
 from PIL import Image, ImageDraw
 import block_colors as BC
 
-VANILLA = zipfile.ZipFile(r"C:/Users/bradf/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar")
+VANILLA = zipfile.ZipFile(os.path.expanduser(r"~/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar"))
 _tex = {}
 def texture(ref):
     """'ns:block/name' -> 16x16 RGBA (first frame)"""

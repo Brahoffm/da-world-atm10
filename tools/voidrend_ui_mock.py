@@ -4,10 +4,11 @@
   - the tooltip: a violet-to-black void frame and one flavour line
 Left: an ordinary enchanted sword, right: the same with Voidrend. Writes previews/voidrend/ui.gif and ui.png.
 """
+import os
 import zipfile, io, math, random
 from PIL import Image, ImageDraw
 
-JAR = 'C:/Users/bradf/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar'
+JAR = os.path.expanduser(r'~/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar')
 z = zipfile.ZipFile(JAR)
 def tex(n): return Image.open(io.BytesIO(z.read('assets/minecraft/textures/' + n))).convert('RGBA')
 INV = tex('gui/container/inventory.png')

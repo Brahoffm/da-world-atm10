@@ -5,7 +5,7 @@
 Slot frames sit exactly where vanilla draws the slots. Also writes previews/bank/art.png.
 """
 import math, os, random, sys
-sys.path.insert(0, r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib")
+sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"))
 from PIL import Image, ImageDraw
 
 STEEL, STEEL3, RIVET = (30, 32, 40), (62, 66, 78), (120, 124, 136)

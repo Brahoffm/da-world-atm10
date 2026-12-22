@@ -13,7 +13,7 @@ import merchant_mod_mock as MM
 HERE = os.path.dirname(os.path.abspath(__file__))
 PREV = os.path.join(HERE, "..", "..", "previews")
 OUT = os.path.join(PREV, "merchant")
-VT = r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/vtex/assets/minecraft/textures/"
+VT = os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/vtex/assets/minecraft/textures/")
 S = 3
 CW, CH = 380, 220                      # canvas (GUI px)
 WX, WY, WW, WH = 10, 10, 360, 200      # the window

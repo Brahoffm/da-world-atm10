@@ -13,9 +13,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 HERE = os.path.dirname(os.path.abspath(__file__))
 PREV = os.path.join(HERE, "..", "..", "previews")
 OUT = os.path.join(PREV, "menus"); os.makedirs(OUT, exist_ok=True)
-VT = r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/vtex/assets/minecraft/textures/"
+VT = os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/vtex/assets/minecraft/textures/")
 FM = os.path.join(HERE, "..", "player-pack", "installer", "config", "fancymenu", "assets", "daworld")
-SHOT = r"C:/Users/bradf/curseforge/minecraft/Instances/All the Mods 10 - ATM10 (1)/screenshots/2026-12-21_19.27.18.png"
+SHOT = os.path.expanduser(r"~/curseforge/minecraft/Instances/All the Mods 10 - ATM10 (1)/screenshots/2026-12-21_19.27.18.png")
 S = 3
 CW, CH = 427, 240
 

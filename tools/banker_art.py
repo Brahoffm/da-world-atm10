@@ -6,11 +6,11 @@ Both wear helmets whose visor shows only the void (stars and a faint nebula): th
 Outputs go to previews/bankers/ (textures, plus a front/side/back sheet built on the vanilla villager model layout).
 """
 import os, random, sys
-sys.path.insert(0, r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib")
+sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"))
 from PIL import Image, ImageDraw, ImageFilter
 
 OUT = "previews/bankers"; os.makedirs(OUT, exist_ok=True)
-SP = r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/tex"
+SP = os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/tex")
 
 
 def box_faces(u, v, w, h, d):

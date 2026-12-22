@@ -1,5 +1,6 @@
+import os
 import math, random, sys
-sys.path.insert(0, r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib")
+sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"))
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 from r3d import box_quads, Cam, draw, place, part, rot, ry, rx, mv
 import mantle_fx as fx

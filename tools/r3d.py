@@ -6,8 +6,9 @@ are true 3D Minecraft models (same skin, same box layout as in game) that can tu
 
 Model space is Minecraft's: 1 unit = 1 texel, y points down, the face looks towards -z (the camera).
 """
+import os
 import math, sys
-sys.path.insert(0, r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib")
+sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"))
 from PIL import Image, ImageDraw
 
 PROF = "da-world-atm10/player-pack/installer/kubejs/assets/dwquests/textures/entity/villager/profession/"

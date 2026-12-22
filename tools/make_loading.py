@@ -6,8 +6,9 @@ cards.png        the Vault / Hollow Merchant / Da World Menu cards, shown under 
 tip.png          a new tip line
 Also patches daworld_loading.txt (adds the cards element) and writes previews/dwmenu/loading_v15.png.
 """
+import os
 import contextlib, io, json, math, random, re, sys, uuid
-sys.path.insert(0, r"C:/Users/bradf/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"); sys.path.insert(0, ".")
+sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib")); sys.path.insert(0, ".")
 from PIL import Image, ImageDraw, ImageFilter
 with contextlib.redirect_stdout(io.StringIO()):
     import dw_menu_mock as M
