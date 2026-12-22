@@ -17,7 +17,7 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.1.1'
+$PackVersion = '2.2'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -27,6 +27,9 @@ $required = @(
     @{ Name = 'Da World: Hollow Void 1.1.1 (the menus, the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.1.1.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.1.1/dwquests-1.1.1.jar';
        Sha512 = '4fb874f3df4e4373a41421887e048e248b8814e46f58d5b72fd01e0969454089452561323dbfbdd44b9a51219b0d09fbd390ae38a5107bdcf75b688d70005877' },
+    @{ Name = 'Da World: The Vault 1.0.0 (Nyx, Orion and the banks)'; Prefix = 'dwvault-'; File = 'dwvault-1.0.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar';
+       Sha512 = '28443bdd155b15be2ec1fe9b9a984d4adfce5b53d0c556a82b14237c17c67f48b565c35029b5f39d1d7db4133e1c870920adaefee3247b0d21091f720708d4f1' },
     @{ Name = 'Create Slice & Dice 4.3.4'; Prefix = 'sliceanddice-'; File = 'sliceanddice-4.3.4-neoforge.jar';
        Url = 'https://mediafilez.forgecdn.net/files/8929/365/sliceanddice-4.3.4-neoforge.jar';
        Sha512 = '18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3' },

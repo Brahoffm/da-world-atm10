@@ -8,7 +8,7 @@ Everything you need to play on the Da World Inc. server: what to install, the mo
   </a>
 </p>
 
-**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods, including our own Hollow Void mod, from CurseForge (Lucky Block from Modrinth, the only place that version exists). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
+**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods, including our own Hollow Void and Vault mods (ours from this page's releases, Lucky Block from Modrinth, the rest from CurseForge). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
 
 **Base pack:** All the Mods 10 (ATM10) version 8.8 · Minecraft 1.21.1 · NeoForge 21.1.268
 
@@ -24,6 +24,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
    - **Da World: Hollow Void** 1.1.1: [`dwquests-1.1.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.1.1/dwquests-1.1.1.jar) (our own mod)
+   - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
    `kubejs/startup_scripts/dw_villagers.js`
    - Shortcut: you can instead drop [`player/dw_villagers.js`](player/dw_villagers.js) straight into `kubejs/startup_scripts/`. That alone stops the join error; the zip adds the villager outfits and names too.
@@ -41,7 +42,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Error says | Fix |
 | --- | --- |
 | `server send registries with unknown keys ... dwquests` | `dw_villagers.js` is missing from `kubejs/startup_scripts`, or the game was open when you added it. Check the path, then fully restart Minecraft. |
-| Missing mods: `dwquests`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.0 or later), or add the required mods from step 3. |
+| Missing mods: `dwquests`, `dwvault`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.2 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
 ## What we added to ATM10
@@ -53,12 +54,12 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
 | **Da World: Hollow Void** 1.1.1 (`dwquests-1.1.1.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark and Emptiness | Yes | Required (player pack v2.1.1) |
+| **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
 | `SkillTrees.zip` | Datapack – Combat, Mining, Movement, Energy, Farming & Food trees | Yes | Not needed |
 | `DWVillagers.zip` | Datapack – villager workshops in villages | Yes | Not needed |
-| `dw_bank.js` | Script – the Vault: personal banks, faction vaults and the two bankers | Yes | Not needed |
 | `SpawnHub.zip` | Datapack – floating island spawn with four themed hubs, the Vault and the portal | Yes | Not needed |
 | `HollowMerchant.zip` | Datapack – the Hollow Gate fight | Yes | Not needed |
 | `dw_void_mantle.js` | Script – the Void Mantle cosmetic (100 sigils from the Hollow Merchant) | Yes | Not needed |
@@ -102,13 +103,15 @@ The bank, north-east of spawn. Two void astronauts keep your items safe in the v
 - **Nyx, the Personal Banker:** your own bank. Tab 1 (27 slots) is free; up to 6 tabs, each costing more: 8 Netherite Blocks, 16 Allthemodium Ingots, 32 Vibranium–Allthemodium Alloy Ingots, 64 Unobtainium–Vibranium Alloy Ingots, then 1 ATM Star.
 - **Orion, the Faction Banker:** a shared vault for your faction (an FTB Teams party). Up to 6 tabs of 45 slots at 5× the cost; the first costs 5 Diamond Blocks. The leader (party owner) and co-leaders (officers) buy tabs; the leader chooses what members may do with each tab, from view only to a daily withdraw limit or full access. Every deposit and withdrawal is logged.
 
-Right-click a banker to open your bank. They hover over glowing pads on jetpacks, with jets of cyan (Nyx) or amber (Orion) flame. It only opens at the Vault, so carrying loot home still takes a trip. Start a faction with `/ftbteams party create <name>`.
+Every tab takes any item. Right-click a banker, or a vault block on their counter, to open your bank; hold the button on a locked tab's vault door to unlock it. It only opens at the Vault, so carrying loot home still takes a trip. Start a faction with `/ftbteams party create <name>`.
+
+The Vault is its own mod (`vault-mod/`). It reads the banks the old `dw_bank.js` script saved, so nothing was lost in the move; it won't run the bank while that script is still in `kubejs/server_scripts`. Admins: `/dwbank` and `/dwbank faction` open a bank from anywhere, `/dwbank place` puts the bankers back, `/dwbank orphans` lists vaults whose faction is gone, and `/dwbank assign <vault id> <player>` gives one to that player's faction.
 
 ![The Vault](images/vault.png)
 
 ![Nyx and Orion](images/bankers.png)
 
-The bank windows' themed look comes from the player pack (v1.4 or later). Without it they still work, with the plain chest look.
+![The bank windows](images/bank_window.png)
 
 ### The Hollow Merchant
 
