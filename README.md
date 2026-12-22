@@ -192,7 +192,7 @@ The player pack (v1.3 or later) replaces ATM10's title screen, loading screen an
 
 ![Loading screen](images/loading_screen.png)
 
-**The Da World Menu** opens with the **;** key, the gold button in the Esc menu, or `/dw` in chat. From it you can travel to spawn, any of the four hubs, your home or the wild (stand still for 3 seconds; 30-second cooldown), read the rules, the update log and the quest villager jobs, see where the Hollow Merchant is today and this week's Rift boss, and check your skill points and Hollow Sigils. Hover a dome on the map to read about it; click it to travel. Server owners edit the rules in `serverconfig/dwquests-menu.toml`. You can change the key in Options › Controls › Key Binds, under "Da World Inc.".
+**The Da World Menu** opens with the **;** key, the gold button in the Esc menu, or `/dw` in chat. From it you can travel to spawn, any of the four hubs, your home or the wild (stand still for 3 seconds; 30-second cooldown), read the rules, the update log and the quest villager jobs, see where the Hollow Merchant is today and this week's Rift boss, and check your skill points and Hollow Sigils. Hover a dome on the map to read about it; click it to travel. Server owners edit the rules in `config/dwquests-menu.toml` on the server. You can change the key in Options › Controls › Key Binds, under "Da World Inc.".
 
 ![Da World Menu](images/dw_menu.png)
 

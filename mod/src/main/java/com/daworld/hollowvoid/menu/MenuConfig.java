@@ -5,7 +5,7 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 import java.util.List;
 
 /**
- * What the Da World Menu says, in serverconfig/dwquests-menu.toml (per world), so the rules change
+ * What the Da World Menu says, in config/dwquests-menu.toml on the server, so the rules change
  * without a new jar: edit the file and the menu shows it the next time someone opens it.
  */
 public final class MenuConfig {
