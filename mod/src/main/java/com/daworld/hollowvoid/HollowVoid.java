@@ -1,0 +1,31 @@
+package com.daworld.hollowvoid;
+
+import com.daworld.hollowvoid.scythe.ScytheEvents;
+import com.mojang.logging.LogUtils;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.loading.FMLEnvironment;
+import net.neoforged.neoforge.common.NeoForge;
+import org.slf4j.Logger;
+
+/** Da World: Hollow Void. Its ID is dwquests, the namespace the KubeJS scripts already use, so existing items carry over. */
+@Mod(HollowVoid.MODID)
+public final class HollowVoid {
+    public static final String MODID = "dwquests";
+    public static final Logger LOG = LogUtils.getLogger();
+
+    public HollowVoid(IEventBus modBus, ModContainer container) {
+        ModRegistry.register(modBus);
+        container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, com.daworld.hollowvoid.rift.RiftConfig.SPEC);
+        NeoForge.EVENT_BUS.register(ScytheEvents.class);
+        NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantEvents.class);
+        NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantVisits.class);
+        NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantCommands.class);
+        modBus.addListener(com.daworld.hollowvoid.merchant.MerchantNet::register);
+        NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.util.Scheduler.class);
+        NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.rift.HollowRift.class);
+        if (FMLEnvironment.dist.isClient()) { com.daworld.hollowvoid.client.ClientSetup.init(modBus); com.daworld.hollowvoid.client.DevShowcase.init(); }
+        com.daworld.hollowvoid.util.DevWorldGen.init();
+    }
+}
