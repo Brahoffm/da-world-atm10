@@ -1,0 +1,437 @@
+{
+ "name": "ironstar.guide.book.starwrought",
+ "icon": "starwrought:star_core",
+ "tabs": [
+  {
+   "name": "starwrought.guide.stage.1",
+   "icon": "starwrought:star_alloy"
+  },
+  {
+   "name": "starwrought.guide.stage.2",
+   "icon": "starwrought:stellar_alloy"
+  },
+  {
+   "name": "starwrought.guide.stage.3",
+   "icon": "starwrought:void_alloy"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "starwrought:start",
+   "name": "starwrought.guide.start",
+   "tab": 0,
+   "icon": "starwrought:stardust",
+   "pages": [
+    {
+     "text": "starwrought.guide.start.1"
+    },
+    {
+     "text": "starwrought.guide.start.2"
+    }
+   ],
+   "make": [
+    "starwrought:star_sieve",
+    "starwrought:star_alloy",
+    "starwrought:sun_crystal",
+    "starwrought:stardust_block"
+   ]
+  },
+  {
+   "id": "starwrought:star_sieve",
+   "name": "starwrought.guide.star_sieve",
+   "tab": 0,
+   "icon": "starwrought:star_sieve",
+   "pages": [
+    {
+     "scene": "starwrought:star_sieve",
+     "show": [
+      "minecraft:cobblestone"
+     ],
+     "text": "starwrought.guide.star_sieve.1"
+    }
+   ],
+   "make": [
+    "starwrought:star_sieve"
+   ]
+  },
+  {
+   "id": "starwrought:solar_kiln",
+   "name": "starwrought.guide.solar_kiln",
+   "tab": 0,
+   "icon": "starwrought:solar_kiln",
+   "pages": [
+    {
+     "scene": "starwrought:solar_kiln",
+     "text": "starwrought.guide.solar_kiln.1"
+    }
+   ],
+   "make": [
+    "starwrought:solar_kiln",
+    "starwrought:sun_crystal"
+   ]
+  },
+  {
+   "id": "starwrought:compressed",
+   "name": "starwrought.guide.compressed",
+   "tab": 0,
+   "icon": "starwrought:compressed_iron_1",
+   "pages": [
+    {
+     "text": "starwrought.guide.compressed.1"
+    }
+   ],
+   "make": [
+    "starwrought:compressed_iron_1",
+    "starwrought:compressed_iron_2",
+    "starwrought:compressed_stardust_1"
+   ]
+  },
+  {
+   "id": "starwrought:multiblocks",
+   "name": "starwrought.guide.multiblocks",
+   "tab": 0,
+   "icon": "starwrought:copper_casing",
+   "pages": [
+    {
+     "text": "starwrought.guide.multiblocks.1"
+    },
+    {
+     "text": "starwrought.guide.multiblocks.2"
+    }
+   ],
+   "make": [
+    "starwrought:copper_casing",
+    "starwrought:copper_frame",
+    "starwrought:copper_lamp",
+    "starwrought:copper_vent",
+    "starwrought:copper_pillar",
+    "starwrought:dome_glass",
+    "starwrought:rune_hatch"
+   ]
+  },
+  {
+   "id": "starwrought:sides",
+   "name": "starwrought.guide.sides",
+   "tab": 0,
+   "icon": "starwrought:rune_hatch",
+   "pages": [
+    {
+     "text": "starwrought.guide.sides.1"
+    },
+    {
+     "text": "starwrought.guide.sides.2"
+    }
+   ],
+   "make": [
+    "starwrought:rune_hatch"
+   ]
+  },
+  {
+   "id": "starwrought:meteor_drill",
+   "name": "starwrought.guide.meteor_drill",
+   "tab": 0,
+   "icon": "starwrought:meteor_drill",
+   "pages": [
+    {
+     "scene": "starwrought:meteor_drill",
+     "text": "starwrought.guide.meteor_drill.1"
+    },
+    {
+     "layers": "starwrought:meteor_drill"
+    }
+   ],
+   "make": [
+    "starwrought:meteor_drill"
+   ]
+  },
+  {
+   "id": "starwrought:biodome",
+   "name": "starwrought.guide.biodome",
+   "tab": 0,
+   "icon": "starwrought:biodome",
+   "pages": [
+    {
+     "scene": "starwrought:biodome",
+     "show": [
+      "minecraft:wheat_seeds",
+      "minecraft:oak_sapling",
+      "minecraft:carrot",
+      "minecraft:cherry_sapling"
+     ],
+     "text": "starwrought.guide.biodome.1"
+    },
+    {
+     "layers": "starwrought:biodome",
+     "show": [
+      "minecraft:wheat_seeds",
+      "minecraft:oak_sapling",
+      "minecraft:carrot",
+      "minecraft:cherry_sapling"
+     ]
+    }
+   ],
+   "make": [
+    "starwrought:biodome"
+   ]
+  },
+  {
+   "id": "starwrought:runes",
+   "name": "starwrought.guide.runes",
+   "tab": 0,
+   "icon": "starwrought:speed_rune",
+   "pages": [
+    {
+     "text": "starwrought.guide.runes.1"
+    }
+   ],
+   "make": [
+    "starwrought:speed_rune",
+    "starwrought:thrift_rune",
+    "starwrought:fortune_rune"
+   ]
+  },
+  {
+   "id": "starwrought:stellar",
+   "name": "starwrought.guide.stellar",
+   "tab": 1,
+   "icon": "starwrought:stellar_alloy",
+   "pages": [
+    {
+     "text": "starwrought.guide.stellar.1"
+    }
+   ],
+   "make": [
+    "starwrought:fusing/stellar_alloy",
+    "starwrought:fusing/rune_circuit",
+    "starwrought:fusing/star_core",
+    "starwrought:stellar_casing"
+   ]
+  },
+  {
+   "id": "starwrought:alloy_fuser",
+   "name": "starwrought.guide.alloy_fuser",
+   "tab": 1,
+   "icon": "starwrought:alloy_fuser",
+   "pages": [
+    {
+     "scene": "starwrought:alloy_fuser",
+     "show": [
+      "minecraft:gold_ingot",
+      "minecraft:diamond",
+      "starwrought:star_alloy"
+     ],
+     "text": "starwrought.guide.alloy_fuser.1"
+    }
+   ],
+   "make": [
+    "starwrought:alloy_fuser",
+    "starwrought:fusing/stellar_alloy"
+   ]
+  },
+  {
+   "id": "starwrought:star_cell",
+   "name": "starwrought.guide.star_cell",
+   "tab": 1,
+   "icon": "starwrought:star_cell",
+   "pages": [
+    {
+     "scene": "starwrought:star_cell",
+     "text": "starwrought.guide.star_cell.1"
+    }
+   ],
+   "make": [
+    "starwrought:star_cell",
+    "starwrought:star_glass"
+   ]
+  },
+  {
+   "id": "starwrought:salvage_beacon",
+   "name": "starwrought.guide.salvage_beacon",
+   "tab": 1,
+   "icon": "starwrought:salvage_beacon",
+   "pages": [
+    {
+     "scene": "starwrought:salvage_beacon",
+     "text": "starwrought.guide.salvage_beacon.1"
+    },
+    {
+     "layers": "starwrought:salvage_beacon"
+    }
+   ],
+   "make": [
+    "starwrought:salvage_beacon",
+    "starwrought:sky_crystal"
+   ]
+  },
+  {
+   "id": "starwrought:star_foundry",
+   "name": "starwrought.guide.star_foundry",
+   "tab": 1,
+   "icon": "starwrought:star_foundry",
+   "pages": [
+    {
+     "scene": "starwrought:star_foundry",
+     "text": "starwrought.guide.star_foundry.1"
+    },
+    {
+     "layers": "starwrought:star_foundry"
+    }
+   ],
+   "make": [
+    "starwrought:star_foundry",
+    "starwrought:stellar_pillar"
+   ]
+  },
+  {
+   "id": "starwrought:beyond",
+   "name": "starwrought.guide.beyond",
+   "tab": 2,
+   "icon": "starwrought:void_alloy",
+   "pages": [
+    {
+     "text": "starwrought.guide.beyond.1"
+    }
+   ],
+   "make": [
+    "starwrought:fusing/void_alloy",
+    "starwrought:void_casing"
+   ]
+  },
+  {
+   "id": "starwrought:void_collector",
+   "name": "starwrought.guide.void_collector",
+   "tab": 2,
+   "icon": "starwrought:void_collector",
+   "pages": [
+    {
+     "scene": "starwrought:void_collector",
+     "text": "starwrought.guide.void_collector.1"
+    }
+   ],
+   "make": [
+    "starwrought:void_collector",
+    "starwrought:void_crystal"
+   ]
+  },
+  {
+   "id": "starwrought:singularity_press",
+   "name": "starwrought.guide.singularity_press",
+   "tab": 2,
+   "icon": "starwrought:singularity_press",
+   "pages": [
+    {
+     "scene": "starwrought:singularity_press",
+     "show": [
+      "minecraft:iron_block"
+     ],
+     "text": "starwrought.guide.singularity_press.1"
+    }
+   ],
+   "make": [
+    "starwrought:singularity_press"
+   ]
+  },
+  {
+   "id": "starwrought:singularities",
+   "name": "starwrought.guide.singularities",
+   "tab": 2,
+   "icon": "starwrought:gold_singularity",
+   "pages": [
+    {
+     "text": "starwrought.guide.singularities.1"
+    }
+   ],
+   "make": [
+    "starwrought:forging/cosmic_singularity"
+   ]
+  },
+  {
+   "id": "starwrought:rift_extractor",
+   "name": "starwrought.guide.rift_extractor",
+   "tab": 2,
+   "icon": "starwrought:rift_extractor",
+   "pages": [
+    {
+     "scene": "starwrought:rift_extractor",
+     "show": [
+      "starwrought:unmade_heart"
+     ],
+     "text": "starwrought.guide.rift_extractor.1"
+    },
+    {
+     "layers": "starwrought:rift_extractor",
+     "show": [
+      "starwrought:unmade_heart"
+     ]
+    }
+   ],
+   "make": [
+    "starwrought:rift_extractor",
+    "starwrought:void_pillar"
+   ]
+  },
+  {
+   "id": "starwrought:star_forge",
+   "name": "starwrought.guide.star_forge",
+   "tab": 2,
+   "icon": "starwrought:star_forge",
+   "pages": [
+    {
+     "scene": "starwrought:star_forge",
+     "pattern": "starwrought:forging/starfall_blade",
+     "text": "starwrought.guide.star_forge.1"
+    },
+    {
+     "layers": "starwrought:star_forge",
+     "pattern": "starwrought:forging/starfall_blade"
+    }
+   ],
+   "make": [
+    "starwrought:star_forge"
+   ]
+  },
+  {
+   "id": "starwrought:hollow_reactor",
+   "name": "starwrought.guide.hollow_reactor",
+   "tab": 2,
+   "icon": "starwrought:hollow_reactor",
+   "pages": [
+    {
+     "scene": "starwrought:hollow_reactor",
+     "show": [
+      "starwrought:void_matter"
+     ],
+     "text": "starwrought.guide.hollow_reactor.1"
+    },
+    {
+     "layers": "starwrought:hollow_reactor",
+     "show": [
+      "starwrought:void_matter"
+     ]
+    }
+   ],
+   "make": [
+    "starwrought:hollow_reactor"
+   ]
+  },
+  {
+   "id": "starwrought:cosmic",
+   "name": "starwrought.guide.cosmic",
+   "tab": 2,
+   "icon": "starwrought:starfall_blade",
+   "pages": [
+    {
+     "text": "starwrought.guide.cosmic.1"
+    }
+   ],
+   "make": [
+    "starwrought:forging/starfall_blade",
+    "starwrought:forging/worldbreaker",
+    "starwrought:forging/cosmic_helmet",
+    "starwrought:forging/cosmic_chestplate",
+    "starwrought:forging/cosmic_leggings",
+    "starwrought:forging/cosmic_boots"
+   ]
+  }
+ ]
+}

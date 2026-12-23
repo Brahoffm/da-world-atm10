@@ -45,6 +45,11 @@ public final class ClientSetup {
         // a Muffler near by swallows the sounds of blocks
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.client.event.sound.PlaySoundEvent e) -> { var s = e.getSound(); if (s != null && s.getSource() == net.minecraft.sounds.SoundSource.BLOCKS && !s.isRelative() && MufflerBlock.quiet(s.getX(), s.getY(), s.getZ())) e.setSound(null); });
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent.LoggingOut e) -> { MufflerBlock.NEAR.clear(); com.daworld.ironstar.block.LampBlock.NEAR.clear(); }); Sight.init();
+        // the books that Starwrought and Hollow Void had of their own open the one about everything
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.entity.player.PlayerInteractEvent.RightClickItem e) -> {
+            if (!e.getLevel().isClientSide) return; String id = BuiltInRegistries.ITEM.getKey(e.getItemStack().getItem()).toString(); String mod = id.equals("starwrought:machine_guide") ? "starwrought" : id.equals("dwquests:hollow_guide") ? "dwquests" : null;
+            if (mod != null && GuideScreen.openBook(mod)) { e.setCancellationResult(net.minecraft.world.InteractionResult.SUCCESS); e.setCanceled(true); }
+        });
         // one line of help under every item that has one, "tip.ironstar.<id>" in the language file
         NeoForge.EVENT_BUS.addListener((ItemTooltipEvent e) -> {
             if (com.daworld.ironstar.machine.Catalyst.of(e.getItemStack()) != null) e.getToolTip().add(Component.translatable("ironstar.catalyst.item").withColor(Ui.VIOLET));

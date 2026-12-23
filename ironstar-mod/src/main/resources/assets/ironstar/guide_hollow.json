@@ -1,0 +1,197 @@
+{
+ "name": "ironstar.guide.book.dwquests",
+ "icon": "dwquests:void_scythe",
+ "tabs": [
+  {
+   "name": "dwquests.guide.stage.1",
+   "icon": "minecraft:ender_eye"
+  },
+  {
+   "name": "dwquests.guide.stage.2",
+   "icon": "minecraft:crying_obsidian"
+  },
+  {
+   "name": "dwquests.guide.stage.3",
+   "icon": "dwquests:void_ingot"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "dwquests:start",
+   "name": "dwquests.guide.start",
+   "tab": 0,
+   "icon": "dwquests:hollow_guide",
+   "pages": [
+    {
+     "text": "ironstar.guide.o.0"
+    },
+    {
+     "text": "dwquests.guide.start.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "dwquests:merchant",
+   "name": "dwquests.guide.merchant",
+   "tab": 0,
+   "icon": "minecraft:ender_eye",
+   "pages": [
+    {
+     "who": "dwquests:hollow_merchant",
+     "tall": 2.9,
+     "up": 0.1,
+     "text": "dwquests.guide.merchant.1"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "dwquests:sigils",
+   "name": "dwquests.guide.sigils",
+   "tab": 0,
+   "icon": "dwquests:hollow_mark",
+   "pages": [
+    {
+     "text": "dwquests.guide.sigils.1"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "dwquests:wares",
+   "name": "dwquests.guide.wares",
+   "tab": 0,
+   "icon": "minecraft:chest",
+   "pages": [
+    {
+     "text": "dwquests.guide.wares.1"
+    },
+    {
+     "wares": true
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "dwquests:rift",
+   "name": "dwquests.guide.rift",
+   "tab": 1,
+   "icon": "minecraft:crying_obsidian",
+   "pages": [
+    {
+     "text": "dwquests.guide.rift.1"
+    },
+    {
+     "text": "dwquests.guide.rift.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "dwquests:unmade",
+   "name": "dwquests.guide.unmade",
+   "tab": 1,
+   "icon": "minecraft:ender_pearl",
+   "pages": [
+    {
+     "who": "dwquests:unmade",
+     "tall": 21,
+     "up": 0,
+     "pose": true,
+     "text": "dwquests.guide.unmade.1"
+    },
+    {
+     "text": "dwquests.guide.unmade.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "dwquests:devourer",
+   "name": "dwquests.guide.devourer",
+   "tab": 1,
+   "icon": "minecraft:dragon_head",
+   "pages": [
+    {
+     "who": "dwquests:devourer",
+     "tall": 9,
+     "up": 0,
+     "pose": true,
+     "text": "dwquests.guide.devourer.1"
+    },
+    {
+     "text": "dwquests.guide.devourer.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "dwquests:echo",
+   "name": "dwquests.guide.echo",
+   "tab": 1,
+   "icon": "minecraft:echo_shard",
+   "pages": [
+    {
+     "who": "dwquests:echo",
+     "tall": 8.8,
+     "up": 1.1,
+     "text": "dwquests.guide.echo.1"
+    },
+    {
+     "text": "dwquests.guide.echo.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "dwquests:voidrend",
+   "name": "dwquests.guide.voidrend",
+   "tab": 2,
+   "icon": "minecraft:enchanted_book",
+   "pages": [
+    {
+     "text": "dwquests.guide.voidrend.1"
+    },
+    {
+     "text": "dwquests.guide.voidrend.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "dwquests:metal",
+   "name": "dwquests.guide.metal",
+   "tab": 2,
+   "icon": "dwquests:void_ingot",
+   "pages": [
+    {
+     "text": "ironstar.guide.o.1"
+    }
+   ],
+   "make": [
+    "dwquests:forging/void_ingot"
+   ]
+  },
+  {
+   "id": "dwquests:scythe",
+   "name": "dwquests.guide.scythe",
+   "tab": 2,
+   "icon": "dwquests:void_scythe",
+   "pages": [
+    {
+     "text": "dwquests.guide.scythe.1"
+    },
+    {
+     "text": "dwquests.guide.scythe.2"
+    },
+    {
+     "text": "dwquests.guide.scythe.3"
+    }
+   ],
+   "make": [
+    "dwquests:forging/void_scythe"
+   ]
+  }
+ ]
+}

@@ -220,7 +220,6 @@ L |= {f'{ID}.{k}': v for k, v in {
  'key.copied': 'Settings copied', 'key.pasted': 'Settings pasted', 'key.short': 'Settings pasted, but you don\'t have all the cards', 'key.forgot': 'Cleared', 'key.from': 'Now right-click the dock to link it to', 'key.joined': 'Docks linked: shuttles can fly', 'key.cut': 'Docks no longer linked', 'key.far': 'Too far: %s blocks, and shuttles reach %s. A better Flight Chip helps.', 'key.world': 'That dock is in another world', 'key.gone': 'The first dock is gone or too far away to reach',
  'key.tip.link': 'Right-click one dock, then another, to link them. Do it again to part them.', 'key.tip.copy': 'Sneak and right-click to copy a dock\'s settings, then right-click others to paste them', 'key.tip.belt': 'Right-click a belt to turn it', 'key.tip.full': 'Holds copied settings. Sneak and right-click the air to clear them.', 'key.tip.from': 'Linking from %s',
  'sorter.left': 'To the left', 'sorter.right': 'To the right', 'sorter.rest': 'The rest goes straight on'}.items()}
-js(A + 'lang/en_us.json', L)
 
 # ---------------------------------------------------------------- recipes, loot, tags
 I, W = 'ironstar:', 'starwrought:'
@@ -244,3 +243,6 @@ BLOCKS = [t + '_drum' for t in TIERS] + ['drum_rack', 'singularity_stand'] + [t 
 for b in BLOCKS: js(D + f'{ID}/loot_table/blocks/{b}.json', {'type': 'minecraft:block', 'pools': [{'rolls': 1, 'entries': [{'type': 'minecraft:item', 'name': S + b, **({'functions': [{'function': 'minecraft:copy_components', 'source': 'block_entity', 'include': [S + 'content', S + 'lock']}]} if b.endswith(('_drum', 'silo_controller')) else {})}], **({} if b.endswith(('_drum', 'silo_controller')) else {'conditions': [{'condition': 'minecraft:survives_explosion'}]})}]})
 js(D + 'minecraft/tags/block/climbable.json', {'values': [S + 'silo_ladder']}); js(D + 'minecraft/tags/block/mineable/pickaxe.json', {'values': [S + b for b in BLOCKS]}); sing = sorted(f[:-4] for f in os.listdir('../machines-mod/src/main/resources/assets/starwrought/textures/item') if f.endswith('_singularity.png')); js(D + f'{ID}/tags/item/singularities.json', {'values': [{'id': W + s, 'required': False} for s in sing]})
 print(len(BLOCKS), 'blocks', len(L), 'names', len(sing), 'singularities')
+# ---------------------------------------------------------------- the guide's chapters, then all the names
+import guide
+guide.build(A, D, L, info); js(A + 'lang/en_us.json', L)

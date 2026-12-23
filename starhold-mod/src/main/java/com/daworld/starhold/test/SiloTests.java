@@ -42,6 +42,17 @@ public final class SiloTests {
             var out = h.getLevel().getCapability(Capabilities.FluidHandler.BLOCK, h.absolutePos(C).offset(5, 0, -5), Direction.EAST); check(h, out != null, "a way in at its side"); eq(h, 0, out.fill(w, FluidAction.EXECUTE), "the wrong one"); eq(h, 5_000_000, out.fill(r, FluidAction.EXECUTE), "the right one");
             eq(h, k.buckets * 1000 - 5_000_000, out.fill(r.copyWithAmount(Integer.MAX_VALUE), FluidAction.EXECUTE), "filled up"); eq(h, 0, out.fill(r, FluidAction.EXECUTE), "full"); eq(h, 15, b.signal(), "signal"); h.succeed(); });
     }
+    /** the guide's parts lists are written down by guide.py; they have to say what the silos really take */
+    @GameTest(template = "arena") public static void theGuideKnowsTheParts(GameTestHelper h) throws java.io.IOException {
+        int seen = 0; try (var in = new java.io.InputStreamReader(java.util.Objects.requireNonNull(SiloTests.class.getResourceAsStream("/assets/starhold/guide.json")), java.nio.charset.StandardCharsets.UTF_8)) {
+            for (var c : com.google.gson.JsonParser.parseReader(in).getAsJsonObject().getAsJsonArray("chapters")) for (var q : c.getAsJsonObject().getAsJsonArray("pages")) {
+                var p = q.getAsJsonObject(); if (!p.has("silo")) continue; seen++; Silo k = Silo.valueOf(p.get("silo").getAsString().toUpperCase(java.util.Locale.ROOT)); StringBuilder says = new StringBuilder(), is = new StringBuilder("starhold:silo_controller 1, ");
+                for (var n : p.getAsJsonArray("need")) says.append(n.getAsJsonArray().get(0).getAsString()).append(' ').append(n.getAsJsonArray().get(1).getAsInt()).append(", "); for (var i : k.parts()) is.append(net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(i.getItem())).append(' ').append(i.getCount()).append(", ");
+                StoreTests.eq(h, is.toString(), says.toString(), "parts of " + k);
+            }
+        }
+        StoreTests.eq(h, 4, seen, "silos in the guide"); h.succeed();
+    }
     @GameTest(template = "tall", timeoutTicks = 400) public static void plainSilo(GameTestHelper h) { stands(h, Silo.PLAIN, "ironstar:crude_oil", "ironstar:natural_gas"); }
     @GameTest(template = "tall", timeoutTicks = 400) public static void gasSphere(GameTestHelper h) { stands(h, Silo.GAS, "ironstar:nebula_gas", "minecraft:water"); }
     @GameTest(template = "tall", timeoutTicks = 400) public static void hotSilo(GameTestHelper h) { stands(h, Silo.HOT, "ironstar:tarfire", "ironstar:duskwater"); }

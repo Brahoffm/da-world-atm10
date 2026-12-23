@@ -1,26 +1,56 @@
 {
+ "name": "ironstar.guide.book",
+ "icon": "ironstar:rigsteel_ingot",
  "tabs": [
-  "ironstar:guide",
-  "ironstar:rig_hammer",
-  "ironstar:field_controller",
-  "ironstar:works_controller",
-  "ironstar:dusk_rod",
-  "ironstar:leviathan_controller",
-  "ironstar:worldeater_controller",
-  "ironstar:faultbreaker_controller"
+  {
+   "name": "ironstar.guide.tab.0",
+   "icon": "ironstar:guide"
+  },
+  {
+   "name": "ironstar.guide.tab.1",
+   "icon": "ironstar:rig_hammer"
+  },
+  {
+   "name": "ironstar.guide.tab.2",
+   "icon": "ironstar:field_controller"
+  },
+  {
+   "name": "ironstar.guide.tab.3",
+   "icon": "ironstar:works_controller"
+  },
+  {
+   "name": "ironstar.guide.tab.4",
+   "icon": "ironstar:dusk_rod"
+  },
+  {
+   "name": "ironstar.guide.tab.5",
+   "icon": "ironstar:leviathan_controller"
+  },
+  {
+   "name": "ironstar.guide.tab.6",
+   "icon": "ironstar:worldeater_controller"
+  },
+  {
+   "name": "ironstar.guide.tab.7",
+   "icon": "ironstar:faultbreaker_controller"
+  }
  ],
  "chapters": [
   {
-   "id": "welcome",
+   "id": "ironstar:welcome",
+   "name": "ironstar.guide.welcome",
    "tab": 0,
    "icon": "ironstar:guide",
    "pages": [
     {
-     "text": "ironstar.guide.welcome.1",
+     "text": "ironstar.guide.welcome.1"
+    },
+    {
+     "text": "ironstar.guide.welcome.2",
      "pic": "lev"
     },
     {
-     "text": "ironstar.guide.welcome.2"
+     "text": "ironstar.guide.welcome.3"
     }
    ],
    "make": [
@@ -28,7 +58,8 @@
    ]
   },
   {
-   "id": "road",
+   "id": "ironstar:road",
+   "name": "ironstar.guide.road",
    "tab": 0,
    "icon": "ironstar:core_sampler",
    "pages": [
@@ -42,7 +73,8 @@
    "make": []
   },
   {
-   "id": "first_hour",
+   "id": "ironstar:first_hour",
+   "name": "ironstar.guide.first_hour",
    "tab": 0,
    "icon": "ironstar:hand_scanner",
    "pages": [
@@ -63,7 +95,8 @@
    "make": []
   },
   {
-   "id": "scanning",
+   "id": "ironstar:scanning",
+   "name": "ironstar.guide.scanning",
    "tab": 0,
    "icon": "ironstar:survey_scanner",
    "pages": [
@@ -93,7 +126,8 @@
    ]
   },
   {
-   "id": "making",
+   "id": "ironstar:making",
+   "name": "ironstar.guide.making",
    "tab": 0,
    "icon": "ironstar:parts_bench",
    "pages": [
@@ -112,7 +146,8 @@
    ]
   },
   {
-   "id": "power",
+   "id": "ironstar:power",
+   "name": "ironstar.guide.power",
    "tab": 0,
    "icon": "ironstar:insulated_wire",
    "pages": [
@@ -149,7 +184,8 @@
    ]
   },
   {
-   "id": "heat",
+   "id": "ironstar:heat",
+   "name": "ironstar.guide.heat",
    "tab": 0,
    "icon": "ironstar:coremelt_bucket",
    "pages": [
@@ -174,7 +210,8 @@
    ]
   },
   {
-   "id": "upgrades",
+   "id": "ironstar:upgrades",
+   "name": "ironstar.guide.upgrades",
    "tab": 0,
    "icon": "ironstar:speed_upgrade",
    "pages": [
@@ -203,7 +240,8 @@
    ]
   },
   {
-   "id": "seep",
+   "id": "ironstar:seep",
+   "name": "ironstar.guide.seep",
    "tab": 1,
    "icon": "ironstar:seep_bucket",
    "pages": [
@@ -224,7 +262,8 @@
    "make": []
   },
   {
-   "id": "crucible",
+   "id": "ironstar:crucible",
+   "name": "ironstar.guide.crucible",
    "tab": 1,
    "icon": "ironstar:seep_crucible",
    "pages": [
@@ -244,7 +283,8 @@
    ]
   },
   {
-   "id": "crusher",
+   "id": "ironstar:crusher",
+   "name": "ironstar.guide.crusher",
    "tab": 1,
    "icon": "ironstar:hand_crusher",
    "pages": [
@@ -259,7 +299,8 @@
    ]
   },
   {
-   "id": "kiln",
+   "id": "ironstar:kiln",
+   "name": "ironstar.guide.kiln",
    "tab": 1,
    "icon": "ironstar:field_kiln",
    "pages": [
@@ -283,7 +324,8 @@
    ]
   },
   {
-   "id": "outfit",
+   "id": "ironstar:outfit",
+   "name": "ironstar.guide.outfit",
    "tab": 1,
    "icon": "ironstar:hard_hat",
    "pages": [
@@ -309,7 +351,8 @@
    ]
   },
   {
-   "id": "generator",
+   "id": "ironstar:generator",
+   "name": "ironstar.guide.generator",
    "tab": 2,
    "icon": "ironstar:burner_generator",
    "pages": [
@@ -334,7 +377,8 @@
    ]
   },
   {
-   "id": "valve",
+   "id": "ironstar:valve",
+   "name": "ironstar.guide.valve",
    "tab": 2,
    "icon": "ironstar:valve_board",
    "pages": [
@@ -353,7 +397,8 @@
    ]
   },
   {
-   "id": "core_drill",
+   "id": "ironstar:core_drill",
+   "name": "ironstar.guide.core_drill",
    "tab": 2,
    "icon": "ironstar:ferrotite_drill_head",
    "pages": [
@@ -374,7 +419,8 @@
    ]
   },
   {
-   "id": "pumpjack",
+   "id": "ironstar:pumpjack",
+   "name": "ironstar.guide.pumpjack",
    "tab": 2,
    "icon": "ironstar:crude_oil_bucket",
    "pages": [
@@ -401,7 +447,8 @@
    ]
   },
   {
-   "id": "pressium",
+   "id": "ironstar:pressium",
+   "name": "ironstar.guide.pressium",
    "tab": 2,
    "icon": "ironstar:pressium_ingot",
    "pages": [
@@ -421,7 +468,8 @@
    ]
   },
   {
-   "id": "shop",
+   "id": "ironstar:shop",
+   "name": "ironstar.guide.shop",
    "tab": 2,
    "icon": "ironstar:powered_crusher",
    "pages": [
@@ -440,7 +488,8 @@
    ]
   },
   {
-   "id": "tools2",
+   "id": "ironstar:tools2",
+   "name": "ironstar.guide.tools2",
    "tab": 2,
    "icon": "ironstar:powered_drill",
    "pages": [
@@ -462,7 +511,8 @@
    ]
   },
   {
-   "id": "works",
+   "id": "ironstar:works",
+   "name": "ironstar.guide.works",
    "tab": 3,
    "icon": "ironstar:works_controller",
    "pages": [
@@ -486,7 +536,8 @@
    ]
   },
   {
-   "id": "separator",
+   "id": "ironstar:separator",
+   "name": "ironstar.guide.separator",
    "tab": 3,
    "icon": "ironstar:lift_gas_bucket",
    "pages": [
@@ -508,7 +559,8 @@
    ]
   },
   {
-   "id": "still",
+   "id": "ironstar:still",
+   "name": "ironstar.guide.still",
    "tab": 3,
    "icon": "ironstar:rig_fuel_bucket",
    "pages": [
@@ -535,7 +587,8 @@
    ]
   },
   {
-   "id": "turbine",
+   "id": "ironstar:turbine",
+   "name": "ironstar.guide.turbine",
    "tab": 3,
    "icon": "ironstar:compressed_gas_bucket",
    "pages": [
@@ -559,7 +612,8 @@
    ]
   },
   {
-   "id": "arc",
+   "id": "ironstar:arc",
+   "name": "ironstar.guide.arc",
    "tab": 3,
    "icon": "ironstar:cindersteel_ingot",
    "pages": [
@@ -585,7 +639,8 @@
    ]
   },
   {
-   "id": "forge",
+   "id": "ironstar:forge",
+   "name": "ironstar.guide.forge",
    "tab": 3,
    "icon": "ironstar:coremelt_bucket",
    "pages": [
@@ -614,7 +669,8 @@
    ]
   },
   {
-   "id": "meltgen",
+   "id": "ironstar:meltgen",
+   "name": "ironstar.guide.meltgen",
    "tab": 3,
    "icon": "ironstar:tarfire_bucket",
    "pages": [
@@ -629,7 +685,8 @@
    "make": []
   },
   {
-   "id": "station",
+   "id": "ironstar:station",
+   "name": "ironstar.guide.station",
    "tab": 3,
    "icon": "ironstar:resonator",
    "pages": [
@@ -646,7 +703,8 @@
    ]
   },
   {
-   "id": "control",
+   "id": "ironstar:control",
+   "name": "ironstar.guide.control",
    "tab": 3,
    "icon": "ironstar:pressure_circuit",
    "pages": [
@@ -661,7 +719,8 @@
    "make": []
   },
   {
-   "id": "depot",
+   "id": "ironstar:depot",
+   "name": "ironstar.guide.depot",
    "tab": 3,
    "icon": "ironstar:hover_crate",
    "pages": [
@@ -676,7 +735,8 @@
    "make": []
   },
   {
-   "id": "duskium",
+   "id": "ironstar:duskium",
+   "name": "ironstar.guide.duskium",
    "tab": 3,
    "icon": "ironstar:duskium",
    "pages": [
@@ -706,7 +766,8 @@
    ]
   },
   {
-   "id": "heads",
+   "id": "ironstar:heads",
+   "name": "ironstar.guide.heads",
    "tab": 3,
    "icon": "ironstar:pressium_drill_head",
    "pages": [
@@ -721,7 +782,8 @@
    ]
   },
   {
-   "id": "comfort",
+   "id": "ironstar:comfort",
+   "name": "ironstar.guide.comfort",
    "tab": 3,
    "icon": "ironstar:auto_bench",
    "pages": [
@@ -754,7 +816,8 @@
    ]
   },
   {
-   "id": "cold",
+   "id": "ironstar:cold",
+   "name": "ironstar.guide.cold",
    "tab": 4,
    "icon": "ironstar:pressium_canister",
    "pages": [
@@ -783,7 +846,8 @@
    ]
   },
   {
-   "id": "processor",
+   "id": "ironstar:processor",
+   "name": "ironstar.guide.processor",
    "tab": 4,
    "icon": "ironstar:dusk_processor",
    "pages": [
@@ -802,7 +866,8 @@
    ]
   },
   {
-   "id": "rods",
+   "id": "ironstar:rods",
+   "name": "ironstar.guide.rods",
    "tab": 4,
    "icon": "ironstar:dusk_rod",
    "pages": [
@@ -828,7 +893,8 @@
    ]
   },
   {
-   "id": "reactor",
+   "id": "ironstar:reactor",
+   "name": "ironstar.guide.reactor",
    "tab": 4,
    "icon": "ironstar:reactor_controller",
    "pages": [
@@ -871,7 +937,8 @@
    ]
   },
   {
-   "id": "clash",
+   "id": "ironstar:clash",
+   "name": "ironstar.guide.clash",
    "tab": 4,
    "icon": "ironstar:twinstone",
    "pages": [
@@ -888,7 +955,8 @@
    ]
   },
   {
-   "id": "beacon",
+   "id": "ironstar:beacon",
+   "name": "ironstar.guide.beacon",
    "tab": 4,
    "icon": "ironstar:dusk_lens",
    "pages": [
@@ -905,7 +973,8 @@
    ]
   },
   {
-   "id": "gear4",
+   "id": "ironstar:gear4",
+   "name": "ironstar.guide.gear4",
    "tab": 4,
    "icon": "ironstar:shadesteel_pickaxe",
    "pages": [
@@ -936,7 +1005,8 @@
    ]
   },
   {
-   "id": "gate",
+   "id": "ironstar:gate",
+   "name": "ironstar.guide.gate",
    "tab": 4,
    "icon": "ironstar:boosted_rig_fuel_bucket",
    "pages": [
@@ -954,7 +1024,8 @@
    "make": []
   },
   {
-   "id": "giants",
+   "id": "ironstar:giants",
+   "name": "ironstar.guide.giants",
    "tab": 5,
    "icon": "ironstar:leviathan_controller",
    "pages": [
@@ -975,7 +1046,8 @@
    "make": []
   },
   {
-   "id": "site5",
+   "id": "ironstar:site5",
+   "name": "ironstar.guide.site5",
    "tab": 5,
    "icon": "ironstar:depth_sounder",
    "pages": [
@@ -995,7 +1067,8 @@
    ]
   },
   {
-   "id": "build5",
+   "id": "ironstar:build5",
+   "name": "ironstar.guide.build5",
    "tab": 5,
    "icon": "ironstar:platform_frame",
    "pages": [
@@ -1038,7 +1111,8 @@
    ]
   },
   {
-   "id": "run5",
+   "id": "ironstar:run5",
+   "name": "ironstar.guide.run5",
    "tab": 5,
    "icon": "ironstar:leviathan_drill_head",
    "pages": [
@@ -1055,7 +1129,8 @@
    ]
   },
   {
-   "id": "rooms5",
+   "id": "ironstar:rooms5",
+   "name": "ironstar.guide.rooms5",
    "tab": 5,
    "icon": "ironstar:sea_filter",
    "pages": [
@@ -1083,7 +1158,8 @@
    ]
   },
   {
-   "id": "abyssite",
+   "id": "ironstar:abyssite",
+   "name": "ironstar.guide.abyssite",
    "tab": 5,
    "icon": "ironstar:abyssite",
    "pages": [
@@ -1116,7 +1192,8 @@
    ]
   },
   {
-   "id": "belt",
+   "id": "ironstar:belt",
+   "name": "ironstar.guide.belt",
    "tab": 6,
    "icon": "ironstar:star_shard",
    "pages": [
@@ -1144,7 +1221,8 @@
    ]
   },
   {
-   "id": "site6",
+   "id": "ironstar:site6",
+   "name": "ironstar.guide.site6",
    "tab": 6,
    "icon": "ironstar:seam_finder",
    "pages": [
@@ -1167,7 +1245,8 @@
    ]
   },
   {
-   "id": "build6",
+   "id": "ironstar:build6",
+   "name": "ironstar.guide.build6",
    "tab": 6,
    "icon": "ironstar:excavator_frame",
    "pages": [
@@ -1206,7 +1285,8 @@
    ]
   },
   {
-   "id": "run6",
+   "id": "ironstar:run6",
+   "name": "ironstar.guide.run6",
    "tab": 6,
    "icon": "ironstar:bucket_teeth",
    "pages": [
@@ -1227,7 +1307,8 @@
    ]
   },
   {
-   "id": "rooms6",
+   "id": "ironstar:rooms6",
+   "name": "ironstar.guide.rooms6",
    "tab": 6,
    "icon": "ironstar:signal_crystal",
    "pages": [
@@ -1255,7 +1336,8 @@
    ]
   },
   {
-   "id": "coreglass",
+   "id": "ironstar:coreglass",
+   "name": "ironstar.guide.coreglass",
    "tab": 6,
    "icon": "ironstar:coreglass",
    "pages": [
@@ -1279,7 +1361,8 @@
    ]
   },
   {
-   "id": "site7",
+   "id": "ironstar:site7",
+   "name": "ironstar.guide.site7",
    "tab": 7,
    "icon": "ironstar:shale_sounder",
    "pages": [
@@ -1314,7 +1397,8 @@
    ]
   },
   {
-   "id": "build7",
+   "id": "ironstar:build7",
+   "name": "ironstar.guide.build7",
    "tab": 7,
    "icon": "ironstar:fault_casing",
    "pages": [
@@ -1351,7 +1435,8 @@
    ]
   },
   {
-   "id": "run7",
+   "id": "ironstar:run7",
+   "name": "ironstar.guide.run7",
    "tab": 7,
    "icon": "ironstar:perforator",
    "pages": [
@@ -1371,7 +1456,8 @@
    ]
   },
   {
-   "id": "rooms7",
+   "id": "ironstar:rooms7",
+   "name": "ironstar.guide.rooms7",
    "tab": 7,
    "icon": "ironstar:quake_roll",
    "pages": [
@@ -1399,7 +1485,8 @@
    ]
   },
   {
-   "id": "faultlight",
+   "id": "ironstar:faultlight",
+   "name": "ironstar.guide.faultlight",
    "tab": 7,
    "icon": "ironstar:fault_shard",
    "pages": [
@@ -1427,7 +1514,8 @@
    ]
   },
   {
-   "id": "catalysts",
+   "id": "ironstar:catalysts",
+   "name": "ironstar.guide.catalysts",
    "tab": 7,
    "icon": "ironstar:first_ember",
    "pages": [

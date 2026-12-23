@@ -1,4 +1,5 @@
-"""The IronStar Guide: its chapters, pictures and recipe pages. Run inside gen.py just before the names are written.
+"""The IronStar chapters of the Da World Guide, with their pictures and recipe pages. Run inside gen.py just before the names are written.
+The chapters about Starwrought and Hollow Void are in guide_others.py, those about Starhold in that mod.
 On its own, "python guide.py" cuts the pictures out of the tours' screenshots in run/screenshots into guide_pics (kept in git).
 In a text, *word* is shown in amber. A page is a text, or T(text, pic=, model=, items=), PARTS(plan) or STAGE(giant, n)."""
 import json, os, re, sys, glob, shutil
@@ -25,7 +26,8 @@ def ch(tab, id, title, icon, *pages, make=''): C.append((tab, id, title, icon, [
 
 # ================================================================ 0
 ch(0, 'welcome', 'Welcome', 'guide',
- T('IronStar Industries takes you from one iron ingot and a pool of green liquid to three machines the size of ships.\n\nThis book follows the way there. The tabs above are the stages.', pic='lev'),
+ T('One book for all our mods. The *bookmarks* on its left edge open them:\n\n*IronStar Industries:* rigs, works, reactors and the three giants. It makes the raw goods.\n\n*Starhold:* silos, drums, shuttle docks and conveyors. It stores and moves them.\n\n*Starwrought:* machines that run on Stardust, singularities and cosmic gear.\n\n*Hollow Void:* the Merchant, the Rift and its bosses, the Void Scythe.'),
+ T('IronStar Industries takes you from one iron ingot and a pool of green liquid to three machines the size of ships.\n\nThis part of the book follows the way there. The tabs above are the stages.', pic='lev'),
  'How to use this book\n\n*Click a chapter* on the left, turn pages with the arrows or the mouse wheel.\n\n*Search* at the bottom left looks through every chapter.\n\n*Click any item* in the book to see how it is made, right-click to see what it is used for (with JEI).\n\n*Drag a machine* to turn it.\n\n*Sneak and right-click* one of our machines with the book in your hand, and it opens at the page about it.', make='guide')
 ch(0, 'road', 'The way ahead', 'core_sampler',
  'The first half\n\n*1. Prospector.* Find Seep, cook iron in it, set up a bench. No power yet.\n\n*2. Field.* The first power, the first circuit, and two rigs that bring up ore and oil.\n\n*3. Works.* Oil and gas split into useful parts, better metals and circuits, and super lava. The biggest stage.',
@@ -201,11 +203,12 @@ def build(A, D, L, NAME, ID='ironstar'):
             if p.get('pic'): q['pic'] = p['pic']; assert os.path.exists(f"guide_pics/{p['pic']}.png"), p['pic']
             if p.get('items'): q['items'] = [real(i) for i in p['items']]; [sys.exit(f'guide: no item {i} in {id}') for i in p['items'] if ':' not in i and i not in NAME]
             ps.append(q)
-        assert icon in NAME, icon; out.append(dict(id=id, tab=tab, icon=real(icon), pages=ps, make=[pick(i) for i in make]))
+        assert icon in NAME, icon; out.append(dict(id=f'{ID}:{id}', name=f'ironstar.guide.{id}', tab=tab, icon=real(icon), pages=ps, make=[pick(i) for i in make]))
     if missing: sys.exit(f'guide: no recipe makes {missing}')
-    json.dump({'tabs': [real(i) for _, i in TABS], 'chapters': out}, open('src/main/resources/guide.json', 'w', encoding='utf-8', newline='\n'), indent=1)
+    L['ironstar.guide.book'] = 'IronStar Industries'; import guide_others; guide_others.build(A, L)
+    json.dump({'name': 'ironstar.guide.book', 'icon': 'ironstar:rigsteel_ingot', 'tabs': [{'name': f'ironstar.guide.tab.{n}', 'icon': real(i)} for n, (_, i) in enumerate(TABS)], 'chapters': out}, open(A + 'guide.json', 'w', encoding='utf-8', newline='\n'), indent=1)
     os.makedirs(A + 'textures/gui/guide', exist_ok=True); used = {p.get('pic') for c in C for p in c[4]} | {f'{g}{n}' for g in ('lev', 'eat', 'fau') for n in range(1, 5)}
     for p in sorted(used - {None}): shutil.copy(f'guide_pics/{p}.png', A + 'textures/gui/guide/')
-    L.update({'ironstar.guide.search': 'Search', 'ironstar.guide.none': 'Nothing found', 'ironstar.guide.jei': 'Click: how to make it. Right-click: what it is for', 'ironstar.guide.parts': 'What it takes', 'ironstar.guide.with': 'Plus the controller', 'ironstar.guide.size': '%s wide, %s deep, %s tall', 'ironstar.guide.stage': 'Stage %s: %s', 'ironstar.guide.make': 'How to make it', 'ironstar.guide.table': 'Crafting table', 'ironstar.guide.sneak': 'Sneak and right-click a machine to read about it'})
+    L.update({'ironstar.guide.search': 'Search', 'ironstar.guide.none': 'Nothing found', 'ironstar.guide.jei': 'Click: how to make it. Right-click: what it is for', 'ironstar.guide.parts': 'What it takes', 'ironstar.guide.with': 'Plus the controller', 'ironstar.guide.size': '%s wide, %s deep, %s tall', 'ironstar.guide.stage': 'Stage %s: %s', 'ironstar.guide.make': 'How to make it', 'ironstar.guide.layers': 'How it is built', 'ironstar.guide.whole': 'All of it', 'ironstar.guide.layer': 'Layer %s of %s', 'ironstar.guide.table': 'Crafting table', 'ironstar.guide.sneak': 'Sneak and right-click a machine to read about it'})
     print('guide:', len(out), 'chapters,', sum(len(c['pages']) for c in out), 'pages before recipes,', sum(len(c['make']) for c in out), 'recipes'); print('\n'.join(many))
 if __name__ == '__main__': cut(); print(sum(os.path.getsize(p) for p in glob.glob('guide_pics/*')) // 1024, 'KB of pictures')

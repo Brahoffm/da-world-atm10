@@ -44,3 +44,6 @@ runs/
 
 hs_err_pid*.log
 replay_pid*.log
+
+# screenshots the guide's pictures are cut from
+guide_src/
