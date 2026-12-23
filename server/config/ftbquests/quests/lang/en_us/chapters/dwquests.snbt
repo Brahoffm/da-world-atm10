@@ -1,0 +1,25 @@
+{
+	chapter.1BA3CE8F4AA83A84.title: "Hollow Void"
+	quest.13DA9FC3E14FCB73.quest_desc: ["Six Void Ingots, a relic of every boss and a Cosmic Singularity, in the Star Forge. Right-click for Void Harvest, sneak and right-click for Rift Step."]
+	quest.13DA9FC3E14FCB73.title: "&5The Void Scythe"
+	quest.17F275E35E849197.quest_desc: ["Cut down its eight tentacles and it rises. Kill both arms before you hit the eye. Everyone who is there when it dies gets its heart."]
+	quest.17F275E35E849197.title: "&dThe Unmade"
+	quest.19566A4F8C8F90F0.quest_desc: ["Made in Starwrought's &6Star Forge&r, from two Marks, a Seal, Rift Essence and more. The strongest metal for Silent Gear."]
+	quest.3D62EC6719B0BC00.quest_desc: ["He sells it for 8 &6Sigils&r. The void metal needs one for each ingot."]
+	quest.500A3F7ED6405939.quest_desc: ["Jump the rings, and do not hit it while it guards. Everyone who is there when it dies gets its mirror."]
+	quest.500A3F7ED6405939.title: "&dThe Echo"
+	quest.546C0F6D4EA5217A.quest_desc: ["Bring him what he seeks. Each gift earns a Mark, a skill point and 1 to 3 Hollow Sigils. Keep the Marks."]
+	quest.5A6A5E9F808435DB.quest_desc: ["Only its head can be hurt. Get off the glowing line before it bursts out of the floor. Everyone who is there when it dies gets a fang."]
+	quest.5A6A5E9F808435DB.title: "&dThe Devourer"
+	quest.5AE9775A932A309B.quest_desc: ["Before the first block was placed, there was only the Hollow. The &6Da World Guide&r tells the rest, under the Hollow Void bookmark. Craft it from a book and an iron nugget."]
+	quest.5AE9775A932A309B.title: "&dHollow Void"
+	quest.5B5A70A2165B47A8.quest_desc: ["He comes every other day to one of the four hubs at spawn, and leaves at midnight. &6/hollow&r says whether he is here today. Tick this once you have met him."]
+	quest.5B5A70A2165B47A8.title: "&5The Hollow Merchant"
+	quest.5E8DAF69EB920FE6.quest_desc: ["A gate of void stands on a ledge past the west edge of the spawn island. Walk into its swirl. A different boss waits there each week. Bring friends, and tick this once you have crossed."]
+	quest.5E8DAF69EB920FE6.title: "&5The Hollow Rift"
+	quest.7129E437C1B2D73F.quest_desc: ["A sword enchantment only he sells. Hits charge it, and when it is full your next swing sends out a void slash. Tick this once you have it."]
+	quest.7129E437C1B2D73F.title: "&5Voidrend"
+	quest.7ACE5EBE4AB8B74A.quest_desc: ["A blade from the Merchant, for 22 &6Sigils&r."]
+	quest.7C16A34E45422CDE.quest_desc: ["Tendrils, a crown and nothing but looks, for 100 &6Sigils&r. &6/hollow mantle&r shows or hides it. Tick this once you wear it."]
+	quest.7C16A34E45422CDE.title: "&5The Void Mantle"
+}

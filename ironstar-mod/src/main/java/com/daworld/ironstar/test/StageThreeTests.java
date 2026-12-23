@@ -155,4 +155,17 @@ public final class StageThreeTests {
             for (int t = 0; t < 2; t++) { r.items.setStackInSlot(0, new ItemStack(it(heads[t]))); check(h, r.items.isItemValid(0, new ItemStack(it(heads[t]))), "the drill refuses " + heads[t]); for (int c = 0; c < 40; c++) { r.cell.set(r.cell.getMaxEnergyStored()); r.tanks[RigBE.FEED].fill(wet(Reg3.HEAVY_MUD, 1000), DO); for (int k = 0; k < RigBE.CORE * 3 / 2 + 2; k++) r.serverTick(); for (int k = 1; k <= RigBE.CORES; k++) { if (r.items.getStackInSlot(k).is(it("pitchstone"))) got[t] += r.items.getStackInSlot(k).getCount(); r.items.setStackInSlot(k, ItemStack.EMPTY); } } }
             eq(h, 0, got[0], "Pitchstone with a Ferrotite head"); check(h, got[1] > 3, "only " + got[1] + " Pitchstone in 40 cores"); h.succeed(); });
     }
+    @GameTest(template = "arena") public static void everyBucketHasAPage(GameTestHelper h) {
+        var all = com.daworld.ironstar.compat.Fills.all(h.getLevel()); for (var q : Reg.LIQUIDS.values()) check(h, all.stream().anyMatch(f -> f.liquid() == q), "nothing says how to fill a bucket with " + q.id());
+        for (var f : all) { boolean melt = f.liquid() == Reg3.COREMELT || f.liquid() == Reg6.SUNMELT; check(h, f.empty().is(melt ? it("melt_bucket") : Items.BUCKET), f.liquid().id() + " starts from " + f.empty()); check(h, !f.from().isEmpty(), "no source for " + f.liquid().id()); var c = f.empty().getCapability(Capabilities.FluidHandler.ITEM); eq(h, 1000, c.fill(f.bucketful(), DO), f.liquid().id() + " into its bucket"); check(h, c.getContainer().is(f.full().getItem()), "that gives " + c.getContainer()); }
+        h.succeed();
+    }
+    @GameTest(template = "arena") public static void jeiListGetsOurTabsOnce(GameTestHelper h) {
+        try { var t = java.nio.file.Files.createTempFile("tabs", ".ini"); java.nio.file.Files.writeString(t, "minecraft:crafting\r\nminecraft:anvil\r\n");
+            check(h, com.daworld.ironstar.compat.JeiOrder.mend(t), "not added"); String s = java.nio.file.Files.readString(t); check(h, s.startsWith("minecraft:crafting\r\nironstar:fill\r\n") && s.endsWith("\r\nminecraft:anvil\r\n") && s.contains("ironstar:bench"), "the list is now " + s);
+            check(h, !com.daworld.ironstar.compat.JeiOrder.mend(t), "added twice"); 
+            java.nio.file.Files.writeString(t, "[visible]\n\\=minecraft:crafting\n\\=minecraft:anvil\n\\=ironstar:bench\n[hidden]\n\\=ironstar:kiln\n"); check(h, com.daworld.ironstar.compat.JeiOrder.mend(t), "new kind not done"); s = java.nio.file.Files.readString(t);
+            check(h, s.startsWith("[visible]\n\\=minecraft:crafting\n\\=ironstar:fill\n") && s.indexOf("ironstar:bench") < s.indexOf("minecraft:anvil") && s.split("ironstar:bench\n", -1).length == 2 && s.endsWith("\\=minecraft:anvil\n[hidden]\n\\=ironstar:kiln\n") && s.split("ironstar:kiln\n", -1).length == 2, "the list is now " + s); java.nio.file.Files.delete(t); } catch (java.io.IOException e) { throw new java.io.UncheckedIOException(e); }
+        h.succeed();
+    }
 }

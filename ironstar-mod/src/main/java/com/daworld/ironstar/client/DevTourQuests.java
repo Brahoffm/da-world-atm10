@@ -1,0 +1,41 @@
+package com.daworld.ironstar.client;
+
+import com.daworld.ironstar.compat.Fills;
+import net.minecraft.client.Minecraft;
+import net.minecraft.world.item.ItemStack;
+
+import java.util.*;
+
+import static com.daworld.ironstar.client.DevTour.*;
+
+/** Development only, mode quests: our chapters in the pack's quest book (asked for by name, this mod is built without it), and JEI's page for every bucket. */
+final class DevTourQuests {
+    private static Object call(Object o, String n, Object... a) { try { Class<?> c = o instanceof Class<?> k ? k : o.getClass(); for (var m : c.getMethods()) if (m.getName().equals(n) && m.getParameterCount() == a.length) return m.invoke(o instanceof Class<?> ? null : o, a); throw new NoSuchMethodException(n); } catch (ReflectiveOperationException e) { log("QUESTS can't {}: {}", n, String.valueOf(e.getCause() == null ? e : e.getCause())); return null; } }
+    static void plan(Minecraft mc) {
+        at(20, () -> { mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(2); mc.resizeDisplay(); });
+        ready(mc, 60);
+    }
+    /** the quest book and JEI both come in a while after the player does */
+    private static void ready(Minecraft mc, int left) {
+        at(20, () -> { Object f = null; try { f = call(cls(), "getInstance"); } catch (IllegalStateException e) { left(mc); return; } if ((f == null || DevTour.jei == null) && left > 0) ready(mc, left - 1); else left(mc); });
+    }
+    private static void left(Minecraft mc) {
+        at(40, () -> { try {
+            Object file = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "getInstance"); List<Object> ours = new ArrayList<>();
+            for (Object g : (List<?>) call(file, "getChapterGroups")) { List<?> cs = (List<?>) call(g, "getChapters"); String t = String.valueOf(((net.minecraft.network.chat.Component) call(g, "getTitle")).getString()); log("QUESTS section '{}' with {} chapters", t, cs.size()); if (t.contains("Da World")) ours.addAll(cs); }
+            for (Object c : ours) log("QUESTS chapter '{}' {} quests", ((net.minecraft.network.chat.Component) call(c, "getTitle")).getString(), ((List<?>) call(c, "getQuests")).size());
+int n = 0; for (Object c : ours) { int k = n++; at(5, () -> gui = call(cls(), "openGui")); at(10, () -> call(gui, "selectChapter", c)); at(10, () -> { mouse(4, 200); list(true); }); at(10, () -> { list(true); shot("q_" + k); }); at(3, () -> { mouse(790, 440); list(false); for (int z = 0; z < 2; z++) call(gui, "addZoom", -1d); }); at(10, () -> shot("q_" + k + "_far")); }
+            at(5, () -> { mc.setScreen(null); }); buckets(mc);
+        } catch (ClassNotFoundException e) { log("QUESTS no quest book"); buckets(mc); } });
+    }
+    private static Object gui;
+    private static void list(boolean open) { try { var f = gui.getClass().getDeclaredField("chapterPanel"); f.setAccessible(true); call(f.get(gui), "setExpanded", open); } catch (ReflectiveOperationException e) { log("QUESTS no list: {}", e.toString()); } }
+    private static Class<?> cls() { try { return Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"); } catch (ClassNotFoundException e) { throw new IllegalStateException(e); } }
+    private static void buckets(Minecraft mc) {
+        Set<String> done = new LinkedHashSet<>();
+        for (Fills f : Fills.all(mc.level)) if (done.add(f.liquid().id())) { String id = f.liquid().id(); at(2, () -> { mc.setScreen(null); page(new ItemStack(f.liquid().bucket().get()), true); }); at(3, () -> { log("BUCKET {}: {}", id, mc.screen == null ? "NOTHING" : mc.screen.getClass().getSimpleName()); shot("b_" + id); }); }
+        for (net.minecraft.world.level.ItemLike i : List.<net.minecraft.world.level.ItemLike>of(com.daworld.ironstar.Reg3.MELT_BUCKET.get(), com.daworld.ironstar.Reg.BENCH.get())) { at(2, () -> { mc.setScreen(null); page(new ItemStack(i), true); }); at(5, () -> shot("m_" + i.asItem().toString().replace("ironstar:", ""))); }
+        at(2, () -> { mc.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(mc.player)); if (filter != null) filter.accept("@ironstar bucket"); }); at(20, () -> shot("m_list"));
+        at(10, () -> { log("BUCKET {} liquids", done.size()); log("TOUR DONE"); mc.stop(); });
+    }
+}

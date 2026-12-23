@@ -94,5 +94,5 @@ description='''Resource generation from the first scan to the biggest rigs: find
     modId="jei"
     type="optional"
     versionRange="[19.21,)"
-    ordering="AFTER"
+    ordering="BEFORE"
     side="CLIENT"

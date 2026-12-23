@@ -1,0 +1,262 @@
+{
+	chapter.56EFB2F0F491424D.title: "IronStar Industries"
+	chapter_group.34E6D11269B5C1E2.title: "&bDa World Inc."
+	quest.10233E756A6EC3CF.quest_desc: ["Make a Dense Cell."]
+	quest.10233E756A6EC3CF.title: "Four Times the Charge"
+	quest.11BF9FB66678E541.quest_desc: ["Join gold and Singing Quartz into Chimegold."]
+	quest.11BF9FB66678E541.title: "Rings True"
+	quest.1251AA3A7DC1E748.quest_desc: ["Make Rigplast."]
+	quest.1251AA3A7DC1E748.title: "Future Material"
+	quest.12BF73EFBB3B4808.quest_desc: ["Make Emberglass."]
+	quest.12BF73EFBB3B4808.title: "Window to the Fire"
+	quest.12E8CB83D02E2B73.quest_desc: ["Make an Overclock Upgrade."]
+	quest.12E8CB83D02E2B73.title: "Keep It Cool"
+	quest.134D1BB846811302.quest_desc: ["Split natural gas in a Gas Separator."]
+	quest.134D1BB846811302.title: "Lighter Than Air"
+	quest.142620D14F4F8315.quest_desc: ["Make an Upgrade Blank."]
+	quest.142620D14F4F8315.title: "Room to Improve"
+	quest.1473FC8011E3FAD5.quest_desc: ["Fill a bucket with Duskwater."]
+	quest.1473FC8011E3FAD5.title: "Liquid Cold"
+	quest.14C81849CB069684.quest_desc: ["Make a Cold Core."]
+	quest.14C81849CB069684.title: "Cold Heart"
+	quest.16E0599FFACE6773.quest_desc: ["Make a Field Kiln and put Bog Bricks round it."]
+	quest.16E0599FFACE6773.title: "Bigger Fire"
+	quest.1841DD5F7E935C4B.quest_desc: ["Make Faultsteel."]
+	quest.1841DD5F7E935C4B.title: "Forged in Light"
+	quest.1860CB761D97792A.quest_desc: ["Make Blackbrass."]
+	quest.1860CB761D97792A.title: "Slippery Customer"
+	quest.18740181453A0A01.quest_desc: ["Make Drift Boots."]
+	quest.18740181453A0A01.title: "Barely Touching"
+	quest.18E89D010F9C3587.quest_desc: ["Make all five Shadesteel tools."]
+	quest.18E89D010F9C3587.title: "Full Set"
+	quest.19D15E16A8D691DB.quest_desc: ["Make a Perforator."]
+	quest.19D15E16A8D691DB.title: "Holes in Holes"
+	quest.19E03B7AC69EBA03.quest_desc: ["Make all four pieces of the Sealed Suit."]
+	quest.19E03B7AC69EBA03.title: "Airtight"
+	quest.19E1F699274A90C9.quest_desc: ["Make Cindersteel."]
+	quest.19E1F699274A90C9.title: "Won't Melt"
+	quest.1A12165FE19D1423.quest_desc: ["Make a Leviathan Drill Head."]
+	quest.1A12165FE19D1423.title: "Bigger Bite"
+	quest.1A6497028118E8D0.quest_desc: ["Make a Worldeater Controller and set it down on a wide plate."]
+	quest.1A6497028118E8D0.title: "Think Bigger"
+	quest.1A7FBA5F7B9B3A62.quest_desc: ["Make an Abyssal Processor, the fourth circuit."]
+	quest.1A7FBA5F7B9B3A62.title: "Deep Thought"
+	quest.1AB7D10F3EFD68B8.quest_desc: ["&6Stage 1: by hand&r" "" "Craft a Hand Scanner and look for Seep."]
+	quest.1AB7D10F3EFD68B8.title: "Prospector"
+	quest.1B46DDD60260B700.quest_desc: ["Join Ferrotite and Coke into Rigsteel."]
+	quest.1B46DDD60260B700.title: "Ready to Drill"
+	quest.1B984B3CB88E29CC.quest_desc: ["Be near when the rock cracks and everything comes up."]
+	quest.1B984B3CB88E29CC.title: "There It Goes"
+	quest.1C0CD3F77E8F76E1.quest_desc: ["Finish all four stages of the digger."]
+	quest.1C0CD3F77E8F76E1.title: "Worldeater"
+	quest.1C397DD42A528310.quest_desc: ["Raise a Launch Gate, fill it and open it."]
+	quest.1C397DD42A528310.title: "The Way Is Open"
+	quest.1C51A1711F1202C9.quest_desc: ["Pour the pad, the first stage of the Faultbreaker."]
+	quest.1C51A1711F1202C9.title: "Solid Ground"
+	quest.1CAE9176B10C76B2.quest_desc: ["Make a Fault Processor."]
+	quest.1CAE9176B10C76B2.title: "Sixth and Last"
+	quest.1CC183A48A0611C8.quest_desc: ["Free the First Ember with a catalyst in the Faultbreaker."]
+	quest.1CC183A48A0611C8.title: "First Ember"
+	quest.1D1AA0533A9152EB.quest_desc: ["Raise a Field Still and fill a bucket with Rig Fuel."]
+	quest.1D1AA0533A9152EB.title: "Distilled"
+	quest.1D9D304758D23A5D.quest_desc: ["Make a Heat Upgrade."]
+	quest.1D9D304758D23A5D.title: "Turn It Up"
+	quest.1DDDE36C34F0ABBD.quest_desc: ["Finish all four stages of the Faultbreaker."]
+	quest.1DDDE36C34F0ABBD.title: "Faultbreaker"
+	quest.1DFC8EA58697357A.quest_desc: ["Cook iron in Seep to make Ferrotite."]
+	quest.1DFC8EA58697357A.title: "First Metal"
+	quest.1E1F8A175EE219E9.quest_desc: ["Craft a Seep Crucible."]
+	quest.1E1F8A175EE219E9.title: "Low Heat"
+	quest.1F49E3D51F76F528.quest_desc: ["Make a Circuit Press."]
+	quest.1F49E3D51F76F528.title: "Mass Production"
+	quest.1F5E03B981608D0C.quest_desc: ["Make a Core Rod."]
+	quest.1F5E03B981608D0C.title: "Handle with Care"
+	quest.30404D3DE8A43E13.quest_desc: ["Add all seven rooms to the Faultbreaker."]
+	quest.30404D3DE8A43E13.title: "A Room for Everything"
+	quest.30B9CB302AE1A55A.quest_desc: ["Make a Works Controller. It can become fourteen different things."]
+	quest.30B9CB302AE1A55A.title: "The Works"
+	quest.30C9AB15A13953F6.quest_desc: ["Etch a board in acid and make a Pressure Circuit."]
+	quest.30C9AB15A13953F6.title: "Fine Print"
+	quest.319872A1314E7C59.quest_desc: ["Make Night Goggles."]
+	quest.319872A1314E7C59.title: "Seeing Violet"
+	quest.31E01EE3396A39AB.quest_desc: ["Make a Fault Rod."]
+	quest.31E01EE3396A39AB.title: "Glowing Report"
+	quest.3258BC1332B00719.quest_desc: ["Raise the first stage of the Leviathan."]
+	quest.3258BC1332B00719.title: "Four Legs in the Deep"
+	quest.32821525BD7F25CA.quest_desc: ["Craft a Rig Hammer."]
+	quest.32821525BD7F25CA.title: "Persuasion"
+	quest.32ABCCCD7368A430.quest_desc: ["Bring up Deep Amber with a Core Drill."]
+	quest.32ABCCCD7368A430.title: "From the Deep"
+	quest.34E1A0D9ABDE5BEE.quest_desc: ["Bring up Pitchstone with Heavy Mud and a Pressium head."]
+	quest.34E1A0D9ABDE5BEE.title: "It Glows by Itself"
+	quest.34EBB306CFFBA155.quest_desc: ["Make a Climbing Line."]
+	quest.34EBB306CFFBA155.title: "The Quick Way Up"
+	quest.3537CF70A663DD43.quest_desc: ["&6Stage 4: cold power&r" "" "Make a Pressium Canister. Duskium no longer fades while you carry it."]
+	quest.3537CF70A663DD43.title: "Kept in the Dark"
+	quest.35CEB8997C2BD317.quest_desc: ["&6Stage 6: the Worldeater&r" "" "Go through the Launch Gate to the Shattered Belt."]
+	quest.35CEB8997C2BD317.title: "One Small Step"
+	quest.35EF10A006B5AE97.quest_desc: ["Make a Hard Hat and Rig Boots."]
+	quest.35EF10A006B5AE97.title: "Dressed for Work"
+	quest.361CAA000CBDE9EA.quest_desc: ["From one iron ingot and a pool of green liquid to three machines the size of ships. Craft the &6Da World Guide&r from a book and an iron nugget: it goes with these quests, stage by stage."]
+	quest.361CAA000CBDE9EA.title: "&6IronStar Industries"
+	quest.37FCF7D8881E74FB.quest_desc: ["Find an Abyssal Heart."]
+	quest.37FCF7D8881E74FB.title: "It Beats"
+	quest.3885EF5751FCC003.quest_desc: ["Put Seep Diamond on a drill head."]
+	quest.3885EF5751FCC003.title: "Hard as It Gets"
+	quest.3A353A01FFE5AC03.quest_desc: ["Bucket up Seep from a pool in a cave or a swamp."]
+	quest.3A353A01FFE5AC03.title: "Something Green Down There"
+	quest.3AB81C9784828170.quest_desc: ["Make a Valve Board, the first circuit."]
+	quest.3AB81C9784828170.title: "It Glows, So It Works"
+	quest.3C8B4DAFA1172621.quest_desc: ["Make an Auto Bench."]
+	quest.3C8B4DAFA1172621.title: "Look, No Hands"
+	quest.3D8C2A1C2738EB0A.quest_desc: ["Dig up a Planet Seed with a catalyst in the Worldeater."]
+	quest.3D8C2A1C2738EB0A.title: "Planet Seed"
+	quest.3D9FFB12E5818CA4.quest_desc: ["Make Tidesteel."]
+	quest.3D9FFB12E5818CA4.title: "Under Pressure"
+	quest.3EB3191E1B63AC66.quest_desc: ["Bring up a Drowned Moon with a catalyst in the Leviathan."]
+	quest.3EB3191E1B63AC66.title: "Drowned Moon"
+	quest.3EF90AD167F982B3.quest_desc: ["Finish all four stages of the platform."]
+	quest.3EF90AD167F982B3.title: "Leviathan"
+	quest.3FA2AB0B6DDB2462.quest_desc: ["Make an Air Maker."]
+	quest.3FA2AB0B6DDB2462.title: "Take a Breath"
+	quest.50C141842312F21E.quest_desc: ["Make a Dusk Rod. Side by side they give more."]
+	quest.50C141842312F21E.title: "Better Together"
+	quest.50F551CE44CC0AF7.quest_desc: ["Craft a Parts Bench."]
+	quest.50F551CE44CC0AF7.title: "Made to Measure"
+	quest.513E153DFE391A0C.quest_desc: ["&6Stage 3: the works&r" "" "Make Pressteel in the Field Kiln."]
+	quest.513E153DFE391A0C.title: "Holds Under Load"
+	quest.52778B0A01E5E36E.quest_desc: ["Raise the first stage of the Worldeater."]
+	quest.52778B0A01E5E36E.title: "Hold On"
+	quest.52B4AF052A6CE0D6.quest_desc: ["Have every kind of Faultbreaker supply at once."]
+	quest.52B4AF052A6CE0D6.title: "Well Stocked"
+	quest.52E146781B2449D9.quest_desc: ["Get a used supply back after an hour of work. It can be made fresh again."]
+	quest.52E146781B2449D9.title: "Waste Not"
+	quest.534FEDDC5BCC269C.quest_desc: ["Have every kind of rod at once."]
+	quest.534FEDDC5BCC269C.title: "Six of a Kind"
+	quest.535ED36B7CB3A029.quest_desc: ["Cook lava, Tar and Coke into Tarfire."]
+	quest.535ED36B7CB3A029.title: "Hotter Than Lava"
+	quest.537D6B737F0CABF9.quest_desc: ["Fill a bucket with Faultlight."]
+	quest.537D6B737F0CABF9.title: "Light from Below"
+	quest.544D706F86578706.quest_desc: ["Bring up Duskium Ore. It fades while you carry it."]
+	quest.544D706F86578706.title: "Handle Quickly"
+	quest.54D1CBDC2523D029.quest_desc: ["Make Nightcopper in the Arc Kiln."]
+	quest.54D1CBDC2523D029.title: "No Resistance"
+	quest.54EA9B850ECBD354.quest_desc: ["Make a Battery Bank."]
+	quest.54EA9B850ECBD354.title: "For a Rainy Day"
+	quest.55C940D1664C9C88.quest_desc: ["Make Shadesteel."]
+	quest.55C940D1664C9C88.title: "Shade Upon Shade"
+	quest.56289C5C623896DF.quest_desc: ["Make a Radiation Meter."]
+	quest.56289C5C623896DF.title: "Click, Click"
+	quest.587E052DB15D3719.quest_desc: ["Make an Ore Washer."]
+	quest.587E052DB15D3719.title: "Rinse and Repeat"
+	quest.58D959C1DDCB169B.quest_desc: ["Make a Powered Crusher."]
+	quest.58D959C1DDCB169B.title: "No More Cranking"
+	quest.58EC38BE0F4548B3.quest_desc: ["Find Beltium in the Shattered Belt."]
+	quest.58EC38BE0F4548B3.title: "Pieces of a World"
+	quest.5A27CBF3E2E0D1AA.quest_desc: ["Make a Hover Crate. Sneak and right-click to push it."]
+	quest.5A27CBF3E2E0D1AA.title: "Push It Along"
+	quest.5A51A72BA5EDB6CF.quest_desc: ["Dig up Coreglass."]
+	quest.5A51A72BA5EDB6CF.title: "The Glow Inside"
+	quest.5A5DE0770EC1B61D.quest_desc: ["Make a Compressor."]
+	quest.5A5DE0770EC1B61D.title: "Squeeze"
+	quest.5B4FF028DEE9756A.quest_desc: ["&6Stage 7: the Faultbreaker&r" "" "Make a Faultbreaker Controller and set it down on open ground."]
+	quest.5B4FF028DEE9756A.title: "Third Time Is a Charm"
+	quest.5B57681874F8F54C.quest_desc: ["Bring up Abyssite."]
+	quest.5B57681874F8F54C.title: "From the Bottom"
+	quest.5B9A4FF69C020894.quest_desc: ["Carry Coremelt in a Melt Bucket."]
+	quest.5B9A4FF69C020894.title: "Super Lava"
+	quest.5C7EE1277206577E.quest_desc: ["Smelt Pitchstone in Bite."]
+	quest.5C7EE1277206577E.title: "Hot Metal"
+	quest.5CF7AD744781D3C8.quest_desc: ["Make Nightsteel."]
+	quest.5CF7AD744781D3C8.title: "Reactor Grade"
+	quest.5D408405049B8525.quest_desc: ["Find Singing Quartz in the deep caves."]
+	quest.5D408405049B8525.title: "Did You Hear That?"
+	quest.5D44833125E2EB5D.quest_desc: ["Make all four pieces of the Dive Suit."]
+	quest.5D44833125E2EB5D.title: "At Home Down There"
+	quest.5D920E33A3F71398.quest_desc: ["Fill a bucket with Fault Fuel."]
+	quest.5D920E33A3F71398.title: "Top Shelf"
+	quest.5EBC05359703E296.quest_desc: ["Pick a Star Shard."]
+	quest.5EBC05359703E296.title: "Fallen Up"
+	quest.5F1D081E8D84859A.quest_desc: ["Run a rod until it is spent."]
+	quest.5F1D081E8D84859A.title: "Burnt Out"
+	quest.5FBA9B14C15EB8E0.quest_desc: ["Make a Thermal Lance to thaw a frozen reactor."]
+	quest.5FBA9B14C15EB8E0.title: "In Case of Ice"
+	quest.7012279D5F9EB8F8.quest_desc: ["Make a Genesis Upgrade."]
+	quest.7012279D5F9EB8F8.title: "In the Beginning"
+	quest.711C37ED8E557AEC.quest_desc: ["Have every kind of room supply at once."]
+	quest.711C37ED8E557AEC.title: "Keep It Running"
+	quest.7157E0B5FDA17149.quest_desc: ["Find Tarstone. Shallow oil lies under it."]
+	quest.7157E0B5FDA17149.title: "Black Rock"
+	quest.7222BAD6F383D75F.quest_desc: ["Make all four pieces of the Ember Suit."]
+	quest.7222BAD6F383D75F.title: "Warm Bath"
+	quest.7295355D4F5B7D3C.quest_desc: ["Crush Bogsalt into dust."]
+	quest.7295355D4F5B7D3C.title: "Season to Taste"
+	quest.73139C795AA66EFD.quest_desc: ["Make a Field Controller. Put it down and open it."]
+	quest.73139C795AA66EFD.title: "Pick a Plan"
+	quest.73C0C4A1B032109B.quest_desc: ["Make a Reactor Controller."]
+	quest.73C0C4A1B032109B.title: "It Gets Colder"
+	quest.742F9F22BD66742B.quest_desc: ["Cook coal in Tar to make Coke."]
+	quest.742F9F22BD66742B.title: "Cooked Twice"
+	quest.74F20BBDF6955066.quest_desc: ["Make Bucket Teeth."]
+	quest.74F20BBDF6955066.title: "Something to Chew With"
+	quest.754F52B242AE8E92.quest_desc: ["Clean Seep into Clearseep."]
+	quest.754F52B242AE8E92.title: "Clear Now"
+	quest.7554F1A94EAC87C5.quest_desc: ["Make a Seal from Tar Resin and leather."]
+	quest.7554F1A94EAC87C5.title: "Watertight"
+	quest.77367B93B375FCBD.quest_desc: ["Add all seven rooms to the Worldeater."]
+	quest.77367B93B375FCBD.title: "Fully Fitted"
+	quest.776C528B8B4225A5.quest_desc: ["Make a Hand Crusher and turn the crank."]
+	quest.776C528B8B4225A5.title: "Elbow Grease"
+	quest.777633B0DB932A9E.quest_desc: ["Make a Melt Lance."]
+	quest.777633B0DB932A9E.title: "Tunnel Vision"
+	quest.77B77A6326356580.quest_desc: ["Make Skysteel."]
+	quest.77B77A6326356580.title: "Light and Strong"
+	quest.77F369006F200E10.quest_desc: ["Make a Resonator."]
+	quest.77F369006F200E10.title: "Good Vibrations"
+	quest.78545C5927975A3D.quest_desc: ["Make a Burner Generator."]
+	quest.78545C5927975A3D.title: "Warm Hum"
+	quest.7908C850CFD99ED7.quest_desc: ["Add all seven rooms to the platform."]
+	quest.7908C850CFD99ED7.title: "All Hands"
+	quest.791AC857814F44B1.quest_desc: ["Spin Duskium out of its ore and open the way to stage 4."]
+	quest.791AC857814F44B1.title: "The Dark Metal"
+	quest.79C2B6C84F22265D.quest_desc: ["Make a Dusk Processor, the third circuit."]
+	quest.79C2B6C84F22265D.title: "Cold Logic"
+	quest.7A0D50CBE036CD2D.quest_desc: ["Smelt Pressium and open the way to stage 3."]
+	quest.7A0D50CBE036CD2D.title: "Under Pressure"
+	quest.7A233986EFE90AA1.quest_desc: ["Make a Leviathan Controller and set it on deep water."]
+	quest.7A233986EFE90AA1.title: "Out to Sea"
+	quest.7A4465FDE9809901.quest_desc: ["Make Bellsteel in an Arc Kiln."]
+	quest.7A4465FDE9809901.title: "Lightning in a Box"
+	quest.7A6A5DDDCFA7A63B.quest_desc: ["Make a Survey Scanner."]
+	quest.7A6A5DDDCFA7A63B.title: "The Bigger Picture"
+	quest.7A73958D789C3032.quest_desc: ["Make a Core Sampler."]
+	quest.7A73958D789C3032.title: "Exact Science"
+	quest.7B2D0B94559ADF8D.quest_desc: ["Make a Depth Sounder and look for a place at sea."]
+	quest.7B2D0B94559ADF8D.title: "How Deep Does It Go"
+	quest.7B852AC3BFCFF527.quest_desc: ["&6Stage 5: the Leviathan&r" "" "Make a Platform Frame."]
+	quest.7B852AC3BFCFF527.title: "Bones of Steel"
+	quest.7BD8637FCE4FE64D.quest_desc: ["&6Stage 2: drilling&r" "" "Make a Machine Casing."]
+	quest.7BD8637FCE4FE64D.title: "Room for a Machine"
+	quest.7C87BAF589301B08.quest_desc: ["Carry Sunmelt in a Melt Bucket."]
+	quest.7C87BAF589301B08.title: "Hotter Still"
+	quest.7D219B0F519EF659.quest_desc: ["Put a Starter Rod together."]
+	quest.7D219B0F519EF659.title: "Easy Does It"
+	quest.7D22A90DE47ED270.quest_desc: ["Let Coremelt meet Duskwater."]
+	quest.7D22A90DE47ED270.title: "Fire and Ice"
+	quest.7DAF77ADDADC9CB3.quest_desc: ["Mix Drilling Mud in the Field Kiln."]
+	quest.7DAF77ADDADC9CB3.title: "Mostly Mud"
+	quest.7DDBA57C2122C731.quest_desc: ["Have every kind of Worldeater supply at once."]
+	quest.7DDBA57C2122C731.title: "Stocked for the Void"
+	quest.7E7059B53C9C25F7.quest_desc: ["Coat wire in Amber Varnish."]
+	quest.7E7059B53C9C25F7.title: "Safe to Touch"
+	quest.7F6178E10D3A8F1B.quest_desc: ["Make a Gloam Battery."]
+	quest.7F6178E10D3A8F1B.title: "Dark Reserve"
+	quest.7FA2C1FEDC338BF7.quest_desc: ["Make a Memory Card."]
+	quest.7FA2C1FEDC338BF7.title: "Copy, Paste"
+	quest.7FB142A074BFAF92.quest_desc: ["Make a Core Processor."]
+	quest.7FB142A074BFAF92.title: "Fifth of Its Kind"
+	quest.7FCCE6D41C4F8DB9.quest_desc: ["Make a Cold Locker. Food in it grows back."]
+	quest.7FCCE6D41C4F8DB9.title: "Midnight Snack"
+	quest.7FCE72C51F4A79F3.quest_desc: ["Raise a Pumpjack over shallow oil and fill a bucket."]
+	quest.7FCE72C51F4A79F3.title: "Nodding Donkey"
+}

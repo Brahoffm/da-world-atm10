@@ -37,17 +37,19 @@ import java.util.Map;
 public final class JeiPages implements IModPlugin {
     static final Map<Making.Kind, RecipeType<Making>> PAGE = new EnumMap<>(Making.Kind.class);
     static { for (Making.Kind k : Making.Kind.values()) PAGE.put(k, RecipeType.create(IronStar.MODID, k.id, Making.class)); }
-    static ItemLike machine(Making.Kind k) { return switch (k) { case CRUCIBLE -> Reg.CRUCIBLE; case BENCH -> Reg.BENCH; case CRUSHER -> Reg.CRUSHER; case KILN -> Reg.KILN; case GRINDER -> Reg.POWERED_CRUSHER; case WIRE -> Reg.WIRE_MILL; case PRESS -> Reg.PRESS; case WASHER -> Reg.WASHER; case COMPRESSOR -> Reg.COMPRESSOR; default -> Reg3.CONTROLLER; }; }
+    static final RecipeType<Fills> FILL = RecipeType.create(IronStar.MODID, "fill", Fills.class);
+    static ItemLike machine(Making.Kind k) { return JeiMachines.of(k); }
 
     @Override public ResourceLocation getPluginUid() { return IronStar.rl("jei"); }
-    @Override public void registerCategories(IRecipeCategoryRegistration r) { for (Making.Kind k : Making.Kind.values()) r.addRecipeCategories(new Page(k, r.getJeiHelpers().getGuiHelper())); }
+    @Override public void registerCategories(IRecipeCategoryRegistration r) { r.addRecipeCategories(new Bucket(r.getJeiHelpers().getGuiHelper())); for (Making.Kind k : Making.Kind.values()) r.addRecipeCategories(new Page(k, r.getJeiHelpers().getGuiHelper())); }
     @Override public void registerRecipes(IRecipeRegistration r) {
+        r.addRecipes(FILL, Fills.all(Minecraft.getInstance().level));
         for (Making.Kind k : Making.Kind.values()) r.addRecipes(PAGE.get(k), Making.all(Minecraft.getInstance().level, k).stream().map(RecipeHolder::value).toList());
-        for (ItemLike i : List.of(Reg.SEEP.bucket(), Reg.BOGSALT, Reg.BOGLIGHT, Reg.STONE.get("tarstone"), Reg.KILN, Reg.QUARTZ, Reg.PRESSIUM_ORE, Reg.AMBER, Reg.STONE.get("hushstone"), Reg.CRUDE.bucket(), Reg.GAS.bucket(), Reg.BRINE.bucket(), Reg.CONTROLLER, Reg.TANK, Reg.CINDER, Reg3.CONTROLLER, Reg3.DUSKIUM_ORE, Reg3.DUSKIUM, Reg3.HUSK, Reg3.PITCHSTONE, Reg3.COREMELT.bucket(), Reg3.PITCH_URANIUM, Reg4.REACTOR_CONTROLLER, Reg4.DUSKWATER.bucket(), Reg4.SPENT, Reg5.CONTROLLER_ITEM, Reg5.ABYSSITE, Reg5.HEART, com.daworld.ironstar.Reg6.CONTROLLER_ITEM, com.daworld.ironstar.Reg6.COREGLASS, com.daworld.ironstar.Reg6.RAW, com.daworld.ironstar.Reg6.SHARD, com.daworld.ironstar.Reg6.CRUST, com.daworld.ironstar.Reg6.DUST, com.daworld.ironstar.Reg7.CONTROLLER_ITEM, com.daworld.ironstar.Reg7.SHALE.bucket(), com.daworld.ironstar.Reg7.LITHIUM.bucket(), com.daworld.ironstar.Reg7.NEBULA.bucket(), com.daworld.ironstar.Reg7.FAULTLIGHT.bucket(), com.daworld.ironstar.Reg7.MOON, com.daworld.ironstar.Reg7.SEED, com.daworld.ironstar.Reg7.EMBER)) r.addIngredientInfo(i, Component.translatable("ironstar.found." + net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(i.asItem()).getPath()));
+        for (ItemLike i : List.of(Reg.BOGSALT, Reg.BOGLIGHT, Reg.STONE.get("tarstone"), Reg.KILN, Reg.QUARTZ, Reg.PRESSIUM_ORE, Reg.AMBER, Reg.STONE.get("hushstone"), Reg.CONTROLLER, Reg.TANK, Reg.CINDER, Reg3.CONTROLLER, Reg3.DUSKIUM_ORE, Reg3.DUSKIUM, Reg3.HUSK, Reg3.PITCHSTONE, Reg.BENCH, Reg3.PITCH_URANIUM, Reg4.REACTOR_CONTROLLER, Reg4.SPENT, Reg5.CONTROLLER_ITEM, Reg5.ABYSSITE, Reg5.HEART, com.daworld.ironstar.Reg6.CONTROLLER_ITEM, com.daworld.ironstar.Reg6.COREGLASS, com.daworld.ironstar.Reg6.RAW, com.daworld.ironstar.Reg6.SHARD, com.daworld.ironstar.Reg6.CRUST, com.daworld.ironstar.Reg6.DUST, com.daworld.ironstar.Reg7.CONTROLLER_ITEM, com.daworld.ironstar.Reg7.MOON, com.daworld.ironstar.Reg7.SEED, com.daworld.ironstar.Reg7.EMBER)) r.addIngredientInfo(i, Component.translatable("ironstar.found." + net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(i.asItem()).getPath()));
     }
     @Override public void registerRecipeCatalysts(IRecipeCatalystRegistration r) { for (Making.Kind k : Making.Kind.values()) r.addRecipeCatalyst(new ItemStack(machine(k)), PAGE.get(k)); r.addRecipeCatalyst(new ItemStack(Reg.POWERED_CRUSHER), PAGE.get(Making.Kind.CRUSHER)); r.addRecipeCatalyst(new ItemStack(Reg3.AUTO_BENCH), PAGE.get(Making.Kind.BENCH)); r.addRecipeCatalyst(new ItemStack(Reg.KILN), mezz.jei.api.constants.RecipeTypes.BLASTING); }
 
-    @Override public void onRuntimeAvailable(mezz.jei.api.runtime.IJeiRuntime rt) { com.daworld.ironstar.client.GuideScreen.jei = (s, make) -> rt.getRecipesGui().show(rt.getJeiHelpers().getFocusFactory().createFocus(make ? RecipeIngredientRole.OUTPUT : RecipeIngredientRole.INPUT, mezz.jei.api.constants.VanillaTypes.ITEM_STACK, s)); com.daworld.ironstar.client.DevTour.jei = (s, make) -> rt.getRecipesGui().show(rt.getJeiHelpers().getFocusFactory().createFocus(make ? RecipeIngredientRole.OUTPUT : RecipeIngredientRole.CATALYST, mezz.jei.api.constants.VanillaTypes.ITEM_STACK, s)); }
+    @Override public void onRuntimeAvailable(mezz.jei.api.runtime.IJeiRuntime rt) { com.daworld.ironstar.client.DevTour.filter = rt.getIngredientFilter()::setFilterText; com.daworld.ironstar.client.GuideScreen.jei = (s, make) -> rt.getRecipesGui().show(rt.getJeiHelpers().getFocusFactory().createFocus(make ? RecipeIngredientRole.OUTPUT : RecipeIngredientRole.INPUT, mezz.jei.api.constants.VanillaTypes.ITEM_STACK, s)); com.daworld.ironstar.client.DevTour.jei = (s, make) -> rt.getRecipesGui().show(rt.getJeiHelpers().getFocusFactory().createFocus(make ? RecipeIngredientRole.OUTPUT : RecipeIngredientRole.CATALYST, mezz.jei.api.constants.VanillaTypes.ITEM_STACK, s)); }
 
     static final class Page implements IRecipeCategory<Making> {
         private final Making.Kind kind; private final IDrawable icon; private final IDrawableStatic slot, arrow;
@@ -56,11 +58,11 @@ public final class JeiPages implements IModPlugin {
         @Override public Component getTitle() { return Component.translatable("ironstar.jei." + kind.id); }
         @Override public IDrawable getIcon() { return icon; }
         @Override public int getWidth() { return 160; }
-        @Override public int getHeight() { return 34; }
+        @Override public int getHeight() { return kind == Making.Kind.BENCH ? 46 : 34; }
         @Override public void setRecipe(IRecipeLayoutBuilder b, Making r, IFocusGroup f) {
             int x = 1;
             for (var i : r.in()) { b.addSlot(RecipeIngredientRole.INPUT, x, 9).setBackground(slot, -1, -1).addItemStacks(Arrays.asList(i.getItems())); x += 18; }
-            for (var q : r.liquids()) buckets(b, RecipeIngredientRole.INPUT, q.getFluids()); buckets(b, RecipeIngredientRole.OUTPUT, r.pours(), r.also());
+            for (var q : r.liquids()) buckets(b, RecipeIngredientRole.INPUT, q.getFluids());
             for (var q : r.liquids()) { b.addSlot(RecipeIngredientRole.INPUT, x, 9).setBackground(slot, -1, -1).setFluidRenderer(q.amount(), false, 16, 16).addIngredients(NeoForgeTypes.FLUID_STACK, Arrays.asList(q.getFluids())); x += 18; }
             if (r.hammer()) b.addSlot(RecipeIngredientRole.CATALYST, x, 9).setBackground(slot, -1, -1).addItemStack(new ItemStack(Reg.HAMMER.get()));
             if (!r.result().isEmpty()) b.addSlot(RecipeIngredientRole.OUTPUT, r.extra().isEmpty() ? 139 : 121, 9).setBackground(slot, -1, -1).addItemStack(r.result());
@@ -68,12 +70,32 @@ public final class JeiPages implements IModPlugin {
             if (!r.pours().isEmpty()) b.addSlot(RecipeIngredientRole.OUTPUT, r.result().isEmpty() ? 139 : 121, 9).setBackground(slot, -1, -1).setFluidRenderer(r.pours().getAmount(), false, 16, 16).addIngredient(NeoForgeTypes.FLUID_STACK, r.pours());
             if (!r.also().isEmpty()) b.addSlot(RecipeIngredientRole.OUTPUT, 121, 9).setBackground(slot, -1, -1).setFluidRenderer(r.also().getAmount(), false, 16, 16).addIngredient(NeoForgeTypes.FLUID_STACK, r.also());
         }
-        /** so that looking up a bucket finds what is done with the liquid */
+        /** so that looking up a bucket finds what is done with the liquid; how to get one is on the page of Bucket */
         private static void buckets(mezz.jei.api.gui.builder.IRecipeLayoutBuilder b, RecipeIngredientRole role, net.neoforged.neoforge.fluids.FluidStack... all) { for (var f : all) if (!f.isEmpty()) { ItemStack s = new ItemStack(f.getFluid().getBucket()); if (!s.isEmpty()) b.addInvisibleIngredients(role).addItemStack(s); } }
         @Override public void draw(Making r, IRecipeSlotsView v, GuiGraphics g, double mx, double my) {
-            arrow.draw(g, 96, 9); if (!r.extra().isEmpty()) { var c = net.minecraft.client.Minecraft.getInstance().font; String t = Math.round(r.chance() * 100) + "%"; g.drawString(c, t, 156 - c.width(t), 27, 0xFF808080, false); } if (kind == Making.Kind.BENCH) return;
+            arrow.draw(g, 96, 9); if (!r.extra().isEmpty()) { var c = net.minecraft.client.Minecraft.getInstance().font; String t = Math.round(r.chance() * 100) + "%"; g.drawString(c, t, 156 - c.width(t), 27, 0xFF808080, false); } if (kind == Making.Kind.BENCH) { var c = Minecraft.getInstance().font; Component t = Component.translatable("ironstar.jei.bench.how"); g.drawString(c, t, 80 - c.width(t) / 2, 36, 0xFF505050, false); return; }
             var font = Minecraft.getInstance().font; Component t = kind == Making.Kind.CRUSHER ? Component.translatable("ironstar.jei.turns", r.time()) : Component.translatable("ironstar.jei.seconds", r.time() / 20);
             g.drawString(font, t, 108 - font.width(t) / 2, 26, 0xFF6A6A6A, false);
+        }
+    }
+
+    /** an empty bucket, a liquid and where it comes out: so that looking up a full bucket always says how to get one */
+    static final class Bucket implements IRecipeCategory<Fills> {
+        private final IDrawable icon; private final IDrawableStatic slot, arrow;
+        Bucket(IGuiHelper g) { icon = g.createDrawableItemStack(new ItemStack(Reg.SEEP.bucket().get())); slot = g.getSlotDrawable(); arrow = g.getRecipeArrow(); }
+        @Override public RecipeType<Fills> getRecipeType() { return FILL; }
+        @Override public Component getTitle() { return Component.translatable("ironstar.jei.fill"); }
+        @Override public IDrawable getIcon() { return icon; }
+        @Override public int getWidth() { return 160; }
+        @Override public int getHeight() { return 58; }
+        @Override public void setRecipe(IRecipeLayoutBuilder b, Fills r, IFocusGroup f) {
+            b.addSlot(RecipeIngredientRole.INPUT, 12, 4).setBackground(slot, -1, -1).addItemStack(r.empty());
+            b.addSlot(RecipeIngredientRole.INPUT, 34, 4).setBackground(slot, -1, -1).setFluidRenderer(1000, false, 16, 16).addIngredient(NeoForgeTypes.FLUID_STACK, r.bucketful());
+            b.addSlot(RecipeIngredientRole.CATALYST, 56, 4).addItemStack(r.from());
+            b.addSlot(RecipeIngredientRole.OUTPUT, 126, 4).setBackground(slot, -1, -1).addItemStack(r.full());
+        }
+        @Override public void draw(Fills r, IRecipeSlotsView v, GuiGraphics g, double mx, double my) {
+            arrow.draw(g, 88, 4); var font = Minecraft.getInstance().font; int y = 27; for (var line : font.split(r.how(), 156)) { g.drawString(font, line, 80 - font.width(line) / 2, y, 0xFF505050, false); y += 10; }
         }
     }
 }

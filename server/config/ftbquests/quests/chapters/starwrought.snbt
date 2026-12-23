@@ -1,11 +1,12 @@
 {
+	autofocus_id: "5B88300911993957"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "starwrought"
-	group: "2B51AC12041E3F89"
+	group: "34E6D11269B5C1E2"
 	icon: { id: "starwrought:star_sieve" }
 	id: "76F924C7A725FD7B"
-	order_index: 99
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -17,7 +18,7 @@
 			shape: "gear"
 			size: 1.6d
 			tasks: [
-				{ id: "3593D5F28068F57A", item: { count: 1, id: "starwrought:machine_guide" }, type: "item" }
+				{ id: "3593D5F28068F57A", item: { count: 1, id: "ironstar:guide" }, type: "item" }
 			]
 			x: 0.0d
 			y: 0.0d
@@ -271,6 +272,7 @@
 		}
 		{
 			dependencies: ["7617FFF022E524C4" "3EE6C7A268AB7EA4"]
+			hide_dependency_lines: true
 			id: "36EA22A80502820B"
 			rewards: [
 				{ count: 4, id: "51B8DE8FA9460018", item: { count: 1, id: "starwrought:void_matter" }, type: "item" }

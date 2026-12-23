@@ -1,0 +1,174 @@
+"""Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void.
+Our own files, next to the pack's chapters, never one of theirs; only chapter_groups.snbt is the pack's list of sections, with ours put first.
+Run from the repo root. Writes server/config/ftbquests/quests/chapters/<mod>.snbt and .../lang/en_us/chapters/<mod>.snbt.
+The pack's FTB Quests Lang Splitter merges the second one into the names by itself when the server starts.
+Once a chapter is live, its texts sit in the server's merged lang file: a changed sentence has to be changed there."""
+import glob, hashlib, json, os
+OUT = 'server/config/ftbquests/quests/'
+def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
+KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'))}
+def uid(s): return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
+GROUP = uid('daworld/group'); PACK_GROUPS = '2084F3F6FB861C5B 15E5B587D291A4AA 1AC60211DE7427FC 3D4E23B1100491AB 6614EE2378B8AFB9 2B51AC12041E3F89 6700DB960E16A321 49AECADBA9E79A3B 02FE661031A105D8 5A4775CCD6D26C80'.split()
+
+# id: (x, y, needs, items wanted, xp, rewards, title or None, text[, look[, icon]]). Wanted can also be "check" (ticked by hand, no reward) or "adv:<advancement>"
+STARWROUGHT = {
+ 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:gravel', 32)], '&6Starting out', 'Craft a &6Da World Guide&r from a book and an iron nugget. Its Starwrought bookmark explains every machine, in the same order as these quests.', 'gear'),
+ 'sieve': (2, 0, ['start'], ['star_sieve'], 25, [('stardust', 4)], None, 'Shakes ores and &6Stardust&r out of cobblestone, gravel or sand. It works without power, only slower.', 'big'),
+ 'stardust': (4, 0, ['sieve'], [('stardust', 16)], 25, [('minecraft:copper_ingot', 8), ('minecraft:iron_ingot', 8)], None, 'Everything here starts with Stardust. Keep the sieve running.'),
+ 'compressed': (4, -1.5, ['stardust'], ['compressed_cobblestone_1'], 25, [('stardust', 4)], 'Compressed blocks', 'Eight blocks around one Stardust. The sieve gets through compressed cobblestone faster than loose.'),
+ 'alloy': (6, 0, ['stardust'], [('star_alloy', 8)], 50, [('sun_crystal', 1)], None, 'Iron, copper and two Stardust make two ingots. Nearly every early machine needs them.'),
+ 'kiln': (8, -1.5, ['alloy'], ['solar_kiln'], 50, [('minecraft:coal_block', 2)], None, 'Smelts four things at once, and makes some of its own power by day.'),
+ 'rune': (8, 1.5, ['alloy'], ['speed_rune'], 50, [('thrift_rune', 1)], 'Runes', 'Runes make a machine faster, cheaper to run or luckier. Each machine has room for three.'),
+ 'casing': (8, 0, ['alloy'], [('copper_casing', 8)], 50, [('copper_frame', 2)], 'Building big', 'Big machines are built from casings, frames and lamps. Place the machine\\\'s controller and right-click it: a hologram shows what goes where.'),
+ 'hatch': (10, 0, ['casing'], ['rune_hatch'], 50, [('rune_hatch', 1)], None, 'Swap a casing for a Rune Hatch to connect pipes and cables. Every big machine that needs power needs one.'),
+ 'drill': (12, -1, ['hatch'], ['meteor_drill'], 100, [('fortune_rune', 1)], None, 'Pulls ores out of the ground without digging a hole. Each dimension gives different ones.', 'big'),
+ 'dome': (12, 1, ['hatch'], ['biodome'], 100, [('minecraft:bone_meal', 32)], None, 'Grows four crops or trees at once, and keeps the seeds.', 'big'),
+
+ 'fuser': (0, 5, ['casing'], ['alloy_fuser'], 100, [('star_alloy', 8)], '&bMid game', 'The &bAlloy Fuser&r melts up to three things together. It opens up everything that follows.', 'gear'),
+ 'stellar': (2, 5, ['fuser'], [('stellar_alloy', 8)], 100, [('minecraft:diamond', 2)], None, 'Star Alloy, gold and a diamond, fused.'),
+ 'circuit': (2, 6.5, ['fuser'], [('rune_circuit', 4)], 100, [('minecraft:redstone_block', 2)], None, 'Redstone, quartz and Star Alloy, fused.'),
+ 'core': (2, 3.5, ['fuser'], ['star_core'], 100, [('minecraft:blaze_powder', 8)], None, 'A tiny star that never goes out. The strongest machines are built around one.'),
+ 'cell': (4, 6.5, ['stellar', 'circuit'], ['star_cell'], 100, [('star_glass', 4)], None, 'Stores 5 million FE. Put cells side by side and they act as one.'),
+ 'scasing': (4, 5, ['stellar', 'circuit'], [('stellar_casing', 8)], 100, [('stellar_frame', 2)], 'Stellar blocks', 'Turn Copper Casings into Stellar Casings, for the next two big machines.'),
+ 'salvage': (6, 5, ['scasing'], ['salvage_beacon'], 250, [('minecraft:ender_pearl', 8)], None, 'Gathers dropped items within 16 blocks, and sorts them into chests.', 'big'),
+ 'foundry': (6, 3.5, ['scasing', 'core'], ['star_foundry'], 250, [('speed_rune', 2)], None, 'Smelts and fuses in bulk.', 'big'),
+
+ 'collector': (0, 10, ['core', 'circuit'], ['void_collector'], 250, [('void_matter', 4), ('dwquests:hollow_guide', 1)], '&dVery late game', 'The &dVoid Collector&r pulls Void Matter out of nothing. It is slow, so start early, and give it Speed and Fortune Runes.', 'gear'),
+ 'valloy': (2, 10, ['collector'], [('void_alloy', 4)], 250, [('void_matter', 8)], None, 'Void Matter, Stellar Alloy and netherite, fused.'),
+ 'vcasing': (4, 10, ['valloy'], [('void_casing', 8)], 250, [('void_crystal', 1)], 'Void blocks', 'The last and strongest set of blocks.'),
+ 'press': (4, 8.5, ['valloy'], ['singularity_press'], 250, [('compressed_cobblestone_4', 1)], None, 'Crushes thousands of one material into a singularity. Compressed blocks count for everything in them.'),
+ 'singularity': (6, 8.5, ['press'], ['iron_singularity'], 500, [('minecraft:diamond_block', 1)], 'The first singularity', 'One down, nineteen to go.'),
+ 'heart': (4, 11.5, ['collector'], ['unmade_heart'], 500, [('minecraft:golden_apple', 4)], None, 'Beat &dthe Unmade&r in the Hollow Rift. Everyone who is there when it dies gets one.'),
+ 'fang': (4, 12.5, ['collector'], ['devourer_fang'], 500, [('minecraft:golden_apple', 4)], None, 'Beat &dthe Devourer&r in the Hollow Rift. Everyone who is there when it dies gets one.'),
+ 'mirror': (4, 13.5, ['collector'], ['echo_mirror'], 500, [('minecraft:golden_apple', 4)], None, 'Beat &dthe Echo&r in the Hollow Rift. Everyone who is there when it dies gets one.'),
+ 'rift': (6, 11.5, ['vcasing'], ['rift_extractor'], 500, [('minecraft:nether_star', 1)], None, 'Turns the relics of the Rift bosses into &dRift Essence&r and more. A Nether Star works too, but rarely gives Essence.', 'big'),
+ 'essence': (8, 11.5, ['rift'], [('rift_essence', 4)], 500, [('rift_essence', 1)], None, 'What is left when a boss of the Rift comes undone.'),
+ 'forge': (6, 10, ['vcasing'], ['star_forge'], 500, [('void_alloy', 4)], None, 'A crafting table of 9 by 9. The recipe pages show every pattern, and the + there fills it in.', 'big'),
+ 'reactor': (10, 11.5, ['essence', 'singularity'], ['hollow_reactor'], 1000, [('void_matter', 32)], None, 'Burns matter for power, up to a singularity. It takes two minutes to reach full strength.', 'big'),
+ 'cosmic': (10, 10, ['forge', 'essence', 'singularity'], ['cosmic_singularity'], 2000, [('rift_essence', 2)], None, 'All twenty singularities in one. The heart of all cosmic gear.', 'big'),
+ 'blade': (12, 9, ['cosmic'], ['starfall_blade'], 2000, [('minecraft:enchanted_golden_apple', 1)], None, 'Calls stars down on monsters, and never on players or pets.'),
+ 'breaker': (12, 10, ['cosmic'], ['worldbreaker'], 2000, [('minecraft:enchanted_golden_apple', 1)], None, 'Digs 3 by 3 through anything.'),
+ 'seal': (8, 13, ['collector'], ['dwquests:hollow_seal'], 250, [('minecraft:echo_shard', 4)], None, 'The Hollow Merchant sells it for 8 &6Sigils&r. Bring him what he seeks, and beat the weekly boss, to earn them.'),
+ 'voidingot': (10, 13, ['seal', 'essence', 'forge'], ['dwquests:void_ingot'], 1000, [('void_alloy', 4)], None, 'Forged in the Star Forge, with a Hollow Seal, two Hollow Marks and Rift Essence. The strongest metal there is.', 'big'),
+ 'scythe': (12, 13, ['voidingot', 'cosmic', 'heart', 'fang', 'mirror'], ['dwquests:void_scythe'], 5000, [('minecraft:nether_star', 3)], '&5The Void Scythe', 'Six Void Ingots, a relic of every Rift boss and a Cosmic Singularity. Keep one of each relic for it.', 'big'),
+ 'armour': (12, 11, ['cosmic'], ['cosmic_helmet', 'cosmic_chestplate', 'cosmic_leggings', 'cosmic_boots'], 5000, [('minecraft:nether_star', 3)], '&dStarwrought', 'All four pieces of cosmic armour. There is nothing left to build, only things to do with it.', 'big'),
+}
+
+STARHOLD = {
+ 'start': (0, 0, [], ['ironstar:rigsteel_ingot'], 25, [('ironstar:rigsteel_ingot', 4)], '&bStarhold', 'Keeps what your machines make, and brings it where you need it. It all starts with &6Rigsteel&r from IronStar Industries. The Da World Guide explains every part under the Starhold bookmark.', 'gear', 'silo_controller'),
+ 'drum': (2, 0, ['start'], ['rigsteel_drum'], 50, [('ironstar:rigsteel_ingot', 4)], '&6Drums', 'Holds 32 buckets of one liquid or gas. Break it and the liquid stays inside.'),
+ 'rack': (4, 1.5, ['drum'], ['drum_rack'], 50, [], None, 'Holds one drum in each place. Racks that touch work as one big tank with many liquids.'),
+ 'kit2': (4, 0, ['drum'], ['pressteel_kit'], 100, [], None, 'Use it on a placed Rigsteel Drum: four times the room, and nothing is lost.'),
+ 'kit3': (6, 0, ['kit2'], ['nightsteel_kit'], 250, [], None, 'Turns a Pressteel Drum into a Nightsteel Drum: 512 buckets, and it stands any heat.'),
+ 'kit4': (8, 0, ['kit3'], ['stellar_kit'], 500, [], None, 'For drums, or for a silo: in its window it gives four times the room.'),
+ 'kit5': (10, 0, ['kit4'], ['singularity_kit'], 1000, [('minecraft:diamond_block', 1)], None, 'The last step: 8,192 buckets in one drum.', 'big'),
+ 'stand': (8, 1.5, ['kit3'], ['singularity_stand'], 100, [], None, 'Shows off a singularity from Starwrought.'),
+
+ 'silo': (6, -1.5, ['kit2'], ['silo_controller'], 250, [('ironstar:rigsteel_plate', 16)], '&6Silos', 'Place it, right-click it and pick one of four silos. Bring the parts and it builds itself. Holds 125,000 to 500,000 buckets.', 'gear'),
+
+ 'dock': (2, 5, ['start'], [('rigsteel_dock', 2)], 100, [], '&6Shuttle docks', 'Put one against each of two machines. Shuttles fly items, liquids, gas and power between them.'),
+ 'key': (4, 5, ['dock'], ['line_key'], 50, [], None, 'Right-click one dock, then the other, and they are linked. Then set the first one to Take.', 'big'),
+ 'chip': (6, 6.5, ['key'], ['rigsteel_chip'], 50, [], None, 'Without a chip shuttles fly 12 blocks. With this one, 32.'),
+ 'chip2': (8, 6.5, ['chip'], ['pressteel_chip'], 100, [], None, 'As far as 96 blocks. The better chip of two linked docks counts.'),
+ 'chip3': (10, 6.5, ['chip2'], ['nightsteel_chip'], 250, [], None, 'As far as 256 blocks.'),
+ 'chip4': (12, 6.5, ['chip3'], ['stellar_chip'], 500, [], None, 'As far as 1,024 blocks. Keep the chunks at both ends loaded.'),
+ 'chip5': (14, 6.5, ['chip4'], ['singularity_chip'], 1000, [], None, 'Anywhere in the same world.', 'big'),
+ 'dock2': (6, 5, ['key'], ['pressteel_dock'], 100, [], None, 'Four times as fast. Right-click a placed dock with it to swap them; every setting stays.'),
+ 'dock3': (8, 5, ['dock2'], ['nightsteel_dock'], 250, [], None, 'Also carries Tarfire and Coremelt.'),
+ 'dock4': (10, 5, ['dock3'], ['stellar_dock'], 500, [], None, '512 items or 640 buckets a second.'),
+ 'dock5': (12, 5, ['dock4'], ['singularity_dock'], 1000, [('minecraft:nether_star', 1)], None, '4,096 items or 5,000 buckets a second.', 'big'),
+ 'card': (6, 3.5, ['key'], ['blank_card'], 25, [('blank_card', 1)], 'Cards', 'Up to four go into each dock and change how it works.'),
+ 'filter': (8, 3.5, ['card'], ['filter_card'], 50, [], None, 'Only what is on its list passes, or everything but that.'),
+ 'cards': (10, 3.5, ['filter'], ['speed_card', 'priority_card', 'share_card', 'keep_card', 'redstone_card'], 250, [('blank_card', 4)], 'A full deck', 'One of every other card: Speed, Priority, Share, Keep and Redstone.', 'big', 'speed_card'),
+
+ 'belt': (2, 10, ['start'], [('rigsteel_belt', 8)], 50, [('rigsteel_belt', 8)], '&6Conveyors', 'Lay them in the direction you look. Curves and slopes come by themselves, and you can ride along.'),
+ 'splitter': (4, 11.5, ['belt'], ['belt_splitter'], 50, [], None, 'Shares what comes in between left, ahead and right.'),
+ 'sorter': (6, 11.5, ['splitter'], ['belt_sorter'], 100, [], None, 'What is on its first list goes left, on its second list right, and the rest straight on.'),
+ 'belt2': (4, 10, ['belt'], ['pressteel_belt'], 100, [], None, '80 items a second. Right-click a placed belt with it to swap them.'),
+ 'belt3': (6, 10, ['belt2'], ['nightsteel_belt'], 250, [], None, '320 items a second.'),
+ 'belt4': (8, 10, ['belt3'], ['stellar_belt'], 500, [], None, '640 items a second.'),
+ 'belt5': (10, 10, ['belt4'], ['singularity_belt'], 1000, [], None, '1,280 items a second. Hold on.', 'big'),
+}
+
+HOLLOW = {
+ 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:torch', 16)], '&dHollow Void', 'Before the first block was placed, there was only the Hollow. The &6Da World Guide&r tells the rest, under the Hollow Void bookmark. Craft it from a book and an iron nugget.', 'gear', 'dwquests:hollow_mark'),
+ 'merchant': (2, 0, ['start'], 'check', 0, [], '&5The Hollow Merchant', 'He comes every other day to one of the four hubs at spawn, and leaves at midnight. &6/hollow&r says whether he is here today. Tick this once you have met him.', 'big', 'minecraft:ender_eye'),
+ 'mark': (4, 0, ['merchant'], ['hollow_mark'], 100, [('minecraft:ender_pearl', 4)], None, 'Bring him what he seeks. Each gift earns a Mark, a skill point and 1 to 3 Hollow Sigils. Keep the Marks.'),
+ 'seal': (6, 0, ['mark'], ['hollow_seal'], 250, [('minecraft:echo_shard', 4)], None, 'He sells it for 8 &6Sigils&r. The void metal needs one for each ingot.'),
+ 'emptiness': (6, 1.5, ['mark'], ['emptiness'], 500, [], None, 'A blade from the Merchant, for 22 &6Sigils&r.'),
+ 'voidrend': (8, 1.5, ['emptiness'], 'check', 0, [], '&5Voidrend', 'A sword enchantment only he sells. Hits charge it, and when it is full your next swing sends out a void slash. Tick this once you have it.', '', 'minecraft:enchanted_book'),
+ 'mantle': (10, 1.5, ['voidrend'], 'check', 0, [], '&5The Void Mantle', 'Tendrils, a crown and nothing but looks, for 100 &6Sigils&r. &6/hollow mantle&r shows or hides it. Tick this once you wear it.', 'big', 'minecraft:black_dye'),
+
+ 'rift': (2, 5, ['start'], 'check', 0, [], '&5The Hollow Rift', 'A gate of void stands on a ledge past the west edge of the spawn island. Walk into its swirl. A different boss waits there each week. Bring friends, and tick this once you have crossed.', 'gear', 'minecraft:crying_obsidian'),
+ 'unmade': (4, 3.5, ['rift'], ['starwrought:unmade_heart'], 500, [('minecraft:golden_apple', 4)], '&dThe Unmade', 'Cut down its eight tentacles and it rises. Kill both arms before you hit the eye. Everyone who is there when it dies gets its heart.', 'big'),
+ 'devourer': (4, 5, ['rift'], ['starwrought:devourer_fang'], 500, [('minecraft:golden_apple', 4)], '&dThe Devourer', 'Only its head can be hurt. Get off the glowing line before it bursts out of the floor. Everyone who is there when it dies gets a fang.', 'big'),
+ 'echo': (4, 6.5, ['rift'], ['starwrought:echo_mirror'], 500, [('minecraft:golden_apple', 4)], '&dThe Echo', 'Jump the rings, and do not hit it while it guards. Everyone who is there when it dies gets its mirror.', 'big'),
+
+ 'ingot': (8, 0, ['seal'], ['void_ingot'], 1000, [('minecraft:echo_shard', 8)], None, 'Made in Starwrought\'s &6Star Forge&r, from two Marks, a Seal, Rift Essence and more. The strongest metal for Silent Gear.', 'big'),
+ 'scythe': (10, 5, ['ingot', 'unmade', 'devourer', 'echo'], ['void_scythe'], 5000, [('minecraft:nether_star', 3)], '&5The Void Scythe', 'Six Void Ingots, a relic of every boss and a Cosmic Singularity, in the Star Forge. Right-click for Void Harvest, sneak and right-click for Rift Step.', 'gear'),
+}
+
+# ---- IronStar: one quest for each of the mod's own advancements, a row of them for each stage
+STAGES = [('root', '&6Stage 1: by hand', 25), ('casing', '&6Stage 2: drilling', 50), ('pressteel', '&6Stage 3: the works', 100), ('canister', '&6Stage 4: cold power', 250), ('platform_frame', '&6Stage 5: the Leviathan', 500), ('belt', '&6Stage 6: the Worldeater', 1000), ('fault_start', '&6Stage 7: the Faultbreaker', 2000)]
+GIFTS = {'seep': [('bogsalt', 4)], 'crucible': [('minecraft:coal', 16)], 'ferrotite': [('ferrotite_ingot', 4)], 'bench': [('ferrotite_ingot', 8)], 'kiln': [('bog_bricks', 16)], 'rigsteel': [('rigsteel_ingot', 8)], 'power': [('minecraft:coal_block', 4)], 'pressium': [('pressium_ingot', 4)], 'pressteel': [('pressteel_ingot', 4)], 'works': [('machine_casing', 2)],
+ 'duskium': [('duskium', 2)], 'canister': [('minecraft:golden_carrot', 16)], 'reactor': [('minecraft:diamond', 4)], 'shadesteel': [('shadesteel_ingot', 2)], 'gate_open': [('minecraft:golden_apple', 2)], 'leviathan': [('minecraft:diamond_block', 2)], 'heart': [('minecraft:totem_of_undying', 1)], 'belt': [('minecraft:golden_carrot', 32)], 'worldeater': [('minecraft:netherite_ingot', 2)], 'faultbreaker': [('minecraft:nether_star', 2)], 'genesis': [('minecraft:enchanted_golden_apple', 2)]}
+MORE = {'leviathan': 'Any player who stands on it when it is done gets this. The Da World Guide shows all four stages.'}
+def ironstar():
+    lang = json.load(open('ironstar-mod/src/main/resources/assets/ironstar/lang/en_us.json', encoding='utf-8')); A = {}
+    for f in sorted(glob.glob('ironstar-mod/src/main/resources/data/ironstar/advancement/*.json')): A[os.path.basename(f)[:-5]] = json.load(open(f, encoding='utf-8'))
+    up = {n: a.get('parent', ':').split(':')[1] for n, a in A.items()}; first = {s[0]: k for k, s in enumerate(STAGES)}
+    def stage(n): return first[n] if n in first else stage(up[n])
+    kids = {n: [m for m in A if up[m] == n and m not in first] for n in A}
+    def deep(n): return 1 + max(map(deep, kids[n]), default=0)
+    at = {}
+    def lay(n, x, y):                                       # the longest way on goes straight, the others below it; returns the next free row
+        at[n] = x, y; free = y + 1.5
+        for k, m in enumerate(sorted(kids[n], key=lambda m: (-deep(m), m))): free = max(free, lay(m, x + 1.75, y if k == 0 else free))
+        return free
+    y = 0; Q = {'book': (0, 0, [], ['guide'], 10, [('minecraft:bread', 8)], '&6IronStar Industries', 'From one iron ingot and a pool of green liquid to three machines the size of ships. Craft the &6Da World Guide&r from a book and an iron nugget: it goes with these quests, stage by stage.', 'gear')}
+    X = [1.75, 1.75, 1.75, 25.75, 25.75, 49.75, 49.75]     # three columns: by hand to the works, the cold and the sea, the belt and the fault
+    for k, (s, _, _) in enumerate(STAGES): y = lay(s, X[k], 0 if k and X[k] != X[k - 1] else y) + 1.5
+    for n in sorted(at, key=lambda n: (stage(n), at[n])):
+        a, k = A[n], stage(n); code = 'opened' in a['criteria']; goal = a['display']['frame'] == 'goal'; t = lang[f'advancement.ironstar.{n}']; text = lang[f'advancement.ironstar.{n}.text'] + '.'
+        if n in first: text = f'{STAGES[k][1]}&r\\n\\n{text}'
+        Q[n] = (*at[n], [up[n] or 'book'], 'adv:ironstar:' + n if code else list(a['criteria']), STAGES[k][2] * (2 if goal else 1), GIFTS.get(n, []), t, text, 'gear' if n in first else 'big' if goal else '', a['display']['icon']['id'])
+    assert set(GIFTS) <= set(Q) and len(at) == len(A); return Q
+
+def write(mod, title, icon, Q, order, extra=None):
+    ids = set(); P = mod + '/'
+    def item(i):
+        i = i if ':' in i else f'{mod}:{i}'; m, n = i.split(':'); assert m not in KNOWN or f'{m}.{n}' in KNOWN[m], i; return i
+    def stack(i): return f'{{ count: 1, id: "{item(i)}" }}'
+    def new(s): u = uid(P + s); assert u not in ids, s; ids.add(u); return u
+    c = ['{', f'\tautofocus_id: "{uid(P + next(iter(Q)))}"', '\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: "{mod}"', f'\tgroup: "{GROUP}"', f'\ticon: {{ id: "{item(icon)}" }}', f'\tid: "{new("chapter")}"', f'\torder_index: {order}', '\tquest_links: [ ]', '\tquests: [']
+    L = {f'chapter.{uid(P + "chapter")}.title': f'"{title}"', **(extra or {})}; spots = set()
+    for k, q in Q.items():
+        x, y, needs, want, xp, gifts, name, text = q[:8]; look = q[8] if len(q) > 8 else ''; icon = q[9] if len(q) > 9 else None; assert all(n in Q for n in needs), k; assert (x, y) not in spots, ('two in one place', k); spots.add((x, y))
+        u = new(k); c.append('\t\t{')
+        if needs: c.append('\t\t\tdependencies: [' + ' '.join(f'"{uid(P + n)}"' for n in needs) + ']')
+        if any(abs(Q[n][1] - y) > 5 or abs(Q[n][0] - x) > 9 for n in needs): c.append('\t\t\thide_dependency_lines: true')
+        if icon: c.append(f'\t\t\ticon: {{ id: "{item(icon)}" }}')
+        c.append(f'\t\t\tid: "{u}"'); c.append('\t\t\trewards: [')
+        for n, (i, count) in enumerate(gifts): c.append(f'\t\t\t\t{{ count: {count}, id: "{new(k + "/gift" + str(n))}", item: {stack(i)}, type: "item" }}')
+        if xp: c.append(f'\t\t\t\t{{ id: "{new(k + "/xp")}", type: "xp", xp: {xp} }}')
+        c.append('\t\t\t]')
+        if look: c.append(f'\t\t\tshape: "{"gear" if look == "gear" else "hexagon"}"'); c.append(f'\t\t\tsize: {1.6 if look == "gear" else 1.3}d')
+        c.append('\t\t\ttasks: [')
+        if want == 'check': c.append(f'\t\t\t\t{{ id: "{new(k + "/task0")}", type: "checkmark" }}')
+        elif isinstance(want, str): c.append(f'\t\t\t\t{{ advancement: "{want[4:]}", criterion: "", id: "{new(k + "/task0")}", type: "advancement" }}')
+        else:
+            for n, w in enumerate(want):
+                i, count = w if isinstance(w, tuple) else (w, 1); c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {stack(i)}, type: "item" }}')
+        c.append('\t\t\t]'); c.append(f'\t\t\tx: {float(x)}d'); c.append(f'\t\t\ty: {float(y)}d'); c.append('\t\t}')
+        L[f'quest.{u}.quest_desc'] = '[' + ' '.join('"' + t.replace("\\'", "'").replace('"', '\\"') + '"' for t in text.split('\\n')) + ']'
+        if name: L[f'quest.{u}.title'] = '"' + name.replace('"', '\\"') + '"'
+    c += ['\t]', '}']
+    for p, t in {f'chapters/{mod}.snbt': c, f'lang/en_us/chapters/{mod}.snbt': ['{'] + [f'\t{k}: {v}' for k, v in sorted(L.items())] + ['}']}.items():
+        os.makedirs(os.path.dirname(OUT + p), exist_ok=True); open(OUT + p, 'w', encoding='utf-8', newline='\n').write('\n'.join(t) + '\n')
+    print(title + ':', len(Q), 'quests,', len(ids), 'ids; chapter', uid(P + 'chapter')); return ids
+
+def main():
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_scythe', HOLLOW, 3)]
+    assert len(set().union(*all)) == sum(map(len, all))
+    open(OUT + 'chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [\n' + ''.join(f'\t\t{{ id: "{g}" }}\n' for g in [GROUP] + PACK_GROUPS) + '\t]\n}\n')
+if __name__ == '__main__': main()

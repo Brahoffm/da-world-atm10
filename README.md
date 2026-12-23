@@ -25,7 +25,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
    - **Da World: Hollow Void** 1.2.0: [`dwquests-1.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/dwquests-1.2.0.jar) (our own mod)
    - **Starwrought** 1.0.1: [`starwrought-1.0.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.5/starwrought-1.0.1.jar) (our own mod)
-   - **IronStar Industries** 0.3.0: [`ironstar-0.3.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.7/ironstar-0.3.0.jar) (our own mod)
+   - **IronStar Industries** 0.3.1: [`ironstar-0.3.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.8/ironstar-0.3.1.jar) (our own mod)
    - **Starhold** 0.2.0: [`starhold-0.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.7/starhold-0.2.0.jar) (our own mod)
    - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
@@ -45,7 +45,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Error says | Fix |
 | --- | --- |
 | `server send registries with unknown keys ... dwquests` | `dw_villagers.js` is missing from `kubejs/startup_scripts`, or the game was open when you added it. Check the path, then fully restart Minecraft. |
-| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.7 or later), or add the required mods from step 3. |
+| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.8 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
 ## Our own mods
@@ -84,8 +84,8 @@ One book explains them. Craft the **Da World Guide** from a book and an iron nug
 | **Da World: Hollow Void** 1.2.0 (`dwquests-1.2.0.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.3) |
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
 | **Starwrought** 1.0.1 (`starwrought-1.0.1.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with quests | Yes | Required (player pack v2.5) |
-| **IronStar Industries** 0.3.0 (`ironstar-0.3.0.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Da World Guide, the book about all our mods | Yes | Required (player pack v2.7) |
-| **Starhold** 0.2.0 (`starhold-0.2.0.jar`, our own mod, source in `starhold-mod/`) | Mod – storage and transport: four self-building silos, drums, shuttle docks and conveyors in five speeds | Yes | Required (player pack v2.7) |
+| **IronStar Industries** 0.3.1 (`ironstar-0.3.1.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Da World Guide, the book about all our mods | Yes | Required (player pack v2.8) |
+| **Starhold** 0.2.0 (`starhold-0.2.0.jar`, our own mod, source in `starhold-mod/`) | Mod – storage and transport: four self-building silos, drums, shuttle docks and conveyors in five speeds | Yes | Required (player pack v2.8) |
 | **Da World: Join Fix** 1.0.0 (`dwnetfix-1.0.0.jar`, our own mod, source in `netfix-mod/`) | Mod – splits join data that is over Minecraft's 2 MB limit, which dropped players with "Packet too large" | Yes | Not needed (server only) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
@@ -229,7 +229,7 @@ To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancym
 
 ### IronStar Industries
 
-Our own resource mod, from the first scan to three giant machines. You need it to join; the player pack (v2.7 or later) installs it.
+Our own resource mod, from the first scan to three giant machines. You need it to join; the player pack (v2.8 or later) installs it.
 
 - **Starting out:** scan chunks for what lies below, find Seep, and use it to turn iron into the mod's first own metal.
 - **Mid game:** drills, separators, generators, circuits, conveyors and survey stations, then reactors and Sunmelt, a lava far hotter than lava.
@@ -241,7 +241,7 @@ The Da World Guide has 59 illustrated chapters on it, from the first hour to the
 
 ### Starhold
 
-Our own storage and transport mod, for the liquids, gases and singularities of IronStar and Starwrought. You need it to join; the player pack (v2.7 or later) installs it.
+Our own storage and transport mod, for the liquids, gases and singularities of IronStar and Starwrought. You need it to join; the player pack (v2.8 or later) installs it.
 
 - **Silos:** place a Silo Controller, pick plain, gas, hot or cold and bring the parts; it builds itself on 11 by 11 blocks. They hold 125,000 to 500,000 buckets, four times that with a Stellar Upgrade Kit.
 - **Shuttle docks:** link docks with a Dock Key and shuttles fly items, liquids, gas and power between them. Flight chips set how far.
@@ -258,7 +258,7 @@ Our own machines mod, part tech and part magic. You need it to join; the player 
 - **Mid game:** the Alloy Fuser, Star Cell, Star Foundry and Salvage Beacon.
 - **Very late game:** the Void Collector, Singularity Press, Rift Extractor, Hollow Reactor and Star Forge, 20 singularities, and cosmic tools and armor. The Hollow Rift's three bosses drop relics for it.
 
-The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Da World Guide explains everything in order, and JEI shows the whole machine on its recipe pages. A chapter of 38 quests in the quest book's Tech group gives small rewards along the way; its files are in `server/config/`. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
+The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Da World Guide explains everything in order, and JEI shows the whole machine on its recipe pages. The quest book has a section of its own for our mods, Da World Inc.: 38 quests for Starwrought, and chapters for IronStar Industries, Starhold and Hollow Void. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
 
 The first machines: the Star Sieve, Solar Kiln, Meteor Drill and Biodome.
 
@@ -280,7 +280,7 @@ The guide book, the Star Forge, cosmic armor and the quests:
 | `player-pack/` | Source of the one-click installer (the release zip is built from this) |
 | `server/datapacks/` | Datapacks in the server's `datapacks` folder |
 | `server/kubejs/` | Scripts in the server's `kubejs` folder |
-| `server/config/` | Our own quest chapter (Starwrought) for the server's `config` folder |
+| `server/config/` | Our own quest chapters, one for each of our mods, and the list of sections with ours in it, for the server's `config` folder (made by `tools/our_quests.py`) |
 | `mod/`, `vault-mod/`, `machines-mod/`, `ironstar-mod/`, `starhold-mod/`, `netfix-mod/` | Source of our own mods: Hollow Void, The Vault, Starwrought, IronStar Industries, Starhold and the server-only Join Fix |
 | `tools/` | Python scripts that build the datapacks and villager files |
 | `images/` | Previews of the villager workshops, outfits, spawn and menus |

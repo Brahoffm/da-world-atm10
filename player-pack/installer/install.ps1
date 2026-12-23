@@ -19,7 +19,7 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.7'
+$PackVersion = '2.8'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -32,9 +32,9 @@ $required = @(
     @{ Name = 'Starwrought 1.0.1 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.0.1.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.5/starwrought-1.0.1.jar';
        Sha512 = '574718c4806d84ead475b85081a8be032146f93379c8d833d577dd408ffd005fb614d21b35df44ed53e3f4b0633d1fe70d1837d34572a2a558d3a9e09441d87e' },
-    @{ Name = 'IronStar Industries 0.3.0 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.3.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.7/ironstar-0.3.0.jar';
-       Sha512 = 'd4aaee118a3280faeb99b5e3992912964e057cdccd17a1f79d167f05085a9ee371f6c654d0c9a0c858cee279b2413300eb1701915250e013655ff3af22c2fce0' },
+    @{ Name = 'IronStar Industries 0.3.1 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.3.1.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.8/ironstar-0.3.1.jar';
+       Sha512 = '459ca005bdb9f5f66cd8fbe4f8e2d22c3d993b905bd67468d9c0e6c82b9375e4b33cd1bdc68aafa85d608cfe6a9494f2417cdcc7bbf95c5c21108308c6e1fef2' },
     @{ Name = 'Starhold 0.2.0 (silos, drums, shuttle docks and conveyors)'; Prefix = 'starhold-'; File = 'starhold-0.2.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.7/starhold-0.2.0.jar';
        Sha512 = 'e512c2b96447d56003c9ce7733d505b22179fa590d79a1607995bbaca47b374ac2886c71086cd70a01ee50cca72b9c1943a8aedd3ab40399ae12ec08b5f136d1' },

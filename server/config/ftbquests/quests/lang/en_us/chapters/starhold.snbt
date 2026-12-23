@@ -1,0 +1,40 @@
+{
+	chapter.5B0B66BF45C61B32.title: "Starhold"
+	quest.10C9A5EBADC502A6.quest_desc: ["Anywhere in the same world."]
+	quest.129BE98B948112EA.quest_desc: ["Lay them in the direction you look. Curves and slopes come by themselves, and you can ride along."]
+	quest.129BE98B948112EA.title: "&6Conveyors"
+	quest.169A516E8511C671.quest_desc: ["As far as 1,024 blocks. Keep the chunks at both ends loaded."]
+	quest.172692EBF2C0119B.quest_desc: ["Holds 32 buckets of one liquid or gas. Break it and the liquid stays inside."]
+	quest.172692EBF2C0119B.title: "&6Drums"
+	quest.182A8192F6278356.quest_desc: ["4,096 items or 5,000 buckets a second."]
+	quest.19C135D3CD4288FE.quest_desc: ["Right-click one dock, then the other, and they are linked. Then set the first one to Take."]
+	quest.1D7F3E24BCC6BBFA.quest_desc: ["Only what is on its list passes, or everything but that."]
+	quest.1F7AE6EC9AAD279F.quest_desc: ["Put one against each of two machines. Shuttles fly items, liquids, gas and power between them."]
+	quest.1F7AE6EC9AAD279F.title: "&6Shuttle docks"
+	quest.35287AD31E7E0057.quest_desc: ["As far as 96 blocks. The better chip of two linked docks counts."]
+	quest.358C11A611995B51.quest_desc: ["80 items a second. Right-click a placed belt with it to swap them."]
+	quest.35BBF478073EE31B.quest_desc: ["320 items a second."]
+	quest.370C7B83726D4DB9.quest_desc: ["Shows off a singularity from Starwrought."]
+	quest.3D308E92D464A553.quest_desc: ["The last step: 8,192 buckets in one drum."]
+	quest.3D88A93FA73305A9.quest_desc: ["640 items a second."]
+	quest.3EF92751BB28769D.quest_desc: ["One of every other card: Speed, Priority, Share, Keep and Redstone."]
+	quest.3EF92751BB28769D.title: "A full deck"
+	quest.50B801AAB620FF76.quest_desc: ["Use it on a placed Rigsteel Drum: four times the room, and nothing is lost."]
+	quest.51FBE3A826C676D8.quest_desc: ["Keeps what your machines make, and brings it where you need it. It all starts with &6Rigsteel&r from IronStar Industries. The Da World Guide explains every part under the Starhold bookmark."]
+	quest.51FBE3A826C676D8.title: "&bStarhold"
+	quest.52CAFCE1F5C16016.quest_desc: ["Turns a Pressteel Drum into a Nightsteel Drum: 512 buckets, and it stands any heat."]
+	quest.549692FB863EBB24.quest_desc: ["For drums, or for a silo: in its window it gives four times the room."]
+	quest.560B588C2D855354.quest_desc: ["512 items or 640 buckets a second."]
+	quest.5D423987D72EFC37.quest_desc: ["1,280 items a second. Hold on."]
+	quest.5F1093B53B435DAB.quest_desc: ["Place it, right-click it and pick one of four silos. Bring the parts and it builds itself. Holds 125,000 to 500,000 buckets."]
+	quest.5F1093B53B435DAB.title: "&6Silos"
+	quest.71A7A9183BD455DA.quest_desc: ["Without a chip shuttles fly 12 blocks. With this one, 32."]
+	quest.731865AF9EBD9A62.quest_desc: ["Up to four go into each dock and change how it works."]
+	quest.731865AF9EBD9A62.title: "Cards"
+	quest.755CB7D8DFC1AE13.quest_desc: ["As far as 256 blocks."]
+	quest.7822F600E6C9313F.quest_desc: ["Also carries Tarfire and Coremelt."]
+	quest.79F28F67975588E1.quest_desc: ["Shares what comes in between left, ahead and right."]
+	quest.7D3012D80D687B3C.quest_desc: ["What is on its first list goes left, on its second list right, and the rest straight on."]
+	quest.7DDBA6173FB7F2C6.quest_desc: ["Holds one drum in each place. Racks that touch work as one big tank with many liquids."]
+	quest.7F72D21F481274A2.quest_desc: ["Four times as fast. Right-click a placed dock with it to swap them; every setting stays."]
+}

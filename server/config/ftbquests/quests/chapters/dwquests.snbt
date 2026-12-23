@@ -1,0 +1,195 @@
+{
+	autofocus_id: "5AE9775A932A309B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dwquests"
+	group: "34E6D11269B5C1E2"
+	icon: { id: "dwquests:void_scythe" }
+	id: "1BA3CE8F4AA83A84"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "dwquests:hollow_mark" }
+			id: "5AE9775A932A309B"
+			rewards: [
+				{ count: 16, id: "1392A500B94D3067", item: { count: 1, id: "minecraft:torch" }, type: "item" }
+				{ id: "323FCC1662B2B76B", type: "xp", xp: 10 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "16AC46A07A8BDFA7", item: { count: 1, id: "ironstar:guide" }, type: "item" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5AE9775A932A309B"]
+			icon: { id: "minecraft:ender_eye" }
+			id: "5B5A70A2165B47A8"
+			rewards: [
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "15611248DD03EB3B", type: "checkmark" }
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B5A70A2165B47A8"]
+			id: "546C0F6D4EA5217A"
+			rewards: [
+				{ count: 4, id: "72977DC7833F18B0", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
+				{ id: "32C1F17E2EB27AAB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "70C453FED926F6FB", item: { count: 1, id: "dwquests:hollow_mark" }, type: "item" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["546C0F6D4EA5217A"]
+			id: "3D62EC6719B0BC00"
+			rewards: [
+				{ count: 4, id: "1FC42F061DBA242E", item: { count: 1, id: "minecraft:echo_shard" }, type: "item" }
+				{ id: "3E83E5279A3D4A66", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7A36E87766509832", item: { count: 1, id: "dwquests:hollow_seal" }, type: "item" }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["546C0F6D4EA5217A"]
+			id: "7ACE5EBE4AB8B74A"
+			rewards: [
+				{ id: "52CC4344E0E953A2", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "5554E14FB9A6B3A6", item: { count: 1, id: "dwquests:emptiness" }, type: "item" }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7ACE5EBE4AB8B74A"]
+			icon: { id: "minecraft:enchanted_book" }
+			id: "7129E437C1B2D73F"
+			rewards: [
+			]
+			tasks: [
+				{ id: "3099801CE9D45F29", type: "checkmark" }
+			]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7129E437C1B2D73F"]
+			icon: { id: "minecraft:black_dye" }
+			id: "7C16A34E45422CDE"
+			rewards: [
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "584BB4260CDAD826", type: "checkmark" }
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5AE9775A932A309B"]
+			icon: { id: "minecraft:crying_obsidian" }
+			id: "5E8DAF69EB920FE6"
+			rewards: [
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "163B55C052D09B49", type: "checkmark" }
+			]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5E8DAF69EB920FE6"]
+			id: "17F275E35E849197"
+			rewards: [
+				{ count: 4, id: "7AC1F4C9258DED15", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "7A2620D40DFE82A7", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7894900B8AD73D6D", item: { count: 1, id: "starwrought:unmade_heart" }, type: "item" }
+			]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5E8DAF69EB920FE6"]
+			id: "5A6A5E9F808435DB"
+			rewards: [
+				{ count: 4, id: "308A705BF4C8B45D", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "54C676FA76BD7A5D", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1B0E001100009462", item: { count: 1, id: "starwrought:devourer_fang" }, type: "item" }
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5E8DAF69EB920FE6"]
+			id: "500A3F7ED6405939"
+			rewards: [
+				{ count: 4, id: "71FDEDB6D9A93B4A", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "3F65E19E93D59422", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "19EFD8B965608C01", item: { count: 1, id: "starwrought:echo_mirror" }, type: "item" }
+			]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3D62EC6719B0BC00"]
+			id: "19566A4F8C8F90F0"
+			rewards: [
+				{ count: 8, id: "13F31245305005A1", item: { count: 1, id: "minecraft:echo_shard" }, type: "item" }
+				{ id: "3C3E046CB17442E3", type: "xp", xp: 1000 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5CB7CE7E185E49BC", item: { count: 1, id: "dwquests:void_ingot" }, type: "item" }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19566A4F8C8F90F0" "17F275E35E849197" "5A6A5E9F808435DB" "500A3F7ED6405939"]
+			id: "13DA9FC3E14FCB73"
+			rewards: [
+				{ count: 3, id: "73E312004CE5022B", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
+				{ id: "12B286DDB9207170", type: "xp", xp: 5000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "37C6EE7CC7FE2EB9", item: { count: 1, id: "dwquests:void_scythe" }, type: "item" }
+			]
+			x: 10.0d
+			y: 5.0d
+		}
+	]
+}
