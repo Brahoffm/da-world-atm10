@@ -506,6 +506,15 @@ for n, par, icon, t, d, need in ADV:
     else: o['display'].update(background=f'{ID}:textures/block/tarstone.png', announce_to_chat=False)
     js(D + f'{ID}/advancement/{n}.json', o)
 
+# ================================================================ the guide book
+import guide
+a = np.zeros((16, 16, 4)); book = (X >= 2) & (X < 14) & (Y >= 1) & (Y < 15); a[book, :3] = ramp('ferrotite', .42 + (noise(16, 4, 'guide') - .5) * .12)[book]; a[book, 3] = 255
+q = book & ((X == 2) | (X == 13) | (Y == 1) | (Y == 14)); a[q, :3] = ramp('ferrotite', .12); a[2:14, 3:5, :3] = ramp('orange', .55); a[2:14, 4, :3] = ramp('orange', .3); a[13, 5:13, :3] = ramp('paper', 1); a[2:13, 12, :3] = ramp('paper', .85)
+for y, row in enumerate(['...X...', '...X...', '.XXXXX.', '..XXX..', '.XX.XX.', '.X...X.']):
+    for x, c in enumerate(row):
+        if c == 'X': a[4 + y, 5 + x, :3] = ramp('amber', .95 - y * .07)
+itex('guide', a); imodel('guide', {'parent': 'minecraft:item/generated', 'textures': {'layer0': rl('guide', 'item')}}); NAME['guide'] = 'IronStar Guide'; shapeless('guide', [I('minecraft:book'), Tg('c:nuggets/iron')], 'guide')
+
 # ================================================================ names and texts
 for n, t in NAME.items(): L[('block' if n in BLOCKS else 'item') + f'.{ID}.{n}'] = t
 TIP = {'hand_scanner': 'Right-click to open. Shows which chunks nearby hold what you pick', 'core_sampler': 'Use it on the ground for exact numbers in one chunk', 'rig_hammer': 'Shapes metal on the Parts Bench, checks the Field Kiln, turns machines', 'seep_flask': 'Right-click to scoop up, sneak and right-click to pour out', 'climbing_line': 'Fire it at a cliff or a ceiling. It unrolls down to the ground', 'hard_hat': 'Lights up the dark around you', 'rig_boots': 'Wade through Seep and water, and walk on soul sand, at nearly full speed',
@@ -522,5 +531,5 @@ L.update({'itemGroup.ironstar': 'IronStar Industries', 'fluid_type.ironstar.seep
  'ironstar.jei.crucible': 'Seep Crucible', 'ironstar.jei.bench': 'Parts Bench', 'ironstar.jei.crusher': 'Hand Crusher', 'ironstar.jei.kiln': 'Field Kiln', 'ironstar.jei.turns': '%s turns', 'ironstar.jei.seconds': '%s s',
  'ironstar.found.seep_bucket': 'Seep lies in small dark green pools in caves and swamps. Set a Hand Scanner to look for it. A pool fills up again slowly as long as the spring under it is left alone.', 'ironstar.found.bogsalt': 'Pale crystals that grow on the shore of Seep pools. They grow back as long as the spring is there.', 'ironstar.found.boglight': 'A glowing fungus that grows near Seep pools.', 'ironstar.found.tarstone': 'Black rock that breaks the surface above shallow oil. Set a Hand Scanner to look for oil, then search the ground of the bright chunks.',
  'ironstar.found.field_kiln': 'Place it, then build a 3x3x3 of Bog Bricks behind it with the kiln in the middle of the front, at the bottom. Leave the middle and the hole in the top empty. When the last brick is in, it takes its real shape. It joins metals into alloys, or smelts two things at once.'})
-L.update(TEXT2); del L['biome_modifier']; js(A + 'lang/en_us.json', dict(sorted(L.items())))
+L.update(TEXT2); del L['biome_modifier']; L[f'tip.{ID}.guide'] = 'Everything about IronStar. Sneak and right-click a machine to read about it'; guide.build(A, D, L, NAME); js(A + 'lang/en_us.json', dict(sorted(L.items())))
 print(len(BLOCKS), 'blocks,', len(os.listdir(A + 'models/item')), 'item models,', sum(len(f) for _, _, f in os.walk(D + f'{ID}/recipe')), 'recipes,', len(TAG), 'tags,', len(ADV), 'advancements')

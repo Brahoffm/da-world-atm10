@@ -89,6 +89,7 @@ def recipes():
     s6_recipes(); W = WHAT; B = lambda n, *ins, c=1, name=None: rec(f'bench/{name or n}', {'type': f'{ID}:bench', 'time': 1, 'in': [{**(W.get(i) or I(i)), 'count': q} for i, q in ins], 'result': out(n, c)}); wet = lambda n, a: {'fluid': LIQID[n], 'amount': a}
     rec('melt_forge/faultlight_from_shard', {'type': f'{ID}:melt_forge', 'time': 60, 'in': [{**W['Fault Shard'], 'count': 1}], 'pours': {'id': LIQID['Faultlight'], 'amount': 500}})
     rec('field_still/rig_fuel_from_shale', {'type': f'{ID}:field_still', 'time': 100, 'in': [], 'liquids': [wet('Shale Oil', 1000)], 'pours': {'id': LIQID['Rig Fuel'], 'amount': 500}, 'also': {'id': LIQID['Heavy Tar'], 'amount': 400}})
+    rec('field_still/fault_fuel', {'type': f'{ID}:field_still', 'time': 160, 'in': [], 'liquids': [wet('Shale Oil', 1000), wet('Faultlight', 100), wet('Condensate', 250)], 'pours': {'id': LIQID['Fault Fuel'], 'amount': 1000}})
     rec('gas_separator/lithium_brine', {'type': f'{ID}:gas_separator', 'time': 100, 'in': [], 'liquids': [wet('Lithium Brine', 1000)], 'pours': {'id': LIQID['Water'], 'amount': 900}, 'result': out('lithium_salt', 3)})
     for k, *ins in (('water_sieve', ('Rigsteel Wire', 1)), ('sand_binder', ('Tar Resin', 1)), ('burner_tip', ('Cindersteel Plate', 1)), ('quake_roll', ('Paper', 2)), ('valve_spring', ('Shadesteel Wire', 2)), ('waking_salt', ('Bogsalt Dust', 1)), ('light_prism', ('Star Dust', 1)), ('perforator', ('Skysteel', 2), ('seep_diamond', 1))): B(k, ('used_' + k, 1), *ins, name=k + '_again')
 def tags2():

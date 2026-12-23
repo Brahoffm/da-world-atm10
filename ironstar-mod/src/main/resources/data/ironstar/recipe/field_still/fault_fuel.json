@@ -1,0 +1,23 @@
+{
+ "type": "ironstar:field_still",
+ "time": 160,
+ "in": [],
+ "liquids": [
+  {
+   "fluid": "ironstar:shale_oil",
+   "amount": 1000
+  },
+  {
+   "fluid": "ironstar:faultlight",
+   "amount": 100
+  },
+  {
+   "fluid": "ironstar:condensate",
+   "amount": 250
+  }
+ ],
+ "pours": {
+  "id": "ironstar:fault_fuel",
+  "amount": 1000
+ }
+}

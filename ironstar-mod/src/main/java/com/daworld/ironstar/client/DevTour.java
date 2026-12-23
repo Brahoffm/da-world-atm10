@@ -53,6 +53,7 @@ public final class DevTour {
     static final boolean FIVE = "tour5".equals(System.getProperty("ironstar.showcaseMode"));
     static final boolean SIX = "tour6".equals(System.getProperty("ironstar.showcaseMode"));
     static final boolean SEVEN = "tour7".equals(System.getProperty("ironstar.showcaseMode"));
+    static final boolean BOOK = "guide".equals(System.getProperty("ironstar.showcaseMode"));
     static final boolean PACK = "pack".equals(System.getProperty("ironstar.showcaseMode"));
     static BlockPos o = BlockPos.ZERO; private static volatile BlockPos cave, swamp, tar; private static volatile float[] look = new float[5];
 
@@ -61,7 +62,7 @@ public final class DevTour {
         NeoForge.EVENT_BUS.addListener((ClientTickEvent.Post e) -> {
             Minecraft mc = Minecraft.getInstance(); if (mc.player == null || mc.level == null) { world(mc); return; }
             mc.options.pauseOnLostFocus = false; mc.getTutorial().setStep(net.minecraft.client.tutorial.TutorialSteps.NONE); mc.getToasts().clear(); if (mc.screen instanceof PauseScreen) mc.setScreen(null);
-            if (!planned) { planned = true; if (SEVEN) DevTourSeven.plan(mc); else if (SIX) DevTourSix.plan(mc); else if (FIVE) DevTourFive.plan(mc); else if (FOUR) DevTourFour.plan(mc); else if (THREE) DevTourThree.plan(mc); else if (TWO) DevTourTwo.plan(mc); else { plan(mc); if (PACK) { at(5, () -> server(DevTour::clashes)); DevTourTwo.plan(mc); DevTourThree.plan(mc); DevTourFour.plan(mc); DevTourFive.plan(mc); DevTourSix.plan(mc); DevTourSeven.plan(mc); } } }
+            if (!planned) { planned = true; if (BOOK) DevTourGuide.plan(mc); else if (SEVEN) DevTourSeven.plan(mc); else if (SIX) DevTourSix.plan(mc); else if (FIVE) DevTourFive.plan(mc); else if (FOUR) DevTourFour.plan(mc); else if (THREE) DevTourThree.plan(mc); else if (TWO) DevTourTwo.plan(mc); else { if (!Boolean.getBoolean("ironstar.quick")) plan(mc); if (PACK) { at(5, () -> server(DevTour::clashes)); if (Boolean.getBoolean("ironstar.quick")) { at(20, () -> { log("DONE"); mc.stop(); }); return; } DevTourTwo.plan(mc); DevTourThree.plan(mc); DevTourFour.plan(mc); DevTourFive.plan(mc); DevTourSix.plan(mc); DevTourGuide.plan(mc); DevTourSeven.plan(mc); } } }
             if (busy) return;
             Step s = STEPS.peek(); if (s != null && ++since >= s.after) { STEPS.poll(); since = 0; try { s.job.run(); } catch (Exception x) { LOG.error("TOUR step failed", x); } }
         });
@@ -70,7 +71,7 @@ public final class DevTour {
         if (made || mc.getOverlay() != null || mc.screen == null || ++wait < 60) return;
         made = true; mc.options.onboardAccessibility = false;
         mc.createWorldOpenFlows().createFreshLevel(SEVEN ? "showcase7" : SIX ? "showcase6" : FIVE ? "showcase5" : FOUR ? "showcase4" : THREE ? "showcase3" : TWO ? "showcase2" : "showcase", new LevelSettings("showcase", GameType.CREATIVE, false, Difficulty.PEACEFUL, true, new GameRules(), WorldDataConfiguration.DEFAULT),
-                new WorldOptions(20261222L, true, false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(TWO || THREE || FOUR ? WorldPresets.FLAT : WorldPresets.NORMAL).value().createWorldDimensions(), new TitleScreen());
+                new WorldOptions(20261222L, true, false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(TWO || THREE || FOUR || BOOK ? WorldPresets.FLAT : WorldPresets.NORMAL).value().createWorldDimensions(), new TitleScreen());
     }
     static void at(int after, Runnable r) { STEPS.add(new Step(after, r)); }
     static void log(String s, Object... a) { LOG.info("TOUR " + s, a); }
@@ -196,9 +197,9 @@ public final class DevTour {
         at(20, () -> { log("average server tick {} ms", mc.getSingleplayerServer().getAverageTickTimeNanos() / 1e6); if (!PACK) { log("DONE"); mc.stop(); } });
     }
     static void clashes(ServerPlayer p) {
-        var m = p.server.getRecipeManager(); int ours = 0, bad = 0;
+        var m = p.server.getRecipeManager(); int ours = 0, bad = 0; var mods = java.util.Set.of(IronStar.MODID, "starwrought", "dwquests", "dwvault");
         for (var h : m.getRecipes()) {
-            if (!h.id().getNamespace().equals(IronStar.MODID)) continue; ours++; if (!(h.value() instanceof net.minecraft.world.item.crafting.CraftingRecipe c)) continue;
+            if (!mods.contains(h.id().getNamespace())) continue; ours++; if (!(h.value() instanceof net.minecraft.world.item.crafting.CraftingRecipe c)) continue;
             int w = c instanceof net.minecraft.world.item.crafting.ShapedRecipe s ? s.getWidth() : 3, ht = c instanceof net.minecraft.world.item.crafting.ShapedRecipe s ? s.getHeight() : 3; List<ItemStack> in = new ArrayList<>(); for (var i : c.getIngredients()) in.add(i.isEmpty() ? ItemStack.EMPTY : i.getItems().length == 0 ? new ItemStack(Items.BARRIER) : i.getItems()[0].copyWithCount(1)); while (in.size() < w * ht) in.add(ItemStack.EMPTY);
             for (var o : m.getRecipesFor(net.minecraft.world.item.crafting.RecipeType.CRAFTING, net.minecraft.world.item.crafting.CraftingInput.of(w, ht, in), p.serverLevel())) if (!o.id().equals(h.id())) { bad++; log("CLASH {} with {}", h.id(), o.id()); }
         }

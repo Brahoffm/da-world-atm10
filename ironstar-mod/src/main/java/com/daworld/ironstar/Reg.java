@@ -162,6 +162,7 @@ public final class Reg {
 
     // ---- tools and gear
     public static final DeferredItem<ScannerItem> SCANNER = ITEMS.registerItem("hand_scanner", p -> new ScannerItem(p.stacksTo(1), 2)), SURVEY = ITEMS.registerItem("survey_scanner", p -> new ScannerItem(p.stacksTo(1), 4));
+    public static final DeferredItem<GuideItem> GUIDE = ITEMS.registerItem("guide", GuideItem::new);
     public static final DeferredItem<HammerItem> HAMMER = ITEMS.registerItem("rig_hammer", p -> new HammerItem(p.durability(480).attributes(HammerItem.hit())));
     public static final DeferredItem<SamplerItem> SAMPLER = ITEMS.registerItem("core_sampler", p -> new SamplerItem(p.durability(96)));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<SimpleFluidContent>> HELD = DATA.registerComponentType("held", b -> b.persistent(SimpleFluidContent.CODEC).networkSynchronized(SimpleFluidContent.STREAM_CODEC));

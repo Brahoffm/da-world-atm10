@@ -18,7 +18,7 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.4'
+$PackVersion = '2.5'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -28,12 +28,12 @@ $required = @(
     @{ Name = 'Da World: Hollow Void 1.2.0 (the menus, the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.2.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/dwquests-1.2.0.jar';
        Sha512 = 'cfe0f291d3b379f34c79fd19fc1685eb07954285edfed400b80e558568e3a1d258721887e56a0b2cd8b247004877cfeee0a2ca1f6a17c0440040f4bcc587dd91' },
-    @{ Name = 'Starwrought 1.0.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.0.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/starwrought-1.0.0.jar';
-       Sha512 = '27bc37b58bbaff5dd3123c2240a42cd4f54f4f489dd0fdf07d12ee98b4d5086b507c4b4face9760fd3eb0d5a6d310565698fa01059343f2e858f36ea722388fb' },
-    @{ Name = 'IronStar Industries 0.1.0 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.1.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.4/ironstar-0.1.0.jar';
-       Sha512 = '8be91344dbcb70928006a2758b408d1e63b216d6b001ed6dcf061e46947677128b8f83aad1afb3706ca50cfa14ab767458cb08aea3e22bd151efc99dd69cb85e' },
+    @{ Name = 'Starwrought 1.0.1 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.0.1.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.5/starwrought-1.0.1.jar';
+       Sha512 = '574718c4806d84ead475b85081a8be032146f93379c8d833d577dd408ffd005fb614d21b35df44ed53e3f4b0633d1fe70d1837d34572a2a558d3a9e09441d87e' },
+    @{ Name = 'IronStar Industries 0.2.0 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.2.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.5/ironstar-0.2.0.jar';
+       Sha512 = '9a27dedbfb271aa8b0a1985533fef5050f17f4b7080b94f7521b3962fbfb464f9f0aded15ae25dcf544e0b886452588a06e7db50ed9bc21d12d51f343fc10f6e' },
     @{ Name = 'Da World: The Vault 1.0.0 (Nyx, Orion and the banks)'; Prefix = 'dwvault-'; File = 'dwvault-1.0.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar';
        Sha512 = '28443bdd155b15be2ec1fe9b9a984d4adfce5b53d0c556a82b14237c17c67f48b565c35029b5f39d1d7db4133e1c870920adaefee3247b0d21091f720708d4f1' },

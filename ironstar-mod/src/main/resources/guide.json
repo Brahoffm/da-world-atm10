@@ -1,0 +1,1459 @@
+{
+ "tabs": [
+  "ironstar:guide",
+  "ironstar:rig_hammer",
+  "ironstar:field_controller",
+  "ironstar:works_controller",
+  "ironstar:dusk_rod",
+  "ironstar:leviathan_controller",
+  "ironstar:worldeater_controller",
+  "ironstar:faultbreaker_controller"
+ ],
+ "chapters": [
+  {
+   "id": "welcome",
+   "tab": 0,
+   "icon": "ironstar:guide",
+   "pages": [
+    {
+     "text": "ironstar.guide.welcome.1",
+     "pic": "lev"
+    },
+    {
+     "text": "ironstar.guide.welcome.2"
+    }
+   ],
+   "make": [
+    "ironstar:guide"
+   ]
+  },
+  {
+   "id": "road",
+   "tab": 0,
+   "icon": "ironstar:core_sampler",
+   "pages": [
+    {
+     "text": "ironstar.guide.road.1"
+    },
+    {
+     "text": "ironstar.guide.road.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "first_hour",
+   "tab": 0,
+   "icon": "ironstar:hand_scanner",
+   "pages": [
+    {
+     "text": "ironstar.guide.first_hour.1",
+     "items": [
+      "ironstar:hand_scanner",
+      "ironstar:seep_bucket",
+      "ironstar:seep_crucible",
+      "ironstar:ferrotite_ingot",
+      "ironstar:rig_hammer",
+      "ironstar:parts_bench",
+      "ironstar:field_kiln",
+      "ironstar:rigsteel_ingot"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "scanning",
+   "tab": 0,
+   "icon": "ironstar:survey_scanner",
+   "pages": [
+    {
+     "text": "ironstar.guide.scanning.1",
+     "pic": "scan",
+     "items": [
+      "ironstar:hand_scanner",
+      "ironstar:survey_scanner",
+      "ironstar:survey_station",
+      "ironstar:signal_flag"
+     ]
+    },
+    {
+     "text": "ironstar.guide.scanning.2"
+    },
+    {
+     "text": "ironstar.guide.scanning.3"
+    }
+   ],
+   "make": [
+    "ironstar:hand_scanner",
+    "ironstar:bench/survey_scanner",
+    "ironstar:bench/core_sampler",
+    "ironstar:bench/pressure_gauge",
+    "ironstar:bench/signal_flag"
+   ]
+  },
+  {
+   "id": "making",
+   "tab": 0,
+   "icon": "ironstar:parts_bench",
+   "pages": [
+    {
+     "text": "ironstar.guide.making.1",
+     "items": [
+      "ironstar:parts_bench",
+      "ironstar:rig_hammer",
+      "ironstar:auto_bench"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:rig_hammer",
+    "ironstar:parts_bench"
+   ]
+  },
+  {
+   "id": "power",
+   "tab": 0,
+   "icon": "ironstar:insulated_wire",
+   "pages": [
+    {
+     "text": "ironstar.guide.power.1",
+     "items": [
+      "ironstar:bare_wire",
+      "ironstar:insulated_wire",
+      "ironstar:nightcopper_cable",
+      "ironstar:hose",
+      "ironstar:pipe",
+      "ironstar:high_pressure_pipe"
+     ]
+    },
+    {
+     "text": "ironstar.guide.power.2",
+     "items": [
+      "ironstar:capacitor",
+      "ironstar:fluid_tank",
+      "ironstar:conveyor",
+      "ironstar:flare_stack",
+      "ironstar:memory_card"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/bare_wire",
+    "ironstar:wire_mill/insulated_wire",
+    "ironstar:bench/pipe",
+    "ironstar:bench/hose",
+    "ironstar:bench/fluid_tank",
+    "ironstar:bench/conveyor",
+    "ironstar:bench/capacitor"
+   ]
+  },
+  {
+   "id": "heat",
+   "tab": 0,
+   "icon": "ironstar:coremelt_bucket",
+   "pages": [
+    {
+     "text": "ironstar.guide.heat.1",
+     "pic": "liquids"
+    },
+    {
+     "text": "ironstar.guide.heat.2",
+     "items": [
+      "ironstar:sunmelt_bucket",
+      "ironstar:coremelt_bucket",
+      "ironstar:tarfire_bucket",
+      "ironstar:duskwater_bucket",
+      "ironstar:melt_bucket",
+      "ironstar:melt_tank"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:kiln/tarfire"
+   ]
+  },
+  {
+   "id": "upgrades",
+   "tab": 0,
+   "icon": "ironstar:speed_upgrade",
+   "pages": [
+    {
+     "text": "ironstar.guide.upgrades.1",
+     "items": [
+      "ironstar:speed_upgrade",
+      "ironstar:thrift_upgrade",
+      "ironstar:yield_upgrade",
+      "ironstar:reach_upgrade",
+      "ironstar:heat_upgrade",
+      "ironstar:silent_upgrade",
+      "ironstar:overclock_upgrade"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:circuit_press/upgrade_blank",
+    "ironstar:circuit_press/speed_upgrade",
+    "ironstar:circuit_press/thrift_upgrade",
+    "ironstar:circuit_press/yield_upgrade",
+    "ironstar:circuit_press/reach_upgrade",
+    "ironstar:circuit_press/heat_upgrade",
+    "ironstar:circuit_press/silent_upgrade",
+    "ironstar:circuit_press/overclock_upgrade"
+   ]
+  },
+  {
+   "id": "seep",
+   "tab": 1,
+   "icon": "ironstar:seep_bucket",
+   "pages": [
+    {
+     "text": "ironstar.guide.seep.1",
+     "pic": "pool",
+     "items": [
+      "ironstar:seep_bucket",
+      "ironstar:bogsalt",
+      "ironstar:boglight",
+      "ironstar:tarstone"
+     ]
+    },
+    {
+     "text": "ironstar.guide.seep.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "crucible",
+   "tab": 1,
+   "icon": "ironstar:seep_crucible",
+   "pages": [
+    {
+     "text": "ironstar.guide.crucible.1"
+    }
+   ],
+   "make": [
+    "ironstar:seep_crucible",
+    "ironstar:crucible/ferrotite_ingot",
+    "ironstar:crucible/seepcopper_ingot",
+    "ironstar:crucible/tar",
+    "ironstar:crucible/coke",
+    "ironstar:crucible/tar_resin",
+    "ironstar:crucible/seep_rubber",
+    "ironstar:crucible/bog_bricks"
+   ]
+  },
+  {
+   "id": "crusher",
+   "tab": 1,
+   "icon": "ironstar:hand_crusher",
+   "pages": [
+    {
+     "text": "ironstar.guide.crusher.1"
+    }
+   ],
+   "make": [
+    "ironstar:bench/hand_crusher",
+    "ironstar:crusher/bogsalt_dust",
+    "ironstar:crusher/ferrotite_dust"
+   ]
+  },
+  {
+   "id": "kiln",
+   "tab": 1,
+   "icon": "ironstar:field_kiln",
+   "pages": [
+    {
+     "text": "ironstar.guide.kiln.1",
+     "pic": "kiln",
+     "items": [
+      "ironstar:field_kiln",
+      "ironstar:bog_bricks",
+      "ironstar:rig_hammer"
+     ]
+    },
+    {
+     "text": "ironstar.guide.kiln.2"
+    }
+   ],
+   "make": [
+    "ironstar:bench/field_kiln",
+    "ironstar:kiln/rigsteel_ingot",
+    "ironstar:bench/seal"
+   ]
+  },
+  {
+   "id": "outfit",
+   "tab": 1,
+   "icon": "ironstar:hard_hat",
+   "pages": [
+    {
+     "text": "ironstar.guide.outfit.1",
+     "items": [
+      "ironstar:seep_flask",
+      "ironstar:hard_hat",
+      "ironstar:rig_boots",
+      "ironstar:climbing_line",
+      "ironstar:rig_lantern",
+      "ironstar:seepwood_planks",
+      "ironstar:tarcrete"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/seep_flask",
+    "ironstar:bench/hard_hat",
+    "ironstar:bench/rig_boots",
+    "ironstar:bench/climbing_line",
+    "ironstar:bench/rig_lantern"
+   ]
+  },
+  {
+   "id": "generator",
+   "tab": 2,
+   "icon": "ironstar:burner_generator",
+   "pages": [
+    {
+     "text": "ironstar.guide.generator.1",
+     "pic": "machines"
+    },
+    {
+     "text": "ironstar.guide.generator.2",
+     "items": [
+      "ironstar:burner_generator",
+      "ironstar:bare_wire",
+      "ironstar:capacitor"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/burner_generator",
+    "ironstar:bench/motor",
+    "ironstar:bench/machine_casing",
+    "ironstar:bench/bearing"
+   ]
+  },
+  {
+   "id": "valve",
+   "tab": 2,
+   "icon": "ironstar:valve_board",
+   "pages": [
+    {
+     "text": "ironstar.guide.valve.1"
+    }
+   ],
+   "make": [
+    "ironstar:bench/blank_board",
+    "ironstar:bench/vacuum_valve",
+    "ironstar:bench/valve_board",
+    "ironstar:bench/field_controller",
+    "ironstar:bench/circuit_press",
+    "ironstar:kiln/chimegold_ingot",
+    "ironstar:wire_mill/chimegold_contact"
+   ]
+  },
+  {
+   "id": "core_drill",
+   "tab": 2,
+   "icon": "ironstar:ferrotite_drill_head",
+   "pages": [
+    {
+     "text": "ironstar.guide.core_drill.1",
+     "pic": "drill"
+    },
+    {
+     "plan": "core_drill"
+    },
+    {
+     "text": "ironstar.guide.core_drill.3"
+    }
+   ],
+   "make": [
+    "ironstar:bench/ferrotite_drill_head",
+    "ironstar:kiln/drilling_mud"
+   ]
+  },
+  {
+   "id": "pumpjack",
+   "tab": 2,
+   "icon": "ironstar:crude_oil_bucket",
+   "pages": [
+    {
+     "text": "ironstar.guide.pumpjack.1",
+     "pic": "pump"
+    },
+    {
+     "plan": "pumpjack"
+    },
+    {
+     "text": "ironstar.guide.pumpjack.3",
+     "items": [
+      "ironstar:crude_oil_bucket",
+      "ironstar:natural_gas_bucket",
+      "ironstar:brine_bucket",
+      "ironstar:seep_bucket",
+      "ironstar:flare_stack"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/pump_core"
+   ]
+  },
+  {
+   "id": "pressium",
+   "tab": 2,
+   "icon": "ironstar:pressium_ingot",
+   "pages": [
+    {
+     "text": "ironstar.guide.pressium.1",
+     "items": [
+      "ironstar:pressium_ore",
+      "ironstar:bite_bucket",
+      "ironstar:coke",
+      "ironstar:pressium_ingot"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:kiln/bite",
+    "ironstar:kiln/pressium_ingot"
+   ]
+  },
+  {
+   "id": "shop",
+   "tab": 2,
+   "icon": "ironstar:powered_crusher",
+   "pages": [
+    {
+     "text": "ironstar.guide.shop.1"
+    }
+   ],
+   "make": [
+    "ironstar:bench/powered_crusher",
+    "ironstar:bench/wire_mill",
+    "ironstar:bench/ore_washer",
+    "ironstar:bench/filter",
+    "ironstar:wire_mill/heating_coil",
+    "ironstar:bench/gearbox",
+    "ironstar:kiln/blackbrass_ingot"
+   ]
+  },
+  {
+   "id": "tools2",
+   "tab": 2,
+   "icon": "ironstar:powered_drill",
+   "pages": [
+    {
+     "text": "ironstar.guide.tools2.1",
+     "items": [
+      "ironstar:powered_drill",
+      "ironstar:cutting_torch",
+      "ironstar:electric_winch",
+      "ironstar:muffler"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/powered_drill",
+    "ironstar:bench/cutting_torch",
+    "ironstar:bench/electric_winch",
+    "ironstar:bench/muffler"
+   ]
+  },
+  {
+   "id": "works",
+   "tab": 3,
+   "icon": "ironstar:works_controller",
+   "pages": [
+    {
+     "text": "ironstar.guide.works.1",
+     "pic": "works"
+    },
+    {
+     "text": "ironstar.guide.works.2"
+    }
+   ],
+   "make": [
+    "ironstar:kiln/pressteel_ingot",
+    "ironstar:bench/pressure_casing",
+    "ironstar:circuit_press/etched_board",
+    "ironstar:circuit_press/hum_chip",
+    "ironstar:circuit_press/pressure_circuit",
+    "ironstar:bench/works_controller",
+    "ironstar:bench/hologram_projector",
+    "ironstar:bench/high_pressure_pipe"
+   ]
+  },
+  {
+   "id": "separator",
+   "tab": 3,
+   "icon": "ironstar:lift_gas_bucket",
+   "pages": [
+    {
+     "text": "ironstar.guide.separator.1",
+     "model": "gas_separator",
+     "items": [
+      "ironstar:natural_gas_bucket",
+      "ironstar:lift_gas_bucket",
+      "ironstar:condensate_bucket"
+     ]
+    },
+    {
+     "plan": "gas_separator"
+    }
+   ],
+   "make": [
+    "ironstar:gas_separator/natural_gas"
+   ]
+  },
+  {
+   "id": "still",
+   "tab": 3,
+   "icon": "ironstar:rig_fuel_bucket",
+   "pages": [
+    {
+     "text": "ironstar.guide.still.1",
+     "model": "field_still",
+     "items": [
+      "ironstar:rig_fuel_bucket",
+      "ironstar:clearseep_bucket",
+      "ironstar:rigplast",
+      "ironstar:litholite"
+     ]
+    },
+    {
+     "plan": "field_still"
+    }
+   ],
+   "make": [
+    "ironstar:field_still/rig_fuel",
+    "ironstar:field_still/clearseep",
+    "ironstar:field_still/rigplast",
+    "ironstar:field_still/litholite",
+    "ironstar:field_still/boosted_rig_fuel"
+   ]
+  },
+  {
+   "id": "turbine",
+   "tab": 3,
+   "icon": "ironstar:compressed_gas_bucket",
+   "pages": [
+    {
+     "text": "ironstar.guide.turbine.1",
+     "model": "gas_turbine"
+    },
+    {
+     "plan": "gas_turbine"
+    },
+    {
+     "text": "ironstar.guide.turbine.3"
+    }
+   ],
+   "make": [
+    "ironstar:bench/compressor",
+    "ironstar:compressor/compressed_gas",
+    "ironstar:bench/battery_bank",
+    "ironstar:compressor/crystal_cell",
+    "ironstar:compressor/dense_cell"
+   ]
+  },
+  {
+   "id": "arc",
+   "tab": 3,
+   "icon": "ironstar:cindersteel_ingot",
+   "pages": [
+    {
+     "text": "ironstar.guide.arc.1",
+     "model": "arc_kiln"
+    },
+    {
+     "plan": "arc_kiln"
+    },
+    {
+     "text": "ironstar.guide.arc.3",
+     "items": [
+      "ironstar:hum_dust",
+      "ironstar:litholite",
+      "ironstar:husk"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:arc_kiln/cindersteel_ingot",
+    "ironstar:arc_kiln/bellsteel_ingot"
+   ]
+  },
+  {
+   "id": "forge",
+   "tab": 3,
+   "icon": "ironstar:coremelt_bucket",
+   "pages": [
+    {
+     "text": "ironstar.guide.forge.1",
+     "model": "melt_forge",
+     "items": [
+      "ironstar:coremelt_bucket",
+      "ironstar:emberglass",
+      "ironstar:corestone",
+      "ironstar:melt_tank"
+     ]
+    },
+    {
+     "plan": "melt_forge"
+    }
+   ],
+   "make": [
+    "ironstar:kiln/cinder",
+    "ironstar:kiln/cinder_bricks",
+    "ironstar:melt_forge/coremelt",
+    "ironstar:melt_forge/emberglass",
+    "ironstar:melt_forge/corestone",
+    "ironstar:bench/melt_tank",
+    "ironstar:bench/melt_bucket"
+   ]
+  },
+  {
+   "id": "meltgen",
+   "tab": 3,
+   "icon": "ironstar:tarfire_bucket",
+   "pages": [
+    {
+     "text": "ironstar.guide.meltgen.1",
+     "model": "melt_generator"
+    },
+    {
+     "plan": "melt_generator"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "station",
+   "tab": 3,
+   "icon": "ironstar:resonator",
+   "pages": [
+    {
+     "text": "ironstar.guide.station.1",
+     "model": "survey_station"
+    },
+    {
+     "plan": "survey_station"
+    }
+   ],
+   "make": [
+    "ironstar:bench/resonator"
+   ]
+  },
+  {
+   "id": "control",
+   "tab": 3,
+   "icon": "ironstar:pressure_circuit",
+   "pages": [
+    {
+     "text": "ironstar.guide.control.1",
+     "model": "control_room"
+    },
+    {
+     "plan": "control_room"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "depot",
+   "tab": 3,
+   "icon": "ironstar:hover_crate",
+   "pages": [
+    {
+     "text": "ironstar.guide.depot.1",
+     "model": "depot"
+    },
+    {
+     "plan": "depot"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "duskium",
+   "tab": 3,
+   "icon": "ironstar:duskium",
+   "pages": [
+    {
+     "text": "ironstar.guide.duskium.1",
+     "model": "duskium_separator",
+     "items": [
+      "ironstar:duskium_ore",
+      "ironstar:pitchstone",
+      "ironstar:duskium",
+      "ironstar:husk"
+     ]
+    },
+    {
+     "plan": "duskium_separator"
+    },
+    {
+     "text": "ironstar.guide.duskium.3"
+    }
+   ],
+   "make": [
+    "ironstar:kiln/heavy_mud",
+    "ironstar:kiln/bite_mud",
+    "ironstar:bench/pressium_drill_head",
+    "ironstar:duskium_separator/duskium",
+    "ironstar:kiln/pitch_uranium"
+   ]
+  },
+  {
+   "id": "heads",
+   "tab": 3,
+   "icon": "ironstar:pressium_drill_head",
+   "pages": [
+    {
+     "text": "ironstar.guide.heads.1"
+    }
+   ],
+   "make": [
+    "ironstar:bench/pressium_drill_head",
+    "ironstar:compressor/seep_diamond",
+    "ironstar:kiln/saltsteel_ingot"
+   ]
+  },
+  {
+   "id": "comfort",
+   "tab": 3,
+   "icon": "ironstar:auto_bench",
+   "pages": [
+    {
+     "text": "ironstar.guide.comfort.1",
+     "items": [
+      "ironstar:auto_bench",
+      "ironstar:recycler",
+      "ironstar:lift_pad",
+      "ironstar:hover_crate"
+     ]
+    },
+    {
+     "text": "ironstar.guide.comfort.2",
+     "items": [
+      "ironstar:pipe_gun",
+      "ironstar:pipeline_pump",
+      "ironstar:resonator"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/auto_bench",
+    "ironstar:bench/recycler",
+    "ironstar:bench/lift_pad",
+    "ironstar:bench/hover_crate",
+    "ironstar:bench/pipe_gun",
+    "ironstar:bench/pipeline_pump",
+    "ironstar:circuit_press/memory_chip"
+   ]
+  },
+  {
+   "id": "cold",
+   "tab": 4,
+   "icon": "ironstar:pressium_canister",
+   "pages": [
+    {
+     "text": "ironstar.guide.cold.1",
+     "items": [
+      "ironstar:pressium_canister",
+      "ironstar:cold_locker",
+      "ironstar:radiation_meter",
+      "ironstar:sealed_hood",
+      "ironstar:sealed_jacket",
+      "ironstar:sealed_trousers",
+      "ironstar:sealed_boots"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/pressium_canister",
+    "ironstar:bench/sealed_cloth",
+    "ironstar:bench/radiation_meter",
+    "ironstar:bench/sealed_hood",
+    "ironstar:bench/sealed_jacket",
+    "ironstar:bench/sealed_trousers",
+    "ironstar:bench/sealed_boots",
+    "ironstar:bench/cold_locker"
+   ]
+  },
+  {
+   "id": "processor",
+   "tab": 4,
+   "icon": "ironstar:dusk_processor",
+   "pages": [
+    {
+     "text": "ironstar.guide.processor.1"
+    }
+   ],
+   "make": [
+    "ironstar:arc_kiln/nightcopper_ingot",
+    "ironstar:bench/nightcopper_wire",
+    "ironstar:arc_kiln/nightsteel_ingot",
+    "ironstar:circuit_press/dusk_wafer",
+    "ironstar:circuit_press/dusk_processor",
+    "ironstar:compressor/cold_core",
+    "ironstar:compressor/duskwater"
+   ]
+  },
+  {
+   "id": "rods",
+   "tab": 4,
+   "icon": "ironstar:dusk_rod",
+   "pages": [
+    {
+     "text": "ironstar.guide.rods.1",
+     "model": "rod_assembler"
+    },
+    {
+     "plan": "rod_assembler"
+    },
+    {
+     "text": "ironstar.guide.rods.3"
+    }
+   ],
+   "make": [
+    "ironstar:bench/rod_shell",
+    "ironstar:rod_assembler/starter_rod",
+    "ironstar:rod_assembler/dusk_rod",
+    "ironstar:rod_assembler/tar_rod",
+    "ironstar:rod_assembler/salt_rod",
+    "ironstar:rod_assembler/chime_rod",
+    "ironstar:rod_assembler/amber_rod"
+   ]
+  },
+  {
+   "id": "reactor",
+   "tab": 4,
+   "icon": "ironstar:reactor_controller",
+   "pages": [
+    {
+     "text": "ironstar.guide.reactor.1",
+     "pic": "reactor"
+    },
+    {
+     "text": "ironstar.guide.reactor.2"
+    },
+    {
+     "text": "ironstar.guide.reactor.3",
+     "model": "cold_reactor"
+    },
+    {
+     "plan": "cold_reactor"
+    },
+    {
+     "text": "ironstar.guide.reactor.5",
+     "model": "large_reactor"
+    },
+    {
+     "plan": "large_reactor"
+    },
+    {
+     "text": "ironstar.guide.reactor.7",
+     "model": "grand_reactor"
+    },
+    {
+     "plan": "grand_reactor"
+    }
+   ],
+   "make": [
+    "ironstar:bench/reactor_controller",
+    "ironstar:bench/heat_exchanger",
+    "ironstar:kiln/gloamglass",
+    "ironstar:compressor/husk_bricks",
+    "ironstar:bench/thermal_lance",
+    "ironstar:bench/gloam_battery"
+   ]
+  },
+  {
+   "id": "clash",
+   "tab": 4,
+   "icon": "ironstar:twinstone",
+   "pages": [
+    {
+     "text": "ironstar.guide.clash.1",
+     "model": "clash_generator"
+    },
+    {
+     "plan": "clash_generator"
+    }
+   ],
+   "make": [
+    "ironstar:compressor/twinstone"
+   ]
+  },
+  {
+   "id": "beacon",
+   "tab": 4,
+   "icon": "ironstar:dusk_lens",
+   "pages": [
+    {
+     "text": "ironstar.guide.beacon.1",
+     "model": "dusk_beacon"
+    },
+    {
+     "plan": "dusk_beacon"
+    }
+   ],
+   "make": [
+    "ironstar:bench/dusk_lens"
+   ]
+  },
+  {
+   "id": "gear4",
+   "tab": 4,
+   "icon": "ironstar:shadesteel_pickaxe",
+   "pages": [
+    {
+     "text": "ironstar.guide.gear4.1",
+     "pic": "suits",
+     "items": [
+      "ironstar:shadesteel_pickaxe",
+      "ironstar:shadesteel_axe",
+      "ironstar:shadesteel_sword",
+      "ironstar:night_goggles",
+      "ironstar:ember_hood",
+      "ironstar:melt_lance"
+     ]
+    },
+    {
+     "text": "ironstar.guide.gear4.2"
+    }
+   ],
+   "make": [
+    "ironstar:arc_kiln/shadesteel_ingot",
+    "ironstar:bench/shadesteel_pickaxe",
+    "ironstar:bench/shadesteel_axe",
+    "ironstar:bench/shadesteel_sword",
+    "ironstar:bench/night_goggles",
+    "ironstar:bench/ember_jacket",
+    "ironstar:bench/melt_lance"
+   ]
+  },
+  {
+   "id": "gate",
+   "tab": 4,
+   "icon": "ironstar:boosted_rig_fuel_bucket",
+   "pages": [
+    {
+     "text": "ironstar.guide.gate.1",
+     "pic": "gate"
+    },
+    {
+     "plan": "launch_gate"
+    },
+    {
+     "text": "ironstar.guide.gate.3"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "giants",
+   "tab": 5,
+   "icon": "ironstar:leviathan_controller",
+   "pages": [
+    {
+     "text": "ironstar.guide.giants.1",
+     "pic": "levnight"
+    },
+    {
+     "text": "ironstar.guide.giants.2"
+    },
+    {
+     "text": "ironstar.guide.giants.3"
+    },
+    {
+     "text": "ironstar.guide.giants.4"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "site5",
+   "tab": 5,
+   "icon": "ironstar:depth_sounder",
+   "pages": [
+    {
+     "text": "ironstar.guide.site5.1",
+     "items": [
+      "ironstar:survey_station",
+      "ironstar:depth_sounder",
+      "ironstar:leviathan_controller"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/depth_sounder",
+    "ironstar:bench/leviathan_controller",
+    "ironstar:bench/platform_frame"
+   ]
+  },
+  {
+   "id": "build5",
+   "tab": 5,
+   "icon": "ironstar:platform_frame",
+   "pages": [
+    {
+     "stage": [
+      "leviathan",
+      1
+     ]
+    },
+    {
+     "stage": [
+      "leviathan",
+      2
+     ]
+    },
+    {
+     "stage": [
+      "leviathan",
+      3
+     ]
+    },
+    {
+     "stage": [
+      "leviathan",
+      4
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/steel_hull",
+    "ironstar:bench/steel_truss",
+    "ironstar:bench/deck_plating",
+    "ironstar:bench/leg_casing",
+    "ironstar:bench/mooring_line",
+    "ironstar:bench/derrick_section",
+    "ironstar:bench/drill_string",
+    "ironstar:bench/blowout_preventer",
+    "ironstar:bench/safety_rail",
+    "ironstar:bench/rig_pipe"
+   ]
+  },
+  {
+   "id": "run5",
+   "tab": 5,
+   "icon": "ironstar:leviathan_drill_head",
+   "pages": [
+    {
+     "text": "ironstar.guide.run5.1",
+     "pic": "walk"
+    },
+    {
+     "text": "ironstar.guide.run5.2"
+    }
+   ],
+   "make": [
+    "ironstar:bench/leviathan_drill_head"
+   ]
+  },
+  {
+   "id": "rooms5",
+   "tab": 5,
+   "icon": "ironstar:sea_filter",
+   "pages": [
+    {
+     "text": "ironstar.guide.rooms5.1",
+     "items": [
+      "ironstar:sea_filter",
+      "ironstar:oil_cartridge",
+      "ironstar:power_fuse",
+      "ironstar:ration_crate",
+      "ironstar:mud_cartridge",
+      "ironstar:grinding_wheel",
+      "ironstar:sounding_tape"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/sea_filter",
+    "ironstar:bench/oil_cartridge",
+    "ironstar:bench/power_fuse",
+    "ironstar:bench/ration_crate",
+    "ironstar:bench/mud_cartridge",
+    "ironstar:bench/grinding_wheel",
+    "ironstar:bench/sounding_tape"
+   ]
+  },
+  {
+   "id": "abyssite",
+   "tab": 5,
+   "icon": "ironstar:abyssite",
+   "pages": [
+    {
+     "text": "ironstar.guide.abyssite.1",
+     "pic": "dive",
+     "items": [
+      "ironstar:abyssite",
+      "ironstar:tidesteel_ingot",
+      "ironstar:abyssal_processor",
+      "ironstar:abyssal_heart",
+      "ironstar:dive_hood",
+      "ironstar:dive_jacket",
+      "ironstar:dive_trousers",
+      "ironstar:dive_boots"
+     ]
+    },
+    {
+     "text": "ironstar.guide.abyssite.2"
+    }
+   ],
+   "make": [
+    "ironstar:powered_crusher/abyssite_dust",
+    "ironstar:melt_forge/tidesteel_ingot",
+    "ironstar:circuit_press/abyssal_processor",
+    "ironstar:bench/dive_hood",
+    "ironstar:bench/dive_jacket",
+    "ironstar:bench/dive_trousers",
+    "ironstar:bench/dive_boots"
+   ]
+  },
+  {
+   "id": "belt",
+   "tab": 6,
+   "icon": "ironstar:star_shard",
+   "pages": [
+    {
+     "text": "ironstar.guide.belt.1",
+     "pic": "belt",
+     "items": [
+      "ironstar:beltrock",
+      "ironstar:raw_beltium",
+      "ironstar:star_shard",
+      "ironstar:air_maker",
+      "ironstar:sealed_hood"
+     ]
+    },
+    {
+     "text": "ironstar.guide.belt.2"
+    }
+   ],
+   "make": [
+    "ironstar:bench/air_maker",
+    "ironstar:powered_crusher/star_dust",
+    "ironstar:arc_kiln/beltium_ingot",
+    "ironstar:melt_forge/skysteel_ingot",
+    "ironstar:bench/drift_boots"
+   ]
+  },
+  {
+   "id": "site6",
+   "tab": 6,
+   "icon": "ironstar:seam_finder",
+   "pages": [
+    {
+     "text": "ironstar.guide.site6.1",
+     "pic": "eat"
+    },
+    {
+     "text": "ironstar.guide.site6.2",
+     "items": [
+      "ironstar:seam_finder",
+      "ironstar:worldeater_controller"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/seam_finder",
+    "ironstar:bench/worldeater_controller",
+    "ironstar:bench/excavator_frame"
+   ]
+  },
+  {
+   "id": "build6",
+   "tab": 6,
+   "icon": "ironstar:excavator_frame",
+   "pages": [
+    {
+     "stage": [
+      "worldeater",
+      1
+     ]
+    },
+    {
+     "stage": [
+      "worldeater",
+      2
+     ]
+    },
+    {
+     "stage": [
+      "worldeater",
+      3
+     ]
+    },
+    {
+     "stage": [
+      "worldeater",
+      4
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/boom_section",
+    "ironstar:bench/digger_bucket",
+    "ironstar:bench/wheel_hub",
+    "ironstar:bench/plasma_jet",
+    "ironstar:bench/plasma_hull",
+    "ironstar:bench/star_lamp"
+   ]
+  },
+  {
+   "id": "run6",
+   "tab": 6,
+   "icon": "ironstar:bucket_teeth",
+   "pages": [
+    {
+     "text": "ironstar.guide.run6.1",
+     "items": [
+      "ironstar:bucket_teeth",
+      "ironstar:dusk_rod",
+      "ironstar:tidal_rod",
+      "ironstar:relay_pad",
+      "ironstar:coreglass"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/bucket_teeth",
+    "ironstar:bench/relay_pad"
+   ]
+  },
+  {
+   "id": "rooms6",
+   "tab": 6,
+   "icon": "ironstar:signal_crystal",
+   "pages": [
+    {
+     "text": "ironstar.guide.rooms6.1",
+     "items": [
+      "ironstar:air_canister",
+      "ironstar:coolant_pack",
+      "ironstar:sorting_screen",
+      "ironstar:crusher_jaw",
+      "ironstar:weld_rods",
+      "ironstar:signal_crystal",
+      "ironstar:core_filter"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/air_canister",
+    "ironstar:bench/coolant_pack",
+    "ironstar:bench/sorting_screen",
+    "ironstar:bench/crusher_jaw",
+    "ironstar:bench/weld_rods",
+    "ironstar:bench/signal_crystal",
+    "ironstar:bench/core_filter"
+   ]
+  },
+  {
+   "id": "coreglass",
+   "tab": 6,
+   "icon": "ironstar:coreglass",
+   "pages": [
+    {
+     "text": "ironstar.guide.coreglass.1",
+     "items": [
+      "ironstar:coreglass",
+      "ironstar:core_processor",
+      "ironstar:sunmelt_bucket",
+      "ironstar:tidal_rod",
+      "ironstar:core_rod"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:powered_crusher/coreglass_dust",
+    "ironstar:circuit_press/core_processor",
+    "ironstar:melt_forge/sunmelt",
+    "ironstar:rod_assembler/tidal_rod",
+    "ironstar:rod_assembler/core_rod"
+   ]
+  },
+  {
+   "id": "site7",
+   "tab": 7,
+   "icon": "ironstar:shale_sounder",
+   "pages": [
+    {
+     "text": "ironstar.guide.site7.1",
+     "pic": "fau"
+    },
+    {
+     "text": "ironstar.guide.site7.2",
+     "items": [
+      "ironstar:shale_sounder",
+      "ironstar:faultbreaker_controller"
+     ]
+    },
+    {
+     "text": "ironstar.guide.site7.3",
+     "items": [
+      "ironstar:shale_oil_bucket",
+      "ironstar:natural_gas_bucket",
+      "ironstar:lithium_brine_bucket",
+      "ironstar:sunmelt_bucket",
+      "ironstar:nebula_gas_bucket",
+      "ironstar:duskwater_bucket",
+      "ironstar:faultlight_bucket"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/shale_sounder",
+    "ironstar:bench/faultbreaker_controller",
+    "ironstar:bench/fault_casing"
+   ]
+  },
+  {
+   "id": "build7",
+   "tab": 7,
+   "icon": "ironstar:fault_casing",
+   "pages": [
+    {
+     "stage": [
+      "faultbreaker",
+      1
+     ]
+    },
+    {
+     "stage": [
+      "faultbreaker",
+      2
+     ]
+    },
+    {
+     "stage": [
+      "faultbreaker",
+      3
+     ]
+    },
+    {
+     "stage": [
+      "faultbreaker",
+      4
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:compressor/pad_concrete",
+    "ironstar:bench/frack_pump",
+    "ironstar:bench/pressure_ring",
+    "ironstar:bench/relief_valve"
+   ]
+  },
+  {
+   "id": "run7",
+   "tab": 7,
+   "icon": "ironstar:perforator",
+   "pages": [
+    {
+     "text": "ironstar.guide.run7.1",
+     "pic": "surge"
+    },
+    {
+     "text": "ironstar.guide.run7.2"
+    },
+    {
+     "text": "ironstar.guide.run7.3"
+    }
+   ],
+   "make": [
+    "ironstar:bench/perforator"
+   ]
+  },
+  {
+   "id": "rooms7",
+   "tab": 7,
+   "icon": "ironstar:quake_roll",
+   "pages": [
+    {
+     "text": "ironstar.guide.rooms7.1",
+     "items": [
+      "ironstar:water_sieve",
+      "ironstar:sand_binder",
+      "ironstar:burner_tip",
+      "ironstar:quake_roll",
+      "ironstar:valve_spring",
+      "ironstar:waking_salt",
+      "ironstar:light_prism"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/water_sieve",
+    "ironstar:bench/sand_binder",
+    "ironstar:bench/burner_tip",
+    "ironstar:bench/quake_roll",
+    "ironstar:bench/valve_spring",
+    "ironstar:bench/waking_salt",
+    "ironstar:bench/light_prism"
+   ]
+  },
+  {
+   "id": "faultlight",
+   "tab": 7,
+   "icon": "ironstar:fault_shard",
+   "pages": [
+    {
+     "text": "ironstar.guide.faultlight.1",
+     "items": [
+      "ironstar:faultlight_bucket",
+      "ironstar:fault_shard",
+      "ironstar:faultsteel_ingot",
+      "ironstar:fault_fuel_bucket",
+      "ironstar:fault_rod",
+      "ironstar:fault_processor"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:compressor/fault_shard",
+    "ironstar:melt_forge/faultsteel_ingot",
+    "ironstar:field_still/fault_fuel",
+    "ironstar:rod_assembler/fault_rod",
+    "ironstar:compressor/lithium_salt",
+    "ironstar:compressor/lithium_cell",
+    "ironstar:circuit_press/fault_processor",
+    "ironstar:melt_forge/nebula_glass"
+   ]
+  },
+  {
+   "id": "catalysts",
+   "tab": 7,
+   "icon": "ironstar:first_ember",
+   "pages": [
+    {
+     "text": "ironstar.guide.catalysts.1",
+     "items": [
+      "ironstar:star_shard",
+      "ironstar:coreglass",
+      "ironstar:abyssal_heart",
+      "starwrought:void_alloy",
+      "dwquests:void_ingot"
+     ]
+    },
+    {
+     "text": "ironstar.guide.catalysts.2",
+     "items": [
+      "ironstar:drowned_moon",
+      "ironstar:planet_seed",
+      "ironstar:first_ember",
+      "ironstar:genesis_upgrade"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:circuit_press/genesis_upgrade"
+   ]
+  }
+ ]
+}

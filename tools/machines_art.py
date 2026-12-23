@@ -370,7 +370,7 @@ shaped('copper_pillar', ['C', 'A', 'C'], dict(C='#c:storage_blocks/copper', A='s
 shaped('rune_hatch', ['RSR', 'HCH', 'RSR'], dict(R='redstone', S='stardust', H='hopper', C='copper_casing'))
 shaped('meteor_drill', ['AXA', 'PCP', 'ARA'], dict(A='star_alloy', X='sun_crystal', P='diamond_pickaxe', C='copper_casing', R='#c:storage_blocks/redstone'))
 shaped('biodome', ['AXA', 'WCW', 'ABA'], dict(A='star_alloy', X='sun_crystal', W='water_bucket', C='copper_casing', B='composter'))
-shapeless('machine_guide', 'machine_guide', ['book', C])
+shapeless('machine_guide', 'machine_guide', ['book', C, C]) # one ingot makes Iron's Jewelry's guide
 for n, m in (('speed_rune', 'sugar'), ('thrift_rune', 'lapis_lazuli'), ('fortune_rune', 'emerald')): shaped(n, ['SMS', 'MTM', 'SMS'], dict(S='stardust', M=m, T='polished_deepslate'))
 A2, V3 = 'stellar_alloy', 'void_alloy'
 shaped('alloy_fuser', ['GXG', 'AFA', 'CPC'], dict(G='dome_glass', X='sun_crystal', A='star_alloy', F='blast_furnace', C='copper_casing', P='copper_pillar'))

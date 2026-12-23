@@ -13,7 +13,7 @@ def known(i):
 
 # id: (x, y, needs, items wanted, xp, rewards, title or None, text[, look])
 Q = {
- 'start': (0, 0, [], ['machine_guide'], 10, [('minecraft:gravel', 32)], '&6Starting out', 'Craft a &6Starwrought Guide&r from a book and a copper ingot. It explains every machine, in the same order as these quests.', 'gear'),
+ 'start': (0, 0, [], ['machine_guide'], 10, [('minecraft:gravel', 32)], '&6Starting out', 'Craft a &6Starwrought Guide&r from a book and two copper ingots. It explains every machine, in the same order as these quests.', 'gear'),
  'sieve': (2, 0, ['start'], ['star_sieve'], 25, [('stardust', 4)], None, 'Shakes ores and &6Stardust&r out of cobblestone, gravel or sand. It works without power, only slower.', 'big'),
  'stardust': (4, 0, ['sieve'], [('stardust', 16)], 25, [('minecraft:copper_ingot', 8), ('minecraft:iron_ingot', 8)], None, 'Everything here starts with Stardust. Keep the sieve running.'),
  'compressed': (4, -1.5, ['stardust'], ['compressed_cobblestone_1'], 25, [('stardust', 4)], 'Compressed blocks', 'Eight blocks around one Stardust. The sieve gets through compressed cobblestone faster than loose.'),
