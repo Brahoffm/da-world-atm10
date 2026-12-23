@@ -48,6 +48,25 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.6 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
+## Our own mods
+
+Six mods made for this server. Click one to read about it.
+
+<table>
+<tr>
+<td width="50%"><a href="#ironstar-industries"><img src="images/mods/ironstar.png" alt="IronStar Industries"></a></td>
+<td width="50%"><a href="#starhold"><img src="images/mods/starhold.png" alt="Starhold"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="#starwrought"><img src="images/mods/starwrought.png" alt="Starwrought"></a></td>
+<td width="50%"><a href="#hollow-rift"><img src="images/mods/hollow_void.png" alt="Hollow Void"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="#the-vault"><img src="images/mods/the_vault.png" alt="The Vault"></a></td>
+<td width="50%"><a href="#what-we-added-to-atm10"><img src="images/mods/join_fix.png" alt="Join Fix"></a></td>
+</tr>
+</table>
+
 ## What we added to ATM10
 
 | Addition | Type | Server | Players |
@@ -212,6 +231,8 @@ Our own resource mod, between Immersive Engineering and Mekanism. You need it to
 - **Mid game:** drills, separators, generators, circuits, conveyors and survey stations, then reactors and Sunmelt, a lava far hotter than lava.
 - **End game:** three giants that build themselves in stages: the Leviathan (offshore oil), the Worldeater (digs in the Shattered Belt, a dimension of its own) and the Faultbreaker (fracking rig). Each works alone, takes add-on rooms with circuits that stay for good, and burns catalysts such as Void Ingots for rare finds.
 
+![IronStar Industries: first rigs, reactors, the three giants and the Launch Gate](images/ironstar.png)
+
 Craft the **IronStar Guide** from a book and an iron nugget: 59 illustrated chapters from the first hour to the last giant, with every parts list and a search box. JEI shows every recipe, and the advancements lead you through in order.
 
 ### Starhold
@@ -222,6 +243,8 @@ Our own storage and transport mod, for the liquids, gases and singularities of I
 - **Shuttle docks:** link docks with a Dock Key and shuttles fly items, liquids, gas and power between them. Flight chips set how far.
 - **Conveyors:** five speeds, ramps, a splitter and a sorter. Right-click a placed dock or conveyor with a better one to swap it.
 - **Drums, drum racks and singularity stands** for the smaller jobs.
+
+![Starhold: the four silos, shuttles, conveyors and drums](images/starhold.png)
 
 ### Starwrought
 
