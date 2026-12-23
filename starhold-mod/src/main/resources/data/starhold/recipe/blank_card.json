@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PEP",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:rigsteel_plate"
+  },
+  "E": {
+   "item": "ironstar:etched_board"
+  }
+ },
+ "result": {
+  "id": "starhold:blank_card",
+  "count": 4
+ }
+}

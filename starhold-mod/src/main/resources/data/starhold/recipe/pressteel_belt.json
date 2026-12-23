@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "PCP",
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "starhold:rigsteel_belt"
+  },
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  },
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  }
+ },
+ "result": {
+  "id": "starhold:pressteel_belt",
+  "count": 6
+ }
+}

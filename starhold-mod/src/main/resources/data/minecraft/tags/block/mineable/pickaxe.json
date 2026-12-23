@@ -1,0 +1,24 @@
+{
+ "values": [
+  "starhold:rigsteel_drum",
+  "starhold:pressteel_drum",
+  "starhold:nightsteel_drum",
+  "starhold:stellar_drum",
+  "starhold:singularity_drum",
+  "starhold:drum_rack",
+  "starhold:singularity_stand",
+  "starhold:rigsteel_dock",
+  "starhold:pressteel_dock",
+  "starhold:nightsteel_dock",
+  "starhold:stellar_dock",
+  "starhold:singularity_dock",
+  "starhold:rigsteel_belt",
+  "starhold:pressteel_belt",
+  "starhold:nightsteel_belt",
+  "starhold:stellar_belt",
+  "starhold:singularity_belt",
+  "starhold:belt_splitter",
+  "starhold:belt_sorter",
+  "starhold:silo_controller"
+ ]
+}

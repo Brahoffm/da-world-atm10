@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "  O",
+  " R ",
+  "R  "
+ ],
+ "key": {
+  "O": {
+   "item": "ironstar:amber_rod"
+  },
+  "R": {
+   "item": "ironstar:rigsteel_rod"
+  }
+ },
+ "result": {
+  "id": "starhold:line_key",
+  "count": 1
+ }
+}

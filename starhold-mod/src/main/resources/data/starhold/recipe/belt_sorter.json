@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PPP",
+  "BCB",
+  "PBP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:rigsteel_plate"
+  },
+  "B": {
+   "item": "starhold:rigsteel_belt"
+  },
+  "C": {
+   "item": "ironstar:memory_chip"
+  }
+ },
+ "result": {
+  "id": "starhold:belt_sorter",
+  "count": 1
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "particle": "starhold:block/belt_rail",
+  "top": "starhold:block/belt_top",
+  "base": "starhold:block/belt_base",
+  "rail": "starhold:block/belt_rail",
+  "beam": "starhold:block/rack_beam",
+  "pulse": "starhold:block/pulse",
+  "hole": "starhold:block/hole",
+  "orbit": "starhold:block/orbit"
+ },
+ "elements": [
+  {
+   "from": [
+    1.5,
+    9.8,
+    0
+   ],
+   "to": [
+    14.5,
+    11.8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#base"
+    },
+    "south": {
+     "texture": "#base"
+    },
+    "down": {
+     "texture": "#base"
+    },
+    "east": {
+     "texture": "#base"
+    },
+    "west": {
+     "texture": "#base"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     11.5,
+     8
+    ],
+    "axis": "x",
+    "angle": -45,
+    "rescale": true
+   }
+  },
+  {
+   "from": [
+    1.5,
+    9.8,
+    0
+   ],
+   "to": [
+    14.5,
+    11.8,
+    16
+   ],
+   "faces": {
+    "up": {
+     "texture": "#top",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     11.5,
+     8
+    ],
+    "axis": "x",
+    "angle": -45,
+    "rescale": true
+   }
+  },
+  {
+   "from": [
+    -0.06,
+    10.4,
+    0
+   ],
+   "to": [
+    0.5,
+    11.2,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#pulse",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "west": {
+     "texture": "#pulse",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     11.5,
+     8
+    ],
+    "axis": "x",
+    "angle": -45,
+    "rescale": true
+   }
+  },
+  {
+   "from": [
+    15.5,
+    10.4,
+    0
+   ],
+   "to": [
+    16.06,
+    11.2,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#pulse",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "west": {
+     "texture": "#pulse",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     11.5,
+     8
+    ],
+    "axis": "x",
+    "angle": -45,
+    "rescale": true
+   }
+  },
+  {
+   "from": [
+    0,
+    9.6,
+    0
+   ],
+   "to": [
+    1.5,
+    12.2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rail"
+    },
+    "south": {
+     "texture": "#rail"
+    },
+    "east": {
+     "texture": "#rail"
+    },
+    "west": {
+     "texture": "#rail"
+    },
+    "up": {
+     "texture": "#rail"
+    },
+    "down": {
+     "texture": "#rail"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     11.5,
+     8
+    ],
+    "axis": "x",
+    "angle": -45,
+    "rescale": true
+   }
+  },
+  {
+   "from": [
+    14.5,
+    9.6,
+    0
+   ],
+   "to": [
+    16,
+    12.2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rail"
+    },
+    "south": {
+     "texture": "#rail"
+    },
+    "east": {
+     "texture": "#rail"
+    },
+    "west": {
+     "texture": "#rail"
+    },
+    "up": {
+     "texture": "#rail"
+    },
+    "down": {
+     "texture": "#rail"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     11.5,
+     8
+    ],
+    "axis": "x",
+    "angle": -45,
+    "rescale": true
+   }
+  },
+  {
+   "from": [
+    0.6,
+    0,
+    7
+   ],
+   "to": [
+    2.0,
+    9,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#beam"
+    },
+    "south": {
+     "texture": "#beam"
+    },
+    "east": {
+     "texture": "#beam"
+    },
+    "west": {
+     "texture": "#beam"
+    },
+    "up": {
+     "texture": "#beam"
+    },
+    "down": {
+     "texture": "#beam"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    0,
+    7
+   ],
+   "to": [
+    15.4,
+    9,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#beam"
+    },
+    "south": {
+     "texture": "#beam"
+    },
+    "east": {
+     "texture": "#beam"
+    },
+    "west": {
+     "texture": "#beam"
+    },
+    "up": {
+     "texture": "#beam"
+    },
+    "down": {
+     "texture": "#beam"
+    }
+   }
+  }
+ ]
+}

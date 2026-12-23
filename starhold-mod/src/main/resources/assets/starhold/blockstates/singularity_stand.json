@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "full=false": {
+   "model": "starhold:block/singularity_stand"
+  },
+  "full=true": {
+   "model": "starhold:block/singularity_stand"
+  }
+ }
+}

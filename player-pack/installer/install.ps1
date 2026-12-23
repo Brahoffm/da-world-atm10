@@ -2,6 +2,7 @@
 # Adds everything a player needs to join the Da World Inc. ATM10 server:
 #   - the Da World: Hollow Void mod (the Void Scythe, the Hollow Merchant, the rift bosses, the Void Ingot)
 #   - the Da World: Vault mod (the banks) Starwrought (the machines) and IronStar Industries (rigs, metals and the three giants)
+#   - Starhold (silos, drums, shuttle docks and conveyors)
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
 #   - the Da World title and loading screens (the Esc menu, the Da World Menu and its ; key are in the mod)
 #   - the required extra mods, downloaded from CurseForge (Lucky Block 0.5.0 only exists on Modrinth)
@@ -18,7 +19,7 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.5'
+$PackVersion = '2.6'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -34,6 +35,9 @@ $required = @(
     @{ Name = 'IronStar Industries 0.2.0 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.2.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.5/ironstar-0.2.0.jar';
        Sha512 = '9a27dedbfb271aa8b0a1985533fef5050f17f4b7080b94f7521b3962fbfb464f9f0aded15ae25dcf544e0b886452588a06e7db50ed9bc21d12d51f343fc10f6e' },
+    @{ Name = 'Starhold 0.1.0 (silos, drums, shuttle docks and conveyors)'; Prefix = 'starhold-'; File = 'starhold-0.1.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.6/starhold-0.1.0.jar';
+       Sha512 = '1213d167c6541100cde02957ac5f0275b24301aea64a4ca3b68a42b071e542705ac4f82e066e42db1ec990007230574fb52fdb73ca8f86c437f372819af176ab' },
     @{ Name = 'Da World: The Vault 1.0.0 (Nyx, Orion and the banks)'; Prefix = 'dwvault-'; File = 'dwvault-1.0.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar';
        Sha512 = '28443bdd155b15be2ec1fe9b9a984d4adfce5b53d0c556a82b14237c17c67f48b565c35029b5f39d1d7db4133e1c870920adaefee3247b0d21091f720708d4f1' },

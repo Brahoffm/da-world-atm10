@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "PCP",
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "starhold:stellar_belt"
+  },
+  "P": {
+   "item": "starwrought:void_alloy"
+  },
+  "C": {
+   "tag": "starhold:singularities"
+  }
+ },
+ "result": {
+  "id": "starhold:singularity_belt",
+  "count": 6
+ }
+}

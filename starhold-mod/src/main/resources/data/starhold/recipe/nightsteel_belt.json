@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "PCP",
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "starhold:pressteel_belt"
+  },
+  "P": {
+   "item": "ironstar:nightsteel_plate"
+  },
+  "C": {
+   "item": "ironstar:dusk_processor"
+  }
+ },
+ "result": {
+  "id": "starhold:nightsteel_belt",
+  "count": 6
+ }
+}

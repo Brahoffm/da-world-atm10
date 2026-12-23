@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "DPD",
+  "PCP",
+  "DPD"
+ ],
+ "key": {
+  "D": {
+   "item": "starhold:nightsteel_dock"
+  },
+  "P": {
+   "item": "starwrought:stellar_alloy"
+  },
+  "C": {
+   "item": "ironstar:abyssal_processor"
+  }
+ },
+ "result": {
+  "id": "starhold:stellar_dock",
+  "count": 4
+ }
+}

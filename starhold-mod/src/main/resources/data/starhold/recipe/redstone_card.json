@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "starhold:blank_card"
+  },
+  {
+   "item": "minecraft:redstone_torch"
+  }
+ ],
+ "result": {
+  "id": "starhold:redstone_card",
+  "count": 1
+ }
+}

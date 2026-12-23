@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PSP",
+  "PCP",
+  "PBP"
+ ],
+ "key": {
+  "P": {
+   "item": "starwrought:void_alloy"
+  },
+  "S": {
+   "tag": "starhold:singularities"
+  },
+  "C": {
+   "item": "ironstar:core_processor"
+  },
+  "B": {
+   "item": "ironstar:upgrade_blank"
+  }
+ },
+ "result": {
+  "id": "starhold:singularity_kit",
+  "count": 1
+ }
+}

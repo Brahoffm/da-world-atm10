@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "starhold:block/stellar_drum"
+  },
+  "facing=east": {
+   "model": "starhold:block/stellar_drum",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "starhold:block/stellar_drum",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "starhold:block/stellar_drum",
+   "y": 270
+  }
+ }
+}

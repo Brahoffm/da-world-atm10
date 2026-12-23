@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "DPD",
+  "PCP",
+  "DPD"
+ ],
+ "key": {
+  "D": {
+   "item": "starhold:pressteel_dock"
+  },
+  "P": {
+   "item": "ironstar:nightsteel_plate"
+  },
+  "C": {
+   "item": "ironstar:dusk_processor"
+  }
+ },
+ "result": {
+  "id": "starhold:nightsteel_dock",
+  "count": 4
+ }
+}

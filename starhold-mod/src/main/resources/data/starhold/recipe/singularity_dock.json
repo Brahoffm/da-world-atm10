@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "DPD",
+  "PCP",
+  "DPD"
+ ],
+ "key": {
+  "D": {
+   "item": "starhold:stellar_dock"
+  },
+  "P": {
+   "item": "starwrought:void_alloy"
+  },
+  "C": {
+   "tag": "starhold:singularities"
+  }
+ },
+ "result": {
+  "id": "starhold:singularity_dock",
+  "count": 4
+ }
+}

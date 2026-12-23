@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "RMR",
+  "PPP"
+ ],
+ "key": {
+  "B": {
+   "item": "ironstar:seep_rubber"
+  },
+  "R": {
+   "item": "ironstar:rigsteel_rod"
+  },
+  "M": {
+   "item": "ironstar:motor"
+  },
+  "P": {
+   "item": "ironstar:rigsteel_plate"
+  }
+ },
+ "result": {
+  "id": "starhold:rigsteel_belt",
+  "count": 12
+ }
+}

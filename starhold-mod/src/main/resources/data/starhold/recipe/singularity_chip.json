@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PCP",
+  "XOX",
+  "PCP"
+ ],
+ "key": {
+  "P": {
+   "item": "starwrought:void_alloy"
+  },
+  "C": {
+   "item": "ironstar:core_processor"
+  },
+  "X": {
+   "tag": "starhold:singularities"
+  },
+  "O": {
+   "item": "starhold:stellar_chip"
+  }
+ },
+ "result": {
+  "id": "starhold:singularity_chip",
+  "count": 1
+ }
+}

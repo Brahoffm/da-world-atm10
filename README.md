@@ -26,6 +26,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - **Da World: Hollow Void** 1.2.0: [`dwquests-1.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/dwquests-1.2.0.jar) (our own mod)
    - **Starwrought** 1.0.1: [`starwrought-1.0.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.5/starwrought-1.0.1.jar) (our own mod)
    - **IronStar Industries** 0.2.0: [`ironstar-0.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.5/ironstar-0.2.0.jar) (our own mod)
+   - **Starhold** 0.1.0: [`starhold-0.1.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.6/starhold-0.1.0.jar) (our own mod)
    - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
    `kubejs/startup_scripts/dw_villagers.js`
@@ -44,7 +45,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Error says | Fix |
 | --- | --- |
 | `server send registries with unknown keys ... dwquests` | `dw_villagers.js` is missing from `kubejs/startup_scripts`, or the game was open when you added it. Check the path, then fully restart Minecraft. |
-| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.5 or later), or add the required mods from step 3. |
+| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.6 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
 ## What we added to ATM10
@@ -59,6 +60,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
 | **Starwrought** 1.0.1 (`starwrought-1.0.1.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with a guide book and quests | Yes | Required (player pack v2.5) |
 | **IronStar Industries** 0.2.0 (`ironstar-0.2.0.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension | Yes | Required (player pack v2.5) |
+| **Starhold** 0.1.0 (`starhold-0.1.0.jar`, our own mod, source in `starhold-mod/`) | Mod – storage and transport: four self-building silos, drums, shuttle docks and conveyors in five speeds | Yes | Required (player pack v2.6) |
 | **Da World: Join Fix** 1.0.0 (`dwnetfix-1.0.0.jar`, our own mod, source in `netfix-mod/`) | Mod – splits join data that is over Minecraft's 2 MB limit, which dropped players with "Packet too large" | Yes | Not needed (server only) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
@@ -211,6 +213,15 @@ Our own resource mod, between Immersive Engineering and Mekanism. You need it to
 - **End game:** three giants that build themselves in stages: the Leviathan (offshore oil), the Worldeater (digs in the Shattered Belt, a dimension of its own) and the Faultbreaker (fracking rig). Each works alone, takes add-on rooms with circuits that stay for good, and burns catalysts such as Void Ingots for rare finds.
 
 Craft the **IronStar Guide** from a book and an iron nugget: 59 illustrated chapters from the first hour to the last giant, with every parts list and a search box. JEI shows every recipe, and the advancements lead you through in order.
+
+### Starhold
+
+Our own storage and transport mod, for the liquids, gases and singularities of IronStar and Starwrought. You need it to join; the player pack (v2.6 or later) installs it.
+
+- **Silos:** place a Silo Controller, pick plain, gas, hot or cold and bring the parts; it builds itself on 11 by 11 blocks. They hold 125,000 to 500,000 buckets, four times that with a Stellar Upgrade Kit.
+- **Shuttle docks:** link docks with a Dock Key and shuttles fly items, liquids, gas and power between them. Flight chips set how far.
+- **Conveyors:** five speeds, ramps, a splitter and a sorter. Right-click a placed dock or conveyor with a better one to swap it.
+- **Drums, drum racks and singularity stands** for the smaller jobs.
 
 ### Starwrought
 

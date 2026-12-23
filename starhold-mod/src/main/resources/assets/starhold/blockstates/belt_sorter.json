@@ -1,0 +1,49 @@
+{
+ "variants": {
+  "facing=north,slope=flat": {
+   "model": "starhold:block/belt_sorter"
+  },
+  "facing=east,slope=flat": {
+   "model": "starhold:block/belt_sorter",
+   "y": 90
+  },
+  "facing=south,slope=flat": {
+   "model": "starhold:block/belt_sorter",
+   "y": 180
+  },
+  "facing=west,slope=flat": {
+   "model": "starhold:block/belt_sorter",
+   "y": 270
+  },
+  "facing=north,slope=up": {
+   "model": "starhold:block/belt_sorter"
+  },
+  "facing=east,slope=up": {
+   "model": "starhold:block/belt_sorter",
+   "y": 90
+  },
+  "facing=south,slope=up": {
+   "model": "starhold:block/belt_sorter",
+   "y": 180
+  },
+  "facing=west,slope=up": {
+   "model": "starhold:block/belt_sorter",
+   "y": 270
+  },
+  "facing=north,slope=down": {
+   "model": "starhold:block/belt_sorter"
+  },
+  "facing=east,slope=down": {
+   "model": "starhold:block/belt_sorter",
+   "y": 90
+  },
+  "facing=south,slope=down": {
+   "model": "starhold:block/belt_sorter",
+   "y": 180
+  },
+  "facing=west,slope=down": {
+   "model": "starhold:block/belt_sorter",
+   "y": 270
+  }
+ }
+}

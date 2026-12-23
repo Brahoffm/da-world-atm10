@@ -1,0 +1,49 @@
+{
+ "variants": {
+  "facing=north,slope=flat": {
+   "model": "starhold:block/pressteel_belt_flat"
+  },
+  "facing=east,slope=flat": {
+   "model": "starhold:block/pressteel_belt_flat",
+   "y": 90
+  },
+  "facing=south,slope=flat": {
+   "model": "starhold:block/pressteel_belt_flat",
+   "y": 180
+  },
+  "facing=west,slope=flat": {
+   "model": "starhold:block/pressteel_belt_flat",
+   "y": 270
+  },
+  "facing=north,slope=up": {
+   "model": "starhold:block/pressteel_belt_up"
+  },
+  "facing=east,slope=up": {
+   "model": "starhold:block/pressteel_belt_up",
+   "y": 90
+  },
+  "facing=south,slope=up": {
+   "model": "starhold:block/pressteel_belt_up",
+   "y": 180
+  },
+  "facing=west,slope=up": {
+   "model": "starhold:block/pressteel_belt_up",
+   "y": 270
+  },
+  "facing=north,slope=down": {
+   "model": "starhold:block/pressteel_belt_down"
+  },
+  "facing=east,slope=down": {
+   "model": "starhold:block/pressteel_belt_down",
+   "y": 90
+  },
+  "facing=south,slope=down": {
+   "model": "starhold:block/pressteel_belt_down",
+   "y": 180
+  },
+  "facing=west,slope=down": {
+   "model": "starhold:block/pressteel_belt_down",
+   "y": 270
+  }
+ }
+}

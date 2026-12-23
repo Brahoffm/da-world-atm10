@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PCP",
+  "XOX",
+  "PCP"
+ ],
+ "key": {
+  "P": {
+   "item": "starwrought:stellar_alloy"
+  },
+  "C": {
+   "item": "ironstar:abyssal_processor"
+  },
+  "X": {
+   "item": "starwrought:star_core"
+  },
+  "O": {
+   "item": "starhold:nightsteel_chip"
+  }
+ },
+ "result": {
+  "id": "starhold:stellar_chip",
+  "count": 1
+ }
+}

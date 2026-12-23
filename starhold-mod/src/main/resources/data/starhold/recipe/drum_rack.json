@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RPR",
+  "R R",
+  "RPR"
+ ],
+ "key": {
+  "R": {
+   "item": "ironstar:rigsteel_rod"
+  },
+  "P": {
+   "item": "ironstar:rigsteel_plate"
+  }
+ },
+ "result": {
+  "id": "starhold:drum_rack",
+  "count": 2
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PSP",
+  "PCP",
+  "PBP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:nightsteel_plate"
+  },
+  "S": {
+   "item": "ironstar:heat_exchanger"
+  },
+  "C": {
+   "item": "ironstar:dusk_processor"
+  },
+  "B": {
+   "item": "ironstar:upgrade_blank"
+  }
+ },
+ "result": {
+  "id": "starhold:nightsteel_kit",
+  "count": 1
+ }
+}

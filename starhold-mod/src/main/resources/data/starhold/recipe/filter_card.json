@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "starhold:blank_card"
+  },
+  {
+   "item": "ironstar:filter"
+  }
+ ],
+ "result": {
+  "id": "starhold:filter_card",
+  "count": 1
+ }
+}

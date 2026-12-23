@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "DPD",
+  "PCP",
+  "DPD"
+ ],
+ "key": {
+  "D": {
+   "item": "starhold:rigsteel_dock"
+  },
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  },
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  }
+ },
+ "result": {
+  "id": "starhold:pressteel_dock",
+  "count": 4
+ }
+}

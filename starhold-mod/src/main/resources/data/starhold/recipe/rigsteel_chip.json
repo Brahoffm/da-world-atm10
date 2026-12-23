@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PCP",
+  "XOX",
+  "PCP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:rigsteel_plate"
+  },
+  "C": {
+   "item": "ironstar:etched_board"
+  },
+  "X": {
+   "item": "ironstar:amber_rod"
+  },
+  "O": {
+   "item": "minecraft:compass"
+  }
+ },
+ "result": {
+  "id": "starhold:rigsteel_chip",
+  "count": 1
+ }
+}

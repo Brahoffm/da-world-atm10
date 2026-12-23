@@ -1,0 +1,88 @@
+{
+ "values": [
+  {
+   "id": "starwrought:aluminum_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:coal_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:cobblestone_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:copper_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:cosmic_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:diamond_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:emerald_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:gold_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:iron_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:lapis_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:lead_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:netherite_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:nickel_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:osmium_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:quartz_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:redstone_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:silver_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:stardust_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:tin_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:uranium_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:zinc_singularity",
+   "required": false
+  }
+ ]
+}

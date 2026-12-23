@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PSP",
+  "PCP",
+  "PBP"
+ ],
+ "key": {
+  "P": {
+   "item": "starwrought:stellar_alloy"
+  },
+  "S": {
+   "item": "starwrought:star_core"
+  },
+  "C": {
+   "item": "ironstar:abyssal_processor"
+  },
+  "B": {
+   "item": "ironstar:upgrade_blank"
+  }
+ },
+ "result": {
+  "id": "starhold:stellar_kit",
+  "count": 1
+ }
+}

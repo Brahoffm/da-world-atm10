@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PPP",
+  "BGB",
+  "PBP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:rigsteel_plate"
+  },
+  "B": {
+   "item": "starhold:rigsteel_belt"
+  },
+  "G": {
+   "item": "ironstar:gearbox"
+  }
+ },
+ "result": {
+  "id": "starhold:belt_splitter",
+  "count": 1
+ }
+}

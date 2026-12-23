@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PEP",
+  "GMG",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  },
+  "E": {
+   "item": "ironstar:pressure_circuit"
+  },
+  "G": {
+   "item": "ironstar:pressure_gauge"
+  },
+  "M": {
+   "item": "ironstar:machine_casing"
+  }
+ },
+ "result": {
+  "id": "starhold:silo_controller",
+  "count": 1
+ }
+}

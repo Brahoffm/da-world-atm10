@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "TWT",
+  "PMP",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:rigsteel_plate"
+  },
+  "M": {
+   "item": "ironstar:motor"
+  },
+  "T": {
+   "item": "ironstar:pipe"
+  },
+  "W": {
+   "item": "ironstar:insulated_wire"
+  }
+ },
+ "result": {
+  "id": "starhold:rigsteel_dock",
+  "count": 2
+ }
+}

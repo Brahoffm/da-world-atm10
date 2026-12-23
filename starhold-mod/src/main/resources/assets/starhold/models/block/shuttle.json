@@ -1,0 +1,969 @@
+{
+ "render_type": "cutout",
+ "textures": {
+  "particle": "starhold:block/line_steel",
+  "steel": "starhold:block/line_steel",
+  "rod": "starhold:block/line_rod",
+  "trim": "starhold:block/line_trim",
+  "light": "starhold:block/line_light",
+  "thread": "starhold:block/line_thread",
+  "hole": "starhold:block/hole",
+  "orbit": "starhold:block/orbit",
+  "pulse": "starhold:block/pulse",
+  "dock_deck": "starhold:block/dock_deck",
+  "ship_hull": "starhold:block/ship_hull",
+  "ship_glass": "starhold:block/ship_glass"
+ },
+ "elements": [
+  {
+   "from": [
+    5.6,
+    5,
+    2
+   ],
+   "to": [
+    10.4,
+    6.4,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#steel"
+    },
+    "south": {
+     "texture": "#steel"
+    },
+    "east": {
+     "texture": "#steel"
+    },
+    "west": {
+     "texture": "#steel"
+    },
+    "up": {
+     "texture": "#steel"
+    },
+    "down": {
+     "texture": "#steel"
+    }
+   }
+  },
+  {
+   "from": [
+    6.4,
+    4.4,
+    3.5
+   ],
+   "to": [
+    9.6,
+    5,
+    10.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rod"
+    },
+    "south": {
+     "texture": "#rod"
+    },
+    "east": {
+     "texture": "#rod"
+    },
+    "west": {
+     "texture": "#rod"
+    },
+    "up": {
+     "texture": "#rod"
+    },
+    "down": {
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    5.2,
+    6.4,
+    2
+   ],
+   "to": [
+    10.8,
+    6.8,
+    9.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#trim"
+    },
+    "south": {
+     "texture": "#trim"
+    },
+    "east": {
+     "texture": "#trim"
+    },
+    "west": {
+     "texture": "#trim"
+    },
+    "up": {
+     "texture": "#trim"
+    },
+    "down": {
+     "texture": "#trim"
+    }
+   }
+  },
+  {
+   "from": [
+    5.7,
+    5.2,
+    11.5
+   ],
+   "to": [
+    10.3,
+    7.6,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ship_hull"
+    },
+    "south": {
+     "texture": "#ship_hull"
+    },
+    "east": {
+     "texture": "#ship_hull"
+    },
+    "west": {
+     "texture": "#ship_hull"
+    },
+    "up": {
+     "texture": "#ship_hull"
+    },
+    "down": {
+     "texture": "#ship_hull"
+    }
+   }
+  },
+  {
+   "from": [
+    6.2,
+    5.4,
+    13
+   ],
+   "to": [
+    9.8,
+    6.8,
+    14.4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ship_hull"
+    },
+    "south": {
+     "texture": "#ship_hull"
+    },
+    "east": {
+     "texture": "#ship_hull"
+    },
+    "west": {
+     "texture": "#ship_hull"
+    },
+    "up": {
+     "texture": "#ship_hull"
+    },
+    "down": {
+     "texture": "#ship_hull"
+    }
+   }
+  },
+  {
+   "from": [
+    6.8,
+    5.6,
+    14.4
+   ],
+   "to": [
+    9.2,
+    6.3,
+    15.4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#trim"
+    },
+    "south": {
+     "texture": "#trim"
+    },
+    "east": {
+     "texture": "#trim"
+    },
+    "west": {
+     "texture": "#trim"
+    },
+    "up": {
+     "texture": "#trim"
+    },
+    "down": {
+     "texture": "#trim"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    7.6,
+    11.6
+   ],
+   "to": [
+    10,
+    8.6,
+    12.8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "south": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "east": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "west": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "up": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "down": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    }
+   }
+  },
+  {
+   "from": [
+    6.3,
+    6.8,
+    13
+   ],
+   "to": [
+    9.7,
+    7.7,
+    14
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "south": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "east": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "west": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "up": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "down": {
+     "texture": "#ship_glass",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    6.8,
+    9.2
+   ],
+   "to": [
+    10,
+    8.2,
+    9.8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ship_hull"
+    },
+    "south": {
+     "texture": "#ship_hull"
+    },
+    "east": {
+     "texture": "#ship_hull"
+    },
+    "west": {
+     "texture": "#ship_hull"
+    },
+    "up": {
+     "texture": "#ship_hull"
+    },
+    "down": {
+     "texture": "#ship_hull"
+    }
+   }
+  },
+  {
+   "from": [
+    7.7,
+    8.6,
+    11.8
+   ],
+   "to": [
+    8.3,
+    10.2,
+    12.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rod"
+    },
+    "south": {
+     "texture": "#rod"
+    },
+    "east": {
+     "texture": "#rod"
+    },
+    "west": {
+     "texture": "#rod"
+    },
+    "up": {
+     "texture": "#rod"
+    },
+    "down": {
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    7.6,
+    10.2,
+    11.7
+   ],
+   "to": [
+    8.4,
+    10.8,
+    12.3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#light",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "south": {
+     "texture": "#light",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "east": {
+     "texture": "#light",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "west": {
+     "texture": "#light",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "up": {
+     "texture": "#light",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "down": {
+     "texture": "#light",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    }
+   }
+  },
+  {
+   "from": [
+    2.6,
+    4.8,
+    1.4
+   ],
+   "to": [
+    4.9,
+    7.1,
+    6.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#steel"
+    },
+    "south": {
+     "texture": "#steel"
+    },
+    "east": {
+     "texture": "#steel"
+    },
+    "west": {
+     "texture": "#steel"
+    },
+    "up": {
+     "texture": "#steel"
+    },
+    "down": {
+     "texture": "#steel"
+    }
+   }
+  },
+  {
+   "from": [
+    11.1,
+    4.8,
+    1.4
+   ],
+   "to": [
+    13.4,
+    7.1,
+    6.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#steel"
+    },
+    "south": {
+     "texture": "#steel"
+    },
+    "east": {
+     "texture": "#steel"
+    },
+    "west": {
+     "texture": "#steel"
+    },
+    "up": {
+     "texture": "#steel"
+    },
+    "down": {
+     "texture": "#steel"
+    }
+   }
+  },
+  {
+   "from": [
+    2.4,
+    4.6,
+    2.4
+   ],
+   "to": [
+    5.1,
+    7.3,
+    3.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#trim"
+    },
+    "south": {
+     "texture": "#trim"
+    },
+    "east": {
+     "texture": "#trim"
+    },
+    "west": {
+     "texture": "#trim"
+    },
+    "up": {
+     "texture": "#trim"
+    },
+    "down": {
+     "texture": "#trim"
+    }
+   }
+  },
+  {
+   "from": [
+    10.9,
+    4.6,
+    2.4
+   ],
+   "to": [
+    13.6,
+    7.3,
+    3.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#trim"
+    },
+    "south": {
+     "texture": "#trim"
+    },
+    "east": {
+     "texture": "#trim"
+    },
+    "west": {
+     "texture": "#trim"
+    },
+    "up": {
+     "texture": "#trim"
+    },
+    "down": {
+     "texture": "#trim"
+    }
+   }
+  },
+  {
+   "from": [
+    2.9,
+    5.1,
+    6.6
+   ],
+   "to": [
+    4.6,
+    6.8,
+    7.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ship_hull"
+    },
+    "south": {
+     "texture": "#ship_hull"
+    },
+    "east": {
+     "texture": "#ship_hull"
+    },
+    "west": {
+     "texture": "#ship_hull"
+    },
+    "up": {
+     "texture": "#ship_hull"
+    },
+    "down": {
+     "texture": "#ship_hull"
+    }
+   }
+  },
+  {
+   "from": [
+    11.4,
+    5.1,
+    6.6
+   ],
+   "to": [
+    13.1,
+    6.8,
+    7.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ship_hull"
+    },
+    "south": {
+     "texture": "#ship_hull"
+    },
+    "east": {
+     "texture": "#ship_hull"
+    },
+    "west": {
+     "texture": "#ship_hull"
+    },
+    "up": {
+     "texture": "#ship_hull"
+    },
+    "down": {
+     "texture": "#ship_hull"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    5.2,
+    0.8
+   ],
+   "to": [
+    4.5,
+    6.7,
+    1.4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "south": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "east": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "west": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "up": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "down": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    }
+   }
+  },
+  {
+   "from": [
+    11.5,
+    5.2,
+    0.8
+   ],
+   "to": [
+    13,
+    6.7,
+    1.4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "south": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "east": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "west": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "up": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "down": {
+     "texture": "#thread",
+     "neoforge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    }
+   }
+  },
+  {
+   "from": [
+    4.9,
+    5.4,
+    2.8
+   ],
+   "to": [
+    5.6,
+    6.2,
+    5.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rod"
+    },
+    "south": {
+     "texture": "#rod"
+    },
+    "east": {
+     "texture": "#rod"
+    },
+    "west": {
+     "texture": "#rod"
+    },
+    "up": {
+     "texture": "#rod"
+    },
+    "down": {
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    10.4,
+    5.4,
+    2.8
+   ],
+   "to": [
+    11.1,
+    6.2,
+    5.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rod"
+    },
+    "south": {
+     "texture": "#rod"
+    },
+    "east": {
+     "texture": "#rod"
+    },
+    "west": {
+     "texture": "#rod"
+    },
+    "up": {
+     "texture": "#rod"
+    },
+    "down": {
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    5.6,
+    3.4
+   ],
+   "to": [
+    2.6,
+    8.6,
+    5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ship_hull"
+    },
+    "south": {
+     "texture": "#ship_hull"
+    },
+    "east": {
+     "texture": "#ship_hull"
+    },
+    "west": {
+     "texture": "#ship_hull"
+    },
+    "up": {
+     "texture": "#ship_hull"
+    },
+    "down": {
+     "texture": "#ship_hull"
+    }
+   }
+  },
+  {
+   "from": [
+    13.4,
+    5.6,
+    3.4
+   ],
+   "to": [
+    14,
+    8.6,
+    5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ship_hull"
+    },
+    "south": {
+     "texture": "#ship_hull"
+    },
+    "east": {
+     "texture": "#ship_hull"
+    },
+    "west": {
+     "texture": "#ship_hull"
+    },
+    "up": {
+     "texture": "#ship_hull"
+    },
+    "down": {
+     "texture": "#ship_hull"
+    }
+   }
+  },
+  {
+   "from": [
+    5.2,
+    6.8,
+    2
+   ],
+   "to": [
+    5.6,
+    7.8,
+    9.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rod"
+    },
+    "south": {
+     "texture": "#rod"
+    },
+    "east": {
+     "texture": "#rod"
+    },
+    "west": {
+     "texture": "#rod"
+    },
+    "up": {
+     "texture": "#rod"
+    },
+    "down": {
+     "texture": "#rod"
+    }
+   }
+  },
+  {
+   "from": [
+    10.4,
+    6.8,
+    2
+   ],
+   "to": [
+    10.8,
+    7.8,
+    9.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rod"
+    },
+    "south": {
+     "texture": "#rod"
+    },
+    "east": {
+     "texture": "#rod"
+    },
+    "west": {
+     "texture": "#rod"
+    },
+    "up": {
+     "texture": "#rod"
+    },
+    "down": {
+     "texture": "#rod"
+    }
+   }
+  }
+ ]
+}

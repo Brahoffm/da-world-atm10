@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "starhold:block/singularity_drum"
+  },
+  "facing=east": {
+   "model": "starhold:block/singularity_drum",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "starhold:block/singularity_drum",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "starhold:block/singularity_drum",
+   "y": 270
+  }
+ }
+}

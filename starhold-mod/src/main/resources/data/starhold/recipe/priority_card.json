@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "starhold:blank_card"
+  },
+  {
+   "item": "ironstar:memory_chip"
+  }
+ ],
+ "result": {
+  "id": "starhold:priority_card",
+  "count": 1
+ }
+}

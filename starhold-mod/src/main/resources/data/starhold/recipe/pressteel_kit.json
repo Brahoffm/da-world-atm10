@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PSP",
+  "PCP",
+  "PBP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  },
+  "S": {
+   "item": "ironstar:seal"
+  },
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  },
+  "B": {
+   "item": "ironstar:upgrade_blank"
+  }
+ },
+ "result": {
+  "id": "starhold:pressteel_kit",
+  "count": 1
+ }
+}

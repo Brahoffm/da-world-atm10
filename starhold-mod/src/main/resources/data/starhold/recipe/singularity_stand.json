@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " C ",
+  "PSP",
+  "PPP"
+ ],
+ "key": {
+  "C": {
+   "item": "starwrought:star_alloy"
+  },
+  "S": {
+   "item": "starwrought:star_core"
+  },
+  "P": {
+   "item": "ironstar:nightsteel_plate"
+  }
+ },
+ "result": {
+  "id": "starhold:singularity_stand",
+  "count": 1
+ }
+}

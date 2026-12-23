@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "starhold:blank_card"
+  },
+  {
+   "item": "minecraft:chest"
+  }
+ ],
+ "result": {
+  "id": "starhold:keep_card",
+  "count": 1
+ }
+}

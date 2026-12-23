@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PCP",
+  "XOX",
+  "PCP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:nightsteel_plate"
+  },
+  "C": {
+   "item": "ironstar:dusk_processor"
+  },
+  "X": {
+   "item": "ironstar:amber_rod"
+  },
+  "O": {
+   "item": "starhold:pressteel_chip"
+  }
+ },
+ "result": {
+  "id": "starhold:nightsteel_chip",
+  "count": 1
+ }
+}

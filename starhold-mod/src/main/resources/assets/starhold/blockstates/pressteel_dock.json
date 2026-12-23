@@ -1,0 +1,57 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "starhold:block/pressteel_dock_pad"
+   }
+  },
+  {
+   "when": {
+    "down": "head"
+   },
+   "apply": {
+    "model": "starhold:block/pressteel_dock_bay_down"
+   }
+  },
+  {
+   "when": {
+    "up": "head"
+   },
+   "apply": {
+    "model": "starhold:block/pressteel_dock_bay_up"
+   }
+  },
+  {
+   "when": {
+    "north": "head"
+   },
+   "apply": {
+    "model": "starhold:block/pressteel_dock_bay_north"
+   }
+  },
+  {
+   "when": {
+    "south": "head"
+   },
+   "apply": {
+    "model": "starhold:block/pressteel_dock_bay_south"
+   }
+  },
+  {
+   "when": {
+    "west": "head"
+   },
+   "apply": {
+    "model": "starhold:block/pressteel_dock_bay_west"
+   }
+  },
+  {
+   "when": {
+    "east": "head"
+   },
+   "apply": {
+    "model": "starhold:block/pressteel_dock_bay_east"
+   }
+  }
+ ]
+}

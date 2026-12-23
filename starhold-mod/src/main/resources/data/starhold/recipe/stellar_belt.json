@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "PCP",
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "starhold:nightsteel_belt"
+  },
+  "P": {
+   "item": "starwrought:stellar_alloy"
+  },
+  "C": {
+   "item": "ironstar:abyssal_processor"
+  }
+ },
+ "result": {
+  "id": "starhold:stellar_belt",
+  "count": 6
+ }
+}

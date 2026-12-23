@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PCP",
+  "XOX",
+  "PCP"
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  },
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  },
+  "X": {
+   "item": "ironstar:amber_rod"
+  },
+  "O": {
+   "item": "starhold:rigsteel_chip"
+  }
+ },
+ "result": {
+  "id": "starhold:pressteel_chip",
+  "count": 1
+ }
+}
