@@ -1,0 +1,19 @@
+{
+ "type": "ironstar:gas_separator",
+ "time": 100,
+ "in": [],
+ "liquids": [
+  {
+   "fluid": "ironstar:lithium_brine",
+   "amount": 1000
+  }
+ ],
+ "pours": {
+  "id": "minecraft:water",
+  "amount": 900
+ },
+ "result": {
+  "id": "ironstar:lithium_salt",
+  "count": 3
+ }
+}

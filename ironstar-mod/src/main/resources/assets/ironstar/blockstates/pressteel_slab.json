@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/pressteel_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/pressteel_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/pressteel_panel"
+  }
+ }
+}

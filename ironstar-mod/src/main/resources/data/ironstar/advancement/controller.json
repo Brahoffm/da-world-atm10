@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:field_controller"
+  },
+  "title": {
+   "translate": "advancement.ironstar.controller"
+  },
+  "description": {
+   "translate": "advancement.ironstar.controller.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "field_controller": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:field_controller"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:power"
+}

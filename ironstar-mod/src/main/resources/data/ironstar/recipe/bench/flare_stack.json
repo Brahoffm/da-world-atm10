@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/saltsteel",
+   "count": 3
+  },
+  {
+   "item": "ironstar:high_pressure_pipe",
+   "count": 2
+  },
+  {
+   "item": "minecraft:blaze_powder",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:flare_stack",
+  "count": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "type": "ironstar:compressor",
+ "in": [
+  {
+   "item": "ironstar:duskium",
+   "count": 4
+  },
+  {
+   "tag": "c:dusts/pressium",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/bellsteel",
+   "count": 2
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:duskwater",
+   "amount": 1000
+  }
+ ],
+ "result": {
+  "id": "ironstar:cold_core",
+  "count": 1
+ }
+}

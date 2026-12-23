@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:pitch_uranium"
+  },
+  "title": {
+   "translate": "advancement.ironstar.uranium"
+  },
+  "description": {
+   "translate": "advancement.ironstar.uranium.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "pitch_uranium": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:pitch_uranium"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:pitch"
+}

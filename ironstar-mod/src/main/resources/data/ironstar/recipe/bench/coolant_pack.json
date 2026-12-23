@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:litholite",
+   "count": 2
+  },
+  {
+   "item": "ironstar:rigplast",
+   "count": 2
+  },
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:coolant_pack",
+  "count": 2
+ }
+}

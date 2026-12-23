@@ -1,0 +1,10 @@
+{
+ "biomes": "#minecraft:is_overworld",
+ "spacing": 16,
+ "chance": 0.6,
+ "smallest": 1.8,
+ "largest": 4.6,
+ "least": 500,
+ "most": 3500,
+ "depth": 8
+}

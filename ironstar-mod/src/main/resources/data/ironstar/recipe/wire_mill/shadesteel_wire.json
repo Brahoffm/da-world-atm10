@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:wire_mill",
+ "time": 60,
+ "in": [
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:shadesteel_wire",
+  "count": 4
+ }
+}

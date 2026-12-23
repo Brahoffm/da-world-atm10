@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 4
+  },
+  {
+   "item": "ironstar:seep_rubber",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:safety_rail",
+  "count": 8
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:arc_kiln",
+ "in": [
+  {
+   "tag": "c:ingots/nightsteel",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/bellsteel",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/rigsteel",
+   "count": 2
+  }
+ ],
+ "time": 200,
+ "result": {
+  "id": "ironstar:shadesteel_ingot",
+  "count": 2
+ }
+}

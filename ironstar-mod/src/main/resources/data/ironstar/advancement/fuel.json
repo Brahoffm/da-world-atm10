@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:rig_fuel_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.fuel"
+  },
+  "description": {
+   "translate": "advancement.ironstar.fuel.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "rig_fuel_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:rig_fuel_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:works"
+}

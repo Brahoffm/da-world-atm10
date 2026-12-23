@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/inner_stairs",
+ "textures": {
+  "bottom": "ironstar:block/corestone",
+  "side": "ironstar:block/corestone",
+  "top": "ironstar:block/corestone"
+ }
+}

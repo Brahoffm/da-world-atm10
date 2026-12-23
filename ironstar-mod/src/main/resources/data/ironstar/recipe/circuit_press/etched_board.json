@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:blank_board",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/seepcopper",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:bite",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:etched_board",
+  "count": 2
+ }
+}

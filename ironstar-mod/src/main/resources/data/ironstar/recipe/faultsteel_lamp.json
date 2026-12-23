@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PBP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:faultsteel_panel"
+  },
+  "B": {
+   "item": "ironstar:boglight"
+  }
+ },
+ "result": {
+  "id": "ironstar:faultsteel_lamp",
+  "count": 4
+ }
+}

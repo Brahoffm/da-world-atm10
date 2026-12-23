@@ -1,0 +1,25 @@
+{
+ "type": "ironstar:ore_washer",
+ "time": 80,
+ "in": [
+  {
+   "tag": "c:sands",
+   "count": 1
+  }
+ ],
+ "liquids": [
+  {
+   "fluid": "ironstar:brine",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:bogsalt_dust",
+  "count": 1
+ },
+ "extra": {
+  "id": "minecraft:clay_ball",
+  "count": 1
+ },
+ "chance": 0.25
+}

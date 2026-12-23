@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": {
+  "tag": "c:dusts/chimegold"
+ },
+ "result": {
+  "id": "ironstar:chimegold_ingot"
+ },
+ "experience": 0.1,
+ "cookingtime": 100
+}

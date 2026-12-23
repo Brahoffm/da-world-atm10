@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/tidesteel_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/tidesteel_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/tidesteel_panel"
+  }
+ }
+}

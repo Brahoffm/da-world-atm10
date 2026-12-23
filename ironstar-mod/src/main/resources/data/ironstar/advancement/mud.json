@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:drilling_mud_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.mud"
+  },
+  "description": {
+   "translate": "advancement.ironstar.mud.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "drilling_mud_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:drilling_mud_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:controller"
+}

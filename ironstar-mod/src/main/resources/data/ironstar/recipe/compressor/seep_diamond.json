@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:compressor",
+ "in": [
+  {
+   "tag": "c:gems/diamond",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/pressium",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:clearseep",
+   "amount": 500
+  }
+ ],
+ "result": {
+  "id": "ironstar:seep_diamond",
+  "count": 1
+ }
+}

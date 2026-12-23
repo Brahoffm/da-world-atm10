@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:dense_cell"
+  },
+  "title": {
+   "translate": "advancement.ironstar.dense"
+  },
+  "description": {
+   "translate": "advancement.ironstar.dense.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "dense_cell": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dense_cell"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:memory"
+}

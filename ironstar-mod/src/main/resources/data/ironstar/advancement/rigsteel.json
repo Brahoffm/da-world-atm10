@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:rigsteel_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.rigsteel"
+  },
+  "description": {
+   "translate": "advancement.ironstar.rigsteel.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "rigsteel_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:rigsteel_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:kiln"
+}

@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/nightsteel",
+   "count": 3
+  },
+  {
+   "item": "ironstar:cutting_torch",
+   "count": 1
+  },
+  {
+   "item": "ironstar:compressed_gas_bucket",
+   "count": 1
+  },
+  {
+   "item": "ironstar:dusk_processor",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:thermal_lance",
+  "count": 1
+ }
+}

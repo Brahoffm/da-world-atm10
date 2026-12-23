@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:cold_core"
+  },
+  "title": {
+   "translate": "advancement.ironstar.core"
+  },
+  "description": {
+   "translate": "advancement.ironstar.core.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "cold_core": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:cold_core"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:duskwater"
+}

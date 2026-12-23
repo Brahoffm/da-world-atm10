@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:pad_concrete"
+  },
+  "title": {
+   "translate": "advancement.ironstar.pad"
+  },
+  "description": {
+   "translate": "advancement.ironstar.pad.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:fault_start"
+}

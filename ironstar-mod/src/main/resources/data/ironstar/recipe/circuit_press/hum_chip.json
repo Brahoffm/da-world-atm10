@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:singing_quartz",
+   "count": 1
+  },
+  {
+   "item": "ironstar:chimegold_contact",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/pressium",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:hum_chip",
+  "count": 2
+ }
+}

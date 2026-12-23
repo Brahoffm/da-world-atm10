@@ -1,0 +1,191 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "s": "ironstar:block/m_steel",
+  "v": "ironstar:block/m_vent",
+  "C": "ironstar:block/cinder_bricks",
+  "B": "ironstar:block/tarfire_still"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#v"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    3,
+    0.29
+   ],
+   "to": [
+    16,
+    10,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0.28999999999999915,
+      16,
+      16.0
+     ],
+     "texture": "#C"
+    },
+    "up": {
+     "uv": [
+      0,
+      0.28999999999999915,
+      16,
+      16.0
+     ],
+     "texture": "#C"
+    },
+    "north": {
+     "uv": [
+      0,
+      6,
+      16,
+      13
+     ],
+     "texture": "#C"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    16,
+    10,
+    0.29
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      0.28999999999999915
+     ],
+     "texture": "#C"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      0.28999999999999915
+     ],
+     "texture": "#C"
+    },
+    "south": {
+     "uv": [
+      0,
+      6,
+      16,
+      13
+     ],
+     "texture": "#C"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    10,
+    4.062
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      4.061999999999998,
+      16,
+      16.0
+     ],
+     "texture": "#B"
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      6
+     ],
+     "texture": "#B"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    10,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    4.062
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      4.061999999999998
+     ],
+     "texture": "#B"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      6
+     ],
+     "texture": "#B"
+    }
+   }
+  }
+ ]
+}

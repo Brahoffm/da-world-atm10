@@ -1,0 +1,116 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "n": "ironstar:block/m_night",
+  "u": "ironstar:block/husk_bricks"
+ },
+ "elements": [
+  {
+   "from": [
+    7.0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    0.2,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      15.8,
+      16,
+      16
+     ],
+     "texture": "#u"
+    },
+    "up": {
+     "uv": [
+      7.0,
+      0,
+      16.0,
+      16
+     ],
+     "texture": "#u"
+    }
+   }
+  },
+  {
+   "from": [
+    9.6,
+    0.2,
+    0
+   ],
+   "to": [
+    16,
+    12.8,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      3.1999999999999993,
+      16,
+      15.8
+     ],
+     "texture": "#u"
+    },
+    "down": {
+     "uv": [
+      9.600000000000001,
+      0,
+      16.0,
+      16
+     ],
+     "texture": "#u"
+    },
+    "up": {
+     "uv": [
+      9.600000000000001,
+      0,
+      16.0,
+      16
+     ],
+     "texture": "#u"
+    }
+   }
+  },
+  {
+   "from": [
+    7.0,
+    12.8,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      0.0,
+      16,
+      3.1999999999999993
+     ],
+     "texture": "#n"
+    },
+    "down": {
+     "uv": [
+      7.0,
+      0,
+      16.0,
+      16
+     ],
+     "texture": "#n"
+    }
+   }
+  }
+ ]
+}

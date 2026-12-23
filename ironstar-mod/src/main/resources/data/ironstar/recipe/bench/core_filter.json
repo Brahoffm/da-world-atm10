@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:filter",
+   "count": 2
+  },
+  {
+   "item": "ironstar:emberglass",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/star",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:core_filter",
+  "count": 2
+ }
+}

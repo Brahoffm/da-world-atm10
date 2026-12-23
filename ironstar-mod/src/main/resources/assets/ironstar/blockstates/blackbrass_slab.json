@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/blackbrass_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/blackbrass_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/blackbrass_panel"
+  }
+ }
+}

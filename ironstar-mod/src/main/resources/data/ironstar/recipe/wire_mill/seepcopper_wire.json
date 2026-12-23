@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:wire_mill",
+ "time": 60,
+ "in": [
+  {
+   "tag": "c:ingots/seepcopper",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:seepcopper_wire",
+  "count": 4
+ }
+}

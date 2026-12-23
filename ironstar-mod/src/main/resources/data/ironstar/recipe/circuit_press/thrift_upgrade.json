@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:upgrade_blank",
+   "count": 1
+  },
+  {
+   "item": "ironstar:crystal_cell",
+   "count": 1
+  },
+  {
+   "item": "ironstar:tar_resin",
+   "count": 2
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:thrift_upgrade",
+  "count": 1
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/orientable",
+ "textures": {
+  "front": "ironstar:block/fault_terminal",
+  "side": "ironstar:block/fault_side",
+  "top": "ironstar:block/fault_side"
+ }
+}

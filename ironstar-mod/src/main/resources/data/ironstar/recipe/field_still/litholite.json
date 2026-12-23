@@ -1,0 +1,19 @@
+{
+ "type": "ironstar:field_still",
+ "time": 160,
+ "in": [],
+ "liquids": [
+  {
+   "fluid": "ironstar:brine",
+   "amount": 1000
+  },
+  {
+   "fluid": "ironstar:bite",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:litholite",
+  "count": 1
+ }
+}

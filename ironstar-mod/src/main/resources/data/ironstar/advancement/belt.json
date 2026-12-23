@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:beltrock"
+  },
+  "title": {
+   "translate": "advancement.ironstar.belt"
+  },
+  "description": {
+   "translate": "advancement.ironstar.belt.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:gate_open"
+}

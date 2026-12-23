@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/skysteel",
+   "count": 3
+  },
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 1
+  },
+  {
+   "item": "ironstar:yellow_hull",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:digger_bucket",
+  "count": 1
+ }
+}

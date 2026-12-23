@@ -1,0 +1,87 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:air_canister"
+  },
+  "title": {
+   "translate": "advancement.ironstar.supplies6"
+  },
+  "description": {
+   "translate": "advancement.ironstar.supplies6.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "air_canister": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:air_canister"
+     }
+    ]
+   }
+  },
+  "coolant_pack": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:coolant_pack"
+     }
+    ]
+   }
+  },
+  "sorting_screen": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:sorting_screen"
+     }
+    ]
+   }
+  },
+  "crusher_jaw": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:crusher_jaw"
+     }
+    ]
+   }
+  },
+  "weld_rods": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:weld_rods"
+     }
+    ]
+   }
+  },
+  "signal_crystal": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:signal_crystal"
+     }
+    ]
+   }
+  },
+  "core_filter": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:core_filter"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:anchored"
+}

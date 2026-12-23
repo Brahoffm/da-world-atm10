@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:dark_hull"
+ },
+ "result": {
+  "id": "ironstar:dark_hull_slab",
+  "count": 2
+ }
+}

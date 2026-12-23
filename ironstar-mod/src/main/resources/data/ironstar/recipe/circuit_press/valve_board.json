@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:circuit_press",
+ "time": 160,
+ "in": [
+  {
+   "item": "ironstar:blank_board",
+   "count": 1
+  },
+  {
+   "item": "ironstar:vacuum_valve",
+   "count": 2
+  },
+  {
+   "tag": "c:dusts/redstone",
+   "count": 2
+  },
+  {
+   "tag": "c:wires/seepcopper",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:valve_board",
+  "count": 2
+ }
+}

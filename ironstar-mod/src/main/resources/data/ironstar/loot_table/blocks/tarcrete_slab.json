@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "ironstar:tarcrete_slab",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "ironstar:tarcrete_slab",
+         "properties": {
+          "type": "double"
+         }
+        }
+       ],
+       "count": 2
+      },
+      {
+       "function": "minecraft:explosion_decay"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:blocks/tarcrete_slab"
+}

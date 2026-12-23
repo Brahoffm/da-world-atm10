@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "ironstar:abyssite_block"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    },
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "ironstar:abyssite_block",
+     "properties": {
+      "fixed": "false"
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:blocks/abyssite_block"
+}

@@ -1,0 +1,21 @@
+{
+ "values": [
+  "#c:wires/ferrotite",
+  "#c:wires/seepcopper",
+  "#c:wires/rigsteel",
+  "#c:wires/chimegold",
+  "#c:wires/blackbrass",
+  "#c:wires/pressium",
+  "#c:wires/pressteel",
+  "#c:wires/saltsteel",
+  "#c:wires/bellsteel",
+  "#c:wires/cindersteel",
+  "#c:wires/nightcopper",
+  "#c:wires/nightsteel",
+  "#c:wires/shadesteel",
+  "#c:wires/tidesteel",
+  "#c:wires/beltium",
+  "#c:wires/skysteel",
+  "#c:wires/faultsteel"
+ ]
+}

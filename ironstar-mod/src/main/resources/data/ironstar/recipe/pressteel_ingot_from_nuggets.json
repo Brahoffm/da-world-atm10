@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:nuggets/pressteel"
+  }
+ },
+ "result": {
+  "id": "ironstar:pressteel_ingot",
+  "count": 1
+ }
+}

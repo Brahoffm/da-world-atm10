@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/nightsteel"
+  }
+ },
+ "result": {
+  "id": "ironstar:nightsteel_block",
+  "count": 1
+ }
+}

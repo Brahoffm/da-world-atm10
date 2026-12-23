@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": {
+  "tag": "c:dusts/nightcopper"
+ },
+ "result": {
+  "id": "ironstar:nightcopper_ingot"
+ },
+ "experience": 0.1,
+ "cookingtime": 100
+}

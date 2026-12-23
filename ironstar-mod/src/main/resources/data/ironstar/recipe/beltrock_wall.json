@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:beltrock"
+  }
+ },
+ "result": {
+  "id": "ironstar:beltrock_wall",
+  "count": 6
+ }
+}

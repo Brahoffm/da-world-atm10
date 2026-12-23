@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "FHF",
+  "PPP",
+  "P P"
+ ],
+ "key": {
+  "F": {
+   "tag": "c:ingots/ferrotite"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "H": {
+   "item": "ironstar:rig_hammer"
+  }
+ },
+ "result": {
+  "id": "ironstar:parts_bench",
+  "count": 1
+ }
+}

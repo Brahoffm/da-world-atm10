@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:powered_crusher"
+  },
+  "title": {
+   "translate": "advancement.ironstar.crush"
+  },
+  "description": {
+   "translate": "advancement.ironstar.crush.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "powered_crusher": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:powered_crusher"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:power"
+}

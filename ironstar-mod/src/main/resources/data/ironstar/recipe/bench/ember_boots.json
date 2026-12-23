@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:sealed_boots",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/cindersteel",
+   "count": 3
+  },
+  {
+   "item": "ironstar:twinstone",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:ember_boots",
+  "count": 1
+ }
+}

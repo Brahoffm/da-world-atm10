@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:radiation_meter"
+  },
+  "title": {
+   "translate": "advancement.ironstar.meter"
+  },
+  "description": {
+   "translate": "advancement.ironstar.meter.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "radiation_meter": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:radiation_meter"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:canister"
+}

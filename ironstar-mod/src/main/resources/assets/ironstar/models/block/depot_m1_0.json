@@ -1,0 +1,69 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "x": "ironstar:block/m_crate"
+ },
+ "elements": [
+  {
+   "from": [
+    17,
+    23,
+    13
+   ],
+   "to": [
+    31,
+    32,
+    27
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      0,
+      14,
+      9
+     ],
+     "texture": "#x"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      14,
+      9
+     ],
+     "texture": "#x"
+    },
+    "down": {
+     "uv": [
+      1,
+      0,
+      15,
+      14
+     ],
+     "texture": "#x"
+    },
+    "north": {
+     "uv": [
+      1,
+      0,
+      15,
+      9
+     ],
+     "texture": "#x"
+    },
+    "south": {
+     "uv": [
+      1,
+      0,
+      15,
+      9
+     ],
+     "texture": "#x"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "values": [
+  "ironstar:cinder_brick_slab",
+  "ironstar:cinder_brick_stairs",
+  "ironstar:cinder_brick_wall",
+  "ironstar:cinder_bricks",
+  "ironstar:corestone",
+  "ironstar:corestone_slab",
+  "ironstar:corestone_stairs",
+  "ironstar:corestone_wall",
+  "ironstar:cracked_cinder_brick",
+  "ironstar:cracked_corestone",
+  "ironstar:polished_cinder_brick",
+  "ironstar:polished_corestone",
+  "ironstar:emberglass",
+  "ironstar:cracked_twinstone",
+  "ironstar:polished_twinstone",
+  "ironstar:twinstone",
+  "ironstar:twinstone_slab",
+  "ironstar:twinstone_stairs",
+  "ironstar:twinstone_wall"
+ ]
+}

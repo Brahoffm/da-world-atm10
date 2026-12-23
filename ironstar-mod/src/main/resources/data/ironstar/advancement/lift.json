@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:lift_gas_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.lift"
+  },
+  "description": {
+   "translate": "advancement.ironstar.lift.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "lift_gas_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:lift_gas_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:works"
+}

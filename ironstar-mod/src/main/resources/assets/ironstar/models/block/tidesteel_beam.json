@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "ironstar:block/tidesteel_beam_side",
+  "end": "ironstar:block/tidesteel_beam_end"
+ }
+}

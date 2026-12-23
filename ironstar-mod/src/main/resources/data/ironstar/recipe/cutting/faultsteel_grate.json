@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/faultsteel"
+ },
+ "result": {
+  "id": "ironstar:faultsteel_grate",
+  "count": 4
+ }
+}

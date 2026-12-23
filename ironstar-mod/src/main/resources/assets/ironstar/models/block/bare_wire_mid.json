@@ -1,0 +1,76 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "ironstar:block/bare_wire",
+  "p": "ironstar:block/bare_wire",
+  "q": "ironstar:block/pipe_ring",
+  "e": "ironstar:block/pull_end",
+  "c": "ironstar:block/m_chime"
+ },
+ "elements": [
+  {
+   "from": [
+    7,
+    7,
+    7
+   ],
+   "to": [
+    9,
+    9,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#p"
+    },
+    "south": {
+     "texture": "#p"
+    },
+    "east": {
+     "texture": "#p"
+    },
+    "west": {
+     "texture": "#p"
+    },
+    "up": {
+     "texture": "#p"
+    },
+    "down": {
+     "texture": "#p"
+    }
+   }
+  },
+  {
+   "from": [
+    6.25,
+    6.25,
+    6.25
+   ],
+   "to": [
+    9.75,
+    9.75,
+    9.75
+   ],
+   "faces": {
+    "north": {
+     "texture": "#c"
+    },
+    "south": {
+     "texture": "#c"
+    },
+    "east": {
+     "texture": "#c"
+    },
+    "west": {
+     "texture": "#c"
+    },
+    "up": {
+     "texture": "#c"
+    },
+    "down": {
+     "texture": "#c"
+    }
+   }
+  }
+ ]
+}

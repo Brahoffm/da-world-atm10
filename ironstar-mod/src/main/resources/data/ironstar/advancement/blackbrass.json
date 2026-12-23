@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:blackbrass_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.blackbrass"
+  },
+  "description": {
+   "translate": "advancement.ironstar.blackbrass.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "blackbrass_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:blackbrass_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:chimegold"
+}

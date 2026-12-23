@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "minecraft:paper",
+   "count": 4
+  },
+  {
+   "item": "ironstar:tar_bucket",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:tar_paper",
+  "count": 4
+ }
+}

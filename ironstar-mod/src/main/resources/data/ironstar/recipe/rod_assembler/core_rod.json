@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:rod_assembler",
+ "in": [
+  {
+   "item": "ironstar:rod_shell",
+   "count": 1
+  },
+  {
+   "item": "ironstar:duskium",
+   "count": 1
+  },
+  {
+   "tag": "c:gems/coreglass",
+   "count": 1
+  }
+ ],
+ "time": 200,
+ "result": {
+  "id": "ironstar:core_rod",
+  "count": 1
+ }
+}

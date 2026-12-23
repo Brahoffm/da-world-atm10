@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:pressium_canister"
+  },
+  "title": {
+   "translate": "advancement.ironstar.canister"
+  },
+  "description": {
+   "translate": "advancement.ironstar.canister.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "pressium_canister": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:pressium_canister"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:duskium"
+}

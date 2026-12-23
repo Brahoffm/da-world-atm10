@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:pump_core",
+   "count": 1
+  },
+  {
+   "item": "ironstar:pressure_circuit",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/saltsteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:pipe",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:pipeline_pump",
+  "count": 1
+ }
+}

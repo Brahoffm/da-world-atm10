@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/saltsteel_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/saltsteel_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/saltsteel_panel"
+  }
+ }
+}

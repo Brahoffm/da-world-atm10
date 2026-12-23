@@ -1,0 +1,19 @@
+{
+ "type": "ironstar:field_still",
+ "time": 100,
+ "in": [],
+ "liquids": [
+  {
+   "fluid": "ironstar:crude_oil",
+   "amount": 1000
+  }
+ ],
+ "pours": {
+  "id": "ironstar:rig_fuel",
+  "amount": 600
+ },
+ "also": {
+  "id": "ironstar:heavy_tar",
+  "amount": 200
+ }
+}

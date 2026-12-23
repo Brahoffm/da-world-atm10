@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:wires/seepcopper",
+   "count": 4
+  },
+  {
+   "tag": "c:rods/ferrotite",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:bare_wire",
+  "count": 4
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "ironstar:block/beltium_beam"
+  },
+  "axis=x": {
+   "model": "ironstar:block/beltium_beam",
+   "x": 90,
+   "y": 90
+  },
+  "axis=z": {
+   "model": "ironstar:block/beltium_beam",
+   "x": 90
+  }
+ }
+}

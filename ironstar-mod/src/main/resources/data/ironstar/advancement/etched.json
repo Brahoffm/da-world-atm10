@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:pressure_circuit"
+  },
+  "title": {
+   "translate": "advancement.ironstar.etched"
+  },
+  "description": {
+   "translate": "advancement.ironstar.etched.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "pressure_circuit": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:pressure_circuit"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:pressteel"
+}

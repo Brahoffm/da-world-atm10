@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:rod_assembler",
+ "in": [
+  {
+   "item": "ironstar:rod_shell",
+   "count": 1
+  },
+  {
+   "item": "ironstar:duskium",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 1
+  }
+ ],
+ "time": 200,
+ "result": {
+  "id": "ironstar:tidal_rod",
+  "count": 1
+ }
+}

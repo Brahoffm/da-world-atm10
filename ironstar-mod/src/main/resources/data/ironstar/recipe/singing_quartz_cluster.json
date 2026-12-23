@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:singing_quartz"
+  },
+  {
+   "item": "ironstar:singing_quartz"
+  },
+  {
+   "item": "ironstar:singing_quartz"
+  },
+  {
+   "item": "ironstar:singing_quartz"
+  }
+ ],
+ "result": {
+  "id": "ironstar:singing_quartz_cluster",
+  "count": 1
+ }
+}

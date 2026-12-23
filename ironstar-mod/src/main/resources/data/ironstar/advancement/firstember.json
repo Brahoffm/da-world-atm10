@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:first_ember"
+  },
+  "title": {
+   "translate": "advancement.ironstar.firstember"
+  },
+  "description": {
+   "translate": "advancement.ironstar.firstember.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "first_ember": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:first_ember"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:faultbreaker"
+}

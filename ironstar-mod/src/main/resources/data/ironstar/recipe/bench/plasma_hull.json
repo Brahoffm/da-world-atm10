@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:steel_hull",
+   "count": 4
+  },
+  {
+   "tag": "c:gems/star_shard",
+   "count": 2
+  },
+  {
+   "item": "ironstar:emberglass",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:plasma_hull",
+  "count": 4
+ }
+}

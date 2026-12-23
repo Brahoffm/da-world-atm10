@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:beltium_panel"
+ },
+ "result": {
+  "id": "ironstar:beltium_catwalk",
+  "count": 2
+ }
+}

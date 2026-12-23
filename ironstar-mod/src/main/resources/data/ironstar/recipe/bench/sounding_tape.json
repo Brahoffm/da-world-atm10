@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "minecraft:paper",
+   "count": 4
+  },
+  {
+   "item": "ironstar:memory_chip",
+   "count": 1
+  },
+  {
+   "item": "ironstar:hum_dust",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:sounding_tape",
+  "count": 2
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:core_processor"
+  },
+  "title": {
+   "translate": "advancement.ironstar.core6"
+  },
+  "description": {
+   "translate": "advancement.ironstar.core6.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "core_processor": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:core_processor"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:coreglass"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:smelting",
+ "category": "blocks",
+ "ingredient": {
+  "item": "ironstar:tarstone"
+ },
+ "result": {
+  "id": "ironstar:cracked_tarstone"
+ },
+ "experience": 0.1,
+ "cookingtime": 200
+}

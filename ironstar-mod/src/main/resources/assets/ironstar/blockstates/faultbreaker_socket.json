@@ -1,0 +1,529 @@
+{
+ "variants": {
+  "facing=north,level=0,room=water": {
+   "model": "ironstar:block/shed_water_0"
+  },
+  "facing=north,level=0,room=sand": {
+   "model": "ironstar:block/shed_sand_0"
+  },
+  "facing=north,level=0,room=boiler": {
+   "model": "ironstar:block/shed_boiler_0"
+  },
+  "facing=north,level=0,room=quake": {
+   "model": "ironstar:block/shed_quake_0"
+  },
+  "facing=north,level=0,room=surge": {
+   "model": "ironstar:block/shed_surge_0"
+  },
+  "facing=north,level=0,room=husk": {
+   "model": "ironstar:block/shed_husk_0"
+  },
+  "facing=north,level=0,room=light": {
+   "model": "ironstar:block/shed_light_0"
+  },
+  "facing=north,level=1,room=water": {
+   "model": "ironstar:block/shed_water_1"
+  },
+  "facing=north,level=1,room=sand": {
+   "model": "ironstar:block/shed_sand_1"
+  },
+  "facing=north,level=1,room=boiler": {
+   "model": "ironstar:block/shed_boiler_1"
+  },
+  "facing=north,level=1,room=quake": {
+   "model": "ironstar:block/shed_quake_1"
+  },
+  "facing=north,level=1,room=surge": {
+   "model": "ironstar:block/shed_surge_1"
+  },
+  "facing=north,level=1,room=husk": {
+   "model": "ironstar:block/shed_husk_1"
+  },
+  "facing=north,level=1,room=light": {
+   "model": "ironstar:block/shed_light_1"
+  },
+  "facing=north,level=2,room=water": {
+   "model": "ironstar:block/shed_water_2"
+  },
+  "facing=north,level=2,room=sand": {
+   "model": "ironstar:block/shed_sand_2"
+  },
+  "facing=north,level=2,room=boiler": {
+   "model": "ironstar:block/shed_boiler_2"
+  },
+  "facing=north,level=2,room=quake": {
+   "model": "ironstar:block/shed_quake_2"
+  },
+  "facing=north,level=2,room=surge": {
+   "model": "ironstar:block/shed_surge_2"
+  },
+  "facing=north,level=2,room=husk": {
+   "model": "ironstar:block/shed_husk_2"
+  },
+  "facing=north,level=2,room=light": {
+   "model": "ironstar:block/shed_light_2"
+  },
+  "facing=north,level=3,room=water": {
+   "model": "ironstar:block/shed_water_3"
+  },
+  "facing=north,level=3,room=sand": {
+   "model": "ironstar:block/shed_sand_3"
+  },
+  "facing=north,level=3,room=boiler": {
+   "model": "ironstar:block/shed_boiler_3"
+  },
+  "facing=north,level=3,room=quake": {
+   "model": "ironstar:block/shed_quake_3"
+  },
+  "facing=north,level=3,room=surge": {
+   "model": "ironstar:block/shed_surge_3"
+  },
+  "facing=north,level=3,room=husk": {
+   "model": "ironstar:block/shed_husk_3"
+  },
+  "facing=north,level=3,room=light": {
+   "model": "ironstar:block/shed_light_3"
+  },
+  "facing=north,level=4,room=water": {
+   "model": "ironstar:block/shed_water_4"
+  },
+  "facing=north,level=4,room=sand": {
+   "model": "ironstar:block/shed_sand_4"
+  },
+  "facing=north,level=4,room=boiler": {
+   "model": "ironstar:block/shed_boiler_4"
+  },
+  "facing=north,level=4,room=quake": {
+   "model": "ironstar:block/shed_quake_4"
+  },
+  "facing=north,level=4,room=surge": {
+   "model": "ironstar:block/shed_surge_4"
+  },
+  "facing=north,level=4,room=husk": {
+   "model": "ironstar:block/shed_husk_4"
+  },
+  "facing=north,level=4,room=light": {
+   "model": "ironstar:block/shed_light_4"
+  },
+  "facing=east,level=0,room=water": {
+   "model": "ironstar:block/shed_water_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=sand": {
+   "model": "ironstar:block/shed_sand_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=boiler": {
+   "model": "ironstar:block/shed_boiler_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=quake": {
+   "model": "ironstar:block/shed_quake_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=surge": {
+   "model": "ironstar:block/shed_surge_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=husk": {
+   "model": "ironstar:block/shed_husk_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=light": {
+   "model": "ironstar:block/shed_light_0",
+   "y": 90
+  },
+  "facing=east,level=1,room=water": {
+   "model": "ironstar:block/shed_water_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=sand": {
+   "model": "ironstar:block/shed_sand_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=boiler": {
+   "model": "ironstar:block/shed_boiler_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=quake": {
+   "model": "ironstar:block/shed_quake_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=surge": {
+   "model": "ironstar:block/shed_surge_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=husk": {
+   "model": "ironstar:block/shed_husk_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=light": {
+   "model": "ironstar:block/shed_light_1",
+   "y": 90
+  },
+  "facing=east,level=2,room=water": {
+   "model": "ironstar:block/shed_water_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=sand": {
+   "model": "ironstar:block/shed_sand_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=boiler": {
+   "model": "ironstar:block/shed_boiler_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=quake": {
+   "model": "ironstar:block/shed_quake_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=surge": {
+   "model": "ironstar:block/shed_surge_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=husk": {
+   "model": "ironstar:block/shed_husk_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=light": {
+   "model": "ironstar:block/shed_light_2",
+   "y": 90
+  },
+  "facing=east,level=3,room=water": {
+   "model": "ironstar:block/shed_water_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=sand": {
+   "model": "ironstar:block/shed_sand_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=boiler": {
+   "model": "ironstar:block/shed_boiler_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=quake": {
+   "model": "ironstar:block/shed_quake_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=surge": {
+   "model": "ironstar:block/shed_surge_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=husk": {
+   "model": "ironstar:block/shed_husk_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=light": {
+   "model": "ironstar:block/shed_light_3",
+   "y": 90
+  },
+  "facing=east,level=4,room=water": {
+   "model": "ironstar:block/shed_water_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=sand": {
+   "model": "ironstar:block/shed_sand_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=boiler": {
+   "model": "ironstar:block/shed_boiler_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=quake": {
+   "model": "ironstar:block/shed_quake_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=surge": {
+   "model": "ironstar:block/shed_surge_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=husk": {
+   "model": "ironstar:block/shed_husk_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=light": {
+   "model": "ironstar:block/shed_light_4",
+   "y": 90
+  },
+  "facing=south,level=0,room=water": {
+   "model": "ironstar:block/shed_water_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=sand": {
+   "model": "ironstar:block/shed_sand_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=boiler": {
+   "model": "ironstar:block/shed_boiler_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=quake": {
+   "model": "ironstar:block/shed_quake_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=surge": {
+   "model": "ironstar:block/shed_surge_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=husk": {
+   "model": "ironstar:block/shed_husk_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=light": {
+   "model": "ironstar:block/shed_light_0",
+   "y": 180
+  },
+  "facing=south,level=1,room=water": {
+   "model": "ironstar:block/shed_water_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=sand": {
+   "model": "ironstar:block/shed_sand_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=boiler": {
+   "model": "ironstar:block/shed_boiler_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=quake": {
+   "model": "ironstar:block/shed_quake_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=surge": {
+   "model": "ironstar:block/shed_surge_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=husk": {
+   "model": "ironstar:block/shed_husk_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=light": {
+   "model": "ironstar:block/shed_light_1",
+   "y": 180
+  },
+  "facing=south,level=2,room=water": {
+   "model": "ironstar:block/shed_water_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=sand": {
+   "model": "ironstar:block/shed_sand_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=boiler": {
+   "model": "ironstar:block/shed_boiler_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=quake": {
+   "model": "ironstar:block/shed_quake_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=surge": {
+   "model": "ironstar:block/shed_surge_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=husk": {
+   "model": "ironstar:block/shed_husk_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=light": {
+   "model": "ironstar:block/shed_light_2",
+   "y": 180
+  },
+  "facing=south,level=3,room=water": {
+   "model": "ironstar:block/shed_water_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=sand": {
+   "model": "ironstar:block/shed_sand_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=boiler": {
+   "model": "ironstar:block/shed_boiler_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=quake": {
+   "model": "ironstar:block/shed_quake_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=surge": {
+   "model": "ironstar:block/shed_surge_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=husk": {
+   "model": "ironstar:block/shed_husk_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=light": {
+   "model": "ironstar:block/shed_light_3",
+   "y": 180
+  },
+  "facing=south,level=4,room=water": {
+   "model": "ironstar:block/shed_water_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=sand": {
+   "model": "ironstar:block/shed_sand_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=boiler": {
+   "model": "ironstar:block/shed_boiler_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=quake": {
+   "model": "ironstar:block/shed_quake_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=surge": {
+   "model": "ironstar:block/shed_surge_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=husk": {
+   "model": "ironstar:block/shed_husk_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=light": {
+   "model": "ironstar:block/shed_light_4",
+   "y": 180
+  },
+  "facing=west,level=0,room=water": {
+   "model": "ironstar:block/shed_water_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=sand": {
+   "model": "ironstar:block/shed_sand_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=boiler": {
+   "model": "ironstar:block/shed_boiler_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=quake": {
+   "model": "ironstar:block/shed_quake_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=surge": {
+   "model": "ironstar:block/shed_surge_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=husk": {
+   "model": "ironstar:block/shed_husk_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=light": {
+   "model": "ironstar:block/shed_light_0",
+   "y": 270
+  },
+  "facing=west,level=1,room=water": {
+   "model": "ironstar:block/shed_water_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=sand": {
+   "model": "ironstar:block/shed_sand_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=boiler": {
+   "model": "ironstar:block/shed_boiler_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=quake": {
+   "model": "ironstar:block/shed_quake_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=surge": {
+   "model": "ironstar:block/shed_surge_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=husk": {
+   "model": "ironstar:block/shed_husk_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=light": {
+   "model": "ironstar:block/shed_light_1",
+   "y": 270
+  },
+  "facing=west,level=2,room=water": {
+   "model": "ironstar:block/shed_water_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=sand": {
+   "model": "ironstar:block/shed_sand_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=boiler": {
+   "model": "ironstar:block/shed_boiler_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=quake": {
+   "model": "ironstar:block/shed_quake_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=surge": {
+   "model": "ironstar:block/shed_surge_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=husk": {
+   "model": "ironstar:block/shed_husk_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=light": {
+   "model": "ironstar:block/shed_light_2",
+   "y": 270
+  },
+  "facing=west,level=3,room=water": {
+   "model": "ironstar:block/shed_water_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=sand": {
+   "model": "ironstar:block/shed_sand_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=boiler": {
+   "model": "ironstar:block/shed_boiler_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=quake": {
+   "model": "ironstar:block/shed_quake_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=surge": {
+   "model": "ironstar:block/shed_surge_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=husk": {
+   "model": "ironstar:block/shed_husk_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=light": {
+   "model": "ironstar:block/shed_light_3",
+   "y": 270
+  },
+  "facing=west,level=4,room=water": {
+   "model": "ironstar:block/shed_water_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=sand": {
+   "model": "ironstar:block/shed_sand_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=boiler": {
+   "model": "ironstar:block/shed_boiler_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=quake": {
+   "model": "ironstar:block/shed_quake_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=surge": {
+   "model": "ironstar:block/shed_surge_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=husk": {
+   "model": "ironstar:block/shed_husk_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=light": {
+   "model": "ironstar:block/shed_light_4",
+   "y": 270
+  }
+ }
+}

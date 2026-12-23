@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:used_sea_filter"
+  },
+  "title": {
+   "translate": "advancement.ironstar.refresh"
+  },
+  "description": {
+   "translate": "advancement.ironstar.refresh.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "used_sea_filter": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:used_sea_filter"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:supplies"
+}

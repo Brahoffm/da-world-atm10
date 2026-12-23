@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "tag": "c:ingots/rigsteel",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/pressium",
+   "count": 1
+  },
+  {
+   "tag": "c:coal_coke",
+   "count": 1
+  }
+ ],
+ "time": 240,
+ "result": {
+  "id": "ironstar:pressteel_ingot",
+  "count": 2
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:cold_locker"
+  },
+  "title": {
+   "translate": "advancement.ironstar.locker"
+  },
+  "description": {
+   "translate": "advancement.ironstar.locker.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "cold_locker": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:cold_locker"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:core"
+}

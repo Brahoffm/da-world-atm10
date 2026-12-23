@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:rigplast"
+  },
+  "title": {
+   "translate": "advancement.ironstar.plastic"
+  },
+  "description": {
+   "translate": "advancement.ironstar.plastic.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "rigplast": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:rigplast"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:lift"
+}

@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "mode=dark": {
+   "model": "ironstar:block/gloam_lamp_dark"
+  },
+  "mode=off": {
+   "model": "ironstar:block/gloam_lamp_off"
+  },
+  "mode=light": {
+   "model": "ironstar:block/gloam_lamp_light"
+  }
+ }
+}

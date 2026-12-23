@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/rigsteel",
+   "count": 4
+  },
+  {
+   "tag": "c:rods/ferrotite",
+   "count": 2
+  },
+  {
+   "item": "ironstar:tar_resin",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:machine_casing",
+  "count": 1
+ }
+}

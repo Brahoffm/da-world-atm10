@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/outer_stairs",
+ "textures": {
+  "bottom": "ironstar:block/hushstone",
+  "side": "ironstar:block/hushstone",
+  "top": "ironstar:block/hushstone"
+ }
+}

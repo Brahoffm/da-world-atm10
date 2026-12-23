@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:compressor"
+  },
+  "title": {
+   "translate": "advancement.ironstar.compress"
+  },
+  "description": {
+   "translate": "advancement.ironstar.compress.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "compressor": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:compressor"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:etched"
+}

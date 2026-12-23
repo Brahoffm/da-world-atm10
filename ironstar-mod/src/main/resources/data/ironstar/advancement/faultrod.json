@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:fault_rod"
+  },
+  "title": {
+   "translate": "advancement.ironstar.faultrod"
+  },
+  "description": {
+   "translate": "advancement.ironstar.faultrod.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "fault_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:fault_rod"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:faultlight"
+}

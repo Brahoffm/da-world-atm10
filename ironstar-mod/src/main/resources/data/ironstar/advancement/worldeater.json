@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:digger_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.worldeater"
+  },
+  "description": {
+   "translate": "advancement.ironstar.worldeater.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:teeth"
+}

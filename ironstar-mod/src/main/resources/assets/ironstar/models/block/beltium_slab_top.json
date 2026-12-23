@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/slab_top",
+ "textures": {
+  "bottom": "ironstar:block/beltium_panel",
+  "top": "ironstar:block/beltium_panel",
+  "side": "ironstar:block/beltium_panel"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:wires/rigsteel",
+   "count": 4
+  },
+  {
+   "tag": "c:rods/beltium",
+   "count": 2
+  },
+  {
+   "item": "ironstar:filter",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:sorting_screen",
+  "count": 2
+ }
+}

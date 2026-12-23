@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:steel_hull",
+   "count": 2
+  },
+  {
+   "item": "ironstar:amberglass",
+   "count": 2
+  },
+  {
+   "item": "ironstar:boglight",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:deck_light",
+  "count": 4
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "values": [
+  "ironstar:seep_bucket",
+  "ironstar:tar_bucket",
+  "ironstar:bite_bucket",
+  "ironstar:drilling_mud_bucket",
+  "ironstar:crude_oil_bucket",
+  "ironstar:natural_gas_bucket",
+  "ironstar:brine_bucket",
+  "ironstar:amber_varnish_bucket",
+  "ironstar:tarfire_bucket",
+  "ironstar:lift_gas_bucket",
+  "ironstar:compressed_gas_bucket",
+  "ironstar:condensate_bucket",
+  "ironstar:rig_fuel_bucket",
+  "ironstar:boosted_rig_fuel_bucket",
+  "ironstar:heavy_tar_bucket",
+  "ironstar:clearseep_bucket",
+  "ironstar:heavy_mud_bucket",
+  "ironstar:bite_mud_bucket",
+  "ironstar:coremelt_bucket",
+  "ironstar:melt_bucket",
+  "ironstar:duskwater_bucket",
+  "ironstar:sunmelt_bucket",
+  "ironstar:shale_oil_bucket",
+  "ironstar:lithium_brine_bucket",
+  "ironstar:nebula_gas_bucket",
+  "ironstar:faultlight_bucket",
+  "ironstar:fault_fuel_bucket"
+ ]
+}

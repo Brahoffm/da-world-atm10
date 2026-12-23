@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/skysteel",
+   "count": 4
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 2
+  },
+  {
+   "item": "ironstar:hydraulic_piston",
+   "count": 2
+  },
+  {
+   "item": "ironstar:pump_core",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:frack_pump",
+  "count": 1
+ }
+}

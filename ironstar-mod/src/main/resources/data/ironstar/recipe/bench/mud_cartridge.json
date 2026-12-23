@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/rigsteel",
+   "count": 2
+  },
+  {
+   "item": "minecraft:clay_ball",
+   "count": 4
+  },
+  {
+   "item": "ironstar:husk",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:mud_cartridge",
+  "count": 2
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/pressteel",
+   "count": 4
+  },
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:pressure_casing",
+  "count": 1
+ }
+}

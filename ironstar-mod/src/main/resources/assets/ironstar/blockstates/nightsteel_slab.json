@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/nightsteel_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/nightsteel_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/nightsteel_panel"
+  }
+ }
+}

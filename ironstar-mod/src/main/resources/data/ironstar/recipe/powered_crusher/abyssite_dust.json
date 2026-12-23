@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:powered_crusher",
+ "time": 100,
+ "in": [
+  {
+   "tag": "c:gems/abyssite",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:abyssite_dust",
+  "count": 2
+ }
+}

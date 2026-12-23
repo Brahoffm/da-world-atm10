@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:cinder_bricks"
+  }
+ },
+ "result": {
+  "id": "ironstar:cinder_brick_wall",
+  "count": 6
+ }
+}

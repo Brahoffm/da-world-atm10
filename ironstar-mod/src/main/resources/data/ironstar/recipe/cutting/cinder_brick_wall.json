@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:cinder_bricks"
+ },
+ "result": {
+  "id": "ironstar:cinder_brick_wall",
+  "count": 1
+ }
+}

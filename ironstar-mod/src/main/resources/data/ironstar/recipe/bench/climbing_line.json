@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:strings",
+   "count": 4
+  },
+  {
+   "item": "ironstar:tar_bucket",
+   "count": 1
+  },
+  {
+   "tag": "c:rods/ferrotite",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:climbing_line",
+  "count": 4
+ }
+}

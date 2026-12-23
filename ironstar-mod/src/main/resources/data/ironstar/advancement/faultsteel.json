@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:faultsteel_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.faultsteel"
+  },
+  "description": {
+   "translate": "advancement.ironstar.faultsteel.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "faultsteel_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:faultsteel_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:faultlight"
+}

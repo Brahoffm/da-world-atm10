@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:powered_crusher",
+ "in": [
+  {
+   "item": "ironstar:singing_quartz",
+   "count": 1
+  }
+ ],
+ "time": 100,
+ "result": {
+  "id": "ironstar:hum_dust",
+  "count": 2
+ }
+}

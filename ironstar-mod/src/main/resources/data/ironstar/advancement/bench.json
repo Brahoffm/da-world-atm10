@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:parts_bench"
+  },
+  "title": {
+   "translate": "advancement.ironstar.bench"
+  },
+  "description": {
+   "translate": "advancement.ironstar.bench.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "parts_bench": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:parts_bench"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:hammer"
+}

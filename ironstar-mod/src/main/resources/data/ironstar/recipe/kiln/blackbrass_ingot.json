@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "tag": "c:ingots/seepcopper",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/chimegold",
+   "count": 1
+  }
+ ],
+ "time": 240,
+ "liquids": [
+  {
+   "fluid": "ironstar:tar",
+   "amount": 125
+  }
+ ],
+ "result": {
+  "id": "ironstar:blackbrass_ingot",
+  "count": 2
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 6,
+ "in": [
+  {
+   "tag": "c:cobblestones/normal",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "minecraft:gravel",
+  "count": 1
+ }
+}

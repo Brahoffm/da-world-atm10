@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "c:ingots/rigsteel"
+  }
+ ],
+ "result": {
+  "id": "ironstar:rigsteel_nugget",
+  "count": 9
+ }
+}

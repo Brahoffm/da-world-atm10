@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:rod_assembler",
+ "in": [
+  {
+   "item": "ironstar:rod_shell",
+   "count": 1
+  },
+  {
+   "item": "ironstar:duskium",
+   "count": 1
+  }
+ ],
+ "time": 200,
+ "liquids": [
+  {
+   "fluid": "ironstar:heavy_tar",
+   "amount": 500
+  }
+ ],
+ "result": {
+  "id": "ironstar:tar_rod",
+  "count": 1
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "ironstar:climbing_line"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    },
+    {
+     "condition": "minecraft:inverted",
+     "term": {
+      "condition": "minecraft:block_state_property",
+      "block": "ironstar:climbing_line",
+      "properties": {
+       "winch": "true"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:blocks/climbing_line"
+}

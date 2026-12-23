@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:dusk_rod"
+  },
+  "title": {
+   "translate": "advancement.ironstar.duskrod"
+  },
+  "description": {
+   "translate": "advancement.ironstar.duskrod.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "dusk_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dusk_rod"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:starter"
+}

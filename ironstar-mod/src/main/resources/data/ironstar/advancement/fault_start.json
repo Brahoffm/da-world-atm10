@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:faultbreaker_controller"
+  },
+  "title": {
+   "translate": "advancement.ironstar.fault_start"
+  },
+  "description": {
+   "translate": "advancement.ironstar.fault_start.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "faultbreaker_controller": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:faultbreaker_controller"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:core6"
+}

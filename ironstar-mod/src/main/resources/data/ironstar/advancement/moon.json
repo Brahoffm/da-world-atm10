@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:drowned_moon"
+  },
+  "title": {
+   "translate": "advancement.ironstar.moon"
+  },
+  "description": {
+   "translate": "advancement.ironstar.moon.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "drowned_moon": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:drowned_moon"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:leviathan"
+}

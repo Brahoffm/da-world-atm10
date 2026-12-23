@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/nightsteel"
+ },
+ "result": {
+  "id": "ironstar:nightsteel_stairs",
+  "count": 4
+ }
+}

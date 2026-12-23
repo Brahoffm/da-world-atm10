@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/seepcopper_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/seepcopper_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/seepcopper_panel"
+  }
+ }
+}

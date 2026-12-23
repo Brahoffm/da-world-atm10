@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "ironstar:block/rig_pipe"
+  },
+  "axis=x": {
+   "model": "ironstar:block/rig_pipe",
+   "x": 90,
+   "y": 90
+  },
+  "axis=z": {
+   "model": "ironstar:block/rig_pipe",
+   "x": 90
+  }
+ }
+}

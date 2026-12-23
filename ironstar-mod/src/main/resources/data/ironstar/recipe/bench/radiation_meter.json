@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:seismic_sensor",
+   "count": 1
+  },
+  {
+   "item": "ironstar:gloamglass",
+   "count": 1
+  },
+  {
+   "item": "ironstar:pressure_gauge",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:radiation_meter",
+  "count": 1
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:crystal_cell",
+   "count": 4
+  },
+  {
+   "item": "ironstar:capacitor",
+   "count": 2
+  },
+  {
+   "item": "ironstar:pressure_casing",
+   "count": 1
+  },
+  {
+   "item": "ironstar:pressure_circuit",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:battery_bank",
+  "count": 1
+ }
+}

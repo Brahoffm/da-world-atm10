@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "ironstar:deck_stairs"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    },
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "ironstar:deck_stairs",
+     "properties": {
+      "fixed": "false"
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:blocks/deck_stairs"
+}

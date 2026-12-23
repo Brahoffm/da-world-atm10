@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "FFF",
+  "FSF",
+  " SL"
+ ],
+ "key": {
+  "F": {
+   "tag": "c:ingots/ferrotite"
+  },
+  "S": {
+   "tag": "c:rods/wooden"
+  },
+  "L": {
+   "tag": "c:leathers"
+  }
+ },
+ "result": {
+  "id": "ironstar:rig_hammer",
+  "count": 1
+ }
+}

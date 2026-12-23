@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:gems/abyssite",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:abyssite_cluster",
+  "count": 2
+ }
+}

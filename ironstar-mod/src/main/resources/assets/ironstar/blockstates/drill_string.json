@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "ironstar:block/drill_string"
+  },
+  "axis=x": {
+   "model": "ironstar:block/drill_string",
+   "x": 90,
+   "y": 90
+  },
+  "axis=z": {
+   "model": "ironstar:block/drill_string",
+   "x": 90
+  }
+ }
+}

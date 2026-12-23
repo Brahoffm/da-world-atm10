@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:leg_casing"
+  },
+  "title": {
+   "translate": "advancement.ironstar.jacket"
+  },
+  "description": {
+   "translate": "advancement.ironstar.jacket.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:leviathan_start"
+}

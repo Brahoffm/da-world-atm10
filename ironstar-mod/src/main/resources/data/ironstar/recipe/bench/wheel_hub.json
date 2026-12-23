@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/skysteel",
+   "count": 8
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 8
+  },
+  {
+   "tag": "c:gems/abyssite",
+   "count": 8
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 4
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:wheel_hub",
+  "count": 1
+ }
+}

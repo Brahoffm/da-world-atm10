@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:ferrotite_panel"
+ },
+ "result": {
+  "id": "ironstar:ferrotite_hatch",
+  "count": 1
+ }
+}

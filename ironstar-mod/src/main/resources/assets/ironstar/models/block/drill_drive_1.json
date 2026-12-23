@@ -1,0 +1,154 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "ironstar:block/m_steel",
+  "s": "ironstar:block/m_steel",
+  "i": "ironstar:block/m_iron",
+  "d": "ironstar:block/m_dark",
+  "b": "ironstar:block/m_brass",
+  "c": "ironstar:block/m_copper",
+  "g": "ironstar:block/m_chime",
+  "o": "ironstar:block/m_orange",
+  "h": "ironstar:block/m_hazard",
+  "v": "ironstar:block/m_vent",
+  "r": "ironstar:block/m_rubber",
+  "w": "ironstar:block/m_bright",
+  "t": "ironstar:block/m_thread",
+  "S": "ironstar:block/m_screen",
+  "q": "ironstar:block/pipe",
+  "O": "ironstar:block/crude_oil_still",
+  "G": "ironstar:block/m_bright",
+  "B": "ironstar:block/brine_still",
+  "E": "ironstar:block/seep_still",
+  "D": "ironstar:block/drilling_mud_still"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    9,
+    3
+   ],
+   "to": [
+    1,
+    18,
+    13
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      3,
+      7,
+      13,
+      16
+     ],
+     "texture": "#o"
+    },
+    "down": {
+     "uv": [
+      0,
+      3,
+      1,
+      13
+     ],
+     "texture": "#o"
+    },
+    "up": {
+     "uv": [
+      0,
+      3,
+      1,
+      13
+     ],
+     "texture": "#o"
+    },
+    "north": {
+     "uv": [
+      0,
+      7,
+      1,
+      16
+     ],
+     "texture": "#h"
+    },
+    "south": {
+     "uv": [
+      0,
+      7,
+      1,
+      16
+     ],
+     "texture": "#o"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    11,
+    5.5
+   ],
+   "to": [
+    2.5,
+    16,
+    10.5
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      5.5,
+      0,
+      10.5,
+      5
+     ],
+     "texture": "#s"
+    },
+    "east": {
+     "uv": [
+      5.5,
+      0,
+      10.5,
+      5
+     ],
+     "texture": "#s"
+    },
+    "down": {
+     "uv": [
+      1,
+      5.5,
+      2.5,
+      10.5
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      1,
+      5.5,
+      2.5,
+      10.5
+     ],
+     "texture": "#s"
+    },
+    "north": {
+     "uv": [
+      1,
+      0,
+      2.5,
+      5
+     ],
+     "texture": "#s"
+    },
+    "south": {
+     "uv": [
+      1,
+      0,
+      2.5,
+      5
+     ],
+     "texture": "#s"
+    }
+   }
+  }
+ ]
+}

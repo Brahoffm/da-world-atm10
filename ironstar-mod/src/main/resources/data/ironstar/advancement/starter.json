@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:starter_rod"
+  },
+  "title": {
+   "translate": "advancement.ironstar.starter"
+  },
+  "description": {
+   "translate": "advancement.ironstar.starter.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "starter_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:starter_rod"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:reactor"
+}

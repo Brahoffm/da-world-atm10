@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 12,
+ "in": [
+  {
+   "tag": "c:raw_materials/iron",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:iron_dust",
+  "count": 2
+ }
+}

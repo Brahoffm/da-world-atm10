@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:depth_sounder",
+   "count": 1
+  },
+  {
+   "tag": "c:gems/star_shard",
+   "count": 2
+  },
+  {
+   "item": "ironstar:dusk_processor",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:seam_finder",
+  "count": 1
+ }
+}

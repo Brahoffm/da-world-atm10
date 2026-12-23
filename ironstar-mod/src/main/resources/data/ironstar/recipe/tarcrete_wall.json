@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:tarcrete"
+  }
+ },
+ "result": {
+  "id": "ironstar:tarcrete_wall",
+  "count": 6
+ }
+}

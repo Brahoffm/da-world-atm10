@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:coreglass_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:coreglass",
+  "count": 9
+ }
+}

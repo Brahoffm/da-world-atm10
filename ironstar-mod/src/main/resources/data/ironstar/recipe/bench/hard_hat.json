@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/ferrotite",
+   "count": 3
+  },
+  {
+   "item": "ironstar:boglight",
+   "count": 1
+  },
+  {
+   "tag": "c:leathers",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:hard_hat",
+  "count": 1
+ }
+}

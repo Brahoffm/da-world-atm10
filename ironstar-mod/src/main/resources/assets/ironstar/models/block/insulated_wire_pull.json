@@ -1,0 +1,70 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "ironstar:block/insulated_wire",
+  "p": "ironstar:block/insulated_wire",
+  "q": "ironstar:block/pipe_ring",
+  "e": "ironstar:block/pull_end",
+  "c": "ironstar:block/m_chime"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    6,
+    0
+   ],
+   "to": [
+    10,
+    10,
+    6
+   ],
+   "faces": {
+    "east": {
+     "texture": "#p"
+    },
+    "west": {
+     "texture": "#p"
+    },
+    "up": {
+     "texture": "#p"
+    },
+    "down": {
+     "texture": "#p"
+    }
+   }
+  },
+  {
+   "from": [
+    4.8,
+    4.8,
+    0
+   ],
+   "to": [
+    11.2,
+    11.2,
+    3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#e"
+    },
+    "south": {
+     "texture": "#e"
+    },
+    "east": {
+     "texture": "#e"
+    },
+    "west": {
+     "texture": "#e"
+    },
+    "up": {
+     "texture": "#e"
+    },
+    "down": {
+     "texture": "#e"
+    }
+   }
+  }
+ ]
+}

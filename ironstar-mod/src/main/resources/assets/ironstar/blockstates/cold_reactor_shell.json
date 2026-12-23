@@ -1,0 +1,1879 @@
+{
+ "variants": {
+  "facing=north,part=0": {
+   "model": "ironstar:block/cold_reactor_0"
+  },
+  "facing=east,part=0": {
+   "model": "ironstar:block/cold_reactor_0",
+   "y": 90
+  },
+  "facing=south,part=0": {
+   "model": "ironstar:block/cold_reactor_0",
+   "y": 180
+  },
+  "facing=west,part=0": {
+   "model": "ironstar:block/cold_reactor_0",
+   "y": 270
+  },
+  "facing=north,part=1": {
+   "model": "ironstar:block/cold_reactor_1"
+  },
+  "facing=east,part=1": {
+   "model": "ironstar:block/cold_reactor_1",
+   "y": 90
+  },
+  "facing=south,part=1": {
+   "model": "ironstar:block/cold_reactor_1",
+   "y": 180
+  },
+  "facing=west,part=1": {
+   "model": "ironstar:block/cold_reactor_1",
+   "y": 270
+  },
+  "facing=north,part=2": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=2": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=2": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=2": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=3": {
+   "model": "ironstar:block/cold_reactor_3"
+  },
+  "facing=east,part=3": {
+   "model": "ironstar:block/cold_reactor_3",
+   "y": 90
+  },
+  "facing=south,part=3": {
+   "model": "ironstar:block/cold_reactor_3",
+   "y": 180
+  },
+  "facing=west,part=3": {
+   "model": "ironstar:block/cold_reactor_3",
+   "y": 270
+  },
+  "facing=north,part=4": {
+   "model": "ironstar:block/cold_reactor_4"
+  },
+  "facing=east,part=4": {
+   "model": "ironstar:block/cold_reactor_4",
+   "y": 90
+  },
+  "facing=south,part=4": {
+   "model": "ironstar:block/cold_reactor_4",
+   "y": 180
+  },
+  "facing=west,part=4": {
+   "model": "ironstar:block/cold_reactor_4",
+   "y": 270
+  },
+  "facing=north,part=5": {
+   "model": "ironstar:block/cold_reactor_5"
+  },
+  "facing=east,part=5": {
+   "model": "ironstar:block/cold_reactor_5",
+   "y": 90
+  },
+  "facing=south,part=5": {
+   "model": "ironstar:block/cold_reactor_5",
+   "y": 180
+  },
+  "facing=west,part=5": {
+   "model": "ironstar:block/cold_reactor_5",
+   "y": 270
+  },
+  "facing=north,part=6": {
+   "model": "ironstar:block/cold_reactor_6"
+  },
+  "facing=east,part=6": {
+   "model": "ironstar:block/cold_reactor_6",
+   "y": 90
+  },
+  "facing=south,part=6": {
+   "model": "ironstar:block/cold_reactor_6",
+   "y": 180
+  },
+  "facing=west,part=6": {
+   "model": "ironstar:block/cold_reactor_6",
+   "y": 270
+  },
+  "facing=north,part=7": {
+   "model": "ironstar:block/cold_reactor_7"
+  },
+  "facing=east,part=7": {
+   "model": "ironstar:block/cold_reactor_7",
+   "y": 90
+  },
+  "facing=south,part=7": {
+   "model": "ironstar:block/cold_reactor_7",
+   "y": 180
+  },
+  "facing=west,part=7": {
+   "model": "ironstar:block/cold_reactor_7",
+   "y": 270
+  },
+  "facing=north,part=8": {
+   "model": "ironstar:block/cold_reactor_8"
+  },
+  "facing=east,part=8": {
+   "model": "ironstar:block/cold_reactor_8",
+   "y": 90
+  },
+  "facing=south,part=8": {
+   "model": "ironstar:block/cold_reactor_8",
+   "y": 180
+  },
+  "facing=west,part=8": {
+   "model": "ironstar:block/cold_reactor_8",
+   "y": 270
+  },
+  "facing=north,part=9": {
+   "model": "ironstar:block/cold_reactor_9"
+  },
+  "facing=east,part=9": {
+   "model": "ironstar:block/cold_reactor_9",
+   "y": 90
+  },
+  "facing=south,part=9": {
+   "model": "ironstar:block/cold_reactor_9",
+   "y": 180
+  },
+  "facing=west,part=9": {
+   "model": "ironstar:block/cold_reactor_9",
+   "y": 270
+  },
+  "facing=north,part=10": {
+   "model": "ironstar:block/cold_reactor_10"
+  },
+  "facing=east,part=10": {
+   "model": "ironstar:block/cold_reactor_10",
+   "y": 90
+  },
+  "facing=south,part=10": {
+   "model": "ironstar:block/cold_reactor_10",
+   "y": 180
+  },
+  "facing=west,part=10": {
+   "model": "ironstar:block/cold_reactor_10",
+   "y": 270
+  },
+  "facing=north,part=11": {
+   "model": "ironstar:block/cold_reactor_11"
+  },
+  "facing=east,part=11": {
+   "model": "ironstar:block/cold_reactor_11",
+   "y": 90
+  },
+  "facing=south,part=11": {
+   "model": "ironstar:block/cold_reactor_11",
+   "y": 180
+  },
+  "facing=west,part=11": {
+   "model": "ironstar:block/cold_reactor_11",
+   "y": 270
+  },
+  "facing=north,part=12": {
+   "model": "ironstar:block/cold_reactor_12"
+  },
+  "facing=east,part=12": {
+   "model": "ironstar:block/cold_reactor_12",
+   "y": 90
+  },
+  "facing=south,part=12": {
+   "model": "ironstar:block/cold_reactor_12",
+   "y": 180
+  },
+  "facing=west,part=12": {
+   "model": "ironstar:block/cold_reactor_12",
+   "y": 270
+  },
+  "facing=north,part=13": {
+   "model": "ironstar:block/cold_reactor_13"
+  },
+  "facing=east,part=13": {
+   "model": "ironstar:block/cold_reactor_13",
+   "y": 90
+  },
+  "facing=south,part=13": {
+   "model": "ironstar:block/cold_reactor_13",
+   "y": 180
+  },
+  "facing=west,part=13": {
+   "model": "ironstar:block/cold_reactor_13",
+   "y": 270
+  },
+  "facing=north,part=14": {
+   "model": "ironstar:block/cold_reactor_14"
+  },
+  "facing=east,part=14": {
+   "model": "ironstar:block/cold_reactor_14",
+   "y": 90
+  },
+  "facing=south,part=14": {
+   "model": "ironstar:block/cold_reactor_14",
+   "y": 180
+  },
+  "facing=west,part=14": {
+   "model": "ironstar:block/cold_reactor_14",
+   "y": 270
+  },
+  "facing=north,part=15": {
+   "model": "ironstar:block/cold_reactor_15"
+  },
+  "facing=east,part=15": {
+   "model": "ironstar:block/cold_reactor_15",
+   "y": 90
+  },
+  "facing=south,part=15": {
+   "model": "ironstar:block/cold_reactor_15",
+   "y": 180
+  },
+  "facing=west,part=15": {
+   "model": "ironstar:block/cold_reactor_15",
+   "y": 270
+  },
+  "facing=north,part=16": {
+   "model": "ironstar:block/cold_reactor_16"
+  },
+  "facing=east,part=16": {
+   "model": "ironstar:block/cold_reactor_16",
+   "y": 90
+  },
+  "facing=south,part=16": {
+   "model": "ironstar:block/cold_reactor_16",
+   "y": 180
+  },
+  "facing=west,part=16": {
+   "model": "ironstar:block/cold_reactor_16",
+   "y": 270
+  },
+  "facing=north,part=17": {
+   "model": "ironstar:block/cold_reactor_17"
+  },
+  "facing=east,part=17": {
+   "model": "ironstar:block/cold_reactor_17",
+   "y": 90
+  },
+  "facing=south,part=17": {
+   "model": "ironstar:block/cold_reactor_17",
+   "y": 180
+  },
+  "facing=west,part=17": {
+   "model": "ironstar:block/cold_reactor_17",
+   "y": 270
+  },
+  "facing=north,part=18": {
+   "model": "ironstar:block/cold_reactor_18"
+  },
+  "facing=east,part=18": {
+   "model": "ironstar:block/cold_reactor_18",
+   "y": 90
+  },
+  "facing=south,part=18": {
+   "model": "ironstar:block/cold_reactor_18",
+   "y": 180
+  },
+  "facing=west,part=18": {
+   "model": "ironstar:block/cold_reactor_18",
+   "y": 270
+  },
+  "facing=north,part=19": {
+   "model": "ironstar:block/cold_reactor_19"
+  },
+  "facing=east,part=19": {
+   "model": "ironstar:block/cold_reactor_19",
+   "y": 90
+  },
+  "facing=south,part=19": {
+   "model": "ironstar:block/cold_reactor_19",
+   "y": 180
+  },
+  "facing=west,part=19": {
+   "model": "ironstar:block/cold_reactor_19",
+   "y": 270
+  },
+  "facing=north,part=20": {
+   "model": "ironstar:block/cold_reactor_20"
+  },
+  "facing=east,part=20": {
+   "model": "ironstar:block/cold_reactor_20",
+   "y": 90
+  },
+  "facing=south,part=20": {
+   "model": "ironstar:block/cold_reactor_20",
+   "y": 180
+  },
+  "facing=west,part=20": {
+   "model": "ironstar:block/cold_reactor_20",
+   "y": 270
+  },
+  "facing=north,part=21": {
+   "model": "ironstar:block/cold_reactor_21"
+  },
+  "facing=east,part=21": {
+   "model": "ironstar:block/cold_reactor_21",
+   "y": 90
+  },
+  "facing=south,part=21": {
+   "model": "ironstar:block/cold_reactor_21",
+   "y": 180
+  },
+  "facing=west,part=21": {
+   "model": "ironstar:block/cold_reactor_21",
+   "y": 270
+  },
+  "facing=north,part=22": {
+   "model": "ironstar:block/cold_reactor_22"
+  },
+  "facing=east,part=22": {
+   "model": "ironstar:block/cold_reactor_22",
+   "y": 90
+  },
+  "facing=south,part=22": {
+   "model": "ironstar:block/cold_reactor_22",
+   "y": 180
+  },
+  "facing=west,part=22": {
+   "model": "ironstar:block/cold_reactor_22",
+   "y": 270
+  },
+  "facing=north,part=23": {
+   "model": "ironstar:block/cold_reactor_23"
+  },
+  "facing=east,part=23": {
+   "model": "ironstar:block/cold_reactor_23",
+   "y": 90
+  },
+  "facing=south,part=23": {
+   "model": "ironstar:block/cold_reactor_23",
+   "y": 180
+  },
+  "facing=west,part=23": {
+   "model": "ironstar:block/cold_reactor_23",
+   "y": 270
+  },
+  "facing=north,part=24": {
+   "model": "ironstar:block/cold_reactor_24"
+  },
+  "facing=east,part=24": {
+   "model": "ironstar:block/cold_reactor_24",
+   "y": 90
+  },
+  "facing=south,part=24": {
+   "model": "ironstar:block/cold_reactor_24",
+   "y": 180
+  },
+  "facing=west,part=24": {
+   "model": "ironstar:block/cold_reactor_24",
+   "y": 270
+  },
+  "facing=north,part=25": {
+   "model": "ironstar:block/cold_reactor_25"
+  },
+  "facing=east,part=25": {
+   "model": "ironstar:block/cold_reactor_25",
+   "y": 90
+  },
+  "facing=south,part=25": {
+   "model": "ironstar:block/cold_reactor_25",
+   "y": 180
+  },
+  "facing=west,part=25": {
+   "model": "ironstar:block/cold_reactor_25",
+   "y": 270
+  },
+  "facing=north,part=26": {
+   "model": "ironstar:block/cold_reactor_26"
+  },
+  "facing=east,part=26": {
+   "model": "ironstar:block/cold_reactor_26",
+   "y": 90
+  },
+  "facing=south,part=26": {
+   "model": "ironstar:block/cold_reactor_26",
+   "y": 180
+  },
+  "facing=west,part=26": {
+   "model": "ironstar:block/cold_reactor_26",
+   "y": 270
+  },
+  "facing=north,part=27": {
+   "model": "ironstar:block/cold_reactor_27"
+  },
+  "facing=east,part=27": {
+   "model": "ironstar:block/cold_reactor_27",
+   "y": 90
+  },
+  "facing=south,part=27": {
+   "model": "ironstar:block/cold_reactor_27",
+   "y": 180
+  },
+  "facing=west,part=27": {
+   "model": "ironstar:block/cold_reactor_27",
+   "y": 270
+  },
+  "facing=north,part=28": {
+   "model": "ironstar:block/cold_reactor_28"
+  },
+  "facing=east,part=28": {
+   "model": "ironstar:block/cold_reactor_28",
+   "y": 90
+  },
+  "facing=south,part=28": {
+   "model": "ironstar:block/cold_reactor_28",
+   "y": 180
+  },
+  "facing=west,part=28": {
+   "model": "ironstar:block/cold_reactor_28",
+   "y": 270
+  },
+  "facing=north,part=29": {
+   "model": "ironstar:block/cold_reactor_29"
+  },
+  "facing=east,part=29": {
+   "model": "ironstar:block/cold_reactor_29",
+   "y": 90
+  },
+  "facing=south,part=29": {
+   "model": "ironstar:block/cold_reactor_29",
+   "y": 180
+  },
+  "facing=west,part=29": {
+   "model": "ironstar:block/cold_reactor_29",
+   "y": 270
+  },
+  "facing=north,part=30": {
+   "model": "ironstar:block/cold_reactor_30"
+  },
+  "facing=east,part=30": {
+   "model": "ironstar:block/cold_reactor_30",
+   "y": 90
+  },
+  "facing=south,part=30": {
+   "model": "ironstar:block/cold_reactor_30",
+   "y": 180
+  },
+  "facing=west,part=30": {
+   "model": "ironstar:block/cold_reactor_30",
+   "y": 270
+  },
+  "facing=north,part=31": {
+   "model": "ironstar:block/cold_reactor_31"
+  },
+  "facing=east,part=31": {
+   "model": "ironstar:block/cold_reactor_31",
+   "y": 90
+  },
+  "facing=south,part=31": {
+   "model": "ironstar:block/cold_reactor_31",
+   "y": 180
+  },
+  "facing=west,part=31": {
+   "model": "ironstar:block/cold_reactor_31",
+   "y": 270
+  },
+  "facing=north,part=32": {
+   "model": "ironstar:block/cold_reactor_32"
+  },
+  "facing=east,part=32": {
+   "model": "ironstar:block/cold_reactor_32",
+   "y": 90
+  },
+  "facing=south,part=32": {
+   "model": "ironstar:block/cold_reactor_32",
+   "y": 180
+  },
+  "facing=west,part=32": {
+   "model": "ironstar:block/cold_reactor_32",
+   "y": 270
+  },
+  "facing=north,part=33": {
+   "model": "ironstar:block/cold_reactor_33"
+  },
+  "facing=east,part=33": {
+   "model": "ironstar:block/cold_reactor_33",
+   "y": 90
+  },
+  "facing=south,part=33": {
+   "model": "ironstar:block/cold_reactor_33",
+   "y": 180
+  },
+  "facing=west,part=33": {
+   "model": "ironstar:block/cold_reactor_33",
+   "y": 270
+  },
+  "facing=north,part=34": {
+   "model": "ironstar:block/cold_reactor_34"
+  },
+  "facing=east,part=34": {
+   "model": "ironstar:block/cold_reactor_34",
+   "y": 90
+  },
+  "facing=south,part=34": {
+   "model": "ironstar:block/cold_reactor_34",
+   "y": 180
+  },
+  "facing=west,part=34": {
+   "model": "ironstar:block/cold_reactor_34",
+   "y": 270
+  },
+  "facing=north,part=35": {
+   "model": "ironstar:block/cold_reactor_35"
+  },
+  "facing=east,part=35": {
+   "model": "ironstar:block/cold_reactor_35",
+   "y": 90
+  },
+  "facing=south,part=35": {
+   "model": "ironstar:block/cold_reactor_35",
+   "y": 180
+  },
+  "facing=west,part=35": {
+   "model": "ironstar:block/cold_reactor_35",
+   "y": 270
+  },
+  "facing=north,part=36": {
+   "model": "ironstar:block/cold_reactor_36"
+  },
+  "facing=east,part=36": {
+   "model": "ironstar:block/cold_reactor_36",
+   "y": 90
+  },
+  "facing=south,part=36": {
+   "model": "ironstar:block/cold_reactor_36",
+   "y": 180
+  },
+  "facing=west,part=36": {
+   "model": "ironstar:block/cold_reactor_36",
+   "y": 270
+  },
+  "facing=north,part=37": {
+   "model": "ironstar:block/cold_reactor_37"
+  },
+  "facing=east,part=37": {
+   "model": "ironstar:block/cold_reactor_37",
+   "y": 90
+  },
+  "facing=south,part=37": {
+   "model": "ironstar:block/cold_reactor_37",
+   "y": 180
+  },
+  "facing=west,part=37": {
+   "model": "ironstar:block/cold_reactor_37",
+   "y": 270
+  },
+  "facing=north,part=38": {
+   "model": "ironstar:block/cold_reactor_38"
+  },
+  "facing=east,part=38": {
+   "model": "ironstar:block/cold_reactor_38",
+   "y": 90
+  },
+  "facing=south,part=38": {
+   "model": "ironstar:block/cold_reactor_38",
+   "y": 180
+  },
+  "facing=west,part=38": {
+   "model": "ironstar:block/cold_reactor_38",
+   "y": 270
+  },
+  "facing=north,part=39": {
+   "model": "ironstar:block/cold_reactor_39"
+  },
+  "facing=east,part=39": {
+   "model": "ironstar:block/cold_reactor_39",
+   "y": 90
+  },
+  "facing=south,part=39": {
+   "model": "ironstar:block/cold_reactor_39",
+   "y": 180
+  },
+  "facing=west,part=39": {
+   "model": "ironstar:block/cold_reactor_39",
+   "y": 270
+  },
+  "facing=north,part=40": {
+   "model": "ironstar:block/cold_reactor_40"
+  },
+  "facing=east,part=40": {
+   "model": "ironstar:block/cold_reactor_40",
+   "y": 90
+  },
+  "facing=south,part=40": {
+   "model": "ironstar:block/cold_reactor_40",
+   "y": 180
+  },
+  "facing=west,part=40": {
+   "model": "ironstar:block/cold_reactor_40",
+   "y": 270
+  },
+  "facing=north,part=41": {
+   "model": "ironstar:block/cold_reactor_41"
+  },
+  "facing=east,part=41": {
+   "model": "ironstar:block/cold_reactor_41",
+   "y": 90
+  },
+  "facing=south,part=41": {
+   "model": "ironstar:block/cold_reactor_41",
+   "y": 180
+  },
+  "facing=west,part=41": {
+   "model": "ironstar:block/cold_reactor_41",
+   "y": 270
+  },
+  "facing=north,part=42": {
+   "model": "ironstar:block/cold_reactor_42"
+  },
+  "facing=east,part=42": {
+   "model": "ironstar:block/cold_reactor_42",
+   "y": 90
+  },
+  "facing=south,part=42": {
+   "model": "ironstar:block/cold_reactor_42",
+   "y": 180
+  },
+  "facing=west,part=42": {
+   "model": "ironstar:block/cold_reactor_42",
+   "y": 270
+  },
+  "facing=north,part=43": {
+   "model": "ironstar:block/cold_reactor_43"
+  },
+  "facing=east,part=43": {
+   "model": "ironstar:block/cold_reactor_43",
+   "y": 90
+  },
+  "facing=south,part=43": {
+   "model": "ironstar:block/cold_reactor_43",
+   "y": 180
+  },
+  "facing=west,part=43": {
+   "model": "ironstar:block/cold_reactor_43",
+   "y": 270
+  },
+  "facing=north,part=44": {
+   "model": "ironstar:block/cold_reactor_44"
+  },
+  "facing=east,part=44": {
+   "model": "ironstar:block/cold_reactor_44",
+   "y": 90
+  },
+  "facing=south,part=44": {
+   "model": "ironstar:block/cold_reactor_44",
+   "y": 180
+  },
+  "facing=west,part=44": {
+   "model": "ironstar:block/cold_reactor_44",
+   "y": 270
+  },
+  "facing=north,part=45": {
+   "model": "ironstar:block/cold_reactor_45"
+  },
+  "facing=east,part=45": {
+   "model": "ironstar:block/cold_reactor_45",
+   "y": 90
+  },
+  "facing=south,part=45": {
+   "model": "ironstar:block/cold_reactor_45",
+   "y": 180
+  },
+  "facing=west,part=45": {
+   "model": "ironstar:block/cold_reactor_45",
+   "y": 270
+  },
+  "facing=north,part=46": {
+   "model": "ironstar:block/cold_reactor_46"
+  },
+  "facing=east,part=46": {
+   "model": "ironstar:block/cold_reactor_46",
+   "y": 90
+  },
+  "facing=south,part=46": {
+   "model": "ironstar:block/cold_reactor_46",
+   "y": 180
+  },
+  "facing=west,part=46": {
+   "model": "ironstar:block/cold_reactor_46",
+   "y": 270
+  },
+  "facing=north,part=47": {
+   "model": "ironstar:block/cold_reactor_47"
+  },
+  "facing=east,part=47": {
+   "model": "ironstar:block/cold_reactor_47",
+   "y": 90
+  },
+  "facing=south,part=47": {
+   "model": "ironstar:block/cold_reactor_47",
+   "y": 180
+  },
+  "facing=west,part=47": {
+   "model": "ironstar:block/cold_reactor_47",
+   "y": 270
+  },
+  "facing=north,part=48": {
+   "model": "ironstar:block/cold_reactor_48"
+  },
+  "facing=east,part=48": {
+   "model": "ironstar:block/cold_reactor_48",
+   "y": 90
+  },
+  "facing=south,part=48": {
+   "model": "ironstar:block/cold_reactor_48",
+   "y": 180
+  },
+  "facing=west,part=48": {
+   "model": "ironstar:block/cold_reactor_48",
+   "y": 270
+  },
+  "facing=north,part=49": {
+   "model": "ironstar:block/cold_reactor_49"
+  },
+  "facing=east,part=49": {
+   "model": "ironstar:block/cold_reactor_49",
+   "y": 90
+  },
+  "facing=south,part=49": {
+   "model": "ironstar:block/cold_reactor_49",
+   "y": 180
+  },
+  "facing=west,part=49": {
+   "model": "ironstar:block/cold_reactor_49",
+   "y": 270
+  },
+  "facing=north,part=50": {
+   "model": "ironstar:block/cold_reactor_50"
+  },
+  "facing=east,part=50": {
+   "model": "ironstar:block/cold_reactor_50",
+   "y": 90
+  },
+  "facing=south,part=50": {
+   "model": "ironstar:block/cold_reactor_50",
+   "y": 180
+  },
+  "facing=west,part=50": {
+   "model": "ironstar:block/cold_reactor_50",
+   "y": 270
+  },
+  "facing=north,part=51": {
+   "model": "ironstar:block/cold_reactor_51"
+  },
+  "facing=east,part=51": {
+   "model": "ironstar:block/cold_reactor_51",
+   "y": 90
+  },
+  "facing=south,part=51": {
+   "model": "ironstar:block/cold_reactor_51",
+   "y": 180
+  },
+  "facing=west,part=51": {
+   "model": "ironstar:block/cold_reactor_51",
+   "y": 270
+  },
+  "facing=north,part=52": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=52": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=52": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=52": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=53": {
+   "model": "ironstar:block/cold_reactor_53"
+  },
+  "facing=east,part=53": {
+   "model": "ironstar:block/cold_reactor_53",
+   "y": 90
+  },
+  "facing=south,part=53": {
+   "model": "ironstar:block/cold_reactor_53",
+   "y": 180
+  },
+  "facing=west,part=53": {
+   "model": "ironstar:block/cold_reactor_53",
+   "y": 270
+  },
+  "facing=north,part=54": {
+   "model": "ironstar:block/cold_reactor_54"
+  },
+  "facing=east,part=54": {
+   "model": "ironstar:block/cold_reactor_54",
+   "y": 90
+  },
+  "facing=south,part=54": {
+   "model": "ironstar:block/cold_reactor_54",
+   "y": 180
+  },
+  "facing=west,part=54": {
+   "model": "ironstar:block/cold_reactor_54",
+   "y": 270
+  },
+  "facing=north,part=55": {
+   "model": "ironstar:block/cold_reactor_55"
+  },
+  "facing=east,part=55": {
+   "model": "ironstar:block/cold_reactor_55",
+   "y": 90
+  },
+  "facing=south,part=55": {
+   "model": "ironstar:block/cold_reactor_55",
+   "y": 180
+  },
+  "facing=west,part=55": {
+   "model": "ironstar:block/cold_reactor_55",
+   "y": 270
+  },
+  "facing=north,part=56": {
+   "model": "ironstar:block/cold_reactor_56"
+  },
+  "facing=east,part=56": {
+   "model": "ironstar:block/cold_reactor_56",
+   "y": 90
+  },
+  "facing=south,part=56": {
+   "model": "ironstar:block/cold_reactor_56",
+   "y": 180
+  },
+  "facing=west,part=56": {
+   "model": "ironstar:block/cold_reactor_56",
+   "y": 270
+  },
+  "facing=north,part=57": {
+   "model": "ironstar:block/cold_reactor_57"
+  },
+  "facing=east,part=57": {
+   "model": "ironstar:block/cold_reactor_57",
+   "y": 90
+  },
+  "facing=south,part=57": {
+   "model": "ironstar:block/cold_reactor_57",
+   "y": 180
+  },
+  "facing=west,part=57": {
+   "model": "ironstar:block/cold_reactor_57",
+   "y": 270
+  },
+  "facing=north,part=58": {
+   "model": "ironstar:block/cold_reactor_58"
+  },
+  "facing=east,part=58": {
+   "model": "ironstar:block/cold_reactor_58",
+   "y": 90
+  },
+  "facing=south,part=58": {
+   "model": "ironstar:block/cold_reactor_58",
+   "y": 180
+  },
+  "facing=west,part=58": {
+   "model": "ironstar:block/cold_reactor_58",
+   "y": 270
+  },
+  "facing=north,part=59": {
+   "model": "ironstar:block/cold_reactor_59"
+  },
+  "facing=east,part=59": {
+   "model": "ironstar:block/cold_reactor_59",
+   "y": 90
+  },
+  "facing=south,part=59": {
+   "model": "ironstar:block/cold_reactor_59",
+   "y": 180
+  },
+  "facing=west,part=59": {
+   "model": "ironstar:block/cold_reactor_59",
+   "y": 270
+  },
+  "facing=north,part=60": {
+   "model": "ironstar:block/cold_reactor_60"
+  },
+  "facing=east,part=60": {
+   "model": "ironstar:block/cold_reactor_60",
+   "y": 90
+  },
+  "facing=south,part=60": {
+   "model": "ironstar:block/cold_reactor_60",
+   "y": 180
+  },
+  "facing=west,part=60": {
+   "model": "ironstar:block/cold_reactor_60",
+   "y": 270
+  },
+  "facing=north,part=61": {
+   "model": "ironstar:block/cold_reactor_61"
+  },
+  "facing=east,part=61": {
+   "model": "ironstar:block/cold_reactor_61",
+   "y": 90
+  },
+  "facing=south,part=61": {
+   "model": "ironstar:block/cold_reactor_61",
+   "y": 180
+  },
+  "facing=west,part=61": {
+   "model": "ironstar:block/cold_reactor_61",
+   "y": 270
+  },
+  "facing=north,part=62": {
+   "model": "ironstar:block/cold_reactor_62"
+  },
+  "facing=east,part=62": {
+   "model": "ironstar:block/cold_reactor_62",
+   "y": 90
+  },
+  "facing=south,part=62": {
+   "model": "ironstar:block/cold_reactor_62",
+   "y": 180
+  },
+  "facing=west,part=62": {
+   "model": "ironstar:block/cold_reactor_62",
+   "y": 270
+  },
+  "facing=north,part=63": {
+   "model": "ironstar:block/cold_reactor_63"
+  },
+  "facing=east,part=63": {
+   "model": "ironstar:block/cold_reactor_63",
+   "y": 90
+  },
+  "facing=south,part=63": {
+   "model": "ironstar:block/cold_reactor_63",
+   "y": 180
+  },
+  "facing=west,part=63": {
+   "model": "ironstar:block/cold_reactor_63",
+   "y": 270
+  },
+  "facing=north,part=64": {
+   "model": "ironstar:block/cold_reactor_64"
+  },
+  "facing=east,part=64": {
+   "model": "ironstar:block/cold_reactor_64",
+   "y": 90
+  },
+  "facing=south,part=64": {
+   "model": "ironstar:block/cold_reactor_64",
+   "y": 180
+  },
+  "facing=west,part=64": {
+   "model": "ironstar:block/cold_reactor_64",
+   "y": 270
+  },
+  "facing=north,part=65": {
+   "model": "ironstar:block/cold_reactor_65"
+  },
+  "facing=east,part=65": {
+   "model": "ironstar:block/cold_reactor_65",
+   "y": 90
+  },
+  "facing=south,part=65": {
+   "model": "ironstar:block/cold_reactor_65",
+   "y": 180
+  },
+  "facing=west,part=65": {
+   "model": "ironstar:block/cold_reactor_65",
+   "y": 270
+  },
+  "facing=north,part=66": {
+   "model": "ironstar:block/cold_reactor_66"
+  },
+  "facing=east,part=66": {
+   "model": "ironstar:block/cold_reactor_66",
+   "y": 90
+  },
+  "facing=south,part=66": {
+   "model": "ironstar:block/cold_reactor_66",
+   "y": 180
+  },
+  "facing=west,part=66": {
+   "model": "ironstar:block/cold_reactor_66",
+   "y": 270
+  },
+  "facing=north,part=67": {
+   "model": "ironstar:block/cold_reactor_67"
+  },
+  "facing=east,part=67": {
+   "model": "ironstar:block/cold_reactor_67",
+   "y": 90
+  },
+  "facing=south,part=67": {
+   "model": "ironstar:block/cold_reactor_67",
+   "y": 180
+  },
+  "facing=west,part=67": {
+   "model": "ironstar:block/cold_reactor_67",
+   "y": 270
+  },
+  "facing=north,part=68": {
+   "model": "ironstar:block/cold_reactor_68"
+  },
+  "facing=east,part=68": {
+   "model": "ironstar:block/cold_reactor_68",
+   "y": 90
+  },
+  "facing=south,part=68": {
+   "model": "ironstar:block/cold_reactor_68",
+   "y": 180
+  },
+  "facing=west,part=68": {
+   "model": "ironstar:block/cold_reactor_68",
+   "y": 270
+  },
+  "facing=north,part=69": {
+   "model": "ironstar:block/cold_reactor_69"
+  },
+  "facing=east,part=69": {
+   "model": "ironstar:block/cold_reactor_69",
+   "y": 90
+  },
+  "facing=south,part=69": {
+   "model": "ironstar:block/cold_reactor_69",
+   "y": 180
+  },
+  "facing=west,part=69": {
+   "model": "ironstar:block/cold_reactor_69",
+   "y": 270
+  },
+  "facing=north,part=70": {
+   "model": "ironstar:block/cold_reactor_70"
+  },
+  "facing=east,part=70": {
+   "model": "ironstar:block/cold_reactor_70",
+   "y": 90
+  },
+  "facing=south,part=70": {
+   "model": "ironstar:block/cold_reactor_70",
+   "y": 180
+  },
+  "facing=west,part=70": {
+   "model": "ironstar:block/cold_reactor_70",
+   "y": 270
+  },
+  "facing=north,part=71": {
+   "model": "ironstar:block/cold_reactor_71"
+  },
+  "facing=east,part=71": {
+   "model": "ironstar:block/cold_reactor_71",
+   "y": 90
+  },
+  "facing=south,part=71": {
+   "model": "ironstar:block/cold_reactor_71",
+   "y": 180
+  },
+  "facing=west,part=71": {
+   "model": "ironstar:block/cold_reactor_71",
+   "y": 270
+  },
+  "facing=north,part=72": {
+   "model": "ironstar:block/cold_reactor_72"
+  },
+  "facing=east,part=72": {
+   "model": "ironstar:block/cold_reactor_72",
+   "y": 90
+  },
+  "facing=south,part=72": {
+   "model": "ironstar:block/cold_reactor_72",
+   "y": 180
+  },
+  "facing=west,part=72": {
+   "model": "ironstar:block/cold_reactor_72",
+   "y": 270
+  },
+  "facing=north,part=73": {
+   "model": "ironstar:block/cold_reactor_73"
+  },
+  "facing=east,part=73": {
+   "model": "ironstar:block/cold_reactor_73",
+   "y": 90
+  },
+  "facing=south,part=73": {
+   "model": "ironstar:block/cold_reactor_73",
+   "y": 180
+  },
+  "facing=west,part=73": {
+   "model": "ironstar:block/cold_reactor_73",
+   "y": 270
+  },
+  "facing=north,part=74": {
+   "model": "ironstar:block/cold_reactor_74"
+  },
+  "facing=east,part=74": {
+   "model": "ironstar:block/cold_reactor_74",
+   "y": 90
+  },
+  "facing=south,part=74": {
+   "model": "ironstar:block/cold_reactor_74",
+   "y": 180
+  },
+  "facing=west,part=74": {
+   "model": "ironstar:block/cold_reactor_74",
+   "y": 270
+  },
+  "facing=north,part=75": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=75": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=75": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=75": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=76": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=76": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=76": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=76": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=77": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=77": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=77": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=77": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=78": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=78": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=78": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=78": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=79": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=79": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=79": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=79": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=80": {
+   "model": "ironstar:block/cold_reactor_80"
+  },
+  "facing=east,part=80": {
+   "model": "ironstar:block/cold_reactor_80",
+   "y": 90
+  },
+  "facing=south,part=80": {
+   "model": "ironstar:block/cold_reactor_80",
+   "y": 180
+  },
+  "facing=west,part=80": {
+   "model": "ironstar:block/cold_reactor_80",
+   "y": 270
+  },
+  "facing=north,part=81": {
+   "model": "ironstar:block/cold_reactor_81"
+  },
+  "facing=east,part=81": {
+   "model": "ironstar:block/cold_reactor_81",
+   "y": 90
+  },
+  "facing=south,part=81": {
+   "model": "ironstar:block/cold_reactor_81",
+   "y": 180
+  },
+  "facing=west,part=81": {
+   "model": "ironstar:block/cold_reactor_81",
+   "y": 270
+  },
+  "facing=north,part=82": {
+   "model": "ironstar:block/cold_reactor_82"
+  },
+  "facing=east,part=82": {
+   "model": "ironstar:block/cold_reactor_82",
+   "y": 90
+  },
+  "facing=south,part=82": {
+   "model": "ironstar:block/cold_reactor_82",
+   "y": 180
+  },
+  "facing=west,part=82": {
+   "model": "ironstar:block/cold_reactor_82",
+   "y": 270
+  },
+  "facing=north,part=83": {
+   "model": "ironstar:block/cold_reactor_83"
+  },
+  "facing=east,part=83": {
+   "model": "ironstar:block/cold_reactor_83",
+   "y": 90
+  },
+  "facing=south,part=83": {
+   "model": "ironstar:block/cold_reactor_83",
+   "y": 180
+  },
+  "facing=west,part=83": {
+   "model": "ironstar:block/cold_reactor_83",
+   "y": 270
+  },
+  "facing=north,part=84": {
+   "model": "ironstar:block/cold_reactor_84"
+  },
+  "facing=east,part=84": {
+   "model": "ironstar:block/cold_reactor_84",
+   "y": 90
+  },
+  "facing=south,part=84": {
+   "model": "ironstar:block/cold_reactor_84",
+   "y": 180
+  },
+  "facing=west,part=84": {
+   "model": "ironstar:block/cold_reactor_84",
+   "y": 270
+  },
+  "facing=north,part=85": {
+   "model": "ironstar:block/cold_reactor_85"
+  },
+  "facing=east,part=85": {
+   "model": "ironstar:block/cold_reactor_85",
+   "y": 90
+  },
+  "facing=south,part=85": {
+   "model": "ironstar:block/cold_reactor_85",
+   "y": 180
+  },
+  "facing=west,part=85": {
+   "model": "ironstar:block/cold_reactor_85",
+   "y": 270
+  },
+  "facing=north,part=86": {
+   "model": "ironstar:block/cold_reactor_86"
+  },
+  "facing=east,part=86": {
+   "model": "ironstar:block/cold_reactor_86",
+   "y": 90
+  },
+  "facing=south,part=86": {
+   "model": "ironstar:block/cold_reactor_86",
+   "y": 180
+  },
+  "facing=west,part=86": {
+   "model": "ironstar:block/cold_reactor_86",
+   "y": 270
+  },
+  "facing=north,part=87": {
+   "model": "ironstar:block/cold_reactor_87"
+  },
+  "facing=east,part=87": {
+   "model": "ironstar:block/cold_reactor_87",
+   "y": 90
+  },
+  "facing=south,part=87": {
+   "model": "ironstar:block/cold_reactor_87",
+   "y": 180
+  },
+  "facing=west,part=87": {
+   "model": "ironstar:block/cold_reactor_87",
+   "y": 270
+  },
+  "facing=north,part=88": {
+   "model": "ironstar:block/cold_reactor_88"
+  },
+  "facing=east,part=88": {
+   "model": "ironstar:block/cold_reactor_88",
+   "y": 90
+  },
+  "facing=south,part=88": {
+   "model": "ironstar:block/cold_reactor_88",
+   "y": 180
+  },
+  "facing=west,part=88": {
+   "model": "ironstar:block/cold_reactor_88",
+   "y": 270
+  },
+  "facing=north,part=89": {
+   "model": "ironstar:block/cold_reactor_89"
+  },
+  "facing=east,part=89": {
+   "model": "ironstar:block/cold_reactor_89",
+   "y": 90
+  },
+  "facing=south,part=89": {
+   "model": "ironstar:block/cold_reactor_89",
+   "y": 180
+  },
+  "facing=west,part=89": {
+   "model": "ironstar:block/cold_reactor_89",
+   "y": 270
+  },
+  "facing=north,part=90": {
+   "model": "ironstar:block/cold_reactor_90"
+  },
+  "facing=east,part=90": {
+   "model": "ironstar:block/cold_reactor_90",
+   "y": 90
+  },
+  "facing=south,part=90": {
+   "model": "ironstar:block/cold_reactor_90",
+   "y": 180
+  },
+  "facing=west,part=90": {
+   "model": "ironstar:block/cold_reactor_90",
+   "y": 270
+  },
+  "facing=north,part=91": {
+   "model": "ironstar:block/cold_reactor_91"
+  },
+  "facing=east,part=91": {
+   "model": "ironstar:block/cold_reactor_91",
+   "y": 90
+  },
+  "facing=south,part=91": {
+   "model": "ironstar:block/cold_reactor_91",
+   "y": 180
+  },
+  "facing=west,part=91": {
+   "model": "ironstar:block/cold_reactor_91",
+   "y": 270
+  },
+  "facing=north,part=92": {
+   "model": "ironstar:block/cold_reactor_92"
+  },
+  "facing=east,part=92": {
+   "model": "ironstar:block/cold_reactor_92",
+   "y": 90
+  },
+  "facing=south,part=92": {
+   "model": "ironstar:block/cold_reactor_92",
+   "y": 180
+  },
+  "facing=west,part=92": {
+   "model": "ironstar:block/cold_reactor_92",
+   "y": 270
+  },
+  "facing=north,part=93": {
+   "model": "ironstar:block/cold_reactor_93"
+  },
+  "facing=east,part=93": {
+   "model": "ironstar:block/cold_reactor_93",
+   "y": 90
+  },
+  "facing=south,part=93": {
+   "model": "ironstar:block/cold_reactor_93",
+   "y": 180
+  },
+  "facing=west,part=93": {
+   "model": "ironstar:block/cold_reactor_93",
+   "y": 270
+  },
+  "facing=north,part=94": {
+   "model": "ironstar:block/cold_reactor_94"
+  },
+  "facing=east,part=94": {
+   "model": "ironstar:block/cold_reactor_94",
+   "y": 90
+  },
+  "facing=south,part=94": {
+   "model": "ironstar:block/cold_reactor_94",
+   "y": 180
+  },
+  "facing=west,part=94": {
+   "model": "ironstar:block/cold_reactor_94",
+   "y": 270
+  },
+  "facing=north,part=95": {
+   "model": "ironstar:block/cold_reactor_95"
+  },
+  "facing=east,part=95": {
+   "model": "ironstar:block/cold_reactor_95",
+   "y": 90
+  },
+  "facing=south,part=95": {
+   "model": "ironstar:block/cold_reactor_95",
+   "y": 180
+  },
+  "facing=west,part=95": {
+   "model": "ironstar:block/cold_reactor_95",
+   "y": 270
+  },
+  "facing=north,part=96": {
+   "model": "ironstar:block/cold_reactor_96"
+  },
+  "facing=east,part=96": {
+   "model": "ironstar:block/cold_reactor_96",
+   "y": 90
+  },
+  "facing=south,part=96": {
+   "model": "ironstar:block/cold_reactor_96",
+   "y": 180
+  },
+  "facing=west,part=96": {
+   "model": "ironstar:block/cold_reactor_96",
+   "y": 270
+  },
+  "facing=north,part=97": {
+   "model": "ironstar:block/cold_reactor_97"
+  },
+  "facing=east,part=97": {
+   "model": "ironstar:block/cold_reactor_97",
+   "y": 90
+  },
+  "facing=south,part=97": {
+   "model": "ironstar:block/cold_reactor_97",
+   "y": 180
+  },
+  "facing=west,part=97": {
+   "model": "ironstar:block/cold_reactor_97",
+   "y": 270
+  },
+  "facing=north,part=98": {
+   "model": "ironstar:block/cold_reactor_98"
+  },
+  "facing=east,part=98": {
+   "model": "ironstar:block/cold_reactor_98",
+   "y": 90
+  },
+  "facing=south,part=98": {
+   "model": "ironstar:block/cold_reactor_98",
+   "y": 180
+  },
+  "facing=west,part=98": {
+   "model": "ironstar:block/cold_reactor_98",
+   "y": 270
+  },
+  "facing=north,part=99": {
+   "model": "ironstar:block/cold_reactor_99"
+  },
+  "facing=east,part=99": {
+   "model": "ironstar:block/cold_reactor_99",
+   "y": 90
+  },
+  "facing=south,part=99": {
+   "model": "ironstar:block/cold_reactor_99",
+   "y": 180
+  },
+  "facing=west,part=99": {
+   "model": "ironstar:block/cold_reactor_99",
+   "y": 270
+  },
+  "facing=north,part=100": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=100": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=100": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=100": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=101": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=101": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=101": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=101": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=102": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=102": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=102": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=102": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=103": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=103": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=103": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=103": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=104": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=104": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=104": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=104": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=105": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=105": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=105": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=105": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=106": {
+   "model": "ironstar:block/cold_reactor_106"
+  },
+  "facing=east,part=106": {
+   "model": "ironstar:block/cold_reactor_106",
+   "y": 90
+  },
+  "facing=south,part=106": {
+   "model": "ironstar:block/cold_reactor_106",
+   "y": 180
+  },
+  "facing=west,part=106": {
+   "model": "ironstar:block/cold_reactor_106",
+   "y": 270
+  },
+  "facing=north,part=107": {
+   "model": "ironstar:block/cold_reactor_107"
+  },
+  "facing=east,part=107": {
+   "model": "ironstar:block/cold_reactor_107",
+   "y": 90
+  },
+  "facing=south,part=107": {
+   "model": "ironstar:block/cold_reactor_107",
+   "y": 180
+  },
+  "facing=west,part=107": {
+   "model": "ironstar:block/cold_reactor_107",
+   "y": 270
+  },
+  "facing=north,part=108": {
+   "model": "ironstar:block/cold_reactor_108"
+  },
+  "facing=east,part=108": {
+   "model": "ironstar:block/cold_reactor_108",
+   "y": 90
+  },
+  "facing=south,part=108": {
+   "model": "ironstar:block/cold_reactor_108",
+   "y": 180
+  },
+  "facing=west,part=108": {
+   "model": "ironstar:block/cold_reactor_108",
+   "y": 270
+  },
+  "facing=north,part=109": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=109": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=109": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=109": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=110": {
+   "model": "ironstar:block/cold_reactor_110"
+  },
+  "facing=east,part=110": {
+   "model": "ironstar:block/cold_reactor_110",
+   "y": 90
+  },
+  "facing=south,part=110": {
+   "model": "ironstar:block/cold_reactor_110",
+   "y": 180
+  },
+  "facing=west,part=110": {
+   "model": "ironstar:block/cold_reactor_110",
+   "y": 270
+  },
+  "facing=north,part=111": {
+   "model": "ironstar:block/cold_reactor_111"
+  },
+  "facing=east,part=111": {
+   "model": "ironstar:block/cold_reactor_111",
+   "y": 90
+  },
+  "facing=south,part=111": {
+   "model": "ironstar:block/cold_reactor_111",
+   "y": 180
+  },
+  "facing=west,part=111": {
+   "model": "ironstar:block/cold_reactor_111",
+   "y": 270
+  },
+  "facing=north,part=112": {
+   "model": "ironstar:block/cold_reactor_112"
+  },
+  "facing=east,part=112": {
+   "model": "ironstar:block/cold_reactor_112",
+   "y": 90
+  },
+  "facing=south,part=112": {
+   "model": "ironstar:block/cold_reactor_112",
+   "y": 180
+  },
+  "facing=west,part=112": {
+   "model": "ironstar:block/cold_reactor_112",
+   "y": 270
+  },
+  "facing=north,part=113": {
+   "model": "ironstar:block/cold_reactor_113"
+  },
+  "facing=east,part=113": {
+   "model": "ironstar:block/cold_reactor_113",
+   "y": 90
+  },
+  "facing=south,part=113": {
+   "model": "ironstar:block/cold_reactor_113",
+   "y": 180
+  },
+  "facing=west,part=113": {
+   "model": "ironstar:block/cold_reactor_113",
+   "y": 270
+  },
+  "facing=north,part=114": {
+   "model": "ironstar:block/cold_reactor_114"
+  },
+  "facing=east,part=114": {
+   "model": "ironstar:block/cold_reactor_114",
+   "y": 90
+  },
+  "facing=south,part=114": {
+   "model": "ironstar:block/cold_reactor_114",
+   "y": 180
+  },
+  "facing=west,part=114": {
+   "model": "ironstar:block/cold_reactor_114",
+   "y": 270
+  },
+  "facing=north,part=115": {
+   "model": "ironstar:block/cold_reactor_115"
+  },
+  "facing=east,part=115": {
+   "model": "ironstar:block/cold_reactor_115",
+   "y": 90
+  },
+  "facing=south,part=115": {
+   "model": "ironstar:block/cold_reactor_115",
+   "y": 180
+  },
+  "facing=west,part=115": {
+   "model": "ironstar:block/cold_reactor_115",
+   "y": 270
+  },
+  "facing=north,part=116": {
+   "model": "ironstar:block/cold_reactor_116"
+  },
+  "facing=east,part=116": {
+   "model": "ironstar:block/cold_reactor_116",
+   "y": 90
+  },
+  "facing=south,part=116": {
+   "model": "ironstar:block/cold_reactor_116",
+   "y": 180
+  },
+  "facing=west,part=116": {
+   "model": "ironstar:block/cold_reactor_116",
+   "y": 270
+  },
+  "facing=north,part=117": {
+   "model": "ironstar:block/cold_reactor_117"
+  },
+  "facing=east,part=117": {
+   "model": "ironstar:block/cold_reactor_117",
+   "y": 90
+  },
+  "facing=south,part=117": {
+   "model": "ironstar:block/cold_reactor_117",
+   "y": 180
+  },
+  "facing=west,part=117": {
+   "model": "ironstar:block/cold_reactor_117",
+   "y": 270
+  },
+  "facing=north,part=118": {
+   "model": "ironstar:block/cold_reactor_118"
+  },
+  "facing=east,part=118": {
+   "model": "ironstar:block/cold_reactor_118",
+   "y": 90
+  },
+  "facing=south,part=118": {
+   "model": "ironstar:block/cold_reactor_118",
+   "y": 180
+  },
+  "facing=west,part=118": {
+   "model": "ironstar:block/cold_reactor_118",
+   "y": 270
+  },
+  "facing=north,part=119": {
+   "model": "ironstar:block/cold_reactor_119"
+  },
+  "facing=east,part=119": {
+   "model": "ironstar:block/cold_reactor_119",
+   "y": 90
+  },
+  "facing=south,part=119": {
+   "model": "ironstar:block/cold_reactor_119",
+   "y": 180
+  },
+  "facing=west,part=119": {
+   "model": "ironstar:block/cold_reactor_119",
+   "y": 270
+  },
+  "facing=north,part=120": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=120": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=120": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=120": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  },
+  "facing=north,part=121": {
+   "model": "ironstar:block/cold_reactor_121"
+  },
+  "facing=east,part=121": {
+   "model": "ironstar:block/cold_reactor_121",
+   "y": 90
+  },
+  "facing=south,part=121": {
+   "model": "ironstar:block/cold_reactor_121",
+   "y": 180
+  },
+  "facing=west,part=121": {
+   "model": "ironstar:block/cold_reactor_121",
+   "y": 270
+  },
+  "facing=north,part=122": {
+   "model": "ironstar:block/cold_reactor_122"
+  },
+  "facing=east,part=122": {
+   "model": "ironstar:block/cold_reactor_122",
+   "y": 90
+  },
+  "facing=south,part=122": {
+   "model": "ironstar:block/cold_reactor_122",
+   "y": 180
+  },
+  "facing=west,part=122": {
+   "model": "ironstar:block/cold_reactor_122",
+   "y": 270
+  },
+  "facing=north,part=123": {
+   "model": "ironstar:block/cold_reactor_123"
+  },
+  "facing=east,part=123": {
+   "model": "ironstar:block/cold_reactor_123",
+   "y": 90
+  },
+  "facing=south,part=123": {
+   "model": "ironstar:block/cold_reactor_123",
+   "y": 180
+  },
+  "facing=west,part=123": {
+   "model": "ironstar:block/cold_reactor_123",
+   "y": 270
+  },
+  "facing=north,part=124": {
+   "model": "ironstar:block/rig_none"
+  },
+  "facing=east,part=124": {
+   "model": "ironstar:block/rig_none",
+   "y": 90
+  },
+  "facing=south,part=124": {
+   "model": "ironstar:block/rig_none",
+   "y": 180
+  },
+  "facing=west,part=124": {
+   "model": "ironstar:block/rig_none",
+   "y": 270
+  }
+ }
+}

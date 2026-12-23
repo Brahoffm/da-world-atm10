@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "item": "ironstar:cinder",
+   "count": 2
+  },
+  {
+   "item": "minecraft:clay_ball",
+   "count": 2
+  },
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 1
+  }
+ ],
+ "time": 240,
+ "result": {
+  "id": "ironstar:cinder_bricks",
+  "count": 4
+ }
+}

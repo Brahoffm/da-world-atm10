@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/inner_stairs",
+ "textures": {
+  "bottom": "ironstar:block/rigsteel_panel",
+  "side": "ironstar:block/rigsteel_panel",
+  "top": "ironstar:block/rigsteel_panel"
+ }
+}

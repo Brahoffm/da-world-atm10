@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:smelting",
+ "category": "blocks",
+ "ingredient": {
+  "item": "ironstar:cinder_bricks"
+ },
+ "result": {
+  "id": "ironstar:cracked_cinder_brick"
+ },
+ "experience": 0.1,
+ "cookingtime": 200
+}

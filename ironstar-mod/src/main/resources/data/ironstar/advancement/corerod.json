@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:core_rod"
+  },
+  "title": {
+   "translate": "advancement.ironstar.corerod"
+  },
+  "description": {
+   "translate": "advancement.ironstar.corerod.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "core_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:core_rod"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:coreglass"
+}

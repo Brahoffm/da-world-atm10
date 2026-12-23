@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CGC",
+  "CAC",
+  "CRC"
+ ],
+ "key": {
+  "C": {
+   "tag": "c:ingots/copper"
+  },
+  "G": {
+   "tag": "c:glass_blocks/colorless"
+  },
+  "A": {
+   "tag": "c:gems/amethyst"
+  },
+  "R": {
+   "tag": "c:dusts/redstone"
+  }
+ },
+ "result": {
+  "id": "ironstar:hand_scanner",
+  "count": 1
+ }
+}

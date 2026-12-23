@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:fault_fuel_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.faultfuel"
+  },
+  "description": {
+   "translate": "advancement.ironstar.faultfuel.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "fault_fuel_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:fault_fuel_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:faultlight"
+}

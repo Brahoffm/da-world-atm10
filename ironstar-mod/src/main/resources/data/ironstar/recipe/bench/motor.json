@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:wires/seepcopper",
+   "count": 6
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 1
+  },
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/iron",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:motor",
+  "count": 1
+ }
+}

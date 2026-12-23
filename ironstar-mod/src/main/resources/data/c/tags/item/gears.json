@@ -1,0 +1,21 @@
+{
+ "values": [
+  "#c:gears/ferrotite",
+  "#c:gears/seepcopper",
+  "#c:gears/rigsteel",
+  "#c:gears/chimegold",
+  "#c:gears/blackbrass",
+  "#c:gears/pressium",
+  "#c:gears/pressteel",
+  "#c:gears/saltsteel",
+  "#c:gears/bellsteel",
+  "#c:gears/cindersteel",
+  "#c:gears/nightcopper",
+  "#c:gears/nightsteel",
+  "#c:gears/shadesteel",
+  "#c:gears/tidesteel",
+  "#c:gears/beltium",
+  "#c:gears/skysteel",
+  "#c:gears/faultsteel"
+ ]
+}

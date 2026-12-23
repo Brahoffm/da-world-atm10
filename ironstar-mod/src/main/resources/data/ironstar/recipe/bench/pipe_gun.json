@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/pressteel",
+   "count": 3
+  },
+  {
+   "item": "ironstar:high_pressure_pipe",
+   "count": 1
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 1
+  },
+  {
+   "item": "ironstar:valve_board",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:pipe_gun",
+  "count": 1
+ }
+}

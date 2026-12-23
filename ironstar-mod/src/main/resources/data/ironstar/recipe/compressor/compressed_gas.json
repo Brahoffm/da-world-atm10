@@ -1,0 +1,15 @@
+{
+ "type": "ironstar:compressor",
+ "in": [],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:natural_gas",
+   "amount": 2000
+  }
+ ],
+ "pours": {
+  "id": "ironstar:compressed_gas",
+  "amount": 1000
+ }
+}

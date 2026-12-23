@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:gems/star_shard",
+   "count": 2
+  },
+  {
+   "item": "ironstar:singing_quartz",
+   "count": 2
+  },
+  {
+   "item": "ironstar:hum_chip",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:signal_crystal",
+  "count": 2
+ }
+}

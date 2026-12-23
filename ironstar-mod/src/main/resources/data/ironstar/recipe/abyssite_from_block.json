@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:abyssite_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:abyssite",
+  "count": 9
+ }
+}

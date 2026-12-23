@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/corestone_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/corestone_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/corestone"
+  }
+ }
+}

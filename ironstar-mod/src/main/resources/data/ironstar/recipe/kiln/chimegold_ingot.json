@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "tag": "c:ingots/gold",
+   "count": 2
+  },
+  {
+   "item": "ironstar:singing_quartz",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 1
+  }
+ ],
+ "time": 240,
+ "result": {
+  "id": "ironstar:chimegold_ingot",
+  "count": 2
+ }
+}

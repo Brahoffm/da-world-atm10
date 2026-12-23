@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:air_maker"
+  },
+  "title": {
+   "translate": "advancement.ironstar.air"
+  },
+  "description": {
+   "translate": "advancement.ironstar.air.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "air_maker": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:air_maker"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:star"
+}

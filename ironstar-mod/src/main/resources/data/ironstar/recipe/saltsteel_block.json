@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/saltsteel"
+  }
+ },
+ "result": {
+  "id": "ironstar:saltsteel_block",
+  "count": 1
+ }
+}

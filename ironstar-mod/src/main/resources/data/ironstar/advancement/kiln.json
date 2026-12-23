@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:field_kiln"
+  },
+  "title": {
+   "translate": "advancement.ironstar.kiln"
+  },
+  "description": {
+   "translate": "advancement.ironstar.kiln.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "field_kiln": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:field_kiln"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:seal"
+}

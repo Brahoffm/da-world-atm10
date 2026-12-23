@@ -1,0 +1,89 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "ironstar:block/bog_bricks",
+  "p": "ironstar:block/kiln_plate",
+  "k": "ironstar:block/kiln_bricks",
+  "b": "ironstar:block/kiln_band",
+  "c": "ironstar:block/kiln_copper",
+  "f": "ironstar:block/kiln_flue",
+  "t": "ironstar:block/kiln_tube",
+  "v": "ironstar:block/kiln_vent"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    1,
+    16
+   ],
+   "faces": {
+    "up": {
+     "texture": "#b"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    1,
+    0
+   ],
+   "to": [
+    16,
+    11,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#k"
+    },
+    "up": {
+     "texture": "#k"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    11,
+    0
+   ],
+   "to": [
+    16,
+    13,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#c"
+    },
+    "up": {
+     "texture": "#c"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    13,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#k"
+    }
+   }
+  }
+ ]
+}

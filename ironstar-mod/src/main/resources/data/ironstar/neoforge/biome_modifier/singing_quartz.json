@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#minecraft:is_overworld",
+ "features": "ironstar:singing_quartz",
+ "step": "underground_decoration"
+}

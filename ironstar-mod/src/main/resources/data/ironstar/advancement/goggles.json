@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:night_goggles"
+  },
+  "title": {
+   "translate": "advancement.ironstar.goggles"
+  },
+  "description": {
+   "translate": "advancement.ironstar.goggles.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "night_goggles": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:night_goggles"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:suit"
+}

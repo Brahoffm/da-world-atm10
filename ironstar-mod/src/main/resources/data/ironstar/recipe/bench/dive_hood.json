@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 4
+  },
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 2
+  },
+  {
+   "item": "ironstar:gloamglass",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:dive_hood",
+  "count": 1
+ }
+}

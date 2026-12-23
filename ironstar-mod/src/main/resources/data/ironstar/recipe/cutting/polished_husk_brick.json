@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:husk_bricks"
+ },
+ "result": {
+  "id": "ironstar:polished_husk_brick",
+  "count": 1
+ }
+}

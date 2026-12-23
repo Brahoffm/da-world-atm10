@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:crude_oil_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.crude"
+  },
+  "description": {
+   "translate": "advancement.ironstar.crude.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "crude_oil_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:crude_oil_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:mud"
+}

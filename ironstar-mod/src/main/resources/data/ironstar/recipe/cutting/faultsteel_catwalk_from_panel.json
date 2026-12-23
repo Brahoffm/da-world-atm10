@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:faultsteel_panel"
+ },
+ "result": {
+  "id": "ironstar:faultsteel_catwalk",
+  "count": 2
+ }
+}

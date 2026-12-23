@@ -1,0 +1,87 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:water_sieve"
+  },
+  "title": {
+   "translate": "advancement.ironstar.supplies7"
+  },
+  "description": {
+   "translate": "advancement.ironstar.supplies7.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "water_sieve": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:water_sieve"
+     }
+    ]
+   }
+  },
+  "sand_binder": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:sand_binder"
+     }
+    ]
+   }
+  },
+  "burner_tip": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:burner_tip"
+     }
+    ]
+   }
+  },
+  "quake_roll": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:quake_roll"
+     }
+    ]
+   }
+  },
+  "valve_spring": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:valve_spring"
+     }
+    ]
+   }
+  },
+  "waking_salt": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:waking_salt"
+     }
+    ]
+   }
+  },
+  "light_prism": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:light_prism"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:pad"
+}

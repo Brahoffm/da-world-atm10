@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:upgrade_blank",
+   "count": 1
+  },
+  {
+   "item": "ironstar:dusk_wafer",
+   "count": 2
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:duskwater",
+   "amount": 500
+  }
+ ],
+ "result": {
+  "id": "ironstar:overclock_upgrade",
+  "count": 1
+ }
+}

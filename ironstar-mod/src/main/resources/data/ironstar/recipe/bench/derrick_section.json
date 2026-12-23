@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 1
+  },
+  {
+   "item": "ironstar:steel_truss",
+   "count": 8
+  },
+  {
+   "tag": "c:rods/pressteel",
+   "count": 4
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:derrick_section",
+  "count": 2
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:wire_mill",
+ "in": [
+  {
+   "tag": "c:ingots/chimegold",
+   "count": 1
+  }
+ ],
+ "time": 100,
+ "result": {
+  "id": "ironstar:chimegold_contact",
+  "count": 4
+ }
+}

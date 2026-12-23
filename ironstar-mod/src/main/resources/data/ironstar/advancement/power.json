@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:burner_generator"
+  },
+  "title": {
+   "translate": "advancement.ironstar.power"
+  },
+  "description": {
+   "translate": "advancement.ironstar.power.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "burner_generator": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:burner_generator"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:circuit"
+}

@@ -1,0 +1,21 @@
+{
+ "values": [
+  "ironstar:spent_rod",
+  "ironstar:used_bucket_teeth",
+  "ironstar:used_air_canister",
+  "ironstar:used_coolant_pack",
+  "ironstar:used_sorting_screen",
+  "ironstar:used_crusher_jaw",
+  "ironstar:used_weld_rods",
+  "ironstar:used_signal_crystal",
+  "ironstar:used_core_filter",
+  "ironstar:used_perforator",
+  "ironstar:used_water_sieve",
+  "ironstar:used_sand_binder",
+  "ironstar:used_burner_tip",
+  "ironstar:used_quake_roll",
+  "ironstar:used_valve_spring",
+  "ironstar:used_waking_salt",
+  "ironstar:used_light_prism"
+ ]
+}

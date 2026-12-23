@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_water_sieve",
+   "count": 1
+  },
+  {
+   "tag": "c:wires/rigsteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:water_sieve",
+  "count": 1
+ }
+}

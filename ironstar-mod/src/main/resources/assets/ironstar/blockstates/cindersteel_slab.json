@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/cindersteel_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/cindersteel_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/cindersteel_panel"
+  }
+ }
+}

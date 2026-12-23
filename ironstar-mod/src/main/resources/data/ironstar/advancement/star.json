@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:star_shard"
+  },
+  "title": {
+   "translate": "advancement.ironstar.star"
+  },
+  "description": {
+   "translate": "advancement.ironstar.star.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "star_shard": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:star_shard"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:belt"
+}

@@ -1,0 +1,25 @@
+{
+ "type": "ironstar:ore_washer",
+ "time": 80,
+ "in": [
+  {
+   "tag": "c:gravels",
+   "count": 1
+  }
+ ],
+ "liquids": [
+  {
+   "fluid": "minecraft:water",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "minecraft:flint",
+  "count": 1
+ },
+ "extra": {
+  "id": "ironstar:iron_dust",
+  "count": 1
+ },
+ "chance": 0.1
+}

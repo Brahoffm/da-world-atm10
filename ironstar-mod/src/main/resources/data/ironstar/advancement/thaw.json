@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:thermal_lance"
+  },
+  "title": {
+   "translate": "advancement.ironstar.thaw"
+  },
+  "description": {
+   "translate": "advancement.ironstar.thaw.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "thermal_lance": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:thermal_lance"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:reactor"
+}

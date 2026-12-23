@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 1
+  },
+  {
+   "tag": "c:plates/ferrotite",
+   "count": 2
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 1
+  },
+  {
+   "item": "ironstar:seep_bucket",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:pressure_gauge",
+  "count": 1
+ }
+}

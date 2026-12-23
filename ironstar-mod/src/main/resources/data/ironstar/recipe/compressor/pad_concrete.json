@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:compressor",
+ "in": [
+  {
+   "item": "ironstar:husk_concrete",
+   "count": 4
+  },
+  {
+   "tag": "c:gravels",
+   "count": 4
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "minecraft:water",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:pad_concrete",
+  "count": 8
+ }
+}

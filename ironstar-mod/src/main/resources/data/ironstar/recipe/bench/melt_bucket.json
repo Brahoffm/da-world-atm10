@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/cindersteel",
+   "count": 3
+  },
+  {
+   "item": "ironstar:cinder_bricks",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:melt_bucket",
+  "count": 1
+ }
+}

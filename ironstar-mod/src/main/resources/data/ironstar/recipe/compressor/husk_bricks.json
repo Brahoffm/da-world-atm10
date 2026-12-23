@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:compressor",
+ "in": [
+  {
+   "item": "ironstar:husk",
+   "count": 1
+  },
+  {
+   "item": "ironstar:tar_resin",
+   "count": 1
+  },
+  {
+   "item": "minecraft:clay_ball",
+   "count": 4
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:husk_bricks",
+  "count": 2
+ }
+}

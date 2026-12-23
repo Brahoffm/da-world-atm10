@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/tarcrete_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/tarcrete_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/tarcrete"
+  }
+ }
+}

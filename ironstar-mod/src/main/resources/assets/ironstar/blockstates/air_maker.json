@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "lit=false": {
+   "model": "ironstar:block/air_maker"
+  },
+  "lit=true": {
+   "model": "ironstar:block/air_maker_on"
+  }
+ }
+}

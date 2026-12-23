@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:memory_chip",
+   "count": 1
+  },
+  {
+   "item": "ironstar:rigplast",
+   "count": 2
+  },
+  {
+   "item": "ironstar:insulated_wire",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:memory_card",
+  "count": 1
+ }
+}

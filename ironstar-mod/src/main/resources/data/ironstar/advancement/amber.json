@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:deep_amber"
+  },
+  "title": {
+   "translate": "advancement.ironstar.amber"
+  },
+  "description": {
+   "translate": "advancement.ironstar.amber.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "deep_amber": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:deep_amber"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:mud"
+}

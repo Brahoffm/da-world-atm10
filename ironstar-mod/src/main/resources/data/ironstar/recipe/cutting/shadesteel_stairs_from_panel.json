@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:shadesteel_panel"
+ },
+ "result": {
+  "id": "ironstar:shadesteel_stairs",
+  "count": 1
+ }
+}

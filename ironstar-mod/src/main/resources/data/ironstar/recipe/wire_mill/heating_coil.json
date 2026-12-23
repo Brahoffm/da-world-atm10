@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:wire_mill",
+ "in": [
+  {
+   "tag": "c:ingots/blackbrass",
+   "count": 2
+  },
+  {
+   "tag": "c:gems/quartz",
+   "count": 2
+  },
+  {
+   "item": "ironstar:tar_resin",
+   "count": 1
+  }
+ ],
+ "time": 100,
+ "result": {
+  "id": "ironstar:heating_coil",
+  "count": 2
+ }
+}

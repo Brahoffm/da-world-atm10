@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/beltium"
+ },
+ "result": {
+  "id": "ironstar:beltium_beam",
+  "count": 4
+ }
+}

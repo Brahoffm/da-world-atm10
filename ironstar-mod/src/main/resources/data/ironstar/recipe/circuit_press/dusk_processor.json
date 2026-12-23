@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:dusk_wafer",
+   "count": 1
+  },
+  {
+   "item": "ironstar:memory_chip",
+   "count": 1
+  },
+  {
+   "item": "ironstar:pressure_circuit",
+   "count": 1
+  },
+  {
+   "tag": "c:wires/nightcopper",
+   "count": 3
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:dusk_processor",
+  "count": 1
+ }
+}

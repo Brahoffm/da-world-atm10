@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/ferrotite"
+ },
+ "result": {
+  "id": "ironstar:ferrotite_hatch",
+  "count": 2
+ }
+}

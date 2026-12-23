@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:tar_resin",
+   "count": 1
+  },
+  {
+   "tag": "c:leathers",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:seal",
+  "count": 4
+ }
+}

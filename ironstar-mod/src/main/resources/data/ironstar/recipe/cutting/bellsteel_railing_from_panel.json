@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:bellsteel_panel"
+ },
+ "result": {
+  "id": "ironstar:bellsteel_railing",
+  "count": 2
+ }
+}

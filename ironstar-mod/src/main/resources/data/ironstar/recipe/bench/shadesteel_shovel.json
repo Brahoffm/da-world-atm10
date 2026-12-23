@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seep_diamond",
+   "count": 1
+  },
+  {
+   "item": "ironstar:dusk_processor",
+   "count": 1
+  },
+  {
+   "tag": "c:rods/nightsteel",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:shadesteel_shovel",
+  "count": 1
+ }
+}

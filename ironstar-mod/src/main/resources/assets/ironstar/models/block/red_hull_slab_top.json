@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/slab_top",
+ "textures": {
+  "bottom": "ironstar:block/red_hull",
+  "top": "ironstar:block/red_hull",
+  "side": "ironstar:block/red_hull"
+ }
+}

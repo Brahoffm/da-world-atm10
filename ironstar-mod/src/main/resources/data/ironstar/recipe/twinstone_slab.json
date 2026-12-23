@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:twinstone"
+  }
+ },
+ "result": {
+  "id": "ironstar:twinstone_slab",
+  "count": 6
+ }
+}

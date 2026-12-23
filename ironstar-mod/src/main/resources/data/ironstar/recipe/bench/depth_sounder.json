@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:seismic_sensor",
+   "count": 2
+  },
+  {
+   "item": "ironstar:pressure_circuit",
+   "count": 1
+  },
+  {
+   "item": "ironstar:rigplast",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:depth_sounder",
+  "count": 1
+ }
+}

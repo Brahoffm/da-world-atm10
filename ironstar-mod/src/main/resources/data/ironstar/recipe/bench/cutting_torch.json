@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:pipe",
+   "count": 2
+  },
+  {
+   "tag": "c:coal_coke",
+   "count": 4
+  },
+  {
+   "item": "minecraft:blaze_powder",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:cutting_torch",
+  "count": 1
+ }
+}

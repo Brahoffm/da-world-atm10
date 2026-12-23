@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:steel_hull",
+   "count": 1
+  },
+  {
+   "item": "ironstar:amberglass",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/redstone",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:warning_light",
+  "count": 2
+ }
+}

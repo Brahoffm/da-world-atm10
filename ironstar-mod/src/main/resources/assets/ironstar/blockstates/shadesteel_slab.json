@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/shadesteel_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/shadesteel_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/shadesteel_panel"
+  }
+ }
+}

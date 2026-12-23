@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/pressteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 2
+  },
+  {
+   "item": "ironstar:chimegold_contact",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:high_pressure_pipe",
+  "count": 4
+ }
+}

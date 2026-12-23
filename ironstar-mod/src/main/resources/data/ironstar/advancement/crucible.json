@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:seep_crucible"
+  },
+  "title": {
+   "translate": "advancement.ironstar.crucible"
+  },
+  "description": {
+   "translate": "advancement.ironstar.crucible.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "seep_crucible": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:seep_crucible"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:seep"
+}

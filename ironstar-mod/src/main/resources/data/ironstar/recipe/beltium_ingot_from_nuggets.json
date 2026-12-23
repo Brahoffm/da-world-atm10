@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:nuggets/beltium"
+  }
+ },
+ "result": {
+  "id": "ironstar:beltium_ingot",
+  "count": 1
+ }
+}

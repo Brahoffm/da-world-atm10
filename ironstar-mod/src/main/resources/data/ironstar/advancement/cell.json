@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:battery_bank"
+  },
+  "title": {
+   "translate": "advancement.ironstar.cell"
+  },
+  "description": {
+   "translate": "advancement.ironstar.cell.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "battery_bank": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:battery_bank"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:clearseep"
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:gloamglass",
+   "count": 2
+  },
+  {
+   "item": "ironstar:dusk_wafer",
+   "count": 1
+  },
+  {
+   "tag": "c:leathers",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:night_goggles",
+  "count": 1
+ }
+}

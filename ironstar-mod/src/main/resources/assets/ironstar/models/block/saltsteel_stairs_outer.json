@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/outer_stairs",
+ "textures": {
+  "bottom": "ironstar:block/saltsteel_panel",
+  "side": "ironstar:block/saltsteel_panel",
+  "top": "ironstar:block/saltsteel_panel"
+ }
+}

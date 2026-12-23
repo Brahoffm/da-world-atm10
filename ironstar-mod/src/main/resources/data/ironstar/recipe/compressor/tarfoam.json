@@ -1,0 +1,20 @@
+{
+ "type": "ironstar:compressor",
+ "in": [
+  {
+   "item": "ironstar:tar_resin",
+   "count": 2
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:lift_gas",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:tarfoam",
+  "count": 4
+ }
+}

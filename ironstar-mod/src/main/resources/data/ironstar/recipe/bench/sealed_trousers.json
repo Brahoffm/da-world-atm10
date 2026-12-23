@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 5
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:sealed_trousers",
+  "count": 1
+ }
+}

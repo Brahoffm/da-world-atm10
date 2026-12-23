@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/pressteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 1
+  },
+  {
+   "item": "ironstar:heavy_tar_bucket",
+   "count": 1
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:hydraulic_piston",
+  "count": 2
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PBP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:tidesteel_panel"
+  },
+  "B": {
+   "item": "ironstar:boglight"
+  }
+ },
+ "result": {
+  "id": "ironstar:tidesteel_lamp",
+  "count": 4
+ }
+}

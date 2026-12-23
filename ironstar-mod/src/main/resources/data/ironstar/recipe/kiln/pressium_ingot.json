@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "item": "ironstar:pressium_ore",
+   "count": 1
+  },
+  {
+   "tag": "c:coal_coke",
+   "count": 1
+  }
+ ],
+ "time": 240,
+ "liquids": [
+  {
+   "fluid": "ironstar:bite",
+   "amount": 125
+  }
+ ],
+ "result": {
+  "id": "ironstar:pressium_ingot",
+  "count": 1
+ }
+}

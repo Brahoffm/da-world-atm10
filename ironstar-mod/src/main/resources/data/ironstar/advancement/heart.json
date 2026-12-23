@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:abyssal_heart"
+  },
+  "title": {
+   "translate": "advancement.ironstar.heart"
+  },
+  "description": {
+   "translate": "advancement.ironstar.heart.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "abyssal_heart": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:abyssal_heart"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:leviathan"
+}

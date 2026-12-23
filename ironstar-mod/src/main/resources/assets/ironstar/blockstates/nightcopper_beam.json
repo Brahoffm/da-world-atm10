@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "ironstar:block/nightcopper_beam"
+  },
+  "axis=x": {
+   "model": "ironstar:block/nightcopper_beam",
+   "x": 90,
+   "y": 90
+  },
+  "axis=z": {
+   "model": "ironstar:block/nightcopper_beam",
+   "x": 90
+  }
+ }
+}

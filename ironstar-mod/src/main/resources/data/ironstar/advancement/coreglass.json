@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:coreglass"
+  },
+  "title": {
+   "translate": "advancement.ironstar.coreglass"
+  },
+  "description": {
+   "translate": "advancement.ironstar.coreglass.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "coreglass": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:coreglass"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:worldeater"
+}

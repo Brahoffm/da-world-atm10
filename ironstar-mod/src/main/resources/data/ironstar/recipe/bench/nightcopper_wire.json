@@ -1,0 +1,15 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "hammer": true,
+ "in": [
+  {
+   "tag": "c:ingots/nightcopper",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:nightcopper_wire",
+  "count": 3
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "K": "ironstar:block/m_cind",
+  "n": "ironstar:block/m_night"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    4.62,
+    0
+   ],
+   "to": [
+    8,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0.0,
+      16,
+      11.379999999999999
+     ],
+     "texture": "#K"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      8,
+      16
+     ],
+     "texture": "#K"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    3.32,
+    4.62,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      11.379999999999999,
+      16,
+      16
+     ],
+     "texture": "#K"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      3.3200000000000003,
+      16
+     ],
+     "texture": "#K"
+    }
+   }
+  },
+  {
+   "from": [
+    15.852,
+    0,
+    12.712
+   ],
+   "to": [
+    16,
+    16,
+    15.912
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12.711664330641725,
+      0,
+      15.911664330641727,
+      16
+     ],
+     "texture": "#n"
+    },
+    "north": {
+     "uv": [
+      15.852013750354935,
+      0,
+      16.0,
+      16
+     ],
+     "texture": "#n"
+    },
+    "south": {
+     "uv": [
+      15.852013750354935,
+      0,
+      16.0,
+      16
+     ],
+     "texture": "#n"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "ironstar:block/hand_crusher"
+  },
+  "facing=east": {
+   "model": "ironstar:block/hand_crusher",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "ironstar:block/hand_crusher",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "ironstar:block/hand_crusher",
+   "y": 270
+  }
+ }
+}

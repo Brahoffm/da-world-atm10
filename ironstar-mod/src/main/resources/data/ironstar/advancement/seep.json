@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:seep_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.seep"
+  },
+  "description": {
+   "translate": "advancement.ironstar.seep.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "seep_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:seep_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:root"
+}

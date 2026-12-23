@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 6,
+ "in": [
+  {
+   "item": "minecraft:clay",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "minecraft:clay_ball",
+  "count": 4
+ }
+}

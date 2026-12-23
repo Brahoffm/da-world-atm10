@@ -1,0 +1,19 @@
+{
+ "type": "ironstar:powered_crusher",
+ "time": 160,
+ "in": [
+  {
+   "item": "ironstar:pressium_ore",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:pressium_dust",
+  "count": 1
+ },
+ "extra": {
+  "id": "ironstar:pressium_dust",
+  "count": 1
+ },
+ "chance": 0.5
+}

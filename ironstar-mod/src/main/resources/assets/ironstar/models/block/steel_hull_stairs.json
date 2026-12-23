@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/stairs",
+ "textures": {
+  "bottom": "ironstar:block/steel_hull",
+  "side": "ironstar:block/steel_hull",
+  "top": "ironstar:block/steel_hull"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:bogsalt_dust"
+  },
+  "title": {
+   "translate": "advancement.ironstar.salt"
+  },
+  "description": {
+   "translate": "advancement.ironstar.salt.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "bogsalt_dust": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:bogsalt_dust"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:crusher"
+}

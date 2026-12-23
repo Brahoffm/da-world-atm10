@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:core_processor",
+   "count": 1
+  },
+  {
+   "tag": "c:gems/fault_shard",
+   "count": 2
+  },
+  {
+   "tag": "c:wires/faultsteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:lithium_cell",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:fault_processor",
+  "count": 1
+ }
+}

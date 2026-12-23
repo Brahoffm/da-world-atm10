@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "ironstar:block/leg_casing_side",
+  "end": "ironstar:block/leg_casing_end"
+ }
+}

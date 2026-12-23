@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 8,
+ "in": [
+  {
+   "tag": "c:ingots/gold",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:gold_dust",
+  "count": 1
+ }
+}

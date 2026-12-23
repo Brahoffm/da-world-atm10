@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/cinder_brick_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/cinder_brick_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/cinder_bricks"
+  }
+ }
+}

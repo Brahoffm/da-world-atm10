@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/pressteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seep_diamond",
+   "count": 2
+  },
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:seep_diamond_drill_head",
+  "count": 1
+ }
+}

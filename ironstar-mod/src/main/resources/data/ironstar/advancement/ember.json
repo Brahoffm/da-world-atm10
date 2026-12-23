@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:emberglass"
+  },
+  "title": {
+   "translate": "advancement.ironstar.ember"
+  },
+  "description": {
+   "translate": "advancement.ironstar.ember.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "emberglass": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:emberglass"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:coremelt"
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:ferrotite_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.ferrotite"
+  },
+  "description": {
+   "translate": "advancement.ironstar.ferrotite.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "ferrotite_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:ferrotite_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:crucible"
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_sounding_tape",
+   "count": 1
+  },
+  {
+   "item": "minecraft:paper",
+   "count": 2
+  },
+  {
+   "tag": "c:dusts/redstone",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:sounding_tape",
+  "count": 1
+ }
+}

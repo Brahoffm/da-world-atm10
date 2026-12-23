@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:nuggets/seepcopper"
+  }
+ },
+ "result": {
+  "id": "ironstar:seepcopper_ingot",
+  "count": 1
+ }
+}

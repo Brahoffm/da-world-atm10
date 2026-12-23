@@ -1,0 +1,20 @@
+{
+ "type": "ironstar:crucible",
+ "in": [
+  {
+   "tag": "minecraft:planks",
+   "count": 4
+  }
+ ],
+ "time": 200,
+ "liquids": [
+  {
+   "fluid": "ironstar:seep",
+   "amount": 125
+  }
+ ],
+ "result": {
+  "id": "ironstar:seepwood_planks",
+  "count": 4
+ }
+}

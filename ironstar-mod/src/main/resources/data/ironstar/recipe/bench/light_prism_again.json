@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_light_prism",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/star",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:light_prism",
+  "count": 1
+ }
+}

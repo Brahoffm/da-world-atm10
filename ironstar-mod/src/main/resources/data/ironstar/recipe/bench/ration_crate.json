@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "minecraft:planks",
+   "count": 2
+  },
+  {
+   "item": "minecraft:bread",
+   "count": 4
+  },
+  {
+   "item": "ironstar:bogsalt",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:ration_crate",
+  "count": 2
+ }
+}

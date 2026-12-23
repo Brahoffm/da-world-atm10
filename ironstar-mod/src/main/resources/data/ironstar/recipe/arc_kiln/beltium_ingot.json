@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:arc_kiln",
+ "in": [
+  {
+   "tag": "c:raw_materials/beltium",
+   "count": 2
+  },
+  {
+   "tag": "c:dusts/star",
+   "count": 1
+  }
+ ],
+ "time": 200,
+ "result": {
+  "id": "ironstar:beltium_ingot",
+  "count": 3
+ }
+}

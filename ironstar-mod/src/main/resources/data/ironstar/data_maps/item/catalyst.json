@@ -1,0 +1,254 @@
+{
+ "values": {
+  "dwquests:void_ingot": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "dwquests"
+    }
+   ],
+   "value": {
+    "any": [
+     {
+      "item": "minecraft:diamond",
+      "each": 1.2
+     },
+     {
+      "item": "minecraft:emerald",
+      "each": 1.0
+     },
+     {
+      "item": "minecraft:ancient_debris",
+      "each": 0.35
+     },
+     {
+      "item": "minecraft:nether_star",
+      "each": 0.02
+     }
+    ],
+    "leviathan": [
+     {
+      "item": "minecraft:heart_of_the_sea",
+      "each": 0.15
+     },
+     {
+      "item": "ironstar:abyssal_heart",
+      "each": 0.2
+     },
+     {
+      "item": "ironstar:drowned_moon",
+      "each": 0.083
+     }
+    ],
+    "worldeater": [
+     {
+      "item": "ironstar:coreglass",
+      "each": 0.4
+     },
+     {
+      "item": "ironstar:star_shard",
+      "each": 2.0
+     },
+     {
+      "item": "ironstar:planet_seed",
+      "each": 0.083
+     }
+    ],
+    "faultbreaker": [
+     {
+      "item": "ironstar:fault_shard",
+      "each": 1.5
+     },
+     {
+      "item": "ironstar:star_shard",
+      "each": 1.0
+     },
+     {
+      "item": "ironstar:first_ember",
+      "each": 0.083
+     }
+    ]
+   }
+  },
+  "starwrought:void_alloy": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "starwrought"
+    }
+   ],
+   "value": {
+    "any": [
+     {
+      "item": "minecraft:diamond",
+      "each": 0.9
+     },
+     {
+      "item": "minecraft:emerald",
+      "each": 0.75
+     },
+     {
+      "item": "minecraft:ancient_debris",
+      "each": 0.262
+     },
+     {
+      "item": "minecraft:nether_star",
+      "each": 0.015
+     }
+    ],
+    "leviathan": [
+     {
+      "item": "minecraft:heart_of_the_sea",
+      "each": 0.11249999999999999
+     },
+     {
+      "item": "ironstar:abyssal_heart",
+      "each": 0.15000000000000002
+     },
+     {
+      "item": "ironstar:drowned_moon",
+      "each": 0.062
+     }
+    ],
+    "worldeater": [
+     {
+      "item": "ironstar:coreglass",
+      "each": 0.30000000000000004
+     },
+     {
+      "item": "ironstar:star_shard",
+      "each": 1.5
+     },
+     {
+      "item": "ironstar:planet_seed",
+      "each": 0.062
+     }
+    ],
+    "faultbreaker": [
+     {
+      "item": "ironstar:fault_shard",
+      "each": 1.125
+     },
+     {
+      "item": "ironstar:star_shard",
+      "each": 0.75
+     },
+     {
+      "item": "ironstar:first_ember",
+      "each": 0.062
+     }
+    ]
+   }
+  },
+  "ironstar:abyssal_heart": {
+   "any": [
+    {
+     "item": "minecraft:diamond",
+     "each": 0.6
+    },
+    {
+     "item": "minecraft:emerald",
+     "each": 0.4
+    }
+   ],
+   "leviathan": [
+    {
+     "item": "ironstar:abyssite",
+     "each": 8.0
+    },
+    {
+     "item": "minecraft:heart_of_the_sea",
+     "each": 0.5
+    },
+    {
+     "item": "ironstar:drowned_moon",
+     "each": 0.04
+    }
+   ],
+   "worldeater": [
+    {
+     "item": "ironstar:planet_seed",
+     "each": 0.02
+    }
+   ],
+   "faultbreaker": [
+    {
+     "item": "ironstar:fault_shard",
+     "each": 0.5
+    },
+    {
+     "item": "ironstar:first_ember",
+     "each": 0.02
+    }
+   ]
+  },
+  "ironstar:coreglass": {
+   "any": [
+    {
+     "item": "minecraft:diamond",
+     "each": 1.0
+    },
+    {
+     "item": "minecraft:emerald",
+     "each": 1.0
+    }
+   ],
+   "leviathan": [
+    {
+     "item": "ironstar:drowned_moon",
+     "each": 0.015
+    }
+   ],
+   "worldeater": [
+    {
+     "item": "ironstar:coreglass",
+     "each": 0.6
+    },
+    {
+     "item": "ironstar:planet_seed",
+     "each": 0.03
+    }
+   ],
+   "faultbreaker": [
+    {
+     "item": "ironstar:fault_shard",
+     "each": 0.5
+    },
+    {
+     "item": "ironstar:first_ember",
+     "each": 0.03
+    }
+   ]
+  },
+  "ironstar:star_shard": {
+   "any": [
+    {
+     "item": "minecraft:diamond",
+     "each": 0.25
+    },
+    {
+     "item": "minecraft:emerald",
+     "each": 0.25
+    }
+   ],
+   "leviathan": [
+    {
+     "item": "ironstar:drowned_moon",
+     "each": 0.005
+    }
+   ],
+   "worldeater": [
+    {
+     "item": "ironstar:planet_seed",
+     "each": 0.005
+    }
+   ],
+   "faultbreaker": [
+    {
+     "item": "ironstar:first_ember",
+     "each": 0.005
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:tarfire_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.tarfire"
+  },
+  "description": {
+   "translate": "advancement.ironstar.tarfire.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "tarfire_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:tarfire_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:chimegold"
+}

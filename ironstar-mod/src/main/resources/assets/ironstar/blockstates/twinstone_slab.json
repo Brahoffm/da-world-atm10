@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/twinstone_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/twinstone_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/twinstone"
+  }
+ }
+}

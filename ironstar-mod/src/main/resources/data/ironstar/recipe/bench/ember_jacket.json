@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:sealed_jacket",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/cindersteel",
+   "count": 6
+  },
+  {
+   "item": "ironstar:twinstone",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:ember_jacket",
+  "count": 1
+ }
+}

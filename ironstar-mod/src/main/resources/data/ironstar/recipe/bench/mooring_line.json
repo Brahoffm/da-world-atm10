@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:wires/pressteel",
+   "count": 6
+  },
+  {
+   "item": "ironstar:rigplast",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:mooring_line",
+  "count": 2
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/ferrotite",
+   "count": 1
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:pipe",
+  "count": 4
+ }
+}

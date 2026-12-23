@@ -1,0 +1,28 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:abyssal_processor",
+   "count": 1
+  },
+  {
+   "tag": "c:gems/coreglass",
+   "count": 2
+  },
+  {
+   "tag": "c:wires/skysteel",
+   "count": 2
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:duskwater",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:core_processor",
+  "count": 1
+ }
+}

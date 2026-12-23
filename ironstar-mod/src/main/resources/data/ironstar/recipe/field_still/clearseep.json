@@ -1,0 +1,19 @@
+{
+ "type": "ironstar:field_still",
+ "time": 100,
+ "in": [],
+ "liquids": [
+  {
+   "fluid": "ironstar:seep",
+   "amount": 500
+  },
+  {
+   "fluid": "ironstar:brine",
+   "amount": 500
+  }
+ ],
+ "pours": {
+  "id": "ironstar:clearseep",
+  "amount": 500
+ }
+}

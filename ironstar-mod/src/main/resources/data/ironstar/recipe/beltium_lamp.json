@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PBP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "item": "ironstar:beltium_panel"
+  },
+  "B": {
+   "item": "ironstar:boglight"
+  }
+ },
+ "result": {
+  "id": "ironstar:beltium_lamp",
+  "count": 4
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 3
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 1
+  },
+  {
+   "tag": "c:plates/ferrotite",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:seep_flask",
+  "count": 1
+ }
+}

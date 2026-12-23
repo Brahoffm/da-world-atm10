@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/bellsteel",
+   "count": 4
+  },
+  {
+   "item": "ironstar:seismic_sensor",
+   "count": 1
+  },
+  {
+   "item": "ironstar:capacitor",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:resonator",
+  "count": 1
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:melt_forge",
+ "in": [
+  {
+   "tag": "c:ingots/skysteel",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 1
+  }
+ ],
+ "time": 200,
+ "liquids": [
+  {
+   "fluid": "ironstar:faultlight",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:faultsteel_ingot",
+  "count": 2
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:hand_crusher"
+  },
+  "title": {
+   "translate": "advancement.ironstar.crusher"
+  },
+  "description": {
+   "translate": "advancement.ironstar.crusher.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "hand_crusher": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:hand_crusher"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:bench"
+}

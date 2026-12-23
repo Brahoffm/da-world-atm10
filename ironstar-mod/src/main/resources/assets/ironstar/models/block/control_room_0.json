@@ -1,0 +1,180 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "s": "ironstar:block/m_steel",
+  "h": "ironstar:block/m_hazard",
+  "v": "ironstar:block/m_vent"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    13
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13,
+      14,
+      16,
+      16
+     ],
+     "texture": "#s"
+    },
+    "down": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#v"
+    },
+    "north": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#s"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    2,
+    13
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      2,
+      14,
+      13,
+      16
+     ],
+     "texture": "#s"
+    },
+    "down": {
+     "uv": [
+      0,
+      2,
+      16,
+      13
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      0,
+      2,
+      16,
+      13
+     ],
+     "texture": "#h"
+    },
+    "north": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#s"
+    },
+    "south": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#s"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    4
+   ],
+   "to": [
+    4,
+    16,
+    8
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      4,
+      0,
+      8,
+      14
+     ],
+     "texture": "#s"
+    },
+    "east": {
+     "uv": [
+      4,
+      0,
+      8,
+      14
+     ],
+     "texture": "#s"
+    },
+    "down": {
+     "uv": [
+      0,
+      4,
+      4,
+      8
+     ],
+     "texture": "#s"
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      4,
+      14
+     ],
+     "texture": "#s"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      4,
+      14
+     ],
+     "texture": "#s"
+    }
+   }
+  }
+ ]
+}

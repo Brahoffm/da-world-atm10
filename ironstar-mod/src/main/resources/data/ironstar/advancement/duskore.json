@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:duskium_ore"
+  },
+  "title": {
+   "translate": "advancement.ironstar.duskore"
+  },
+  "description": {
+   "translate": "advancement.ironstar.duskore.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "duskium_ore": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:duskium_ore"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:pitch"
+}

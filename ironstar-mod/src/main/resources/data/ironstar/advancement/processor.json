@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:dusk_processor"
+  },
+  "title": {
+   "translate": "advancement.ironstar.processor"
+  },
+  "description": {
+   "translate": "advancement.ironstar.processor.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "dusk_processor": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dusk_processor"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:nightcopper"
+}

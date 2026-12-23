@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:rods/nightsteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:high_pressure_pipe",
+   "count": 2
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:drill_string",
+  "count": 4
+ }
+}

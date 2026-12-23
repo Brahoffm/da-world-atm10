@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "#D#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:steel_truss"
+  },
+  "D": {
+   "tag": "c:dyes/red"
+  }
+ },
+ "result": {
+  "id": "ironstar:red_truss",
+  "count": 8
+ }
+}

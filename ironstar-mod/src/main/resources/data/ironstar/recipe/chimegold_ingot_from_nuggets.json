@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:nuggets/chimegold"
+  }
+ },
+ "result": {
+  "id": "ironstar:chimegold_ingot",
+  "count": 1
+ }
+}

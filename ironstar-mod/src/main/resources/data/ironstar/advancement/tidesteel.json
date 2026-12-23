@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:tidesteel_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.tidesteel"
+  },
+  "description": {
+   "translate": "advancement.ironstar.tidesteel.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "tidesteel_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:tidesteel_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:abyssite"
+}

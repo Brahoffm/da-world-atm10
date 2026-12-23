@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_burner_tip",
+   "count": 1
+  },
+  {
+   "tag": "c:plates/cindersteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:burner_tip",
+  "count": 1
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/ferrotite_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/ferrotite_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/ferrotite_panel"
+  }
+ }
+}

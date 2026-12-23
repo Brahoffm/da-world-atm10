@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 3
+  },
+  {
+   "item": "ironstar:gloamglass",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:sealed_hood",
+  "count": 1
+ }
+}

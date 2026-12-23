@@ -1,0 +1,10 @@
+{
+ "biomes": "#ironstar:worldeater_digs",
+ "spacing": 9,
+ "chance": 0.8,
+ "smallest": 2.0,
+ "largest": 5.0,
+ "least": 40000,
+ "most": 180000,
+ "depth": 0
+}

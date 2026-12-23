@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:nightcopper_panel"
+ },
+ "result": {
+  "id": "ironstar:nightcopper_railing",
+  "count": 2
+ }
+}

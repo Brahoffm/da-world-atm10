@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:arc_kiln",
+ "in": [
+  {
+   "tag": "c:ingots/pressteel",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/chimegold",
+   "count": 1
+  },
+  {
+   "item": "ironstar:hum_dust",
+   "count": 1
+  }
+ ],
+ "time": 200,
+ "result": {
+  "id": "ironstar:bellsteel_ingot",
+  "count": 2
+ }
+}

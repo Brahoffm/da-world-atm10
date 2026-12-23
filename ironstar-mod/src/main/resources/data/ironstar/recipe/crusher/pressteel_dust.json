@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 8,
+ "in": [
+  {
+   "tag": "c:ingots/pressteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:pressteel_dust",
+  "count": 1
+ }
+}

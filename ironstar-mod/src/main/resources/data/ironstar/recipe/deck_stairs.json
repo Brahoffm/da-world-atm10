@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:deck_plating"
+  }
+ },
+ "result": {
+  "id": "ironstar:deck_stairs",
+  "count": 4
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:fault_processor"
+  },
+  "title": {
+   "translate": "advancement.ironstar.fault7"
+  },
+  "description": {
+   "translate": "advancement.ironstar.fault7.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "fault_processor": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:fault_processor"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:faultsteel"
+}

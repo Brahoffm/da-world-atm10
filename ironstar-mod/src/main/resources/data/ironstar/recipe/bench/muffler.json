@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:hushstone",
+   "count": 4
+  },
+  {
+   "item": "ironstar:tar_resin",
+   "count": 1
+  },
+  {
+   "tag": "c:plates/rigsteel",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:muffler",
+  "count": 1
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:duskwater_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.duskwater"
+  },
+  "description": {
+   "translate": "advancement.ironstar.duskwater.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "duskwater_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:duskwater_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:canister"
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 2
+  },
+  {
+   "tag": "c:dusts/star",
+   "count": 2
+  },
+  {
+   "tag": "c:dusts/coreglass",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:light_prism",
+  "count": 2
+ }
+}

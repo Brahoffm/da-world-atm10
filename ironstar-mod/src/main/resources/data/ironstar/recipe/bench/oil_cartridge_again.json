@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_oil_cartridge",
+   "count": 1
+  },
+  {
+   "item": "ironstar:tar_resin",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:oil_cartridge",
+  "count": 1
+ }
+}

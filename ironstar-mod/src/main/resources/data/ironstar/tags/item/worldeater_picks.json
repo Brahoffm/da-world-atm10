@@ -1,0 +1,50 @@
+{
+ "values": [
+  "minecraft:raw_iron",
+  "minecraft:raw_copper",
+  "minecraft:raw_gold",
+  "minecraft:coal",
+  "minecraft:redstone",
+  "minecraft:lapis_lazuli",
+  "minecraft:diamond",
+  "minecraft:emerald",
+  "minecraft:quartz",
+  "minecraft:ancient_debris",
+  "ironstar:raw_beltium",
+  "ironstar:star_shard",
+  "ironstar:pressium_ore",
+  "ironstar:singing_quartz",
+  {
+   "id": "mekanism:raw_osmium",
+   "required": false
+  },
+  {
+   "id": "mekanism:raw_tin",
+   "required": false
+  },
+  {
+   "id": "mekanism:raw_lead",
+   "required": false
+  },
+  {
+   "id": "mekanism:raw_uranium",
+   "required": false
+  },
+  {
+   "id": "create:raw_zinc",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:raw_aluminum",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:raw_silver",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:raw_nickel",
+   "required": false
+  }
+ ]
+}

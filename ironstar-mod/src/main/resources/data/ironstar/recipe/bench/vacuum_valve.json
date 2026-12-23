@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 1
+  },
+  {
+   "tag": "c:wires/seepcopper",
+   "count": 2
+  },
+  {
+   "tag": "c:plates/ferrotite",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:vacuum_valve",
+  "count": 2
+ }
+}

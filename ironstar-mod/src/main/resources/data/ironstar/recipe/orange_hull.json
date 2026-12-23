@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "#D#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:steel_hull"
+  },
+  "D": {
+   "tag": "c:dyes/orange"
+  }
+ },
+ "result": {
+  "id": "ironstar:orange_hull",
+  "count": 8
+ }
+}

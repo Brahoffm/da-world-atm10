@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:blackbrass_panel"
+ },
+ "result": {
+  "id": "ironstar:blackbrass_catwalk",
+  "count": 2
+ }
+}

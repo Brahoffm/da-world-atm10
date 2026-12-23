@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:ore_washer"
+  },
+  "title": {
+   "translate": "advancement.ironstar.washer"
+  },
+  "description": {
+   "translate": "advancement.ironstar.washer.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "ore_washer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:ore_washer"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:crude"
+}

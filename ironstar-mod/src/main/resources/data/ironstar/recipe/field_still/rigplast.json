@@ -1,0 +1,20 @@
+{
+ "type": "ironstar:field_still",
+ "time": 120,
+ "in": [
+  {
+   "item": "ironstar:tar_resin",
+   "count": 1
+  }
+ ],
+ "liquids": [
+  {
+   "fluid": "ironstar:condensate",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:rigplast",
+  "count": 4
+ }
+}

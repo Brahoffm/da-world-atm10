@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "ironstar:block/return_pad",
+  "side": "ironstar:block/dark_hull",
+  "bottom": "ironstar:block/dark_hull"
+ }
+}

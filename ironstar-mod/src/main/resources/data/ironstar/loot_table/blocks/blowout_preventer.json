@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "ironstar:blowout_preventer"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    },
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "ironstar:blowout_preventer",
+     "properties": {
+      "fixed": "false"
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:blocks/blowout_preventer"
+}

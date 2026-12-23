@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "ironstar:block/works_controller"
+  },
+  "facing=east": {
+   "model": "ironstar:block/works_controller",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "ironstar:block/works_controller",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "ironstar:block/works_controller",
+   "y": 270
+  }
+ }
+}

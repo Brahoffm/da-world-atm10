@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:gloam_battery"
+  },
+  "title": {
+   "translate": "advancement.ironstar.gloam"
+  },
+  "description": {
+   "translate": "advancement.ironstar.gloam.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "gloam_battery": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:gloam_battery"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:duskwater"
+}

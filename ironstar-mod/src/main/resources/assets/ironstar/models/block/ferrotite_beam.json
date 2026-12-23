@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "ironstar:block/ferrotite_beam_side",
+  "end": "ironstar:block/ferrotite_beam_end"
+ }
+}

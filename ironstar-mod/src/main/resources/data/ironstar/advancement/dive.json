@@ -1,0 +1,57 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:dive_hood"
+  },
+  "title": {
+   "translate": "advancement.ironstar.dive"
+  },
+  "description": {
+   "translate": "advancement.ironstar.dive.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "dive_hood": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dive_hood"
+     }
+    ]
+   }
+  },
+  "dive_jacket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dive_jacket"
+     }
+    ]
+   }
+  },
+  "dive_trousers": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dive_trousers"
+     }
+    ]
+   }
+  },
+  "dive_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dive_boots"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:tidesteel"
+}

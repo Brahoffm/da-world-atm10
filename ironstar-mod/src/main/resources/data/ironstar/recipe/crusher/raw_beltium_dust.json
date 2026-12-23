@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 12,
+ "in": [
+  {
+   "tag": "c:raw_materials/beltium",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:beltium_dust",
+  "count": 2
+ }
+}

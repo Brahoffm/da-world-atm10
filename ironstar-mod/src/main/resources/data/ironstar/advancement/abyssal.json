@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:abyssal_processor"
+  },
+  "title": {
+   "translate": "advancement.ironstar.abyssal"
+  },
+  "description": {
+   "translate": "advancement.ironstar.abyssal.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "abyssal_processor": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:abyssal_processor"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:tidesteel"
+}

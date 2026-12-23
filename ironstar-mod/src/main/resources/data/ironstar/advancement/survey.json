@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:survey_scanner"
+  },
+  "title": {
+   "translate": "advancement.ironstar.survey"
+  },
+  "description": {
+   "translate": "advancement.ironstar.survey.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "survey_scanner": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:survey_scanner"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:chimegold"
+}

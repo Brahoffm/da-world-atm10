@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "item": "ironstar:deep_amber",
+   "count": 1
+  }
+ ],
+ "time": 240,
+ "liquids": [
+  {
+   "fluid": "ironstar:tar",
+   "amount": 250
+  },
+  {
+   "fluid": "ironstar:bite",
+   "amount": 250
+  }
+ ],
+ "pours": {
+  "id": "ironstar:amber_varnish",
+  "amount": 500
+ }
+}

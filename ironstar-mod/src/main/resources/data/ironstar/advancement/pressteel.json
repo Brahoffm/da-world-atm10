@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:pressteel_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.pressteel"
+  },
+  "description": {
+   "translate": "advancement.ironstar.pressteel.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "pressteel_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:pressteel_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:pressium"
+}

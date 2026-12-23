@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:rod_assembler",
+ "in": [
+  {
+   "item": "ironstar:rod_shell",
+   "count": 1
+  },
+  {
+   "item": "ironstar:duskium",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/bellsteel",
+   "count": 2
+  }
+ ],
+ "time": 200,
+ "result": {
+  "id": "ironstar:chime_rod",
+  "count": 1
+ }
+}

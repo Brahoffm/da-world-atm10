@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:steel_hull"
+  }
+ },
+ "result": {
+  "id": "ironstar:steel_hull_stairs",
+  "count": 4
+ }
+}

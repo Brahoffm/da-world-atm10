@@ -1,0 +1,29 @@
+{
+ "values": [
+  "#c:dusts/ferrotite",
+  "#c:dusts/seepcopper",
+  "#c:dusts/rigsteel",
+  "#c:dusts/chimegold",
+  "#c:dusts/blackbrass",
+  "#c:dusts/pressium",
+  "#c:dusts/pressteel",
+  "#c:dusts/saltsteel",
+  "#c:dusts/bellsteel",
+  "#c:dusts/cindersteel",
+  "#c:dusts/nightcopper",
+  "#c:dusts/nightsteel",
+  "#c:dusts/shadesteel",
+  "#c:dusts/tidesteel",
+  "#c:dusts/beltium",
+  "#c:dusts/skysteel",
+  "#c:dusts/faultsteel",
+  "#c:dusts/iron",
+  "#c:dusts/copper",
+  "#c:dusts/gold",
+  "#c:dusts/bogsalt",
+  "#c:dusts/hum",
+  "#c:dusts/abyssite",
+  "#c:dusts/star",
+  "#c:dusts/coreglass"
+ ]
+}

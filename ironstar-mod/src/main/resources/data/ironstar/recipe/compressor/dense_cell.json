@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:compressor",
+ "in": [
+  {
+   "item": "ironstar:crystal_cell",
+   "count": 2
+  },
+  {
+   "item": "ironstar:litholite",
+   "count": 4
+  },
+  {
+   "item": "ironstar:rigplast",
+   "count": 2
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:dense_cell",
+  "count": 1
+ }
+}

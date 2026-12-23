@@ -1,0 +1,11 @@
+{
+ "type": "ironstar:shattered_belt",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "ironstar:shattered_belt",
+  "biome_source": {
+   "type": "minecraft:fixed",
+   "biome": "ironstar:shattered_belt"
+  }
+ }
+}

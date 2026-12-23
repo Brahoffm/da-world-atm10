@@ -1,0 +1,60 @@
+package com.daworld.ironstar.client;
+
+import com.daworld.ironstar.machine.*;
+import com.daworld.ironstar.block.EaterBlocks.Deck;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.item.*;
+
+import java.util.List;
+import java.util.Locale;
+
+/** The Worldeater's window: rods, teeth and chips on the left, the stage it is at and what the next one needs on the right, its store in the middle */
+public class EaterScreen extends AbstractContainerScreen<EaterMenu> {
+    private static final int TY = 22, TH = 92, A = 74, BX = 74, BY = 98; private Component tip; private boolean info;
+    public EaterScreen(EaterMenu m, Inventory inv, Component t) { super(m, inv, t); imageWidth = 292; imageHeight = 268; }
+    private boolean gathering() { return !menu.building() && !menu.folding() && menu.be.gathering() && !(info && menu.be.chosen() < 0); }
+    private static Component name(Deck r) { return Ui.tr("room." + r.getSerializedName()); }
+    /** the room at this circuit slot, if it is not built yet */
+    private Deck missing(double mx, double my) { for (Deck r : Deck.values()) { var s = menu.slots.get(EaterMenu.ROOMS + r.ordinal()); if (!s.isActive() && Ui.in(mx, my, leftPos + s.x, topPos + s.y, 16, 16)) return r; } return null; }
+    @Override protected void renderBg(GuiGraphics g, float pt, int mx, int my) {
+        int x = leftPos, y = topPos, n = menu.stage(); tip = null; Ui.window(g, x, y, imageWidth, imageHeight); for (var s : menu.slots) { Ui.slot(g, x + s.x, y + s.y); if (!s.isActive()) { g.fill(x + s.x, y + s.y, x + s.x + 16, y + s.y + 16, 0xFF1E252B); if (s.index < EaterMenu.SUPPLIES) { Deck r = Deck.values()[s.index - EaterMenu.ROOMS]; boolean on = menu.be.chosen() == r.ordinal(), may = menu.be.lacks(r.ordinal()) == null; if (on || may) Ui.box(g, x + s.x - 1, y + s.y - 1, 18, 18, 0xFF1E252B, on ? Ui.AMBER : 0xFF62727F); g.drawCenteredString(font, "+", x + s.x + 8, y + s.y + 4, on ? Ui.AMBER : may ? Ui.TEXT : 0xFF3E4A54); } } else if (s.index >= EaterMenu.ROOMS && s.index < EaterMenu.OWN) { int k = (s.index - EaterMenu.ROOMS) % 7; if (!s.hasItem()) { if (s.index < EaterMenu.SUPPLIES) g.drawCenteredString(font, Ui.tr("room." + Deck.values()[k].getSerializedName()).getString(1), x + s.x + 8, y + s.y + 4, 0xFF62727F); else { g.setColor(1, 1, 1, .3f); com.mojang.blaze3d.systems.RenderSystem.enableBlend(); g.renderFakeItem(new ItemStack(com.daworld.ironstar.Reg6.SUPPLY.get(Deck.values()[k]).get()), x + s.x, y + s.y); g.setColor(1, 1, 1, 1); g.pose().pushPose(); g.pose().translate(0, 0, 160); g.fill(x + s.x, y + s.y, x + s.x + 16, y + s.y + 16, 0xA01E252B); g.pose().popPose(); } } if (s.index >= EaterMenu.SUPPLIES && menu.left(k) > 0) g.fill(x + s.x, y + s.y + 17, x + s.x + Math.max(1, 16 * menu.left(k) / 1000), y + s.y + 18, Ui.GREEN); } } Ui.catalyst(g, x, y, menu.slots.getLast(), menu.be, menu.burn.get()); var in = minecraft.player.getInventory();
+        Ui.power(g, x + 9, y + TY, 10, TH, menu.energy(), EaterBE.POWER);
+        // the four stages as steps going up
+        for (int k = 0; k < 4; k++) { int sx = x + A + k * 52, c = k < n ? Ui.GREEN : k == n && menu.building() ? Ui.AMBER : 0xFF3E4A54; Ui.box(g, sx, y + 22, 50, 13, k < n ? 0xFF1C3324 : Ui.DARK, c); g.drawCenteredString(font, Ui.tr("worldeater.stage." + (k + 1)), sx + 25, y + 25, k < n ? Ui.GREEN : k == n ? Ui.TEXT : Ui.DIM); if (Ui.in(mx, my, sx, y + 22, 50, 13)) tip = Ui.tr("worldeater.what." + (k + 1)); }
+        Deck pick = menu.be.chosen() < 0 ? null : Deck.values()[menu.be.chosen()];
+        if (menu.building() || menu.folding()) {
+            g.drawCenteredString(font, Ui.tr(menu.folding() ? "leviathan.folding" : "leviathan.building"), x + A + 103, y + 52, Ui.AMBER); Ui.box(g, x + A, y + 66, 206, 11, Ui.DARK, Ui.EDGE); g.fillGradient(x + A + 1, y + 67, x + A + 1 + 204 * menu.done() / 1000, y + 76, 0xFFFFD27A, 0xFFD8781E); g.drawCenteredString(font, menu.done() / 10 + "%", x + A + 103, y + 68, Ui.TEXT);
+        } else if (gathering()) {
+            List<ItemStack> need = menu.be.needs(); boolean any = minecraft.player.hasInfiniteMaterials(), all = true;
+            for (int k = 0; k < need.size(); k++) {
+                ItemStack i = need.get(k); int got = menu.be.given(k), have = RigBE.count(in, i), left = i.getCount() - got; any |= have > 0 && left > 0; all &= left <= have; int ix = x + A + k % 5 * 42, iy = y + 39 + k / 5 * 28; Ui.box(g, ix, iy, 40, 26, Ui.DARK, left <= 0 ? Ui.GREEN : have >= left ? Ui.AMBER : 0xFF3E4A54);
+                g.renderItem(i, ix + 12, iy + 1); g.pose().pushPose(); g.pose().translate(0, 0, 200); g.drawCenteredString(font, got + "/" + i.getCount(), ix + 20, iy + 17, left <= 0 ? Ui.GREEN : have >= left ? Ui.TEXT : Ui.RED); g.pose().popPose(); if (Ui.in(mx, my, ix, iy, 40, 26)) tip = left <= 0 ? Ui.tr("leviathan.got", i.getHoverName()) : Ui.tr("rig.have", i.getHoverName(), have, left);
+            }
+            Component no = pick == null ? null : menu.be.lacks(pick.ordinal()); any &= no == null; boolean o = Ui.in(mx, my, x + BX, y + BY, 133, 17); Ui.box(g, x + BX, y + BY, 133, 17, any ? o ? 0xFF4A3A20 : 0xFF33291A : Ui.DARK, any ? Ui.AMBER : 0xFF3E4A54); g.drawCenteredString(font, no != null ? Ui.tr("room.later", no) : all || minecraft.player.hasInfiniteMaterials() ? Ui.tr("leviathan.raise", pick != null ? name(pick) : Ui.tr("worldeater.stage." + (n + 1))) : pick != null ? Ui.tr("room.load", name(pick)) : Ui.tr("leviathan.load"), x + BX + 66, y + BY + 5, any ? Ui.TEXT : Ui.DIM);
+        } else {
+            int k = 0; row(g, k++, "seam_left", Component.literal(String.format("%,d", menu.seam())), Ui.AMBER, null); row(g, k++, "makes", Component.literal(String.format("%,d FE/t", menu.makes())), Ui.TEXT, null); row(g, k++, "reach", Component.literal((menu.be.reach() * 2 + 1) + " x " + (menu.be.reach() * 2 + 1)), Ui.TEXT, null);
+            if (menu.be.has(Deck.SORTER)) { Item w = menu.be.wanted(); row(g, k++, "wanted", w == null ? Ui.tr("worldeater.all") : w.getDescription(), Ui.AMBER, new int[]{mx, my}); } if (menu.be.has(Deck.CRUSHER)) row(g, k++, "crush", Ui.tr("worldeater.crush." + (menu.crush() ? "on" : "off")), Ui.AMBER, new int[]{mx, my}); if (menu.be.has(Deck.RELAY)) row(g, k, "relay", Ui.tr("worldeater.relay." + (menu.send() ? "on" : "off")), menu.send() ? Ui.GREEN : Ui.DIM, new int[]{mx, my});
+        }
+        Ui.mode(g, x + 245, y + 98, menu.mode(), Ui.in(mx, my, x + 245, y + 98, 16, 16)); boolean o = Ui.in(mx, my, x + 266, y + 98, 16, 16); Ui.box(g, x + 266, y + 98, 16, 16, menu.export() ? 0xFF33291A : Ui.DARK, menu.export() ? Ui.AMBER : o ? 0xFFFFFFFF : 0xFF3E4A54); Ui.bolt(g, x + 268, y + 100, menu.export() ? Ui.AMBER : 0xFF62727F);
+        g.fill(x + 8, y + 119, x + imageWidth - 8, y + 120, 0xFF3E4A54);
+    }
+    /** the line of the window a switch is on, or -1 */
+    private int line(Deck d) { int k = 3; for (Deck q : new Deck[]{Deck.SORTER, Deck.CRUSHER, Deck.RELAY}) { if (q == d) return menu.be.has(d) ? k : -1; if (menu.be.has(q)) k++; } return -1; }
+    private boolean on(Deck d, double mx, double my) { int k = line(d); return k >= 0 && !gathering() && !menu.building() && !menu.folding() && Ui.in(mx, my, leftPos + A, topPos + 40 + k * 10, 168, 10); }
+    private void row(GuiGraphics g, int k, String t, Component v, int c, int[] mouse) { int y = topPos + 41 + k * 10, r = leftPos + A + 166; if (mouse != null) { boolean o = Ui.in(mouse[0], mouse[1], leftPos + A, y - 1, 168, 10); g.fill(leftPos + A - 2, y - 1, r + 2, y + 9, o ? 0xFF4A3A20 : 0xFF33291A); if (o) tip = Ui.tr("worldeater." + (t.equals("wanted") ? "pick" : "switch")); } g.drawString(font, Ui.tr("worldeater." + t), leftPos + A, y, Ui.DIM, false); g.drawString(font, v, r - font.width(v), y, c, false); }
+    @Override protected void renderLabels(GuiGraphics g, int mx, int my) {
+        g.drawString(font, title, 9, 5, Ui.AMBER, false); HeatBE.Status s = menu.status(); Component t = Ui.tr(s == HeatBE.Status.NO_HEAD ? "worldeater.no_teeth" : "status." + s.name().toLowerCase(Locale.ROOT)); g.drawString(font, t, imageWidth - 9 - font.width(t), 5, s == HeatBE.Status.WORKING ? Ui.GREEN : s == HeatBE.Status.PAUSED || s == HeatBE.Status.RAISING || s == HeatBE.Status.NO_PARTS ? Ui.DIM : Ui.RED, false);
+    }
+    @Override public boolean mouseClicked(double mx, double my, int b) {
+        int id = on(Deck.SORTER, mx, my) ? b == 1 ? EaterMenu.LAST : EaterMenu.NEXT : on(Deck.CRUSHER, mx, my) ? EaterMenu.CRUSH : on(Deck.RELAY, mx, my) ? EaterMenu.SEND : -1; for (int k = 0; k < 4; k++) if (Ui.in(mx, my, leftPos + A + k * 52, topPos + 22, 50, 13)) { info = k < menu.stage(); id = EaterMenu.STAGE; } Deck m = missing(mx, my); if (m != null) { info = false; id = EaterMenu.ROOM + m.ordinal(); } if (gathering() && Ui.in(mx, my, leftPos + BX, topPos + BY, 133, 17)) id = EaterMenu.LOAD; if (Ui.in(mx, my, leftPos + 245, topPos + 98, 16, 16)) id = EaterMenu.MODE; if (Ui.in(mx, my, leftPos + 266, topPos + 98, 16, 16)) id = EaterMenu.EXPORT;
+        if (id < 0) return super.mouseClicked(mx, my, b); Ui.click(id == EaterMenu.LOAD ? 1 : 1.2f); minecraft.gameMode.handleInventoryButtonClick(menu.containerId, id); return true;
+    }
+    @Override public void render(GuiGraphics g, int mx, int my, float pt) {
+        super.render(g, mx, my, pt); int x = leftPos, y = topPos; if (menu.getCarried().isEmpty() && Ui.catalystTip(g, font, x, y, mx, my, menu.slots.getLast(), menu.be, menu.burn.get(), "worldeater")) return; for (Deck r : Deck.values()) { var s = menu.slots.get(EaterMenu.SUPPLIES + r.ordinal()); if (menu.getCarried().isEmpty() && s.isActive() && Ui.in(mx, my, x + s.x, y + s.y, 16, 18)) { int k = menu.left(r.ordinal()); g.renderComponentTooltip(font, List.of(new ItemStack(com.daworld.ironstar.Reg6.SUPPLY.get(r).get()).getHoverName().copy().withColor(Ui.AMBER), Ui.tr("room." + r.getSerializedName()), k > 0 ? Ui.tr("room.left", (k * 60 + 999) / 1000).withColor(Ui.GREEN) : Ui.tr("room.none").withColor(Ui.DIM), Ui.tr("room.hour").withColor(Ui.DIM)), mx, my); return; } } for (Deck r : Deck.values()) { var s = menu.slots.get(EaterMenu.ROOMS + r.ordinal()); if (menu.getCarried().isEmpty() && Ui.in(mx, my, x + s.x, y + s.y, 16, 16)) { java.util.List<Component> l = new java.util.ArrayList<>(); l.add(Ui.tr("room." + r.getSerializedName()).withColor(Ui.AMBER)); if (!s.isActive()) { l.add(EaterBE.about(r, 4).copy().withColor(Ui.DIM)); Component no = menu.be.lacks(r.ordinal()); l.add(no != null ? Ui.tr("room.later", no).withColor(Ui.RED) : Ui.tr("room.pick").withColor(Ui.GREEN)); } else { if (s.hasItem()) l.add(s.getItem().getHoverName()); l.add(EaterBE.about(r, s.hasItem() ? EaterBE.tier(s.getItem()) + (menu.left(r.ordinal()) > 0 ? 2 : 0) : 0).copy().withColor(s.hasItem() ? Ui.GREEN : Ui.DIM)); if (!s.hasItem()) { l.add(Ui.tr("room.would").withColor(Ui.DIM)); l.add(EaterBE.about(r, 4).copy().withColor(Ui.DIM)); } l.add(Ui.tr("room.keeps").withColor(Ui.DIM)); } g.renderComponentTooltip(font, l, mx, my); return; } } renderTooltip(g, mx, my); if (tip != null) { g.renderTooltip(font, font.split(tip, 200), mx, my); return; }
+        if (Ui.in(mx, my, x + 9, y + TY, 10, TH)) g.renderTooltip(font, Component.translatable("ironstar.energy", String.format("%,d", menu.energy()), String.format("%,d", EaterBE.POWER)), mx, my); if (Ui.in(mx, my, x + 245, y + 98, 16, 16)) g.renderTooltip(font, Ui.tr("mode." + menu.mode()), mx, my); if (Ui.in(mx, my, x + 266, y + 98, 16, 16)) g.renderTooltip(font, Ui.tr(menu.export() ? "leviathan.export.on" : "leviathan.export.off"), mx, my);
+        if (menu.getCarried().isEmpty() && hoveredSlot != null && !hoveredSlot.hasItem() && hoveredSlot.index < EaterMenu.ROOMS) g.renderTooltip(font, Ui.tr(hoveredSlot.index == 0 ? "worldeater.teeth" : hoveredSlot.index < EaterMenu.STORE ? "worldeater.rods" : hoveredSlot.index < EaterMenu.UPS ? "worldeater.store" : "slot.upgrade"), mx, my);
+    }
+}

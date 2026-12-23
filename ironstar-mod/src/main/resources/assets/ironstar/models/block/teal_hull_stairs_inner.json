@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/inner_stairs",
+ "textures": {
+  "bottom": "ironstar:block/teal_hull",
+  "side": "ironstar:block/teal_hull",
+  "top": "ironstar:block/teal_hull"
+ }
+}

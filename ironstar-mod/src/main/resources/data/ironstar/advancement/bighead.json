@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:leviathan_drill_head"
+  },
+  "title": {
+   "translate": "advancement.ironstar.bighead"
+  },
+  "description": {
+   "translate": "advancement.ironstar.bighead.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "leviathan_drill_head": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:leviathan_drill_head"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:jacket"
+}

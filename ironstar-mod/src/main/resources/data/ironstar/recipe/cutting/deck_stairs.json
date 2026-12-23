@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:deck_plating"
+ },
+ "result": {
+  "id": "ironstar:deck_stairs",
+  "count": 1
+ }
+}

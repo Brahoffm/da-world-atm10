@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:crucible",
+ "in": [
+  {
+   "item": "minecraft:clay_ball",
+   "count": 4
+  },
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 1
+  },
+  {
+   "tag": "c:sands",
+   "count": 1
+  }
+ ],
+ "time": 200,
+ "result": {
+  "id": "ironstar:bog_bricks",
+  "count": 4
+ }
+}

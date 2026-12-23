@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:tarstone"
+  },
+  "title": {
+   "translate": "advancement.ironstar.tar"
+  },
+  "description": {
+   "translate": "advancement.ironstar.tar.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "tarstone": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:tarstone"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:crucible"
+}

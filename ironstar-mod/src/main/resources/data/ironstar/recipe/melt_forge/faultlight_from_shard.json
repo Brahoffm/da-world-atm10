@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:melt_forge",
+ "time": 60,
+ "in": [
+  {
+   "tag": "c:gems/fault_shard",
+   "count": 1
+  }
+ ],
+ "pours": {
+  "id": "ironstar:faultlight",
+  "amount": 500
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/chimegold"
+ },
+ "result": {
+  "id": "ironstar:chimegold_slab",
+  "count": 8
+ }
+}

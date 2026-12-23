@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_ration_crate",
+   "count": 1
+  },
+  {
+   "item": "minecraft:bread",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:ration_crate",
+  "count": 1
+ }
+}

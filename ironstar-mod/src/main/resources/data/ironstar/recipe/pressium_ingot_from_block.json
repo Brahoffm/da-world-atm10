@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:pressium_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:pressium_ingot",
+  "count": 9
+ }
+}

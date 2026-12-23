@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:genesis_upgrade"
+  },
+  "title": {
+   "translate": "advancement.ironstar.genesis"
+  },
+  "description": {
+   "translate": "advancement.ironstar.genesis.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "genesis_upgrade": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:genesis_upgrade"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:firstember"
+}

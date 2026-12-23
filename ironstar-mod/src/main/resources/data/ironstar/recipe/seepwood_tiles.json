@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:seepwood_slab"
+  }
+ },
+ "result": {
+  "id": "ironstar:seepwood_tiles",
+  "count": 2
+ }
+}

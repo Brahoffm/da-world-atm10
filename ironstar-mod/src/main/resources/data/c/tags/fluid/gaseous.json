@@ -1,0 +1,10 @@
+{
+ "values": [
+  "ironstar:natural_gas",
+  "ironstar:flowing_natural_gas",
+  "ironstar:lift_gas",
+  "ironstar:flowing_lift_gas",
+  "ironstar:compressed_gas",
+  "ironstar:flowing_compressed_gas"
+ ]
+}

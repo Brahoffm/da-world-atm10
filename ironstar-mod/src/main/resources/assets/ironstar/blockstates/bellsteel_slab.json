@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/bellsteel_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/bellsteel_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/bellsteel_panel"
+  }
+ }
+}

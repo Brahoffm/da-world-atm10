@@ -1,0 +1,51 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "p": "ironstar:block/gate_veil_still"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    7.6
+   ],
+   "to": [
+    32,
+    32,
+    8.4
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      7.600000000000001,
+      0,
+      8.399999999999999,
+      16
+     ],
+     "texture": "#p"
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#p"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#p"
+    }
+   }
+  }
+ ]
+}

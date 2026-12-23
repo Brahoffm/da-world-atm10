@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/skysteel",
+   "count": 4
+  },
+  {
+   "tag": "c:gems/coreglass",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seep_diamond",
+   "count": 2
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:perforator",
+  "count": 1
+ }
+}

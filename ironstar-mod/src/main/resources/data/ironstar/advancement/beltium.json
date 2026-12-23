@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:raw_beltium"
+  },
+  "title": {
+   "translate": "advancement.ironstar.beltium"
+  },
+  "description": {
+   "translate": "advancement.ironstar.beltium.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "raw_beltium": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:raw_beltium"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:belt"
+}

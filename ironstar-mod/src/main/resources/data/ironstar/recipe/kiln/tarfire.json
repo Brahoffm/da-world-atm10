@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "tag": "c:coal_coke",
+   "count": 2
+  }
+ ],
+ "time": 240,
+ "liquids": [
+  {
+   "fluid": "minecraft:lava",
+   "amount": 1000
+  },
+  {
+   "fluid": "ironstar:tar",
+   "amount": 500
+  }
+ ],
+ "pours": {
+  "id": "ironstar:tarfire",
+  "amount": 1000
+ }
+}

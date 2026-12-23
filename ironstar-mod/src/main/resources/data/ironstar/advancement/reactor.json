@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:reactor_controller"
+  },
+  "title": {
+   "translate": "advancement.ironstar.reactor"
+  },
+  "description": {
+   "translate": "advancement.ironstar.reactor.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "reactor_controller": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:reactor_controller"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:processor"
+}

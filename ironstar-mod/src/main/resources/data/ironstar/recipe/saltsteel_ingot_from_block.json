@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:saltsteel_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:saltsteel_ingot",
+  "count": 9
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:valve_board"
+  },
+  "title": {
+   "translate": "advancement.ironstar.circuit"
+  },
+  "description": {
+   "translate": "advancement.ironstar.circuit.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "valve_board": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:valve_board"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:casing"
+}

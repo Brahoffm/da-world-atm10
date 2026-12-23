@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:melt_forge",
+ "in": [
+  {
+   "tag": "c:dusts/pressium",
+   "count": 2
+  },
+  {
+   "item": "ironstar:litholite",
+   "count": 1
+  }
+ ],
+ "time": 200,
+ "liquids": [
+  {
+   "fluid": "ironstar:tarfire",
+   "amount": 1000
+  }
+ ],
+ "pours": {
+  "id": "ironstar:coremelt",
+  "amount": 1000
+ }
+}

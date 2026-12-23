@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:cindersteel_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.cinder"
+  },
+  "description": {
+   "translate": "advancement.ironstar.cinder.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "cindersteel_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:cindersteel_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:arc"
+}

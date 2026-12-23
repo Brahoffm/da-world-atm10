@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/seepwood_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/seepwood_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/seepwood_planks"
+  }
+ }
+}

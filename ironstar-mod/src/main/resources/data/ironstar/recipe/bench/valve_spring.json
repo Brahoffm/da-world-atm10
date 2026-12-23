@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:wires/shadesteel",
+   "count": 4
+  },
+  {
+   "tag": "c:rods/bellsteel",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:valve_spring",
+  "count": 2
+ }
+}

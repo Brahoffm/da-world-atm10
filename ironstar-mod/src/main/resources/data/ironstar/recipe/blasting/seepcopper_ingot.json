@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": {
+  "tag": "c:dusts/seepcopper"
+ },
+ "result": {
+  "id": "ironstar:seepcopper_ingot"
+ },
+ "experience": 0.1,
+ "cookingtime": 100
+}

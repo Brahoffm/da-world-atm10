@@ -1,0 +1,77 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:chime_rod"
+  },
+  "title": {
+   "translate": "advancement.ironstar.allrods"
+  },
+  "description": {
+   "translate": "advancement.ironstar.allrods.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "starter_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:starter_rod"
+     }
+    ]
+   }
+  },
+  "dusk_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dusk_rod"
+     }
+    ]
+   }
+  },
+  "tar_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:tar_rod"
+     }
+    ]
+   }
+  },
+  "salt_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:salt_rod"
+     }
+    ]
+   }
+  },
+  "chime_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:chime_rod"
+     }
+    ]
+   }
+  },
+  "amber_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:amber_rod"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:duskrod"
+}

@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:frack_pump"
+  },
+  "title": {
+   "translate": "advancement.ironstar.surge"
+  },
+  "description": {
+   "translate": "advancement.ironstar.surge.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:perforator"
+}

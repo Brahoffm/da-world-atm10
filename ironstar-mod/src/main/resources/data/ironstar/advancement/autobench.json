@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:auto_bench"
+  },
+  "title": {
+   "translate": "advancement.ironstar.autobench"
+  },
+  "description": {
+   "translate": "advancement.ironstar.autobench.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "auto_bench": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:auto_bench"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:memory"
+}

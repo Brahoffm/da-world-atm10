@@ -1,0 +1,38 @@
+{
+ "carvers": {},
+ "downfall": 0,
+ "temperature": 0.5,
+ "has_precipitation": false,
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "ironstar:beltium_ore",
+   "ironstar:belt_embers"
+  ],
+  [],
+  [],
+  [
+   "ironstar:star_shards"
+  ],
+  []
+ ],
+ "spawn_costs": {},
+ "spawners": {},
+ "effects": {
+  "fog_color": 1839664,
+  "sky_color": 656918,
+  "water_color": 6970056,
+  "water_fog_color": 1839664,
+  "particle": {
+   "options": {
+    "type": "minecraft:white_ash"
+   },
+   "probability": 0.004
+  }
+ }
+}

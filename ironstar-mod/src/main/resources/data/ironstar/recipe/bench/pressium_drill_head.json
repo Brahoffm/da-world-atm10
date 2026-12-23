@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/pressteel",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/pressium",
+   "count": 3
+  },
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:pressium_drill_head",
+  "count": 1
+ }
+}

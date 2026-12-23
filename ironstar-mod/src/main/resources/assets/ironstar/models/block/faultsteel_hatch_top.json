@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/template_trapdoor_top",
+ "textures": {
+  "texture": "ironstar:block/faultsteel_hatch"
+ },
+ "render_type": "minecraft:cutout"
+}

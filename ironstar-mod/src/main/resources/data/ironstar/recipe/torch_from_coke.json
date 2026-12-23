@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:coke"
+  },
+  {
+   "tag": "c:rods/wooden"
+  }
+ ],
+ "result": {
+  "id": "minecraft:torch",
+  "count": 8
+ }
+}

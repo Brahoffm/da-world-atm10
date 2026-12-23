@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:upgrade_blank"
+  },
+  "title": {
+   "translate": "advancement.ironstar.upgrade"
+  },
+  "description": {
+   "translate": "advancement.ironstar.upgrade.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "upgrade_blank": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:upgrade_blank"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:etched"
+}

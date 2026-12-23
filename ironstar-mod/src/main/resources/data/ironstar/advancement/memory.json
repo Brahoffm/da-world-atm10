@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:memory_card"
+  },
+  "title": {
+   "translate": "advancement.ironstar.memory"
+  },
+  "description": {
+   "translate": "advancement.ironstar.memory.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "memory_card": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:memory_card"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:plastic"
+}

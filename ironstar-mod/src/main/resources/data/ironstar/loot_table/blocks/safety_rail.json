@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "ironstar:safety_rail"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    },
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "ironstar:safety_rail",
+     "properties": {
+      "fixed": "false"
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:blocks/safety_rail"
+}

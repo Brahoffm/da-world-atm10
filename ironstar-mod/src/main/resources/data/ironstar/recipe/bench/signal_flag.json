@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "minecraft:wool",
+   "count": 2
+  },
+  {
+   "item": "ironstar:tar_bucket",
+   "count": 1
+  },
+  {
+   "tag": "c:rods/ferrotite",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:signal_flag",
+  "count": 4
+ }
+}

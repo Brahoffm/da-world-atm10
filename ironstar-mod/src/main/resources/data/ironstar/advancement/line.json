@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:climbing_line"
+  },
+  "title": {
+   "translate": "advancement.ironstar.line"
+  },
+  "description": {
+   "translate": "advancement.ironstar.line.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "climbing_line": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:climbing_line"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:seal"
+}

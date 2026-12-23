@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:melt_lance"
+  },
+  "title": {
+   "translate": "advancement.ironstar.meltlance"
+  },
+  "description": {
+   "translate": "advancement.ironstar.meltlance.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "melt_lance": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:melt_lance"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:thaw"
+}

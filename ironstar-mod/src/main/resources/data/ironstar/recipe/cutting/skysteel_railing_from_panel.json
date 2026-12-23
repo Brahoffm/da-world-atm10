@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:skysteel_panel"
+ },
+ "result": {
+  "id": "ironstar:skysteel_railing",
+  "count": 2
+ }
+}

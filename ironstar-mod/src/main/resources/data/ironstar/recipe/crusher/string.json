@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 6,
+ "in": [
+  {
+   "tag": "minecraft:wool",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "minecraft:string",
+  "count": 3
+ }
+}

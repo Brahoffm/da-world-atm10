@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:steel_hull"
+ },
+ "result": {
+  "id": "ironstar:steel_hull_stairs",
+  "count": 1
+ }
+}

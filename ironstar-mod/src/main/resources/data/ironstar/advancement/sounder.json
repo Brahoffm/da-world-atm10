@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:depth_sounder"
+  },
+  "title": {
+   "translate": "advancement.ironstar.sounder"
+  },
+  "description": {
+   "translate": "advancement.ironstar.sounder.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "depth_sounder": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:depth_sounder"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:platform_frame"
+}

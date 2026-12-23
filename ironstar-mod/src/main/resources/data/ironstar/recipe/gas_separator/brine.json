@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:gas_separator",
+ "time": 100,
+ "in": [],
+ "liquids": [
+  {
+   "fluid": "ironstar:brine",
+   "amount": 1000
+  }
+ ],
+ "result": {
+  "id": "ironstar:bogsalt_dust",
+  "count": 2
+ },
+ "pours": {
+  "id": "minecraft:water",
+  "amount": 900
+ },
+ "extra": {
+  "id": "ironstar:litholite",
+  "count": 1
+ },
+ "chance": 0.1
+}

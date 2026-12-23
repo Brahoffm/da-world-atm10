@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:tarstone"
+ },
+ "result": {
+  "id": "ironstar:polished_tarstone",
+  "count": 1
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:powered_crusher",
+ "time": 80,
+ "in": [
+  {
+   "item": "ironstar:bogsalt_cluster",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:bogsalt_dust",
+  "count": 6
+ }
+}

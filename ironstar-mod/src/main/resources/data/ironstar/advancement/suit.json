@@ -1,0 +1,57 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:sealed_hood"
+  },
+  "title": {
+   "translate": "advancement.ironstar.suit"
+  },
+  "description": {
+   "translate": "advancement.ironstar.suit.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "sealed_hood": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:sealed_hood"
+     }
+    ]
+   }
+  },
+  "sealed_jacket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:sealed_jacket"
+     }
+    ]
+   }
+  },
+  "sealed_trousers": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:sealed_trousers"
+     }
+    ]
+   }
+  },
+  "sealed_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:sealed_boots"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:canister"
+}

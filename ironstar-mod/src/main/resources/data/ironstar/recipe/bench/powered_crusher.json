@@ -1,0 +1,30 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:machine_casing",
+   "count": 1
+  },
+  {
+   "item": "ironstar:gearbox",
+   "count": 1
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 1
+  },
+  {
+   "item": "ironstar:valve_board",
+   "count": 1
+  },
+  {
+   "item": "ironstar:hand_crusher",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:powered_crusher",
+  "count": 1
+ }
+}

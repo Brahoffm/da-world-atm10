@@ -1,0 +1,57 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:ember_hood"
+  },
+  "title": {
+   "translate": "advancement.ironstar.embersuit"
+  },
+  "description": {
+   "translate": "advancement.ironstar.embersuit.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "ember_hood": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:ember_hood"
+     }
+    ]
+   }
+  },
+  "ember_jacket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:ember_jacket"
+     }
+    ]
+   }
+  },
+  "ember_trousers": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:ember_trousers"
+     }
+    ]
+   }
+  },
+  "ember_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:ember_boots"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:suit"
+}

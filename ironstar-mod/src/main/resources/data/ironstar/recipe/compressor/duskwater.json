@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:compressor",
+ "in": [
+  {
+   "item": "ironstar:duskium",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:brine",
+   "amount": 500
+  },
+  {
+   "fluid": "ironstar:clearseep",
+   "amount": 500
+  }
+ ],
+ "pours": {
+  "id": "ironstar:duskwater",
+  "amount": 1000
+ }
+}

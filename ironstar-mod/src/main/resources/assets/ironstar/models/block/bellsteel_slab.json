@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/slab",
+ "textures": {
+  "bottom": "ironstar:block/bellsteel_panel",
+  "top": "ironstar:block/bellsteel_panel",
+  "side": "ironstar:block/bellsteel_panel"
+ }
+}

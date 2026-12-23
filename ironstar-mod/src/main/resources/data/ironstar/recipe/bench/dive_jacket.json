@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 7
+  },
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 2
+  },
+  {
+   "tag": "c:gems/abyssite",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:dive_jacket",
+  "count": 1
+ }
+}

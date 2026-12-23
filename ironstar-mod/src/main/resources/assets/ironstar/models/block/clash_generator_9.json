@@ -1,0 +1,178 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "s": "ironstar:block/m_steel",
+  "o": "ironstar:block/m_orange",
+  "v": "ironstar:block/m_vent",
+  "K": "ironstar:block/m_cind",
+  "u": "ironstar:block/husk_bricks"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#v"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    3,
+    2
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      2,
+      16,
+      16
+     ],
+     "texture": "#u"
+    },
+    "up": {
+     "uv": [
+      0,
+      2,
+      16,
+      16
+     ],
+     "texture": "#u"
+    },
+    "north": {
+     "uv": [
+      0,
+      10,
+      16,
+      13
+     ],
+     "texture": "#u"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    14.68,
+    8
+   ],
+   "to": [
+    3.32,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      8,
+      0.0,
+      16,
+      1.3200000000000003
+     ],
+     "texture": "#K"
+    },
+    "down": {
+     "uv": [
+      0,
+      8,
+      3.3200000000000003,
+      16
+     ],
+     "texture": "#K"
+    },
+    "north": {
+     "uv": [
+      0,
+      0.0,
+      3.3200000000000003,
+      1.3200000000000003
+     ],
+     "texture": "#K"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    13.94,
+    12
+   ],
+   "to": [
+    4.06,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      12,
+      0.0,
+      16,
+      2.0600000000000005
+     ],
+     "texture": "#o"
+    },
+    "down": {
+     "uv": [
+      0,
+      12,
+      4.060000000000002,
+      16
+     ],
+     "texture": "#o"
+    },
+    "north": {
+     "uv": [
+      0,
+      0.0,
+      4.060000000000002,
+      2.0600000000000005
+     ],
+     "texture": "#o"
+    },
+    "south": {
+     "uv": [
+      0,
+      0.0,
+      4.060000000000002,
+      2.0600000000000005
+     ],
+     "texture": "#o"
+    }
+   }
+  }
+ ]
+}

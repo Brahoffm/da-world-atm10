@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 3
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 1
+  },
+  {
+   "item": "ironstar:seep_rubber",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:sealed_boots",
+  "count": 1
+ }
+}

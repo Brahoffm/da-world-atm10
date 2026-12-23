@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:seepcopper_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:seepcopper_ingot",
+  "count": 9
+ }
+}

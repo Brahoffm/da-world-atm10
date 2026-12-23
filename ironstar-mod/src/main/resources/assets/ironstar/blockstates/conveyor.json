@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "ironstar:block/conveyor"
+  },
+  "facing=east": {
+   "model": "ironstar:block/conveyor",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "ironstar:block/conveyor",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "ironstar:block/conveyor",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 2
+  }
+ ],
+ "time": 240,
+ "liquids": [
+  {
+   "fluid": "minecraft:water",
+   "amount": 500
+  },
+  {
+   "fluid": "ironstar:seep",
+   "amount": 500
+  }
+ ],
+ "pours": {
+  "id": "ironstar:bite",
+  "amount": 1000
+ }
+}

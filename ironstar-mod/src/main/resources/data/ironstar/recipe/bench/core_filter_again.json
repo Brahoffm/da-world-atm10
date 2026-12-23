@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_core_filter",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/star",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:core_filter",
+  "count": 1
+ }
+}

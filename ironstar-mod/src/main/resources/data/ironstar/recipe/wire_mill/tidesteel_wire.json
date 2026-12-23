@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:wire_mill",
+ "time": 60,
+ "in": [
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:tidesteel_wire",
+  "count": 4
+ }
+}

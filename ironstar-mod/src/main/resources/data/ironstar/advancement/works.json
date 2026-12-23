@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:works_controller"
+  },
+  "title": {
+   "translate": "advancement.ironstar.works"
+  },
+  "description": {
+   "translate": "advancement.ironstar.works.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "works_controller": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:works_controller"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:etched"
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:overclock_upgrade"
+  },
+  "title": {
+   "translate": "advancement.ironstar.overclock"
+  },
+  "description": {
+   "translate": "advancement.ironstar.overclock.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "overclock_upgrade": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:overclock_upgrade"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:duskwater"
+}

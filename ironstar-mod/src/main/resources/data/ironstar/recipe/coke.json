@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:coke_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:coke",
+  "count": 9
+ }
+}

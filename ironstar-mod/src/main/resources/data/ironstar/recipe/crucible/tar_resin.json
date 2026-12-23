@@ -1,0 +1,20 @@
+{
+ "type": "ironstar:crucible",
+ "in": [
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 1
+  }
+ ],
+ "time": 200,
+ "liquids": [
+  {
+   "fluid": "ironstar:tar",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:tar_resin",
+  "count": 2
+ }
+}

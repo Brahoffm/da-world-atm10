@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/orientable",
+ "textures": {
+  "front": "ironstar:block/socket_control_0",
+  "side": "ironstar:block/console_side",
+  "top": "ironstar:block/console_side"
+ }
+}

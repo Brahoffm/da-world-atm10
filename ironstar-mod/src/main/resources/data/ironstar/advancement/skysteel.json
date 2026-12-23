@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:skysteel_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.skysteel"
+  },
+  "description": {
+   "translate": "advancement.ironstar.skysteel.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "skysteel_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:skysteel_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:beltium"
+}

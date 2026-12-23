@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/chimegold_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/chimegold_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/chimegold_panel"
+  }
+ }
+}

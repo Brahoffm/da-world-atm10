@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:wire_mill",
+ "time": 60,
+ "in": [
+  {
+   "tag": "c:ingots/ferrotite",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:ferrotite_wire",
+  "count": 4
+ }
+}

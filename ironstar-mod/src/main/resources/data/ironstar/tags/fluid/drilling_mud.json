@@ -1,0 +1,10 @@
+{
+ "values": [
+  "ironstar:drilling_mud",
+  "ironstar:flowing_drilling_mud",
+  "ironstar:heavy_mud",
+  "ironstar:flowing_heavy_mud",
+  "ironstar:bite_mud",
+  "ironstar:flowing_bite_mud"
+ ]
+}

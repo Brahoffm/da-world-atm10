@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:ferrotite_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:ferrotite_ingot",
+  "count": 9
+ }
+}

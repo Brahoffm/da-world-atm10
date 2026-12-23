@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=east": {
+   "model": "ironstar:block/rig_ladder",
+   "y": 90
+  },
+  "facing=north": {
+   "model": "ironstar:block/rig_ladder"
+  },
+  "facing=south": {
+   "model": "ironstar:block/rig_ladder",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "ironstar:block/rig_ladder",
+   "y": 270
+  }
+ }
+}

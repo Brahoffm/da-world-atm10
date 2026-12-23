@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:husk_concrete"
+  }
+ },
+ "result": {
+  "id": "ironstar:husk_concrete_wall",
+  "count": 6
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/faultsteel"
+  }
+ },
+ "result": {
+  "id": "ironstar:faultsteel_block",
+  "count": 1
+ }
+}

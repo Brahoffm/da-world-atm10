@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "kind=oil": {
+   "model": "ironstar:block/port_oil"
+  },
+  "kind=gas": {
+   "model": "ironstar:block/port_gas"
+  },
+  "kind=brine": {
+   "model": "ironstar:block/port_brine"
+  },
+  "kind=power": {
+   "model": "ironstar:block/port_power"
+  },
+  "kind=fuel": {
+   "model": "ironstar:block/port_fuel"
+  },
+  "kind=cargo": {
+   "model": "ironstar:block/port_cargo"
+  }
+ }
+}

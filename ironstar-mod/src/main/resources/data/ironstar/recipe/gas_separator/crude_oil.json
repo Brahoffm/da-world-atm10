@@ -1,0 +1,19 @@
+{
+ "type": "ironstar:gas_separator",
+ "time": 100,
+ "in": [],
+ "liquids": [
+  {
+   "fluid": "ironstar:crude_oil",
+   "amount": 1000
+  }
+ ],
+ "pours": {
+  "id": "ironstar:tar",
+  "amount": 600
+ },
+ "also": {
+  "id": "ironstar:natural_gas",
+  "amount": 400
+ }
+}

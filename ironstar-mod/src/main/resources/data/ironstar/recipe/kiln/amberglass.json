@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 2
+  },
+  {
+   "item": "ironstar:deep_amber",
+   "count": 1
+  }
+ ],
+ "time": 240,
+ "result": {
+  "id": "ironstar:amberglass",
+  "count": 2
+ }
+}

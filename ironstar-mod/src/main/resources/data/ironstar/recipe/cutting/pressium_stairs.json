@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/pressium"
+ },
+ "result": {
+  "id": "ironstar:pressium_stairs",
+  "count": 4
+ }
+}

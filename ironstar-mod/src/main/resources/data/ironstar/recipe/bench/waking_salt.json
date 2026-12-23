@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 2
+  },
+  {
+   "item": "ironstar:litholite",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/star",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:waking_salt",
+  "count": 2
+ }
+}

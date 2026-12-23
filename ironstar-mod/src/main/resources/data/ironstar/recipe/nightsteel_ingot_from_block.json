@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:nightsteel_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:nightsteel_ingot",
+  "count": 9
+ }
+}

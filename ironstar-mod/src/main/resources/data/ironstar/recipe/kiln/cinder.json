@@ -1,0 +1,19 @@
+{
+ "type": "ironstar:kiln",
+ "in": [],
+ "time": 240,
+ "liquids": [
+  {
+   "fluid": "ironstar:tarfire",
+   "amount": 250
+  },
+  {
+   "fluid": "minecraft:water",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:cinder",
+  "count": 2
+ }
+}

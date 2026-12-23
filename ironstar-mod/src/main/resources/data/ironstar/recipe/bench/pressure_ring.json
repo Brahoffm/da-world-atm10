@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:gems/coreglass",
+   "count": 2
+  },
+  {
+   "tag": "c:plates/skysteel",
+   "count": 4
+  },
+  {
+   "tag": "c:gems/star_shard",
+   "count": 2
+  },
+  {
+   "item": "ironstar:cold_core",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:pressure_ring",
+  "count": 4
+ }
+}

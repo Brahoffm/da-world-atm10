@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/rigsteel_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/rigsteel_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/rigsteel_panel"
+  }
+ }
+}

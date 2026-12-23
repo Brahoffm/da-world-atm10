@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/shadesteel"
+ },
+ "result": {
+  "id": "ironstar:shadesteel_catwalk",
+  "count": 8
+ }
+}

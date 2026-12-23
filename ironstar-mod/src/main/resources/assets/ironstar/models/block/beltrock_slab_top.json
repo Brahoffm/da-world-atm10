@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/slab_top",
+ "textures": {
+  "bottom": "ironstar:block/beltrock",
+  "top": "ironstar:block/beltrock",
+  "side": "ironstar:block/beltrock"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:tarcrete"
+ },
+ "result": {
+  "id": "ironstar:tarcrete_wall",
+  "count": 1
+ }
+}

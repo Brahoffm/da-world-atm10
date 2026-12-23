@@ -1,0 +1,20 @@
+{
+ "type": "ironstar:compressor",
+ "in": [
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:lithium_brine",
+   "amount": 500
+  }
+ ],
+ "result": {
+  "id": "ironstar:lithium_salt",
+  "count": 2
+ }
+}

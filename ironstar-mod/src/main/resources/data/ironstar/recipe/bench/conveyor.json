@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:seep_rubber",
+   "count": 1
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 1
+  },
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:conveyor",
+  "count": 8
+ }
+}

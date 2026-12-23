@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:pressure_circuit",
+   "count": 2
+  },
+  {
+   "item": "ironstar:pressure_casing",
+   "count": 1
+  },
+  {
+   "item": "ironstar:field_controller",
+   "count": 1
+  },
+  {
+   "item": "ironstar:seismic_sensor",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:works_controller",
+  "count": 1
+ }
+}

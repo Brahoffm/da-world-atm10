@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:nightsteel_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.nightsteel"
+  },
+  "description": {
+   "translate": "advancement.ironstar.nightsteel.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "nightsteel_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:nightsteel_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:canister"
+}

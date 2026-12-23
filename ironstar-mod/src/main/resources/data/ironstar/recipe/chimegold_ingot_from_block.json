@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:chimegold_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:chimegold_ingot",
+  "count": 9
+ }
+}

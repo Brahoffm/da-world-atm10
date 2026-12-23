@@ -1,0 +1,15 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "hammer": true,
+ "in": [
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:tidesteel_rod",
+  "count": 2
+ }
+}

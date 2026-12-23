@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "ironstar:block/faultbreaker_terminal"
+  },
+  "facing=east": {
+   "model": "ironstar:block/faultbreaker_terminal",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "ironstar:block/faultbreaker_terminal",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "ironstar:block/faultbreaker_terminal",
+   "y": 270
+  }
+ }
+}

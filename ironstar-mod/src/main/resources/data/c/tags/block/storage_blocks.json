@@ -1,0 +1,23 @@
+{
+ "values": [
+  "#c:storage_blocks/ferrotite",
+  "#c:storage_blocks/seepcopper",
+  "#c:storage_blocks/rigsteel",
+  "#c:storage_blocks/chimegold",
+  "#c:storage_blocks/blackbrass",
+  "#c:storage_blocks/pressium",
+  "#c:storage_blocks/pressteel",
+  "#c:storage_blocks/saltsteel",
+  "#c:storage_blocks/bellsteel",
+  "#c:storage_blocks/cindersteel",
+  "#c:storage_blocks/nightcopper",
+  "#c:storage_blocks/nightsteel",
+  "#c:storage_blocks/shadesteel",
+  "#c:storage_blocks/tidesteel",
+  "#c:storage_blocks/beltium",
+  "#c:storage_blocks/skysteel",
+  "#c:storage_blocks/faultsteel",
+  "#c:storage_blocks/abyssite",
+  "#c:storage_blocks/coreglass"
+ ]
+}

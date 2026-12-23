@@ -1,0 +1,170 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "e": "ironstar:block/m_shade",
+  "T": "ironstar:block/polished_twinstone"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    12
+   ],
+   "to": [
+    15,
+    1,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12,
+      15,
+      16,
+      16
+     ],
+     "texture": "#e"
+    },
+    "east": {
+     "uv": [
+      12,
+      15,
+      16,
+      16
+     ],
+     "texture": "#e"
+    },
+    "up": {
+     "uv": [
+      0,
+      12,
+      15,
+      16
+     ],
+     "texture": "#e"
+    },
+    "north": {
+     "uv": [
+      0,
+      15,
+      15,
+      16
+     ],
+     "texture": "#e"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    1,
+    13
+   ],
+   "to": [
+    16,
+    11,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      13,
+      5,
+      16,
+      15
+     ],
+     "texture": "#e"
+    },
+    "down": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#e"
+    },
+    "up": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#e"
+    },
+    "north": {
+     "uv": [
+      0,
+      5,
+      16,
+      15
+     ],
+     "texture": "#e"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    3,
+    12
+   ],
+   "to": [
+    16,
+    8,
+    13
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12,
+      8,
+      13,
+      13
+     ],
+     "texture": "#T"
+    },
+    "down": {
+     "uv": [
+      10,
+      12,
+      16,
+      13
+     ],
+     "texture": "#T"
+    },
+    "up": {
+     "uv": [
+      10,
+      12,
+      16,
+      13
+     ],
+     "texture": "#T"
+    },
+    "north": {
+     "uv": [
+      10,
+      8,
+      16,
+      13
+     ],
+     "texture": "#T"
+    },
+    "south": {
+     "uv": [
+      10,
+      8,
+      16,
+      13
+     ],
+     "texture": "#T"
+    }
+   }
+  }
+ ]
+}

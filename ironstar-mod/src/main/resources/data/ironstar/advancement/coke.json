@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:coke"
+  },
+  "title": {
+   "translate": "advancement.ironstar.coke"
+  },
+  "description": {
+   "translate": "advancement.ironstar.coke.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "coke": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:coke"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:tar"
+}

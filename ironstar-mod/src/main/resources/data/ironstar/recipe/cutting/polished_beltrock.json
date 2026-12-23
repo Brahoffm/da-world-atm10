@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:beltrock"
+ },
+ "result": {
+  "id": "ironstar:polished_beltrock",
+  "count": 1
+ }
+}

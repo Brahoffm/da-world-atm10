@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 6
+  },
+  {
+   "item": "ironstar:blowout_preventer",
+   "count": 1
+  },
+  {
+   "item": "ironstar:core_processor",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:relief_valve",
+  "count": 1
+ }
+}

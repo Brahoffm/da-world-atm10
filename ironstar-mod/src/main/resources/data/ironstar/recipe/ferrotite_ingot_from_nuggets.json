@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:nuggets/ferrotite"
+  }
+ },
+ "result": {
+  "id": "ironstar:ferrotite_ingot",
+  "count": 1
+ }
+}

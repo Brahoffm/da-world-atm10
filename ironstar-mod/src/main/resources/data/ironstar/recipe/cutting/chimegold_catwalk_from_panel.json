@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:chimegold_panel"
+ },
+ "result": {
+  "id": "ironstar:chimegold_catwalk",
+  "count": 2
+ }
+}

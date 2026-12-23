@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_power_fuse",
+   "count": 1
+  },
+  {
+   "tag": "c:wires/nightcopper",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:power_fuse",
+  "count": 1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:pressure_ring"
+  },
+  "title": {
+   "translate": "advancement.ironstar.faultbreaker"
+  },
+  "description": {
+   "translate": "advancement.ironstar.faultbreaker.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:surge"
+}

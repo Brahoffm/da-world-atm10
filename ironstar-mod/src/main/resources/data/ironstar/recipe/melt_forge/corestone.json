@@ -1,0 +1,20 @@
+{
+ "type": "ironstar:melt_forge",
+ "in": [
+  {
+   "tag": "c:stones",
+   "count": 8
+  }
+ ],
+ "time": 200,
+ "liquids": [
+  {
+   "fluid": "ironstar:coremelt",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:corestone",
+  "count": 8
+ }
+}

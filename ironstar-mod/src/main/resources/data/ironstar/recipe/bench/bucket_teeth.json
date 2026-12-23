@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/skysteel",
+   "count": 6
+  },
+  {
+   "item": "ironstar:seep_diamond",
+   "count": 4
+  },
+  {
+   "tag": "c:rods/beltium",
+   "count": 4
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:bucket_teeth",
+  "count": 1
+ }
+}

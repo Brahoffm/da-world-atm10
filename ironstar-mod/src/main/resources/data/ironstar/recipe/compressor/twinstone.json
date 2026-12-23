@@ -1,0 +1,19 @@
+{
+ "type": "ironstar:compressor",
+ "in": [],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:coremelt",
+   "amount": 250
+  },
+  {
+   "fluid": "ironstar:duskwater",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:twinstone",
+  "count": 2
+ }
+}

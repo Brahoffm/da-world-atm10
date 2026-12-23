@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/blackbrass"
+ },
+ "result": {
+  "id": "ironstar:blackbrass_grate",
+  "count": 4
+ }
+}

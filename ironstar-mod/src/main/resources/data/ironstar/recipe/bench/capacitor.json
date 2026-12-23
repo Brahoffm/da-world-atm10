@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:tar_paper",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/seepcopper",
+   "count": 1
+  },
+  {
+   "item": "ironstar:chimegold_contact",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:capacitor",
+  "count": 2
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:singing_quartz"
+  },
+  "title": {
+   "translate": "advancement.ironstar.quartz"
+  },
+  "description": {
+   "translate": "advancement.ironstar.quartz.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "singing_quartz": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:singing_quartz"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:power"
+}

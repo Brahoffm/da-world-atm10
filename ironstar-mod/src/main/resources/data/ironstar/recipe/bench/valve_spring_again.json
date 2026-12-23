@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_valve_spring",
+   "count": 1
+  },
+  {
+   "tag": "c:wires/shadesteel",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:valve_spring",
+  "count": 1
+ }
+}

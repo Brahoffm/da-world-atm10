@@ -1,0 +1,21 @@
+{
+ "values": [
+  "#c:rods/ferrotite",
+  "#c:rods/seepcopper",
+  "#c:rods/rigsteel",
+  "#c:rods/chimegold",
+  "#c:rods/blackbrass",
+  "#c:rods/pressium",
+  "#c:rods/pressteel",
+  "#c:rods/saltsteel",
+  "#c:rods/bellsteel",
+  "#c:rods/cindersteel",
+  "#c:rods/nightcopper",
+  "#c:rods/nightsteel",
+  "#c:rods/shadesteel",
+  "#c:rods/tidesteel",
+  "#c:rods/beltium",
+  "#c:rods/skysteel",
+  "#c:rods/faultsteel"
+ ]
+}

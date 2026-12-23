@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:gloamglass",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/chimegold",
+   "count": 2
+  },
+  {
+   "item": "ironstar:litholite",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:dusk_lens",
+  "count": 1
+ }
+}

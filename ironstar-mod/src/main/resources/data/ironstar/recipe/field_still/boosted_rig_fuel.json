@@ -1,0 +1,23 @@
+{
+ "type": "ironstar:field_still",
+ "time": 140,
+ "in": [],
+ "liquids": [
+  {
+   "fluid": "ironstar:rig_fuel",
+   "amount": 1000
+  },
+  {
+   "fluid": "ironstar:clearseep",
+   "amount": 100
+  },
+  {
+   "fluid": "ironstar:compressed_gas",
+   "amount": 500
+  }
+ ],
+ "pours": {
+  "id": "ironstar:boosted_rig_fuel",
+  "amount": 1000
+ }
+}

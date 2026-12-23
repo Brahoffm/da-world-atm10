@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:abyssite"
+  },
+  "title": {
+   "translate": "advancement.ironstar.abyssite"
+  },
+  "description": {
+   "translate": "advancement.ironstar.abyssite.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "abyssite": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:abyssite"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:bighead"
+}

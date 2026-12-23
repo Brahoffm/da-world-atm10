@@ -1,0 +1,94 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "s": "ironstar:block/m_steel",
+  "v": "ironstar:block/m_vent",
+  "u": "ironstar:block/husk_bricks"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#v"
+    },
+    "south": {
+     "uv": [
+      0,
+      13,
+      16,
+      16
+     ],
+     "texture": "#s"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    3,
+    0
+   ],
+   "to": [
+    2.65,
+    16,
+    15.5
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      15.5,
+      13
+     ],
+     "texture": "#u"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      2.6500000000000057,
+      15.5
+     ],
+     "texture": "#u"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      2.6500000000000057,
+      13
+     ],
+     "texture": "#u"
+    }
+   }
+  }
+ ]
+}

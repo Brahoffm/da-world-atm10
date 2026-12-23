@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:core_sampler"
+  },
+  "title": {
+   "translate": "advancement.ironstar.sampler"
+  },
+  "description": {
+   "translate": "advancement.ironstar.sampler.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "core_sampler": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:core_sampler"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:bench"
+}

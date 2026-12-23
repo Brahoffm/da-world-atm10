@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:bellsteel_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.arc"
+  },
+  "description": {
+   "translate": "advancement.ironstar.arc.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "bellsteel_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:bellsteel_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:works"
+}

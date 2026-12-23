@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:seal"
+  },
+  "title": {
+   "translate": "advancement.ironstar.seal"
+  },
+  "description": {
+   "translate": "advancement.ironstar.seal.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "seal": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:seal"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:salt"
+}

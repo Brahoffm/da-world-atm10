@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/stairs",
+ "textures": {
+  "bottom": "ironstar:block/seepcopper_panel",
+  "side": "ironstar:block/seepcopper_panel",
+  "top": "ironstar:block/seepcopper_panel"
+ }
+}

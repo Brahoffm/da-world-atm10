@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/dark_hull_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/dark_hull_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/dark_hull"
+  }
+ }
+}

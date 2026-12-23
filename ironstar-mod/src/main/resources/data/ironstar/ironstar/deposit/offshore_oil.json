@@ -1,0 +1,10 @@
+{
+ "biomes": "#minecraft:is_ocean",
+ "spacing": 24,
+ "chance": 0.6,
+ "smallest": 2.5,
+ "largest": 6.5,
+ "least": 5000,
+ "most": 40000,
+ "depth": -40
+}

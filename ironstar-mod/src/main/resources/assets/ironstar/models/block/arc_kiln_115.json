@@ -1,0 +1,170 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "s": "ironstar:block/m_steel",
+  "o": "ironstar:block/m_orange"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    0,
+    12
+   ],
+   "to": [
+    11,
+    9,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12,
+      7,
+      16,
+      16
+     ],
+     "texture": "#s"
+    },
+    "east": {
+     "uv": [
+      12,
+      7,
+      16,
+      16
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      3,
+      12,
+      11,
+      16
+     ],
+     "texture": "#s"
+    },
+    "north": {
+     "uv": [
+      3,
+      7,
+      11,
+      16
+     ],
+     "texture": "#s"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    9,
+    0
+   ],
+   "to": [
+    16,
+    14,
+    9
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      2,
+      9,
+      7
+     ],
+     "texture": "#o"
+    },
+    "down": {
+     "uv": [
+      3,
+      0,
+      16,
+      9
+     ],
+     "texture": "#o"
+    },
+    "up": {
+     "uv": [
+      3,
+      0,
+      16,
+      9
+     ],
+     "texture": "#o"
+    },
+    "south": {
+     "uv": [
+      3,
+      2,
+      16,
+      7
+     ],
+     "texture": "#o"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    9,
+    9
+   ],
+   "to": [
+    11,
+    14,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      9,
+      2,
+      16,
+      7
+     ],
+     "texture": "#o"
+    },
+    "east": {
+     "uv": [
+      9,
+      2,
+      16,
+      7
+     ],
+     "texture": "#o"
+    },
+    "down": {
+     "uv": [
+      3,
+      9,
+      11,
+      16
+     ],
+     "texture": "#o"
+    },
+    "up": {
+     "uv": [
+      3,
+      9,
+      11,
+      16
+     ],
+     "texture": "#o"
+    },
+    "north": {
+     "uv": [
+      3,
+      2,
+      11,
+      7
+     ],
+     "texture": "#o"
+    }
+   }
+  }
+ ]
+}

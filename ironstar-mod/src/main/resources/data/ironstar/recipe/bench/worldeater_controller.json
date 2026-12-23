@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:abyssal_processor",
+   "count": 2
+  },
+  {
+   "item": "ironstar:works_controller",
+   "count": 1
+  },
+  {
+   "item": "ironstar:excavator_frame",
+   "count": 4
+  },
+  {
+   "tag": "c:gems/star_shard",
+   "count": 8
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:worldeater_controller",
+  "count": 1
+ }
+}

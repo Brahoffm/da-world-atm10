@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/beltrock_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/beltrock_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/beltrock"
+  }
+ }
+}

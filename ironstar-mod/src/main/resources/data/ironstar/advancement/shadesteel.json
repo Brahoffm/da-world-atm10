@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:shadesteel_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.shadesteel"
+  },
+  "description": {
+   "translate": "advancement.ironstar.shadesteel.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "shadesteel_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:shadesteel_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:nightsteel"
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:clearseep_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.clearseep"
+  },
+  "description": {
+   "translate": "advancement.ironstar.clearseep.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "clearseep_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:clearseep_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:fuel"
+}

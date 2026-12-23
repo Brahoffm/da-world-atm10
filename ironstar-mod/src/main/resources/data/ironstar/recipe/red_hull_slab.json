@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:red_hull"
+  }
+ },
+ "result": {
+  "id": "ironstar:red_hull_slab",
+  "count": 6
+ }
+}

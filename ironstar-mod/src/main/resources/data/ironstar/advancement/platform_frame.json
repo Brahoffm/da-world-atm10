@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:platform_frame"
+  },
+  "title": {
+   "translate": "advancement.ironstar.platform_frame"
+  },
+  "description": {
+   "translate": "advancement.ironstar.platform_frame.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "platform_frame": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:platform_frame"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:shadesteel"
+}

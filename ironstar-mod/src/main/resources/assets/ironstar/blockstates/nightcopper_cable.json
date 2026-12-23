@@ -1,0 +1,115 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_mid"
+   }
+  },
+  {
+   "when": {
+    "north": "join"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_arm"
+   }
+  },
+  {
+   "when": {
+    "north": "pull"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_pull"
+   }
+  },
+  {
+   "when": {
+    "east": "join"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_arm",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "east": "pull"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_pull",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "south": "join"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_arm",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "south": "pull"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_pull",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "west": "join"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_arm",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "west": "pull"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_pull",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "up": "join"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_arm",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "up": "pull"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_pull",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "down": "join"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_arm",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "down": "pull"
+   },
+   "apply": {
+    "model": "ironstar:block/nightcopper_cable_pull",
+    "x": 90
+   }
+  }
+ ]
+}

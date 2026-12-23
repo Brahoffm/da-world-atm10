@@ -1,0 +1,529 @@
+{
+ "variants": {
+  "facing=north,level=0,room=air": {
+   "model": "ironstar:block/deck_air_0"
+  },
+  "facing=north,level=0,room=cooler": {
+   "model": "ironstar:block/deck_cooler_0"
+  },
+  "facing=north,level=0,room=sorter": {
+   "model": "ironstar:block/deck_sorter_0"
+  },
+  "facing=north,level=0,room=crusher": {
+   "model": "ironstar:block/deck_crusher_0"
+  },
+  "facing=north,level=0,room=teeth": {
+   "model": "ironstar:block/deck_teeth_0"
+  },
+  "facing=north,level=0,room=relay": {
+   "model": "ironstar:block/deck_relay_0"
+  },
+  "facing=north,level=0,room=lens": {
+   "model": "ironstar:block/deck_lens_0"
+  },
+  "facing=north,level=1,room=air": {
+   "model": "ironstar:block/deck_air_1"
+  },
+  "facing=north,level=1,room=cooler": {
+   "model": "ironstar:block/deck_cooler_1"
+  },
+  "facing=north,level=1,room=sorter": {
+   "model": "ironstar:block/deck_sorter_1"
+  },
+  "facing=north,level=1,room=crusher": {
+   "model": "ironstar:block/deck_crusher_1"
+  },
+  "facing=north,level=1,room=teeth": {
+   "model": "ironstar:block/deck_teeth_1"
+  },
+  "facing=north,level=1,room=relay": {
+   "model": "ironstar:block/deck_relay_1"
+  },
+  "facing=north,level=1,room=lens": {
+   "model": "ironstar:block/deck_lens_1"
+  },
+  "facing=north,level=2,room=air": {
+   "model": "ironstar:block/deck_air_2"
+  },
+  "facing=north,level=2,room=cooler": {
+   "model": "ironstar:block/deck_cooler_2"
+  },
+  "facing=north,level=2,room=sorter": {
+   "model": "ironstar:block/deck_sorter_2"
+  },
+  "facing=north,level=2,room=crusher": {
+   "model": "ironstar:block/deck_crusher_2"
+  },
+  "facing=north,level=2,room=teeth": {
+   "model": "ironstar:block/deck_teeth_2"
+  },
+  "facing=north,level=2,room=relay": {
+   "model": "ironstar:block/deck_relay_2"
+  },
+  "facing=north,level=2,room=lens": {
+   "model": "ironstar:block/deck_lens_2"
+  },
+  "facing=north,level=3,room=air": {
+   "model": "ironstar:block/deck_air_3"
+  },
+  "facing=north,level=3,room=cooler": {
+   "model": "ironstar:block/deck_cooler_3"
+  },
+  "facing=north,level=3,room=sorter": {
+   "model": "ironstar:block/deck_sorter_3"
+  },
+  "facing=north,level=3,room=crusher": {
+   "model": "ironstar:block/deck_crusher_3"
+  },
+  "facing=north,level=3,room=teeth": {
+   "model": "ironstar:block/deck_teeth_3"
+  },
+  "facing=north,level=3,room=relay": {
+   "model": "ironstar:block/deck_relay_3"
+  },
+  "facing=north,level=3,room=lens": {
+   "model": "ironstar:block/deck_lens_3"
+  },
+  "facing=north,level=4,room=air": {
+   "model": "ironstar:block/deck_air_4"
+  },
+  "facing=north,level=4,room=cooler": {
+   "model": "ironstar:block/deck_cooler_4"
+  },
+  "facing=north,level=4,room=sorter": {
+   "model": "ironstar:block/deck_sorter_4"
+  },
+  "facing=north,level=4,room=crusher": {
+   "model": "ironstar:block/deck_crusher_4"
+  },
+  "facing=north,level=4,room=teeth": {
+   "model": "ironstar:block/deck_teeth_4"
+  },
+  "facing=north,level=4,room=relay": {
+   "model": "ironstar:block/deck_relay_4"
+  },
+  "facing=north,level=4,room=lens": {
+   "model": "ironstar:block/deck_lens_4"
+  },
+  "facing=east,level=0,room=air": {
+   "model": "ironstar:block/deck_air_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=cooler": {
+   "model": "ironstar:block/deck_cooler_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=sorter": {
+   "model": "ironstar:block/deck_sorter_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=crusher": {
+   "model": "ironstar:block/deck_crusher_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=teeth": {
+   "model": "ironstar:block/deck_teeth_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=relay": {
+   "model": "ironstar:block/deck_relay_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=lens": {
+   "model": "ironstar:block/deck_lens_0",
+   "y": 90
+  },
+  "facing=east,level=1,room=air": {
+   "model": "ironstar:block/deck_air_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=cooler": {
+   "model": "ironstar:block/deck_cooler_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=sorter": {
+   "model": "ironstar:block/deck_sorter_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=crusher": {
+   "model": "ironstar:block/deck_crusher_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=teeth": {
+   "model": "ironstar:block/deck_teeth_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=relay": {
+   "model": "ironstar:block/deck_relay_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=lens": {
+   "model": "ironstar:block/deck_lens_1",
+   "y": 90
+  },
+  "facing=east,level=2,room=air": {
+   "model": "ironstar:block/deck_air_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=cooler": {
+   "model": "ironstar:block/deck_cooler_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=sorter": {
+   "model": "ironstar:block/deck_sorter_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=crusher": {
+   "model": "ironstar:block/deck_crusher_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=teeth": {
+   "model": "ironstar:block/deck_teeth_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=relay": {
+   "model": "ironstar:block/deck_relay_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=lens": {
+   "model": "ironstar:block/deck_lens_2",
+   "y": 90
+  },
+  "facing=east,level=3,room=air": {
+   "model": "ironstar:block/deck_air_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=cooler": {
+   "model": "ironstar:block/deck_cooler_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=sorter": {
+   "model": "ironstar:block/deck_sorter_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=crusher": {
+   "model": "ironstar:block/deck_crusher_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=teeth": {
+   "model": "ironstar:block/deck_teeth_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=relay": {
+   "model": "ironstar:block/deck_relay_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=lens": {
+   "model": "ironstar:block/deck_lens_3",
+   "y": 90
+  },
+  "facing=east,level=4,room=air": {
+   "model": "ironstar:block/deck_air_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=cooler": {
+   "model": "ironstar:block/deck_cooler_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=sorter": {
+   "model": "ironstar:block/deck_sorter_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=crusher": {
+   "model": "ironstar:block/deck_crusher_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=teeth": {
+   "model": "ironstar:block/deck_teeth_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=relay": {
+   "model": "ironstar:block/deck_relay_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=lens": {
+   "model": "ironstar:block/deck_lens_4",
+   "y": 90
+  },
+  "facing=south,level=0,room=air": {
+   "model": "ironstar:block/deck_air_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=cooler": {
+   "model": "ironstar:block/deck_cooler_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=sorter": {
+   "model": "ironstar:block/deck_sorter_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=crusher": {
+   "model": "ironstar:block/deck_crusher_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=teeth": {
+   "model": "ironstar:block/deck_teeth_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=relay": {
+   "model": "ironstar:block/deck_relay_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=lens": {
+   "model": "ironstar:block/deck_lens_0",
+   "y": 180
+  },
+  "facing=south,level=1,room=air": {
+   "model": "ironstar:block/deck_air_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=cooler": {
+   "model": "ironstar:block/deck_cooler_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=sorter": {
+   "model": "ironstar:block/deck_sorter_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=crusher": {
+   "model": "ironstar:block/deck_crusher_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=teeth": {
+   "model": "ironstar:block/deck_teeth_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=relay": {
+   "model": "ironstar:block/deck_relay_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=lens": {
+   "model": "ironstar:block/deck_lens_1",
+   "y": 180
+  },
+  "facing=south,level=2,room=air": {
+   "model": "ironstar:block/deck_air_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=cooler": {
+   "model": "ironstar:block/deck_cooler_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=sorter": {
+   "model": "ironstar:block/deck_sorter_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=crusher": {
+   "model": "ironstar:block/deck_crusher_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=teeth": {
+   "model": "ironstar:block/deck_teeth_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=relay": {
+   "model": "ironstar:block/deck_relay_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=lens": {
+   "model": "ironstar:block/deck_lens_2",
+   "y": 180
+  },
+  "facing=south,level=3,room=air": {
+   "model": "ironstar:block/deck_air_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=cooler": {
+   "model": "ironstar:block/deck_cooler_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=sorter": {
+   "model": "ironstar:block/deck_sorter_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=crusher": {
+   "model": "ironstar:block/deck_crusher_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=teeth": {
+   "model": "ironstar:block/deck_teeth_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=relay": {
+   "model": "ironstar:block/deck_relay_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=lens": {
+   "model": "ironstar:block/deck_lens_3",
+   "y": 180
+  },
+  "facing=south,level=4,room=air": {
+   "model": "ironstar:block/deck_air_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=cooler": {
+   "model": "ironstar:block/deck_cooler_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=sorter": {
+   "model": "ironstar:block/deck_sorter_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=crusher": {
+   "model": "ironstar:block/deck_crusher_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=teeth": {
+   "model": "ironstar:block/deck_teeth_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=relay": {
+   "model": "ironstar:block/deck_relay_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=lens": {
+   "model": "ironstar:block/deck_lens_4",
+   "y": 180
+  },
+  "facing=west,level=0,room=air": {
+   "model": "ironstar:block/deck_air_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=cooler": {
+   "model": "ironstar:block/deck_cooler_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=sorter": {
+   "model": "ironstar:block/deck_sorter_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=crusher": {
+   "model": "ironstar:block/deck_crusher_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=teeth": {
+   "model": "ironstar:block/deck_teeth_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=relay": {
+   "model": "ironstar:block/deck_relay_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=lens": {
+   "model": "ironstar:block/deck_lens_0",
+   "y": 270
+  },
+  "facing=west,level=1,room=air": {
+   "model": "ironstar:block/deck_air_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=cooler": {
+   "model": "ironstar:block/deck_cooler_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=sorter": {
+   "model": "ironstar:block/deck_sorter_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=crusher": {
+   "model": "ironstar:block/deck_crusher_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=teeth": {
+   "model": "ironstar:block/deck_teeth_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=relay": {
+   "model": "ironstar:block/deck_relay_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=lens": {
+   "model": "ironstar:block/deck_lens_1",
+   "y": 270
+  },
+  "facing=west,level=2,room=air": {
+   "model": "ironstar:block/deck_air_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=cooler": {
+   "model": "ironstar:block/deck_cooler_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=sorter": {
+   "model": "ironstar:block/deck_sorter_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=crusher": {
+   "model": "ironstar:block/deck_crusher_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=teeth": {
+   "model": "ironstar:block/deck_teeth_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=relay": {
+   "model": "ironstar:block/deck_relay_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=lens": {
+   "model": "ironstar:block/deck_lens_2",
+   "y": 270
+  },
+  "facing=west,level=3,room=air": {
+   "model": "ironstar:block/deck_air_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=cooler": {
+   "model": "ironstar:block/deck_cooler_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=sorter": {
+   "model": "ironstar:block/deck_sorter_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=crusher": {
+   "model": "ironstar:block/deck_crusher_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=teeth": {
+   "model": "ironstar:block/deck_teeth_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=relay": {
+   "model": "ironstar:block/deck_relay_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=lens": {
+   "model": "ironstar:block/deck_lens_3",
+   "y": 270
+  },
+  "facing=west,level=4,room=air": {
+   "model": "ironstar:block/deck_air_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=cooler": {
+   "model": "ironstar:block/deck_cooler_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=sorter": {
+   "model": "ironstar:block/deck_sorter_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=crusher": {
+   "model": "ironstar:block/deck_crusher_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=teeth": {
+   "model": "ironstar:block/deck_teeth_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=relay": {
+   "model": "ironstar:block/deck_relay_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=lens": {
+   "model": "ironstar:block/deck_lens_4",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:steel_hull",
+   "count": 2
+  },
+  {
+   "tag": "c:gems/fault_shard",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:faultglow_lamp",
+  "count": 4
+ }
+}

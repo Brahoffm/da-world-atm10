@@ -1,0 +1,28 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:dusk_processor",
+   "count": 1
+  },
+  {
+   "tag": "c:gems/abyssite",
+   "count": 2
+  },
+  {
+   "tag": "c:wires/tidesteel",
+   "count": 2
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:duskwater",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:abyssal_processor",
+  "count": 1
+ }
+}

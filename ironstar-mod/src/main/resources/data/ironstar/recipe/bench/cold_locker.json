@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/nightsteel",
+   "count": 6
+  },
+  {
+   "item": "ironstar:cold_core",
+   "count": 1
+  },
+  {
+   "item": "ironstar:tarfoam",
+   "count": 4
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:cold_locker",
+  "count": 1
+ }
+}

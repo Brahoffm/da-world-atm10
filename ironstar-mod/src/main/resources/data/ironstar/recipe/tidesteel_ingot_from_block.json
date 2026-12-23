@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ironstar:tidesteel_block"
+  }
+ ],
+ "result": {
+  "id": "ironstar:tidesteel_ingot",
+  "count": 9
+ }
+}

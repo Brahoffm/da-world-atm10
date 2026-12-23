@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/ferrotite",
+   "count": 5
+  },
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:ferrotite_drill_head",
+  "count": 1
+ }
+}

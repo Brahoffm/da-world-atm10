@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/inner_stairs",
+ "textures": {
+  "bottom": "ironstar:block/blackbrass_panel",
+  "side": "ironstar:block/blackbrass_panel",
+  "top": "ironstar:block/blackbrass_panel"
+ }
+}

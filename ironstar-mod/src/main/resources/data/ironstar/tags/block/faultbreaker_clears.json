@@ -1,0 +1,23 @@
+{
+ "values": [
+  "#minecraft:dirt",
+  "#minecraft:sand",
+  "#minecraft:base_stone_overworld",
+  "#minecraft:leaves",
+  "#minecraft:terracotta",
+  "#minecraft:snow",
+  "minecraft:gravel",
+  "minecraft:clay",
+  "minecraft:sandstone",
+  "minecraft:red_sandstone",
+  "minecraft:calcite",
+  "minecraft:cobblestone",
+  "minecraft:dirt_path",
+  "minecraft:farmland",
+  "ironstar:belt_dust",
+  "ironstar:beltrock",
+  "ironstar:hot_crust",
+  "ironstar:star_shard_cluster",
+  "ironstar:tarstone"
+ ]
+}

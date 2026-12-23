@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:rods/ferrotite",
+   "count": 3
+  },
+  {
+   "tag": "c:plates/ferrotite",
+   "count": 2
+  },
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:core_sampler",
+  "count": 1
+ }
+}

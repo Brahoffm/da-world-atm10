@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:nightsteel_panel"
+ },
+ "result": {
+  "id": "ironstar:nightsteel_tile",
+  "count": 1
+ }
+}

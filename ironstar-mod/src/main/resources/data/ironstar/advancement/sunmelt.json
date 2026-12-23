@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:sunmelt_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.sunmelt"
+  },
+  "description": {
+   "translate": "advancement.ironstar.sunmelt.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "sunmelt_bucket": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:sunmelt_bucket"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:coreglass"
+}

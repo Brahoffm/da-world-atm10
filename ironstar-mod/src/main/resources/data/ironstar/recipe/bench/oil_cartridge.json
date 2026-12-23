@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/rigsteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:tar_resin",
+   "count": 2
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:oil_cartridge",
+  "count": 2
+ }
+}

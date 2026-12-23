@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:tarcrete"
+  }
+ },
+ "result": {
+  "id": "ironstar:tarcrete_stairs",
+  "count": 4
+ }
+}

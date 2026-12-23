@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 8,
+ "in": [
+  {
+   "tag": "c:ingots/blackbrass",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:blackbrass_dust",
+  "count": 1
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "kind=ore": {
+   "model": "ironstar:block/eater_ore"
+  },
+  "kind=parts": {
+   "model": "ironstar:block/eater_parts"
+  },
+  "kind=power": {
+   "model": "ironstar:block/eater_power"
+  }
+ }
+}

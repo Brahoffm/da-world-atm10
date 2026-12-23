@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:blowout_preventer"
+  },
+  "title": {
+   "translate": "advancement.ironstar.leviathan"
+  },
+  "description": {
+   "translate": "advancement.ironstar.leviathan.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:abyssite"
+}

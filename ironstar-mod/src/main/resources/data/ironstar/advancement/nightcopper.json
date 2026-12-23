@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:nightcopper_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.nightcopper"
+  },
+  "description": {
+   "translate": "advancement.ironstar.nightcopper.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "nightcopper_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:nightcopper_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:canister"
+}

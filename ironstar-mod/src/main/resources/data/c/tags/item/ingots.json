@@ -1,0 +1,23 @@
+{
+ "values": [
+  "#c:ingots/ferrotite",
+  "#c:ingots/seepcopper",
+  "#c:ingots/rigsteel",
+  "#c:ingots/chimegold",
+  "#c:ingots/blackbrass",
+  "#c:ingots/pressium",
+  "#c:ingots/pressteel",
+  "#c:ingots/saltsteel",
+  "#c:ingots/bellsteel",
+  "#c:ingots/cindersteel",
+  "#c:ingots/nightcopper",
+  "#c:ingots/nightsteel",
+  "#c:ingots/shadesteel",
+  "#c:ingots/tidesteel",
+  "#c:ingots/beltium",
+  "#c:ingots/skysteel",
+  "#c:ingots/faultsteel",
+  "#c:ingots/uranium",
+  "#c:ingots/duskium"
+ ]
+}

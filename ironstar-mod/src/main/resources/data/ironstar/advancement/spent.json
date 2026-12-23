@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:spent_rod"
+  },
+  "title": {
+   "translate": "advancement.ironstar.spent"
+  },
+  "description": {
+   "translate": "advancement.ironstar.spent.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "spent_rod": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:spent_rod"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:starter"
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:seam_finder",
+   "count": 1
+  },
+  {
+   "item": "ironstar:abyssal_processor",
+   "count": 1
+  },
+  {
+   "tag": "c:gems/coreglass",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:shale_sounder",
+  "count": 1
+ }
+}

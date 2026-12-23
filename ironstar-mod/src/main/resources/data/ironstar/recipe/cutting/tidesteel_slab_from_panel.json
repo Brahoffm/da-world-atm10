@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:tidesteel_panel"
+ },
+ "result": {
+  "id": "ironstar:tidesteel_slab",
+  "count": 2
+ }
+}

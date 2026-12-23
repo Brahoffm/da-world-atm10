@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:gloamglass",
+   "count": 2
+  },
+  {
+   "item": "ironstar:duskium",
+   "count": 1
+  },
+  {
+   "item": "ironstar:hum_dust",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:gloam_lamp",
+  "count": 2
+ }
+}

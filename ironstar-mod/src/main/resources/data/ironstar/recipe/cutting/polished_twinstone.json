@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:twinstone"
+ },
+ "result": {
+  "id": "ironstar:polished_twinstone",
+  "count": 1
+ }
+}

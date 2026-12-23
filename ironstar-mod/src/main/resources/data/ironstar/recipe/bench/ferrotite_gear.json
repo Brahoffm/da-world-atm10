@@ -1,0 +1,15 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "hammer": true,
+ "in": [
+  {
+   "tag": "c:ingots/ferrotite",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:ferrotite_gear",
+  "count": 1
+ }
+}

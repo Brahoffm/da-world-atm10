@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/outer_stairs",
+ "textures": {
+  "bottom": "ironstar:block/pressteel_panel",
+  "side": "ironstar:block/pressteel_panel",
+  "top": "ironstar:block/pressteel_panel"
+ }
+}

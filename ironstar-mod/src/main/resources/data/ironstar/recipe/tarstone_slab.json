@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:tarstone"
+  }
+ },
+ "result": {
+  "id": "ironstar:tarstone_slab",
+  "count": 6
+ }
+}

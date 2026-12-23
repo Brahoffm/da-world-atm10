@@ -1,0 +1,37 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:hard_hat"
+  },
+  "title": {
+   "translate": "advancement.ironstar.gear"
+  },
+  "description": {
+   "translate": "advancement.ironstar.gear.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "hard_hat": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:hard_hat"
+     }
+    ]
+   }
+  },
+  "rig_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:rig_boots"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:sampler"
+}

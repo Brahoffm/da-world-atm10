@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/blackbrass"
+  }
+ },
+ "result": {
+  "id": "ironstar:blackbrass_block",
+  "count": 1
+ }
+}

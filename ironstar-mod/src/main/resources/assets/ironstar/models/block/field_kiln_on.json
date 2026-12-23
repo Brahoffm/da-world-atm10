@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/orientable",
+ "textures": {
+  "front": "ironstar:block/kiln_front_on",
+  "side": "ironstar:block/kiln_side",
+  "top": "ironstar:block/kiln_side"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:hover_crate"
+  },
+  "title": {
+   "translate": "advancement.ironstar.crate"
+  },
+  "description": {
+   "translate": "advancement.ironstar.crate.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "hover_crate": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:hover_crate"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:plastic"
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:rig_hammer"
+  },
+  "title": {
+   "translate": "advancement.ironstar.hammer"
+  },
+  "description": {
+   "translate": "advancement.ironstar.hammer.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "rig_hammer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:rig_hammer"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:ferrotite"
+}

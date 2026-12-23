@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:hum_chip",
+   "count": 1
+  },
+  {
+   "item": "ironstar:litholite",
+   "count": 2
+  },
+  {
+   "item": "ironstar:rigplast",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:memory_chip",
+  "count": 2
+ }
+}

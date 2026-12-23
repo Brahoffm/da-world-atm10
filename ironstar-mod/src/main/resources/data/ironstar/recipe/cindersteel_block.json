@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/cindersteel"
+  }
+ },
+ "result": {
+  "id": "ironstar:cindersteel_block",
+  "count": 1
+ }
+}

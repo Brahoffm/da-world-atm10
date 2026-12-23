@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:circuit_press"
+  },
+  "title": {
+   "translate": "advancement.ironstar.press"
+  },
+  "description": {
+   "translate": "advancement.ironstar.press.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "circuit_press": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:circuit_press"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:crude"
+}

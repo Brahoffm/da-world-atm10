@@ -1,0 +1,20 @@
+{
+ "type": "ironstar:wire_mill",
+ "in": [
+  {
+   "tag": "c:wires/seepcopper",
+   "count": 4
+  }
+ ],
+ "time": 100,
+ "liquids": [
+  {
+   "fluid": "ironstar:amber_varnish",
+   "amount": 50
+  }
+ ],
+ "result": {
+  "id": "ironstar:insulated_wire",
+  "count": 4
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "in": [
+  {
+   "tag": "c:ingots/ferrotite",
+   "count": 1
+  }
+ ],
+ "time": 8,
+ "result": {
+  "id": "ironstar:ferrotite_dust",
+  "count": 1
+ }
+}

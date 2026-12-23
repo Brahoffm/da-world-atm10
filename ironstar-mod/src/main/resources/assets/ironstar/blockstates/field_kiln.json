@@ -1,0 +1,64 @@
+{
+ "variants": {
+  "built=false,facing=north,lit=false": {
+   "model": "ironstar:block/field_kiln"
+  },
+  "built=false,facing=north,lit=true": {
+   "model": "ironstar:block/field_kiln_on"
+  },
+  "built=false,facing=east,lit=false": {
+   "model": "ironstar:block/field_kiln",
+   "y": 90
+  },
+  "built=false,facing=east,lit=true": {
+   "model": "ironstar:block/field_kiln_on",
+   "y": 90
+  },
+  "built=false,facing=south,lit=false": {
+   "model": "ironstar:block/field_kiln",
+   "y": 180
+  },
+  "built=false,facing=south,lit=true": {
+   "model": "ironstar:block/field_kiln_on",
+   "y": 180
+  },
+  "built=false,facing=west,lit=false": {
+   "model": "ironstar:block/field_kiln",
+   "y": 270
+  },
+  "built=false,facing=west,lit=true": {
+   "model": "ironstar:block/field_kiln_on",
+   "y": 270
+  },
+  "built=true,facing=north,lit=false": {
+   "model": "ironstar:block/field_kiln_built"
+  },
+  "built=true,facing=north,lit=true": {
+   "model": "ironstar:block/field_kiln_built_on"
+  },
+  "built=true,facing=east,lit=false": {
+   "model": "ironstar:block/field_kiln_built",
+   "y": 90
+  },
+  "built=true,facing=east,lit=true": {
+   "model": "ironstar:block/field_kiln_built_on",
+   "y": 90
+  },
+  "built=true,facing=south,lit=false": {
+   "model": "ironstar:block/field_kiln_built",
+   "y": 180
+  },
+  "built=true,facing=south,lit=true": {
+   "model": "ironstar:block/field_kiln_built_on",
+   "y": 180
+  },
+  "built=true,facing=west,lit=false": {
+   "model": "ironstar:block/field_kiln_built",
+   "y": 270
+  },
+  "built=true,facing=west,lit=true": {
+   "model": "ironstar:block/field_kiln_built_on",
+   "y": 270
+  }
+ }
+}

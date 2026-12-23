@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:cindersteel_panel"
+ },
+ "result": {
+  "id": "ironstar:cindersteel_railing",
+  "count": 2
+ }
+}

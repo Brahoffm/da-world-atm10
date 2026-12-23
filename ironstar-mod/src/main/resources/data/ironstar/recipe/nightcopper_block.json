@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/nightcopper"
+  }
+ },
+ "result": {
+  "id": "ironstar:nightcopper_block",
+  "count": 1
+ }
+}

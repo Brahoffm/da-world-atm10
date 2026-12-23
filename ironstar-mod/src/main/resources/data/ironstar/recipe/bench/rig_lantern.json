@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:rods/ferrotite",
+   "count": 2
+  },
+  {
+   "item": "ironstar:boglight",
+   "count": 1
+  },
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:rig_lantern",
+  "count": 2
+ }
+}

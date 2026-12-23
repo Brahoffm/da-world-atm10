@@ -1,0 +1,113 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "ironstar:block/bog_bricks",
+  "p": "ironstar:block/kiln_plate",
+  "k": "ironstar:block/kiln_bricks",
+  "b": "ironstar:block/kiln_band",
+  "c": "ironstar:block/kiln_copper",
+  "f": "ironstar:block/kiln_flue",
+  "t": "ironstar:block/kiln_tube",
+  "v": "ironstar:block/kiln_vent"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "west": {
+     "texture": "#p"
+    },
+    "down": {
+     "texture": "#p"
+    },
+    "up": {
+     "texture": "#p"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    3,
+    0
+   ],
+   "to": [
+    16,
+    14,
+    16
+   ],
+   "faces": {
+    "west": {
+     "texture": "#k"
+    },
+    "down": {
+     "texture": "#k"
+    },
+    "up": {
+     "texture": "#k"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    14,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "west": {
+     "texture": "#b"
+    },
+    "down": {
+     "texture": "#b"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    6,
+    2
+   ],
+   "to": [
+    2,
+    12,
+    14
+   ],
+   "faces": {
+    "west": {
+     "texture": "#v"
+    },
+    "east": {
+     "texture": "#v"
+    },
+    "down": {
+     "texture": "#v"
+    },
+    "up": {
+     "texture": "#v"
+    },
+    "north": {
+     "texture": "#v"
+    },
+    "south": {
+     "texture": "#v"
+    }
+   }
+  }
+ ]
+}

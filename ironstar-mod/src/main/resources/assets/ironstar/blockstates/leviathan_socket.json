@@ -1,0 +1,529 @@
+{
+ "variants": {
+  "facing=north,level=0,room=pump": {
+   "model": "ironstar:block/socket_pump_0"
+  },
+  "facing=north,level=0,room=engine": {
+   "model": "ironstar:block/socket_engine_0"
+  },
+  "facing=north,level=0,room=switch": {
+   "model": "ironstar:block/socket_switch_0"
+  },
+  "facing=north,level=0,room=drill": {
+   "model": "ironstar:block/socket_drill_0"
+  },
+  "facing=north,level=0,room=workshop": {
+   "model": "ironstar:block/socket_workshop_0"
+  },
+  "facing=north,level=0,room=bunk": {
+   "model": "ironstar:block/socket_bunk_0"
+  },
+  "facing=north,level=0,room=control": {
+   "model": "ironstar:block/socket_control_0"
+  },
+  "facing=north,level=1,room=pump": {
+   "model": "ironstar:block/socket_pump_1"
+  },
+  "facing=north,level=1,room=engine": {
+   "model": "ironstar:block/socket_engine_1"
+  },
+  "facing=north,level=1,room=switch": {
+   "model": "ironstar:block/socket_switch_1"
+  },
+  "facing=north,level=1,room=drill": {
+   "model": "ironstar:block/socket_drill_1"
+  },
+  "facing=north,level=1,room=workshop": {
+   "model": "ironstar:block/socket_workshop_1"
+  },
+  "facing=north,level=1,room=bunk": {
+   "model": "ironstar:block/socket_bunk_1"
+  },
+  "facing=north,level=1,room=control": {
+   "model": "ironstar:block/socket_control_1"
+  },
+  "facing=north,level=2,room=pump": {
+   "model": "ironstar:block/socket_pump_2"
+  },
+  "facing=north,level=2,room=engine": {
+   "model": "ironstar:block/socket_engine_2"
+  },
+  "facing=north,level=2,room=switch": {
+   "model": "ironstar:block/socket_switch_2"
+  },
+  "facing=north,level=2,room=drill": {
+   "model": "ironstar:block/socket_drill_2"
+  },
+  "facing=north,level=2,room=workshop": {
+   "model": "ironstar:block/socket_workshop_2"
+  },
+  "facing=north,level=2,room=bunk": {
+   "model": "ironstar:block/socket_bunk_2"
+  },
+  "facing=north,level=2,room=control": {
+   "model": "ironstar:block/socket_control_2"
+  },
+  "facing=north,level=3,room=pump": {
+   "model": "ironstar:block/socket_pump_3"
+  },
+  "facing=north,level=3,room=engine": {
+   "model": "ironstar:block/socket_engine_3"
+  },
+  "facing=north,level=3,room=switch": {
+   "model": "ironstar:block/socket_switch_3"
+  },
+  "facing=north,level=3,room=drill": {
+   "model": "ironstar:block/socket_drill_3"
+  },
+  "facing=north,level=3,room=workshop": {
+   "model": "ironstar:block/socket_workshop_3"
+  },
+  "facing=north,level=3,room=bunk": {
+   "model": "ironstar:block/socket_bunk_3"
+  },
+  "facing=north,level=3,room=control": {
+   "model": "ironstar:block/socket_control_3"
+  },
+  "facing=north,level=4,room=pump": {
+   "model": "ironstar:block/socket_pump_4"
+  },
+  "facing=north,level=4,room=engine": {
+   "model": "ironstar:block/socket_engine_4"
+  },
+  "facing=north,level=4,room=switch": {
+   "model": "ironstar:block/socket_switch_4"
+  },
+  "facing=north,level=4,room=drill": {
+   "model": "ironstar:block/socket_drill_4"
+  },
+  "facing=north,level=4,room=workshop": {
+   "model": "ironstar:block/socket_workshop_4"
+  },
+  "facing=north,level=4,room=bunk": {
+   "model": "ironstar:block/socket_bunk_4"
+  },
+  "facing=north,level=4,room=control": {
+   "model": "ironstar:block/socket_control_4"
+  },
+  "facing=east,level=0,room=pump": {
+   "model": "ironstar:block/socket_pump_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=engine": {
+   "model": "ironstar:block/socket_engine_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=switch": {
+   "model": "ironstar:block/socket_switch_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=drill": {
+   "model": "ironstar:block/socket_drill_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=workshop": {
+   "model": "ironstar:block/socket_workshop_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=bunk": {
+   "model": "ironstar:block/socket_bunk_0",
+   "y": 90
+  },
+  "facing=east,level=0,room=control": {
+   "model": "ironstar:block/socket_control_0",
+   "y": 90
+  },
+  "facing=east,level=1,room=pump": {
+   "model": "ironstar:block/socket_pump_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=engine": {
+   "model": "ironstar:block/socket_engine_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=switch": {
+   "model": "ironstar:block/socket_switch_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=drill": {
+   "model": "ironstar:block/socket_drill_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=workshop": {
+   "model": "ironstar:block/socket_workshop_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=bunk": {
+   "model": "ironstar:block/socket_bunk_1",
+   "y": 90
+  },
+  "facing=east,level=1,room=control": {
+   "model": "ironstar:block/socket_control_1",
+   "y": 90
+  },
+  "facing=east,level=2,room=pump": {
+   "model": "ironstar:block/socket_pump_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=engine": {
+   "model": "ironstar:block/socket_engine_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=switch": {
+   "model": "ironstar:block/socket_switch_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=drill": {
+   "model": "ironstar:block/socket_drill_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=workshop": {
+   "model": "ironstar:block/socket_workshop_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=bunk": {
+   "model": "ironstar:block/socket_bunk_2",
+   "y": 90
+  },
+  "facing=east,level=2,room=control": {
+   "model": "ironstar:block/socket_control_2",
+   "y": 90
+  },
+  "facing=east,level=3,room=pump": {
+   "model": "ironstar:block/socket_pump_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=engine": {
+   "model": "ironstar:block/socket_engine_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=switch": {
+   "model": "ironstar:block/socket_switch_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=drill": {
+   "model": "ironstar:block/socket_drill_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=workshop": {
+   "model": "ironstar:block/socket_workshop_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=bunk": {
+   "model": "ironstar:block/socket_bunk_3",
+   "y": 90
+  },
+  "facing=east,level=3,room=control": {
+   "model": "ironstar:block/socket_control_3",
+   "y": 90
+  },
+  "facing=east,level=4,room=pump": {
+   "model": "ironstar:block/socket_pump_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=engine": {
+   "model": "ironstar:block/socket_engine_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=switch": {
+   "model": "ironstar:block/socket_switch_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=drill": {
+   "model": "ironstar:block/socket_drill_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=workshop": {
+   "model": "ironstar:block/socket_workshop_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=bunk": {
+   "model": "ironstar:block/socket_bunk_4",
+   "y": 90
+  },
+  "facing=east,level=4,room=control": {
+   "model": "ironstar:block/socket_control_4",
+   "y": 90
+  },
+  "facing=south,level=0,room=pump": {
+   "model": "ironstar:block/socket_pump_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=engine": {
+   "model": "ironstar:block/socket_engine_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=switch": {
+   "model": "ironstar:block/socket_switch_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=drill": {
+   "model": "ironstar:block/socket_drill_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=workshop": {
+   "model": "ironstar:block/socket_workshop_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=bunk": {
+   "model": "ironstar:block/socket_bunk_0",
+   "y": 180
+  },
+  "facing=south,level=0,room=control": {
+   "model": "ironstar:block/socket_control_0",
+   "y": 180
+  },
+  "facing=south,level=1,room=pump": {
+   "model": "ironstar:block/socket_pump_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=engine": {
+   "model": "ironstar:block/socket_engine_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=switch": {
+   "model": "ironstar:block/socket_switch_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=drill": {
+   "model": "ironstar:block/socket_drill_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=workshop": {
+   "model": "ironstar:block/socket_workshop_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=bunk": {
+   "model": "ironstar:block/socket_bunk_1",
+   "y": 180
+  },
+  "facing=south,level=1,room=control": {
+   "model": "ironstar:block/socket_control_1",
+   "y": 180
+  },
+  "facing=south,level=2,room=pump": {
+   "model": "ironstar:block/socket_pump_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=engine": {
+   "model": "ironstar:block/socket_engine_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=switch": {
+   "model": "ironstar:block/socket_switch_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=drill": {
+   "model": "ironstar:block/socket_drill_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=workshop": {
+   "model": "ironstar:block/socket_workshop_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=bunk": {
+   "model": "ironstar:block/socket_bunk_2",
+   "y": 180
+  },
+  "facing=south,level=2,room=control": {
+   "model": "ironstar:block/socket_control_2",
+   "y": 180
+  },
+  "facing=south,level=3,room=pump": {
+   "model": "ironstar:block/socket_pump_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=engine": {
+   "model": "ironstar:block/socket_engine_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=switch": {
+   "model": "ironstar:block/socket_switch_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=drill": {
+   "model": "ironstar:block/socket_drill_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=workshop": {
+   "model": "ironstar:block/socket_workshop_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=bunk": {
+   "model": "ironstar:block/socket_bunk_3",
+   "y": 180
+  },
+  "facing=south,level=3,room=control": {
+   "model": "ironstar:block/socket_control_3",
+   "y": 180
+  },
+  "facing=south,level=4,room=pump": {
+   "model": "ironstar:block/socket_pump_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=engine": {
+   "model": "ironstar:block/socket_engine_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=switch": {
+   "model": "ironstar:block/socket_switch_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=drill": {
+   "model": "ironstar:block/socket_drill_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=workshop": {
+   "model": "ironstar:block/socket_workshop_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=bunk": {
+   "model": "ironstar:block/socket_bunk_4",
+   "y": 180
+  },
+  "facing=south,level=4,room=control": {
+   "model": "ironstar:block/socket_control_4",
+   "y": 180
+  },
+  "facing=west,level=0,room=pump": {
+   "model": "ironstar:block/socket_pump_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=engine": {
+   "model": "ironstar:block/socket_engine_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=switch": {
+   "model": "ironstar:block/socket_switch_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=drill": {
+   "model": "ironstar:block/socket_drill_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=workshop": {
+   "model": "ironstar:block/socket_workshop_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=bunk": {
+   "model": "ironstar:block/socket_bunk_0",
+   "y": 270
+  },
+  "facing=west,level=0,room=control": {
+   "model": "ironstar:block/socket_control_0",
+   "y": 270
+  },
+  "facing=west,level=1,room=pump": {
+   "model": "ironstar:block/socket_pump_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=engine": {
+   "model": "ironstar:block/socket_engine_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=switch": {
+   "model": "ironstar:block/socket_switch_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=drill": {
+   "model": "ironstar:block/socket_drill_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=workshop": {
+   "model": "ironstar:block/socket_workshop_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=bunk": {
+   "model": "ironstar:block/socket_bunk_1",
+   "y": 270
+  },
+  "facing=west,level=1,room=control": {
+   "model": "ironstar:block/socket_control_1",
+   "y": 270
+  },
+  "facing=west,level=2,room=pump": {
+   "model": "ironstar:block/socket_pump_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=engine": {
+   "model": "ironstar:block/socket_engine_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=switch": {
+   "model": "ironstar:block/socket_switch_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=drill": {
+   "model": "ironstar:block/socket_drill_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=workshop": {
+   "model": "ironstar:block/socket_workshop_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=bunk": {
+   "model": "ironstar:block/socket_bunk_2",
+   "y": 270
+  },
+  "facing=west,level=2,room=control": {
+   "model": "ironstar:block/socket_control_2",
+   "y": 270
+  },
+  "facing=west,level=3,room=pump": {
+   "model": "ironstar:block/socket_pump_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=engine": {
+   "model": "ironstar:block/socket_engine_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=switch": {
+   "model": "ironstar:block/socket_switch_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=drill": {
+   "model": "ironstar:block/socket_drill_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=workshop": {
+   "model": "ironstar:block/socket_workshop_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=bunk": {
+   "model": "ironstar:block/socket_bunk_3",
+   "y": 270
+  },
+  "facing=west,level=3,room=control": {
+   "model": "ironstar:block/socket_control_3",
+   "y": 270
+  },
+  "facing=west,level=4,room=pump": {
+   "model": "ironstar:block/socket_pump_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=engine": {
+   "model": "ironstar:block/socket_engine_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=switch": {
+   "model": "ironstar:block/socket_switch_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=drill": {
+   "model": "ironstar:block/socket_drill_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=workshop": {
+   "model": "ironstar:block/socket_workshop_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=bunk": {
+   "model": "ironstar:block/socket_bunk_4",
+   "y": 270
+  },
+  "facing=west,level=4,room=control": {
+   "model": "ironstar:block/socket_control_4",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:steel_hull",
+   "count": 4
+  },
+  {
+   "item": "ironstar:emberglass",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:hull_window",
+  "count": 4
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:corestone"
+  }
+ },
+ "result": {
+  "id": "ironstar:corestone_stairs",
+  "count": 4
+ }
+}

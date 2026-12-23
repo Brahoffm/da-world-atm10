@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/saltsteel",
+   "count": 3
+  },
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 3
+  },
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:saltsteel_shadesteel_drill_head",
+  "count": 1
+ }
+}

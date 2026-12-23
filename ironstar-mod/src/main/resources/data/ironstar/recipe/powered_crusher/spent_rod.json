@@ -1,0 +1,19 @@
+{
+ "type": "ironstar:powered_crusher",
+ "time": 100,
+ "in": [
+  {
+   "item": "ironstar:spent_rod",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:rod_shell",
+  "count": 1
+ },
+ "extra": {
+  "id": "ironstar:husk",
+  "count": 1
+ },
+ "chance": 1
+}

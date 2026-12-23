@@ -1,0 +1,40 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "ironstar:bog_bricks"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    },
+    {
+     "condition": "minecraft:inverted",
+     "term": {
+      "condition": "minecraft:block_state_property",
+      "block": "ironstar:kiln_shell",
+      "properties": {
+       "part": "13"
+      }
+     }
+    },
+    {
+     "condition": "minecraft:inverted",
+     "term": {
+      "condition": "minecraft:block_state_property",
+      "block": "ironstar:kiln_shell",
+      "properties": {
+       "part": "22"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:blocks/kiln_shell"
+}

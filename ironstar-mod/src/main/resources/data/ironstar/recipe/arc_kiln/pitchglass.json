@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:arc_kiln",
+ "in": [
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 2
+  },
+  {
+   "item": "ironstar:pitch_uranium",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 2
+  }
+ ],
+ "time": 200,
+ "result": {
+  "id": "ironstar:pitchglass",
+  "count": 2
+ }
+}

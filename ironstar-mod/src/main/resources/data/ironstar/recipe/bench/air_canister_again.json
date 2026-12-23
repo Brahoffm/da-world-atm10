@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_air_canister",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:air_canister",
+  "count": 1
+ }
+}

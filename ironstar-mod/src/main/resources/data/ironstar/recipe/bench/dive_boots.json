@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 3
+  },
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seep_rubber",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:dive_boots",
+  "count": 1
+ }
+}

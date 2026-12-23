@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:compressor",
+ "in": [
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 4
+  },
+  {
+   "tag": "c:ingots/pressium",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "liquids": [
+  {
+   "fluid": "ironstar:clearseep",
+   "amount": 500
+  }
+ ],
+ "result": {
+  "id": "ironstar:crystal_cell",
+  "count": 1
+ }
+}

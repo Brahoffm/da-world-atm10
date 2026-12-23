@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:pressure_casing",
+   "count": 1
+  },
+  {
+   "item": "ironstar:parts_bench",
+   "count": 1
+  },
+  {
+   "item": "ironstar:memory_chip",
+   "count": 1
+  },
+  {
+   "item": "ironstar:hydraulic_piston",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:auto_bench",
+  "count": 1
+ }
+}

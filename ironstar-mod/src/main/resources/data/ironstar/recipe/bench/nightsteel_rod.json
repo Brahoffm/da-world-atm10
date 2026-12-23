@@ -1,0 +1,15 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "hammer": true,
+ "in": [
+  {
+   "tag": "c:ingots/nightsteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:nightsteel_rod",
+  "count": 2
+ }
+}

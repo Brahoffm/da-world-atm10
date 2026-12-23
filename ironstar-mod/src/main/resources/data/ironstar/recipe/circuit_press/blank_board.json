@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:circuit_press",
+ "time": 120,
+ "in": [
+  {
+   "item": "ironstar:tar_resin",
+   "count": 1
+  },
+  {
+   "item": "minecraft:paper",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/seepcopper",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:blank_board",
+  "count": 4
+ }
+}

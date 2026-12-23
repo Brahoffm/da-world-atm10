@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_coolant_pack",
+   "count": 1
+  },
+  {
+   "item": "ironstar:litholite",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:coolant_pack",
+  "count": 1
+ }
+}

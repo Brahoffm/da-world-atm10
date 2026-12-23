@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:saltsteel_panel"
+ },
+ "result": {
+  "id": "ironstar:saltsteel_stairs",
+  "count": 1
+ }
+}

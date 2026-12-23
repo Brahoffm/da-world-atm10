@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:etched_board",
+   "count": 1
+  },
+  {
+   "tag": "c:plates/pressteel",
+   "count": 1
+  },
+  {
+   "tag": "c:gems/lapis",
+   "count": 2
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:upgrade_blank",
+  "count": 2
+ }
+}

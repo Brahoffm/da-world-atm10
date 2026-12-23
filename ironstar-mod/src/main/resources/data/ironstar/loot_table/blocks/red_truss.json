@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "ironstar:red_truss"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    },
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "ironstar:red_truss",
+     "properties": {
+      "fixed": "false"
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:blocks/red_truss"
+}

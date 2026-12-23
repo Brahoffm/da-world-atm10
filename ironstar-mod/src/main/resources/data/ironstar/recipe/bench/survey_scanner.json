@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:hand_scanner",
+   "count": 1
+  },
+  {
+   "item": "ironstar:seismic_sensor",
+   "count": 2
+  },
+  {
+   "item": "ironstar:valve_board",
+   "count": 1
+  },
+  {
+   "tag": "c:gems/amethyst",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:survey_scanner",
+  "count": 1
+ }
+}

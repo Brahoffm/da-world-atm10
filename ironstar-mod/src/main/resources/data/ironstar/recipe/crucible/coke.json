@@ -1,0 +1,20 @@
+{
+ "type": "ironstar:crucible",
+ "in": [
+  {
+   "tag": "minecraft:coals",
+   "count": 2
+  }
+ ],
+ "time": 200,
+ "liquids": [
+  {
+   "fluid": "ironstar:tar",
+   "amount": 125
+  }
+ ],
+ "result": {
+  "id": "ironstar:coke",
+  "count": 2
+ }
+}

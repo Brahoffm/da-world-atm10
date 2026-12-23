@@ -1,0 +1,28 @@
+{
+ "values": [
+  "ironstar:rig_hammer",
+  "ironstar:core_sampler",
+  "ironstar:cutting_torch",
+  "ironstar:ferrotite_drill_head",
+  "ironstar:pressium_drill_head",
+  "ironstar:seep_diamond_drill_head",
+  "ironstar:saltsteel_ferrotite_drill_head",
+  "ironstar:saltsteel_pressium_drill_head",
+  "ironstar:saltsteel_seep_diamond_drill_head",
+  "ironstar:bellsteel_ferrotite_drill_head",
+  "ironstar:bellsteel_pressium_drill_head",
+  "ironstar:bellsteel_seep_diamond_drill_head",
+  "ironstar:shadesteel_drill_head",
+  "ironstar:saltsteel_shadesteel_drill_head",
+  "ironstar:bellsteel_shadesteel_drill_head",
+  "ironstar:abyssite_drill_head",
+  "ironstar:saltsteel_abyssite_drill_head",
+  "ironstar:bellsteel_abyssite_drill_head",
+  "ironstar:coreglass_drill_head",
+  "ironstar:saltsteel_coreglass_drill_head",
+  "ironstar:bellsteel_coreglass_drill_head",
+  "ironstar:resonator",
+  "ironstar:pipe_gun",
+  "ironstar:thermal_lance"
+ ]
+}

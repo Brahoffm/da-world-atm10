@@ -1,0 +1,49 @@
+{
+ "values": {
+  "ironstar:coke": {
+   "burn_time": 3200
+  },
+  "ironstar:coke_block": {
+   "burn_time": 32000
+  },
+  "ironstar:tarfire_bucket": {
+   "burn_time": 30000
+  },
+  "ironstar:crude_oil_bucket": {
+   "burn_time": 4000
+  },
+  "ironstar:natural_gas_bucket": {
+   "burn_time": 3000
+  },
+  "ironstar:rig_fuel_bucket": {
+   "burn_time": 12000
+  },
+  "ironstar:boosted_rig_fuel_bucket": {
+   "burn_time": 20000
+  },
+  "ironstar:heavy_tar_bucket": {
+   "burn_time": 6000
+  },
+  "ironstar:compressed_gas_bucket": {
+   "burn_time": 6000
+  },
+  "ironstar:condensate_bucket": {
+   "burn_time": 5000
+  },
+  "ironstar:coremelt_bucket": {
+   "burn_time": 60000
+  },
+  "ironstar:sunmelt_bucket": {
+   "burn_time": 200000
+  },
+  "ironstar:shale_oil_bucket": {
+   "burn_time": 4000
+  },
+  "ironstar:nebula_gas_bucket": {
+   "burn_time": 8000
+  },
+  "ironstar:fault_fuel_bucket": {
+   "burn_time": 40000
+  }
+ }
+}

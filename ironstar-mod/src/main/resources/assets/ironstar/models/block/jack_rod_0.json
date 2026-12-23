@@ -1,0 +1,86 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "ironstar:block/m_steel",
+  "s": "ironstar:block/m_steel",
+  "i": "ironstar:block/m_iron",
+  "d": "ironstar:block/m_dark",
+  "b": "ironstar:block/m_brass",
+  "c": "ironstar:block/m_copper",
+  "g": "ironstar:block/m_chime",
+  "o": "ironstar:block/m_orange",
+  "h": "ironstar:block/m_hazard",
+  "v": "ironstar:block/m_vent",
+  "r": "ironstar:block/m_rubber",
+  "w": "ironstar:block/m_bright",
+  "t": "ironstar:block/m_thread",
+  "S": "ironstar:block/m_screen",
+  "q": "ironstar:block/pipe",
+  "O": "ironstar:block/crude_oil_still",
+  "G": "ironstar:block/m_bright",
+  "B": "ironstar:block/brine_still",
+  "E": "ironstar:block/seep_still",
+  "D": "ironstar:block/drilling_mud_still"
+ },
+ "elements": [
+  {
+   "from": [
+    23.2,
+    16,
+    7.2
+   ],
+   "to": [
+    24.8,
+    32,
+    8.8
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      7.199999999999999,
+      0,
+      8.8,
+      16
+     ],
+     "texture": "#w"
+    },
+    "east": {
+     "uv": [
+      7.199999999999999,
+      0,
+      8.8,
+      16
+     ],
+     "texture": "#w"
+    },
+    "down": {
+     "uv": [
+      7.199999999999999,
+      7.199999999999999,
+      8.8,
+      8.8
+     ],
+     "texture": "#w"
+    },
+    "north": {
+     "uv": [
+      7.199999999999999,
+      0,
+      8.8,
+      16
+     ],
+     "texture": "#w"
+    },
+    "south": {
+     "uv": [
+      7.199999999999999,
+      0,
+      8.8,
+      16
+     ],
+     "texture": "#w"
+    }
+   }
+  }
+ ]
+}

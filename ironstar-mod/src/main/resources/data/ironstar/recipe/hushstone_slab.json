@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:hushstone"
+  }
+ },
+ "result": {
+  "id": "ironstar:hushstone_slab",
+  "count": 6
+ }
+}

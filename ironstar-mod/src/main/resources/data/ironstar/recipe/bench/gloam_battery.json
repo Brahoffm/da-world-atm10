@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:dense_cell",
+   "count": 2
+  },
+  {
+   "item": "ironstar:duskwater_bucket",
+   "count": 1
+  },
+  {
+   "tag": "c:wires/nightcopper",
+   "count": 8
+  },
+  {
+   "tag": "c:ingots/nightsteel",
+   "count": 4
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:gloam_battery",
+  "count": 1
+ }
+}

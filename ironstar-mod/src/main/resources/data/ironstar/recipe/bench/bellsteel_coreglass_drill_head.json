@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/bellsteel",
+   "count": 3
+  },
+  {
+   "tag": "c:gems/coreglass",
+   "count": 4
+  },
+  {
+   "tag": "c:rods/skysteel",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:bellsteel_coreglass_drill_head",
+  "count": 1
+ }
+}

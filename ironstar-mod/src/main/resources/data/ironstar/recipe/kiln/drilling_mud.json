@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "item": "minecraft:clay_ball",
+   "count": 2
+  },
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 1
+  }
+ ],
+ "time": 240,
+ "liquids": [
+  {
+   "fluid": "minecraft:water",
+   "amount": 1000
+  }
+ ],
+ "pours": {
+  "id": "ironstar:drilling_mud",
+  "amount": 1000
+ }
+}

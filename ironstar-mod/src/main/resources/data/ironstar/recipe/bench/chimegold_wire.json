@@ -1,0 +1,15 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "hammer": true,
+ "in": [
+  {
+   "tag": "c:ingots/chimegold",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:chimegold_wire",
+  "count": 3
+ }
+}

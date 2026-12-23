@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:insulated_wire"
+  },
+  "title": {
+   "translate": "advancement.ironstar.wire"
+  },
+  "description": {
+   "translate": "advancement.ironstar.wire.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "insulated_wire": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:insulated_wire"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:amber"
+}

@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:perforator"
+  },
+  "title": {
+   "translate": "advancement.ironstar.perforator"
+  },
+  "description": {
+   "translate": "advancement.ironstar.perforator.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "perforator": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:perforator"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:pad"
+}

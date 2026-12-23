@@ -1,0 +1,25 @@
+{
+ "type": "ironstar:ore_washer",
+ "time": 200,
+ "in": [
+  {
+   "item": "ironstar:pressium_ore",
+   "count": 1
+  }
+ ],
+ "liquids": [
+  {
+   "fluid": "ironstar:bite",
+   "amount": 250
+  }
+ ],
+ "result": {
+  "id": "ironstar:pressium_dust",
+  "count": 2
+ },
+ "extra": {
+  "id": "ironstar:singing_quartz",
+  "count": 1
+ },
+ "chance": 0.1
+}

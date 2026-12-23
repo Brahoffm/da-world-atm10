@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:lift_gas_bucket",
+   "count": 1
+  },
+  {
+   "item": "ironstar:hose",
+   "count": 2
+  },
+  {
+   "item": "ironstar:pressure_circuit",
+   "count": 1
+  },
+  {
+   "tag": "c:plates/pressteel",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:lift_pad",
+  "count": 1
+ }
+}

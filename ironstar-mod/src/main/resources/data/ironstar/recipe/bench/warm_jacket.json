@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:tarfoam",
+   "count": 4
+  },
+  {
+   "item": "ironstar:heating_coil",
+   "count": 2
+  },
+  {
+   "item": "ironstar:crystal_cell",
+   "count": 1
+  },
+  {
+   "tag": "c:leathers",
+   "count": 6
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:warm_jacket",
+  "count": 1
+ }
+}

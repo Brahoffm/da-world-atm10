@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/pressium",
+   "count": 3
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 2
+  },
+  {
+   "item": "ironstar:husk",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:pressium_canister",
+  "count": 1
+ }
+}

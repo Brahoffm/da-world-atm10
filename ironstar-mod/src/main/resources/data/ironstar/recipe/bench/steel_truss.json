@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:rods/rigsteel",
+   "count": 2
+  },
+  {
+   "tag": "c:rods/pressteel",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:steel_truss",
+  "count": 8
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:rods/skysteel",
+   "count": 4
+  },
+  {
+   "item": "ironstar:orange_truss",
+   "count": 8
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:boom_section",
+  "count": 2
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:seepwood_planks"
+  }
+ },
+ "result": {
+  "id": "ironstar:seepwood_stairs",
+  "count": 4
+ }
+}

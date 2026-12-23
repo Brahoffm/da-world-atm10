@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/rigsteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:filter",
+   "count": 2
+  },
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:air_canister",
+  "count": 2
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/beltium_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/beltium_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/beltium_panel"
+  }
+ }
+}

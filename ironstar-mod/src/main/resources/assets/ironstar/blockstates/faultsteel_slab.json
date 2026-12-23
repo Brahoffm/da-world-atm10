@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/faultsteel_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/faultsteel_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/faultsteel_panel"
+  }
+ }
+}

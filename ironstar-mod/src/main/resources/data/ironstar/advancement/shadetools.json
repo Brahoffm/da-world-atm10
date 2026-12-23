@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:shadesteel_pickaxe"
+  },
+  "title": {
+   "translate": "advancement.ironstar.shadetools"
+  },
+  "description": {
+   "translate": "advancement.ironstar.shadetools.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "shadesteel_pickaxe": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:shadesteel_pickaxe"
+     }
+    ]
+   }
+  },
+  "shadesteel_axe": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:shadesteel_axe"
+     }
+    ]
+   }
+  },
+  "shadesteel_shovel": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:shadesteel_shovel"
+     }
+    ]
+   }
+  },
+  "shadesteel_hoe": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:shadesteel_hoe"
+     }
+    ]
+   }
+  },
+  "shadesteel_sword": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:shadesteel_sword"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:shadesteel"
+}

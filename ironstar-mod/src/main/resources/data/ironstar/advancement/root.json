@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:hand_scanner"
+  },
+  "title": {
+   "translate": "advancement.ironstar.root"
+  },
+  "description": {
+   "translate": "advancement.ironstar.root.text"
+  },
+  "frame": "task",
+  "background": "ironstar:textures/block/tarstone.png",
+  "announce_to_chat": false
+ },
+ "criteria": {
+  "hand_scanner": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:hand_scanner"
+     }
+    ]
+   }
+  }
+ }
+}

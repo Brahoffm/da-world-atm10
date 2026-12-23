@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:etched_board",
+   "count": 1
+  },
+  {
+   "item": "ironstar:hum_chip",
+   "count": 1
+  },
+  {
+   "item": "ironstar:insulated_wire",
+   "count": 2
+  },
+  {
+   "item": "ironstar:valve_board",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:pressure_circuit",
+  "count": 1
+ }
+}

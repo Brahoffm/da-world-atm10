@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:bucket_teeth"
+  },
+  "title": {
+   "translate": "advancement.ironstar.teeth"
+  },
+  "description": {
+   "translate": "advancement.ironstar.teeth.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "bucket_teeth": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:bucket_teeth"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:anchored"
+}

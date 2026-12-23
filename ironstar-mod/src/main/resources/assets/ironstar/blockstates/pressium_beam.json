@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "ironstar:block/pressium_beam"
+  },
+  "axis=x": {
+   "model": "ironstar:block/pressium_beam",
+   "x": 90,
+   "y": 90
+  },
+  "axis=z": {
+   "model": "ironstar:block/pressium_beam",
+   "x": 90
+  }
+ }
+}

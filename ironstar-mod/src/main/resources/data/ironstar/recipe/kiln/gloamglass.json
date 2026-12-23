@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:kiln",
+ "in": [
+  {
+   "tag": "c:glass_blocks/colorless",
+   "count": 2
+  },
+  {
+   "item": "ironstar:duskium",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 2
+  }
+ ],
+ "time": 240,
+ "result": {
+  "id": "ironstar:gloamglass",
+  "count": 2
+ }
+}

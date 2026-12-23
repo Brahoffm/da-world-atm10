@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "hanging=false": {
+   "model": "ironstar:block/rig_lantern"
+  },
+  "hanging=true": {
+   "model": "ironstar:block/rig_lantern_hanging"
+  }
+ }
+}

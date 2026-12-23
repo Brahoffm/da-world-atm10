@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:corestone"
+ },
+ "result": {
+  "id": "ironstar:corestone_wall",
+  "count": 1
+ }
+}

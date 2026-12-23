@@ -1,0 +1,25 @@
+{
+ "variants": {
+  "kind=oil": {
+   "model": "ironstar:block/fault_oil"
+  },
+  "kind=gas": {
+   "model": "ironstar:block/fault_gas"
+  },
+  "kind=brine": {
+   "model": "ironstar:block/fault_brine"
+  },
+  "kind=light": {
+   "model": "ironstar:block/fault_light"
+  },
+  "kind=water": {
+   "model": "ironstar:block/fault_water"
+  },
+  "kind=cargo": {
+   "model": "ironstar:block/fault_cargo"
+  },
+  "kind=power": {
+   "model": "ironstar:block/fault_power"
+  }
+ }
+}

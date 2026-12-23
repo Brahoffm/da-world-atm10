@@ -1,0 +1,15 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "hammer": true,
+ "in": [
+  {
+   "tag": "c:ingots/saltsteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:saltsteel_rod",
+  "count": 2
+ }
+}

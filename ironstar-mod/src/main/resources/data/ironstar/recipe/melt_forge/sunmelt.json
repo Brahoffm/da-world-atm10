@@ -1,0 +1,24 @@
+{
+ "type": "ironstar:melt_forge",
+ "in": [
+  {
+   "tag": "c:dusts/coreglass",
+   "count": 1
+  },
+  {
+   "tag": "c:dusts/star",
+   "count": 2
+  }
+ ],
+ "time": 200,
+ "liquids": [
+  {
+   "fluid": "ironstar:coremelt",
+   "amount": 1000
+  }
+ ],
+ "pours": {
+  "id": "ironstar:sunmelt",
+  "amount": 1000
+ }
+}

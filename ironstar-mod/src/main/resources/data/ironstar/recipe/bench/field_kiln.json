@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/ferrotite",
+   "count": 4
+  },
+  {
+   "tag": "c:bricks/normal",
+   "count": 4
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seep_crucible",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:field_kiln",
+  "count": 1
+ }
+}

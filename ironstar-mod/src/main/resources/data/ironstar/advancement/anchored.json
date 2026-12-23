@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:excavator_frame"
+  },
+  "title": {
+   "translate": "advancement.ironstar.anchored"
+  },
+  "description": {
+   "translate": "advancement.ironstar.anchored.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:eater_start"
+}

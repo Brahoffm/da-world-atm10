@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/inner_stairs",
+ "textures": {
+  "bottom": "ironstar:block/deck_plating",
+  "side": "ironstar:block/deck_plating",
+  "top": "ironstar:block/deck_plating"
+ }
+}

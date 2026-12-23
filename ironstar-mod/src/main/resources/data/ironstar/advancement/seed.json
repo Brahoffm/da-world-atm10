@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:planet_seed"
+  },
+  "title": {
+   "translate": "advancement.ironstar.seed"
+  },
+  "description": {
+   "translate": "advancement.ironstar.seed.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "planet_seed": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:planet_seed"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:worldeater"
+}

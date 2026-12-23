@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:seep_diamond_drill_head"
+  },
+  "title": {
+   "translate": "advancement.ironstar.bigdrill"
+  },
+  "description": {
+   "translate": "advancement.ironstar.bigdrill.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "seep_diamond_drill_head": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:seep_diamond_drill_head"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:clearseep"
+}

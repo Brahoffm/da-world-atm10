@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:dusk_lens"
+  },
+  "title": {
+   "translate": "advancement.ironstar.gate_open"
+  },
+  "description": {
+   "translate": "advancement.ironstar.gate_open.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:shadesteel"
+}

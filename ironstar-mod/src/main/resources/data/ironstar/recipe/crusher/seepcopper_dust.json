@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 8,
+ "in": [
+  {
+   "tag": "c:ingots/seepcopper",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:seepcopper_dust",
+  "count": 1
+ }
+}

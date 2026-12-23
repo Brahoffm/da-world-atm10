@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:wire_mill",
+ "time": 60,
+ "in": [
+  {
+   "tag": "c:ingots/saltsteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:saltsteel_wire",
+  "count": 4
+ }
+}

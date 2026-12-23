@@ -1,0 +1,179 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "s": "ironstar:block/m_steel",
+  "h": "ironstar:block/m_hazard"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    0,
+    0
+   ],
+   "to": [
+    8,
+    2,
+    1
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      14,
+      1,
+      16
+     ],
+     "texture": "#s"
+    },
+    "east": {
+     "uv": [
+      0,
+      14,
+      1,
+      16
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      6,
+      0,
+      8,
+      1
+     ],
+     "texture": "#s"
+    },
+    "south": {
+     "uv": [
+      6,
+      14,
+      8,
+      16
+     ],
+     "texture": "#s"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    0,
+    12
+   ],
+   "to": [
+    8,
+    2,
+    14
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      12,
+      14,
+      14,
+      16
+     ],
+     "texture": "#s"
+    },
+    "east": {
+     "uv": [
+      12,
+      14,
+      14,
+      16
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      6,
+      12,
+      8,
+      14
+     ],
+     "texture": "#s"
+    },
+    "north": {
+     "uv": [
+      6,
+      14,
+      8,
+      16
+     ],
+     "texture": "#s"
+    },
+    "south": {
+     "uv": [
+      6,
+      14,
+      8,
+      16
+     ],
+     "texture": "#s"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    14,
+    3,
+    15
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      13,
+      15,
+      16
+     ],
+     "texture": "#h"
+    },
+    "east": {
+     "uv": [
+      0,
+      13,
+      15,
+      16
+     ],
+     "texture": "#h"
+    },
+    "down": {
+     "uv": [
+      4,
+      0,
+      14,
+      15
+     ],
+     "texture": "#h"
+    },
+    "up": {
+     "uv": [
+      4,
+      0,
+      14,
+      15
+     ],
+     "texture": "#h"
+    },
+    "south": {
+     "uv": [
+      4,
+      13,
+      14,
+      16
+     ],
+     "texture": "#h"
+    }
+   }
+  }
+ ]
+}

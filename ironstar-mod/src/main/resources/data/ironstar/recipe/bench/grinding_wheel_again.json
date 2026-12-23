@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_grinding_wheel",
+   "count": 1
+  },
+  {
+   "item": "ironstar:singing_quartz",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:grinding_wheel",
+  "count": 1
+ }
+}

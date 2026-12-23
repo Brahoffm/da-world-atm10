@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:machine_casing"
+  },
+  "title": {
+   "translate": "advancement.ironstar.casing"
+  },
+  "description": {
+   "translate": "advancement.ironstar.casing.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "machine_casing": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:machine_casing"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:rigsteel"
+}

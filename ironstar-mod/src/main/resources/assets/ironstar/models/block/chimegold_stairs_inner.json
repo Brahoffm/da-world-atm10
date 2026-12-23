@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/inner_stairs",
+ "textures": {
+  "bottom": "ironstar:block/chimegold_panel",
+  "side": "ironstar:block/chimegold_panel",
+  "top": "ironstar:block/chimegold_panel"
+ }
+}

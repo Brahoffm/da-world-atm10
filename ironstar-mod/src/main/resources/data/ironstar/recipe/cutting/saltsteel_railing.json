@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/saltsteel"
+ },
+ "result": {
+  "id": "ironstar:saltsteel_railing",
+  "count": 8
+ }
+}

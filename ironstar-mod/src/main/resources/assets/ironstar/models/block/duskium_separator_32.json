@@ -1,0 +1,205 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "ironstar:block/m_press",
+  "s": "ironstar:block/m_steel",
+  "o": "ironstar:block/m_orange",
+  "P": "ironstar:block/m_press",
+  "D": "ironstar:block/m_press_dark",
+  "Q": "ironstar:block/m_coil"
+ },
+ "elements": [
+  {
+   "from": [
+    10,
+    0,
+    0
+   ],
+   "to": [
+    14,
+    2,
+    2
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      14,
+      2,
+      16
+     ],
+     "texture": "#s"
+    },
+    "east": {
+     "uv": [
+      0,
+      14,
+      2,
+      16
+     ],
+     "texture": "#s"
+    },
+    "up": {
+     "uv": [
+      10,
+      0,
+      14,
+      2
+     ],
+     "texture": "#s"
+    },
+    "south": {
+     "uv": [
+      10,
+      14,
+      14,
+      16
+     ],
+     "texture": "#s"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    0
+   ],
+   "to": [
+    14,
+    5,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      11,
+      16,
+      14
+     ],
+     "texture": "#P"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      14,
+      16
+     ],
+     "texture": "#D"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      14,
+      16
+     ],
+     "texture": "#P"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    5,
+    10.31
+   ],
+   "to": [
+    1,
+    12,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      10.309999999999999,
+      4,
+      16.0,
+      11
+     ],
+     "texture": "#o"
+    },
+    "down": {
+     "uv": [
+      0,
+      10.309999999999999,
+      1,
+      16.0
+     ],
+     "texture": "#o"
+    },
+    "up": {
+     "uv": [
+      0,
+      10.309999999999999,
+      1,
+      16.0
+     ],
+     "texture": "#o"
+    },
+    "north": {
+     "uv": [
+      0,
+      4,
+      1,
+      11
+     ],
+     "texture": "#o"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    7,
+    10.064
+   ],
+   "to": [
+    1.6,
+    9,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      10.064,
+      7,
+      16.0,
+      9
+     ],
+     "texture": "#Q"
+    },
+    "down": {
+     "uv": [
+      0,
+      10.064,
+      1.6000000000000014,
+      16.0
+     ],
+     "texture": "#Q"
+    },
+    "up": {
+     "uv": [
+      0,
+      10.064,
+      1.6000000000000014,
+      16.0
+     ],
+     "texture": "#Q"
+    },
+    "north": {
+     "uv": [
+      0,
+      7,
+      1.6000000000000014,
+      9
+     ],
+     "texture": "#Q"
+    }
+   }
+  }
+ ]
+}

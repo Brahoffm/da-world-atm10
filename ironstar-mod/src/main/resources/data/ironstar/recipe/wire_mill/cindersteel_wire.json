@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:wire_mill",
+ "time": 60,
+ "in": [
+  {
+   "tag": "c:ingots/cindersteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:cindersteel_wire",
+  "count": 4
+ }
+}

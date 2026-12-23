@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "c:nuggets/skysteel"
+  }
+ },
+ "result": {
+  "id": "ironstar:skysteel_ingot",
+  "count": 1
+ }
+}

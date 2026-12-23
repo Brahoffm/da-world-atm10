@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_leviathan_drill_head",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/bellsteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seep_diamond",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:leviathan_drill_head",
+  "count": 1
+ }
+}

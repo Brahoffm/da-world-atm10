@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:used_bucket_teeth",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/skysteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:seep_diamond",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:bucket_teeth",
+  "count": 1
+ }
+}

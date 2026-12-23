@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:plates/pressteel",
+   "count": 4
+  },
+  {
+   "item": "ironstar:husk_concrete",
+   "count": 2
+  },
+  {
+   "tag": "c:ingots/nightsteel",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:leg_casing",
+  "count": 4
+ }
+}

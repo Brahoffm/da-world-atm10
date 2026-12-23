@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:gears/blackbrass",
+   "count": 2
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 2
+  },
+  {
+   "tag": "c:plates/rigsteel",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:gearbox",
+  "count": 1
+ }
+}

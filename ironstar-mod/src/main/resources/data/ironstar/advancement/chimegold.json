@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:chimegold_ingot"
+  },
+  "title": {
+   "translate": "advancement.ironstar.chimegold"
+  },
+  "description": {
+   "translate": "advancement.ironstar.chimegold.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "chimegold_ingot": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:chimegold_ingot"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:quartz"
+}

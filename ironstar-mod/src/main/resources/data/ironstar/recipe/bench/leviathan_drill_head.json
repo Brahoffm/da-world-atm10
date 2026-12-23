@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "tag": "c:ingots/bellsteel",
+   "count": 8
+  },
+  {
+   "item": "ironstar:seep_diamond",
+   "count": 4
+  },
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 2
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:leviathan_drill_head",
+  "count": 1
+ }
+}

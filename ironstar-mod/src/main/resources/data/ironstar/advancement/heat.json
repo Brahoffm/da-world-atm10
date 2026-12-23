@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:heat_upgrade"
+  },
+  "title": {
+   "translate": "advancement.ironstar.heat"
+  },
+  "description": {
+   "translate": "advancement.ironstar.heat.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "heat_upgrade": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:heat_upgrade"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:coremelt"
+}

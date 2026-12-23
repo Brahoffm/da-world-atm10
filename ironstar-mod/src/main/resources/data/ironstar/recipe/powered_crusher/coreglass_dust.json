@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:powered_crusher",
+ "in": [
+  {
+   "tag": "c:gems/coreglass",
+   "count": 1
+  }
+ ],
+ "time": 100,
+ "result": {
+  "id": "ironstar:coreglass_dust",
+  "count": 2
+ }
+}

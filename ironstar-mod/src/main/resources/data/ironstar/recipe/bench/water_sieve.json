@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:filter",
+   "count": 2
+  },
+  {
+   "tag": "c:wires/rigsteel",
+   "count": 2
+  },
+  {
+   "tag": "c:dusts/bogsalt",
+   "count": 1
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:water_sieve",
+  "count": 2
+ }
+}

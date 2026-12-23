@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:circuit_press",
+ "in": [
+  {
+   "item": "ironstar:upgrade_blank",
+   "count": 1
+  },
+  {
+   "item": "ironstar:drowned_moon",
+   "count": 1
+  },
+  {
+   "item": "ironstar:planet_seed",
+   "count": 1
+  },
+  {
+   "item": "ironstar:first_ember",
+   "count": 1
+  }
+ ],
+ "time": 160,
+ "result": {
+  "id": "ironstar:genesis_upgrade",
+  "count": 1
+ }
+}

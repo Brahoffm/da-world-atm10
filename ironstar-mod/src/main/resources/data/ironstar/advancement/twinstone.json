@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:twinstone"
+  },
+  "title": {
+   "translate": "advancement.ironstar.twinstone"
+  },
+  "description": {
+   "translate": "advancement.ironstar.twinstone.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "twinstone": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:twinstone"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:duskwater"
+}

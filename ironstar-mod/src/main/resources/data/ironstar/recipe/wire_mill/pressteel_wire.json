@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:wire_mill",
+ "time": 60,
+ "in": [
+  {
+   "tag": "c:ingots/pressteel",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:pressteel_wire",
+  "count": 4
+ }
+}

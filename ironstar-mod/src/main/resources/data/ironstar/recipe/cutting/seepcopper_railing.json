@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "c:ingots/seepcopper"
+ },
+ "result": {
+  "id": "ironstar:seepcopper_railing",
+  "count": 8
+ }
+}

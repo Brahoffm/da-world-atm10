@@ -1,0 +1,87 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:sea_filter"
+  },
+  "title": {
+   "translate": "advancement.ironstar.supplies"
+  },
+  "description": {
+   "translate": "advancement.ironstar.supplies.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "sea_filter": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:sea_filter"
+     }
+    ]
+   }
+  },
+  "oil_cartridge": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:oil_cartridge"
+     }
+    ]
+   }
+  },
+  "power_fuse": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:power_fuse"
+     }
+    ]
+   }
+  },
+  "mud_cartridge": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:mud_cartridge"
+     }
+    ]
+   }
+  },
+  "grinding_wheel": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:grinding_wheel"
+     }
+    ]
+   }
+  },
+  "ration_crate": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:ration_crate"
+     }
+    ]
+   }
+  },
+  "sounding_tape": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:sounding_tape"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:jacket"
+}

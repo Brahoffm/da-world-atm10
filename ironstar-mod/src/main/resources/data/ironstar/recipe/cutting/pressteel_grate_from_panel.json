@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:pressteel_panel"
+ },
+ "result": {
+  "id": "ironstar:pressteel_grate",
+  "count": 1
+ }
+}

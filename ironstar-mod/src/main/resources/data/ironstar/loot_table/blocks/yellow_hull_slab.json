@@ -1,0 +1,42 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "ironstar:yellow_hull_slab",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "conditions": [
+        {
+         "condition": "minecraft:block_state_property",
+         "block": "ironstar:yellow_hull_slab",
+         "properties": {
+          "type": "double"
+         }
+        }
+       ],
+       "count": 2
+      },
+      {
+       "function": "minecraft:explosion_decay"
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "ironstar:yellow_hull_slab",
+     "properties": {
+      "fixed": "false"
+     }
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:blocks/yellow_hull_slab"
+}

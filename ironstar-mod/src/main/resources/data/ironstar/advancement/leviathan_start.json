@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:leviathan_controller"
+  },
+  "title": {
+   "translate": "advancement.ironstar.leviathan_start"
+  },
+  "description": {
+   "translate": "advancement.ironstar.leviathan_start.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "leviathan_controller": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:leviathan_controller"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:platform_frame"
+}
