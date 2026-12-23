@@ -12,7 +12,7 @@ def cut(path, w, h, box=None):
     a = Image.open(path).convert('RGB')
     if box: a = a.crop(tuple(int(v * s) for v, s in zip(box, a.size * 2)))
     r = max(w / a.width, h / a.height); a = a.resize((round(a.width * r), round(a.height * r)), Image.LANCZOS); x, y = (a.width - w) // 2, (a.height - h) // 2; return a.crop((x, y, x + w, y + h))
-def save(im, name): im.quantize(160, dither=Image.FLOYDSTEINBERG).save(f'images/{name}.png', optimize=True); print(name, im.size, os.path.getsize(f'images/{name}.png') // 1024, 'KB')
+def save(im, name): im.save(f'images/{name}.png', optimize=True); print(name, im.size, os.path.getsize(f'images/{name}.png') // 1024, 'KB')
 def card(name, title, say, colour, pic, items=()):
     im = Image.new('RGB', (W, PIC + BAR), BACK); im.paste(pic, (0, 0)); d = ImageDraw.Draw(im); d.rectangle((0, PIC, W, PIC + 3), fill=colour); d.text((14, PIC + 7), title, TEXT, font(23)); d.text((14, PIC + 36), say, DIM, font(15, False))
     for k, (mod, i) in enumerate(items):
@@ -43,6 +43,6 @@ r = 'ironstar-mod/run/screenshots/sb_g_'
 import glob
 def page(n): return sorted(glob.glob(r + '???_' + n + '.png'))[0]
 if glob.glob(r + '*starhold_silo_hot_1.png'):
-    b = (.125, .08, .835, .92); names = ['ironstar_welcome_2', 'starhold_silo_hot_1', 'starwrought_star_forge_1', 'dwquests_echo_1']; im = Image.new('RGB', (2 * 700 + 6, 2 * 466 + 6), BACK)
+    b = (.125, .08, .835, .92); names = ['ironstar_welcome_1', 'starhold_silo_hot_1', 'starwrought_star_forge_1', 'dwquests_echo_1']; im = Image.new('RGB', (2 * 700 + 6, 2 * 466 + 6), BACK)
     for k, n in enumerate(names): im.paste(cut(page(n), 700, 466, b), (k % 2 * 706, k // 2 * 472))
     save(im, 'guide_book')
