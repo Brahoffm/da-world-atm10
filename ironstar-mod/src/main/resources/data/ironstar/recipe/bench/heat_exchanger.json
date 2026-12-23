@@ -2,11 +2,11 @@
  "type": "ironstar:bench",
  "in": [
   {
-   "tag": "c:ingots/blackbrass",
+   "tag": "c:plates/blackbrass",
    "count": 2
   },
   {
-   "tag": "c:ingots/nightcopper",
+   "tag": "c:plates/nightcopper",
    "count": 2
   },
   {

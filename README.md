@@ -23,9 +23,9 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2
    - [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
-   - **Da World: Hollow Void** 1.2.0: [`dwquests-1.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/dwquests-1.2.0.jar) (our own mod)
-   - **Starwrought** 1.0.1: [`starwrought-1.0.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.5/starwrought-1.0.1.jar) (our own mod)
-   - **IronStar Industries** 0.3.1: [`ironstar-0.3.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.8/ironstar-0.3.1.jar) (our own mod)
+   - **Da World: Hollow Void** 1.3.0: [`dwquests-1.3.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/dwquests-1.3.0.jar) (our own mod)
+   - **Starwrought** 1.1.0: [`starwrought-1.1.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/starwrought-1.1.0.jar) (our own mod)
+   - **IronStar Industries** 0.4.0: [`ironstar-0.4.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/ironstar-0.4.0.jar) (our own mod)
    - **Starhold** 0.2.0: [`starhold-0.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.7/starhold-0.2.0.jar) (our own mod)
    - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
@@ -45,7 +45,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Error says | Fix |
 | --- | --- |
 | `server send registries with unknown keys ... dwquests` | `dw_villagers.js` is missing from `kubejs/startup_scripts`, or the game was open when you added it. Check the path, then fully restart Minecraft. |
-| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.8 or later), or add the required mods from step 3. |
+| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.9 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
 ## Our own mods
@@ -81,10 +81,10 @@ One book explains them. Craft the **Da World Guide** from a book and an iron nug
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| **Da World: Hollow Void** 1.2.0 (`dwquests-1.2.0.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.3) |
+| **Da World: Hollow Void** 1.3.0 (`dwquests-1.3.0.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.9) |
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
-| **Starwrought** 1.0.1 (`starwrought-1.0.1.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with quests | Yes | Required (player pack v2.5) |
-| **IronStar Industries** 0.3.1 (`ironstar-0.3.1.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Da World Guide, the book about all our mods | Yes | Required (player pack v2.8) |
+| **Starwrought** 1.1.0 (`starwrought-1.1.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with quests | Yes | Required (player pack v2.9) |
+| **IronStar Industries** 0.4.0 (`ironstar-0.4.0.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Da World Guide, the book about all our mods | Yes | Required (player pack v2.9) |
 | **Starhold** 0.2.0 (`starhold-0.2.0.jar`, our own mod, source in `starhold-mod/`) | Mod – storage and transport: four self-building silos, drums, shuttle docks and conveyors in five speeds | Yes | Required (player pack v2.8) |
 | **Da World: Join Fix** 1.0.0 (`dwnetfix-1.0.0.jar`, our own mod, source in `netfix-mod/`) | Mod – splits join data that is over Minecraft's 2 MB limit, which dropped players with "Packet too large" | Yes | Not needed (server only) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
@@ -182,30 +182,6 @@ Traits: Malleable V and Void Ward (saves you from falling into the void); the ro
 
 The Void Ingot comes from the Hollow Void mod. `tools/make_void_metal_pack.py` builds `VoidMetal.zip`; `tools/void_metal_mock.py` draws the ingot and the previews.
 
-### The Void Scythe
-
-A legendary scythe forged from the Void Metal: a 3D model with a black hole at the joint of blade and snath.
-
-![The Void Scythe](images/void_scythe.png)
-
-It is forged in the Star Forge from 6 Void Ingots, 2 Hollow Seals, 2 Hollow Marks, the relics of all three Rift bosses and 1 Cosmic Singularity. With its ingots that is 14 Marks and 64 Sigils. Ingots and scythes made before Hollow Void 1.2.0 stay as they are.
-
-| | |
-| --- | --- |
-| Attack damage | 75 (a Void + Uru Silent Gear katana is about 57) |
-| Attack speed | 4.0 |
-| Durability | 16,000, repaired with netherite ingots |
-
-It's a sword-type item, so Apotheosis can roll affixes on it, and its skills scale with the holder's attack damage, buffs included.
-
-- **Reap (passive):** each melee hit also cleaves every mob in a 160° arc within 4.5 blocks for 60% of the hit.
-- **Void Harvest (right-click, 20 s cooldown):** 14 spikes of crying obsidian and void stone rise in a ring (radius 5.5) and drag mobs within 9 blocks inward; then a scythe built of blocks sweeps a full circle, hitting every mob within 6.5 blocks once for 300% of the attack damage.
-- **Rift Step (sneak + right-click, 10 s cooldown):** a dash of about 8 blocks that leaves a trail of void blocks; the trail collapses half a second later, hitting mobs within 2 blocks of it once for 200%.
-- A kill pulls the mob's soul into a floating void block that implodes; while it's held, motes spiral into the black hole and purple pixels stream off the blade.
-- Skills never hurt players, pets, villagers, armor stands or the Hollow Rift's entities, and never break blocks. The action bar shows cooldowns and when a skill is ready.
-
-The moving blocks are block display entities animated by the server, so players need nothing extra to see them. The scythe is part of the Hollow Void mod. Its 3D model has 35 cuboids, with the edge, crack, disk and photon ring full-bright (NeoForge's per-element light) and animated textures (the crack pulses toward the tip, the disk turns). `tools/make_voidscythe_model.py` writes the model and textures from the parts in `tools/voidscythe_3d_mock.py`, which also renders the animated preview; `tools/voidscythe_mock.py` drew the first design sheets.
-
 ### Da World menus
 
 The player pack (v1.3 or later) replaces ATM10's title screen, loading screen and Esc menu with Da World ones.
@@ -229,7 +205,7 @@ To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancym
 
 ### IronStar Industries
 
-Our own resource mod, from the first scan to three giant machines. You need it to join; the player pack (v2.8 or later) installs it.
+Our own resource mod, from the first scan to three giant machines. You need it to join; the player pack (v2.9 or later) installs it.
 
 - **Starting out:** scan chunks for what lies below, find Seep, and use it to turn iron into the mod's first own metal.
 - **Mid game:** drills, separators, generators, circuits, conveyors and survey stations, then reactors and Sunmelt, a lava far hotter than lava.
@@ -241,7 +217,7 @@ The Da World Guide has 59 illustrated chapters on it, from the first hour to the
 
 ### Starhold
 
-Our own storage and transport mod, for the liquids, gases and singularities of IronStar and Starwrought. You need it to join; the player pack (v2.8 or later) installs it.
+Our own storage and transport mod, for the liquids, gases and singularities of IronStar and Starwrought. You need it to join; the player pack (v2.9 or later) installs it.
 
 - **Silos:** place a Silo Controller, pick plain, gas, hot or cold and bring the parts; it builds itself on 11 by 11 blocks. They hold 125,000 to 500,000 buckets, four times that with a Stellar Upgrade Kit.
 - **Shuttle docks:** link docks with a Dock Key and shuttles fly items, liquids, gas and power between them. Flight chips set how far.
@@ -257,6 +233,7 @@ Our own machines mod, part tech and part magic. You need it to join; the player 
 - **Starting out:** the Star Sieve shakes ores and Stardust out of cobblestone, gravel or sand. Then come the Solar Kiln, the Meteor Drill (different finds in the Overworld, the Nether and the End) and the Biodome.
 - **Mid game:** the Alloy Fuser, Star Cell, Star Foundry and Salvage Beacon.
 - **Very late game:** the Void Collector, Singularity Press, Rift Extractor, Hollow Reactor and Star Forge, 20 singularities, and cosmic tools and armor. The Hollow Rift's three bosses drop relics for it.
+- **Built with IronStar parts:** from the Meteor Drill on, the bigger machines need drill heads, circuits, pistons and cells from IronStar Industries. In return, the controllers of its three giants need Starwrought alloys.
 
 The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Da World Guide explains everything in order, and JEI shows the whole machine on its recipe pages. The quest book has a section of its own for our mods, Da World Inc.: 38 quests for Starwrought, and chapters for IronStar Industries, Starhold and Hollow Void. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
 

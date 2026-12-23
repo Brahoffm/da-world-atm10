@@ -16,6 +16,10 @@
   {
    "tag": "c:wires/seepcopper",
    "count": 1
+  },
+  {
+   "tag": "c:gears/seepcopper",
+   "count": 1
   }
  ],
  "time": 1,

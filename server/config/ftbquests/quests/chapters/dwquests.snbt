@@ -4,7 +4,7 @@
 	default_quest_shape: ""
 	filename: "dwquests"
 	group: "34E6D11269B5C1E2"
-	icon: { id: "dwquests:void_scythe" }
+	icon: { id: "dwquests:void_ingot" }
 	id: "1BA3CE8F4AA83A84"
 	order_index: 3
 	quest_links: [ ]
@@ -175,21 +175,6 @@
 			]
 			x: 8.0d
 			y: 0.0d
-		}
-		{
-			dependencies: ["19566A4F8C8F90F0" "17F275E35E849197" "5A6A5E9F808435DB" "500A3F7ED6405939"]
-			id: "13DA9FC3E14FCB73"
-			rewards: [
-				{ count: 3, id: "73E312004CE5022B", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
-				{ id: "12B286DDB9207170", type: "xp", xp: 5000 }
-			]
-			shape: "gear"
-			size: 1.6d
-			tasks: [
-				{ id: "37C6EE7CC7FE2EB9", item: { count: 1, id: "dwquests:void_scythe" }, type: "item" }
-			]
-			x: 10.0d
-			y: 5.0d
 		}
 	]
 }

@@ -3,7 +3,11 @@
  "in": [
   {
    "tag": "c:wires/pressteel",
-   "count": 6
+   "count": 4
+  },
+  {
+   "tag": "c:wires/saltsteel",
+   "count": 2
   },
   {
    "item": "ironstar:rigplast",

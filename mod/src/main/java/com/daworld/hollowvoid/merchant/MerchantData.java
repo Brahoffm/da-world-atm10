@@ -49,7 +49,7 @@ public final class MerchantData {
                     new Req(1, "starwrought:diamond_singularity", "Diamond Singularity"),
                     new Req(1, "starwrought:stardust_singularity", "Stardust Singularity"))));
 
-    public static final Ware SEAL = new Ware("seal", 8, "Hollow Seal", "For the Void Ingot and the Void Scythe", 0);
+    public static final Ware SEAL = new Ware("seal", 8, "Hollow Seal", "For the Void Ingot", 0);
     public static final List<Ware> SHOP = plus(List.of(
             new Ware("veil", 2, "Veil of the Hollow", "Cosmetic hood", 0),
             new Ware("room", 5, "Room in the Dark", "+1 home, +25 claimable chunks (up to 3 times)", 0),

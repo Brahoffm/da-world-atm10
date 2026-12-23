@@ -16,6 +16,10 @@
   {
    "item": "ironstar:memory_chip",
    "count": 1
+  },
+  {
+   "tag": "c:wires/beltium",
+   "count": 4
   }
  ],
  "time": 1,

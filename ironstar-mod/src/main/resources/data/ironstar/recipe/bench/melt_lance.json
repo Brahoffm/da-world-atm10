@@ -16,6 +16,10 @@
   {
    "tag": "c:ingots/cindersteel",
    "count": 4
+  },
+  {
+   "tag": "c:gears/cindersteel",
+   "count": 1
   }
  ],
  "time": 1,

@@ -164,7 +164,7 @@ public final class Reg {
             SERIALIZER.put(k, SERIALIZERS.register(k.id, () -> new RollRecipe.Serializer(k)));
         }
         TABS.register("machines", () -> CreativeModeTab.builder().title(Component.translatable("itemGroup.starwrought")).icon(() -> SIEVE.toStack())
-                .displayItems((p, out) -> ITEMS.getEntries().forEach(i -> out.accept(i.get()))).build());
+                .displayItems((p, out) -> ITEMS.getEntries().forEach(i -> { if (i != GUIDE || !net.neoforged.fml.ModList.get().isLoaded("ironstar")) out.accept(i.get()); })).build());
     }
 
     static void register(IEventBus bus) {

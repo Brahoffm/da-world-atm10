@@ -12,6 +12,10 @@
   {
    "item": "ironstar:insulated_wire",
    "count": 1
+  },
+  {
+   "tag": "c:wires/chimegold",
+   "count": 2
   }
  ],
  "time": 160,

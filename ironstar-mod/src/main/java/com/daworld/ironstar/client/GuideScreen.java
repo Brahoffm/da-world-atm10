@@ -80,7 +80,7 @@ public final class GuideScreen extends Screen {
             l.add(new Chapter(str(c, "id"), str(c, "name"), book, c.get("tab").getAsInt(), stack(str(c, "icon")), ps, make));
         }
     }
-    private static Optional<RecipeHolder<?>> recipe(String id) { return Minecraft.getInstance().level.getRecipeManager().byKey(ResourceLocation.parse(id)); }
+    private static Optional<RecipeHolder<?>> recipe(String id) { var m = Minecraft.getInstance().level.getRecipeManager(); return m.byKey(ResourceLocation.parse(id)).or(() -> m.byKey(ResourceLocation.parse(id + "_alone"))); }      // "_alone" is the same thing for a pack without our other mods
     private static int tall(String id) { return recipe(id).map(r -> r.value() instanceof CraftingRecipe ? 72 : Others.forged(r.value()) ? 160 : 42).orElse(0); }
     /** a chapter's own pages and then its recipes, as many to a page as fit */
     static List<Page> pages(Chapter c) {

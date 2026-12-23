@@ -58,7 +58,8 @@ public final class MachineTests {
     @GameTest(template = "arena") public static void recipesLoad(GameTestHelper h) {
         var srv = h.getLevel().getServer();
         long files = srv.getResourceManager().listResources("recipe", r -> r.getNamespace().equals(Starwrought.MODID)).size(), got = srv.getRecipeManager().getRecipes().stream().filter(r -> r.id().getNamespace().equals(Starwrought.MODID)).count();
-        eq(h, files, got, "recipes loaded");
+        long twins = srv.getResourceManager().listResources("recipe", r -> r.getNamespace().equals(Starwrought.MODID) && r.getPath().endsWith("_alone.json")).size(); boolean iron = net.neoforged.fml.ModList.get().isLoaded("ironstar");
+        eq(h, files - twins - (iron ? 1 : 0), got, "recipes loaded, one of each pair, and the old guide only without IronStar");
         for (RollRecipe.Kind k : RollRecipe.Kind.values()) check(h, !srv.getRecipeManager().getAllRecipesFor(Reg.TYPE.get(k).get()).isEmpty(), "no recipes for " + k);
         for (var r : srv.getRecipeManager().getAllRecipesFor(Reg.TYPE.get(RollRecipe.Kind.SIFTING).get())) for (var d : r.value().drops()) if (d.item().getNamespace().equals("minecraft") || d.item().getNamespace().equals(Starwrought.MODID)) check(h, d.get().isPresent(), "unknown item " + d.item());
         h.succeed();

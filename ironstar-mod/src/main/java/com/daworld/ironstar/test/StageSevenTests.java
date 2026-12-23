@@ -120,4 +120,20 @@ public final class StageSevenTests {
         h.setBlock(MID, Reg7.CONTROLLER.get()); FaultBE b = (FaultBE) h.getBlockEntity(MID); b.ups.setStackInSlot(0, new ItemStack(it("genesis_upgrade"))); for (Upgrade u : List.of(Upgrade.SPEED, Upgrade.THRIFT, Upgrade.YIELD, Upgrade.REACH)) eq(h, 2, u.in(b.ups), "Genesis as " + u); eq(h, 4, b.reach(), "reach"); b.ups.setStackInSlot(1, new ItemStack(it("genesis_upgrade"))); eq(h, 2, Upgrade.SPEED.in(b.ups), "two of them");
         check(h, RodItem.Kind.FAULT.power > RodItem.Kind.CORE.power, "the Fault Rod is weak"); h.setBlock(MID, Blocks.AIR); h.succeed();
     }
+
+    /** our mods build off each other: each recipe file loads, and of a linked one and its "_alone" twin exactly one does */
+    @GameTest(template = "arena", timeoutTicks = 40)
+    public static void linkedRecipes(GameTestHelper h) {
+        var srv = h.getLevel().getServer(); var rm = srv.getRecipeManager(); var mods = net.neoforged.fml.ModList.get(); int n = 0, twins = 0; StringBuilder bad = new StringBuilder();
+        for (var e : srv.getResourceManager().listResources("recipe", r -> java.util.Set.of("ironstar", "starhold", "starwrought", "dwquests").contains(r.getNamespace())).entrySet()) {
+            var id = e.getKey().withPath(e.getKey().getPath().substring(7, e.getKey().getPath().length() - 5)); boolean on = rm.byKey(id).isPresent(), has; n++;
+            try (var in = e.getValue().openAsReader()) { has = com.google.gson.JsonParser.parseReader(in).getAsJsonObject().has("neoforge:conditions"); } catch (java.io.IOException x) { throw new java.io.UncheckedIOException(x); }
+            if (!has && !on) bad.append(id).append(" does not load; ");
+            if (id.getPath().endsWith("_alone")) { twins++; if (on == rm.byKey(id.withPath(id.getPath().replace("_alone", ""))).isPresent()) bad.append(id).append(" and its twin; "); }
+        }
+        boolean sw = mods.isLoaded("starwrought"); var c = (com.daworld.ironstar.machine.Making) rm.byKey(com.daworld.ironstar.IronStar.rl("bench/leviathan_controller" + (sw ? "" : "_alone"))).orElseThrow().value();
+        if (c.in().size() != (sw ? 5 : 4)) bad.append("the Leviathan Controller takes ").append(c.in().size()).append("; ");
+        if (rm.byKey(net.minecraft.resources.ResourceLocation.parse("starwrought:machine_guide")).isPresent() || rm.byKey(net.minecraft.resources.ResourceLocation.parse("dwquests:hollow_guide")).isPresent()) bad.append("an old guide can still be made; ");
+        com.mojang.logging.LogUtils.getLogger().info("linked recipes: {} files, {} twins, with Starwrought: {}", n, twins, sw); if (!bad.isEmpty()) h.fail(bad.toString()); h.succeed();
+    }
 }

@@ -2,8 +2,8 @@
  "type": "ironstar:wire_mill",
  "in": [
   {
-   "tag": "c:ingots/blackbrass",
-   "count": 2
+   "tag": "c:wires/blackbrass",
+   "count": 8
   },
   {
    "tag": "c:gems/quartz",

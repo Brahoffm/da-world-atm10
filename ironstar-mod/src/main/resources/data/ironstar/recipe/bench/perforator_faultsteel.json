@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:rods/faultsteel",
+   "count": 4
+  },
+  {
+   "tag": "c:gems/coreglass",
+   "count": 1
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:perforator",
+  "count": 2
+ }
+}

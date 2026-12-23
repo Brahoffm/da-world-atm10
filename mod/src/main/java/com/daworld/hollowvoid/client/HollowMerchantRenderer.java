@@ -14,9 +14,9 @@ import software.bernie.geckolib.renderer.layer.AutoGlowingGeoLayer;
 
 /** geo/entity/hollow_merchant.geo.json with a glowmask for his eyes, sigils, vials and the lantern ring. */
 public class HollowMerchantRenderer extends GeoEntityRenderer<HollowMerchant> {
-    static final ResourceLocation GEO = VoidScytheRenderer.rl("geo/entity/hollow_merchant.geo.json"),
-            TEX = VoidScytheRenderer.rl("textures/entity/hollow_merchant.png"),
-            ANIM = VoidScytheRenderer.rl("animations/entity/hollow_merchant.animation.json");
+    static final ResourceLocation GEO = com.daworld.hollowvoid.HollowVoid.id("geo/entity/hollow_merchant.geo.json"),
+            TEX = com.daworld.hollowvoid.HollowVoid.id("textures/entity/hollow_merchant.png"),
+            ANIM = com.daworld.hollowvoid.HollowVoid.id("animations/entity/hollow_merchant.animation.json");
 
     public HollowMerchantRenderer(EntityRendererProvider.Context ctx) {
         super(ctx, new GeoModel<HollowMerchant>() {

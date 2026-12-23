@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ironstar"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
@@ -14,7 +20,7 @@
       "item": "starwrought:sky_crystal"
     },
     "H": {
-      "item": "minecraft:hopper"
+      "item": "ironstar:filter"
     },
     "C": {
       "item": "starwrought:stellar_casing"

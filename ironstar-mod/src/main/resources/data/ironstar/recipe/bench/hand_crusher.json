@@ -2,8 +2,8 @@
  "type": "ironstar:bench",
  "in": [
   {
-   "tag": "c:ingots/ferrotite",
-   "count": 4
+   "tag": "c:gears/ferrotite",
+   "count": 1
   },
   {
    "tag": "c:stones",

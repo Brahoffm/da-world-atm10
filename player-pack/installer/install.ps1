@@ -1,6 +1,6 @@
 ﻿# Da World Inc. player pack installer
 # Adds everything a player needs to join the Da World Inc. ATM10 server:
-#   - the Da World: Hollow Void mod (the Void Scythe, the Hollow Merchant, the rift bosses, the Void Ingot)
+#   - the Da World: Hollow Void mod (the Hollow Merchant, the rift bosses, the Void Ingot)
 #   - the Da World: Vault mod (the banks) Starwrought (the machines) and IronStar Industries (rigs, metals and the three giants)
 #   - Starhold (silos, drums, shuttle docks and conveyors)
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
@@ -19,22 +19,22 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.8'
+$PackVersion = '2.9'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $required = @(
-    @{ Name = 'Da World: Hollow Void 1.2.0 (the menus, the scythe, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.2.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/dwquests-1.2.0.jar';
-       Sha512 = 'cfe0f291d3b379f34c79fd19fc1685eb07954285edfed400b80e558568e3a1d258721887e56a0b2cd8b247004877cfeee0a2ca1f6a17c0440040f4bcc587dd91' },
-    @{ Name = 'Starwrought 1.0.1 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.0.1.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.5/starwrought-1.0.1.jar';
-       Sha512 = '574718c4806d84ead475b85081a8be032146f93379c8d833d577dd408ffd005fb614d21b35df44ed53e3f4b0633d1fe70d1837d34572a2a558d3a9e09441d87e' },
-    @{ Name = 'IronStar Industries 0.3.1 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.3.1.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.8/ironstar-0.3.1.jar';
-       Sha512 = '459ca005bdb9f5f66cd8fbe4f8e2d22c3d993b905bd67468d9c0e6c82b9375e4b33cd1bdc68aafa85d608cfe6a9494f2417cdcc7bbf95c5c21108308c6e1fef2' },
+    @{ Name = 'Da World: Hollow Void 1.3.0 (the menus, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.3.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/dwquests-1.3.0.jar';
+       Sha512 = 'dd252e68ed6bcb94008c65c0bf4936ad3ac55a8857ef5b89544851867d8644a1dbf43f368a15bac8340e4abd3c157bd9565524d6ca2111219c44a009e0a33882' },
+    @{ Name = 'Starwrought 1.1.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.1.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/starwrought-1.1.0.jar';
+       Sha512 = 'ea848a4e3c0092df36bb05585fc4e9f8af6806ffda90eeaf4e4fb3752c8f2499f1e3de410b34fdcab8c6715002adcd876430d56d27343eeddd2e0e8155b98446' },
+    @{ Name = 'IronStar Industries 0.4.0 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.4.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/ironstar-0.4.0.jar';
+       Sha512 = '9fb33cfc4c7da263157930ae89b7127942b55aa6c069e4a22a38891a86dd09c45a55624d9f9669100bf580ac899695f0416460a896bdc5349ac7d3dcd22eb5b8' },
     @{ Name = 'Starhold 0.2.0 (silos, drums, shuttle docks and conveyors)'; Prefix = 'starhold-'; File = 'starhold-0.2.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.7/starhold-0.2.0.jar';
        Sha512 = 'e512c2b96447d56003c9ce7733d505b22179fa590d79a1607995bbaca47b374ac2886c71086cd70a01ee50cca72b9c1943a8aedd3ab40399ae12ec08b5f136d1' },

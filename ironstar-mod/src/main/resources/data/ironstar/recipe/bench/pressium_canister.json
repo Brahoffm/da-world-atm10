@@ -2,7 +2,7 @@
  "type": "ironstar:bench",
  "in": [
   {
-   "tag": "c:ingots/pressium",
+   "tag": "c:plates/pressium",
    "count": 3
   },
   {

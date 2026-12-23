@@ -16,6 +16,10 @@
   {
    "item": "ironstar:pressure_circuit",
    "count": 1
+  },
+  {
+   "tag": "c:wires/pressium",
+   "count": 4
   }
  ],
  "time": 1,

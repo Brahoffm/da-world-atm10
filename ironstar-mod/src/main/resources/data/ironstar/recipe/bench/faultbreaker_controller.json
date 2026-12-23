@@ -1,4 +1,10 @@
 {
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "starwrought"
+  }
+ ],
  "type": "ironstar:bench",
  "in": [
   {
@@ -16,6 +22,10 @@
   {
    "tag": "c:gems/coreglass",
    "count": 4
+  },
+  {
+   "item": "starwrought:void_crystal",
+   "count": 2
   }
  ],
  "time": 1,

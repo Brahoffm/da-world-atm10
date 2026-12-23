@@ -16,6 +16,10 @@
   {
    "item": "ironstar:hydraulic_piston",
    "count": 2
+  },
+  {
+   "tag": "c:gears/pressteel",
+   "count": 1
   }
  ],
  "time": 1,

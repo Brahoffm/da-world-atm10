@@ -2,7 +2,7 @@
  "type": "ironstar:bench",
  "in": [
   {
-   "tag": "c:ingots/bellsteel",
+   "tag": "c:plates/bellsteel",
    "count": 4
   },
   {

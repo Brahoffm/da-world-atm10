@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ironstar"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ARA",
+    "GEG",
+    "ARA"
+  ],
+  "key": {
+    "A": {
+      "item": "starwrought:stellar_alloy"
+    },
+    "R": {
+      "item": "starwrought:rune_circuit"
+    },
+    "G": {
+      "item": "starwrought:star_glass"
+    },
+    "E": {
+      "tag": "c:storage_blocks/redstone"
+    }
+  },
+  "result": {
+    "id": "starwrought:star_cell",
+    "count": 1
+  }
+}

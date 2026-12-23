@@ -47,7 +47,7 @@ public final class RiftTests {
         Vec3 m = centre(h);
         return h.getLevel().getEntitiesOfClass(c, new AABB(m, m).inflate(40), net.minecraft.world.entity.Entity::isAlive);
     }
-    static void check(GameTestHelper h, boolean ok, String msg) { ScytheTests.check(h, ok, msg); }
+    static void check(GameTestHelper h, boolean ok, String msg) { Checks.check(h, ok, msg); }
 
     // ---------- the Unmade ----------
     @GameTest(template = "rift", timeoutTicks = 400, batch = "rift_tentacle")

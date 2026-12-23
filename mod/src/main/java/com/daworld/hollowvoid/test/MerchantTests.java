@@ -26,8 +26,8 @@ public final class MerchantTests {
         m.hurt(h.getLevel().damageSources().fall(), 1000);
         m.knockback(5, 1, 1);
         h.runAfterDelay(20, () -> {
-            ScytheTests.check(h, m.isAlive() && m.getHealth() == m.getMaxHealth(), "he was hurt: " + m.getHealth());
-            ScytheTests.check(h, m.position().distanceTo(at) < 0.01, "he moved to " + m.position());
+            Checks.check(h, m.isAlive() && m.getHealth() == m.getMaxHealth(), "he was hurt: " + m.getHealth());
+            Checks.check(h, m.position().distanceTo(at) < 0.01, "he moved to " + m.position());
             h.succeed();
         });
     }
@@ -40,11 +40,11 @@ public final class MerchantTests {
             CompoundTag tag = m.saveWithoutId(new CompoundTag());
             tag.putBoolean("DwLeave", true);
             m.load(tag);
-            ScytheTests.check(h, m.departing(), "not departing after DwLeave");
+            Checks.check(h, m.departing(), "not departing after DwLeave");
         });
-        h.runAfterDelay(5 + HollowMerchant.DEPART_TICKS / 2, () -> ScytheTests.check(h, m.isAlive(), "gone before the warp finished"));
+        h.runAfterDelay(5 + HollowMerchant.DEPART_TICKS / 2, () -> Checks.check(h, m.isAlive(), "gone before the warp finished"));
         h.runAfterDelay(8 + HollowMerchant.DEPART_TICKS, () -> {
-            ScytheTests.check(h, m.isRemoved(), "still here after the warp");
+            Checks.check(h, m.isRemoved(), "still here after the warp");
             h.succeed();
         });
     }
@@ -57,7 +57,7 @@ public final class MerchantTests {
             CompoundTag tag = m.saveWithoutId(new CompoundTag());
             HollowMerchant copy = ModRegistry.HOLLOW_MERCHANT.get().create(h.getLevel());
             copy.load(tag);
-            ScytheTests.check(h, copy.arrivedAt() == m.arrivedAt(), "arrival time lost: " + copy.arrivedAt() + " vs " + m.arrivedAt());
+            Checks.check(h, copy.arrivedAt() == m.arrivedAt(), "arrival time lost: " + copy.arrivedAt() + " vs " + m.arrivedAt());
             h.succeed();
         });
     }

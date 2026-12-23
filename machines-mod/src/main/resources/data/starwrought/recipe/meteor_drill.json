@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ironstar"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
@@ -14,7 +20,7 @@
       "item": "starwrought:sun_crystal"
     },
     "P": {
-      "item": "minecraft:diamond_pickaxe"
+      "item": "ironstar:ferrotite_drill_head"
     },
     "C": {
       "item": "starwrought:copper_casing"

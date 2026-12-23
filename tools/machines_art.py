@@ -338,7 +338,7 @@ G.update({
  'star_foundry': ('Star Foundry', ['Does the work of a furnace and an Alloy Fuser in bulk. Every 5 seconds it makes up to 8 alloys and smelts up to 16 items from each of its nine slots. An item may fill three slots at most.']),
  'void_collector': ('Void Collector', ['Pulls Void Matter out of nothing: one every 30 seconds, and twice as fast in the End. All it needs is power. Speed and Fortune Runes help a lot here.']),
  'singularity_press': ('Singularity Press', ['Crushes thousands of one material into a singularity. Blocks and compressed blocks count for everything in them. It holds one material at a time; the small x in its window throws that away.']),
- 'void_scythe': ('The Void Scythe', ['The hardest thing there is to make.\n\nThe Hollow Merchant sells Hollow Seals for sigils, and gives a Hollow Mark for each gift you bring him.\n\n1. Forge six Void Ingots. Each takes a Seal, two Marks and Rift Essence.\n\n2. Keep one relic of each Rift boss. The Extractor would use it up.\n\n3. Forge them with a Cosmic Singularity.']),
+ 'void_ingot': ('The Void Ingot', ['The strongest metal for Silent Gear.\n\nThe Hollow Merchant sells Hollow Seals for sigils, and gives a Hollow Mark for each gift you bring him.\n\nEach ingot takes a Seal, two Marks and Rift Essence, from a relic of a Rift boss.']),
  'rift_extractor': ('Rift Extractor', ['When a boss of the Hollow Rift dies, everyone there gets its relic. Each relic becomes Rift Essence, Void Matter, netherite and more. A Nether Star works too, but rarely gives Essence.']),
  'star_forge': ('Star Forge', ['A crafting table of 9 by 9 that starts by itself once a pattern is complete. The recipe pages show every pattern; the + there fills it in for you. Pipes only add to places that already hold something.']),
  'hollow_reactor': ('Hollow Reactor', ['Feed it matter: Void Matter, compressed cobblestone, even singularities. It starts at a quarter of its strength and is at full after two minutes. Hatches on Power push the energy out.']),
@@ -385,6 +385,12 @@ shaped('salvage_beacon', ['AXA', 'HCH', 'ARA'], dict(A=A2, X='sky_crystal', H='h
 shaped('void_collector', ['AXA', 'OKO', 'ERE'], dict(A=A2, X='sky_crystal', O='crying_obsidian', K='star_core', E='ender_eye', R='rune_circuit')); shaped('singularity_press', ['PAP', 'VCV', 'ARA'], dict(P='piston', A=A2, V=V3, C='stellar_casing', R='rune_circuit'))
 shaped('rift_extractor', ['AXA', 'ECE', 'AKA'], dict(A=V3, X='void_crystal', E='ender_eye', C='void_casing', K='star_core')); shaped('star_forge', ['AXA', 'TCT', 'AKA'], dict(A=V3, X='void_crystal', T='crafting_table', C='void_casing', K='star_core'))
 shaped('hollow_reactor', ['IEG', 'KCK', 'RED'], dict(I='iron_singularity', G='gold_singularity', R='redstone_singularity', D='diamond_singularity', E='rift_essence', K='star_core', C='void_casing'))
+# with IronStar Industries in the pack the bigger machines are built from its parts; the file with _alone is what they take without it. The old guide can only be made without it: its Da World Guide has it all
+def only(n, on, o): return {'neoforge:conditions': [{'type': 'neoforge:mod_loaded', 'modid': 'ironstar'} if on else {'type': 'neoforge:not', 'value': {'type': 'neoforge:mod_loaded', 'modid': 'ironstar'}}], **o}
+def linked(n, **key): p = D + f'recipe/{n}.json'; o = json.load(open(p, encoding='utf-8')); js(D + f'recipe/{n}_alone.json', only(n, False, o)); js(p, only(n, True, {**o, 'key': {**o['key'], **{k: ing(v) for k, v in key.items()}}}))
+linked('meteor_drill', P='ironstar:ferrotite_drill_head'); linked('stellar_casing', O='#c:plates/rigsteel'); linked('star_cell', E='ironstar:crystal_cell'); linked('salvage_beacon', H='ironstar:filter'); linked('star_foundry', B='ironstar:heating_coil')
+linked('void_collector', R='ironstar:pressure_circuit'); linked('singularity_press', P='ironstar:hydraulic_piston'); linked('star_forge', T='ironstar:parts_bench')
+p = D + 'recipe/machine_guide.json'; js(p, only('machine_guide', False, json.load(open(p, encoding='utf-8'))))
 
 # fusing: what melts together, how long it takes in ticks, and FE for each of them
 def part(i, n=1): return {'item': ing(i), **({'n': n} if n > 1 else {})}

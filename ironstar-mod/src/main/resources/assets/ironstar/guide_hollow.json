@@ -1,6 +1,6 @@
 {
  "name": "ironstar.guide.book.dwquests",
- "icon": "dwquests:void_scythe",
+ "icon": "dwquests:void_ingot",
  "tabs": [
   {
    "name": "dwquests.guide.stage.1",
@@ -171,26 +171,6 @@
    ],
    "make": [
     "dwquests:forging/void_ingot"
-   ]
-  },
-  {
-   "id": "dwquests:scythe",
-   "name": "dwquests.guide.scythe",
-   "tab": 2,
-   "icon": "dwquests:void_scythe",
-   "pages": [
-    {
-     "text": "dwquests.guide.scythe.1"
-    },
-    {
-     "text": "dwquests.guide.scythe.2"
-    },
-    {
-     "text": "dwquests.guide.scythe.3"
-    }
-   ],
-   "make": [
-    "dwquests:forging/void_scythe"
    ]
   }
  ]

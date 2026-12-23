@@ -57,7 +57,7 @@ neoForge {
     runs {
         client {
             client()
-            // dev only: -PdwShowcase holds the scythe up in run/saves/showcase, takes screenshots and quits
+            // dev only: -PdwShowcase =merchant, shop, bosses, menu or guide takes screenshots in run/saves/showcase and quits
             if (project.hasProperty('dwShowcase')) {
                 systemProperty 'dwquests.showcase', 'true'
                 systemProperty 'dwquests.showcaseMode', String.valueOf(project.property('dwShowcase'))
@@ -127,7 +127,7 @@ configurations {
 }
 
 dependencies {
-    // dev only: -PdwStarwrought=path/to/starwrought.jar runs with our machines mod, which moves the Void Ingot and Scythe to its Star Forge
+    // dev only: -PdwStarwrought=path/to/starwrought.jar runs with our machines mod, which moves the Void Ingot to its Star Forge
     if (project.hasProperty('dwStarwrought')) localRuntime files(project.dwStarwrought)
     implementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
     // Example optional mod dependency with JEI

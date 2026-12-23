@@ -16,6 +16,10 @@
   {
    "tag": "c:ingots/nightsteel",
    "count": 4
+  },
+  {
+   "tag": "c:rods/nightcopper",
+   "count": 2
   }
  ],
  "time": 1,

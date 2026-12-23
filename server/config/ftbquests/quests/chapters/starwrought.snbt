@@ -276,7 +276,7 @@
 			id: "36EA22A80502820B"
 			rewards: [
 				{ count: 4, id: "51B8DE8FA9460018", item: { count: 1, id: "starwrought:void_matter" }, type: "item" }
-				{ count: 1, id: "7F13CE6337D9D029", item: { count: 1, id: "dwquests:hollow_guide" }, type: "item" }
+				{ count: 1, id: "7F13CE6337D9D029", item: { count: 1, id: "starwrought:void_crystal" }, type: "item" }
 				{ id: "1F215DDA85B6CC1C", type: "xp", xp: 250 }
 			]
 			shape: "gear"
@@ -503,21 +503,6 @@
 				{ id: "57B822C3456500B5", item: { count: 1, id: "dwquests:void_ingot" }, type: "item" }
 			]
 			x: 10.0d
-			y: 13.0d
-		}
-		{
-			dependencies: ["7001BF3E1E4B8F04" "58F9C2B29328DBCC" "3F8C44607E99AB32" "3DA27903A0DC62E9" "5AAC1370E72975BE"]
-			id: "3632BA0EBB5C4BC1"
-			rewards: [
-				{ count: 3, id: "55195A9518816A73", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
-				{ id: "76EE51450F8868FF", type: "xp", xp: 5000 }
-			]
-			shape: "hexagon"
-			size: 1.3d
-			tasks: [
-				{ id: "567348BAB3FFA164", item: { count: 1, id: "dwquests:void_scythe" }, type: "item" }
-			]
-			x: 12.0d
 			y: 13.0d
 		}
 		{

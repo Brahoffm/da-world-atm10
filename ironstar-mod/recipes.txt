@@ -13,7 +13,7 @@ Tar | Seep Crucible | Tarstone, Coal | sticky black liquid
 Coke x2 | Seep Crucible | Coal, Tar | hot, clean fuel
 Rig Hammer | Crafting | Ferrotite, Stick, Leather | forms multiblocks, turns machines
 Parts Bench | Crafting | Ferrotite, Planks, Rig Hammer | makes every part below
-Hand Crusher | Parts Bench | Ferrotite, Stone, Stick | turn the crank; doubles ore early on
+Hand Crusher | Parts Bench | Ferrotite Gear, Stone, Stick | turn the crank; doubles ore early on
 Ferrotite Dust | Hand Crusher | Ferrotite | alloying
 Bogsalt Dust x2 | Hand Crusher | Bogsalt | acid, seals and mud
 Ferrotite Plate | Parts Bench | Ferrotite, Rig Hammer | casings
@@ -48,13 +48,13 @@ Vacuum Valve x2 | Parts Bench | Glass, Seepcopper Wire, Ferrotite Plate | switch
 Blank Board x2 | Parts Bench | Tar Resin, Paper, Seepcopper | board before printing
 Valve Board | Parts Bench | Blank Board, Vacuum Valve, Redstone, Seepcopper Wire | first circuit
 Motor | Parts Bench | Seepcopper Wire, Bearing, Rigsteel Rod, Iron | turns things
-Burner Generator | Parts Bench | Machine Casing, Seep Crucible, Motor, Valve Board | coal, coke, tar or crude into power
+Burner Generator | Parts Bench | Machine Casing, Seep Crucible, Motor, Valve Board, Seepcopper Rod | coal, coke, tar or crude into power
 Ferrotite Drill Head | Parts Bench | Ferrotite, Rigsteel Rod | first head
 Field Controller | Parts Bench | Valve Board, Machine Casing, Redstone, Pressure Gauge | brain of stage 2 rigs
 Pressure Gauge | Parts Bench | Glass, Ferrotite Plate, Bearing, Seep | reads a deposit's pressure
 Core Drill | Built | Field Controller, Motor, Ferrotite Drill Head, Rigsteel Rod, Machine Casing | 3x3x5, brings up ore from below
 Powered Crusher | Parts Bench | Machine Casing, Gearbox, Motor, Valve Board, Hand Crusher | dusts, doubles ore
-Wire Mill | Parts Bench | Machine Casing, Motor, Valve Board, Seepcopper Wire | more wire per ingot, fine wire
+Wire Mill | Parts Bench | Machine Casing, Motor, Valve Board, Seepcopper Wire, Seepcopper Gear | more wire per ingot, fine wire
 Bite | Field Kiln | Bogsalt Dust, Water, Seep | our acid
 Chimegold x2 | Field Kiln | Gold, Singing Quartz, Bogsalt Dust | contacts that never corrode
 Chimegold Contact x4 | Wire Mill | Chimegold | circuits and sensors
@@ -83,11 +83,11 @@ Amber Varnish | Field Kiln | Deep Amber, Tar, Bite | coats wire
 Insulated Wire x4 | Wire Mill | Seepcopper Wire, Amber Varnish | carries far more power safely
 Amberglass x2 | Field Kiln | Glass, Deep Amber | warm golden glass
 Muffler | Parts Bench | Hushstone, Tar Resin, Rigsteel Plate | silences machines nearby
-Capacitor x2 | Parts Bench | Tar Paper, Seepcopper, Chimegold Contact | quick bursts of power
-Filter x2 | Parts Bench | Wool, Bogsalt Dust, Hum Dust | wears out, can be washed
+Capacitor x2 | Parts Bench | Tar Paper, Seepcopper Plate, Chimegold Contact | quick bursts of power
+Filter x2 | Parts Bench | Wool, Bogsalt Dust, Hum Dust, Ferrotite Wire | wears out, can be washed
 Hose x4 | Parts Bench | Seep Rubber, Ferrotite Plate | bends round corners
 Conveyor x8 | Parts Bench | Seep Rubber, Motor, Rigsteel Rod | moves items and players
-Heating Coil x2 | Wire Mill | Blackbrass, Quartz, Tar Resin | electric heat
+Heating Coil x2 | Wire Mill | Blackbrass Wire, Quartz, Tar Resin | electric heat
 Ore Washer | Parts Bench | Machine Casing, Hose, Filter, Pump Core | rinses ore with Brine or Bite for extras
 Electric Winch | Parts Bench | Gearbox, Motor, Climbing Line, Machine Casing | lifts players and crates
 Tarfire | Field Kiln | Lava, Tar, Coke | orange-white lava, heat 6
@@ -110,19 +110,19 @@ Rig Fuel x2 | Field Still | Crude Oil | runs the big rigs
 Heavy Tar | Field Still | Crude Oil | thick leftover
 Clearseep | Field Still | Seep, Brine | purified Seep, a far stronger metal treatment
 Crystal Cell | Compressor | Bogsalt Dust, Clearseep, Pressium | stores power
-Battery Bank | Parts Bench | Crystal Cell, Capacitor, Pressure Casing, Pressure Circuit | holds power for bursts
+Battery Bank | Parts Bench | Crystal Cell, Capacitor, Pressure Casing, Pressure Circuit, Pressium Wire | holds power for bursts
 Gas Turbine | Built | Works Controller, Pressure Casing, Gearbox, High-Pressure Pipe, Capacitor | 3x3x6 generator
 Saltsteel x2 | Field Kiln | Pressteel, Brine, Bogsalt Dust | never corrodes; sea and acid work
-Pressium Drill Head | Parts Bench | Pressteel, Pressium, Rigsteel Rod | reaches the deepest rock
+Pressium Drill Head | Parts Bench | Pressteel, Pressium, Pressium Rod | reaches the deepest rock
 Seep Diamond | Compressor | Diamond, Clearseep, Pressium | cutting edge for heads
 Heavy Mud | Field Kiln | Mud, Heavy Tar, Pressium Ore | high-pressure deposits
 Bite Mud | Field Kiln | Mud, Bite, Tar Resin | hard rock, faster but wears heads
 Boosted Rig Fuel | Field Still | Rig Fuel, Clearseep, Compressed Gas | half again the power
-Hydraulic Piston x2 | Parts Bench | Pressteel, Seal, Heavy Tar, Bearing | big moving parts
-Pipeline Pump | Parts Bench | Pump Core, Pressure Circuit, Saltsteel, Pipe | long-distance pumping
+Hydraulic Piston x2 | Parts Bench | Pressteel, Seal, Heavy Tar, Bearing, Blackbrass Rod | big moving parts
+Pipeline Pump | Parts Bench | Pump Core, Pressure Circuit, Saltsteel Rod, Pipe | long-distance pumping
 Pipe Gun | Parts Bench | Pressteel, High-Pressure Pipe, Motor, Valve Board | lays pipe along the line you aim
 Flare Stack | Parts Bench | Saltsteel, High-Pressure Pipe, Blaze Powder | burns spare gas safely, a little power back
-Hologram Projector | Parts Bench | Hum Chip, Glowstone, Pressure Circuit, Glass | shows where every block goes
+Hologram Projector | Parts Bench | Hum Chip, Glowstone, Pressure Circuit, Glass, Chimegold Gear | shows where every block goes
 Survey Station | Built | Works Controller, Survey Scanner, Resonator, Hydraulic Piston | 33x33 chunks
 Upgrade Blank x2 | Circuit Press | Etched Board, Pressteel Plate, Lapis | base of all upgrades
 Speed Upgrade | Circuit Press | Upgrade Blank, Motor, Redstone | faster, uses more power
@@ -146,26 +146,26 @@ Corestone x8 | Melt Forge | Coremelt, Stone | dark stone with glowing veins
 Melt Tank | Parts Bench | Cindersteel, Emberglass, Seal, Pipe | the only tank that holds Coremelt
 Melt Bucket | Parts Bench | Cindersteel, Cinder Brick | an ordinary bucket would melt
 Melt Generator | Built | Works Controller, Melt Tank, Gearbox, Capacitor, Cindersteel | 3x3x5, burns any lava; hotter makes more
-Heat Upgrade | Circuit Press | Upgrade Blank, Cindersteel, Coremelt | lets a machine run one heat level higher
+Heat Upgrade | Circuit Press | Upgrade Blank, Cindersteel Wire, Coremelt | lets a machine run one heat level higher
 Lift Gas | Gas Separator | Natural Gas, Filter | lighter than air
 Condensate | Gas Separator | Natural Gas, Filter | thin, clear oil
 Rigplast x4 | Field Still | Condensate, Tar Resin | tough plastic sheet
 Litholite | Field Still | Brine, Bite | light, bright salt for storing power
 Pressium Dust | Powered Crusher | Pressium | alloying
 Bellsteel x2 | Arc Kiln | Pressteel, Chimegold, Hum Dust | rings when ore is near
-Resonator | Parts Bench | Bellsteel, Seismic Sensor, Capacitor | shakes ore loose, sharpens surveys
+Resonator | Parts Bench | Bellsteel Plate, Seismic Sensor, Capacitor | shakes ore loose, sharpens surveys
 Tarfoam x4 | Compressor | Tar Resin, Lift Gas | light insulation; sets like foam
 Memory Chip x2 | Circuit Press | Hum Chip, Litholite, Rigplast | remembers settings
-Memory Card | Circuit Press | Memory Chip, Rigplast, Insulated Wire | copies settings from rig to rig
+Memory Card | Circuit Press | Memory Chip, Rigplast, Insulated Wire, Chimegold Wire | copies settings from rig to rig
 Dense Cell | Compressor | Crystal Cell, Litholite, Rigplast | four times the power
 Hover Crate | Parts Bench | Rigplast, Lift Gas, Pressteel Plate | a chest you can push along
 Lift Pad | Parts Bench | Lift Gas, Hose, Pressure Circuit, Pressteel Plate | floats you up or down
 Silent Upgrade | Circuit Press | Upgrade Blank, Muffler, Tarfoam | quiet, and calms nearby mobs
-Recycler | Parts Bench | Pressure Casing, Gearbox, Bite, Pressure Circuit | gives back most of what an item was made from
-Auto Bench | Parts Bench | Pressure Casing, Parts Bench, Memory Chip, Hydraulic Piston | makes parts on its own
+Recycler | Parts Bench | Pressure Casing, Gearbox, Bite, Pressure Circuit, Pressium Gear | gives back most of what an item was made from
+Auto Bench | Parts Bench | Pressure Casing, Parts Bench, Memory Chip, Hydraulic Piston, Pressteel Gear | makes parts on its own
 Warm Jacket | Parts Bench | Tarfoam, Heating Coil, Crystal Cell, Leather | for frozen reactor halls
 == 4 Fissile
-Pressium Canister | Parts Bench | Pressium, Seal, Husk | stops Duskium fading
+Pressium Canister | Parts Bench | Pressium Plate, Seal, Husk | stops Duskium fading
 Nightcopper x2 | Arc Kiln | Seepcopper, Duskium, Clearseep | carries power with no loss
 Nightcopper Wire x3 | Wire Mill | Nightcopper | stage 4 electronics
 Nightcopper Cable x4 | Parts Bench | Nightcopper Wire, Seep Rubber, Bogsalt Dust | a hundred times what the older wires carry
@@ -175,9 +175,9 @@ Husk Brick x2 | Compressor | Husk, Tar Resin, Clay | cheap shielding
 Duskwater | Compressor | Duskium, Brine, Clearseep | liquid cold; carries heat away or toward
 Dusk Wafer x2 | Circuit Press | Duskium, Hum Chip, Bite | thinks faster the colder it is
 Dusk Processor | Circuit Press | Dusk Wafer, Memory Chip, Pressure Circuit, Nightcopper Wire | third circuit
-Reactor Controller | Parts Bench | Dusk Processor, Works Controller, Nightsteel, Radiation Meter | keeps the reactor in its good range
-Radiation Meter | Parts Bench | Seismic Sensor, Gloamglass, Pressure Gauge | clicks near Duskium and Pitchstone
-Sealed Cloth x2 | Parts Bench | Rigplast, Tarfoam, Husk | suit fabric
+Reactor Controller | Parts Bench | Dusk Processor, Works Controller, Nightsteel, Radiation Meter, Nightcopper Gear | keeps the reactor in its good range
+Radiation Meter | Parts Bench | Seismic Sensor, Gloamglass, Pressure Gauge, Chimegold Rod | clicks near Duskium and Pitchstone
+Sealed Cloth x2 | Parts Bench | Rigplast, Tarfoam, Husk, Nightsteel Wire | suit fabric
 Sealed Suit | Parts Bench | Sealed Cloth, Gloamglass, Seal, Pressium Canister | safe with Duskium; air for the Shattered Belt
 Night Goggles | Parts Bench | Gloamglass, Dusk Wafer, Leather | see in the dark and through deposit fog
 Rod Shell x2 | Parts Bench | Pressium, Nightsteel | holds fuel
@@ -192,10 +192,10 @@ Thermal Lance | Parts Bench | Nightsteel, Cutting Torch, Compressed Gas, Dusk Pr
 Launch Gate | Built | Dusk Processor, Shadesteel, Dusk Lens, Twinstone, Boosted Rig Fuel, Cold Core | the way to the Shattered Belt
 Shadesteel x2 | Arc Kiln | Nightsteel, Bellsteel, Rigsteel Dust | best metal before the giants
 Shadesteel Toolset | Parts Bench | Shadesteel, Seep Diamond, Dusk Processor | tools that charge from the reactor
-Dusk Lens | Parts Bench | Gloamglass, Chimegold, Litholite | bends cold into a beam
-Heat Exchanger x2 | Parts Bench | Blackbrass, Nightcopper, High-Pressure Pipe | moves heat between two liquids
+Dusk Lens | Parts Bench | Gloamglass, Chimegold Plate, Litholite | bends cold into a beam
+Heat Exchanger x2 | Parts Bench | Blackbrass Plate, Nightcopper Plate, High-Pressure Pipe | moves heat between two liquids
 Cold Core | Compressor | Duskium, Duskwater, Pressium Dust, Bellsteel | a heart of pure cold
-Gloam Battery | Parts Bench | Dense Cell, Duskwater, Nightcopper Wire, Nightsteel | huge store, no loss
+Gloam Battery | Parts Bench | Dense Cell, Duskwater, Nightcopper Wire, Nightsteel, Nightcopper Rod | huge store, no loss
 Gloam Lamp x2 | Parts Bench | Gloamglass, Duskium, Hum Dust | sheds darkness; switchable
 Pitchglass x2 | Arc Kiln | Glass, Pitch Uranium, Bogsalt Dust | glows green on its own
 Husk Concrete x8 | Compressor | Husk, Tarcrete, Water | blast-proof building block
@@ -207,7 +207,7 @@ Cold Locker | Parts Bench | Nightsteel, Cold Core, Tarfoam | stored Duskium neve
 Twinstone x2 | Compressor | Coremelt, Duskwater | super lava meets liquid cold; half glows, half drinks light
 Clash Generator | Built | Dusk Processor, Heat Exchanger, Melt Tank, Twinstone, Gloamglass | 7x7x5, power from hot meeting cold
 Ember Suit | Parts Bench | Sealed Suit, Cindersteel, Emberglass, Twinstone | swim in lava, even Coremelt
-Melt Lance | Parts Bench | Thermal Lance, Melt Tank, Dusk Processor, Cindersteel | melts a tunnel and leaves smooth walls
+Melt Lance | Parts Bench | Thermal Lance, Melt Tank, Dusk Processor, Cindersteel, Cindersteel Gear | melts a tunnel and leaves smooth walls
 
 == 5 Leviathan
 Steel Hull x8 | Parts Bench | Pressteel Plate, Tar Resin | hull plate for walls and decks, paint it with dye
@@ -222,13 +222,13 @@ Hull Window x4 | Parts Bench | Steel Hull, Emberglass | glows from inside
 Hazard Hull x4 | Parts Bench | Steel Hull, Deep Amber | black and yellow
 Deck Light x4 | Parts Bench | Steel Hull, Amberglass, Boglight | light set in the floor
 Warning Light x2 | Parts Bench | Steel Hull, Amberglass, Redstone | red lamp for tall things
-Mooring Line x2 | Parts Bench | Pressteel Wire, Rigplast | holds against the current
+Mooring Line x2 | Parts Bench | Pressteel Wire, Saltsteel Wire, Rigplast | holds against the current
 Platform Frame x2 | Parts Bench | Nightsteel, Pressteel, Bearing, Steel Truss | the bones of the platform
 Derrick Section x2 | Parts Bench | Shadesteel, Steel Truss, Pressteel Rod | one length of the drilling tower
 Drill String x4 | Parts Bench | Nightsteel Rod, High-Pressure Pipe, Bearing | pipe that turns the drill
-Blowout Preventer | Parts Bench | Shadesteel, Hydraulic Piston, Dusk Processor, Seal | shuts the well before it can blow
-Leviathan Drill Head | Parts Bench | Bellsteel, Seep Diamond, Shadesteel, Bearing | drills for three hours, then can be cut again
-Leviathan Controller | Parts Bench | Dusk Processor, Works Controller, Mooring Line, Nightsteel | floats on deep water and builds the platform
+Blowout Preventer | Parts Bench | Shadesteel, Hydraulic Piston, Dusk Processor, Seal, Saltsteel Gear | shuts the well before it can blow
+Leviathan Drill Head | Parts Bench | Bellsteel Gear, Seep Diamond, Shadesteel, Bearing | drills for three hours, then can be cut again
+Leviathan Controller | Parts Bench | Dusk Processor, Works Controller, Mooring Line, Nightsteel Gear | floats on deep water and builds the platform
 Depth Sounder | Parts Bench | Seismic Sensor, Pressure Circuit, Rigplast | depth, oil, and whether a platform fits
 Sea Filter x2 | Parts Bench | Filter, Saltsteel Plate, Bogsalt Dust | pump room supply, one hour
 Oil Cartridge x2 | Parts Bench | Rigsteel Plate, Tar Resin, Bearing | engine room supply, one hour
@@ -242,7 +242,7 @@ Abyssal Heart | Found | Leviathan Controller, Tidesteel | very rare
 Abyssite Dust | Powered Crusher | Abyssite | goes into alloys
 Block of Abyssite | Crafting | Abyssite | glows
 Abyssite Cluster x2 | Parts Bench | Abyssite | crystals to set down
-Tidesteel x2 | Melt Forge | Abyssite, Saltsteel, Duskwater | does not mind the deep
+Tidesteel x2 | Melt Forge | Abyssite Dust, Saltsteel, Duskwater | does not mind the deep
 Abyssal Processor | Circuit Press | Dusk Processor, Abyssite, Tidesteel Wire, Duskwater | fourth circuit
 Dive Suit | Parts Bench | Tidesteel, Sealed Cloth, Gloamglass, Abyssite | swim fast and dig under water
 
@@ -252,33 +252,33 @@ Belt Dust | Found | Launch Gate | lies on the plates
 Hot Crust | Found | Launch Gate | the glowing underside
 Raw Beltium | Found | Launch Gate | ore of the belt
 Star Shard | Found | Launch Gate | grows on the plates
-Star Dust x2 | Powered Crusher | Star Shard | goes into alloys
-Beltium x3 | Arc Kiln | Raw Beltium, Star Dust | light metal
-Skysteel x2 | Melt Forge | Beltium, Tidesteel, Star Dust | light and very strong
+Shard Dust x2 | Powered Crusher | Star Shard | goes into alloys
+Beltium x3 | Arc Kiln | Raw Beltium, Shard Dust | light metal
+Skysteel x2 | Melt Forge | Beltium, Tidesteel, Shard Dust | light and very strong
 Coreglass | Found | Worldeater Controller, Bucket Teeth | cooled light from the core
 Coreglass Dust x2 | Powered Crusher | Coreglass | for Sunmelt
 Block of Coreglass | Crafting | Coreglass | glows
-Sunmelt | Melt Forge | Coremelt, Coreglass Dust, Star Dust | heat 10
+Sunmelt | Melt Forge | Coremelt, Coreglass Dust, Shard Dust | heat 10
 Core Processor | Circuit Press | Abyssal Processor, Coreglass, Skysteel Wire, Duskwater | fifth circuit
 Plasma Hull x4 | Parts Bench | Steel Hull, Star Shard, Emberglass | glowing hull
 Star Lamp x2 | Parts Bench | Steel Hull, Star Shard | the brightest light
 Air Maker | Parts Bench | Steel Hull, Filter, Motor, Pressure Circuit | air for ten blocks around
-Relay Pad | Parts Bench | Beltium Plate, Star Shard, Dusk Lens, Memory Chip | where the Relay Room sends to
-Excavator Frame x2 | Parts Bench | Beltium Plate, Tidesteel, Steel Truss, Bearing | the bones of the digger
+Relay Pad | Parts Bench | Beltium Plate, Star Shard, Dusk Lens, Memory Chip, Beltium Wire | where the Relay Room sends to
+Excavator Frame x2 | Parts Bench | Beltium Plate, Tidesteel Rod, Steel Truss, Bearing | the bones of the digger
 Boom Section x2 | Parts Bench | Skysteel Rod, Orange Truss, Bearing | one length of the arm
 Digger Bucket | Parts Bench | Skysteel Plate, Shadesteel, Yellow Hull | twelve go on the wheel
-Wheel Hub | Parts Bench | Skysteel, Bearing, Abyssite, Motor | the wheel turns on it
+Wheel Hub | Parts Bench | Skysteel, Bearing, Abyssite, Motor, Beltium Gear | the wheel turns on it
 Plasma Jet | Parts Bench | Skysteel Plate, Star Shard, Cold Core, Dusk Lens | holds the digger down
 Bucket Teeth | Parts Bench | Skysteel, Seep Diamond, Beltium Rod | dig for three hours, then can be made again
 Worldeater Controller | Parts Bench | Abyssal Processor, Works Controller, Excavator Frame, Star Shard | builds the digger
-Seam Finder | Parts Bench | Depth Sounder, Star Shard, Dusk Processor | ore in reach, and whether the digger fits
+Seam Finder | Parts Bench | Depth Sounder, Star Shard, Dusk Processor, Tidesteel Gear | ore in reach, and whether the digger fits
 Air Canister x2 | Parts Bench | Rigsteel Plate, Filter, Glass | air room supply, one hour
 Coolant Pack x2 | Parts Bench | Litholite, Rigplast, Glass | cooling room supply, one hour
 Sorting Screen x2 | Parts Bench | Rigsteel Wire, Beltium Rod, Filter | sorting room supply, one hour
-Crusher Jaw x2 | Parts Bench | Shadesteel, Pressteel Plate | crusher room supply, one hour
+Crusher Jaw x2 | Parts Bench | Shadesteel Plate, Pressteel Plate | crusher room supply, one hour
 Weld Rods x2 | Parts Bench | Cindersteel Rod, Beltium Dust, Paper | tooth shop supply, one hour
 Signal Crystal x2 | Parts Bench | Star Shard, Singing Quartz, Hum Chip | relay room supply, one hour
-Core Filter x2 | Parts Bench | Filter, Emberglass, Star Dust | core lens supply, one hour
+Core Filter x2 | Parts Bench | Filter, Emberglass, Shard Dust | core lens supply, one hour
 Tidal Rod | Rod Assembler | Rod Shell, Duskium, Tidesteel | lasts eight hours
 Core Rod | Rod Assembler | Rod Shell, Duskium, Coreglass | strongest and coldest
 Drift Boots | Parts Bench | Skysteel, Coreglass, Seep Rubber, Sealed Cloth | half your weight, no fall hurts
@@ -286,7 +286,7 @@ Drift Boots | Parts Bench | Skysteel, Coreglass, Seep Rubber, Sealed Cloth | hal
 == 7 Faultbreaker and Catalysts
 Pad Concrete x8 | Compressor | Husk Concrete, Gravel, Water | the pad it all stands on
 Fault Casing x4 | Parts Bench | Skysteel Plate, Pressteel, High-Pressure Pipe | holds back what is under the ground
-Frack Pump | Parts Bench | Skysteel, Motor, Hydraulic Piston, Pump Core | eight press the water down
+Frack Pump | Parts Bench | Skysteel Gear, Motor, Hydraulic Piston, Pump Core | eight press the water down
 Pressure Ring x4 | Parts Bench | Coreglass, Skysteel Plate, Star Shard, Cold Core | holds the light in the tower
 Relief Valve | Parts Bench | Shadesteel, Blowout Preventer, Core Processor | opens before anything can break
 Perforator | Parts Bench | Skysteel, Coreglass, Seep Diamond, Bearing | three hours of pumping, then can be made again
@@ -299,19 +299,19 @@ Faultlight | Found | Faultbreaker Controller, Perforator, Pressure Ring | light 
 Fault Shard | Compressor | Faultlight, Duskwater | frozen Faultlight
 Faultsteel x2 | Melt Forge | Skysteel, Shadesteel, Faultlight | the best metal
 Fault Fuel | Field Still | Shale Oil, Faultlight, Condensate | the best fuel
-Nebula Glass x4 | Melt Forge | Glass, Star Dust, Nebula Gas | glows in the colours of the belt
+Nebula Glass x4 | Melt Forge | Glass, Shard Dust, Nebula Gas | glows in the colours of the belt
 Lithium Salt x2 | Compressor | Bogsalt Dust, Lithium Brine | stores power
-Lithium Cell | Compressor | Dense Cell, Lithium Salt, Rigplast | for the sixth circuit
+Lithium Cell | Compressor | Dense Cell, Lithium Salt, Faultsteel Plate | for the sixth circuit
 Fault Processor | Circuit Press | Core Processor, Fault Shard, Faultsteel Wire, Lithium Cell | sixth circuit; supplies last twice as long with it
 Fault Rod | Rod Assembler | Rod Shell, Duskium, Fault Shard | twice its power one second in five
 Faultglow Lamp x4 | Parts Bench | Steel Hull, Fault Shard | green light
 Water Sieve x2 | Parts Bench | Filter, Rigsteel Wire, Bogsalt Dust | water works supply, one hour
 Sand Binder x2 | Parts Bench | Tar Resin, Bogsalt Dust, Paper | sand shed supply, one hour
 Burner Tip x2 | Parts Bench | Cindersteel Plate, Heating Coil | boiler house supply, one hour
-Quake Roll x2 | Parts Bench | Paper, Singing Quartz, Hum Chip | quake room supply, one hour
+Quake Roll x2 | Parts Bench | Paper, Singing Quartz, Hum Chip, Bellsteel Wire | quake room supply, one hour
 Valve Spring x2 | Parts Bench | Shadesteel Wire, Bellsteel Rod | surge room supply, one hour
-Waking Salt x2 | Parts Bench | Bogsalt Dust, Litholite, Star Dust | husk lab supply, one hour
-Light Prism x2 | Parts Bench | Glass, Star Dust, Coreglass Dust | light lab supply, one hour
+Waking Salt x2 | Parts Bench | Bogsalt Dust, Litholite, Shard Dust | husk lab supply, one hour
+Light Prism x2 | Parts Bench | Glass, Shard Dust, Coreglass Dust | light lab supply, one hour
 Drowned Moon | Found | Leviathan Controller, Abyssal Heart | very rare, only with a catalyst
 Planet Seed | Found | Worldeater Controller, Coreglass | very rare, only with a catalyst
 First Ember | Found | Faultbreaker Controller, Coreglass | very rare, only with a catalyst

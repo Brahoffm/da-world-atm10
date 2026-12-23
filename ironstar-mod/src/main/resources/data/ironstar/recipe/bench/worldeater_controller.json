@@ -1,4 +1,10 @@
 {
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "starwrought"
+  }
+ ],
  "type": "ironstar:bench",
  "in": [
   {
@@ -16,6 +22,10 @@
   {
    "tag": "c:gems/star_shard",
    "count": 8
+  },
+  {
+   "item": "starwrought:void_alloy",
+   "count": 4
   }
  ],
  "time": 1,

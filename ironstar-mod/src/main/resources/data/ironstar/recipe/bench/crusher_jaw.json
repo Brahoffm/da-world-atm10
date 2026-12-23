@@ -2,7 +2,7 @@
  "type": "ironstar:bench",
  "in": [
   {
-   "tag": "c:ingots/shadesteel",
+   "tag": "c:plates/shadesteel",
    "count": 2
   },
   {

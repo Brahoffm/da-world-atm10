@@ -1,8 +1,5 @@
 package com.daworld.hollowvoid;
 
-import com.daworld.hollowvoid.scythe.ScytheCooldowns;
-import com.daworld.hollowvoid.scythe.VoidScytheItem;
-import com.daworld.hollowvoid.scythe.VoidTier;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.Registries;
 import com.daworld.hollowvoid.merchant.HollowMerchant;
@@ -20,21 +17,16 @@ public final class ModRegistry {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(HollowVoid.MODID);
     public static final DeferredRegister<DataComponentType<?>> COMPONENTS = DeferredRegister.create(Registries.DATA_COMPONENT_TYPE, HollowVoid.MODID);
 
-    public static final DeferredHolder<DataComponentType<?>, DataComponentType<ScytheCooldowns>> SCYTHE_COOLDOWNS =
-            COMPONENTS.register("scythe_cooldowns", () -> DataComponentType.<ScytheCooldowns>builder()
-                    .persistent(ScytheCooldowns.CODEC).networkSynchronized(ScytheCooldowns.STREAM_CODEC).build());
-
-    // 75 attack damage (70 + the tier's 4 + the player's 1) at 4.0 attack speed, like the KubeJS version
-    public static final DeferredItem<VoidScytheItem> VOID_SCYTHE = ITEMS.register("void_scythe", () -> new VoidScytheItem(VoidTier.INSTANCE,
-            new Item.Properties().rarity(Rarity.EPIC).fireResistant()
-                    .attributes(SwordItem.createAttributes(VoidTier.INSTANCE, 70, 0f))));
+    /** The Void Scythe is gone since 1.3.0. One that is still in a chest or a bag loads as a Void Ingot, and this keeps what it had stored on it readable. */
+    static final String OLD_SCYTHE = "void_scythe";
+    static { COMPONENTS.register("scythe_cooldowns", () -> DataComponentType.<net.minecraft.nbt.CompoundTag>builder().persistent(net.minecraft.nbt.CompoundTag.CODEC).networkSynchronized(net.minecraft.network.codec.ByteBufCodecs.COMPOUND_TAG).build()); }
 
     // moved in from KubeJS (dw_villagers.js) with the same ids, so the ones players already hold stay valid
     /** the Void Metal for Silent Gear (its stats and recipe are in data/dwquests) */
     public static final DeferredItem<Item> VOID_INGOT = ITEMS.registerSimpleItem("void_ingot", new Item.Properties().rarity(Rarity.EPIC).fireResistant());
     /** the Hollow Merchant's currency, dropped by the rift bosses */
     public static final DeferredItem<Item> HOLLOW_MARK = ITEMS.registerSimpleItem("hollow_mark", new Item.Properties().rarity(Rarity.EPIC));
-    /** the Hollow Merchant sells it for sigils; the Star Forge's Void Ingot and Void Scythe take it (data/dwquests/recipe/forging) */
+    /** the Hollow Merchant sells it for sigils; the Star Forge's Void Ingot takes it (data/dwquests/recipe/forging) */
     public static final DeferredItem<Item> HOLLOW_SEAL = ITEMS.registerSimpleItem("hollow_seal", new Item.Properties().rarity(Rarity.EPIC).fireResistant());
     /** the guide book */
     public static final DeferredItem<HollowGuideItem> HOLLOW_GUIDE = ITEMS.registerItem("hollow_guide", HollowGuideItem::new, new Item.Properties().rarity(Rarity.UNCOMMON));
@@ -43,8 +35,8 @@ public final class ModRegistry {
             new Item.Properties().rarity(Rarity.EPIC).fireResistant().attributes(SwordItem.createAttributes(net.minecraft.world.item.Tiers.NETHERITE, 5, -2.4f))));
 
     static void creativeTabs(net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent e) {
-        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.INGREDIENTS) { e.accept(VOID_INGOT.get()); e.accept(HOLLOW_MARK.get()); e.accept(HOLLOW_SEAL.get()); e.accept(HOLLOW_GUIDE.get()); }
-        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.COMBAT) { e.accept(EMPTINESS.get()); e.accept(VOID_SCYTHE.get()); }
+        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.INGREDIENTS) { e.accept(VOID_INGOT.get()); e.accept(HOLLOW_MARK.get()); e.accept(HOLLOW_SEAL.get()); if (!net.neoforged.fml.ModList.get().isLoaded("ironstar")) e.accept(HOLLOW_GUIDE.get()); }
+        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.COMBAT) { e.accept(EMPTINESS.get()); }
     }
 
     public static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(Registries.ENTITY_TYPE, HollowVoid.MODID);
@@ -86,6 +78,7 @@ public final class ModRegistry {
         modBus.addListener(ModRegistry::bossAttributes);
         ENTITIES.register(modBus);
         modBus.addListener(com.daworld.hollowvoid.merchant.MerchantEvents::attributes);
+        ITEMS.addAlias(HollowVoid.id(OLD_SCYTHE), HollowVoid.id("void_ingot"));
         ITEMS.register(modBus);
         modBus.addListener(ModRegistry::creativeTabs);
         COMPONENTS.register(modBus);

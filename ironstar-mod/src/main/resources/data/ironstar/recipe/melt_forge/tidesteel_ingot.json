@@ -2,8 +2,8 @@
  "type": "ironstar:melt_forge",
  "in": [
   {
-   "tag": "c:gems/abyssite",
-   "count": 1
+   "item": "ironstar:abyssite_dust",
+   "count": 2
   },
   {
    "tag": "c:ingots/saltsteel",

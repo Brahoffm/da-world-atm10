@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ironstar"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
@@ -17,7 +23,7 @@
       "item": "starwrought:star_glass"
     },
     "E": {
-      "tag": "c:storage_blocks/redstone"
+      "item": "ironstar:crystal_cell"
     }
   },
   "result": {

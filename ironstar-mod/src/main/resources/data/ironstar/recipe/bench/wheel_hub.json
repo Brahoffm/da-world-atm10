@@ -16,6 +16,10 @@
   {
    "item": "ironstar:motor",
    "count": 4
+  },
+  {
+   "tag": "c:gears/beltium",
+   "count": 2
   }
  ],
  "time": 1,

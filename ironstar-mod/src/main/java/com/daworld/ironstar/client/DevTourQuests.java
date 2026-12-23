@@ -31,10 +31,22 @@ int n = 0; for (Object c : ours) { int k = n++; at(5, () -> gui = call(cls(), "o
     private static Object gui;
     private static void list(boolean open) { try { var f = gui.getClass().getDeclaredField("chapterPanel"); f.setAccessible(true); call(f.get(gui), "setExpanded", open); } catch (ReflectiveOperationException e) { log("QUESTS no list: {}", e.toString()); } }
     private static Class<?> cls() { try { return Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"); } catch (ClassNotFoundException e) { throw new IllegalStateException(e); } }
+    /** what our mods ask of each other: JEI's page and the guide's page of each */
+    private static void links(Minecraft mc) {
+        for (String s : ("ironstar:leviathan_controller ironstar:worldeater_controller ironstar:faultbreaker_controller ironstar:hydraulic_piston ironstar:heating_coil ironstar:perforator ironstar:star_dust ironstar:wheel_hub starwrought:meteor_drill starwrought:stellar_casing starwrought:star_cell starwrought:salvage_beacon "
+                + "starwrought:star_foundry starwrought:void_collector starwrought:singularity_press starwrought:star_forge").split(" ")) {
+            at(2, () -> { mc.setScreen(null); page(new ItemStack(net.minecraft.core.registries.BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.parse(s))), true); }); at(5, () -> { log("LINK {}: {}", s, mc.screen == null ? "NOTHING" : mc.screen.getClass().getSimpleName()); shot("l_" + s.replace(':', '_')); });
+        }
+        for (String s : new String[]{"starwrought:meteor_drill", "starwrought:stellar", "starwrought:star_cell", "starwrought:star_forge", "dwquests:metal"}) { int c = GuideScreen.find(s), m = GuideScreen.count(c); for (int p = 0; p < m; p++) { int q = p; at(3, () -> { GuideScreen.open(c, q); mouse(5, 5); }); at(6, () -> shot("lg_" + s.replace(':', '_') + "_" + q)); } }
+        for (String s : new String[]{"welcome", "starhold:silo_hot", "starwrought:star_forge", "dwquests:echo", "dwquests:start", "dwquests:rift", "dwquests:sigils"}) { at(3, () -> { GuideScreen.open(GuideScreen.find(s), s.endsWith("rift") ? 1 : 0); mouse(5, 5); }); at(8, () -> shot("lb_" + s.replace(':', '_'))); }
+        for (var i : net.minecraft.core.registries.BuiltInRegistries.ITEM.keySet()) if (i.getPath().contains("scythe") && i.getNamespace().equals("dwquests")) log("STILL THERE {}", i);
+        at(5, () -> mc.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(mc.player))); at(5, () -> { if (filter != null) filter.accept("guide"); }); at(20, () -> shot("l_guides")); at(3, () -> { if (filter != null) filter.accept("@dwquests"); }); at(20, () -> shot("l_hollow"));
+    }
     private static void buckets(Minecraft mc) {
         Set<String> done = new LinkedHashSet<>();
         for (Fills f : Fills.all(mc.level)) if (done.add(f.liquid().id())) { String id = f.liquid().id(); at(2, () -> { mc.setScreen(null); page(new ItemStack(f.liquid().bucket().get()), true); }); at(3, () -> { log("BUCKET {}: {}", id, mc.screen == null ? "NOTHING" : mc.screen.getClass().getSimpleName()); shot("b_" + id); }); }
         for (net.minecraft.world.level.ItemLike i : List.<net.minecraft.world.level.ItemLike>of(com.daworld.ironstar.Reg3.MELT_BUCKET.get(), com.daworld.ironstar.Reg.BENCH.get())) { at(2, () -> { mc.setScreen(null); page(new ItemStack(i), true); }); at(5, () -> shot("m_" + i.asItem().toString().replace("ironstar:", ""))); }
+        links(mc);
         at(2, () -> { mc.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(mc.player)); if (filter != null) filter.accept("@ironstar bucket"); }); at(20, () -> shot("m_list"));
         at(10, () -> { log("BUCKET {} liquids", done.size()); log("TOUR DONE"); mc.stop(); });
     }

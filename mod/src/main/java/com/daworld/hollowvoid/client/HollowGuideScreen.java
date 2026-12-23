@@ -31,7 +31,7 @@ public final class HollowGuideScreen extends Screen {
     /** a recipe of ours, and how wide its pattern is; old: the crafting table's, used without Starwrought */
     record Craft(String forge, int wide, String old) { }
     private static final boolean FORGE = MerchantData.STARWROUGHT;
-    private static final Craft INGOT = new Craft("forging/void_ingot", 5, "void_ingot"), SCYTHE = new Craft("forging/void_scythe", 6, "void_scythe");
+    private static final Craft INGOT = new Craft("forging/void_ingot", 5, "void_ingot");
     /** the page with his wares, after the text of this chapter */
     private static final String WARES = "wares";
     private static List<Chapter> chapters;
@@ -49,8 +49,7 @@ public final class HollowGuideScreen extends Screen {
                     new Chapter(2, "devourer", Items.DRAGON_HEAD, 2, ModRegistry.DEVOURER, 9, 0),
                     new Chapter(2, "echo", Items.ECHO_SHARD, 2, ModRegistry.ECHO, 6.4f, .7f),
                     new Chapter(3, "voidrend", Items.ENCHANTED_BOOK, 2, null, 0, 0),
-                    new Chapter(3, "metal", ModRegistry.VOID_INGOT, 1, null, 0, 0, INGOT),
-                    new Chapter(3, "scythe", ModRegistry.VOID_SCYTHE, 3, null, 0, 0, SCYTHE));
+                    new Chapter(3, "metal", ModRegistry.VOID_INGOT, 1, null, 0, 0, INGOT));
             int stage = 0; for (int i = 0; i < chapters.size(); i++) { if (chapters.get(i).stage != stage) rows.add(-(stage = chapters.get(i).stage)); rows.add(i); }
         }
         return chapters;
@@ -121,7 +120,7 @@ public final class HollowGuideScreen extends Screen {
         for (Spot s : spots) if (mx >= s.x && mx < s.x + 16 && my >= s.y && my < s.y + 16) g.renderTooltip(font, s.stack, mx, my);
     }
     private Component name(Chapter c) { return Component.translatable("dwquests.guide." + c.id); }
-    /** without Starwrought the metal and the scythe are made the old way, and their first page says so */
+    /** without Starwrought the metal is made the old way, and its first page says so */
     private Component text(Chapter c) { return Component.translatable("dwquests.guide." + c.id + "." + (page + 1) + (!FORGE && page == 0 && c.crafts.length > 0 ? ".table" : "")); }
 
     private void portrait(GuiGraphics g, Chapter c, int x, int y, int w, int h, int mx, int my) {
@@ -147,7 +146,7 @@ public final class HollowGuideScreen extends Screen {
     }
 
     private void craft(GuiGraphics g, Craft c, int x, int y, int w) {
-        var rm = minecraft.level.getRecipeManager(); var r = rm.byKey(ResourceLocation.fromNamespaceAndPath(HollowVoid.MODID, FORGE ? c.forge : c.old)).orElse(null);
+        var rm = minecraft.level.getRecipeManager(); var at = ResourceLocation.fromNamespaceAndPath(HollowVoid.MODID, FORGE ? c.forge : c.old); var r = rm.byKey(at).or(() -> rm.byKey(at.withSuffix("_alone"))).orElse(null);
         if (r == null) return;
         int wide = r.value() instanceof ShapedRecipe s ? s.getWidth() : c.wide; var in = r.value().getIngredients(); int high = in.size() / wide;
         ItemStack out = r.value().getResultItem(minecraft.level.registryAccess()); g.drawString(font, out.getHoverName(), x, y, TEXT);

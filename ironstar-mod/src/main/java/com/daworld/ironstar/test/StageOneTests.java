@@ -42,7 +42,7 @@ public final class StageOneTests {
 
     @GameTest(template = "arena") public static void everyFileLoads(GameTestHelper h) {
         var srv = h.getLevel().getServer(); var files = srv.getResourceManager().listResources("recipe", r -> r.getNamespace().equals(IronStar.MODID)).keySet(); int bad = 0; StringBuilder s = new StringBuilder();
-        for (var f : files) { var id = f.withPath(f.getPath().substring(7, f.getPath().length() - 5)); if (srv.getRecipeManager().byKey(id).isEmpty()) { bad++; s.append(id).append(' '); } }
+        for (var f : files) { var id = f.withPath(f.getPath().substring(7, f.getPath().length() - 5)); var twin = id.withPath(p -> p.endsWith("_alone") ? p.replace("_alone", "") : p + "_alone"); if (srv.getRecipeManager().byKey(id).isEmpty() && srv.getRecipeManager().byKey(twin).isEmpty()) { bad++; s.append(id).append(' '); } }
         check(h, bad == 0, bad + " recipes didn't load: " + s); check(h, files.size() > 680, "only " + files.size() + " recipe files");
         long adv = srv.getAdvancements().getAllAdvancements().stream().filter(a -> a.id().getNamespace().equals(IronStar.MODID) && !a.id().getPath().startsWith("recipes/")).count(); eq(h, 128L, adv, "advancements");
         check(h, Deposits.type(h.getLevel(), Deposits.SHALLOW_OIL) != null, "no shallow oil"); h.succeed();

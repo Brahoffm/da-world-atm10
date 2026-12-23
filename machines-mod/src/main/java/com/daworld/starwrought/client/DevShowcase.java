@@ -79,10 +79,10 @@ final class DevShowcase {
             case 410 -> { shot("81_quests_some"); mc.setScreen(null); server(p -> { claim(p); questState(p, "claimed"); p.getInventory().clearContent(); mc.getSingleplayerServer().getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), "ftbquests change_progress @s complete " + System.getProperty("starwrought.chapter", "")); }); }
             case 440 -> { server(p -> { questState(p, "all completed"); claim(p); questState(p, "all claimed"); claim(p); questState(p, "claimed again"); }); }
             case 460 -> mc.player.connection.sendCommand(book);
-            case 490 -> { shot("82_quests_done"); GuideScreen.open("void_scythe", 0); }
-            case 505 -> { shot("83_guide_scythe"); GuideScreen.open("void_scythe", 1); }
-            case 520 -> { shot("84_guide_scythe_ingot"); GuideScreen.open("void_scythe", 2); }
-            case 535 -> shot("85_guide_scythe_craft");
+            case 490 -> { shot("82_quests_done"); GuideScreen.open("void_ingot", 0); }
+            case 505 -> { shot("83_guide_void"); GuideScreen.open("void_ingot", 1); }
+            case 520 -> { shot("84_guide_void_ingot"); GuideScreen.open("void_ingot", 1); }
+            case 535 -> shot("85_guide_void_craft");
             case 545 -> mc.stop();
             default -> { }
         }

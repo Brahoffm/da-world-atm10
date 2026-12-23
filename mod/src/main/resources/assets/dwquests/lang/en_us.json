@@ -1,5 +1,4 @@
 {
-  "item.dwquests.void_scythe": "Void Scythe",
   "entity.dwquests.hollow_merchant": "The Hollow Merchant",
   "entity.dwquests.unmade": "The Unmade",
   "entity.dwquests.unmade_tentacle": "Tentacle of the Unmade",
@@ -21,17 +20,17 @@
   "dwquests.guide.stage.2": "The Rift",
   "dwquests.guide.stage.3": "Void gear",
   "dwquests.guide.start": "Getting started",
-  "dwquests.guide.start.1": "Before the first block was placed, there was only the Hollow. This book is about what came out of it.\n\n1. Find the Hollow Merchant at spawn, and bring him what he seeks.\n\n2. Beat the week's boss in the Hollow Rift.\n\n3. Spend the Sigils you earn on his wares.\n\n4. Work your way to the Void Scythe.",
+  "dwquests.guide.start.1": "Before the first block was placed, there was only the Hollow. This book is about what came out of it.\n\n1. Find the Hollow Merchant at spawn, and bring him what he seeks.\n\n2. Beat the week's boss in the Hollow Rift.\n\n3. Spend the Sigils you earn on his wares.\n\n4. Forge the Void Metal.",
   "dwquests.guide.start.2": "Good to know:\n\n/hollow says whether the Merchant is here today.\n\nThe Da World Menu shows where he is, this week's Rift boss and your Sigils. Open it with the ; key, or with /dw.\n\nBosses change every Monday.",
   "dwquests.guide.merchant": "The Hollow Merchant",
   "dwquests.guide.merchant.1": "He comes every other day, to one of the four hubs at spawn, and leaves at midnight.\n\nEach visit he seeks one thing. Hold Offer to give it to him, once a visit.",
   "dwquests.guide.sigils": "Sigils and Marks",
-  "dwquests.guide.sigils.1": "Each gift to the Merchant earns:\n\n- 1 to 3 Hollow Sigils, more for rarer things\n- a skill point, for a tree you choose\n- one Hollow Mark\n\nEach week's first win against the Rift boss earns 6 Sigils.\n\nSigils are not an item: they are counted for you, and only he takes them. Marks are an item. Keep them, for the metal and the scythe.",
+  "dwquests.guide.sigils.1": "Each gift to the Merchant earns:\n\n- 1 to 3 Hollow Sigils, more for rarer things\n- a skill point, for a tree you choose\n- one Hollow Mark\n\nEach week's first win against the Rift boss earns 6 Sigils.\n\nSigils are not an item: they are counted for you, and only he takes them. Marks are an item. Keep them, for the Void Metal.",
   "dwquests.guide.wares": "His wares",
   "dwquests.guide.wares.1": "He only trades while you stand near him. Hold a card in his window to buy it.\n\nRoom in the Dark adds a home and 25 chunks to claim, up to three times.\n\nThe Rift Pearl opens the Hollow Gate fight.\n\nThe Void Mantle is for looks alone: /hollow mantle shows or hides it.\n\nThe next page has every price.",
   "dwquests.guide.rift": "The Hollow Rift",
   "dwquests.guide.rift.1": "A gate of void stands on a ledge past the west edge of the spawn island. Walk into its swirl to cross into the Hollow.\n\nStep onto the arena, and the boss wakes 10 seconds later. It has half as much health again for every extra player there.\n\nFall off, and you land back where you came in.",
-  "dwquests.guide.rift.2": "When the boss dies, everyone who fought gets 6 Hollow Sigils, once a week. Ten seconds later you are all sent home.\n\nThree bosses take turns, one a week: the Unmade, the Devourer, the Echo.\n\nEach leaves a relic for everyone who is there. The Void Scythe needs one of each, so it takes three weeks at least.",
+  "dwquests.guide.rift.2": "When the boss dies, everyone who fought gets 6 Hollow Sigils, once a week. Ten seconds later you are all sent home.\n\nThree bosses take turns, one a week: the Unmade, the Devourer, the Echo.\n\nEach leaves a relic for everyone who is there. With Starwrought, its Rift Extractor turns them into Rift Essence, which the Void Ingot needs.",
   "dwquests.guide.unmade": "The Unmade",
   "dwquests.guide.unmade.1": "It hides under the arena while eight tentacles fight for it. Cut them all down, and it rises with two arms.",
   "dwquests.guide.unmade.2": "Arms: while one lives, the Unmade takes only a quarter of the damage. A dead arm grows back after 10 seconds, so hit hard while both are down.\n\nGaze: the great eye picks someone and glows for 2 seconds, then burns the spot where they stood. Move.\n\nMaw: it spits orbs that leave pools. Stay out of them.\n\nBelow 30% health, its small eyes fire too and two tentacles return.",
@@ -46,10 +45,5 @@
   "dwquests.guide.voidrend.2": "He sells it in order: I, then II, then III.\n\nI: 10% charge a hit, 150% damage\n\nII: 12.5% charge a hit, 200% damage\n\nIII: 16.7% charge a hit, 250% damage\n\nDamage is a share of your attack damage.",
   "dwquests.guide.metal": "Void Metal",
   "dwquests.guide.metal.1": "The strongest metal for Silent Gear.\n\nA Void Ingot is made in the Star Forge, a big machine of the Starwrought mod. The Starwrought Guide shows how to get there.\n\nEach ingot takes two Hollow Marks, a Hollow Seal, Rift Essence, a Star Core, Void Alloy and echo shards.\n\nThe Merchant sells the Seal for 8 Sigils.",
-  "dwquests.guide.metal.1.table": "The strongest metal for Silent Gear.\n\nA Void Ingot is made at a crafting table, from two Hollow Marks, echo shards, obsidian and netherite.",
-  "dwquests.guide.scythe": "The Void Scythe",
-  "dwquests.guide.scythe.1": "The strongest weapon here, and the hardest to make. It is made in the Star Forge, from:\n\n- six Void Ingots\n- two Hollow Marks and two Seals\n- the relics of all three bosses\n- a Cosmic Singularity\n\nIn all that is 14 Marks and 64 Sigils. Keep one of each relic: the Rift Extractor uses them up.",
-  "dwquests.guide.scythe.1.table": "The strongest weapon here. It is made at a crafting table, from Void Ingots, a Hollow Mark and an Unobtainium Rod.",
-  "dwquests.guide.scythe.2": "It hits for 75, and every hit also cuts through the monsters in front of you for 60%.\n\nVoid Harvest, right-click: spikes drag monsters in, and a great scythe sweeps around you for 300%. Ready again after 20 seconds.\n\nRift Step, sneak and right-click: dash 8 blocks. The trail collapses behind you for 200%. Ready again after 10 seconds.",
-  "dwquests.guide.scythe.3": "Its skills never hurt players, pets or villagers, and never break blocks.\n\nThey grow with your attack damage, so anything that raises it helps.\n\nNetherite ingots repair it at an anvil."
+  "dwquests.guide.metal.1.table": "The strongest metal for Silent Gear.\n\nA Void Ingot is made at a crafting table, from two Hollow Marks, echo shards, obsidian and netherite."
 }

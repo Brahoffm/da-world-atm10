@@ -18,7 +18,7 @@ import net.neoforged.neoforge.common.NeoForge;
 
 /**
  * Development only (never runs unless the game is started with -Ddwquests.showcase=true, which only the dev
- * test client does): holds the scythe up in a test world and takes screenshots from several views, then quits.
+ * test client does): takes pictures of the merchant, his shop, the bosses, the menus or the guide in a test world, then quits.
  */
 public final class DevShowcase {
     private static int t = -1, frameNo = 0;
@@ -92,75 +92,7 @@ public final class DevShowcase {
         if ("shop".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); shop(mc); return; }
         if ("guide".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); guide(mc); return; }
         if ("merchant".equals(System.getProperty("dwquests.showcaseMode"))) { if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null); merchant(mc); return; }
-        if (t >= 276 && t < 400 && (t - 276) % 4 == 0) shot("idle_" + String.format("%03d", t - 276));
-        if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null);
-        // a swing in first person; every rendered frame of it is captured (see frame below)
-        if (t == 56 || t == 66) { mc.player.swing(InteractionHand.MAIN_HAND); capturing = true; }
-        if (t == 64 || t == 74) capturing = false;
-        switch (t) {
-            case 40 -> server(p -> {
-                ServerLevel lvl = p.serverLevel();
-                p.setGameMode(GameType.CREATIVE);
-                lvl.setDayTime(18000);
-                lvl.setWeatherParameters(6000, 0, false, false);
-                p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(ModRegistry.VOID_SCYTHE.get()));
-                p.teleportTo(lvl, p.getX(), p.getY(), p.getZ(), 0f, 12f);
-                for (int i = 0; i < 4; i++) {
-                    Husk h = EntityType.HUSK.create(lvl);
-                    double a = Math.PI / 4 + i * Math.PI / 2;
-                    h.moveTo(p.getX() + Math.cos(a) * 4, p.getY(), p.getZ() + Math.sin(a) * 4, 0, 0);
-                    h.setNoAi(true);
-                    lvl.addFreshEntity(h);
-                }
-            });
-            case 45 -> { mc.options.setCameraType(CameraType.FIRST_PERSON); mc.options.hideGui = false; }
-            case 80 -> shot("1_first_person_night");
-            case 88 -> shot("2_first_person_night_b");
-            case 95 -> server(p -> p.getMainHandItem().use(p.level(), p, InteractionHand.MAIN_HAND));
-            case 100 -> shot("3_skill_flare");
-            case 112 -> shot("4_harvest_sweep");
-            case 125 -> shot("5_cooldown_overlay");
-            case 135 -> mc.options.setCameraType(CameraType.THIRD_PERSON_FRONT);
-            case 155 -> shot("6_third_person_front_night");
-            case 160 -> mc.options.setCameraType(CameraType.THIRD_PERSON_BACK);
-            case 180 -> shot("7_third_person_back_night");
-            case 185 -> server(p -> p.serverLevel().setDayTime(6000));
-            case 200 -> shot("8_third_person_back_day");
-            case 205 -> mc.options.setCameraType(CameraType.THIRD_PERSON_FRONT);
-            case 225 -> shot("9_third_person_front_day");
-            case 230 -> { mc.options.setCameraType(CameraType.FIRST_PERSON); }
-            case 245 -> shot("10_first_person_day");
-            case 250 -> mc.setScreen(new InventoryScreen(mc.player));
-            case 265 -> shot("11_inventory");
-            case 270 -> { mc.setScreen(null); mc.options.hideGui = true; server(p -> {
-                var srv = p.getServer();
-                int x = p.getBlockX(), y = p.getBlockY(), z = p.getBlockZ();
-                p.teleportTo(p.serverLevel(), x + 0.5, y, z + 0.5, 0f, 0f);
-                p.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
-                var src = srv.createCommandSourceStack().withSuppressedOutput();
-                // a glass block marks the unit cube the model's 0..16 space should fill; the model is drawn on it, facing the camera
-                srv.getCommands().performPrefixedCommand(src, "setblock " + x + " " + (y + 1) + " " + (z + 4) + " minecraft:glass");
-                srv.getCommands().performPrefixedCommand(src, "summon item_display " + (x + 0.5) + " " + (y + 1.5) + " " + (z + 4.5)
-                        + " {item:{id:\"dwquests:void_scythe\",count:1},item_display:\"none\",Rotation:[145f,0f],brightness:{sky:15,block:15}}");
-            }); }
-            case 300 -> shot("12_model_space");
-            // 330 .. 435: the stands; before that, a shot every 4 ticks of the model over its 6 s idle loop (tendrils)
-            case 405 -> server(p -> {
-                var srv = p.getServer();
-                var src = srv.createCommandSourceStack().withSuppressedOutput();
-                int x = p.getBlockX(), y = p.getBlockY(), z = p.getBlockZ();
-                srv.getCommands().performPrefixedCommand(src, "kill @e[type=item_display]");
-                srv.getCommands().performPrefixedCommand(src, "setblock " + x + " " + (y + 1) + " " + (z + 4) + " minecraft:air");
-                // two armor stands holding the scythe: one facing the camera, one side-on (the blade's profile)
-                String stand = "{ShowArms:1b,NoGravity:1b,NoBasePlate:1b,HandItems:[{id:\"dwquests:void_scythe\",count:1},{}],Rotation:[%sf,0f]}";
-                srv.getCommands().performPrefixedCommand(src, "summon armor_stand " + (x - 1.5) + " " + y + " " + (z + 5.5) + " " + String.format(stand, "180"));
-                srv.getCommands().performPrefixedCommand(src, "summon armor_stand " + (x + 2.5) + " " + y + " " + (z + 5.5) + " " + String.format(stand, "90"));
-                p.teleportTo(p.serverLevel(), x + 0.5, y, z + 0.5, 0f, 8f);
-            });
-            case 430 -> shot("13_stands_front_and_side");
-            case 435 -> mc.stop();
-            default -> {}
-        }
+        mc.stop();
     }
 
     static void cmd(ServerPlayer p, String c) {

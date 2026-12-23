@@ -1,6 +1,5 @@
 package com.daworld.hollowvoid;
 
-import com.daworld.hollowvoid.scythe.ScytheEvents;
 import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
@@ -15,11 +14,12 @@ public final class HollowVoid {
     public static final String MODID = "dwquests";
     public static final Logger LOG = LogUtils.getLogger();
 
+    public static net.minecraft.resources.ResourceLocation id(String path) { return net.minecraft.resources.ResourceLocation.fromNamespaceAndPath(MODID, path); }
+
     public HollowVoid(IEventBus modBus, ModContainer container) {
         ModRegistry.register(modBus);
         container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, com.daworld.hollowvoid.rift.RiftConfig.SPEC);
         container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, com.daworld.hollowvoid.menu.MenuConfig.SPEC, "dwquests-menu.toml");
-        NeoForge.EVENT_BUS.register(ScytheEvents.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantEvents.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantVisits.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantCommands.class);

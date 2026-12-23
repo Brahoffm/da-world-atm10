@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:gears/faultsteel",
+   "count": 1
+  },
+  {
+   "item": "ironstar:seep_diamond",
+   "count": 2
+  },
+  {
+   "item": "ironstar:bearing",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:leviathan_drill_head",
+  "count": 2
+ }
+}

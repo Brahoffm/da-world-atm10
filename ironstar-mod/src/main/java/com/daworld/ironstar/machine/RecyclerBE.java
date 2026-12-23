@@ -32,7 +32,7 @@ public class RecyclerBE extends HeatBE {
     /** worked out once for each set of recipes */
     public static Map<Item, Cost> costs(Level l) {
         return COSTS.computeIfAbsent(l.getRecipeManager(), m -> { Map<Item, Cost> all = new HashMap<>();
-            for (Making.Kind k : new Making.Kind[]{Making.Kind.BENCH, Making.Kind.PRESS, Making.Kind.WIRE, Making.Kind.COMPRESSOR}) for (var h : Making.all(l, k)) offer(all, h.value().result(), h.value().in().stream().map(i -> one(i.ingredient(), i.count())).toList());
+            for (Making.Kind k : new Making.Kind[]{Making.Kind.BENCH, Making.Kind.PRESS, Making.Kind.WIRE, Making.Kind.COMPRESSOR}) for (var h : Making.all(l, k)) if (!h.id().getPath().endsWith("_faultsteel")) offer(all, h.value().result(), h.value().in().stream().map(i -> one(i.ingredient(), i.count())).toList());
             for (var h : m.getAllRecipesFor(RecipeType.CRAFTING)) if (h.id().getNamespace().equals(IronStar.MODID)) offer(all, h.value().getResultItem(l.registryAccess()), h.value().getIngredients().stream().map(i -> one(i, 1)).toList());
             for (var h : m.getAllRecipesFor(RecipeType.STONECUTTING)) if (h.id().getNamespace().equals(IronStar.MODID)) offer(all, h.value().getResultItem(l.registryAccess()), h.value().getIngredients().stream().map(i -> one(i, 1)).toList());
             for (Making.Kind k : Making.Kind.values()) if (k != Making.Kind.BENCH && k != Making.Kind.PRESS && k != Making.Kind.WIRE && k != Making.Kind.COMPRESSOR) for (var h : Making.all(l, k)) all.remove(h.value().result().getItem());          // there may be a cheaper way

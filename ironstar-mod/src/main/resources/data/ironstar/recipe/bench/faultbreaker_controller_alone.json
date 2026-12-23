@@ -1,0 +1,35 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:not",
+   "value": {
+    "type": "neoforge:mod_loaded",
+    "modid": "starwrought"
+   }
+  }
+ ],
+ "type": "ironstar:bench",
+ "in": [
+  {
+   "item": "ironstar:core_processor",
+   "count": 2
+  },
+  {
+   "item": "ironstar:works_controller",
+   "count": 1
+  },
+  {
+   "item": "ironstar:fault_casing",
+   "count": 8
+  },
+  {
+   "tag": "c:gems/coreglass",
+   "count": 4
+  }
+ ],
+ "time": 1,
+ "result": {
+  "id": "ironstar:faultbreaker_controller",
+  "count": 1
+ }
+}

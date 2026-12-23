@@ -28,7 +28,7 @@ import software.bernie.geckolib.animation.RawAnimation;
 import java.util.UUID;
 
 /**
- * The Echo: a hollow knight of void that fights like a player, with a scythe like yours.
+ * The Echo: a hollow knight of void that fights like a player, with a scythe.
  *   Slash - a wide swing in front of it.            Step - it blinks through you twice, leaving afterimages.
  *   Reap  - it spins; two rings race out across the floor (jump them).
  *   Parry - it guards for 3 s; hit it then and half the blow comes back to you, and it counters.

@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ironstar"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AKA",
+    "BCB",
+    "ARA"
+  ],
+  "key": {
+    "A": {
+      "item": "starwrought:stellar_alloy"
+    },
+    "K": {
+      "item": "starwrought:star_core"
+    },
+    "B": {
+      "item": "minecraft:blast_furnace"
+    },
+    "C": {
+      "item": "starwrought:stellar_casing"
+    },
+    "R": {
+      "item": "starwrought:rune_circuit"
+    }
+  },
+  "result": {
+    "id": "starwrought:star_foundry",
+    "count": 1
+  }
+}

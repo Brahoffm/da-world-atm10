@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ironstar"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PAP",
+    "VCV",
+    "ARA"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "A": {
+      "item": "starwrought:stellar_alloy"
+    },
+    "V": {
+      "item": "starwrought:void_alloy"
+    },
+    "C": {
+      "item": "starwrought:stellar_casing"
+    },
+    "R": {
+      "item": "starwrought:rune_circuit"
+    }
+  },
+  "result": {
+    "id": "starwrought:singularity_press",
+    "count": 1
+  }
+}

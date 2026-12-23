@@ -2,8 +2,8 @@
  "type": "ironstar:bench",
  "in": [
   {
-   "tag": "c:ingots/skysteel",
-   "count": 4
+   "tag": "c:gears/skysteel",
+   "count": 1
   },
   {
    "item": "ironstar:motor",

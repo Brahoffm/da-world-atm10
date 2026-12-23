@@ -38,13 +38,12 @@ def hv(tab, id, icon, texts, *make, who=None, first=None, wares=False):
     return {'id': H + id, 'name': J + id, 'tab': tab, 'icon': icon if ':' in icon else H + icon, 'pages': pages, 'make': [H + m for m in make]}
 def who(id, tall, up=0, pose=False): return {'who': H + id, 'tall': tall, 'up': up, **({'pose': True} if pose else {})}
 def hollow():
-    return book('ironstar.guide.book.dwquests', H + 'void_scythe', [(J + 'stage.1', 'minecraft:ender_eye'), (J + 'stage.2', 'minecraft:crying_obsidian'), (J + 'stage.3', H + 'void_ingot')], [
-        hv(0, 'start', 'hollow_guide', 2, first=text('Before the first block was placed, there was only the Hollow. This part of the book is about what came out of it.\n\n1. Find the Hollow Merchant at spawn, and bring him what he seeks.\n\n2. Beat the week\'s boss in the Hollow Rift.\n\n3. Spend the Sigils you earn on his wares.\n\n4. Work your way to the Void Scythe.')),
+    return book('ironstar.guide.book.dwquests', H + 'void_ingot', [(J + 'stage.1', 'minecraft:ender_eye'), (J + 'stage.2', 'minecraft:crying_obsidian'), (J + 'stage.3', H + 'void_ingot')], [
+        hv(0, 'start', 'hollow_guide', 2, first=text('Before the first block was placed, there was only the Hollow. This part of the book is about what came out of it.\n\n1. Find the Hollow Merchant at spawn, and bring him what he seeks.\n\n2. Beat the week\'s boss in the Hollow Rift.\n\n3. Spend the Sigils you earn on his wares.\n\n4. Forge the Void Metal.')),
         hv(0, 'merchant', 'minecraft:ender_eye', 1, who=who('hollow_merchant', 2.9, .1)), hv(0, 'sigils', 'hollow_mark', 1), hv(0, 'wares', 'minecraft:chest', 1, wares=True),
         hv(1, 'rift', 'minecraft:crying_obsidian', 2), hv(1, 'unmade', 'minecraft:ender_pearl', 2, who=who('unmade', 21, 0, True)), hv(1, 'devourer', 'minecraft:dragon_head', 2, who=who('devourer', 9, 0, True)), hv(1, 'echo', 'minecraft:echo_shard', 2, who=who('echo', 8.8, 1.1)),
         hv(2, 'voidrend', 'minecraft:enchanted_book', 2),
-        hv(2, 'metal', 'void_ingot', 1, 'forging/void_ingot', first=text('The strongest metal for Silent Gear.\n\nA Void Ingot is made in the *Star Forge*, a big machine of Starwrought. The chapters under that bookmark show how to get there.\n\nEach ingot takes two Hollow Marks, a Hollow Seal, Rift Essence, a Star Core, Void Alloy and echo shards.\n\nThe Merchant sells the Seal for 8 Sigils.')),
-        hv(2, 'scythe', 'void_scythe', 3, 'forging/void_scythe')])
+        hv(2, 'metal', 'void_ingot', 1, 'forging/void_ingot', first=text('The strongest metal for Silent Gear.\n\nA Void Ingot is made in the *Star Forge*, a big machine of Starwrought. The chapters under that bookmark show how to get there.\n\nEach ingot takes two Hollow Marks, a Hollow Seal, Rift Essence, a Star Core, Void Alloy and echo shards.\n\nThe Merchant sells the Seal for 8 Sigils.'))])
 
 def build(A, L):
     OWN.clear(); sizes = []; known = {}

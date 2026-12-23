@@ -65,7 +65,8 @@ for f in glob.glob(A + 'textures/*/*.png'):
     n = 'ironstar:' + os.path.relpath(f, A + 'textures').replace('\\', '/')[:-4]
     if n not in used and not re.search(r'_(still|flow)$|:environment/', n): bad.append('unused texture ' + n)
 # ---- data: every id of ours that a file names, and every vanilla one
-known = lambda i: i[9:] in items if i.startswith('ironstar:') else f'assets/minecraft/models/item/{i[10:]}.json' in van
+SW = json.load(open('../machines-mod/src/main/resources/assets/starwrought/lang/en_us.json', encoding='utf-8'))
+known = lambda i: i[9:] in items if i.startswith('ironstar:') else any(f'{k}.starwrought.{i[12:]}' in SW for k in ('item', 'block')) if i.startswith('starwrought:') else f'assets/minecraft/models/item/{i[10:]}.json' in van
 tags = {(p.split('/')[2], p.split('/')[0] + ':' + '/'.join(p.split('/')[3:])[:-5]) for p in (os.path.relpath(f, D).replace('\\', '/') for f in glob.glob(D + '**/tags/**/*.json', recursive=True))}
 nf = zipfile.ZipFile(next(iter(glob.glob('C:/Users/bradf/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/21.1.268/*/neoforge-21.1.268-universal.jar')))).namelist(); mc = [n for n in van if n.startswith('data/')]
 for n in nf + mc:

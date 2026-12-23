@@ -36,7 +36,7 @@ public class MerchantScreen extends Screen {
     static final int W = 360, H = 200;
     static final int VOID = 0xFF0C0814, VOID2 = 0xFF140D1F, PURP = 0xFF4A2A6E, VIOL = 0xFF965CE6, GLOW = 0xFFCDA0FF,
             GOLD = 0xFFD6A846, GOLD_D = 0xFF78561E, GOLD_L = 0xFFFAD778, WHITE = 0xFFFFFFFF, GRAY = 0xFF968CAA, RED = 0xFFFF5A5A, GREEN = 0xFF96FFB4;
-    static final ResourceLocation NEBULA = VoidScytheRenderer.rl("textures/gui/merchant_nebula.png");
+    static final ResourceLocation NEBULA = com.daworld.hollowvoid.HollowVoid.id("textures/gui/merchant_nebula.png");
     static final int HOLD_OFFER = 20, HOLD_BUY = 16;
     static final String[] TREE_NAMES = {"combat", "mining", "movement", "energy", "farming"};
     static final ItemStack[] TREE_ICONS = {new ItemStack(Items.IRON_SWORD), new ItemStack(Items.IRON_PICKAXE), new ItemStack(Items.FEATHER),
