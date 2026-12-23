@@ -229,7 +229,7 @@ To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancym
 
 ### IronStar Industries
 
-Our own resource mod, between Immersive Engineering and Mekanism. You need it to join; the player pack (v2.7 or later) installs it.
+Our own resource mod, from the first scan to three giant machines. You need it to join; the player pack (v2.7 or later) installs it.
 
 - **Starting out:** scan chunks for what lies below, find Seep, and use it to turn iron into the mod's first own metal.
 - **Mid game:** drills, separators, generators, circuits, conveyors and survey stations, then reactors and Sunmelt, a lava far hotter than lava.
