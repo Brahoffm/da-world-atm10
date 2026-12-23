@@ -1,7 +1,7 @@
 ﻿# Da World Inc. player pack installer
 # Adds everything a player needs to join the Da World Inc. ATM10 server:
 #   - the Da World: Hollow Void mod (the Void Scythe, the Hollow Merchant, the rift bosses, the Void Ingot)
-#   - the Da World: Vault mod (the banks) and Starwrought (the machines)
+#   - the Da World: Vault mod (the banks) Starwrought (the machines) and IronStar Industries (rigs, metals and the three giants)
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
 #   - the Da World title and loading screens (the Esc menu, the Da World Menu and its ; key are in the mod)
 #   - the required extra mods, downloaded from CurseForge (Lucky Block 0.5.0 only exists on Modrinth)
@@ -18,7 +18,7 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.3.1'
+$PackVersion = '2.4'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -31,6 +31,9 @@ $required = @(
     @{ Name = 'Starwrought 1.0.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.0.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/starwrought-1.0.0.jar';
        Sha512 = '27bc37b58bbaff5dd3123c2240a42cd4f54f4f489dd0fdf07d12ee98b4d5086b507c4b4face9760fd3eb0d5a6d310565698fa01059343f2e858f36ea722388fb' },
+    @{ Name = 'IronStar Industries 0.1.0 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.1.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.4/ironstar-0.1.0.jar';
+       Sha512 = '8be91344dbcb70928006a2758b408d1e63b216d6b001ed6dcf061e46947677128b8f83aad1afb3706ca50cfa14ab767458cb08aea3e22bd151efc99dd69cb85e' },
     @{ Name = 'Da World: The Vault 1.0.0 (Nyx, Orion and the banks)'; Prefix = 'dwvault-'; File = 'dwvault-1.0.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar';
        Sha512 = '28443bdd155b15be2ec1fe9b9a984d4adfce5b53d0c556a82b14237c17c67f48b565c35029b5f39d1d7db4133e1c870920adaefee3247b0d21091f720708d4f1' },

@@ -8,7 +8,7 @@ Everything you need to play on the Da World Inc. server: what to install, the mo
   </a>
 </p>
 
-**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods, including our own Hollow Void, Vault and Starwrought mods (ours from this page's releases, Lucky Block from Modrinth, the rest from CurseForge). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
+**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods, including our own Hollow Void, Vault, Starwrought and IronStar Industries mods (ours from this page's releases, Lucky Block from Modrinth, the rest from CurseForge). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
 
 **Base pack:** All the Mods 10 (ATM10) version 8.8 · Minecraft 1.21.1 · NeoForge 21.1.268
 
@@ -25,6 +25,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
    - **Da World: Hollow Void** 1.2.0: [`dwquests-1.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/dwquests-1.2.0.jar) (our own mod)
    - **Starwrought** 1.0.0: [`starwrought-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.3/starwrought-1.0.0.jar) (our own mod)
+   - **IronStar Industries** 0.1.0: [`ironstar-0.1.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.4/ironstar-0.1.0.jar) (our own mod)
    - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
    `kubejs/startup_scripts/dw_villagers.js`
@@ -43,7 +44,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Error says | Fix |
 | --- | --- |
 | `server send registries with unknown keys ... dwquests` | `dw_villagers.js` is missing from `kubejs/startup_scripts`, or the game was open when you added it. Check the path, then fully restart Minecraft. |
-| Missing mods: `dwquests`, `dwvault`, `starwrought`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.3 or later), or add the required mods from step 3. |
+| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.4 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
 ## What we added to ATM10
@@ -57,6 +58,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | **Da World: Hollow Void** 1.2.0 (`dwquests-1.2.0.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Void Scythe, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.3) |
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
 | **Starwrought** 1.0.0 (`starwrought-1.0.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with a guide book and quests | Yes | Required (player pack v2.3) |
+| **IronStar Industries** 0.1.0 (`ironstar-0.1.0.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension | Yes | Required (player pack v2.4) |
 | **Da World: Join Fix** 1.0.0 (`dwnetfix-1.0.0.jar`, our own mod, source in `netfix-mod/`) | Mod – splits join data that is over Minecraft's 2 MB limit, which dropped players with "Packet too large" | Yes | Not needed (server only) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
@@ -199,6 +201,16 @@ The player pack (v1.3 or later) replaces ATM10's title screen, loading screen an
 ![Esc menu](images/pause_menu.png)
 
 To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancymenu_atm10` in your ATM10 folder back into `config/fancymenu/customization`, and delete the `daworld_` files there.
+
+### IronStar Industries
+
+Our own resource mod, between Immersive Engineering and Mekanism. You need it to join; the player pack (v2.4 or later) installs it.
+
+- **Starting out:** scan chunks for what lies below, find Seep, and use it to turn iron into the mod's first own metal.
+- **Mid game:** drills, separators, generators, circuits, conveyors and survey stations, then reactors and Sunmelt, a lava far hotter than lava.
+- **End game:** three giants that build themselves in stages: the Leviathan (offshore oil), the Worldeater (digs in the Shattered Belt, a dimension of its own) and the Faultbreaker (fracking rig). Each works alone, takes add-on rooms with circuits that stay for good, and burns catalysts such as Void Ingots for rare finds.
+
+JEI shows every recipe, and the advancements lead you through in order.
 
 ### Starwrought
 
