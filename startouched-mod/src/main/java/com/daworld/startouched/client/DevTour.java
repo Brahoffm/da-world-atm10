@@ -38,7 +38,7 @@ public final class DevTour {
     }
     private static void world(Minecraft mc) {
         if (made || mc.getOverlay() != null || mc.screen == null || ++wait < 60) return; made = true; mc.options.onboardAccessibility = false;
-        mc.createWorldOpenFlows().createFreshLevel("showcase", new LevelSettings("showcase", GameType.CREATIVE, false, Difficulty.PEACEFUL, true, new GameRules(), WorldDataConfiguration.DEFAULT), new WorldOptions(20261223L, false, false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(WorldPresets.FLAT).value().createWorldDimensions(), new TitleScreen());
+        mc.createWorldOpenFlows().createFreshLevel("showcase", new LevelSettings("showcase", GameType.CREATIVE, false, Difficulty.EASY, true, new GameRules(), WorldDataConfiguration.DEFAULT), new WorldOptions(20261223L, false, false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(WorldPresets.FLAT).value().createWorldDimensions(), new TitleScreen());
     }
     static void at(int after, Runnable r) { STEPS.add(new Step(after, r)); }
     /** goes on when it is so, or after a minute */

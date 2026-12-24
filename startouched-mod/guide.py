@@ -54,7 +54,7 @@ def build(A, D, L):
     json.dump({'name': f'{ID}.guide.book', 'icon': S + 'rift_forge', 'tabs': [{'name': f'{ID}.guide.tab.{n}', 'icon': real(i)} for n, (_, i) in enumerate(TABS)], 'chapters': out}, open(A + 'guide.json', 'w', encoding='utf-8', newline='\n'), indent=1); print('guide:', len(out), 'chapters')
 def fill():
     """puts the numbers of level 1 into the texts of the powers"""
-    import re; src = open('src/main/java/com/daworld/startouched/power/Power.java', encoding='utf-8').read(); per = {m[0].lower(): [v.strip() for v in m[1].split(',')] for m in re.findall(r'\b([A-Z]+)\(0x[0-9A-F]{6}, Motif\.[A-Z]+, ([^)]*)\)', src)}; per['stardust'] = ['9']; per['osmium'] = ['3']; per['copper'] = ['1']
+    import re; src = open('src/main/java/com/daworld/startouched/power/Power.java', encoding='utf-8').read(); per = {m[0].lower(): [('0' if v.strip()[0] == '.' else '') + v.strip() for v in m[1].split(',')] for m in re.findall(r'\b([A-Z]+)\(0x[0-9A-F]{6}, Motif\.[A-Z]+, ([^)]*)\)', src)}; per['stardust'] = ['9']; per['osmium'] = ['3']; per['copper'] = ['1']
     for c in C:
         if c[1].startswith('powers') and c[1] != 'powers':
             for p in c[4]:

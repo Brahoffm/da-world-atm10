@@ -53,8 +53,8 @@ final class Renderers {
                 @Override public ResourceLocation getModelResource(Keeper a) { return GEO; }
                 @Override public ResourceLocation getTextureResource(Keeper a) { return TEX; }
                 @Override public ResourceLocation getAnimationResource(Keeper a) { return ANIM; }
-                /** the head follows you, and never goes the long way round */
-                @Override public void setCustomAnimations(Keeper a, long id, AnimationState<Keeper> s) { var head = getAnimationProcessor().getBone("head"); var d = s.getData(DataTickets.ENTITY_MODEL_DATA); if (head == null || d == null) return; head.setRotX(head.getRotX() + Mth.clamp(d.headPitch(), -25, 35) * Mth.DEG_TO_RAD); head.setRotY(head.getRotY() + Mth.clamp(Mth.wrapDegrees(d.netHeadYaw()), -60, 60) * Mth.DEG_TO_RAD); }
+                /** the head follows you, and never goes the long way round. It is set anew each time: what is added to a bone stays there for the next picture */
+                @Override public void setCustomAnimations(Keeper a, long id, AnimationState<Keeper> s) { var head = getAnimationProcessor().getBone("head"); var d = s.getData(DataTickets.ENTITY_MODEL_DATA); if (head == null || d == null) return; var still = head.getInitialSnapshot(); head.setRotX(still.getRotX() + Mth.clamp(d.headPitch(), -25, 35) * Mth.DEG_TO_RAD); head.setRotY(still.getRotY() + Mth.clamp(Mth.wrapDegrees(d.netHeadYaw()), -60, 60) * Mth.DEG_TO_RAD); }
             });
             addRenderLayer(new AutoGlowingGeoLayer<>(this)); shadowRadius = .7f;
         }

@@ -4,7 +4,7 @@ import json, math, os, re, shutil, sys, zipfile
 import numpy as np
 from PIL import Image
 ID = 'ironstar'; R = 'src/main/resources/'; A = R + f'assets/{ID}/'; D = R + 'data/'
-JAR = next((p for p in (sys.argv[1:] + ['C:/Users/bradf/.starbore-build/moddev/artifacts/neoforge-21.1.268-client-extra-aka-minecraft-resources.jar']) if os.path.exists(p)), None)
+JAR = next((p for p in (sys.argv[1:] + [__import__('os').path.expanduser('~/.starbore-build/moddev/artifacts/neoforge-21.1.268-client-extra-aka-minecraft-resources.jar')]) if os.path.exists(p)), None)
 VAN = zipfile.ZipFile(JAR)
 def van(p): return json.loads(VAN.read(f'assets/minecraft/{p}.json'))
 for d in (A + 'textures', A + 'models', A + 'blockstates', D + f'{ID}/recipe', D + f'{ID}/loot_table', D + f'{ID}/advancement', D + f'{ID}/damage_type', D + f'{ID}/tags', D + f'{ID}/worldgen', D + f'{ID}/dimension', D + f'{ID}/dimension_type', D + f'{ID}/neoforge', D + 'c', D + 'minecraft'): shutil.rmtree(d, ignore_errors=True)   # only what this script writes itself

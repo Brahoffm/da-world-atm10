@@ -34,7 +34,7 @@ public final class Talk {
     static int cosmic(ServerPlayer p) { var i = p.getInventory(); for (int k = 0; k < i.getContainerSize(); k++) if (Power.cosmic(i.getItem(k))) return k; return -1; }
     public static Rite rite(ServerPlayer p, Keeper k) { if (Story.of(p).step < Story.AWAKEN) return Rite.NOT_YET; if (k.busy()) return Rite.BUSY; if (!Touch.ready(p.getMainHandItem())) return Rite.NO_WEAPON; return cosmic(p) < 0 ? Rite.NO_COSMIC : Rite.READY; }
     public static Says open(ServerPlayer p, Keeper k) {
-        Story s = Story.of(p); int was = s.step; boolean on = s.advance(p); Says m = new Says(k.getId(), was == 0 ? 0 : s.step, on ? was : 0, s.step == Story.FIGHT ? s.kills : s.best, rite(p, k)); PacketDistributor.sendToPlayer(p, m); return m;
+        Story s = Story.of(p); int was = s.step; boolean on = s.advance(p); Says m = new Says(k.getId(), was == 0 ? 0 : s.step, on ? was : 0, s.step == Story.FIGHT ? s.kills : s.best, rite(p, k)); if (p.connection.hasChannel(Says.TYPE)) PacketDistributor.sendToPlayer(p, m); return m;
     }
     public static void answered(ServerPlayer p, Answer a) { if (!(p.level().getEntity(a.who) instanceof Keeper k) || p.distanceToSqr(k) > 100 || !p.isAlive()) return; if (a.what == AWAKEN) awaken(p, k); else if (a.what == SHOW) k.show(p); }
     public static boolean awaken(ServerPlayer p, Keeper k) {

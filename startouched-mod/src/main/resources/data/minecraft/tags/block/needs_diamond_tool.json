@@ -11,6 +11,15 @@
   "startouched:rift_edge",
   "startouched:floor_vein",
   "startouched:rift_veil",
-  "startouched:rift_forge"
+  "startouched:rift_forge",
+  "startouched:umbral_plate_carved",
+  "startouched:dusk_plate_carved",
+  "startouched:tide_plate_carved",
+  "startouched:violet_plate_carved",
+  "startouched:inner_shell_carved",
+  "startouched:pale_bone_carved",
+  "startouched:vein_carved",
+  "startouched:heartvein_carved",
+  "startouched:rift_edge_carved"
  ]
 }

@@ -26,14 +26,15 @@ final class Look {
     }
     static String roman(int n) { String[] r = {"I", "II", "III", "IV", "V", "VI", "VII"}; return n >= 1 && n <= 7 ? r[n - 1] : String.valueOf(n); }
     private static String pct(double d) { return String.valueOf(Math.round(d * 100)); }
-    static List<Component> stats(Touch t) { return List.of(StarTouched.tr("stat.damage", pct(StarTouched.damage(t.count(), t.awakened()))), StarTouched.tr("stat.speed", pct(StarTouched.speed(t.count()))), StarTouched.tr("stat.crit", pct(StarTouched.crit(t.count())))); }
+    /** a bow has no attack speed of its own to add to */
+    static List<Component> stats(Touch t, boolean far) { return far ? List.of(stats(t, false).get(0), stats(t, false).get(2)) : List.of(StarTouched.tr("stat.damage", pct(StarTouched.damage(t.count(), t.awakened()))), StarTouched.tr("stat.speed", pct(StarTouched.speed(t.count()))), StarTouched.tr("stat.crit", pct(StarTouched.crit(t.count())))); }
 
     /** the lines of text: also what a search through your items finds */
     static void lines(ItemTooltipEvent e) {
         ItemStack s = e.getItemStack(); List<Component> l = e.getToolTip(); Power q = Power.of(s); if (l.isEmpty()) return;
         if (q != null) { l.add(StarTouched.tr("sing.tip", q.title()).withColor(0x9A92B4)); l.add(q.text(1).withColor(0x9A92B4)); return; } if (Power.cosmic(s)) { l.add(StarTouched.tr("sing.cosmic").withColor(0x9A92B4)); return; }
-        Touch t = Touch.of(s); if (t == null || t.count() == 0) return; List<Component> add = new ArrayList<>(); boolean more = Screen.hasShiftDown() || t.kinds().size() == 1; for (Component c : stats(t)) add.add(c.copy().withColor(0xC9C2DE));
-        for (Power p : t.kinds()) { add.add(Component.literal("\u2726 ").withColor(p.color).append(StarTouched.tr("level", p.title(), roman(t.level(p))).withColor(p.color))); if (more) add.add(Component.literal("  ").append(p.text(t.level(p))).withColor(0x9A92B4)); }
+        Touch t = Touch.of(s); if (t == null || t.count() == 0) return; List<Component> add = new ArrayList<>(); boolean more = Screen.hasShiftDown() || t.kinds().size() == 1; for (Component c : stats(t, Touch.ranged(s))) add.add(c.copy().withColor(0xC9C2DE));
+        for (Power p : t.kinds()) { add.add(Component.literal("\u2726 ").withColor(p.color).append(StarTouched.tr("level", p.title(), roman(t.level(p))).withColor(p.color))); if (more) add.add(Component.literal("  ").append(p.text(t.level(p), Touch.ranged(s))).withColor(0x9A92B4)); }
         if (t.awakened()) { add.add(Component.literal("\u2726 ").append(StarTouched.tr("horizon")).withColor(0xE2C8FF)); if (more) add.add(Component.literal("  ").append(StarTouched.tr(Touch.ranged(s) ? "horizon.tip.far" : "horizon.tip")).withColor(0x9A92B4)); } else add.add(StarTouched.tr(Touch.ready(s) ? "star.sleeps" : "star.next").withColor(0x7A7296));
         if (!more) add.add(StarTouched.tr("hold").withColor(0x7A7296)); l.addAll(1, add);
     }

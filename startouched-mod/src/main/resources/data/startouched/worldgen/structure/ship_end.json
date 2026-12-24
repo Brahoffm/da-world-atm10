@@ -9,7 +9,7 @@
  },
  "step": "top_layer_modification",
  "terrain_adaptation": "none",
- "height": 130,
+ "height": 190,
  "in_belt": false,
  "away_from_middle": 1100
 }

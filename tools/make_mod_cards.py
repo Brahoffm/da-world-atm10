@@ -30,6 +30,8 @@ card('starhold', 'Starhold', 'Silos, drums, shuttles and conveyors', (120, 90, 2
 card('starwrought', 'Starwrought', 'Machines that run on Stardust', (214, 126, 64), cut('images/starwrought.png', W, PIC, (0, .02, .498, .33)), [(M, i) for i in ('stardust', 'star_alloy', 'stellar_alloy', 'star_core', 'cosmic_singularity', 'starfall_blade')])
 bosses = Image.new('RGB', (W, PIC), (8, 5, 14)); q = 'images/rift_bosses.png'; bosses.paste(cut(q, 320, 131, (.015, .16, .325, .62)), (0, 0)); bosses.paste(cut(q, 320, 131, (.345, .16, .655, .62)), (320, 0)); bosses.paste(cut(q, 320, 131, (.675, .16, .985, .62)), (0, 131)); bosses.paste(cut('images/hollow_window.png', 320, 131, (.04, .15, .27, .5)), (320, 131))
 card('hollow_void', 'Hollow Void', 'The Merchant, three Rift bosses, void gear', (140, 80, 220), bosses, [(H, i) for i in ('hollow_mark', 'hollow_seal', 'void_ingot', 'emptiness')])
+T = ('startouched-mod', 'startouched')
+card('star_touched', 'Star Touched', 'Alien ships, the Rift Forge and star-touched weapons', (200, 120, 255), cut('images/star_touched.png', W, PIC, (0, .02, .5, .49)))
 card('the_vault', 'The Vault', 'Personal banks and faction vaults', (230, 190, 70), cut('images/bankers.png', W, PIC, (0, .08, 1, .78)))
 fix = Image.new('RGB', (W, PIC), (16, 20, 27)); d = ImageDraw.Draw(fix); y = PIC // 2
 d.rounded_rectangle((60, y - 62, 200, y + 62), 8, fill=(150, 58, 46), outline=(255, 130, 110), width=3); d.text((130, y), 'too large', TEXT, font(22), anchor='mm'); d.line((226, y, 296, y), fill=DIM, width=5); d.polygon([(296, y - 13), (322, y), (296, y + 13)], fill=DIM)

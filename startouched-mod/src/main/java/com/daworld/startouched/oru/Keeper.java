@@ -55,7 +55,7 @@ public final class Keeper extends PathfinderMob implements GeoEntity {
 
     @Override public void tick() {
         if (tickCount <= 1) { yBodyRot = yBodyRotO = getYRot(); yHeadRot = yHeadRotO = getYRot(); }
-        super.tick(); setDeltaMovement(Vec3.ZERO); if (busy()) at++; else at = 0;
+        setDeltaMovement(Vec3.ZERO); super.tick(); setDeltaMovement(Vec3.ZERO); if (busy()) at++; else at = 0;
         if (level().isClientSide) { sparkle(); return; }
         if (busy() && at >= RITE) finish((ServerLevel) level()); if (tickCount % 40 == 7) for (Keeper k : level().getEntitiesOfClass(Keeper.class, getBoundingBox().inflate(4), k -> k != this && k.getId() < getId() && !busy())) { discard(); return; }
         Player p = level().getNearestPlayer(this, 12); float yaw = yBodyRot, pitch = 0; if (p != null && !p.isSpectator()) { double dx = p.getX() - getX(), dz = p.getZ() - getZ(), dy = p.getEyeY() - getEyeY(); yaw = yBodyRot + Mth.clamp(Mth.wrapDegrees((float) (Mth.atan2(dz, dx) * Mth.RAD_TO_DEG) - 90 - yBodyRot), -60, 60); pitch = Mth.clamp((float) -(Mth.atan2(dy, Math.sqrt(dx * dx + dz * dz)) * Mth.RAD_TO_DEG), -25, 35); }
@@ -70,6 +70,7 @@ public final class Keeper extends PathfinderMob implements GeoEntity {
     @Override public boolean isInvulnerableTo(DamageSource s) { return !s.is(DamageTypeTags.BYPASSES_INVULNERABILITY) || super.isInvulnerableTo(s); }
     @Override public boolean isPushable() { return false; }
     @Override protected void doPush(Entity e) { }
+    @Override public void push(double x, double y, double z) { }
     @Override public boolean canBeLeashed() { return false; }
     @Override public boolean removeWhenFarAway(double d) { return false; }
     @Override public void knockback(double s, double x, double z) { }

@@ -18,14 +18,17 @@ def orb(v,c,R,n,open_,a0,a1,far):
         a=math.degrees(math.acos(np.clip(f@o,-1,1))); 
         if a<a0: continue
         off=f*(far*(1-(a-a0)/(a1-a0))*rnd.uniform(.5,1.2)+.3) if a<a1 else f*(rnd.rand()<.25)*.6
-        k=np.argsort(((F-f)**2).sum(1))[1:9]; m=C[rnd.randint(6)]; q=c+off+f*R
+        k=np.argsort(((F-f)**2).sum(1))[1:9]; m=hue(f,a); q=c+off+f*R
         def cell(X,Y,Z):
             P=np.stack([X,Y,Z],-1)-c-off; d=np.linalg.norm(P,axis=-1); u=P/np.maximum(d,1e-6)[...,None]; g=u@f
             return d,(g[...,None]-u@F[k].T).min(-1)*R
-        v.where(q-size,q+size,lambda X,Y,Z:(lambda d,g:(g>.22*1)&(d<R+.6)&(d>R-1))(*cell(X,Y,Z)),m)
-        v.where(q-size,q+size,lambda X,Y,Z:(lambda d,g:(g>1.5)&(d<R+1.2)&(d>R))(*cell(X,Y,Z)),'bone' if i%7==0 else m)
+        v.where(q-size,q+size,lambda X,Y,Z:(lambda d,g:(g>.22)&(d>R-1)&(d<R+np.minimum(1.9,1.25*np.sqrt(np.maximum(g-.1,0)))))(*cell(X,Y,Z)),m)    # each plate is a dome
+        if i%4==1: v.where(q-size,q+size,lambda X,Y,Z:(lambda d,g:(g>.9)&(g<1.45)&(d>R+.6)&(d<R+1.9))(*cell(X,Y,Z)),'bone')
         if a>=a1: v.where(q-size,q+size,lambda X,Y,Z:(lambda d,g:(g<=.22)&(g>-.3)&(d<R+.1)&(d>R-1))(*cell(X,Y,Z)),'vein' if i%3 else 'in')
-        if i%5==0: v.where(q-size,q+size,lambda X,Y,Z:(lambda d,g:(g>2.0)&(d<R+1.7)&(d>R))(*cell(X,Y,Z)),'mag')
+        if i%5==0: v.where(q-size,q+size,lambda X,Y,Z:(lambda d,g:(g>2.1)&(d<R+2.4)&(d>R))(*cell(X,Y,Z)),'mag')
+def hue(f,a):
+    """colours that flow over the hull instead of changing from plate to plate: teal round the opening, violet on top, dark below"""
+    w=.5*math.sin(f[0]*4+f[2]*3)+.35*math.sin(f[1]*6-f[0]*3+1); return 'c3' if a<66+14*w else 'c4' if f[1]+.35*w>.6 else 'c2' if f[1]+.5*w>-.05 else 'c1' if f[1]+.4*w>-.72 else 'c3'
 def horn(v,pts,r0,r1,seg=9,spine=None,cut=None):
     """a curved horn of overlapping armour rings with light in the joints"""
     P=np.array(pts,float); t=np.linspace(0,1,220); n=len(P)-1
@@ -36,17 +39,24 @@ def horn(v,pts,r0,r1,seg=9,spine=None,cut=None):
         c=np.array([np.interp(s,L,B[:,j]) for j in range(3)]); d=np.array([np.interp(s,L,T[:,j]) for j in range(3)]); u=s/L[-1]; r=r0+(r1-r0)*u**.8; q=(s%seg)/seg; off=0
         if cut and cut[0]<u<cut[1]: s+=.5; continue
         if cut and u>=cut[1]: off=cut[2]
-        c=c+off; rr=r*(1.12-.34*q); m='vein' if q>.9 else 'bone' if q<.09 else C[int(s//seg)%6]; rr=rr*.8 if q>.9 else rr
+        c=c+off; big=r0>2; rr=r*(1.0+.14*math.sin(min(1,q/.3)*math.pi/2)-.36*q**1.6); m='vein' if q>.92 else 'bone' if q<.07 else ('c1','c2','c2','c4')[min(3,int(u*3.2+.5*(int(s//seg)%2)))] if int(s//seg)%4!=2 else 'c3'; rr=rr*.78 if q>.92 else rr
         def disc(X,Y,Z):
             a=(X-c[0])*d[0]+(Y-c[1])*d[1]+(Z-c[2])*d[2]; return (np.abs(a)<.5)&((X-c[0])**2+(Y-c[1])**2+(Z-c[2])**2-a*a<rr*rr)
         v.where(c-rr-1,c+rr+1,disc,m)
+        if big and .16<q<.84 and rr>1.4:      # a ridge down the back, and a line of light down each side
+            up=np.array(spine if spine is not None else (0,1,0),float); up-=d*(up@d); up/=np.linalg.norm(up); sd=np.cross(up,d)
+            v.ball(c+up*rr*.98,max(.55,rr*.2),'bone' if q<.3 else m)
+            if .3<q<.72:
+                for z in(-1,1): v.ball(c+sd*z*(rr-.1),.5,'vein')
         if spine is not None and q<.05 and r>1.2: v.line(c+np.array(spine)*r*.8,c+np.array(spine)*r*2.0+d*r*1.5,max(.3,r*.16),'bone')
         s+=.5
+OPEN=(.12,.10,1)      # where the way in looks to
 def gyro(v,c,R,w,tilt,gaps,m,glow):
     c=np.array(c,float); n=np.array((math.sin(tilt[0]),math.cos(tilt[0])*math.cos(tilt[1]),math.sin(tilt[1]))); n/=np.linalg.norm(n); a=np.cross(n,(0,0,1)); a/=np.linalg.norm(a); b=np.cross(n,a)
     def f(X,Y,Z,lo,hi,hh,g=False):
         P=np.stack([X,Y,Z],-1)-c; h=P@n; x=P@a; y=P@b; d=np.hypot(x,y); an=(np.degrees(np.arctan2(y,x))+360)%360
-        k=(np.abs(h)<hh)&(d>lo)&(d<hi)
+        o=np.array(OPEN,float); o/=np.linalg.norm(o); l=np.sqrt(X*X+Y*Y+Z*Z); near=(X*o[0]+Y*o[1]+Z*o[2]>.7*l)&(Z>4); s=np.where(near,np.clip((np.hypot(X-o[0]*24,Y-o[1]*24)-17)/9,0,1)**.6,1)      # runs to a point where it nears the way in
+        k=(np.abs(h)<hh*s)&(np.abs(d-(lo+hi)/2)<(hi-lo)/2*s)
         for g0,g1 in gaps: k&=~((an>g0)&(an<g1))
         return k&((an%15<2.2) if g else (an%15>.8))
     v.where(c-R-3,c+R+3,lambda X,Y,Z:f(X,Y,Z,R-w,R+w,1.3),m); v.where(c-R-3,c+R+3,lambda X,Y,Z:f(X,Y,Z,R-w-.5,R+w+.5,.45),'bone'); v.where(c-R-3,c+R+3,lambda X,Y,Z:f(X,Y,Z,R-w-.4,R+w+.7,1.6,True),glow)
@@ -72,7 +82,18 @@ def ship(kind):
     horn(v,[(-12,-6,-8),(-34,-16,-26),(-50,-26,-8),(-40,-30,16)],4.6,.6,7,(-.4,-.8,-.2)); horn(v,[(12,-6,-8),(34,-16,-26),(50,-26,-8),(40,-30,16)],4.6,.6,7,(.4,-.8,-.2))
     horn(v,[(0,14,-7),(0,30,-16),(0,44,-6),(0,46,8)],5,.6,7,(0,.3,-1)); horn(v,[(0,-14,-3),(0,-26,-10),(0,-38,-4),(0,-46,6)],5.2,.5,7,(0,-.1,-1))
     for s in(-1,1): horn(v,[(s*8,13,-7),(s*20,26,-20),(s*25,36,-10),(s*20,40,2)],3.2,.5,6,(s*.4,.5,-.7))
+    # fangs round the opening, and tendrils that trail from the hull and the keel
+    o=np.array(O,float); o/=np.linalg.norm(o); a=np.cross(o,(0,1,0)); a/=np.linalg.norm(a); b=np.cross(a,o)
     gyro(v,(0,0,0),26,1.6,(.30,.20),((62,100),(205,214),(300,318)),'c4','vein'); gyro(v,(0,0,0),31.5,1.0,(-.55,-.12),((20,34),(80,130),(240,252)),'c3','mag')
+    v.where((-34,-34,4),(34,34,40),lambda X,Y,Z:(lambda n,h:(n>20.5)&(h>.78*n)&(n<36))(np.sqrt(X*X+Y*Y+Z*Z),X*o[0]+Y*o[1]+Z*o[2])&(np.hypot(X-o[0]*24,Y-o[1]*24)<17),None)    # nothing hangs before the way in
+    for k in range(14):
+        t=(k+.5)*math.tau/14; e=a*math.cos(t)+b*math.sin(t); q=math.radians(55); p=(o*math.cos(q)+e*math.sin(q))*(R+.2); L=7.5 if k%2 else 11
+        for j in range(60): z=j/59; v.ball(p+o*L*(z-.25*z*z)+e*L*(.55*z-.75*z*z),1.5*(1-z)**.75+.26,'mag' if z>.95 else 'bone' if z>.22 else 'c4' if z<.16 else 'vein')
+    rt=np.random.RandomState(21)
+    for k in range(16):
+        t=k*2.4; p=np.array((math.cos(t)*(4+k*.62),-14.5+.028*(4+k*.62)**2,-2+math.sin(t)*(3+k*.45))); L=rt.uniform(9,21); w=rt.uniform(0,6)
+        for j in range(int(L*3)): z=j/(L*3); q=p+np.array((math.sin(w+z*5)*2.2*z+p[0]*.25*z,-L*z,math.cos(w+z*4)*1.8*z)); v.ball(q,.62-.3*z,'vein' if j%11==10 else 'c4' if k%2 else 'c2')
+        v.ball(q,.8,'mag' if k%2 else 'vein')
     person(v,-4.5,-7.5,9.5); being(v,5.2,-7.5,9.3)
     def edge(X,Y):
         a=np.arctan2(Y/.80,X); d=np.hypot(X,Y/.80); return d/(50*(1+.10*np.sin(a*3+1)+.09*np.sin(a*7)+.10*np.abs(np.sin(a*5.5+.6))**3+.05*np.sin(a*17)))
@@ -88,15 +109,12 @@ def ship(kind):
         a=k*.419+rr.uniform(-.12,.12); p=np.array((math.cos(a)*49,math.sin(a)*39,zr)); 
         for j in range(3): q=p+np.array((math.cos(a+rr.uniform(-.7,.7))*rr.uniform(4,8),math.sin(a+rr.uniform(-.7,.7))*rr.uniform(3,7),0)); v.line(p,q,.5-.12*j,'rim'); p=q
     r=np.random.RandomState(5)
-    if kind=='belt':
+    if True:
         for _ in range(60):
             c=r.uniform((-72,-46,-42),(72,48,26)); q=r.uniform(.8,3.6)
-            if math.hypot(c[0],c[1]*1.1)<40: continue
-            v.where(c-q*1.3,c+q*1.3,lambda X,Y,Z:np.sqrt((X-c[0])**2+((Y-c[1])*1.3)**2+(Z-c[2])**2)<q*(1+.2*np.sin(X*1.7+Y)*np.cos(Z*1.5)),('crust','crustd','crustt')[r.randint(3)])
-            if r.rand()<.4: v.ball(c+(q*.6,q*.3,q*.5),q*.4,'ore')
-    else:
-        v.where((-74,-48,-44),(74,-22,44),lambda X,Y,Z:(Y<-30-(X/30)**2*1.4-(Z/20)**2*1.6+1.6*np.sin(X*.23)*np.cos(Z*.3))&(Y>-47+((X/60)**2+(Z/36)**2)*9),'end')
-        for x,z,h in((-58,-34,26),(60,-36,34),(-34,-40,40)): v.cyl((x,-44,z),3.5,h+8,'obs'); v.ball((x,h-34,z),1.4,'mag')
+            if math.hypot(c[0],c[1]*1.1)<40 or abs(c[0])<30 and c[1]>24: continue
+            v.where(c-q*1.3,c+q*1.3,lambda X,Y,Z:np.sqrt((X-c[0])**2+((Y-c[1])*1.3)**2+(Z-c[2])**2)<q*(1+.2*np.sin(X*1.7+Y)*np.cos(Z*1.5)),(('crust','crustd','crustt') if kind=='belt' else ('end',)*3)[r.randint(3)])
+            if r.rand()<.4 and kind=='belt': v.ball(c+(q*.6,q*.3,q*.5),q*.4,'ore')
     for _ in range(70):
         a=r.uniform(0,6.28); c=np.array((math.cos(a)*r.uniform(8,20),math.sin(a)*r.uniform(8,20),r.uniform(17,30))); q=r.uniform(.25,.8); v.box(*c,*(c+q),C[r.randint(6)] if r.rand()>.12 else 'vein')
     return v

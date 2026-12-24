@@ -3,7 +3,7 @@ usage: python check.py   (after gen.py)"""
 import json, os, re, sys, zipfile, glob
 R = 'src/main/resources/'; A = R + 'assets/ironstar/'; D = R + 'data/'; bad = []
 src = open('src/main/java/com/daworld/ironstar/Reg.java', encoding='utf-8').read(); src3 = open('src/main/java/com/daworld/ironstar/Reg3.java', encoding='utf-8').read() + open('src/main/java/com/daworld/ironstar/Reg4.java', encoding='utf-8').read() + open('src/main/java/com/daworld/ironstar/Reg5.java', encoding='utf-8').read() + open('src/main/java/com/daworld/ironstar/Reg6.java', encoding='utf-8').read() + open('src/main/java/com/daworld/ironstar/Reg7.java', encoding='utf-8').read(); WK = list(json.load(open(R + 'works.json'))); java = '\n'.join(open(f, encoding='utf-8').read() for f in glob.glob('src/main/java/**/*.java', recursive=True))
-jar = zipfile.ZipFile(next(p for p in sys.argv[1:] + ['C:/Users/bradf/.starbore-build/moddev/artifacts/neoforge-21.1.268-client-extra-aka-minecraft-resources.jar'] if os.path.exists(p))); van = set(jar.namelist())
+jar = zipfile.ZipFile(next(p for p in sys.argv[1:] + [__import__('os').path.expanduser('~/.starbore-build/moddev/artifacts/neoforge-21.1.268-client-extra-aka-minecraft-resources.jar')] if os.path.exists(p))); van = set(jar.namelist())
 # ---- what the code registers
 M = re.search(r'METALS = \{(.*?)\}', src)[1].replace('"', '').split(', '); F = re.search(r'FORMS = \{(.*?)\}', src)[1].replace('"', '').split(', '); ST = re.findall(r'\{"(\w+)", "(\w+)"\}', re.search(r'STONES = \{(.*)\};', src)[1])
 blocks = set(re.findall(r'(?:block|BLOCKS\.register)\("(\w+)"[,)]', src + src3)) | set(WK) | {w + '_shell' for w in WK} | {m + s for m in M for s in re.findall(r'block\(m \+ "(\w+)"', src)} | {b for b, _ in ST} | {p + r for _, r in ST for p in ('polished_', 'cracked_')} | {r + s for _, r in ST for s in ('_stairs', '_slab', '_wall')}
@@ -68,7 +68,7 @@ for f in glob.glob(A + 'textures/*/*.png'):
 SW = json.load(open('../machines-mod/src/main/resources/assets/starwrought/lang/en_us.json', encoding='utf-8'))
 known = lambda i: i[9:] in items if i.startswith('ironstar:') else any(f'{k}.starwrought.{i[12:]}' in SW for k in ('item', 'block')) if i.startswith('starwrought:') else f'assets/minecraft/models/item/{i[10:]}.json' in van
 tags = {(p.split('/')[2], p.split('/')[0] + ':' + '/'.join(p.split('/')[3:])[:-5]) for p in (os.path.relpath(f, D).replace('\\', '/') for f in glob.glob(D + '**/tags/**/*.json', recursive=True))}
-nf = zipfile.ZipFile(next(iter(glob.glob('C:/Users/bradf/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/21.1.268/*/neoforge-21.1.268-universal.jar')))).namelist(); mc = [n for n in van if n.startswith('data/')]
+nf = zipfile.ZipFile(next(iter(glob.glob(__import__('os').path.expanduser('~/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/21.1.268/*/neoforge-21.1.268-universal.jar'))))).namelist(); mc = [n for n in van if n.startswith('data/')]
 for n in nf + mc:
     m = re.match(r'data/([^/]+)/tags/([^/]+)/(.*)\.json$', n)
     if m: tags.add((m[2], f'{m[1]}:{m[3]}'))

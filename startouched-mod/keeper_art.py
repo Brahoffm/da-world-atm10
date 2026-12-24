@@ -38,7 +38,7 @@ class Model:
             r = r0 + (r1 - r0) * (k + .5) / parts; c = p + d * L * (k + .5) / parts; h = L / parts / 2 + .012
             for u, v in ((1, .62), (.62, 1)): s.box(b, c, (r * u, h, r * v * flat), m, (-a, 0, -z))
 def build(out):
-    M = Model(); B = M.bone; B('root', (0, 0, 0)); B('body', (0, 1.6, 0), 'root'); B('head', (0, 2.95, 0), 'body'); B('crown', (0, 3.6, -.12), 'head'); B('star', (0, 2.2, .4), 'body')
+    M = Model(); B = M.bone; B('root', (0, 0, 0)); B('body', (0, 1.6, 0), 'root'); B('neck', (0, 2.95, 0), 'body'); B('head', (0, 2.95, 0), 'neck'); B('crown', (0, 3.6, -.12), 'head'); B('star', (0, 2.2, .4), 'body')
     M.limb('body', (0, 1.45, 0), (0, 2.35, 0), .27, .5, 'b1', 4, .8); M.limb('body', (0, 2.32, 0), (0, 2.78, 0), .5, .2, 'b1', 3, .8); M.limb('body', (0, 2.7, 0), (0, 3.05, .04), .13, .12, 'b2', 1); M.limb('body', (0, 1.6, 0), (0, .8, 0), .24, .08, 'b2', 3)
     # the robe: nine strips that hang free and end in loose shards
     for k in range(9):
@@ -88,6 +88,6 @@ def build(out):
         'arm_lr': {'rotation': keys(R, lambda t: (28 + 3 * S(t * 2), 26, 0))}, 'arm_ll': {'rotation': keys(R, lambda t: (28 + 3 * S(t * 2 + 1), -26, 0))}, 'gem_ur': {'rotation': {'0.0': [0, 0, 0], '4.0': [0, 1080, 0]}, 'position': keys(R, lambda t: (0, 3 + S(t * 2), 0))}, 'gem_ul': {'rotation': {'0.0': [0, 0, 0], '4.0': [0, -1080, 0]}, 'position': keys(R, lambda t: (0, 3 + S(t * 2), 0))}}
     for k in range(5): a = math.radians(90 + (k - 2) * 24); rite[f'crown{k}'] = {'position': keys(R, lambda t, a=a, k=k: (-math.cos(a) * (3 + S(t * 2 + k)), math.sin(a) * (3 + S(t * 2 + k)), 0))}
     for k in range(9): a = math.radians(k * 40 + 10); rite[f'strip{k}'] = {'rotation': keys(R, lambda t, a=a, k=k: (S(a) * (16 + 5 * S(t * 3 + k)), 0, math.cos(a) * (16 + 5 * S(t * 3 + k))))}
-    nod = {'head': {'rotation': {'0.0': [0, 0, 0], '0.3': [16, 0, 0], '0.7': [12, 0, 0], '1.1': [0, 0, 0]}}, 'arm_lr': {'rotation': {'0.0': [0, 0, 0], '0.4': [16, 14, 0], '0.9': [16, 14, 0], '1.4': [0, 0, 0]}}}
+    nod = {'neck': {'rotation': {'0.0': [0, 0, 0], '0.3': [16, 0, 0], '0.7': [12, 0, 0], '1.1': [0, 0, 0]}}, 'arm_lr': {'rotation': {'0.0': [0, 0, 0], '0.4': [16, 14, 0], '0.9': [16, 14, 0], '1.4': [0, 0, 0]}}}
     json.dump({'format_version': '1.8.0', 'animations': {'idle': {'loop': True, 'animation_length': 8, 'bones': idle}, 'rite': {'loop': True, 'animation_length': R, 'bones': rite}, 'nod': {'animation_length': 1.4, 'bones': nod}}}, open(out['anim'], 'w', newline='\n'), separators=(',', ':')); print('keeper:', sum(len(b.get('cubes', [])) for b in M.bones), 'cubes,', len(M.bones), 'bones, texture used to row', M.cur[1] + M.cur[2])
     return M

@@ -2,6 +2,7 @@
 # Adds everything a player needs to join the Da World Inc. ATM10 server:
 #   - the Da World: Hollow Void mod (the Hollow Merchant, the rift bosses, the Void Ingot)
 #   - the Da World: Vault mod (the banks) Starwrought (the machines) and IronStar Industries (rigs, metals and the three giants)
+#   - Star Touched (alien ships, the Rift Forge and star-touched weapons)
 #   - Starhold (silos, drums, shuttle docks and conveyors)
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
 #   - the Da World title and loading screens (the Esc menu, the Da World Menu and its ; key are in the mod)
@@ -19,7 +20,7 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.9'
+$PackVersion = '2.10'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -32,9 +33,12 @@ $required = @(
     @{ Name = 'Starwrought 1.1.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.1.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/starwrought-1.1.0.jar';
        Sha512 = 'ea848a4e3c0092df36bb05585fc4e9f8af6806ffda90eeaf4e4fb3752c8f2499f1e3de410b34fdcab8c6715002adcd876430d56d27343eeddd2e0e8155b98446' },
-    @{ Name = 'IronStar Industries 0.4.0 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.4.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/ironstar-0.4.0.jar';
-       Sha512 = '9fb33cfc4c7da263157930ae89b7127942b55aa6c069e4a22a38891a86dd09c45a55624d9f9669100bf580ac899695f0416460a896bdc5349ac7d3dcd22eb5b8' },
+    @{ Name = 'IronStar Industries 0.4.1 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.4.1.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.10/ironstar-0.4.1.jar';
+       Sha512 = '0deea1d17118fd77d190a6af3673e7ad36344f022cdf5027ff8e547d4f73de215efd3b7fe5f54763e65834cb94fc2fd9f3fd332924dd08eef72231099fefaaae' },
+    @{ Name = 'Star Touched 0.1.0 (alien ships, the Rift Forge and star-touched weapons)'; Prefix = 'startouched-'; File = 'startouched-0.1.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.10/startouched-0.1.0.jar';
+       Sha512 = '217fc9ecd081dc1d0ddbacb983f56c58432268a819eb43343fb4af706c8553ef0e2fbcbf1cf19ee971ae1e1cde50be0964a1f566f6565defb8dd5a8c6b399a90' },
     @{ Name = 'Starhold 0.2.0 (silos, drums, shuttle docks and conveyors)'; Prefix = 'starhold-'; File = 'starhold-0.2.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.7/starhold-0.2.0.jar';
        Sha512 = 'e512c2b96447d56003c9ce7733d505b22179fa590d79a1607995bbaca47b374ac2886c71086cd70a01ee50cca72b9c1943a8aedd3ab40399ae12ec08b5f136d1' },

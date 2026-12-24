@@ -58,6 +58,9 @@ public final class Reg {
         for (String n : List.of("vein", "heartvein", "rift_edge")) HULL.put(n, block(n, () -> new Block(hull(MapColor.COLOR_CYAN).sound(SoundType.AMETHYST).lightLevel(s -> 13).emissiveRendering((s, l, p) -> true))));
         HULL.put("floor_vein", block("floor_vein", () -> new Block(hull(MapColor.COLOR_PURPLE).lightLevel(s -> 9))));
     }
+    /** the same, with corners missing: what makes the ship round */
+    public static final Map<String, DeferredBlock<CarvedBlock>> CARVED = new LinkedHashMap<>();
+    static { for (var e : HULL.entrySet()) if (!e.getKey().equals("floor_vein")) CARVED.put(e.getKey(), BLOCKS.register(e.getKey() + "_carved", () -> new CarvedBlock(e.getValue(), BlockBehaviour.Properties.ofFullCopy(e.getValue().get()).dropsLike(e.getValue().get())))); }
     /** the open rift behind the ship: light and no substance */
     public static final DeferredBlock<VeilBlock> VEIL = block("rift_veil", () -> new VeilBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).strength(8, 1200).noCollission().noOcclusion().sound(SoundType.AMETHYST).lightLevel(s -> 5).pushReaction(PushReaction.BLOCK).isValidSpawn((s, l, p, e) -> false)));
 

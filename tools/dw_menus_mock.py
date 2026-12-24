@@ -261,7 +261,7 @@ def dw_menu(t=0.0, hover=1, page="home", mouse=None, open_k=1.0):
     x = MX1 - 8
     s = "2"; x -= tw(s); text(base, x, MY0 + 9, s, GREEN); x -= 18; put(base, icon("experience_bottle"), x, MY0 + 5)
     s = "7"; x -= tw(s) + 6; text(base, x, MY0 + 9, s, GOLD_L); x -= 18; sigil(base, x, MY0 + 5)
-    s = "MinerZeldris"; x -= tw(s) + 8; text(base, x, MY0 + 9, s, WHITE); head(base, x - 11, MY0 + 9)
+    s = "Player"; x -= tw(s) + 8; text(base, x, MY0 + 9, s, WHITE); head(base, x - 11, MY0 + 9)
     d = ImageDraw.Draw(base)
     d.line([MX0 + 4, MY0 + 22, MX1 - 4, MY0 + 22], fill=GOLD_D)
     # left: travel
@@ -348,7 +348,7 @@ def bank(kind="personal"):
         r = math.radians(a + 10); d.line([dx, dy, dx + math.cos(r) * 6, dy + math.sin(r) * 6], fill=GOLD_D)
     d.ellipse([dx - 2, dy - 2, dx + 2, dy + 2], fill=GOLD_L)
     if kind == "personal":
-        text(base, X0 + 26, Y0 + 9, "Personal Bank", GOLD_L); text(base, X0 + 26 + tw("Personal Bank") + 6, Y0 + 9, "MinerZeldris", GRAY)
+        text(base, X0 + 26, Y0 + 9, "Personal Bank", GOLD_L); text(base, X0 + 26 + tw("Personal Bank") + 6, Y0 + 9, "Player", GRAY)
     else:
         text(base, X0 + 26, Y0 + 9, "Faction Vault", GOLD_L); text(base, X0 + 26 + tw("Faction Vault") + 6, Y0 + 9, "The Void Walkers", (120, 200, 255))
     s = "at the Vault"; text(base, X1 - 8 - tw(s), Y0 + 9, s, DIM)
@@ -396,7 +396,7 @@ def bank(kind="personal"):
     else:
         panel(base, PX0, GY, PX1, GY + 100, fill=COAL2, edge=GOLD_D)
         text(base, PX0 + 4, GY + 4, "Members 3/5", GOLD_L)
-        for i, (n, on) in enumerate([("MinerZeldris", 1), ("Nyx_", 1), ("Orion", 1), ("Kade", 0)]):
+        for i, (n, on) in enumerate([("Player", 1), ("Nyx_", 1), ("Orion", 1), ("Kade", 0)]):
             head(base, PX0 + 4, GY + 15 + i * 10); text(base, PX0 + 15, GY + 15 + i * 10, n, WHITE if on else DIM)
             d.point((PX1 - 6, GY + 18 + i * 10), fill=GREEN if on else (90, 90, 90))
         text(base, PX0 + 4, GY + 60, "Recent", GOLD_L)
@@ -442,7 +442,7 @@ def pause():
     text(base, X0 + 7, Y0 + 7, "Right now", ICEL)
     d = ImageDraw.Draw(base); d.line([X0 + 4, Y0 + 18, X1 - 4, Y0 + 18], fill=GOLD_D)
     text(base, X0 + 7, Y0 + 24, "Online 3/20", GOLD)
-    for i, n in enumerate(["MinerZeldris", "Nyx_", "Orion"]):
+    for i, n in enumerate(["Player", "Nyx_", "Orion"]):
         head(base, X0 + 7, Y0 + 35 + i * 10); text(base, X0 + 18, Y0 + 35 + i * 10, n, WHITE)
     text(base, X0 + 7, Y0 + 70, "Merchant", VIOL); text(base, X0 + 7, Y0 + 80, "Mushroom Hub", ICEL)
     text(base, X0 + 7, Y0 + 94, "Rift boss", (255, 170, 230)); text(base, X0 + 7, Y0 + 104, "The Devourer", ICEL)

@@ -91,8 +91,8 @@ POW = {m[0].lower(): (tuple(bytes.fromhex(m[1])), m[2]) for m in re.findall(r'\b
 n = 64; y, x = np.mgrid[0:n, 0:n] * math.tau / n
 def shimmer(k, m, c):
     r = rng(k); z = {'ZAP': np.exp(-(np.sin(x + 1.4 * np.sin(2 * y) + .7 * np.sin(5 * y)) / .16) ** 2) + .5 * np.exp(-(np.sin(2 * x - y + np.sin(3 * y)) / .12) ** 2), 'RISE': .5 + .5 * np.sin(y + 1.5 * np.sin(x) + np.sin(2 * x + y)), 'FACET': np.maximum(np.abs(np.sin(x + y)) ** 9, np.abs(np.sin(x - 2 * y)) ** 9), 'FALL': (.5 + .5 * np.cos(4 * x)) ** 4 * (.5 + .5 * np.sin(y + 2 * np.sin(x))), 'SWIRL': .5 + .5 * np.sin(2 * x + 2.2 * np.sin(y) + 2.2 * np.cos(x))}[m]
-    z = np.clip(z, 0, 1) ** 1.3 * .5 + .07; a = np.zeros((n, n, 4)); a[..., :3] = np.array(c, float) * z[..., None]
-    if c is RAIN: h = (x + y) % math.tau; a[..., :3] = np.stack([150 + 105 * np.sin(h + q) for q in (0, 2.1, 4.2)], -1) * z[..., None]
+    z = np.clip(z, 0, 1) ** 1.3 * .5 + .24; c = np.array(c, float); full = np.clip(c.max() - (c.max() - c) * (1 + 1.2 * (c.min() / c.max()) ** 2), 0, 255); a = np.zeros((n, n, 4)); a[..., :3] = full * z[..., None]    # never quite dark, and the pale metals told apart by a fuller colour
+    if k == 'awakened': h = (x + y) % math.tau; a[..., :3] = np.stack([150 + 105 * np.sin(h + q) for q in (0, 2.1, 4.2)], -1) * z[..., None]
     for _ in range(10): i, j = r.randint(0, n, 2); a[i, j, :3] = 230
     a[..., 3] = 255; save(A + f'textures/fx/shimmer/{k}.png', a); js(A + f'textures/fx/shimmer/{k}.png.mcmeta', {'texture': {'blur': True}})
 RAIN = (255, 255, 255)
@@ -118,10 +118,32 @@ for n, dye in dict(vein='cyan', heartvein='magenta', rift_edge='purple').items()
 plain('rift_veil', ['EVE', 'VOV', 'EVE'], dict(E='minecraft:ender_pearl', V=W + 'void_matter', O='minecraft:crying_obsidian'), 8)
 
 BLOCKS = [*HULL, 'pale_bone', *LIGHT, 'floor_vein', 'rift_veil']
+# the same blocks with corners missing, for the round parts of the ship: one model for each of the 254 shapes (bit x*4+y*2+z is a corner)
+CARVED = [*HULL, 'pale_bone', *LIGHT]
+def compact(p, o): os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8', newline='\n').write(json.dumps(o, separators=(',', ':')) + '\n')
+def carve(s):
+    on = lambda c: all(0 <= v <= 1 for v in c) and bool(s >> (c[0] * 4 + c[1] * 2 + c[2]) & 1); E = []
+    for ax, (neg, pos) in enumerate((('west', 'east'), ('down', 'up'), ('north', 'south'))):
+        u, w = [i for i in range(3) if i != ax]
+        for side, name in ((-1, neg), (1, pos)):
+            for d in (0, 1):
+                left = set()
+                for a in (0, 1):
+                    for b in (0, 1): c = [0] * 3; c[ax], c[u], c[w] = d, a, b; n = list(c); n[ax] += side; on(c) and not on(n) and left.add((a, b))
+                for du, dw in ((2, 2), (2, 1), (1, 2), (1, 1)):          # as few faces as will do
+                    for a in range(3 - du):
+                        for b in range(3 - dw):
+                            q = {(a + i, b + j) for i in range(du) for j in range(dw)}
+                            if q <= left: left -= q; f, t = [0] * 3, [0] * 3; f[ax], t[ax], f[u], t[u], f[w], t[w] = d * 8, d * 8 + 8, a * 8, (a + du) * 8, b * 8, (b + dw) * 8; E.append({'from': f, 'to': t, 'faces': {name: {'texture': '#all', **({'cullface': name} if d == (side > 0) else {})}}})
+    return E
+for s in range(1, 255): compact(A + f'models/block/carved/{s}.json', {'parent': 'block/block', 'textures': {'all': S + 'block/umbral_plate', 'particle': '#all'}, 'elements': carve(s)})
+for n in CARVED:
+    for s in range(1, 255): compact(A + f'models/block/carved/{n}/{s}.json', {'parent': S + f'block/carved/{s}', 'textures': {'all': S + 'block/' + n}})
+    compact(A + f'blockstates/{n}_carved.json', {'variants': {f'shape={s}': {'model': S + f'block/carved/{n}/{s}'} for s in range(1, 255)}})
 for b in BLOCKS + ['rift_forge']: js(D + f'{ID}/loot_table/blocks/{b}.json', {'type': 'minecraft:block', 'pools': [{'rolls': 1, 'entries': [{'type': 'minecraft:item', 'name': S + b}], 'conditions': [{'condition': 'minecraft:survives_explosion'}]}]})
 def tag(p, *v): js(D + p + '.json', {'values': list(v)})
 def may(i): return {'id': i, 'required': False}
-tag('minecraft/tags/block/mineable/pickaxe', *(S + b for b in BLOCKS + ['rift_forge'])); tag('minecraft/tags/block/needs_diamond_tool', *(S + b for b in BLOCKS + ['rift_forge'])); tag('minecraft/tags/block/dragon_immune', S + 'rift_forge'); tag('minecraft/tags/block/wither_immune', S + 'rift_forge'); tag('minecraft/tags/item/compasses', S + 'rift_compass')
+tag('minecraft/tags/block/mineable/pickaxe', *(S + b for b in BLOCKS + ['rift_forge'] + [n + '_carved' for n in CARVED])); tag('minecraft/tags/block/needs_diamond_tool', *(S + b for b in BLOCKS + ['rift_forge'] + [n + '_carved' for n in CARVED])); tag('minecraft/tags/block/dragon_immune', S + 'rift_forge'); tag('minecraft/tags/block/wither_immune', S + 'rift_forge'); tag('minecraft/tags/item/compasses', S + 'rift_compass')
 tag('c/tags/block/relocation_not_supported', S + 'rift_forge')
 tag(f'{ID}/tags/item/weapons', '#minecraft:swords', '#minecraft:axes', 'minecraft:trident', 'minecraft:mace', may('#c:tools/melee_weapon'), may('#c:tools/ranged_weapon'), may('#minecraft:enchantable/weapon'), may('#minecraft:enchantable/bow'), may('#minecraft:enchantable/crossbow'))
 tag(f'{ID}/tags/item/never', may('#c:shields'), may('#minecraft:enchantable/armor')); tag(f'{ID}/tags/item/relics', *(W + n for n in ('unmade_heart', 'devourer_fang', 'echo_mirror')))
@@ -131,7 +153,7 @@ for t in ('bypasses_cooldown', 'no_knockback', 'bypasses_armor'): tag(f'minecraf
 # ---------------------------------------------------------------- the world
 BELT = S + 'ship_belt'; END = S + 'ship_end'
 def ship(n, biomes, **k): js(D + f'{ID}/worldgen/structure/{n}.json', {'type': S + 'ship', 'biomes': biomes, 'spawn_overrides': {c: {'bounding_box': 'full', 'spawns': []} for c in ('monster',)}, 'step': 'top_layer_modification', 'terrain_adaptation': 'none', **k})
-tag(f'{ID}/tags/worldgen/biome/has_ship_belt', may('ironstar:shattered_belt')); tag(f'{ID}/tags/worldgen/biome/has_ship_end', '#minecraft:is_end'); ship('ship_belt', '#startouched:has_ship_belt', height=204, in_belt=True); ship('ship_end', '#startouched:has_ship_end', height=130, in_belt=False, away_from_middle=1100)
+tag(f'{ID}/tags/worldgen/biome/has_ship_belt', may('ironstar:shattered_belt')); tag(f'{ID}/tags/worldgen/biome/has_ship_end', '#minecraft:is_end'); ship('ship_belt', '#startouched:has_ship_belt', height=204, in_belt=True); ship('ship_end', '#startouched:has_ship_end', height=190, in_belt=False, away_from_middle=1100)
 tag(f'{ID}/tags/worldgen/structure/ships', BELT, END)
 for n, salt, sp in (('ship_belt', 516204377, 44), ('ship_end', 902113586, 48)): js(D + f'{ID}/worldgen/structure_set/{n}.json', {'structures': [{'structure': S + n, 'weight': 1}], 'placement': {'type': 'minecraft:random_spread', 'spacing': sp, 'separation': 22, 'salt': salt, **({'exclusion_zone': {'other_set': 'minecraft:end_cities', 'chunk_count': 7}} if n == 'ship_end' else {})}})
 

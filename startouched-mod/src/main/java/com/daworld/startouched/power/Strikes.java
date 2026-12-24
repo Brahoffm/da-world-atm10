@@ -26,6 +26,7 @@ import net.neoforged.bus.api.EventPriority;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.ItemAttributeModifierEvent;
 import net.neoforged.neoforge.event.enchanting.GetEnchantmentLevelEvent;
+import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
 import net.neoforged.neoforge.event.entity.living.*;
 import net.neoforged.neoforge.event.entity.player.*;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
@@ -51,7 +52,7 @@ public final class Strikes {
         bus.addListener(EventPriority.LOWEST, Strikes::attributes); bus.addListener(Strikes::luck); bus.addListener((AttackEntityEvent e) -> { if (!e.getEntity().level().isClientSide) { State s = state(e.getEntity()); s.strong = e.getEntity().getAttackStrengthScale(.5f) > .8f; s.crit = false; } });
         bus.addListener(EventPriority.LOW, Strikes::crit); bus.addListener(EventPriority.LOW, Strikes::incoming); bus.addListener(Strikes::hit); bus.addListener(Strikes::killed); bus.addListener(Strikes::drops);
         bus.addListener((LivingExperienceDropEvent e) -> { Touch t = e.getAttackingPlayer() == null ? null : Touch.of(e.getAttackingPlayer().getMainHandItem()); int n = t == null ? 0 : t.level(Power.GOLD); if (n > 0) e.setDroppedExperience((int) Math.round(e.getDroppedExperience() * (1 + Power.GOLD.share(n, 0)))); });
-        bus.addListener(Strikes::use); bus.addListener(Strikes::draw); bus.addListener((PlayerTickEvent.Post e) -> { if (e.getEntity() instanceof ServerPlayer p) tick(p); }); bus.addListener(Strikes::world);
+        bus.addListener(Strikes::use); bus.addListener(Strikes::draw); bus.addListener((PlayerTickEvent.Post e) -> { if (e.getEntity() instanceof ServerPlayer p) tick(p); }); bus.addListener(Strikes::world); bus.addListener(Strikes::shot);
         bus.addListener((PlayerEvent.PlayerLoggedOutEvent e) -> STATES.remove(e.getEntity().getUUID())); bus.addListener((ServerStoppedEvent e) -> { STATES.clear(); CLOUDS.clear(); RUST.clear(); });
     }
 
@@ -59,12 +60,18 @@ public final class Strikes {
     private static void attributes(ItemAttributeModifierEvent e) {
         Touch t = Touch.of(e.getItemStack()); if (t == null) return; var g = EquipmentSlotGroup.MAINHAND; double hit = Touch.own(e.getModifiers(), Attributes.ATTACK_DAMAGE), pace = 4 + Touch.own(e.getModifiers(), Attributes.ATTACK_SPEED); int n;
         if (hit > 0) add(e, Attributes.ATTACK_DAMAGE, (1 + hit) * StarTouched.damage(t.count(), t.awakened())); if (hit > 0 && pace > 0) add(e, Attributes.ATTACK_SPEED, pace * StarTouched.speed(t.count()));
-        if ((n = t.level(Power.TIN)) > 0) add(e, Attributes.ENTITY_INTERACTION_RANGE, Power.TIN.at(n, 0));
+        if ((n = t.level(Power.TIN)) > 0 && !Touch.ranged(e.getItemStack())) add(e, Attributes.ENTITY_INTERACTION_RANGE, Power.TIN.at(n, 0));
         if ((n = t.level(Power.ALUMINUM)) > 0) e.addModifier(Attributes.MOVEMENT_SPEED, new AttributeModifier(ID, Power.ALUMINUM.share(n, 0), AttributeModifier.Operation.ADD_MULTIPLIED_BASE), g);
         if ((n = t.level(Power.NETHERITE)) > 0) { add(e, Attributes.ARMOR, Power.NETHERITE.at(n, 0)); add(e, Attributes.KNOCKBACK_RESISTANCE, Power.NETHERITE.at(n, 1) / 100); }
     }
     private static void add(ItemAttributeModifierEvent e, net.minecraft.core.Holder<Attribute> a, double v) { if (v != 0) e.addModifier(a, new AttributeModifier(ID, Math.round(v * 100) / 100., AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND); }
     private static void luck(GetEnchantmentLevelEvent e) { Touch t = Touch.of(e.getStack()); int n = t == null ? 0 : t.level(Power.EMERALD); if (n > 0 && e.isTargetting(Enchantments.LOOTING)) e.getHolder(Enchantments.LOOTING).ifPresent(h -> e.getEnchantments().set(h, e.getEnchantments().getLevel(h) + n)); }
+
+    /** Long Arm on a bow: its shots leave faster. Marked, since a shot joins a world again when it goes through a portal */
+    private static void shot(EntityJoinLevelEvent e) {
+        if (e.getLevel().isClientSide || e.loadedFromDisk() || !(e.getEntity() instanceof Projectile a) || !(a.getOwner() instanceof Player) || a.getWeaponItem() == null || !Touch.ranged(a.getWeaponItem())) return; Touch t = Touch.of(a.getWeaponItem()); int n = t == null ? 0 : t.level(Power.TIN); String mark = ID.toString();
+        if (n == 0 || a.getPersistentData().getBoolean(mark)) return; a.getPersistentData().putBoolean(mark, true); a.setDeltaMovement(a.getDeltaMovement().scale(1 + Power.TIN.share(n, 1)));
+    }
 
     // ---- a hit
     /** the weapon a player hit with, by hand or from afar */
