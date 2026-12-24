@@ -57,6 +57,8 @@ final class DevWonders {
             MachineBE s = place(p, o.offset(5, 0, 8), Reg.SIEVE.get()); s.items.setStackInSlot(0, new ItemStack(Items.COBBLESTONE, 64));
         }));
         at(1, () -> look(0, 1.2, 1, -.5, .6, 6)); at(260, () -> shot("c01_blocks"));
+        if ("rest".equals(System.getProperty("starwrought.showcaseMode"))) { rest(mc); return; }
+        if ("book".equals(System.getProperty("starwrought.showcaseMode"))) { power(); book(mc); return; }
         double[] X = {-4.5, -1.5, 1.5, 4.5}; String[] N = {"cell", "drum", "crate", "rune"};
         for (int k = 0; k < 4; k++) { int i = k; at(1, () -> look(X[i] + .7, -.3, 4.6, X[i], .7, 6.5)); at(25, () -> shot("c02_" + N[i] + "_a")); at(12, () -> shot("c02_" + N[i] + "_b")); }
         at(5, () -> server(p -> {
@@ -103,5 +105,79 @@ final class DevWonders {
             at(140, () -> { shot("c10_" + b + "_done"); server(p -> { Map<String, Integer> has = new TreeMap<>(); for (ItemStack s : p.getInventory().items) if (!s.isEmpty()) has.merge(BuiltInRegistries.ITEM.getKey(s.getItem()).toString(), s.getCount(), Integer::sum); log("after {}: {}", b, has); int rel = has.getOrDefault(BuiltInRegistries.ITEM.getKey(b.equals("unmade") ? Reg.HEART.get() : b.equals("devourer") ? Reg.FANG.get() : Reg.MIRROR.get()).toString(), 0); ok(rel == 2, rel + " relics with Looting V"); ok(has.getOrDefault("dwquests:hollow_mark", 0) == 1, "a Hollow Mark"); }); });
         }
         at(40, () -> { log("DONE"); mc.stop(); });
+    }
+    /** mode "rest": power into other mods' blocks, the Unmade fought to its end, Oru making a star by its button, and every recipe of the pack in a file */
+    private static void rest(Minecraft mc) {
+        power(); others(mc);
+    }
+    private static void power() {
+        String[] B = {"mekanism:basic_energy_cube", "mekanism:ultimate_energy_cube", "mekanism:enrichment_chamber", "powah:energy_cell_starter", "powah:energy_cell_nitro", "immersiveengineering:capacitor_lv", "industrialforegoing:common_black_hole_unit", "oritech:small_storage_block", "enderio:basic_capacitor_bank", "fluxnetworks:flux_plug"};
+        at(5, () -> server(p -> { p.setGameMode(GameType.CREATIVE); p.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY); for (int k = 0; k < B.length; k++) { var at = o.offset(-9 + k * 3, 0, 14); p.serverLevel().setBlock(at, Reg.ENDLESS_CELL.get().defaultBlockState(), 3);
+            for (int n = 0; n < 2; n++) { ItemStack i = item(B[k], 1); if (i.isEmpty()) { log("no block {}", B[k]); break; } BlockPos to = n == 0 ? at.above() : at.south(); p.setItemInHand(InteractionHand.MAIN_HAND, i); var r = p.gameMode.useItemOn(p, p.serverLevel(), i, InteractionHand.MAIN_HAND, new BlockHitResult(at.getCenter(), n == 0 ? Direction.UP : Direction.SOUTH, at, false)); if (p.serverLevel().getBlockState(to).isAir()) log("{} was not placed: {}", B[k], r); } } }));
+        at(60, () -> server(p -> { for (int k = 0; k < B.length; k++) for (int n = 0; n < 2; n++) { var at = o.offset(-9 + k * 3, 0, 14); BlockPos to = n == 0 ? at.above() : at.south(); StringBuilder t = new StringBuilder(); for (Direction d : Direction.values()) { var e = p.serverLevel().getCapability(Capabilities.EnergyStorage.BLOCK, to, d); t.append(' ').append(d).append(e == null ? ":closed" : ":" + e.getEnergyStored() + "/" + e.getMaxEnergyStored() + (e.canReceive() ? "+" : "")); } log("POWER {} {}:{}", B[k], n == 0 ? "on top" : "beside", t); } }));
+        at(5, () -> look(3, 4, 6, 3, 0, 14)); at(40, () -> shot("d01_power"));
+    }
+    private static void others(Minecraft mc) {
+        at(5, () -> server(p -> { try {
+            var k = BuiltInRegistries.ENTITY_TYPE.get(id("startouched:keeper")).create(p.serverLevel()); k.moveTo(o.getX() + 20.5, o.getY(), o.getZ() + 5.5, 180, 0); p.serverLevel().addFreshEntity(k); p.teleportTo(p.serverLevel(), o.getX() + 20.5, o.getY(), o.getZ() + 1.5, 0, 0);
+            Class<?> st = Class.forName("com.daworld.startouched.oru.Story"), ta = Class.forName("com.daworld.startouched.oru.Talk"); Object s = st.getMethod("of", net.minecraft.world.entity.player.Player.class).invoke(null, p); st.getField("step").setInt(s, st.getField("DONE").getInt(null)); p.getInventory().clearContent(); p.setGameMode(GameType.SURVIVAL); p.getInventory().add(item("starwrought:rift_essence", 9)); p.getInventory().add(item("starwrought:star_core", 16)); for (int n = 0; n < 4; n++) p.getInventory().add(item("starwrought:soul", 64));
+            ta.getMethod("open", ServerPlayer.class, k.getClass()).invoke(null, p, k); } catch (Exception x) { Starwrought.LOG.error("TOUR FAILED Oru", x); } }));
+        at(160, () -> { shot("d02_oru_before"); mc.options.hideGui = true; if (mc.screen != null) mc.screen.mouseClicked(387, 196, 0); });
+        at(60, () -> { shot("d02_oru_making"); if (mc.screen != null) mc.setScreen(null); });
+        at(40, () -> shot("d02_oru_making2"));
+        at(260, () -> server(p -> { Map<String, Integer> has = new TreeMap<>(); for (ItemStack s : p.getInventory().items) if (!s.isEmpty()) has.merge(BuiltInRegistries.ITEM.getKey(s.getItem()).toString(), s.getCount(), Integer::sum); ok(has.equals(Map.of("starwrought:rift_essence", 1, "startouched:star_of_the_sereth", 1)), "Oru made a star for what it costs: " + has); }));
+        ResourceKey<Level> hollow = ResourceKey.create(Registries.DIMENSION, id("dwquests:the_hollow"));
+        at(20, () -> server(p -> { p.server.getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), "hollowrift reset"); p.getInventory().clearContent(); p.teleportTo(p.server.getLevel(hollow), .5, 65, -12.5, 0, 0); p.getInventory().selected = 0; p.setItemInHand(InteractionHand.MAIN_HAND, item("dwquests:call_unmade", 1)); }));
+        at(60, () -> server(p -> p.teleportTo(p.serverLevel(), .5, 65, -12.5, 0, 0))); at(20, () -> { mc.options.hideGui = false; mc.player.getInventory().selected = 0; log("calls: {}", mc.gameMode.useItem(mc.player, InteractionHand.MAIN_HAND)); });
+        at(300, () -> server(p -> { ItemStack s = new ItemStack(Items.NETHERITE_SWORD); s.enchant(p.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.LOOTING), 5); p.setItemInHand(InteractionHand.MAIN_HAND, s); }));
+        for (int k = 0; k < 90; k++) { int n = k; at(10, () -> { if (n == 45) shot("d03_unmade"); server(p -> { p.setHealth(20); p.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.DAMAGE_RESISTANCE, 400, 4)); List<LivingEntity> all = p.serverLevel().getEntitiesOfClass(LivingEntity.class, new AABB(new BlockPos(0, 65, 0)).inflate(60), x -> x.isAlive() && BuiltInRegistries.ENTITY_TYPE.getKey(x.getType()).toString().startsWith("dwquests:unmade")); if (n % 10 == 0) log("alive: {}", all.stream().map(x -> x.getType().toShortString() + " " + (int) x.getHealth()).toList());
+            for (LivingEntity x : all) { x.invulnerableTime = 0; x.hurt(p.damageSources().playerAttack(p), 1_000_000); } }); }); }
+        at(20, () -> { shot("d03_unmade_done"); server(p -> { int r = p.getInventory().countItem(Reg.HEART.get()), m = p.getInventory().countItem(item("dwquests:hollow_mark", 1).getItem()); ok(r == 2 && m == 1, "the Unmade left " + r + " hearts and " + m + " Mark"); }); });
+        at(20, () -> server(p -> { int n = 0, bad = 0; var ops = p.registryAccess().createSerializationContext(com.mojang.serialization.JsonOps.INSTANCE); try (var w = java.nio.file.Files.newBufferedWriter(p.server.getServerDirectory().resolve("recipes_dump.jsonl"))) {
+            for (var r : p.server.getRecipeManager().getRecipes()) { String out = ""; try { ItemStack i = r.value().getResultItem(p.registryAccess()); out = i.isEmpty() ? "" : BuiltInRegistries.ITEM.getKey(i.getItem()) + " " + i.getCount(); } catch (Exception | LinkageError x) { } String j = "null"; try { var e = net.minecraft.world.item.crafting.Recipe.CODEC.encodeStart(ops, r.value()).result(); if (e.isPresent()) j = e.get().toString(); else bad++; } catch (Exception | LinkageError x) { bad++; } w.write("{\"id\":\"" + r.id() + "\",\"out\":\"" + out + "\",\"r\":" + j + "}\n"); n++; } } catch (java.io.IOException x) { Starwrought.LOG.error("TOUR FAILED dump", x); } log("{} recipes written, {} without their parts", n, bad); }));
+        at(40, () -> { log("DONE"); mc.stop(); });
+    }
+    // ---- mode "book": Chapters 3 and 4 in the quest book. Every quest is done as a player would, by holding what it asks for
+    private static final String[] CHAPTERS = {"74F1222CD8518B11", "54C16A818A88AA6C"};
+    private static Object call(Object on, String name, Object... a) throws ReflectiveOperationException {
+        ReflectiveOperationException last = new NoSuchMethodException(name); Class<?> c = on instanceof Class<?> k ? k : on.getClass();
+        for (var m : c.getMethods()) if (m.getName().equals(name) && m.getParameterCount() == a.length) { try { return m.invoke(on instanceof Class<?> ? null : on, a); } catch (IllegalArgumentException wrong) { last = new NoSuchMethodException(name + " for these"); } }
+        throw last;
+    }
+    private static Object file(boolean client) throws ReflectiveOperationException { return client ? call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "getInstance") : Class.forName("dev.ftb.mods.ftbquests.quest.ServerQuestFile").getField("INSTANCE").get(null); }
+    private static List<?> quests(String chapter, boolean client) throws ReflectiveOperationException { return List.copyOf((java.util.Collection<?>) call(call(file(client), "getChapter", Long.parseLong(chapter, 16)), "getQuests")); }
+    private static String title(Object q) { try { return ((net.minecraft.network.chat.Component) call(q, "getTitle")).getString(); } catch (ReflectiveOperationException e) { return e.toString(); } }
+    private interface Job { void run() throws Exception; }
+    private static Runnable safe(String what, Job j) { return () -> { try { j.run(); } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED {}", what, e); } }; }
+    private static Object gui;
+    private static void look(String shot) {
+        for (int c = 0; c < 2; c++) { int n = c; at(10, safe("open", () -> { gui = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "openGui"); })); at(15, safe("chapter", () -> call(gui, "selectChapter", call(file(true), "getChapter", Long.parseLong(CHAPTERS[n], 16)))));
+            at(20, () -> shot("q" + (n + 3) + shot)); at(5, safe("middle", () -> call(gui.getClass().getField("questPanel").get(gui), "scrollTo", 0d, n == 0 ? -1.5 : 1d))); at(20, () -> shot("q" + (n + 3) + shot + "_far")); }
+        at(5, () -> Minecraft.getInstance().setScreen(null));
+    }
+    private static void book(Minecraft mc) {
+        at(5, () -> { mc.options.hideGui = false; mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(2); mc.resizeDisplay(); });
+        at(40, safe("list", () -> { for (Object g : (List<?>) call(file(true), "getChapterGroups")) { StringBuilder t = new StringBuilder(); for (Object c : (List<?>) call(g, "getChapters")) t.append(" [").append(title(c)).append(']'); if (t.toString().contains("Chapter") || t.toString().contains("IronStar")) log("section '{}':{}", title(g), t); } }));
+        look("_new");
+        at(5, () -> server(p -> { p.setGameMode(GameType.SURVIVAL); p.getInventory().clearContent(); try { Class<?> c = file(false).getClass(); while (true) try { var f = c.getDeclaredField("detectionDelay"); f.setAccessible(true); log("the book looks every {} ticks, here every 5", f.getInt(file(false))); f.setInt(file(false), 5); break; } catch (NoSuchFieldException e) { c = c.getSuperclass(); } } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED delay", e); } }));
+        at(20, safe("plan", () -> {
+            for (String c : CHAPTERS) { int size = quests(c, true).size(); for (int k = 0; k < size; k++) { int n = k; boolean[] had = {false};
+                at(3, () -> server(p -> { try { Object q = quests(c, false).get(n), team = call(file(false), "getOrCreateTeamData", p); had[0] = (boolean) call(team, "isCompleted", q); if (had[0]) log("done before its turn: {}", title(q)); if (!(boolean) call(team, "canStartTasks", q)) log("FAILED can't start: {}", title(q));
+                    p.getInventory().clearContent();
+                    for (Object t : (java.util.Collection<?>) call(q, "getTasks")) switch (t.getClass().getSimpleName()) {
+                        case "ItemTask" -> { ItemStack i = (ItemStack) call(t, "getItemStack"); if (i.isEmpty() || BuiltInRegistries.ITEM.getKey(i.getItem()).toString().contains("missing")) log("FAILED no item in {}", title(q)); for (long left = (long) call(t, "getMaxProgress"); left > 0; left -= i.getMaxStackSize()) p.getInventory().add(i.copyWithCount((int) Math.min(left, i.getMaxStackSize()))); }
+                        case "AdvancementTask" -> { var f = t.getClass().getDeclaredField("advancement"); f.setAccessible(true); p.server.getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), "advancement grant @s only " + f.get(t)); }
+                        default -> call(team, "setProgress", t, 1L); }
+                } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED quest {}", n, e); } }));
+                at(24, () -> server(p -> { try { Object q = quests(c, false).get(n); if (!(boolean) call(call(file(false), "getOrCreateTeamData", p), "isCompleted", q)) log("FAILED not done: {} holding {}", title(q), p.getInventory().items.stream().filter(x -> !x.isEmpty()).toList()); } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED quest {}", n, e); } })); } }
+            at(20, () -> server(p -> { try { Object team = call(file(false), "getOrCreateTeamData", p); for (String c : CHAPTERS) { int done = 0, gifts = 0, bad = 0; for (Object q : quests(c, false)) { if ((boolean) call(team, "isCompleted", q)) done++;
+                for (Object r : (java.util.Collection<?>) call(q, "getRewards")) { p.getInventory().clearContent(); int xp = p.totalExperience; call(team, "claimReward", p, r, false); gifts++; if (p.getInventory().isEmpty() && p.totalExperience == xp) { bad++; log("FAILED empty reward in {}", title(q)); } } }
+                ok(done == quests(c, false).size() && bad == 0, "chapter " + c + ": " + done + " of " + quests(c, false).size() + " done, " + gifts + " rewards"); } } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED rewards", e); } }));
+            look("_done");
+            at(10, safe("open", () -> { gui = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "openGui"); call(gui, "selectChapter", call(file(true), "getChapter", Long.parseLong(CHAPTERS[0], 16))); }));
+            for (String w : new String[]{"0:Cosmic Black Hole", "0:Twice the spoils", "0:Fallen Core", "0:Spike", "1:Unmaker", "1:Not for sale"}) {
+                at(5, safe("view " + w, () -> { boolean found = false; for (Object q : quests(CHAPTERS[w.charAt(0) - '0'], true)) if (title(q).contains(w.substring(2))) { call(gui, "selectChapter", call(q, "getChapter")); call(gui, "viewQuest", q); found = true; } if (!found) log("no quest called {}", w); })); at(20, () -> shot("q_page_" + w.replaceAll("[^A-Za-z0-9]", "").toLowerCase())); }
+            at(10, () -> { log("DONE"); mc.stop(); });
+        }));
     }
 }

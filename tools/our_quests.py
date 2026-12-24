@@ -1,4 +1,5 @@
-"""Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void.
+"""Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void, Star Touched.
+Chapters 3 and 4 of the main questline are in main_quests.py.
 Our own files, next to the pack's chapters, never one of theirs; only chapter_groups.snbt is the pack's list of sections, with ours put first.
 Run from the repo root. Writes server/config/ftbquests/quests/chapters/<mod>.snbt and .../lang/en_us/chapters/<mod>.snbt.
 The pack's FTB Quests Lang Splitter merges the second one into the names by itself when the server starts.
@@ -161,13 +162,20 @@ def ironstar():
         Q[n] = (*at[n], [up[n] or 'book'], 'adv:ironstar:' + n if code else list(a['criteria']), STAGES[k][2] * (2 if goal else 1), GIFTS.get(n, []), t, text, 'gear' if n in first else 'big' if goal else '', a['display']['icon']['id'])
     assert set(GIFTS) <= set(Q) and len(at) == len(A); return Q
 
-def write(mod, title, icon, Q, order, extra=None):
-    ids = set(); P = mod + '/'
+def pictures(images, new):
+    """images behind the quests: (texture, x, y, width, height)"""
+    if not images: return []
+    out = ['\timages: [']
+    for n, (t, x, y, w, h) in enumerate(images): out += ['\t\t{', f'\t\t\theight: {float(h)}d', f'\t\t\tid: "{new("image" + str(n))}"', f'\t\t\timage: "{t}"', '\t\t\torder: -1', '\t\t\trotation: 0.0d', f'\t\t\twidth: {float(w)}d', f'\t\t\tx: {float(x)}d', f'\t\t\ty: {float(y)}d', '\t\t}']
+    return out + ['\t]']
+
+def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images=()):
+    base = base or mod; ids = set(); P = mod + '/'
     def item(i):
-        i = i if ':' in i else f'{mod}:{i}'; m, n = i.split(':'); assert m not in KNOWN or f'{m}.{n}' in KNOWN[m], i; return i
+        i = i if ':' in i else f'{base}:{i}'; m, n = i.split(':'); assert m not in KNOWN or f'{m}.{n}' in KNOWN[m], i; return i
     def stack(i): return f'{{ count: 1, id: "{item(i)}" }}'
     def new(s): u = uid(P + s); assert u not in ids, s; ids.add(u); return u
-    c = ['{', f'\tautofocus_id: "{uid(P + next(iter(Q)))}"', '\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: "{mod}"', f'\tgroup: "{GROUP}"', f'\ticon: {{ id: "{item(icon)}" }}', f'\tid: "{new("chapter")}"', f'\torder_index: {order}', '\tquest_links: [ ]', '\tquests: [']
+    c = ['{', f'\tautofocus_id: "{uid(P + next(iter(Q)))}"', '\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: "{mod}"', f'\tgroup: "{group}"', f'\ticon: {{ id: "{item(icon)}" }}', f'\tid: "{new("chapter")}"', *pictures(images, new), f'\torder_index: {order}', '\tquest_links: [ ]', '\tquests: [']
     L = {f'chapter.{uid(P + "chapter")}.title': f'"{title}"', **(extra or {})}; spots = set()
     for k, q in Q.items():
         x, y, needs, want, xp, gifts, name, text = q[:8]; look = q[8] if len(q) > 8 else ''; icon = q[9] if len(q) > 9 else None; assert all(n in Q for n in needs), k; assert (x, y) not in spots, ('two in one place', k); spots.add((x, y))
@@ -179,7 +187,7 @@ def write(mod, title, icon, Q, order, extra=None):
         for n, (i, count) in enumerate(gifts): c.append(f'\t\t\t\t{{ count: {count}, id: "{new(k + "/gift" + str(n))}", item: {stack(i)}, type: "item" }}')
         if xp: c.append(f'\t\t\t\t{{ id: "{new(k + "/xp")}", type: "xp", xp: {xp} }}')
         c.append('\t\t\t]')
-        if look: c.append(f'\t\t\tshape: "{"gear" if look == "gear" else "hexagon"}"'); c.append(f'\t\t\tsize: {1.6 if look == "gear" else 1.3}d')
+        if look: c.append(f'\t\t\tshape: "{"gear" if look in ("gear", "huge") else "hexagon"}"'); c.append(f'\t\t\tsize: {dict(gear=1.6, huge=3.0).get(look, 1.3)}d')
         c.append('\t\t\ttasks: [')
         if want == 'check': c.append(f'\t\t\t\t{{ id: "{new(k + "/task0")}", type: "checkmark" }}')
         elif isinstance(want, str): c.append(f'\t\t\t\t{{ advancement: "{want[4:]}", criterion: "", id: "{new(k + "/task0")}", type: "advancement" }}')
@@ -195,7 +203,8 @@ def write(mod, title, icon, Q, order, extra=None):
     print(title + ':', len(Q), 'quests,', len(ids), 'ids; chapter', uid(P + 'chapter')); return ids
 
 def main():
-    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4)]
+    import main_quests
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), *main_quests.chapters(write)]
     assert len(set().union(*all)) == sum(map(len, all))
     open(OUT + 'chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [\n' + ''.join(f'\t\t{{ id: "{g}" }}\n' for g in [GROUP] + PACK_GROUPS) + '\t]\n}\n')
 if __name__ == '__main__': main()

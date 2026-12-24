@@ -44,7 +44,7 @@ final class DevShowcase {
             if (mc.player == null || mc.level == null) { world(mc); return; }
             mc.options.pauseOnLostFocus = false; mc.getTutorial().setStep(net.minecraft.client.tutorial.TutorialSteps.NONE); mc.getToasts().clear();
             if (mc.screen instanceof PauseScreen) mc.setScreen(null);
-            if ("wonders".equals(System.getProperty("starwrought.showcaseMode"))) DevWonders.tick(mc); else if ("film".equals(System.getProperty("starwrought.showcaseMode"))) film(mc, ++time); else if ("sing".equals(System.getProperty("starwrought.showcaseMode"))) sing(mc, ++time); else if (QUESTS) quests(mc, ++time); else if (LATE) late(mc, ++time); else tick(mc, ++time);
+            if ("wonders".equals(System.getProperty("starwrought.showcaseMode")) || "rest".equals(System.getProperty("starwrought.showcaseMode")) || "book".equals(System.getProperty("starwrought.showcaseMode"))) DevWonders.tick(mc); else if ("film".equals(System.getProperty("starwrought.showcaseMode"))) film(mc, ++time); else if ("sing".equals(System.getProperty("starwrought.showcaseMode"))) sing(mc, ++time); else if (QUESTS) quests(mc, ++time); else if (LATE) late(mc, ++time); else tick(mc, ++time);
         });
     }
     static void world(Minecraft mc) {

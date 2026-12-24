@@ -1,0 +1,549 @@
+{
+	autofocus_id: "791CAEC1262AC8D9"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "without_end"
+	group: "2084F3F6FB861C5B"
+	icon: { id: "starwrought:endless_cell" }
+	id: "54C16A818A88AA6C"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "791CAEC1262AC8D9"
+			rewards: [
+				{ id: "7852F715F077B5F7", type: "xp", xp: 1000 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "126E2FB5137AFE54", item: { count: 1, id: "starwrought:cosmic_black_hole" }, type: "item" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "732CF955C6E416D2"
+			rewards: [
+				{ id: "56822141E7C4A8F5", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 4L, id: "18FC3A640DD05E17", item: { count: 1, id: "starwrought:star_cell" }, type: "item" }
+			]
+			x: -0.75d
+			y: -4.0d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "1B8A035C67CA9CEA"
+			rewards: [
+				{ id: "590909178067EC84", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 4L, id: "7EB5C44AAD7A659D", item: { count: 1, id: "starwrought:light_singularity" }, type: "item" }
+			]
+			x: 0.75d
+			y: -4.0d
+		}
+		{
+			dependencies: ["732CF955C6E416D2" "1B8A035C67CA9CEA"]
+			id: "30C38334FE6D44F7"
+			rewards: [
+				{ count: 2, id: "712B7A9ED017E85D", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "12BC01FA56750192", type: "xp", xp: 10000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "538A96D81558FA2F", item: { count: 1, id: "starwrought:endless_cell" }, type: "item" }
+			]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["30C38334FE6D44F7"]
+			icon: { id: "minecraft:redstone_lamp" }
+			id: "5728A87575466013"
+			rewards: [
+			]
+			tasks: [
+				{ id: "30EA28A520C7D5D5", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -8.75d
+		}
+		{
+			dependencies: ["5728A87575466013"]
+			icon: { id: "minecraft:lightning_rod" }
+			id: "7307AE66B1A55847"
+			rewards: [
+			]
+			tasks: [
+				{ id: "7E501F0385681709", type: "checkmark" }
+			]
+			x: 0.0d
+			y: -10.25d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "359C200005A7A60F"
+			rewards: [
+				{ id: "194C76AB8AC96704", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 4L, id: "158E69CD0629777B", item: { count: 1, id: "starwrought:star_glass" }, type: "item" }
+			]
+			x: 2.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "7F4931628B3AD740"
+			rewards: [
+				{ id: "50DB986F310E229C", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 4L, id: "7B57BB660DF0BC8F", item: { count: 1, id: "starwrought:tidal_singularity" }, type: "item" }
+			]
+			x: 3.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["359C200005A7A60F" "7F4931628B3AD740"]
+			id: "16D91E06EE3DEAC8"
+			rewards: [
+				{ count: 2, id: "53D6E20520457F5C", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "70ECCA4BBE8E5717", type: "xp", xp: 10000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "78D4FC85E113B799", item: { count: 1, id: "starwrought:endless_drum" }, type: "item" }
+			]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["16D91E06EE3DEAC8"]
+			icon: { id: "minecraft:water_bucket" }
+			id: "334C7445581C7566"
+			rewards: [
+			]
+			tasks: [
+				{ id: "5224E470AE572E20", type: "checkmark" }
+			]
+			x: 6.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["334C7445581C7566"]
+			icon: { id: "minecraft:bucket" }
+			id: "7DC471778864F886"
+			rewards: [
+			]
+			tasks: [
+				{ id: "5C5A13383960658A", type: "checkmark" }
+			]
+			x: 7.75d
+			y: -7.75d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "732B741B4301E365"
+			rewards: [
+				{ id: "368455027EDF063E", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 4L, id: "1E6F3A8A7FB19A50", item: { count: 1, id: "starwrought:compressed_stardust_1" }, type: "item" }
+			]
+			x: 4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "5B52F7DF1FF0759D"
+			rewards: [
+				{ id: "75E2CDD9ED89B300", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 4L, id: "15B6AD2B46D2B73E", item: { count: 1, id: "starwrought:matter_singularity" }, type: "item" }
+			]
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["732B741B4301E365" "5B52F7DF1FF0759D"]
+			id: "577809DE1661B91D"
+			rewards: [
+				{ count: 2, id: "14D7E6BC7F296E01", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "792568BB1A0FF5A2", type: "xp", xp: 10000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "51A2E0085DA121F9", item: { count: 1, id: "starwrought:boundless_crate" }, type: "item" }
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["577809DE1661B91D"]
+			icon: { id: "minecraft:diamond_block" }
+			id: "7551A934024D2F79"
+			rewards: [
+			]
+			tasks: [
+				{ id: "3ECB8B6458B6862D", type: "checkmark" }
+			]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7551A934024D2F79"]
+			icon: { id: "minecraft:barrier" }
+			id: "3C30D24A0C18A015"
+			rewards: [
+			]
+			tasks: [
+				{ id: "5A12B57D9325FC2E", type: "checkmark" }
+			]
+			x: 10.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "334B07B419900A8F"
+			rewards: [
+				{ id: "5925A1E39BBE1AE1", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 4L, id: "5368FA3085CBDD2E", item: { count: 1, id: "starwrought:speed_rune" }, type: "item" }
+			]
+			x: 3.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "5D8078CCE39A9F9B"
+			rewards: [
+				{ id: "7007C775527CA35E", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 4L, id: "195E823849AA40C8", item: { count: 1, id: "starwrought:void_crystal" }, type: "item" }
+			]
+			x: 2.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["334B07B419900A8F" "5D8078CCE39A9F9B"]
+			id: "5A9DD86B38D08A70"
+			rewards: [
+				{ count: 2, id: "3D41B2A0CADF2876", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "54F21F34F0D17548", type: "xp", xp: 10000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "54272BDA59DD2B1A", item: { count: 1, id: "starwrought:timeless_rune" }, type: "item" }
+			]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5A9DD86B38D08A70"]
+			icon: { id: "minecraft:clock" }
+			id: "3028C00329034359"
+			rewards: [
+			]
+			tasks: [
+				{ id: "5781BA7A24081CB4", type: "checkmark" }
+			]
+			x: 6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3028C00329034359"]
+			icon: { id: "starwrought:first_spark" }
+			id: "750F8A62B3817347"
+			rewards: [
+			]
+			tasks: [
+				{ id: "1BAD2D3F7882E99E", type: "checkmark" }
+			]
+			x: 7.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "1EBFE70D5610A95B"
+			rewards: [
+				{ id: "7E22A0F45DF322DB", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3E5AF03DD4739A83", item: { count: 1, id: "starwrought:matter_singularity" }, type: "item" }
+				{ id: "74012A7E4CD61EF8", item: { count: 1, id: "starwrought:tidal_singularity" }, type: "item" }
+				{ id: "53C1D9FEAF1BA402", item: { count: 1, id: "starwrought:light_singularity" }, type: "item" }
+				{ id: "1C3E2A11D62EA2AC", item: { count: 1, id: "starwrought:living_singularity" }, type: "item" }
+				{ id: "1B29F5020B6E80A1", item: { count: 1, id: "starwrought:soul_singularity" }, type: "item" }
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1EBFE70D5610A95B"]
+			id: "121F03889E1B2378"
+			rewards: [
+				{ count: 2, id: "192964F5EF0D1B97", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "34309739C8210B30", type: "xp", xp: 10000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "3D212FA88D78C8AC", item: { count: 1, id: "starwrought:perfect_singularity" }, type: "item" }
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["121F03889E1B2378"]
+			icon: { id: "minecraft:amethyst_shard" }
+			id: "36F1903FC704AD5A"
+			rewards: [
+			]
+			tasks: [
+				{ id: "1157C91661F3A405", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["36F1903FC704AD5A"]
+			icon: { id: "startouched:rift_forge" }
+			id: "7E1C6E38E9D79BEB"
+			rewards: [
+			]
+			tasks: [
+				{ id: "53ABFFB06F63EB7F", type: "checkmark" }
+			]
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "5CC5C3648A416D4D"
+			rewards: [
+				{ id: "72F6EA4E3230D6BD", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "70939D915B3E496E", item: { count: 1, id: "starwrought:cosmic_helmet" }, type: "item" }
+			]
+			x: -2.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "11D8DD0D51A8F1E7"
+			rewards: [
+				{ id: "57E28BE76104DC87", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 5L, id: "36BEEA76110FBB76", item: { count: 1, id: "starwrought:star_core" }, type: "item" }
+				{ count: 9L, id: "3BAA7123E3E385B9", item: { count: 1, id: "starwrought:void_alloy" }, type: "item" }
+			]
+			x: -3.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["5CC5C3648A416D4D" "11D8DD0D51A8F1E7"]
+			id: "1C0F5B73B1D50E49"
+			rewards: [
+				{ count: 2, id: "168E28D85F8013BC", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "3A2C6F816132AB2B", type: "xp", xp: 10000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "7899A52841870546", item: { count: 1, id: "starwrought:voidwalker_crown" }, type: "item" }
+			]
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1C0F5B73B1D50E49"]
+			icon: { id: "minecraft:ender_pearl" }
+			id: "78C46897A8080628"
+			rewards: [
+			]
+			tasks: [
+				{ id: "5285B4033F4754B7", type: "checkmark" }
+			]
+			x: -6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["78C46897A8080628"]
+			icon: { id: "minecraft:crying_obsidian" }
+			id: "3ACE85367E6E45DE"
+			rewards: [
+			]
+			tasks: [
+				{ id: "1D67ACDCC4C0487E", type: "checkmark" }
+			]
+			x: -7.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "1FEAE6C991FBC905"
+			rewards: [
+				{ id: "7B30DF3367E4C375", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "514A88370AB2BFF4", item: { count: 1, id: "starwrought:worldbreaker" }, type: "item" }
+			]
+			x: -4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "5103700DC4E4FC53"
+			rewards: [
+				{ id: "31ECE033DC2CE491", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 2L, id: "3B6BBAE99BE31470", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ count: 2L, id: "3B1DFE51CCF22BC6", item: { count: 1, id: "starwrought:void_crystal" }, type: "item" }
+			]
+			x: -4.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["1FEAE6C991FBC905" "5103700DC4E4FC53"]
+			id: "184B324C48F4438E"
+			rewards: [
+				{ count: 2, id: "3AD4F3DBD5E148C4", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "3633D5D7FC758A6F", type: "xp", xp: 10000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5CFC4AB1A614E063", item: { count: 1, id: "starwrought:the_unmaker" }, type: "item" }
+			]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["184B324C48F4438E"]
+			icon: { id: "minecraft:bedrock" }
+			id: "5C0AA258BB94E76D"
+			rewards: [
+			]
+			tasks: [
+				{ id: "5A7B9F358F90590F", type: "checkmark" }
+			]
+			x: -8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C0AA258BB94E76D"]
+			icon: { id: "minecraft:oak_door" }
+			id: "3A8E857FF9487099"
+			rewards: [
+			]
+			tasks: [
+				{ id: "164E15057A808896", type: "checkmark" }
+			]
+			x: -10.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "333986E0107F78A3"
+			rewards: [
+				{ id: "3259D9499312FC86", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 3L, id: "52AB4E404A14E3CA", item: { count: 1, id: "starwrought:void_crystal" }, type: "item" }
+				{ count: 2L, id: "556C325CD616920E", item: { count: 1, id: "starwrought:void_alloy" }, type: "item" }
+			]
+			x: -3.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["791CAEC1262AC8D9"]
+			id: "3FB86D00C60F2C5E"
+			rewards: [
+				{ id: "3AB6133F6A215DBA", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "196AD336A126B7FF", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
+			]
+			x: -2.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["333986E0107F78A3" "3FB86D00C60F2C5E"]
+			id: "70B90D1BC2EE7818"
+			rewards: [
+				{ count: 2, id: "5424E5EE4D5AED72", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "3B0BF7CCD65D5980", type: "xp", xp: 10000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "31832088C75197E0", item: { count: 1, id: "starwrought:horizon_key" }, type: "item" }
+			]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["70B90D1BC2EE7818"]
+			icon: { id: "minecraft:filled_map" }
+			id: "7800D5CCF80B0BEF"
+			rewards: [
+			]
+			tasks: [
+				{ id: "530129F645CB9AA9", type: "checkmark" }
+			]
+			x: -6.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7800D5CCF80B0BEF"]
+			icon: { id: "minecraft:compass" }
+			id: "744D68F0F0CD1DCF"
+			rewards: [
+			]
+			tasks: [
+				{ id: "54D14F151F1C456B", type: "checkmark" }
+			]
+			x: -7.75d
+			y: -7.75d
+		}
+		{
+			dependencies: ["30C38334FE6D44F7" "16D91E06EE3DEAC8" "577809DE1661B91D" "5A9DD86B38D08A70" "121F03889E1B2378" "1C0F5B73B1D50E49" "184B324C48F4438E" "70B90D1BC2EE7818"]
+			hide_dependency_lines: true
+			icon: { id: "starwrought:cosmic_black_hole" }
+			id: "19F2597E207365CD"
+			rewards: [
+				{ count: 16, id: "14D2059B2AF9E7B7", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
+				{ id: "729B181796B66D93", type: "xp", xp: 100000 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "730E569D0AAD6187", item: { count: 1, id: "starwrought:endless_cell" }, type: "item" }
+				{ id: "343263EAF8EC689B", item: { count: 1, id: "starwrought:endless_drum" }, type: "item" }
+				{ id: "11423C9B0A756053", item: { count: 1, id: "starwrought:boundless_crate" }, type: "item" }
+				{ id: "1D7F424EABE142E9", item: { count: 1, id: "starwrought:timeless_rune" }, type: "item" }
+				{ id: "16F4DD4420B71078", item: { count: 1, id: "starwrought:perfect_singularity" }, type: "item" }
+				{ id: "731900DC5E6CB12D", item: { count: 1, id: "starwrought:voidwalker_crown" }, type: "item" }
+				{ id: "38CBDE4EB83825F1", item: { count: 1, id: "starwrought:the_unmaker" }, type: "item" }
+				{ id: "17C14B3DC5B23561", item: { count: 1, id: "starwrought:horizon_key" }, type: "item" }
+			]
+			x: 0.0d
+			y: 12.5d
+		}
+	]
+}

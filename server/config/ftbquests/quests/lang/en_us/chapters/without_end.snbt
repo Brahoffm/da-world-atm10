@@ -1,0 +1,74 @@
+{
+	chapter.54C16A818A88AA6C.title: "&aChapter 4&r: &dThings without end"
+	quest.11D8DD0D51A8F1E7.quest_desc: ["For the Voidwalker's Crown."]
+	quest.11D8DD0D51A8F1E7.title: "Two more parts"
+	quest.121F03889E1B2378.quest_desc: ["Counts as a 5x of any kind in the Rift Forge, and is never used up."]
+	quest.121F03889E1B2378.title: "&bPerfect Singularity"
+	quest.16D91E06EE3DEAC8.quest_desc: ["Holds one liquid for ever."]
+	quest.16D91E06EE3DEAC8.title: "&9Endless Drum"
+	quest.184B324C48F4438E.quest_desc: ["Breaks anything in one hit."]
+	quest.184B324C48F4438E.title: "&cThe Unmaker"
+	quest.19F2597E207365CD.quest_desc: ["All eight. Eight Cosmic Black Holes. Whoever sees this has done everything there is to do, for now."]
+	quest.19F2597E207365CD.title: "&d&lNothing left to wish for"
+	quest.1B8A035C67CA9CEA.quest_desc: ["For the Endless Cell. Plain ones will do."]
+	quest.1C0F5B73B1D50E49.quest_desc: ["Nothing hurts you while you wear it."]
+	quest.1C0F5B73B1D50E49.title: "&5Voidwalker\'s Crown"
+	quest.1EBFE70D5610A95B.quest_desc: ["For the Perfect Singularity: one of every kind."]
+	quest.1EBFE70D5610A95B.title: "One of every kind"
+	quest.1FEAE6C991FBC905.quest_desc: ["For the Unmaker."]
+	quest.3028C00329034359.quest_desc: ["Right-click it to see how many machines it reaches. A Singularity Press runs ten times as fast. Tick this once it stands among your machines."]
+	quest.3028C00329034359.title: "&dNo time at all"
+	quest.30C38334FE6D44F7.quest_desc: ["Power for whatever touches it, and it never runs out."]
+	quest.30C38334FE6D44F7.title: "&eEndless Cell"
+	quest.333986E0107F78A3.quest_desc: ["For the Horizon Key."]
+	quest.333986E0107F78A3.title: "Two more parts"
+	quest.334B07B419900A8F.quest_desc: ["For the Timeless Rune."]
+	quest.334C7445581C7566.quest_desc: ["Right-click it with a full bucket or tank. Pipes can take as much of that liquid as they carry. Tick this once it holds something."]
+	quest.334C7445581C7566.title: "&9Pour it in"
+	quest.359C200005A7A60F.quest_desc: ["For the Endless Drum."]
+	quest.36F1903FC704AD5A.quest_desc: ["Right-click to turn it from kind to kind. Tick this once you have seen all five."]
+	quest.36F1903FC704AD5A.title: "&bTurn it"
+	quest.3A8E857FF9487099.quest_desc: ["It breaks nothing in land that others have claimed. Tick this once you have read it."]
+	quest.3A8E857FF9487099.title: "Good neighbours"
+	quest.3ACE85367E6E45DE.quest_desc: ["In the Hollow Rift the Crown does nothing. The bosses still want a fair fight. Tick this once you have read it."]
+	quest.3ACE85367E6E45DE.title: "It sleeps"
+	quest.3C30D24A0C18A015.quest_desc: ["It refuses singularities, relics, the hard parts of the last recipes, and anything enchanted or filled. Tick this once you have read it."]
+	quest.3C30D24A0C18A015.title: "Not for sale"
+	quest.3FB86D00C60F2C5E.quest_desc: ["For the Horizon Key."]
+	quest.5103700DC4E4FC53.quest_desc: ["For the Unmaker."]
+	quest.5103700DC4E4FC53.title: "Two more parts"
+	quest.5728A87575466013.quest_desc: ["Put a cable against it and send it through your whole base. Tick this once your machines run on it."]
+	quest.5728A87575466013.title: "&eEverything on"
+	quest.577809DE1661B91D.quest_desc: ["Gives 64 a second of one item, to you, to pipes and to what touches it."]
+	quest.577809DE1661B91D.title: "&6Boundless Crate"
+	quest.5A9DD86B38D08A70.quest_desc: ["Machines of Starwrought and IronStar Industries within 8 blocks finish each job at once."]
+	quest.5A9DD86B38D08A70.title: "&dTimeless Rune"
+	quest.5B52F7DF1FF0759D.quest_desc: ["For the Boundless Crate. Plain ones will do."]
+	quest.5C0AA258BB94E76D.quest_desc: ["Break a piece of bedrock. Tick this once it is gone."]
+	quest.5C0AA258BB94E76D.title: "&cEven that"
+	quest.5CC5C3648A416D4D.quest_desc: ["For the Voidwalker's Crown."]
+	quest.5D8078CCE39A9F9B.quest_desc: ["For the Timeless Rune."]
+	quest.70B90D1BC2EE7818.quest_desc: ["Takes you to any place you have marked, in any world."]
+	quest.70B90D1BC2EE7818.title: "&3Horizon Key"
+	quest.7307AE66B1A55847.quest_desc: ["Right-click it with a tool or a battery to fill it. Tick this once you have."]
+	quest.7307AE66B1A55847.title: "Always charged"
+	quest.732B741B4301E365.quest_desc: ["For the Boundless Crate."]
+	quest.732CF955C6E416D2.quest_desc: ["For the Endless Cell."]
+	quest.744D68F0F0CD1DCF.quest_desc: ["Mark a second place, in another world if you like, and go back and forth. Tick this once you have."]
+	quest.744D68F0F0CD1DCF.title: "There and back"
+	quest.750F8A62B3817347.quest_desc: ["Relics keep their own time, however fast the machine is. Tick this once you have read it."]
+	quest.750F8A62B3817347.title: "Patience"
+	quest.7551A934024D2F79.quest_desc: ["Right-click it with the item you want. Tick this once it holds something."]
+	quest.7551A934024D2F79.title: "&6More of the same"
+	quest.7800D5CCF80B0BEF.quest_desc: ["Right-click with it, give the place a name and press Mark here. It remembers twelve. Tick this once you have marked your home."]
+	quest.7800D5CCF80B0BEF.title: "&3Mark it"
+	quest.78C46897A8080628.quest_desc: ["Jump into the void. The Crown carries you back to where you last stood. Tick this once you dare."]
+	quest.78C46897A8080628.title: "&5Step off the edge"
+	quest.791CAEC1262AC8D9.quest_desc: ["Each of these eight takes &done whole Cosmic Black Hole&r and a few parts, in the Star Forge. Take your time to choose the first. It will change how you play."]
+	quest.791CAEC1262AC8D9.title: "&dOne sky, one wish"
+	quest.7DC471778864F886.quest_desc: ["Sneak and right-click with an empty hand to empty it. Tick this once you have tried."]
+	quest.7DC471778864F886.title: "A change of taste"
+	quest.7E1C6E38E9D79BEB.quest_desc: ["Lay it in the Rift Forge beside a weapon. Every star is a 5x now. Tick this once a weapon has one."]
+	quest.7E1C6E38E9D79BEB.title: "Stars for everyone"
+	quest.7F4931628B3AD740.quest_desc: ["For the Endless Drum. Plain ones will do."]
+}
