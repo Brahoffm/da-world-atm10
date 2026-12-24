@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": {
+  "tag": "c:dusts/uranium"
+ },
+ "result": {
+  "id": "stellarores:uranium_ingot",
+  "count": 1
+ },
+ "experience": 0.3,
+ "cookingtime": 100
+}

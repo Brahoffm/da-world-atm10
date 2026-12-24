@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:osmium_nugget"
+  }
+ },
+ "result": {
+  "id": "stellarores:osmium_ingot",
+  "count": 1
+ }
+}

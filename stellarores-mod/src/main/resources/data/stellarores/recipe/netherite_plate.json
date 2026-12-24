@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:ingots/netherite"
+  },
+  {
+   "tag": "c:ingots/netherite"
+  }
+ ],
+ "result": {
+  "id": "stellarores:netherite_plate",
+  "count": 1
+ }
+}

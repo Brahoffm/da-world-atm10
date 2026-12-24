@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": {
+  "item": "stellarores:raw_tin"
+ },
+ "result": {
+  "id": "stellarores:tin_ingot",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 200
+}

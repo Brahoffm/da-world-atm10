@@ -1,0 +1,22 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#minecraft:is_overworld",
+ "features": [
+  "stellarores:overworld/tin",
+  "stellarores:overworld/zinc",
+  "stellarores:overworld/aluminum",
+  "stellarores:overworld/lead",
+  "stellarores:overworld/nickel",
+  "stellarores:overworld/silver",
+  "stellarores:overworld/osmium",
+  "stellarores:overworld/uranium",
+  "stellarores:overworld/cinnabar",
+  "stellarores:overworld/fluorite",
+  "stellarores:overworld/peridot",
+  "stellarores:overworld/ruby",
+  "stellarores:overworld/sapphire",
+  "stellarores:overworld/salt",
+  "stellarores:overworld/sulfur"
+ ],
+ "step": "underground_ores"
+}

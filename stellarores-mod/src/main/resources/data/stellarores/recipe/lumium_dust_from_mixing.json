@@ -1,0 +1,34 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "c:dusts/tin"
+  },
+  {
+   "tag": "c:dusts/tin"
+  },
+  {
+   "tag": "c:dusts/tin"
+  },
+  {
+   "tag": "c:dusts/silver"
+  },
+  {
+   "tag": "c:dusts/glowstone"
+  },
+  {
+   "tag": "c:dusts/glowstone"
+  },
+  {
+   "tag": "c:dusts/glowstone"
+  },
+  {
+   "tag": "c:dusts/glowstone"
+  }
+ ],
+ "result": {
+  "id": "stellarores:lumium_dust",
+  "count": 4
+ }
+}

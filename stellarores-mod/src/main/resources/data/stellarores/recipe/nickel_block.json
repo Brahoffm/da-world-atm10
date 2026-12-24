@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:nickel_ingot"
+  }
+ },
+ "result": {
+  "id": "stellarores:nickel_block",
+  "count": 1
+ }
+}

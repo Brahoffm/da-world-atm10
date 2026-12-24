@@ -1,0 +1,20 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      },
+      "n": 2
+    },
+    {
+      "item": {
+        "tag": "c:ingots/nickel"
+      }
+    }
+  ],
+  "result": "stellarores:invar_ingot",
+  "count": 3,
+  "time": 100,
+  "power": 120
+}

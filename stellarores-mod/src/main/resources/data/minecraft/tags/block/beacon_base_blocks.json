@@ -1,0 +1,23 @@
+{
+ "values": [
+  "stellarores:aluminum_block",
+  "stellarores:iridium_block",
+  "stellarores:lead_block",
+  "stellarores:nickel_block",
+  "stellarores:osmium_block",
+  "stellarores:platinum_block",
+  "stellarores:silver_block",
+  "stellarores:tin_block",
+  "stellarores:uranium_block",
+  "stellarores:zinc_block",
+  "stellarores:brass_block",
+  "stellarores:bronze_block",
+  "stellarores:constantan_block",
+  "stellarores:electrum_block",
+  "stellarores:enderium_block",
+  "stellarores:invar_block",
+  "stellarores:lumium_block",
+  "stellarores:signalum_block",
+  "stellarores:steel_block"
+ ]
+}

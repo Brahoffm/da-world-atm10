@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:raw_aluminum_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:raw_aluminum",
+  "count": 9
+ }
+}

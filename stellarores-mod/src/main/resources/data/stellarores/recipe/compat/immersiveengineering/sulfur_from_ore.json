@@ -1,0 +1,19 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  }
+ ],
+ "type": "immersiveengineering:crusher",
+ "energy": 6000,
+ "input": {
+  "tag": "c:ores/sulfur"
+ },
+ "result": {
+  "basePredicate": {
+   "item": "stellarores:sulfur"
+  },
+  "count": 4
+ }
+}

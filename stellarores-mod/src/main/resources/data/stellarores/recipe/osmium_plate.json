@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:ingots/osmium"
+  },
+  {
+   "tag": "c:ingots/osmium"
+  }
+ ],
+ "result": {
+  "id": "stellarores:osmium_plate",
+  "count": 1
+ }
+}

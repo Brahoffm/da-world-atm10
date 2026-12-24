@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:constantan_ingot"
+  }
+ },
+ "result": {
+  "id": "stellarores:constantan_block",
+  "count": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "c:dusts/iron"
+  },
+  {
+   "tag": "minecraft:coals"
+  },
+  {
+   "tag": "minecraft:coals"
+  },
+  {
+   "tag": "minecraft:coals"
+  },
+  {
+   "tag": "minecraft:coals"
+  }
+ ],
+ "result": {
+  "id": "stellarores:steel_dust",
+  "count": 1
+ }
+}

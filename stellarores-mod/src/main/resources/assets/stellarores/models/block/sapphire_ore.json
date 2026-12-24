@@ -1,0 +1,10 @@
+{
+ "parent": "stellarores:block/ore",
+ "textures": {
+  "particle": "minecraft:block/stone",
+  "rock": "minecraft:block/stone",
+  "top": "minecraft:block/stone",
+  "vein": "stellarores:block/sapphire_in_stone",
+  "glint": "stellarores:block/sapphire_glint"
+ }
+}

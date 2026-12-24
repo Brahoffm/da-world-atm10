@@ -1,0 +1,18 @@
+{
+  "type": "neovitae:athanor",
+  "inputs": [
+    {
+      "tag": "c:ingots/aluminum"
+    }
+  ],
+  "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+  },
+  "guaranteed_outputs": [
+    {
+      "count": 1,
+      "id": "stellarores:aluminum_dust"
+    }
+  ],
+  "chance_outputs": []
+}

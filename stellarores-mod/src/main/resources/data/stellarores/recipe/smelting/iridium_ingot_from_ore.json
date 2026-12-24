@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": [
+  {
+   "item": "stellarores:end_iridium_ore"
+  },
+  {
+   "item": "stellarores:belt_iridium_ore"
+  }
+ ],
+ "result": {
+  "id": "stellarores:iridium_ingot",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 200
+}

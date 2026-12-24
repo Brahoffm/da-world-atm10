@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": [
+  {
+   "item": "stellarores:osmium_ore"
+  },
+  {
+   "item": "stellarores:deepslate_osmium_ore"
+  },
+  {
+   "item": "stellarores:end_osmium_ore"
+  },
+  {
+   "item": "stellarores:belt_osmium_ore"
+  }
+ ],
+ "result": {
+  "id": "stellarores:osmium_ingot",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 100
+}

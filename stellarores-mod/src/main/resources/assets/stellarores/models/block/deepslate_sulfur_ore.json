@@ -1,0 +1,10 @@
+{
+ "parent": "stellarores:block/ore",
+ "textures": {
+  "particle": "minecraft:block/deepslate",
+  "rock": "minecraft:block/deepslate",
+  "top": "minecraft:block/deepslate_top",
+  "vein": "stellarores:block/sulfur_in_deepslate",
+  "glint": "stellarores:block/sulfur_glint"
+ }
+}

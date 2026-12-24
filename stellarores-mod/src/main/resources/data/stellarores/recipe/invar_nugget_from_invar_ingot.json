@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:invar_ingot"
+  }
+ ],
+ "result": {
+  "id": "stellarores:invar_nugget",
+  "count": 9
+ }
+}

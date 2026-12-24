@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": [
+  {
+   "item": "stellarores:ruby_ore"
+  },
+  {
+   "item": "stellarores:deepslate_ruby_ore"
+  },
+  {
+   "item": "stellarores:nether_ruby_ore"
+  }
+ ],
+ "result": {
+  "id": "stellarores:ruby",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 200
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:lead_nugget"
+  }
+ },
+ "result": {
+  "id": "stellarores:lead_ingot",
+  "count": 1
+ }
+}

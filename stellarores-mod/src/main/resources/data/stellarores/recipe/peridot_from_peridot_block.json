@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:peridot_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:peridot",
+  "count": 9
+ }
+}

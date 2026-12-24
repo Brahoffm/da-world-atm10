@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:osmium_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:osmium_ingot",
+  "count": 9
+ }
+}

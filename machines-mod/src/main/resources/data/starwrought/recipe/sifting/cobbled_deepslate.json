@@ -32,16 +32,46 @@
       "chance": 0.01
     },
     {
-      "item": "mekanism:raw_osmium",
+      "item": [
+        "stellarores:raw_osmium",
+        "mekanism:raw_osmium"
+      ],
       "chance": 0.08
     },
     {
-      "item": "mekanism:fluorite_gem",
+      "item": [
+        "stellarores:fluorite",
+        "mekanism:fluorite_gem"
+      ],
       "chance": 0.04
     },
     {
-      "item": "mekanism:raw_uranium",
+      "item": [
+        "stellarores:raw_uranium",
+        "mekanism:raw_uranium"
+      ],
       "chance": 0.02
+    },
+    {
+      "item": "stellarores:sulfur",
+      "chance": 0.05,
+      "max": 2
+    },
+    {
+      "item": "stellarores:cinnabar",
+      "chance": 0.03
+    },
+    {
+      "item": "stellarores:ruby",
+      "chance": 0.008
+    },
+    {
+      "item": "stellarores:sapphire",
+      "chance": 0.008
+    },
+    {
+      "item": "stellarores:peridot",
+      "chance": 0.008
     }
   ]
 }

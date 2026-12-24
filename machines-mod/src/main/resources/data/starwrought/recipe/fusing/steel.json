@@ -13,7 +13,10 @@
       "n": 2
     }
   ],
-  "result": "mekanism:ingot_steel",
+  "result": [
+    "stellarores:steel_ingot",
+    "mekanism:ingot_steel"
+  ],
   "time": 100,
   "power": 120
 }

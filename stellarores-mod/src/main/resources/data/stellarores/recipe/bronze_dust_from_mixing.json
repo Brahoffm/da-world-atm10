@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "c:dusts/copper"
+  },
+  {
+   "tag": "c:dusts/copper"
+  },
+  {
+   "tag": "c:dusts/copper"
+  },
+  {
+   "tag": "c:dusts/tin"
+  }
+ ],
+ "result": {
+  "id": "stellarores:bronze_dust",
+  "count": 4
+ }
+}

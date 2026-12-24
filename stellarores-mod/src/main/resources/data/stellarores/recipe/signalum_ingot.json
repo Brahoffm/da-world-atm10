@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:signalum_nugget"
+  }
+ },
+ "result": {
+  "id": "stellarores:signalum_ingot",
+  "count": 1
+ }
+}

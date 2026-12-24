@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "#/#",
+  " / "
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/iron"
+  },
+  "/": {
+   "tag": "c:rods/wooden"
+  }
+ },
+ "result": {
+  "id": "stellarores:star_hammer",
+  "count": 1
+ }
+}

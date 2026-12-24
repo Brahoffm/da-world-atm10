@@ -1,0 +1,25 @@
+{
+  "type": "ironstar:ore_washer",
+  "time": 160,
+  "in": [
+    {
+      "tag": "c:raw_materials/iron",
+      "count": 1
+    }
+  ],
+  "liquids": [
+    {
+      "fluid": "ironstar:bite",
+      "amount": 200
+    }
+  ],
+  "result": {
+    "id": "stellarores:iron_dust",
+    "count": 3
+  },
+  "extra": {
+    "id": "stellarores:gold_dust",
+    "count": 1
+  },
+  "chance": 0.1
+}

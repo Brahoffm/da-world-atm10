@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:enderium_ingot"
+  }
+ },
+ "result": {
+  "id": "stellarores:enderium_block",
+  "count": 1
+ }
+}

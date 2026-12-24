@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:ore",
+ "config": {
+  "size": 10,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+   {
+    "target": {
+     "predicate_type": "minecraft:tag_match",
+     "tag": "stellarores:belt_ground"
+    },
+    "state": {
+     "Name": "stellarores:belt_uranium_ore"
+    }
+   }
+  ]
+ }
+}

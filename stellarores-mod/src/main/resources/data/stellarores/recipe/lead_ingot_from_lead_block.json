@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:lead_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:lead_ingot",
+  "count": 9
+ }
+}

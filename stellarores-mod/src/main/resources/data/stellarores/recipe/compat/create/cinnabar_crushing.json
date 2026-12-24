@@ -1,0 +1,38 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "stellarores:cinnabar_ore"
+   },
+   {
+    "item": "stellarores:deepslate_cinnabar_ore"
+   },
+   {
+    "item": "stellarores:nether_cinnabar_ore"
+   }
+  ]
+ ],
+ "processing_time": 350,
+ "results": [
+  {
+   "id": "stellarores:cinnabar",
+   "count": 3
+  },
+  {
+   "id": "stellarores:cinnabar",
+   "count": 1,
+   "chance": 0.75
+  },
+  {
+   "id": "create:experience_nugget",
+   "chance": 0.75
+  }
+ ]
+}

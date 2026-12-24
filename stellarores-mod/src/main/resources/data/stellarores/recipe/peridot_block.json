@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:peridot"
+  }
+ },
+ "result": {
+  "id": "stellarores:peridot_block",
+  "count": 1
+ }
+}

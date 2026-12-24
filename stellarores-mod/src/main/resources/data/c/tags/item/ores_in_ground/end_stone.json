@@ -1,0 +1,13 @@
+{
+ "values": [
+  "stellarores:end_aluminum_ore",
+  "stellarores:end_iridium_ore",
+  "stellarores:end_osmium_ore",
+  "stellarores:end_platinum_ore",
+  "stellarores:end_silver_ore",
+  "stellarores:end_zinc_ore",
+  "stellarores:end_fluorite_ore",
+  "stellarores:end_peridot_ore",
+  "stellarores:end_sapphire_ore"
+ ]
+}

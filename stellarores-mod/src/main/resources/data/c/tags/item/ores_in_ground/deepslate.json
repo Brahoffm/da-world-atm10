@@ -1,0 +1,19 @@
+{
+ "values": [
+  "stellarores:deepslate_aluminum_ore",
+  "stellarores:deepslate_lead_ore",
+  "stellarores:deepslate_nickel_ore",
+  "stellarores:deepslate_osmium_ore",
+  "stellarores:deepslate_silver_ore",
+  "stellarores:deepslate_tin_ore",
+  "stellarores:deepslate_uranium_ore",
+  "stellarores:deepslate_zinc_ore",
+  "stellarores:deepslate_cinnabar_ore",
+  "stellarores:deepslate_fluorite_ore",
+  "stellarores:deepslate_peridot_ore",
+  "stellarores:deepslate_ruby_ore",
+  "stellarores:deepslate_sapphire_ore",
+  "stellarores:deepslate_salt_ore",
+  "stellarores:deepslate_sulfur_ore"
+ ]
+}

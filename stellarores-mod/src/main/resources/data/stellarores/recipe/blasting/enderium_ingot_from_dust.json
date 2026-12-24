@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": {
+  "tag": "c:dusts/enderium"
+ },
+ "result": {
+  "id": "stellarores:enderium_ingot",
+  "count": 1
+ },
+ "experience": 0.3,
+ "cookingtime": 100
+}

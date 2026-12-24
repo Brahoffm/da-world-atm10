@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " # ",
+  "#o#",
+  " # "
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/iridium"
+  },
+  "o": {
+   "tag": "c:nuggets/iron"
+  }
+ },
+ "result": {
+  "id": "stellarores:iridium_gear",
+  "count": 1
+ }
+}

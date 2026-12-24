@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:ingots/platinum"
+  },
+  {
+   "tag": "c:ingots/platinum"
+  }
+ ],
+ "result": {
+  "id": "stellarores:platinum_plate",
+  "count": 1
+ }
+}

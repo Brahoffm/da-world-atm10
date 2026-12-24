@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:ingots/lead"
+  }
+ ],
+ "result": {
+  "id": "stellarores:lead_dust",
+  "count": 1
+ }
+}

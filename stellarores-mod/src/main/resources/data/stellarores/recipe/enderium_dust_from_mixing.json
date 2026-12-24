@@ -1,0 +1,34 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "c:dusts/lead"
+  },
+  {
+   "tag": "c:dusts/lead"
+  },
+  {
+   "tag": "c:dusts/lead"
+  },
+  {
+   "tag": "c:dusts/platinum"
+  },
+  {
+   "tag": "c:ender_pearls"
+  },
+  {
+   "tag": "c:ender_pearls"
+  },
+  {
+   "tag": "c:ender_pearls"
+  },
+  {
+   "tag": "c:ender_pearls"
+  }
+ ],
+ "result": {
+  "id": "stellarores:enderium_dust",
+  "count": 4
+ }
+}

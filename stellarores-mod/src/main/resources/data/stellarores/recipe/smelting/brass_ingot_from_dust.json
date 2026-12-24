@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": {
+  "tag": "c:dusts/brass"
+ },
+ "result": {
+  "id": "stellarores:brass_ingot",
+  "count": 1
+ },
+ "experience": 0.3,
+ "cookingtime": 200
+}

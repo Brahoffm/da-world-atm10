@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:raw_osmium"
+  }
+ },
+ "result": {
+  "id": "stellarores:raw_osmium_block",
+  "count": 1
+ }
+}

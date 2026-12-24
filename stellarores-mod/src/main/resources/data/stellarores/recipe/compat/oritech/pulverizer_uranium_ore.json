@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/uranium"
+  }
+ ],
+ "results": [
+  {
+   "id": "stellarores:raw_uranium",
+   "count": 2
+  }
+ ],
+ "time": 150
+}

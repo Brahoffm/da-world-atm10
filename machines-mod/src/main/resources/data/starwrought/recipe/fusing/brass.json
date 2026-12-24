@@ -12,7 +12,10 @@
       }
     }
   ],
-  "result": "create:brass_ingot",
+  "result": [
+    "stellarores:brass_ingot",
+    "create:brass_ingot"
+  ],
   "count": 2,
   "time": 100,
   "power": 120

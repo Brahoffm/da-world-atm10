@@ -1,0 +1,282 @@
+{
+	autofocus_id: "7BB5E5802846D2DF"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stellarores"
+	group: "34E6D11269B5C1E2"
+	icon: { id: "stellarores:end_iridium_ore" }
+	id: "37F8C3B8987EE590"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7BB5E5802846D2DF"
+			rewards: [
+				{ count: 8, id: "3E98C434C3CEC1C7", item: { count: 1, id: "stellarores:raw_tin" }, type: "item" }
+				{ id: "5073E04F22565E4A", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "7E88C85B3857F8E4", item: { count: 1, id: "stellarores:star_hammer" }, type: "item" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7BB5E5802846D2DF"]
+			id: "1A7DB7C1F4AC4B9D"
+			rewards: [
+				{ count: 16, id: "5D485B858B49BB13", item: { count: 1, id: "minecraft:raw_copper" }, type: "item" }
+				{ id: "1F6DCF33F91D4781", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ count: 16L, id: "3EAAAE47DA290C36", item: { count: 1, id: "stellarores:raw_tin" }, type: "item" }
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7BB5E5802846D2DF"]
+			id: "5AB2B1A5ACE93B23"
+			rewards: [
+				{ count: 16, id: "50EC7045AEF9128E", item: { count: 1, id: "minecraft:raw_copper" }, type: "item" }
+				{ id: "7831024A05104858", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ count: 16L, id: "3D2DA503A568DE20", item: { count: 1, id: "stellarores:raw_zinc" }, type: "item" }
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7BB5E5802846D2DF"]
+			id: "57BCCCA9845B3F58"
+			rewards: [
+				{ count: 4, id: "34B5CACB36B9CC1C", item: { count: 1, id: "stellarores:aluminum_plate" }, type: "item" }
+				{ id: "37E5F39273BCC8CD", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ count: 16L, id: "1C75F511A075580C", item: { count: 1, id: "stellarores:raw_aluminum" }, type: "item" }
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A7DB7C1F4AC4B9D"]
+			id: "523DBF609F9CBA1D"
+			rewards: [
+				{ count: 2, id: "55509DA7EAC512BF", item: { count: 1, id: "stellarores:bronze_gear" }, type: "item" }
+				{ id: "15373B1F80967D90", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 16L, id: "538B240727489C5A", item: { count: 1, id: "stellarores:bronze_ingot" }, type: "item" }
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5AB2B1A5ACE93B23"]
+			id: "5E6A50B9317E5245"
+			rewards: [
+				{ count: 2, id: "5BEAC8CE5735F818", item: { count: 1, id: "stellarores:brass_gear" }, type: "item" }
+				{ id: "7C37C75E1F3BC01B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 16L, id: "32C9620B4411BAB3", item: { count: 1, id: "stellarores:brass_ingot" }, type: "item" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7BB5E5802846D2DF"]
+			id: "7D8E190F2E46C056"
+			rewards: [
+				{ count: 4, id: "389922D58AF40BB2", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }
+				{ id: "7AC75D3480F64158", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 16L, id: "7F7D55D65B5CAAA8", item: { count: 1, id: "stellarores:steel_ingot" }, type: "item" }
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7BB5E5802846D2DF"]
+			id: "34782BA9CF19105E"
+			rewards: [
+				{ count: 4, id: "7AB73F22B1D766B5", item: { count: 1, id: "stellarores:lead_plate" }, type: "item" }
+				{ id: "741B71993C3AB76E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 16L, id: "76E6B3999AD04500", item: { count: 1, id: "stellarores:raw_lead" }, type: "item" }
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7BB5E5802846D2DF"]
+			id: "1D5EF0BF6938A02E"
+			rewards: [
+				{ count: 6, id: "51782E6A8990F1D1", item: { count: 1, id: "stellarores:invar_ingot" }, type: "item" }
+				{ id: "326564658365094F", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 16L, id: "7235BEA3EBE5ED88", item: { count: 1, id: "stellarores:raw_nickel" }, type: "item" }
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7BB5E5802846D2DF"]
+			id: "520D0F9F2AD0222B"
+			rewards: [
+				{ count: 6, id: "11271E6834E44D9B", item: { count: 1, id: "stellarores:electrum_ingot" }, type: "item" }
+				{ id: "3C2E8A13F2EEADA1", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 16L, id: "7EF80C9FDB389DC1", item: { count: 1, id: "stellarores:raw_silver" }, type: "item" }
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7BB5E5802846D2DF"]
+			id: "188224009623B117"
+			rewards: [
+				{ count: 4, id: "5DB2F7DF00F04370", item: { count: 1, id: "stellarores:osmium_plate" }, type: "item" }
+				{ id: "1ED6BBB4A858B845", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 16L, id: "713A581649CA3D94", item: { count: 1, id: "stellarores:raw_osmium" }, type: "item" }
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7BB5E5802846D2DF"]
+			id: "3667F237CE931D19"
+			rewards: [
+				{ count: 8, id: "5E689EC936AD5CA4", item: { count: 1, id: "stellarores:lead_ingot" }, type: "item" }
+				{ id: "1B4FA45BDBFD18A3", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ count: 8L, id: "3E01B5207D17EDFE", item: { count: 1, id: "stellarores:raw_uranium" }, type: "item" }
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["188224009623B117"]
+			id: "32BA31020AEF8B48"
+			rewards: [
+				{ count: 4, id: "17C30D2B3A59DD25", item: { count: 1, id: "stellarores:fluorite" }, type: "item" }
+				{ id: "31F1FCCF07E1C188", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ id: "1206CD309A4D884E", item: { count: 1, id: "stellarores:ruby" }, type: "item" }
+				{ id: "1F0B736E8A6D18C2", item: { count: 1, id: "stellarores:sapphire" }, type: "item" }
+				{ id: "59A47A492A46766D", item: { count: 1, id: "stellarores:peridot" }, type: "item" }
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["520D0F9F2AD0222B"]
+			id: "784673C6B1197B70"
+			rewards: [
+				{ count: 2, id: "176392E9E7325E37", item: { count: 1, id: "stellarores:raw_iridium" }, type: "item" }
+				{ id: "3DBFE0DE36167F16", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "10B4CD4B09E68897", item: { count: 1, id: "stellarores:star_heart" }, type: "item" }
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D5EF0BF6938A02E"]
+			id: "54B7D5CFAABC4C16"
+			rewards: [
+				{ count: 8, id: "3EEBA064101B5C00", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }
+				{ id: "7E80AC09989FDDC1", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ id: "7510A74D1C7457B1", item: { count: 1, id: "stellarores:nether_nickel_ore" }, type: "item" }
+			]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["784673C6B1197B70"]
+			id: "7C9631CE383B3194"
+			rewards: [
+				{ count: 4, id: "5008D8535F335C6D", item: { count: 1, id: "stellarores:platinum_plate" }, type: "item" }
+				{ id: "79B9F584E7601776", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ count: 16L, id: "79A5419FAAD36F79", item: { count: 1, id: "stellarores:raw_platinum" }, type: "item" }
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C9631CE383B3194"]
+			id: "524531EFE05D5DD6"
+			rewards: [
+				{ count: 1, id: "1EB1F42C20C9CD73", item: { count: 1, id: "stellarores:iridium_gear" }, type: "item" }
+				{ id: "5312F13092E9F738", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 16L, id: "190CD072BCB99205", item: { count: 1, id: "stellarores:raw_iridium" }, type: "item" }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["520D0F9F2AD0222B"]
+			id: "1D30243BB28E8282"
+			rewards: [
+				{ count: 8, id: "5B4A191720DF3233", item: { count: 1, id: "minecraft:glowstone" }, type: "item" }
+				{ id: "7A221B7F52CA4882", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "3E0C4699F337A341", item: { count: 1, id: "stellarores:lumium_ingot" }, type: "item" }
+			]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["520D0F9F2AD0222B"]
+			id: "18DC52472D0727B9"
+			rewards: [
+				{ count: 4, id: "3B1E148DBC8640BD", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }
+				{ id: "1B921AB3F053E5DB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "3B4F8345B3AD6F3E", item: { count: 1, id: "stellarores:signalum_ingot" }, type: "item" }
+			]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7C9631CE383B3194"]
+			id: "5D3F98AF009F9C18"
+			rewards: [
+				{ count: 8, id: "10B156ADC62BDBF4", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
+				{ id: "76D66A791F2DB47D", type: "xp", xp: 200 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 8L, id: "3FAD3B1D28F5674F", item: { count: 1, id: "stellarores:enderium_ingot" }, type: "item" }
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+}

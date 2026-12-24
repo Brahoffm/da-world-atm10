@@ -1,0 +1,18 @@
+{
+  "type": "neovitae:athanor",
+  "inputs": [
+    {
+      "tag": "c:gems/cinnabar"
+    }
+  ],
+  "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+  },
+  "guaranteed_outputs": [
+    {
+      "count": 1,
+      "id": "stellarores:cinnabar_dust"
+    }
+  ],
+  "chance_outputs": []
+}

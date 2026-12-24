@@ -1,0 +1,287 @@
+{
+ "name": "stellarores.guide.book",
+ "icon": "stellarores:end_iridium_ore",
+ "tabs": [
+  {
+   "name": "stellarores.guide.tab.0",
+   "icon": "stellarores:end_iridium_ore"
+  },
+  {
+   "name": "stellarores.guide.tab.1",
+   "icon": "stellarores:star_hammer"
+  },
+  {
+   "name": "stellarores.guide.tab.2",
+   "icon": "stellarores:signalum_ingot"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "stellarores:start",
+   "name": "stellarores.guide.start",
+   "tab": 0,
+   "icon": "stellarores:silver_ore",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarores.guide.start.1",
+     "pic": "stellarores:ores"
+    },
+    {
+     "text": "stellarores.guide.start.2",
+     "pic": "stellarores:night"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarores:overworld",
+   "name": "stellarores.guide.overworld",
+   "tab": 0,
+   "icon": "stellarores:deepslate_silver_ore",
+   "blocks": [
+    "stellarores:aluminum_ore",
+    "stellarores:deepslate_aluminum_ore",
+    "stellarores:lead_ore",
+    "stellarores:deepslate_lead_ore",
+    "stellarores:nickel_ore",
+    "stellarores:deepslate_nickel_ore",
+    "stellarores:osmium_ore",
+    "stellarores:deepslate_osmium_ore",
+    "stellarores:silver_ore",
+    "stellarores:deepslate_silver_ore",
+    "stellarores:tin_ore",
+    "stellarores:deepslate_tin_ore",
+    "stellarores:uranium_ore",
+    "stellarores:deepslate_uranium_ore",
+    "stellarores:zinc_ore",
+    "stellarores:deepslate_zinc_ore",
+    "stellarores:cinnabar_ore",
+    "stellarores:deepslate_cinnabar_ore",
+    "stellarores:fluorite_ore",
+    "stellarores:deepslate_fluorite_ore",
+    "stellarores:peridot_ore",
+    "stellarores:deepslate_peridot_ore",
+    "stellarores:ruby_ore",
+    "stellarores:deepslate_ruby_ore",
+    "stellarores:sapphire_ore",
+    "stellarores:deepslate_sapphire_ore",
+    "stellarores:salt_ore",
+    "stellarores:deepslate_salt_ore",
+    "stellarores:sulfur_ore",
+    "stellarores:deepslate_sulfur_ore"
+   ],
+   "pages": [
+    {
+     "text": "stellarores.guide.overworld.1",
+     "items": [
+      "stellarores:raw_aluminum",
+      "stellarores:raw_tin",
+      "stellarores:raw_lead",
+      "stellarores:raw_silver",
+      "stellarores:salt",
+      "stellarores:sulfur"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarores:nether",
+   "name": "stellarores.guide.nether",
+   "tab": 0,
+   "icon": "stellarores:nether_nickel_ore",
+   "blocks": [
+    "stellarores:nether_lead_ore",
+    "stellarores:nether_nickel_ore",
+    "stellarores:nether_tin_ore",
+    "stellarores:nether_uranium_ore",
+    "stellarores:nether_cinnabar_ore",
+    "stellarores:nether_ruby_ore",
+    "stellarores:nether_sulfur_ore"
+   ],
+   "pages": [
+    {
+     "text": "stellarores.guide.nether.1",
+     "items": [
+      "stellarores:raw_nickel",
+      "stellarores:raw_uranium",
+      "stellarores:sulfur",
+      "stellarores:ruby"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarores:end",
+   "name": "stellarores.guide.end",
+   "tab": 0,
+   "icon": "stellarores:end_platinum_ore",
+   "blocks": [
+    "stellarores:end_aluminum_ore",
+    "stellarores:end_iridium_ore",
+    "stellarores:end_osmium_ore",
+    "stellarores:end_platinum_ore",
+    "stellarores:end_silver_ore",
+    "stellarores:end_zinc_ore",
+    "stellarores:end_fluorite_ore",
+    "stellarores:end_peridot_ore",
+    "stellarores:end_sapphire_ore"
+   ],
+   "pages": [
+    {
+     "text": "stellarores.guide.end.1",
+     "items": [
+      "stellarores:raw_platinum",
+      "stellarores:raw_iridium",
+      "stellarores:raw_osmium",
+      "stellarores:fluorite"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarores:belt",
+   "name": "stellarores.guide.belt",
+   "tab": 0,
+   "icon": "stellarores:belt_iridium_ore",
+   "blocks": [
+    "stellarores:belt_iridium_ore",
+    "stellarores:belt_nickel_ore",
+    "stellarores:belt_osmium_ore",
+    "stellarores:belt_platinum_ore",
+    "stellarores:belt_uranium_ore"
+   ],
+   "pages": [
+    {
+     "text": "stellarores.guide.belt.1",
+     "items": [
+      "stellarores:raw_platinum",
+      "stellarores:raw_iridium",
+      "stellarores:raw_osmium"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarores:fallen_stars",
+   "name": "stellarores.guide.fallen_stars",
+   "tab": 0,
+   "icon": "stellarores:star_heart",
+   "blocks": [
+    "stellarores:star_heart",
+    "stellarores:meteorite"
+   ],
+   "pages": [
+    {
+     "text": "stellarores.guide.fallen_stars.1",
+     "pic": "stellarores:star"
+    },
+    {
+     "text": "stellarores.guide.fallen_stars.2",
+     "pic": "stellarores:beam"
+    },
+    {
+     "text": "stellarores.guide.fallen_stars.3",
+     "items": [
+      "stellarores:star_heart",
+      "stellarores:meteorite",
+      "stellarores:belt_iridium_ore",
+      "stellarores:belt_platinum_ore"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarores:hammer",
+   "name": "stellarores.guide.hammer",
+   "tab": 1,
+   "icon": "stellarores:star_hammer",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarores.guide.hammer.1"
+    }
+   ],
+   "make": [
+    "stellarores:star_hammer",
+    "stellarores:tin_plate",
+    "stellarores:tin_dust",
+    "stellarores:tin_rod",
+    "stellarores:tin_gear"
+   ]
+  },
+  {
+   "id": "stellarores:more",
+   "name": "stellarores.guide.more",
+   "tab": 1,
+   "icon": "stellarores:osmium_dust",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarores.guide.more.1"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarores:blocks",
+   "name": "stellarores.guide.blocks",
+   "tab": 1,
+   "icon": "stellarores:platinum_block",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarores.guide.blocks.1",
+     "pic": "stellarores:blocks"
+    }
+   ],
+   "make": [
+    "stellarores:tin_block",
+    "stellarores:raw_tin_block",
+    "stellarores:ruby_block"
+   ]
+  },
+  {
+   "id": "stellarores:simple",
+   "name": "stellarores.guide.simple",
+   "tab": 2,
+   "icon": "stellarores:bronze_ingot",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarores.guide.simple.1"
+    }
+   ],
+   "make": [
+    "stellarores:brass_dust_from_mixing",
+    "stellarores:bronze_dust_from_mixing",
+    "stellarores:constantan_dust_from_mixing",
+    "stellarores:electrum_dust_from_mixing",
+    "stellarores:invar_dust_from_mixing",
+    "stellarores:steel_dust_from_mixing"
+   ]
+  },
+  {
+   "id": "stellarores:strange",
+   "name": "stellarores.guide.strange",
+   "tab": 2,
+   "icon": "stellarores:enderium_ingot",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarores.guide.strange.1"
+    }
+   ],
+   "make": [
+    "stellarores:lumium_dust_from_mixing",
+    "stellarores:signalum_dust_from_mixing",
+    "stellarores:enderium_dust_from_mixing"
+   ]
+  }
+ ]
+}

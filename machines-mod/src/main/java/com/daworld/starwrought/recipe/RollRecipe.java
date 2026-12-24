@@ -32,9 +32,12 @@ public record RollRecipe(Kind kind, Ingredient ingredient, List<Drop> drops, int
         public final String id;
         Kind(String id) { this.id = id; }
     }
+    /** one id, or a list of them of which the first that exists here is used */
+    static final Codec<ResourceLocation> FIRST = Codec.either(ResourceLocation.CODEC, ResourceLocation.CODEC.listOf(1, 16)).xmap(
+            e -> e.map(id -> id, l -> l.stream().filter(BuiltInRegistries.ITEM::containsKey).findFirst().orElse(l.getLast())), com.mojang.datafixers.util.Either::left);
     public record Drop(ResourceLocation item, int min, int max, float chance) {
         static final Codec<Drop> CODEC = RecordCodecBuilder.create(i -> i.group(
-                ResourceLocation.CODEC.fieldOf("item").forGetter(Drop::item), Codec.intRange(1, 64).optionalFieldOf("min", 1).forGetter(Drop::min),
+                FIRST.fieldOf("item").forGetter(Drop::item), Codec.intRange(1, 64).optionalFieldOf("min", 1).forGetter(Drop::min),
                 Codec.intRange(1, 64).optionalFieldOf("max", 1).forGetter(Drop::max), Codec.floatRange(0, 100000).optionalFieldOf("chance", 1f).forGetter(Drop::chance)).apply(i, Drop::new));
         static final StreamCodec<RegistryFriendlyByteBuf, Drop> STREAM = StreamCodec.composite(ResourceLocation.STREAM_CODEC, Drop::item, ByteBufCodecs.VAR_INT, Drop::min, ByteBufCodecs.VAR_INT, Drop::max, ByteBufCodecs.FLOAT, Drop::chance, Drop::new);
         public Optional<Item> get() { return BuiltInRegistries.ITEM.getOptional(item); }

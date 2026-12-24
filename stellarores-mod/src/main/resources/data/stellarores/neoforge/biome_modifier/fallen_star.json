@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#stellarores:fallen_stars",
+ "features": "stellarores:fallen_star",
+ "step": "local_modifications"
+}

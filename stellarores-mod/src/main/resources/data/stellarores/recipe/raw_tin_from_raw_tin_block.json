@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:raw_tin_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:raw_tin",
+  "count": 9
+ }
+}

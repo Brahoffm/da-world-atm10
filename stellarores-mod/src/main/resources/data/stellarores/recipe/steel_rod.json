@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:plates/steel"
+  }
+ ],
+ "result": {
+  "id": "stellarores:steel_rod",
+  "count": 2
+ }
+}

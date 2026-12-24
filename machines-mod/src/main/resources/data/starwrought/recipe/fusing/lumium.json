@@ -1,0 +1,26 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/tin"
+      },
+      "n": 3
+    },
+    {
+      "item": {
+        "tag": "c:ingots/silver"
+      }
+    },
+    {
+      "item": {
+        "item": "minecraft:glowstone_dust"
+      },
+      "n": 4
+    }
+  ],
+  "result": "stellarores:lumium_ingot",
+  "count": 4,
+  "time": 160,
+  "power": 160
+}

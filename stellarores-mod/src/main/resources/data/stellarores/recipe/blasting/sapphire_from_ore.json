@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": [
+  {
+   "item": "stellarores:sapphire_ore"
+  },
+  {
+   "item": "stellarores:deepslate_sapphire_ore"
+  },
+  {
+   "item": "stellarores:end_sapphire_ore"
+  }
+ ],
+ "result": {
+  "id": "stellarores:sapphire",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 100
+}

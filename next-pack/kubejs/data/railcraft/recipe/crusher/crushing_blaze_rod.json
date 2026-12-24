@@ -1,0 +1,39 @@
+{
+  "type": "railcraft:crusher",
+  "ingredient": {
+    "item": "minecraft:blaze_rod"
+  },
+  "outputs": [
+    {
+      "count": 2,
+      "probability": 1.0,
+      "result": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    {
+      "probability": 0.65,
+      "result": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    {
+      "probability": 0.5,
+      "result": {
+        "item": "stellarores:sulfur"
+      }
+    },
+    {
+      "probability": 0.25,
+      "result": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    {
+      "probability": 0.25,
+      "result": {
+        "item": "minecraft:blaze_powder"
+      }
+    }
+  ]
+}
