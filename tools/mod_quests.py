@@ -1,17 +1,18 @@
 """Chapters about the other mods in the pack, one mod each, with every working part in it. Our own words throughout.
 our_quests.py writes them. A chapter is a list of parts. A part: 'left' or 'right', the quest it hangs on, xp each, gifts at its end, and its lines:
     item [xCOUNT] [!gear|!big] [<OTHER] [=Title] | text
-Each line follows the one before it, or OTHER ('<^' is the part's first line). 'any a b #tag' takes one of several, and needs '@icon' and a title. An id is the item's own name, so never change one once it is live."""
+Each line follows the one before it, or OTHER ('<^' is the part's first line). 'any a b #tag' takes one of several, and needs '@icon' and a title; {a,b}_x stands for a_x b_x. An id is the item's own name, so never change one once it is live."""
 import re
 GROUP_NAME = '&eDa World: every craft'
 WIDE = 9
 
 def lay(mod, start, parts):
     Q = {}; line = re.compile(r'^(any .+? @\S+|\S+)((?: x\d+| ![a-z]+| <\S+)*)(?: =(.+?))? \| (.+)$')
+    def spread(w): m = re.match(r'(.*)\{(.+?)\}(.*)', w); return [x for part in m[2].split(',') for x in spread(m[1] + part + m[3])] if m else [w]
     def add(text, at, up, xp, gifts, look=''):
         m = line.match(text.strip()); assert m, text; what, marks, title, words = m.groups(); count = re.search(r' x(\d+)', marks); look = (re.search(r' !(\w+)', marks) or [0, look])[1]
         full = lambda i: i if ':' in i or i[0] == '#' else f'{mod}:{i}'; icon = None
-        if what.startswith('any '): *each, icon = what.split()[1:]; icon = full(icon[1:]); item = 'any ' + ' '.join(map(full, each)); key = icon.split(':')[1] + '_any'
+        if what.startswith('any '): *each, icon = what.split()[1:]; each = [x for w in each for x in spread(w)]; icon = full(icon[1:]); item = 'any ' + ' '.join(map(full, each)); key = icon.split(':')[1] + '_any'
         else: item = full(what); key = item.replace(mod + ':', '')
         assert key not in Q, key; Q[key] = (*at, up, [(item, int(count[1])) if count else item], xp, gifts, title, words, look, *([icon] if icon else [])); return key
     first = add(start, (0, 0), [], 25, [], 'huge'); y = {'left': 0, 'right': 0}
@@ -366,5 +367,8 @@ def ae2():
     ])
 
 CHAPTERS = [('craft_create', '&6Create', 'create:cogwheel', create), ('craft_ae2', '&bApplied Energistics', 'ae2:controller', ae2)]
+def every():
+    import crafts_tech
+    return CHAPTERS + [(f'craft_{m}', title, icon, lambda m=m, start=start, parts=parts: lay(m, start, parts)) for m, title, icon, start, parts in crafts_tech.ALL]
 def chapters(write, group):
-    return [write(f, title, icon, make(), n, {f'chapter_group.{group}.title': f'"{GROUP_NAME}"'} if not n else None, group=group, base='starwrought') for n, (f, title, icon, make) in enumerate(CHAPTERS)]
+    return [write(f, title, icon, make(), n, {f'chapter_group.{group}.title': f'"{GROUP_NAME}"'} if not n else None, group=group, base='starwrought') for n, (f, title, icon, make) in enumerate(every())]

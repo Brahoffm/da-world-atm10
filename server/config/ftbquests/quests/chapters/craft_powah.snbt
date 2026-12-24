@@ -1,0 +1,1244 @@
+{
+	autofocus_id: "36BD886D9087F804"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_powah"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "powah:energizing_orb" }
+	id: "1577CD13612D4D46"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "36BD886D9087F804"
+			rewards: [
+				{ id: "50B3D5D7D7D81B7D", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 8L, id: "30167E9ACE68A027", item: { count: 1, id: "powah:dielectric_paste" }, type: "item" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36BD886D9087F804"]
+			hide_dependency_lines: true
+			id: "77797C6CC4AA7CA6"
+			rewards: [
+				{ id: "393CE13D63DDCE7D", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "1CA05208466CC8C3", item: { count: 1, id: "powah:book" }, type: "item" }
+			]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["77797C6CC4AA7CA6"]
+			id: "34F97887DC394BA6"
+			rewards: [
+				{ id: "1E621C65E5A0DEB2", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ count: 4L, id: "1304419BC00C5558", item: { count: 1, id: "powah:dielectric_rod" }, type: "item" }
+			]
+			x: 5.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["34F97887DC394BA6"]
+			id: "7A118C3790940AE3"
+			rewards: [
+				{ id: "1D8DEF722EAAEB0B", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ count: 2L, id: "7094CBBD3B73A946", item: { count: 1, id: "powah:dielectric_casing" }, type: "item" }
+			]
+			x: 7.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7A118C3790940AE3"]
+			id: "77A03A2A28F1DFDB"
+			rewards: [
+				{ id: "55237A3354FE103D", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ count: 2L, id: "134CA773CD1173C7", item: { count: 1, id: "powah:capacitor_basic_tiny" }, type: "item" }
+			]
+			x: 8.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["77A03A2A28F1DFDB"]
+			id: "19504707E9B39EDC"
+			rewards: [
+				{ id: "59A18B1D408779EB", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ count: 2L, id: "1A7A121EBFC8A50E", item: { count: 1, id: "powah:capacitor_basic" }, type: "item" }
+			]
+			x: 10.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["19504707E9B39EDC"]
+			id: "140E638B1058E55B"
+			rewards: [
+				{ id: "5B09FEE0ECFFD7D8", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ count: 2L, id: "10E74EABD5A38336", item: { count: 1, id: "powah:capacitor_basic_large" }, type: "item" }
+			]
+			x: 11.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["140E638B1058E55B"]
+			id: "5885CAF52ACAC1E1"
+			rewards: [
+				{ count: 16, id: "37A9514F93A169C4", item: { count: 1, id: "powah:dielectric_paste" }, type: "item" }
+				{ id: "389788EA2A3BFAE1", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ id: "77E340D3B8567768", item: { count: 1, id: "powah:wrench" }, type: "item" }
+			]
+			x: 13.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7A118C3790940AE3"]
+			hide_dependency_lines: true
+			id: "38467ED4CF676AE3"
+			rewards: [
+				{ id: "31B240708F9A33B0", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7C459B30574C406D", item: { count: 1, id: "powah:energizing_orb" }, type: "item" }
+			]
+			x: -4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["38467ED4CF676AE3"]
+			id: "73FCD36238BEBE59"
+			rewards: [
+				{ id: "122FC43C8AD73467", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "3AE5A4BF797E9457", item: { count: 1, id: "powah:energizing_rod_starter" }, type: "item" }
+			]
+			x: -5.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["73FCD36238BEBE59"]
+			id: "7BA3B951D987392B"
+			rewards: [
+				{ id: "7C571CAFE4B94A2E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "110EF306B1571838", item: { count: 1, id: "powah:steel_energized" }, type: "item" }
+			]
+			x: -7.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7BA3B951D987392B"]
+			id: "7DE48E843D7D7068"
+			rewards: [
+				{ id: "3E7FAC25EF2CBA45", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "3AD745D17DC0F329", item: { count: 1, id: "powah:crystal_blazing" }, type: "item" }
+			]
+			x: -8.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7DE48E843D7D7068"]
+			id: "5D347B6F5D3F5AB1"
+			rewards: [
+				{ id: "5DECDA40F47E536F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "72A61C0C6221CBB4", item: { count: 1, id: "powah:crystal_niotic" }, type: "item" }
+			]
+			x: -10.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5D347B6F5D3F5AB1"]
+			id: "7C25B7076BCA8C6E"
+			rewards: [
+				{ id: "35FEE3900C761AA4", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "75DF75DCFD417E67", item: { count: 1, id: "powah:crystal_spirited" }, type: "item" }
+			]
+			x: -11.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7C25B7076BCA8C6E"]
+			id: "7B6EE924423A467A"
+			rewards: [
+				{ id: "599E836E9FD6D1B6", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "37C501AFB6EFC1C1", item: { count: 1, id: "powah:crystal_nitro" }, type: "item" }
+			]
+			x: -13.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["38467ED4CF676AE3"]
+			hide_dependency_lines: true
+			id: "1761809CEC194A57"
+			rewards: [
+				{ id: "37DF3E79C9441DD1", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "34DBE32D4A997CD3", item: { count: 1, id: "powah:ender_core" }, type: "item" }
+			]
+			x: -14.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1761809CEC194A57"]
+			id: "7C524BA65902CB4D"
+			rewards: [
+				{ id: "79843BAF8CAD395B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "71AA18F028AB1A51", item: { count: 1, id: "powah:dry_ice" }, type: "item" }
+			]
+			x: -16.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7C524BA65902CB4D"]
+			id: "780252F038D8E29E"
+			rewards: [
+				{ id: "13469E60B8AB140E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7BCB230A13D2AD58", item: { count: 1, id: "powah:charged_snowball" }, type: "item" }
+			]
+			x: -16.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["780252F038D8E29E"]
+			id: "50B3D542FF2221B2"
+			rewards: [
+				{ count: 8, id: "5B3BB787FFC02F5F", item: { count: 1, id: "powah:steel_energized" }, type: "item" }
+				{ id: "732FF4AD5A7FF5E8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "54ECE9ED9A1B4D80", item: { count: 1, id: "powah:uraninite" }, type: "item" }
+			]
+			x: -14.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["140E638B1058E55B"]
+			id: "17C0C406403B8FB8"
+			rewards: [
+				{ id: "1EDE4F31D64D0B73", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 2L, id: "3E7E504AA2CA2411", item: { count: 1, id: "powah:capacitor_hardened" }, type: "item" }
+			]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["17C0C406403B8FB8"]
+			id: "3FF563FBD8842162"
+			rewards: [
+				{ id: "77E6D03446398904", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "328F531DC7A15AAA", item: { count: 1, id: "powah:capacitor_blazing" }, type: "item" }
+			]
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3FF563FBD8842162"]
+			id: "1C05C63B3312DC8D"
+			rewards: [
+				{ id: "3D22ECD7D64F6262", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "18AAB1C5D6BC32F2", item: { count: 1, id: "powah:capacitor_niotic" }, type: "item" }
+			]
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1C05C63B3312DC8D"]
+			id: "552AC23877B27712"
+			rewards: [
+				{ id: "748C5C4885930E1F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "5B87EBD0A6C6F1B8", item: { count: 1, id: "powah:capacitor_spirited" }, type: "item" }
+			]
+			x: 8.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["552AC23877B27712"]
+			id: "31EE2F6077A42EBD"
+			rewards: [
+				{ count: 2, id: "7ACA74E9EEEB115A", item: { count: 1, id: "powah:capacitor_basic_large" }, type: "item" }
+				{ id: "32646CFC799CC30C", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 2L, id: "7029A996077DFB51", item: { count: 1, id: "powah:capacitor_nitro" }, type: "item" }
+			]
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7A118C3790940AE3"]
+			hide_dependency_lines: true
+			id: "539F17BD294BC8AE"
+			rewards: [
+				{ id: "71A4360F433ACCD0", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "3D89F32993837F64", item: { count: 1, id: "powah:furnator_starter" }, type: "item" }
+			]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["539F17BD294BC8AE"]
+			id: "7661B16ED05DECD3"
+			rewards: [
+				{ id: "3FD448B8B1822512", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "340041BBE4A345E4", item: { count: 1, id: "powah:furnator_basic" }, type: "item" }
+			]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7661B16ED05DECD3"]
+			id: "35338E8B793B6D87"
+			rewards: [
+				{ id: "731CC19CE62A1EFB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "54724627C699C242", item: { count: 1, id: "powah:furnator_hardened" }, type: "item" }
+			]
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["35338E8B793B6D87"]
+			id: "5F54D3739CBA364A"
+			rewards: [
+				{ id: "152B97493D6B6B6E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5EFFE497FD946288", item: { count: 1, id: "powah:furnator_blazing" }, type: "item" }
+			]
+			x: -8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5F54D3739CBA364A"]
+			id: "118D3816F4FF7DBF"
+			rewards: [
+				{ id: "30FC7C9FFE655C61", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7FB69312B93D847F", item: { count: 1, id: "powah:furnator_niotic" }, type: "item" }
+			]
+			x: -10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["118D3816F4FF7DBF"]
+			id: "5ED9514C0FB8951C"
+			rewards: [
+				{ id: "39B5196E07551A54", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1C49F5F70AEDD855", item: { count: 1, id: "powah:furnator_spirited" }, type: "item" }
+			]
+			x: -11.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5ED9514C0FB8951C"]
+			id: "1C472AA867BFA749"
+			rewards: [
+				{ count: 16, id: "3D28577E918E6E9A", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }
+				{ id: "3F8DB1F3F5352F0A", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "129723BD5142A51B", item: { count: 1, id: "powah:furnator_nitro" }, type: "item" }
+			]
+			x: -13.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7A118C3790940AE3"]
+			id: "1255020B6C964F25"
+			rewards: [
+				{ id: "79509CAFD512FBE2", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "13CE24211B7ADC68", item: { count: 1, id: "powah:magmator_starter" }, type: "item" }
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1255020B6C964F25"]
+			id: "59F57631488ED663"
+			rewards: [
+				{ id: "7F660587D8ADA065", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "72A558C2620147D0", item: { count: 1, id: "powah:magmator_basic" }, type: "item" }
+			]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["59F57631488ED663"]
+			id: "373EFA9B5617BA25"
+			rewards: [
+				{ id: "11E3E9FF467ADA40", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "530572452F197DB6", item: { count: 1, id: "powah:magmator_hardened" }, type: "item" }
+			]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["373EFA9B5617BA25"]
+			id: "13735D7A4868E5CF"
+			rewards: [
+				{ id: "34C6F2525832852B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "39274DD9B6AA0711", item: { count: 1, id: "powah:magmator_blazing" }, type: "item" }
+			]
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13735D7A4868E5CF"]
+			id: "165533376EC65192"
+			rewards: [
+				{ id: "56AA0A63C477739F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "71EE0DA6195567A6", item: { count: 1, id: "powah:magmator_niotic" }, type: "item" }
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["165533376EC65192"]
+			id: "7898E1F839D35DB8"
+			rewards: [
+				{ id: "3EE8E7EB4F448338", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1985A2890C0FC19A", item: { count: 1, id: "powah:magmator_spirited" }, type: "item" }
+			]
+			x: 11.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7898E1F839D35DB8"]
+			id: "33EA383F6AAE1C2F"
+			rewards: [
+				{ count: 1, id: "7389224A9021F0B2", item: { count: 1, id: "minecraft:lava_bucket" }, type: "item" }
+				{ id: "137FEBCFA23107BF", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "302143499984A4AD", item: { count: 1, id: "powah:magmator_nitro" }, type: "item" }
+			]
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7A118C3790940AE3"]
+			hide_dependency_lines: true
+			id: "3B2E68168E24D045"
+			rewards: [
+				{ id: "794C27AFBE4EFB97", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "1A1FF2FD1B3211F5", item: { count: 1, id: "powah:thermo_generator_starter" }, type: "item" }
+			]
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3B2E68168E24D045"]
+			id: "53AC639DAE48C2AD"
+			rewards: [
+				{ id: "334F72E990733DA8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3CABB02B5911D61A", item: { count: 1, id: "powah:thermo_generator_basic" }, type: "item" }
+			]
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["53AC639DAE48C2AD"]
+			id: "5BA3561DF96F8924"
+			rewards: [
+				{ id: "3E26378C63C05A65", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1A950A15369DB40C", item: { count: 1, id: "powah:thermo_generator_hardened" }, type: "item" }
+			]
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5BA3561DF96F8924"]
+			id: "5B3BDC7022E80F57"
+			rewards: [
+				{ id: "7D474AB32949FEA8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "58E1E247B388D40B", item: { count: 1, id: "powah:thermo_generator_blazing" }, type: "item" }
+			]
+			x: -8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5B3BDC7022E80F57"]
+			id: "1F5F7636FF437B2B"
+			rewards: [
+				{ id: "58CE30D00C2FECF6", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1AA354C2438C865E", item: { count: 1, id: "powah:thermo_generator_niotic" }, type: "item" }
+			]
+			x: -10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1F5F7636FF437B2B"]
+			id: "190FC9396D259125"
+			rewards: [
+				{ id: "700466021AA07F9C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5E29BFBB7E007FA2", item: { count: 1, id: "powah:thermo_generator_spirited" }, type: "item" }
+			]
+			x: -11.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["190FC9396D259125"]
+			id: "5F937E5C38D7C3C9"
+			rewards: [
+				{ count: 8, id: "71CC7DFEC5CF47CB", item: { count: 1, id: "powah:dry_ice" }, type: "item" }
+				{ id: "1A712DC318491E9E", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5C49A0A0EBC418EF", item: { count: 1, id: "powah:thermo_generator_nitro" }, type: "item" }
+			]
+			x: -13.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7A118C3790940AE3"]
+			hide_dependency_lines: true
+			id: "734ADB1E12A822AE"
+			rewards: [
+				{ id: "5449EBD37896D02C", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 2L, id: "53983A15C7D52C4E", item: { count: 1, id: "powah:photoelectric_pane" }, type: "item" }
+			]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["734ADB1E12A822AE"]
+			id: "7F56FAEE320EF4B8"
+			rewards: [
+				{ id: "36C24EC4D8037420", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "54CE64AC6C06821B", item: { count: 1, id: "powah:solar_panel_starter" }, type: "item" }
+			]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7F56FAEE320EF4B8"]
+			id: "5AE454073CF3383C"
+			rewards: [
+				{ id: "3209020029F93F14", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7F2739399E12F449", item: { count: 1, id: "powah:solar_panel_basic" }, type: "item" }
+			]
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5AE454073CF3383C"]
+			id: "739D7878B5E8EFE2"
+			rewards: [
+				{ id: "5017C264784B5249", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "78E73F05691C80EE", item: { count: 1, id: "powah:solar_panel_hardened" }, type: "item" }
+			]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["739D7878B5E8EFE2"]
+			id: "32FACB16DF347142"
+			rewards: [
+				{ id: "71FFCEB653FCB39E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5C549A578BC1D600", item: { count: 1, id: "powah:solar_panel_blazing" }, type: "item" }
+			]
+			x: 10.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["32FACB16DF347142"]
+			id: "101F03B66A308762"
+			rewards: [
+				{ id: "7A3FD3AED252AF45", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1C7CF7A0D8966A54", item: { count: 1, id: "powah:solar_panel_niotic" }, type: "item" }
+			]
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["101F03B66A308762"]
+			id: "1ECDEAB6F3361C4E"
+			rewards: [
+				{ id: "33610C4E49BF4230", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "30F927996B74E118", item: { count: 1, id: "powah:solar_panel_spirited" }, type: "item" }
+			]
+			x: 13.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1ECDEAB6F3361C4E"]
+			id: "32447849266AC28F"
+			rewards: [
+				{ id: "3C10429A999C14BB", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "573C6FD77AE780A5", item: { count: 1, id: "powah:solar_panel_nitro" }, type: "item" }
+			]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["32447849266AC28F"]
+			id: "31079E915E701C38"
+			rewards: [
+				{ count: 4, id: "1A360DD1B0FFBA5B", item: { count: 1, id: "powah:photoelectric_pane" }, type: "item" }
+				{ id: "5CC8D444FF5C0494", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "553DF66B36DFD027", item: { count: 1, id: "powah:lens_of_ender" }, type: "item" }
+			]
+			x: 16.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["50B3D542FF2221B2"]
+			hide_dependency_lines: true
+			id: "3F503E62A97BCE97"
+			rewards: [
+				{ id: "7FD596DA7BE40DDC", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 36L, id: "1F725898163E911B", item: { count: 1, id: "powah:reactor_starter" }, type: "item" }
+			]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F503E62A97BCE97"]
+			id: "3631FBA9A9E95656"
+			rewards: [
+				{ id: "1AABD30B9738460D", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 36L, id: "1AF21DA67B17F518", item: { count: 1, id: "powah:reactor_basic" }, type: "item" }
+			]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3631FBA9A9E95656"]
+			id: "7064C7B4E407FAF7"
+			rewards: [
+				{ id: "53DCCBC6A841D910", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 36L, id: "3B5F32A995DC47DE", item: { count: 1, id: "powah:reactor_hardened" }, type: "item" }
+			]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7064C7B4E407FAF7"]
+			id: "5FEAED980A873F13"
+			rewards: [
+				{ id: "5AFA971508C21BD9", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 36L, id: "53CCC56D55B0D02D", item: { count: 1, id: "powah:reactor_blazing" }, type: "item" }
+			]
+			x: -8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5FEAED980A873F13"]
+			id: "3F43B417F1D04716"
+			rewards: [
+				{ id: "58D19D77417546C2", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 36L, id: "3CF7786E0C3F4D1E", item: { count: 1, id: "powah:reactor_niotic" }, type: "item" }
+			]
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F43B417F1D04716"]
+			id: "58FFF3A8619444C8"
+			rewards: [
+				{ id: "5F1E5800DF0260F1", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 36L, id: "36EE8A666CA4F008", item: { count: 1, id: "powah:reactor_spirited" }, type: "item" }
+			]
+			x: -11.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["58FFF3A8619444C8"]
+			id: "73CCBD545EAD6786"
+			rewards: [
+				{ count: 32, id: "50498451F89F505B", item: { count: 1, id: "powah:uraninite" }, type: "item" }
+				{ id: "702D24BD434F2CBD", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 36L, id: "15C37C834744BBFD", item: { count: 1, id: "powah:reactor_nitro" }, type: "item" }
+			]
+			x: -13.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A118C3790940AE3"]
+			hide_dependency_lines: true
+			id: "7576222B71A8FBEE"
+			rewards: [
+				{ id: "1DA50DB5D9DC27A0", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 4L, id: "11107F5A7E6131BE", item: { count: 1, id: "powah:energy_cable_starter" }, type: "item" }
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7576222B71A8FBEE"]
+			id: "324E7D21E22831D5"
+			rewards: [
+				{ id: "710C38ED8DA066EC", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7EAF575ED2C58B28", item: { count: 1, id: "powah:energy_cable_basic" }, type: "item" }
+			]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["324E7D21E22831D5"]
+			id: "190E412BD50A7F31"
+			rewards: [
+				{ id: "567556FD0652C9B1", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1E6789ADAC6B5830", item: { count: 1, id: "powah:energy_cable_hardened" }, type: "item" }
+			]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["190E412BD50A7F31"]
+			id: "72B735F8F9716C3A"
+			rewards: [
+				{ id: "54C80368EDCB6BE4", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3D2CFC860A9F3DD0", item: { count: 1, id: "powah:energy_cable_blazing" }, type: "item" }
+			]
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["72B735F8F9716C3A"]
+			id: "15664D1C5F6DE3BF"
+			rewards: [
+				{ id: "30F0C6123D6C1ADE", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5CF9E0FD9D0C8BE7", item: { count: 1, id: "powah:energy_cable_niotic" }, type: "item" }
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["15664D1C5F6DE3BF"]
+			id: "7A160FB8A9E65912"
+			rewards: [
+				{ id: "327BED080DC0E14C", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "32A9904529035893", item: { count: 1, id: "powah:energy_cable_spirited" }, type: "item" }
+			]
+			x: 11.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7A160FB8A9E65912"]
+			id: "3D1AA9080F44E8D0"
+			rewards: [
+				{ count: 16, id: "5D1C9FAC2CC5090D", item: { count: 1, id: "powah:energy_cable_basic" }, type: "item" }
+				{ id: "73F0FB94B9A08156", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3F2C9341F6FBA36B", item: { count: 1, id: "powah:energy_cable_nitro" }, type: "item" }
+			]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7A118C3790940AE3"]
+			hide_dependency_lines: true
+			id: "7F89C76E61FF0658"
+			rewards: [
+				{ id: "3DE94A7F0573B899", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "16898CEBB066D56A", item: { count: 1, id: "powah:energy_cell_starter" }, type: "item" }
+			]
+			x: -4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7F89C76E61FF0658"]
+			id: "534F4D3E51FDCE9E"
+			rewards: [
+				{ id: "54E706720CED206A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1524B35964F93EAC", item: { count: 1, id: "powah:energy_cell_basic" }, type: "item" }
+			]
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["534F4D3E51FDCE9E"]
+			id: "7231689476C56EFC"
+			rewards: [
+				{ id: "735737D3C355340A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "73D49AE73F0D0892", item: { count: 1, id: "powah:energy_cell_hardened" }, type: "item" }
+			]
+			x: -7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7231689476C56EFC"]
+			id: "301D16741D4C1F32"
+			rewards: [
+				{ id: "7183B993DF27DCBD", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5951EB5537B007AE", item: { count: 1, id: "powah:energy_cell_blazing" }, type: "item" }
+			]
+			x: -8.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["301D16741D4C1F32"]
+			id: "5C2C45ECC1513FF6"
+			rewards: [
+				{ id: "31C6DC6B69C16BEA", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3BD8DA3017308CDC", item: { count: 1, id: "powah:energy_cell_niotic" }, type: "item" }
+			]
+			x: -10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5C2C45ECC1513FF6"]
+			id: "7BC2921018E110E5"
+			rewards: [
+				{ id: "79A993FA73D2A808", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "387F8AF811308B59", item: { count: 1, id: "powah:energy_cell_spirited" }, type: "item" }
+			]
+			x: -11.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7BC2921018E110E5"]
+			id: "5DF99CAA72D5CF36"
+			rewards: [
+				{ id: "11B540B66A98C799", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "16AD6586719D49C2", item: { count: 1, id: "powah:energy_cell_nitro" }, type: "item" }
+			]
+			x: -13.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7F89C76E61FF0658"]
+			hide_dependency_lines: true
+			id: "55AAB7F7CF9944C9"
+			rewards: [
+				{ id: "71B698C2702720B7", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3B679347D9170A35", item: { count: 1, id: "powah:battery_starter" }, type: "item" }
+			]
+			x: -14.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["55AAB7F7CF9944C9"]
+			icon: { id: "powah:battery_hardened" }
+			id: "73A4E0BC73C2A40A"
+			rewards: [
+				{ id: "31F83716C7FDBE46", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "320F172313B1A39C", item: { components: { "ftbfiltersystem:filter": "or(item(powah:battery_basic)item(powah:battery_hardened)item(powah:battery_blazing)item(powah:battery_niotic)item(powah:battery_spirited))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["73A4E0BC73C2A40A"]
+			id: "3DF458EE52A1B6BA"
+			rewards: [
+				{ count: 1, id: "726630EE0699F107", item: { count: 1, id: "powah:battery_basic" }, type: "item" }
+				{ id: "54F97FB687981DA4", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "578B4DF569450FCB", item: { count: 1, id: "powah:battery_nitro" }, type: "item" }
+			]
+			x: -16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1761809CEC194A57"]
+			hide_dependency_lines: true
+			id: "509030ADF9AA334A"
+			rewards: [
+				{ id: "516920F4F4753482", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "7E1F10176A78EAB2", item: { count: 1, id: "powah:ender_cell_starter" }, type: "item" }
+			]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["509030ADF9AA334A"]
+			icon: { id: "powah:ender_cell_hardened" }
+			id: "7905C5E979E29D28"
+			rewards: [
+				{ id: "183E6060BDAADD55", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "10EDFFAD44E41C30", item: { components: { "ftbfiltersystem:filter": "or(item(powah:ender_cell_basic)item(powah:ender_cell_hardened)item(powah:ender_cell_blazing)item(powah:ender_cell_niotic)item(powah:ender_cell_spirited))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7905C5E979E29D28"]
+			id: "1F701E53DCF29979"
+			rewards: [
+				{ id: "5CE8EDD2000583B6", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3254413FAE83F636", item: { count: 1, id: "powah:ender_cell_nitro" }, type: "item" }
+			]
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["509030ADF9AA334A"]
+			id: "141469C86A102BAB"
+			rewards: [
+				{ id: "1726C9E159106DAC", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7315E018CEFFDD0F", item: { count: 1, id: "powah:ender_gate_starter" }, type: "item" }
+			]
+			x: 8.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["141469C86A102BAB"]
+			icon: { id: "powah:ender_gate_hardened" }
+			id: "1203714632E8933F"
+			rewards: [
+				{ id: "525961B97B9A93AA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "395807C7599B063A", item: { components: { "ftbfiltersystem:filter": "or(item(powah:ender_gate_basic)item(powah:ender_gate_hardened)item(powah:ender_gate_blazing)item(powah:ender_gate_niotic)item(powah:ender_gate_spirited))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1203714632E8933F"]
+			id: "14A7E6D6927AAEC4"
+			rewards: [
+				{ id: "3F78E1EA2BA74C4D", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "560C85AF60D81F79", item: { count: 1, id: "powah:ender_gate_nitro" }, type: "item" }
+			]
+			x: 11.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["509030ADF9AA334A"]
+			id: "7FC9234F2F41F77D"
+			rewards: [
+				{ id: "1F153CDF4F268030", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3626E7649AA17763", item: { count: 1, id: "powah:blank_card" }, type: "item" }
+			]
+			x: 13.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7FC9234F2F41F77D"]
+			id: "59E683CCE0D525AB"
+			rewards: [
+				{ id: "1F690AC18B35A69A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7C1EEC6EC49DFFE9", item: { count: 1, id: "powah:binding_card" }, type: "item" }
+			]
+			x: 14.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["59E683CCE0D525AB"]
+			id: "13EFF8BBCD009710"
+			rewards: [
+				{ id: "56496B7722B705BB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3C1B62864BBD4546", item: { count: 1, id: "powah:binding_card_dim" }, type: "item" }
+			]
+			x: 16.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["13EFF8BBCD009710"]
+			id: "1155D2AC6B879D5D"
+			rewards: [
+				{ id: "7EE00964B9919D9A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "78F01AA4BC56AD14", item: { count: 1, id: "powah:aerial_pearl" }, type: "item" }
+			]
+			x: 16.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1155D2AC6B879D5D"]
+			id: "539F6084A6268C9D"
+			rewards: [
+				{ id: "3262ED5FB24EB8C6", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "33C561172E0F3F35", item: { count: 1, id: "powah:player_aerial_pearl" }, type: "item" }
+			]
+			x: 14.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["539F6084A6268C9D"]
+			id: "74CADCE3DA5B1E72"
+			rewards: [
+				{ id: "317EB4F1D034D88B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5EB550299282A184", item: { count: 1, id: "powah:player_transmitter_starter" }, type: "item" }
+			]
+			x: 13.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["74CADCE3DA5B1E72"]
+			icon: { id: "powah:player_transmitter_hardened" }
+			id: "3804DB4DB25D6B33"
+			rewards: [
+				{ id: "5B9BE8B458CBBE5C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1957E831FEB4A70C", item: { components: { "ftbfiltersystem:filter": "or(item(powah:player_transmitter_basic)item(powah:player_transmitter_hardened)item(powah:player_transmitter_blazing)item(powah:player_transmitter_niotic)item(powah:player_transmitter_spirited))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 11.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3804DB4DB25D6B33"]
+			id: "36E1B907E5F1F5E0"
+			rewards: [
+				{ id: "7A1AD499D48AA4AA", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1D0732E139B31C86", item: { count: 1, id: "powah:player_transmitter_nitro" }, type: "item" }
+			]
+			x: 10.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7F89C76E61FF0658"]
+			hide_dependency_lines: true
+			id: "792CF915483D8C0E"
+			rewards: [
+				{ id: "1BE1F20E6A1D7B5A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "52D3192E5AF82AB2", item: { count: 1, id: "powah:energy_hopper_starter" }, type: "item" }
+			]
+			x: 8.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["792CF915483D8C0E"]
+			icon: { id: "powah:energy_hopper_hardened" }
+			id: "1E69AE0B8E79544C"
+			rewards: [
+				{ id: "1657D4DBB28AEF08", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "567F7C7BF3A286F6", item: { components: { "ftbfiltersystem:filter": "or(item(powah:energy_hopper_basic)item(powah:energy_hopper_hardened)item(powah:energy_hopper_blazing)item(powah:energy_hopper_niotic)item(powah:energy_hopper_spirited)item(powah:energy_hopper_nitro))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7F89C76E61FF0658"]
+			hide_dependency_lines: true
+			id: "3F18BB08381731C0"
+			rewards: [
+				{ id: "3E22DF564B558030", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "550737080BF10552", item: { count: 1, id: "powah:energy_discharger_starter" }, type: "item" }
+			]
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3F18BB08381731C0"]
+			icon: { id: "powah:energy_discharger_hardened" }
+			id: "59806BB56D407273"
+			rewards: [
+				{ count: 2, id: "75D0A6A5415A871C", item: { count: 1, id: "powah:ender_core" }, type: "item" }
+				{ id: "742D51D1C4676C5B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3B79D1D087312258", item: { components: { "ftbfiltersystem:filter": "or(item(powah:energy_discharger_basic)item(powah:energy_discharger_hardened)item(powah:energy_discharger_blazing)item(powah:energy_discharger_niotic)item(powah:energy_discharger_spirited)item(powah:energy_discharger_nitro))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.0d
+			y: 7.0d
+		}
+	]
+}
