@@ -241,7 +241,7 @@ Our own ores and metals, made for our next pack. **It isn't on the server, and y
 Many mods bring their own version of the same metal. This is our own fix: one set that the whole pack shares, so a steel ingot is a steel ingot in every recipe. It works with the machines of other mods and with our own.
 
 - **17 ores, each with its own look:** ruby breaks out in jagged clusters, sapphire in long columns, nickel in fine golden needles, and uranium glows. They grow in the Overworld, the Nether, the End and the Shattered Belt.
-- **A place to dig:** in the next pack the Shattered Belt becomes the mining world. Pieces of an Overworld, its deep rock, a Nether and an End drift there, each with the ores of its world, and the Worldeater digs up what its island is made of.
+- **A place to dig:** in the next pack the Shattered Belt becomes our own mining world, made by us from the ground up. Pieces of an Overworld, its deep rock, a Nether and an End drift there, each with the ores of its world, and the Worldeater digs up what its island is made of.
 - **Fallen stars:** craters with a Star Heart in the middle. After dark a thin golden light rises from them.
 - **9 alloys**, from bronze and steel to enderium, with plates, gears, rods and dusts for every metal.
 - **The Star Hammer** makes parts by hand before you have a machine.

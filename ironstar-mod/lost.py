@@ -1,4 +1,5 @@
 """The lost islands of the Shattered Belt: pieces of every world, each with that world's ore. Used by stage6.py.
+Original work by Da World Inc. All rights reserved. The land, the lists and the amounts are our own; ores of other mods are only named here and stay theirs.
 
 Two slow noises say what lies where. Near zero of the first is the Belt's own rock; on either side the second one picks the world.
 Along the lines between them a rift is cut, so that an island is all of one kind."""

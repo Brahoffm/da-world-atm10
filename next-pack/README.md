@@ -4,7 +4,7 @@ Put together by Da World Inc. for the coming pack in which [Stellar Ores](../ste
 
 - `kubejs/data/*/neoforge/biome_modifier`: other mods' copies of the same ores no longer generate.
 - `kubejs/data/*/recipe`: recipes of other mods that insisted on their own version of a metal. They belong to those mods; we only changed which version they give or take.
-- `kubejs/data/ironstar`: IronStar's drills and the Worldeater bring up our metals. With IronStar 0.5.0 the Shattered Belt is the mining world: its islands hold the ores of every world, those of other mods too.
+- `kubejs/data/ironstar`: IronStar's drills and the Worldeater bring up our metals. With IronStar 0.5.0 the Shattered Belt is the mining world, our own original work: its islands hold the ores of every world, those of other mods too.
 - `config/almostunified`: our rules for which version wins.
 - `config/ftbquests`: the quests for Stellar Ores.
 
