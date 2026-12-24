@@ -6,7 +6,8 @@
 	quest.1133BDD5926F63A8.quest_desc: ["Redstone without wires. Two that carry the same two items hear each other."]
 	quest.11A315B4B00FC4BE.quest_desc: ["Decides how fast carts go, by redstone."]
 	quest.127397CEEE7960AB.quest_desc: ["Catches parcels off a chain with its tongue. Name it, and mail finds its way."]
-	quest.12E64CA1E35180E0.quest_desc: ["Brass, under a press."]
+	quest.12E64CA1E35180E0.quest_desc: ["Brass, under a press. Any mod's will do."]
+	quest.12E64CA1E35180E0.title: "Brass Sheet"
 	quest.133606073496E543.quest_desc: ["One side turns it on, another turns it off."]
 	quest.13899869C27DB593.quest_desc: ["It rings, and nothing happens."]
 	quest.13B82986B48BC1D3.quest_desc: ["His favourite. With it he burns blue, for the hottest recipes."]
@@ -52,7 +53,7 @@
 	quest.1EA4B353B160CECA.quest_desc: ["Things fall down it. A fan below blows them up again."]
 	quest.1F76D132A0DC8B2C.quest_desc: ["Hold use to turn it. Good for the first sheet of iron, and it makes you hungry."]
 	quest.1F76D132A0DC8B2C.title: "&ePower"
-	quest.1FB8690067BEC542.quest_desc: ["Iron, under a press."]
+	quest.1FB8690067BEC542.quest_desc: ["Iron, under a press. Any mod's will do."]
 	quest.1FB8690067BEC542.title: "&eFine parts"
 	quest.1FE326BE0D548DB1.quest_desc: ["Hold it, with a stone to polish in your other hand."]
 	quest.301FC2703EB0CA4D.quest_desc: ["One stands still and one rides on a contraption. They unload as they pass."]
@@ -92,7 +93,8 @@
 	quest.3C0730B40D2D6B19.quest_desc: ["Powdered Obsidian, filled with lava and pressed. For trains, which must not bend."]
 	quest.3C51D424D24BED54.quest_desc: ["Carries rotation in a straight line. Sneak and use a wrench to pick parts up again."]
 	quest.3C51D424D24BED54.title: "&eThings that turn"
-	quest.3C78EB0AE416177B.quest_desc: ["Copper and zinc, mixed hot. The second half of Create is made of brass."]
+	quest.3C78EB0AE416177B.quest_desc: ["Copper and zinc, mixed hot. The second half of Create is made of brass. Any mod's will do."]
+	quest.3C78EB0AE416177B.title: "Brass Ingot"
 	quest.3CB8591755A8B543.quest_desc: ["Turns everything glued to its face. Drills, doors, windows."]
 	quest.3CDAAB75B83572FF.quest_desc: ["Panes without lines between them. The stonecutter makes many kinds."]
 	quest.3D71FFFB122BF8BB.quest_desc: ["Flowing water turns it. Any planks change its look."]
@@ -147,7 +149,8 @@
 	quest.5F454DE8BC42EC9E.quest_desc: ["Its ore looks a little green, and lies all over the underground."]
 	quest.5F454DE8BC42EC9E.title: "Zinc"
 	quest.5F6A650331ABB7B9.quest_desc: ["Shows a thing, and gives a signal when you bring the same."]
-	quest.7060FEFA2CCCD30F.quest_desc: ["Obsidian, crushed."]
+	quest.7060FEFA2CCCD30F.quest_desc: ["Obsidian, crushed. Any mod's will do."]
+	quest.7060FEFA2CCCD30F.title: "Powdered Obsidian"
 	quest.717704A96F05183D.quest_desc: ["A list of things to let through, or to keep out. Set it by using it in the air."]
 	quest.717704A96F05183D.title: "Filters"
 	quest.7264F62CE0983213.quest_desc: ["Paves a road as it passes."]

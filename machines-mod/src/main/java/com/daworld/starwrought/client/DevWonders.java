@@ -59,6 +59,7 @@ final class DevWonders {
         at(1, () -> look(0, 1.2, 1, -.5, .6, 6)); at(260, () -> shot("c01_blocks"));
         if ("rest".equals(System.getProperty("starwrought.showcaseMode"))) { rest(mc); return; }
         if ("book".equals(System.getProperty("starwrought.showcaseMode"))) { power(); book(mc); return; }
+        if ("crafts".equals(System.getProperty("starwrought.showcaseMode"))) { crafts(mc); return; }
         double[] X = {-4.5, -1.5, 1.5, 4.5}; String[] N = {"cell", "drum", "crate", "rune"};
         for (int k = 0; k < 4; k++) { int i = k; at(1, () -> look(X[i] + .7, -.3, 4.6, X[i], .7, 6.5)); at(25, () -> shot("c02_" + N[i] + "_a")); at(12, () -> shot("c02_" + N[i] + "_b")); }
         at(5, () -> server(p -> {
@@ -184,6 +185,24 @@ final class DevWonders {
             at(10, safe("open", () -> { gui = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "openGui"); call(gui, "selectChapter", call(file(true), "getChapter", Long.parseLong(CHAPTERS[0], 16))); }));
             for (String w : new String[]{"2:Cosmic Black Hole", "2:Twice the spoils", "2:Fallen Core", "2:Spike", "3:Unmaker", "3:Not for sale", "0:First light", "0:First power", "1:Look up", "1:Applied", "1:One of three"}) {
                 at(5, safe("view " + w, () -> { boolean found = false; for (Object q : quests(CHAPTERS[w.charAt(0) - '0'], true)) if (title(q).contains(w.substring(2))) { call(gui, "selectChapter", call(q, "getChapter")); call(gui, "viewQuest", q); found = true; } if (!found) log("no quest called {}", w); })); at(20, () -> shot("q_page_" + w.replaceAll("[^A-Za-z0-9]", "").toLowerCase())); }
+            at(10, () -> { log("DONE"); mc.stop(); });
+        }));
+    }
+    // ---- mode "crafts": the chapters about other mods. Too many to wait for the book's own look around, so each item is tried on its task at once
+    private static void crafts(Minecraft mc) {
+        at(5, () -> { mc.options.hideGui = false; mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(2); mc.resizeDisplay(); });
+        at(40, safe("plan", () -> {
+            var ids = new java.util.ArrayList<String>(); for (Object g : (List<?>) call(file(true), "getChapterGroups")) if (title(g).contains("every craft")) for (Object c : (List<?>) call(g, "getChapters")) ids.add(String.format("%016X", c.getClass().getField("id").getLong(c)));
+            log("{} chapters", ids.size());
+            for (String c : ids) at(4, () -> server(p -> { try { Object team = call(file(false), "getOrCreateTeamData", p); int done = 0, gifts = 0, bad = 0; var all = new java.util.ArrayList<Object>(quests(c, false)); int before;
+                do { before = all.size(); for (Object q : List.copyOf(all)) if ((boolean) call(team, "canStartTasks", q)) { all.remove(q);
+                    for (Object t : (java.util.Collection<?>) call(q, "getTasks")) { if (t.getClass().getSimpleName().equals("ItemTask")) { ItemStack i = one((ItemStack) call(t, "getItemStack"), title(q)); if (i.isEmpty() || BuiltInRegistries.ITEM.getKey(i.getItem()).toString().contains("missing")) { bad++; log("FAILED no item in {}", title(q)); } else if (!(boolean) t.getClass().getMethod("test", ItemStack.class).invoke(t, i)) { bad++; log("FAILED {} is not taken by {}", i, title(q)); } } call(team, "setProgress", t, (long) call(t, "getMaxProgress")); }
+                    if ((boolean) call(team, "isCompleted", q)) done++; else log("FAILED not done: {}", title(q));
+                    for (Object r : (java.util.Collection<?>) call(q, "getRewards")) { p.getInventory().clearContent(); int xp = p.totalExperience; call(team, "claimReward", p, r, false); gifts++; if (p.getInventory().isEmpty() && p.totalExperience == xp) { bad++; log("FAILED empty reward in {}", title(q)); } } } } while (all.size() < before);
+                for (Object q : all) log("FAILED never opens: {}", title(q));
+                ok(all.isEmpty() && bad == 0 && done == quests(c, false).size(), "chapter " + title(call(file(false), "getChapter", Long.parseLong(c, 16))) + ": " + done + " of " + quests(c, false).size() + " done, " + gifts + " rewards"); p.getInventory().clearContent(); } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED chapter {}", c, e); } }));
+            for (String c : ids) { at(10, safe("open", () -> gui = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "openGui"))); at(10, safe("chapter", () -> call(gui, "selectChapter", call(file(true), "getChapter", Long.parseLong(c, 16)))));
+                at(5, safe("middle", () -> call(gui.getClass().getField("questPanel").get(gui), "scrollTo", 0d, 0d))); at(20, () -> shot("craft_" + ids.indexOf(c))); }
             at(10, () -> { log("DONE"); mc.stop(); });
         }));
     }

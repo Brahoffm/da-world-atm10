@@ -1,0 +1,461 @@
+{
+	autofocus_id: "1C237EC93B591041"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_aether"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "aether:golden_feather" }
+	id: "56B61B2205752B7A"
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1C237EC93B591041"
+			rewards: [
+				{ id: "706EEFFAAC874872", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 14L, id: "1983C9884D2A5D5D", item: { count: 1, id: "minecraft:glowstone" }, type: "item" }
+			]
+			x: 0.22d
+			y: 2.08d
+		}
+		{
+			dependencies: ["1C237EC93B591041"]
+			icon: { id: "aether:skyroot_log" }
+			id: "1DBF09B45831E7F5"
+			rewards: [
+				{ id: "3B6C2902722990C3", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 16L, id: "3F59B15EC0DD550F", item: { components: { "ftbfiltersystem:filter": "or(item(aether:skyroot_log)item(aether:golden_oak_log))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.78d
+			y: 0.58d
+		}
+		{
+			dependencies: ["1DBF09B45831E7F5"]
+			icon: { id: "aether:skyroot_pickaxe" }
+			id: "5431CE62372A2091"
+			rewards: [
+				{ id: "57DB481F44EEFC4E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "33D217E3800B60FC", item: { components: { "ftbfiltersystem:filter": "or(item(aether:skyroot_pickaxe)item(aether:skyroot_axe)item(aether:skyroot_sword)item(aether:skyroot_shovel)item(aether:skyroot_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.28d
+			y: -1.02d
+		}
+		{
+			dependencies: ["1DBF09B45831E7F5"]
+			id: "1AF6F8D2B3CDE64D"
+			rewards: [
+				{ id: "54BEF16EE3BCEBA6", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 16L, id: "74438FBD63B4F324", item: { count: 1, id: "aether:holystone" }, type: "item" }
+			]
+			x: -5.78d
+			y: -1.02d
+		}
+		{
+			dependencies: ["1AF6F8D2B3CDE64D"]
+			icon: { id: "aether:holystone_pickaxe" }
+			id: "140F7A9925212AA1"
+			rewards: [
+				{ id: "1A23866A7B1FC793", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "338C008BEBBC86AD", item: { components: { "ftbfiltersystem:filter": "or(item(aether:holystone_pickaxe)item(aether:holystone_axe)item(aether:holystone_sword)item(aether:holystone_shovel)item(aether:holystone_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -8.78d
+			y: -2.62d
+		}
+		{
+			dependencies: ["1DBF09B45831E7F5"]
+			id: "5977944294134927"
+			rewards: [
+				{ id: "1506115351E94DF8", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 8L, id: "7E7F078384E65650", item: { count: 1, id: "aether:ambrosium_shard" }, type: "item" }
+			]
+			x: 0.22d
+			y: -1.02d
+		}
+		{
+			dependencies: ["1DBF09B45831E7F5"]
+			id: "30E9A5FC10DA305F"
+			rewards: [
+				{ id: "1722A7189B53FF2C", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 8L, id: "55D5BB6422C37202", item: { count: 1, id: "aether:zanite_gemstone" }, type: "item" }
+			]
+			x: 2.47d
+			y: -1.02d
+		}
+		{
+			dependencies: ["30E9A5FC10DA305F"]
+			icon: { id: "aether:zanite_pickaxe" }
+			id: "3C8C6EC232879FF6"
+			rewards: [
+				{ id: "3EA2330576019238", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "71B1F8C54D8F0FE8", item: { components: { "ftbfiltersystem:filter": "or(item(aether:zanite_pickaxe)item(aether:zanite_axe)item(aether:zanite_sword)item(aether:zanite_shovel)item(aether:zanite_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.72d
+			y: -2.62d
+		}
+		{
+			dependencies: ["30E9A5FC10DA305F"]
+			icon: { id: "aether:zanite_chestplate" }
+			id: "1E32F9E8774E1B4C"
+			rewards: [
+				{ id: "30148D1757BBA19A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3DA2CE816CDC8434", item: { components: { "ftbfiltersystem:filter": "or(item(aether:zanite_helmet)item(aether:zanite_chestplate)item(aether:zanite_leggings)item(aether:zanite_boots)item(aether:zanite_gloves))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.22d
+			y: -2.62d
+		}
+		{
+			dependencies: ["1AF6F8D2B3CDE64D"]
+			id: "78F0C78A5BB30C8E"
+			rewards: [
+				{ id: "1F58031C0BEE9076", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "768BF2B5F0FF5595", item: { count: 1, id: "aether:altar" }, type: "item" }
+			]
+			x: -3.53d
+			y: -2.62d
+		}
+		{
+			dependencies: ["1AF6F8D2B3CDE64D"]
+			id: "14C951C1329D54D9"
+			rewards: [
+				{ id: "70E8DF44C22EE340", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "786110C91572A937", item: { count: 1, id: "aether:healing_stone" }, type: "item" }
+			]
+			x: -7.28d
+			y: -2.62d
+		}
+		{
+			dependencies: ["78F0C78A5BB30C8E"]
+			id: "5B091BE6DB482E34"
+			rewards: [
+				{ id: "7FC4A6A3AA9C5D46", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "538F3E28E28BAE73", item: { count: 1, id: "aether:enchanted_gravitite" }, type: "item" }
+			]
+			x: -3.53d
+			y: -4.23d
+		}
+		{
+			dependencies: ["5B091BE6DB482E34"]
+			icon: { id: "aether:gravitite_pickaxe" }
+			id: "3F44C4DEF54E46C5"
+			rewards: [
+				{ id: "316F06032F2D2882", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1CF6080FB07093E0", item: { components: { "ftbfiltersystem:filter": "or(item(aether:gravitite_pickaxe)item(aether:gravitite_axe)item(aether:gravitite_sword)item(aether:gravitite_shovel)item(aether:gravitite_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.28d
+			y: -5.83d
+		}
+		{
+			dependencies: ["5B091BE6DB482E34"]
+			icon: { id: "aether:gravitite_chestplate" }
+			id: "1743BFDA4E405447"
+			rewards: [
+				{ id: "51CA82E349A169FA", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "522C16034AB3B0C0", item: { components: { "ftbfiltersystem:filter": "or(item(aether:gravitite_helmet)item(aether:gravitite_chestplate)item(aether:gravitite_leggings)item(aether:gravitite_boots)item(aether:gravitite_gloves))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.78d
+			y: -5.83d
+		}
+		{
+			dependencies: ["1AF6F8D2B3CDE64D"]
+			id: "30DB7FEF12146955"
+			rewards: [
+				{ id: "1375889FAB1B59F1", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "325E6FE742ABE13B", item: { count: 1, id: "aether:freezer" }, type: "item" }
+			]
+			x: -5.78d
+			y: -2.62d
+		}
+		{
+			dependencies: ["1AF6F8D2B3CDE64D"]
+			id: "31B015F6DF819F28"
+			rewards: [
+				{ count: 2, id: "5215367F1E27D9AB", item: { count: 1, id: "aether:healing_stone" }, type: "item" }
+				{ id: "5CFA8D4EDACAA0D6", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "131BE96646226C6F", item: { count: 1, id: "aether:incubator" }, type: "item" }
+			]
+			x: -7.28d
+			y: -3.92d
+		}
+		{
+			dependencies: ["1C237EC93B591041"]
+			icon: { id: "aether:cold_aercloud" }
+			id: "1115726361279E15"
+			rewards: [
+				{ id: "74BFECD730178410", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 4L, id: "5F41533276A3F3B2", item: { components: { "ftbfiltersystem:filter": "or(item(aether:cold_aercloud)item(aether:blue_aercloud)item(aether:golden_aercloud))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.78d
+			y: 3.58d
+		}
+		{
+			dependencies: ["1115726361279E15"]
+			icon: { id: "aether:golden_parachute" }
+			id: "72402300A96B59D5"
+			rewards: [
+				{ id: "790D688B616B625D", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3B44DB7B1D7166A8", item: { components: { "ftbfiltersystem:filter": "or(item(aether:cold_parachute)item(aether:golden_parachute))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.38d
+			y: 3.58d
+		}
+		{
+			dependencies: ["72402300A96B59D5"]
+			id: "344067982330E50A"
+			rewards: [
+				{ id: "5DA753150A49885E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7578F4DA6540141D", item: { count: 1, id: "aether:swet_ball" }, type: "item" }
+			]
+			x: -5.98d
+			y: 1.33d
+		}
+		{
+			dependencies: ["72402300A96B59D5"]
+			id: "59852C98E0CFEAE7"
+			rewards: [
+				{ id: "5210CA435D32894A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "586331FAD32F5281", item: { count: 1, id: "aether:swet_cape" }, type: "item" }
+			]
+			x: -5.98d
+			y: 2.83d
+		}
+		{
+			dependencies: ["72402300A96B59D5"]
+			id: "1DF9E3AEF0700BEC"
+			rewards: [
+				{ id: "7E1C8139D4D78786", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "50F0EE736C38082A", item: { count: 1, id: "aether:aechor_petal" }, type: "item" }
+			]
+			x: -5.98d
+			y: 5.83d
+		}
+		{
+			dependencies: ["72402300A96B59D5"]
+			id: "7516D8C44DC8B63C"
+			rewards: [
+				{ id: "7FA1C7120E65C523", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "378A5F6DBD2FB870", item: { count: 1, id: "aether:poison_dart" }, type: "item" }
+			]
+			x: -5.98d
+			y: 4.33d
+		}
+		{
+			dependencies: ["1DF9E3AEF0700BEC"]
+			icon: { id: "aether:golden_dart_shooter" }
+			id: "5DA3339C573B11AC"
+			rewards: [
+				{ id: "10BB9F617C8B5D46", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5C6C74A12339E5D3", item: { components: { "ftbfiltersystem:filter": "or(item(aether:golden_dart_shooter)item(aether:poison_dart_shooter)item(aether:enchanted_dart_shooter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.58d
+			y: 5.83d
+		}
+		{
+			dependencies: ["72402300A96B59D5"]
+			id: "11B623712C682B15"
+			rewards: [
+				{ id: "1596826B41415ECD", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "11887F0396F2C4FA", item: { count: 1, id: "aether:golden_amber" }, type: "item" }
+			]
+			x: -7.28d
+			y: 1.33d
+		}
+		{
+			dependencies: ["72402300A96B59D5"]
+			id: "18751A7A3ECBB0AB"
+			rewards: [
+				{ id: "1835C0F6001AC15B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "73DA0FC3CF0C52C6", item: { count: 1, id: "aether:gravitite_ore" }, type: "item" }
+			]
+			x: -7.28d
+			y: 2.83d
+		}
+		{
+			dependencies: ["72402300A96B59D5"]
+			id: "5EA366D33D3EF551"
+			rewards: [
+				{ count: 1, id: "35C7E79E7D83FA60", item: { count: 1, id: "aether:golden_parachute" }, type: "item" }
+				{ id: "59ED6405F4BF5EA2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1D83C44FDEFA172B", item: { count: 1, id: "aether:quicksoil" }, type: "item" }
+			]
+			x: -7.28d
+			y: 4.33d
+		}
+		{
+			dependencies: ["30E9A5FC10DA305F"]
+			icon: { id: "aether:bronze_dungeon_key" }
+			id: "3FADAE719409EEA1"
+			rewards: [
+				{ id: "17E939A797244793", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1EA5CA9C3B40420D", item: { components: { "ftbfiltersystem:filter": "or(item(aether:bronze_dungeon_key)item(aether:treasure_doorway_carved_stone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.97d
+			y: 1.23d
+		}
+		{
+			dependencies: ["3FADAE719409EEA1"]
+			icon: { id: "aether:hammer_of_kingbdogz" }
+			id: "1F4E3D64E61629AF"
+			rewards: [
+				{ id: "1EAE8BA1F898B0DE", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "794B529D59175A74", item: { components: { "ftbfiltersystem:filter": "or(item(aether:phoenix_bow)item(aether:flaming_sword)item(aether:lightning_knife)item(aether:hammer_of_kingbdogz)item(aether:valkyrie_lance)item(aether:sentry_boots)item(aether:shield_of_repulsion)item(aether:cloud_staff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.57d
+			y: -1.77d
+		}
+		{
+			dependencies: ["3FADAE719409EEA1"]
+			id: "713BC3FCB61B1685"
+			rewards: [
+				{ id: "1AB97BA1FDBDB8AE", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 10L, id: "7BD70CE5FAC53C05", item: { count: 1, id: "aether:victory_medal" }, type: "item" }
+			]
+			x: 5.57d
+			y: -0.27d
+		}
+		{
+			dependencies: ["3FADAE719409EEA1"]
+			id: "72EE502478396A41"
+			rewards: [
+				{ id: "1D654283D761C1CD", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5B0371E64845B6E2", item: { count: 1, id: "aether:silver_dungeon_key" }, type: "item" }
+			]
+			x: 5.57d
+			y: 2.73d
+		}
+		{
+			dependencies: ["72EE502478396A41"]
+			icon: { id: "aether:golden_feather" }
+			id: "3163A366A88D5B12"
+			rewards: [
+				{ id: "56A4C11AF1147C59", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "172EC595B68A2BD2", item: { components: { "ftbfiltersystem:filter": "or(item(aether:valkyrie_helmet)item(aether:valkyrie_chestplate)item(aether:valkyrie_leggings)item(aether:valkyrie_boots)item(aether:valkyrie_gloves)item(aether:valkyrie_cape)item(aether:golden_feather)item(aether:holy_sword)item(aether:regeneration_stone)item(aether:invisibility_cloak))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.17d
+			y: 1.23d
+		}
+		{
+			dependencies: ["72EE502478396A41"]
+			id: "58F3C0389B6762C8"
+			rewards: [
+				{ id: "5343C34F72A44C80", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3D37443DA48D8201", item: { count: 1, id: "aether:gold_dungeon_key" }, type: "item" }
+			]
+			x: 7.17d
+			y: 3.48d
+		}
+		{
+			dependencies: ["58F3C0389B6762C8"]
+			icon: { id: "aether:life_shard" }
+			id: "552E4FFEA7D9C3E4"
+			rewards: [
+				{ id: "159203476FDE1DB0", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "72BD63994BD2E682", item: { components: { "ftbfiltersystem:filter": "or(item(aether:phoenix_helmet)item(aether:phoenix_chestplate)item(aether:phoenix_leggings)item(aether:phoenix_boots)item(aether:phoenix_gloves)item(aether:life_shard)item(aether:vampire_blade)item(aether:pig_slayer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 8.78d
+			y: 2.73d
+		}
+		{
+			dependencies: ["58F3C0389B6762C8"]
+			id: "18C51B3BC6B4FC83"
+			rewards: [
+				{ count: 1, id: "79670D7DC69327C7", item: { count: 1, id: "aether:silver_dungeon_key" }, type: "item" }
+				{ id: "76A94F9FB5654011", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1EBC1E4D68894D23", item: { count: 1, id: "aether:sun_altar" }, type: "item" }
+			]
+			x: 8.78d
+			y: 4.22d
+		}
+	]
+}

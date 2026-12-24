@@ -1,0 +1,82 @@
+{
+	chapter.1EF838A37E99907E.title: "&5Draconic Evolution"
+	quest.125747D572859411.quest_desc: ["A guardian waits very far out in the End. He is the hardest fight in the mod."]
+	quest.125747D572859411.title: "Chaos"
+	quest.12CE6816DFF4755B.quest_desc: ["Four around the core."]
+	quest.13D2805299D9B564.quest_desc: ["Fly."]
+	quest.13F37F3C08B77D7A.quest_desc: ["Damage, speed, reach, power or a higher jump."]
+	quest.13F37F3C08B77D7A.title: "First modules"
+	quest.141477054BFABB10.quest_desc: ["Pulls things to you."]
+	quest.15044AA8E276D714.quest_desc: ["A ball of power. From a few blocks to a small moon."]
+	quest.15044AA8E276D714.title: "&5Power"
+	quest.1588C35FD157FC53.quest_desc: ["Takes you back to one place."]
+	quest.1588C35FD157FC53.title: "&5Useful things"
+	quest.167A7E63E294492D.quest_desc: ["For its portals."]
+	quest.18BE5A52911AEF27.quest_desc: ["There is nothing above this."]
+	quest.18BE5A52911AEF27.title: "Chaotic tools"
+	quest.1C1C7F4A4BE611A0.quest_desc: ["From far away."]
+	quest.1CD056A007D98D1C.quest_desc: ["One controls it, one makes it larger, one brings it back sooner."]
+	quest.1CD056A007D98D1C.title: "Shield modules"
+	quest.1E485E407A859F0D.quest_desc: ["Nor this."]
+	quest.1E86DDB701B416C6.quest_desc: ["One below."]
+	quest.33D6D4CF358569E8.quest_desc: ["Around it, facing in. One thing on each, and power."]
+	quest.343383A8F5C91507.quest_desc: ["More of it."]
+	quest.343383A8F5C91507.title: "Wyvern crystals"
+	quest.34B770E21D1CAEAA.quest_desc: ["For the great ones, four of these and more."]
+	quest.35847B6C3A66284A.quest_desc: ["It wakes you up when you should be dead."]
+	quest.35B040D85C974D81.quest_desc: ["The staff is all of them in one."]
+	quest.35B040D85C974D81.title: "Draconic tools"
+	quest.360D43DD37F37232.quest_desc: ["For the tier above."]
+	quest.38160CB4DCBB2895.quest_desc: ["To many."]
+	quest.386A9FE5F46303D5.quest_desc: ["The dragon leaves one, each time."]
+	quest.39254F64B754B3DA.quest_desc: ["Nor these."]
+	quest.39254F64B754B3DA.title: "Chaotic modules"
+	quest.3A6233D14D075B90.quest_desc: ["Sun or rain, as you wish."]
+	quest.3C17B517231D7B16.quest_desc: ["Four around it."]
+	quest.3D35635804C04144.quest_desc: ["Who goes there?"]
+	quest.3D8223C6566A88CF.quest_desc: ["Carries power for all of it."]
+	quest.3F4D73F7945FACD3.quest_desc: ["Nor this."]
+	quest.50099C9B82428325.quest_desc: ["Kills what stands before it."]
+	quest.5120BD0F1E94546C.quest_desc: ["For what comes after."]
+	quest.541C460EEDA8392E.quest_desc: ["On a stand, for all."]
+	quest.54231B77AC2AF565.quest_desc: ["In a frame, as a gate."]
+	quest.5442D28A66D4C1B5.quest_desc: ["Glass on top, and power goes in or out."]
+	quest.54A7C3E3A5C34A51.quest_desc: ["A redstone dial."]
+	quest.572CFAD5934AECBE.quest_desc: ["Is it raining?"]
+	quest.57EFD42F74EB4A60.quest_desc: ["Fills things."]
+	quest.5864A5E6339347BE.quest_desc: ["They run on power, and take modules in a grid."]
+	quest.5864A5E6339347BE.title: "Wyvern tools"
+	quest.5A4FB0245CC274F9.quest_desc: ["For the next one."]
+	quest.5A7FA93AB44296F0.quest_desc: ["A Nether Star goes in."]
+	quest.5A956DD3BD405EA1.quest_desc: ["The last one."]
+	quest.5AF2E8C1455D4BD2.quest_desc: ["A blank for modules."]
+	quest.5AF2E8C1455D4BD2.title: "&5Gear and modules"
+	quest.5B1C5DB082D6B1D1.quest_desc: ["A purple ore from the End, and some below your feet. Few things are stronger than what it leads to."]
+	quest.5B1C5DB082D6B1D1.title: "&5Draconic Evolution"
+	quest.5CD3EA9364225E1C.quest_desc: ["In the middle of a fusion."]
+	quest.5D55273C25E7A682.quest_desc: ["More power than anything, and a crater when you look away. Build it far from home."]
+	quest.5D7B5131BBC8B6D3.quest_desc: ["A larger grid."]
+	quest.5E2D93B1E115444A.quest_desc: ["The next core."]
+	quest.5FABB90F29FEC6AA.quest_desc: ["Large, and it smelts."]
+	quest.7063A04FB02006D9.quest_desc: ["More power."]
+	quest.718056C93ED0D782.quest_desc: ["For the next tier."]
+	quest.722581998C3B7640.quest_desc: ["A shield around you."]
+	quest.728683572D0D39EA.quest_desc: ["Lets through exactly as much as you say."]
+	quest.72F342B7A6228A47.quest_desc: ["Takes an enchantment off, onto a book."]
+	quest.730AD30D7ED5543D.quest_desc: ["Power through the air."]
+	quest.730AD30D7ED5543D.title: "Crystals"
+	quest.732EFC1E8D0CDAB9.quest_desc: ["Better again."]
+	quest.732EFC1E8D0CDAB9.title: "Draconic modules"
+	quest.741187F15157EF88.quest_desc: ["To a person, or in pairs."]
+	quest.741187F15157EF88.title: "Bound dislocators"
+	quest.75B13982D6CDAA1E.quest_desc: ["Better."]
+	quest.75B13982D6CDAA1E.title: "Wyvern modules"
+	quest.77A92CA9454F57AE.quest_desc: ["Smelted."]
+	quest.77A92CA9454F57AE.title: "&5Draconium"
+	quest.79BDA903E8009709.quest_desc: ["A fusion of the heart, cores and blocks of Draconium."]
+	quest.7B8F59974FF2B9F4.quest_desc: ["Links crystals."]
+	quest.7CC22D0303FAA9CA.quest_desc: ["Most of it."]
+	quest.7CC22D0303FAA9CA.title: "Draconic crystals"
+	quest.7E18EF577A63591E.quest_desc: ["Diamond, gold and Draconium."]
+	quest.7FB2F4D07154B499.quest_desc: ["For liquids."]
+}

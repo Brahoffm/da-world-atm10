@@ -1,0 +1,349 @@
+{
+	autofocus_id: "56640688B0020076"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_mob_grinding_utils"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "mob_grinding_utils:saw" }
+	id: "30FD59FBA0BA86ED"
+	order_index: 54
+	quest_links: [ ]
+	quests: [
+		{
+			id: "56640688B0020076"
+			rewards: [
+				{ id: "5A1748C8A3C0BCF6", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 16L, id: "516158EC9BB11150", item: { count: 1, id: "minecraft:rotten_flesh" }, type: "item" }
+			]
+			x: 0.33d
+			y: 4.65d
+		}
+		{
+			dependencies: ["56640688B0020076"]
+			id: "311830E6F6B97870"
+			rewards: [
+				{ id: "7D13DBC4E22B7453", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "3CD9C28D48C58232", item: { count: 1, id: "mob_grinding_utils:fan" }, type: "item" }
+			]
+			x: -2.67d
+			y: 4.65d
+		}
+		{
+			dependencies: ["311830E6F6B97870"]
+			id: "12B375CBA2432338"
+			rewards: [
+				{ id: "388513FFE739052D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5504E3531E292384", item: { count: 1, id: "mob_grinding_utils:spikes" }, type: "item" }
+			]
+			x: -2.67d
+			y: 3.05d
+		}
+		{
+			dependencies: ["12B375CBA2432338"]
+			id: "5C27F73FE81876E8"
+			rewards: [
+				{ id: "351C257E4A602024", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7CA1E50B7ED21683", item: { count: 1, id: "mob_grinding_utils:saw" }, type: "item" }
+			]
+			x: -2.67d
+			y: 1.45d
+		}
+		{
+			dependencies: ["5C27F73FE81876E8"]
+			icon: { id: "mob_grinding_utils:saw_upgrade_looting" }
+			id: "3256C5A3276224CE"
+			rewards: [
+				{ id: "358DD19BE23D0793", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "58CCF2195DB62DF3", item: { components: { "ftbfiltersystem:filter": "or(item(mob_grinding_utils:saw_upgrade_sharpness)item(mob_grinding_utils:saw_upgrade_looting)item(mob_grinding_utils:saw_upgrade_fire)item(mob_grinding_utils:saw_upgrade_beheading)item(mob_grinding_utils:saw_upgrade_smite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.92d
+			y: -0.15d
+		}
+		{
+			dependencies: ["5C27F73FE81876E8"]
+			id: "3430F53D1C1D84BF"
+			rewards: [
+				{ id: "3A4656A08AC7AF2F", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 8L, id: "57DB06DA77DBC2D9", item: { count: 1, id: "mob_grinding_utils:entity_conveyor" }, type: "item" }
+			]
+			x: -6.42d
+			y: -0.15d
+		}
+		{
+			dependencies: ["5C27F73FE81876E8"]
+			id: "5B3D705A6763E065"
+			rewards: [
+				{ id: "358B8FCECC9EDD9D", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "14CA27CEBE50552A", item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }, type: "item" }
+			]
+			x: -1.17d
+			y: -0.15d
+		}
+		{
+			dependencies: ["5B3D705A6763E065"]
+			id: "744DE135ED27835B"
+			rewards: [
+				{ id: "3AA0705423D08909", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1A13E53D4C4AB92F", item: { count: 1, id: "mob_grinding_utils:tank" }, type: "item" }
+			]
+			x: -4.17d
+			y: -1.75d
+		}
+		{
+			dependencies: ["5B3D705A6763E065"]
+			id: "7A146073B8F558CE"
+			rewards: [
+				{ id: "339E83BC8FCC2E7D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "54CD5C65C69B9C98", item: { count: 1, id: "mob_grinding_utils:xp_tap" }, type: "item" }
+			]
+			x: -1.92d
+			y: -1.75d
+		}
+		{
+			dependencies: ["744DE135ED27835B"]
+			id: "5F05ED1D20351685"
+			rewards: [
+				{ id: "5D5BC66035AAE794", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5E756A2DA812E603", item: { count: 1, id: "mob_grinding_utils:tank_sink" }, type: "item" }
+			]
+			x: -4.92d
+			y: -3.35d
+		}
+		{
+			dependencies: ["5B3D705A6763E065"]
+			icon: { id: "mob_grinding_utils:dreadful_dirt" }
+			id: "1563C6A6D54A8A9E"
+			rewards: [
+				{ id: "58099F015C9D6B73", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7CE960087C6FC5DE", item: { components: { "ftbfiltersystem:filter": "or(item(mob_grinding_utils:dreadful_dirt)item(mob_grinding_utils:delightful_dirt))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.08d
+			y: -1.75d
+		}
+		{
+			dependencies: ["1563C6A6D54A8A9E"]
+			icon: { id: "mob_grinding_utils:wither_muffler" }
+			id: "3C14A68488D3F001"
+			rewards: [
+				{ id: "3E364E34F43F4678", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3C6FD2D5E856FDDB", item: { components: { "ftbfiltersystem:filter": "or(item(mob_grinding_utils:wither_muffler)item(mob_grinding_utils:dragon_muffler))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -0.42d
+			y: -3.35d
+		}
+		{
+			dependencies: ["1563C6A6D54A8A9E"]
+			id: "7592E015720383F4"
+			rewards: [
+				{ id: "59305962CDD55301", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "743A85B99DC4265B", item: { count: 1, id: "mob_grinding_utils:ender_inhibitor_on" }, type: "item" }
+			]
+			x: 1.08d
+			y: -3.35d
+		}
+		{
+			dependencies: ["1563C6A6D54A8A9E"]
+			id: "1D1C24D1DCC9BC98"
+			rewards: [
+				{ id: "39FF31B84A419453", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "374DD873362BBACB", item: { count: 1, id: "mob_grinding_utils:mob_swab" }, type: "item" }
+			]
+			x: 2.58d
+			y: -3.35d
+		}
+		{
+			dependencies: ["1563C6A6D54A8A9E"]
+			id: "18C77A33A5ABDCCF"
+			rewards: [
+				{ id: "34E4F3BA245E65D2", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5DAB340FFEDE3C44", item: { count: 1, id: "mob_grinding_utils:entity_spawner" }, type: "item" }
+			]
+			x: 1.08d
+			y: -4.65d
+		}
+		{
+			dependencies: ["744DE135ED27835B"]
+			id: "763FFC8C0FBDA2FC"
+			rewards: [
+				{ count: 1, id: "17735C8593A07AB4", item: { count: 1, id: "mob_grinding_utils:fan_upgrade_width" }, type: "item" }
+				{ id: "1249CDEA72A42BAF", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "51F26817D3039013", item: { count: 1, id: "mob_grinding_utils:xpsolidifier" }, type: "item" }
+			]
+			x: -3.42d
+			y: -3.35d
+		}
+		{
+			dependencies: ["56640688B0020076"]
+			icon: { id: "pylons:infusion_pylon" }
+			id: "578826CA2A02B920"
+			rewards: [
+				{ id: "10FD8C5C17D90CAC", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "318DE3EBA453A581", item: { components: { "ftbfiltersystem:filter": "or(item(pylons:infusion_pylon)item(pylons:expulsion_pylon)item(pylons:interdiction_pylon)item(pylons:harvester_pylon)item(pylons:protection_pylon))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.83d
+			y: 1.65d
+		}
+		{
+			dependencies: ["578826CA2A02B920"]
+			icon: { id: "pylons:potion_filter" }
+			id: "1110E5FEF609C761"
+			rewards: [
+				{ id: "3BAC1DF9880A24ED", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "368AB243E29B6590", item: { components: { "ftbfiltersystem:filter": "or(item(pylons:potion_filter)item(pylons:mob_filter)item(pylons:player_filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.43d
+			y: -1.35d
+		}
+		{
+			dependencies: ["578826CA2A02B920"]
+			id: "558438C8CF241E35"
+			rewards: [
+				{ id: "11883368D1751A8A", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "58141B49BAC1872B", item: { count: 1, id: "easy_villagers:villager" }, type: "item" }
+			]
+			x: 3.43d
+			y: 2.4d
+		}
+		{
+			dependencies: ["558438C8CF241E35"]
+			id: "7C1920D5176CFE25"
+			rewards: [
+				{ id: "5A417EC13A9FD85A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "758E8E975E6BCBBE", item: { count: 1, id: "easy_villagers:trader" }, type: "item" }
+			]
+			x: 5.03d
+			y: 0.15d
+		}
+		{
+			dependencies: ["558438C8CF241E35"]
+			id: "315FB3E756C044A2"
+			rewards: [
+				{ id: "32753CD1EE3732E9", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "52AFE40837DBC463", item: { count: 1, id: "easy_villagers:auto_trader" }, type: "item" }
+			]
+			x: 5.03d
+			y: 3.15d
+		}
+		{
+			dependencies: ["315FB3E756C044A2"]
+			id: "16830110CA6F0996"
+			rewards: [
+				{ id: "7DE591B2DE4C57C9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "704A565539635108", item: { count: 1, id: "easy_villagers:farmer" }, type: "item" }
+			]
+			x: 6.63d
+			y: 1.65d
+		}
+		{
+			dependencies: ["315FB3E756C044A2"]
+			id: "55E4209A16BEE09E"
+			rewards: [
+				{ id: "1C827FD19E7C1F75", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "77DD52596EAE5FA8", item: { count: 1, id: "easy_villagers:breeder" }, type: "item" }
+			]
+			x: 6.63d
+			y: 3.15d
+		}
+		{
+			dependencies: ["315FB3E756C044A2"]
+			id: "3A145EA3B17ADAF1"
+			rewards: [
+				{ id: "7B851CE3EC45820B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "379FA0ABF287BA63", item: { count: 1, id: "easy_villagers:incubator" }, type: "item" }
+			]
+			x: 6.63d
+			y: 4.65d
+		}
+		{
+			dependencies: ["315FB3E756C044A2"]
+			id: "3C92426BA161E47F"
+			rewards: [
+				{ id: "70F815D01DE5FBBE", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5377835A72C63004", item: { count: 1, id: "easy_villagers:converter" }, type: "item" }
+			]
+			x: 7.92d
+			y: 2.4d
+		}
+		{
+			dependencies: ["315FB3E756C044A2"]
+			id: "77284AF231A9C61D"
+			rewards: [
+				{ count: 8, id: "7EEC2ECD80F9F34B", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
+				{ id: "33E67B3D08FD587D", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3DBE48DFDF6348B8", item: { count: 1, id: "easy_villagers:iron_farm" }, type: "item" }
+			]
+			x: 7.92d
+			y: 3.9d
+		}
+	]
+}

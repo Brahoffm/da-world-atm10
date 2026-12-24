@@ -1,0 +1,219 @@
+{
+	autofocus_id: "331431E9027FBF18"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_envirocore"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "envirocore:litherite_crystal" }
+	id: "5E678C5CF5B8328C"
+	order_index: 42
+	quest_links: [ ]
+	quests: [
+		{
+			id: "331431E9027FBF18"
+			rewards: [
+				{ id: "5DBE63D444391565", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "77C58F73CE7EFAB5", item: { count: 1, id: "envirocore:litherite_crystal" }, type: "item" }
+			]
+			x: -5.55d
+			y: 3.0d
+		}
+		{
+			dependencies: ["331431E9027FBF18"]
+			id: "70F3654F148E3B2A"
+			rewards: [
+				{ id: "1BC7ADFB1865497E", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 2L, id: "34C36A37AC1FBF04", item: { count: 1, id: "envirocore:litherite_powder" }, type: "item" }
+			]
+			x: -4.05d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70F3654F148E3B2A"]
+			id: "76F2B6561F6B6363"
+			rewards: [
+				{ id: "52F32F3932608D1C", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 4L, id: "3A5E05752081CA12", item: { count: 1, id: "envirocore:litherite" }, type: "item" }
+			]
+			x: -2.45d
+			y: -4.5d
+		}
+		{
+			dependencies: ["70F3654F148E3B2A"]
+			id: "378D411AE4D5E2AB"
+			rewards: [
+				{ id: "1071D03AF680E832", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 8L, id: "755ABA6D7704FA88", item: { count: 1, id: "envirocore:litherite_frame" }, type: "item" }
+			]
+			x: -2.45d
+			y: -3.0d
+		}
+		{
+			dependencies: ["70F3654F148E3B2A"]
+			id: "71778298CFDD4726"
+			rewards: [
+				{ id: "7C379F7BFC9F1142", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "56D78858CBC2ACC8", item: { count: 1, id: "envirocore:litherite_interconnect" }, type: "item" }
+			]
+			x: -2.45d
+			y: -1.5d
+		}
+		{
+			dependencies: ["70F3654F148E3B2A"]
+			id: "59736A272447F692"
+			rewards: [
+				{ id: "1C3AFE964B127800", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "510492971911A565", item: { count: 1, id: "envirotech:litherite_void_miner_ccu" }, type: "item" }
+			]
+			x: -2.45d
+			y: 2.25d
+		}
+		{
+			dependencies: ["59736A272447F692"]
+			id: "799F48A5080CE4C0"
+			rewards: [
+				{ id: "1B7AD475FE07009A", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "334D22014EBF0C60", item: { count: 1, id: "envirocore:erodium_crystal" }, type: "item" }
+			]
+			x: -0.85d
+			y: 2.25d
+		}
+		{
+			dependencies: ["799F48A5080CE4C0"]
+			id: "7E839F9ED0DFB404"
+			rewards: [
+				{ id: "505E3D26294BB1CF", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "38C2035F7005328D", item: { count: 1, id: "envirotech:erodium_void_miner_ccu" }, type: "item" }
+			]
+			x: 0.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["799F48A5080CE4C0"]
+			id: "7A72AB50198EFFC2"
+			rewards: [
+				{ id: "13CB30B37E3B597B", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "1E4E7447A1FE193D", item: { count: 1, id: "envirocore:kyronite_crystal" }, type: "item" }
+			]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A72AB50198EFFC2"]
+			id: "70872A65662B9864"
+			rewards: [
+				{ id: "13D9C9D1B9FD241E", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "13C94AF758ED3069", item: { count: 1, id: "envirotech:kyronite_void_miner_ccu" }, type: "item" }
+			]
+			x: 2.35d
+			y: 0.0d
+		}
+		{
+			dependencies: ["799F48A5080CE4C0"]
+			id: "7A9A2528D28A6708"
+			rewards: [
+				{ id: "1011FD7A4A695FC8", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "309392B5C6479E8B", item: { count: 1, id: "envirocore:pladium_crystal" }, type: "item" }
+			]
+			x: 0.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7A9A2528D28A6708"]
+			id: "5F8E77BD0C80F2F3"
+			rewards: [
+				{ id: "79B5FDD5F3739C2C", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "750D4A891AEA0DFD", item: { count: 1, id: "envirotech:pladium_void_miner_ccu" }, type: "item" }
+			]
+			x: 2.35d
+			y: 3.75d
+		}
+		{
+			dependencies: ["5F8E77BD0C80F2F3"]
+			id: "35263336D5ED615B"
+			rewards: [
+				{ id: "3112DECB1FABB4A3", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "507367D4570C18C8", item: { count: 1, id: "envirocore:ionite_crystal" }, type: "item" }
+			]
+			x: 3.95d
+			y: 3.0d
+		}
+		{
+			dependencies: ["35263336D5ED615B"]
+			id: "529A6F03EC10A29D"
+			rewards: [
+				{ id: "5472E6C62BDB5A1E", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "1CEE241AEE58D578", item: { count: 1, id: "envirotech:ionite_void_miner_ccu" }, type: "item" }
+			]
+			x: 5.55d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5F8E77BD0C80F2F3"]
+			id: "3D76988255AA9F39"
+			rewards: [
+				{ id: "502D6747B267218C", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5EA04111BFF1A6AD", item: { count: 1, id: "envirocore:aethium_crystal" }, type: "item" }
+			]
+			x: 3.95d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3D76988255AA9F39"]
+			id: "1FA02D15B4EB7D66"
+			rewards: [
+				{ count: 2, id: "57D0E42CCB4D4558", item: { count: 1, id: "envirocore:litherite_crystal" }, type: "item" }
+				{ id: "7071C7CE71F53596", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "19C2C3AB5EF0191C", item: { count: 1, id: "envirotech:aethium_void_miner_ccu" }, type: "item" }
+			]
+			x: 5.55d
+			y: 4.5d
+		}
+	]
+}

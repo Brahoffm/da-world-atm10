@@ -1,0 +1,51 @@
+{
+	chapter.7983B3A81C97A1F9.title: "&dApotheosis"
+	quest.10AC356D5BB20513.quest_desc: ["Silk touch takes a spawner along. Runes change what it does."]
+	quest.10AC356D5BB20513.title: "&dSpawners"
+	quest.1138B8130CB0B03C.quest_desc: ["A potion that lasts."]
+	quest.14756481EDA726B0.quest_desc: ["Roll again."]
+	quest.14756481EDA726B0.title: "Reforging"
+	quest.153AB3516B7ADF3E.quest_desc: ["Use things on a spawner to change it."]
+	quest.153AB3516B7ADF3E.title: "Runes"
+	quest.15599C5E150D2FFA.quest_desc: ["Take enchantments off a thing."]
+	quest.15599C5E150D2FFA.title: "Tomes"
+	quest.17A6E73A917EDFCE.quest_desc: ["One more hole for a gem."]
+	quest.17A92F062E30DA49.quest_desc: ["Gem out, roll again, better, or cursed."]
+	quest.17A92F062E30DA49.title: "Sigils"
+	quest.1C4B54D366A1F95D.quest_desc: ["Without you, in the light, or many at once."]
+	quest.1C4B54D366A1F95D.title: "What they do"
+	quest.1DFFC440DE6C512B.quest_desc: ["The last of them."]
+	quest.1DFFC440DE6C512B.title: "From the End"
+	quest.1E6BB37313DA10E6.quest_desc: ["From mythic."]
+	quest.1E8F925E4DCA2C53.quest_desc: ["Only enchantments for that."]
+	quest.1E8F925E4DCA2C53.title: "Tomes for one kind"
+	quest.308B724DCF158B81.quest_desc: ["Shelves of the Nether. Three numbers count now: Eterna, Quanta and Arcana."]
+	quest.308B724DCF158B81.title: "&dEnchanting"
+	quest.33EC49F69079753A.quest_desc: ["Keep them tidy."]
+	quest.33EC49F69079753A.title: "Gem case"
+	quest.37C55241BE64DEF4.quest_desc: ["From common loot."]
+	quest.37C55241BE64DEF4.title: "Common"
+	quest.3A982E18530172C4.quest_desc: ["For the next step."]
+	quest.3A982E18530172C4.title: "Better still"
+	quest.3AEA697E7B6361D9.quest_desc: ["Take loot apart."]
+	quest.3AEA697E7B6361D9.title: "&dAffixes and gems"
+	quest.3BEE4E3758D07C68.quest_desc: ["Crushed gems."]
+	quest.3FAD55AB72EF8CE4.quest_desc: ["Not this one. Yes to treasure."]
+	quest.3FAD55AB72EF8CE4.title: "Choosy shelves"
+	quest.53875760A389BA12.quest_desc: ["From rare."]
+	quest.53E7C632062FA9CC.quest_desc: ["Shelves of the sea."]
+	quest.562DADD863A126F0.quest_desc: ["Put books in, take levels out."]
+	quest.563BB0846F5F260C.quest_desc: ["Change one line."]
+	quest.5796D6DB84D53AC9.quest_desc: ["Better enchanting, better loot, better monsters."]
+	quest.5796D6DB84D53AC9.title: "&dApotheosis"
+	quest.58B81D54E20F90AD.quest_desc: ["Three of a kind make a better one."]
+	quest.5F77A8AAAF749E0B.quest_desc: ["Sculk in the wood."]
+	quest.5F77A8AAAF749E0B.title: "From the deep"
+	quest.73B3A20E49D68F25.quest_desc: ["Up to the very top."]
+	quest.73DEDCDA2CD68322.quest_desc: ["From epic."]
+	quest.77D7C25561BD1360.quest_desc: ["From uncommon."]
+	quest.7D0ACF4CBC2465F7.quest_desc: ["You enchant the shelf."]
+	quest.7D0ACF4CBC2465F7.title: "Infused"
+	quest.7F3E2C253D4954D3.quest_desc: ["See more of what you get, or less of a number."]
+	quest.7F3E2C253D4954D3.title: "Odd shelves"
+}

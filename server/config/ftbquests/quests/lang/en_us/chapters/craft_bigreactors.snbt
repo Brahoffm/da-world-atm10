@@ -1,0 +1,66 @@
+{
+	chapter.57DEC45095916E9D.title: "&eExtreme Reactors"
+	quest.10C36F474F7A1AB5.quest_desc: ["See inside. You want to."]
+	quest.10D1A938C3CEBF0F.quest_desc: ["Its head."]
+	quest.15990CD91FC67105.quest_desc: ["Cyanite goes in at the top."]
+	quest.1C47DBA2012383B3.quest_desc: ["Yellorium in, Cyanite out."]
+	quest.1D603BFBBD5F0C4E.quest_desc: ["Another box."]
+	quest.1D603BFBBD5F0C4E.title: "&eTurbines"
+	quest.1E4234165E28C613.quest_desc: ["From the End and the Nether."]
+	quest.1E4234165E28C613.title: "Two crystals"
+	quest.301801B133D3E062.quest_desc: ["It is nice to look at."]
+	quest.315FF006D6A94F62.quest_desc: ["Its head."]
+	quest.32020A3304A5E528.quest_desc: ["A larger one."]
+	quest.32E271715FC24700.quest_desc: ["Coal, smelted. It is in nearly all of it."]
+	quest.32E271715FC24700.title: "&eA first reactor"
+	quest.3429ED4ABED2BEE3.quest_desc: ["Out from the shaft. Around the rest of it goes a coil of metal."]
+	quest.351E423008060835.quest_desc: ["Its head."]
+	quest.390ADEC45D9129FC.quest_desc: ["One of these. It runs the show."]
+	quest.39919C43AEDAFD5C.quest_desc: ["Its head."]
+	quest.3A16EB5484942BE0.quest_desc: ["At the bottom."]
+	quest.3B4E41173AA7BF59.quest_desc: ["On top of each. Down means slower."]
+	quest.3BAF776128710FC5.quest_desc: ["Glass that holds."]
+	quest.3D6843EA93605FEF.quest_desc: ["Longer blades."]
+	quest.3D98445F75032B50.quest_desc: ["Here it comes out."]
+	quest.3D98445F75032B50.title: "Power tap"
+	quest.3FB1F22FAE672BC0.quest_desc: ["Power."]
+	quest.3FD89B543A2B66B4.quest_desc: ["Blutonium and more."]
+	quest.50F64E97DC80F951.quest_desc: ["One at each end."]
+	quest.510D952819CF017B.quest_desc: ["From end to end."]
+	quest.51461FBCDC59CDBB.quest_desc: ["Charges what you put in."]
+	quest.5242A5115B3273DD.quest_desc: ["Reactors as large as a house, and turbines larger than that. Any mod's will do."]
+	quest.5242A5115B3273DD.title: "&eExtreme Reactors"
+	quest.536A016102EC312A.quest_desc: ["The head."]
+	quest.53C748CFA1EC289B.quest_desc: ["The strongest fuels are mixed in a Fluidizer."]
+	quest.54C4085F3FDAA6B0.quest_desc: ["Water at the side."]
+	quest.5575AABECDDA8B3F.quest_desc: ["What it holds."]
+	quest.56D35D312266988F.quest_desc: ["Rods."]
+	quest.5778D15DC8094EC0.quest_desc: ["Melts fuel, for reactors that drink it."]
+	quest.58C2CC2AFF09AA50.quest_desc: ["Water in, steam out. That is for turbines."]
+	quest.58C2CC2AFF09AA50.title: "Coolant port"
+	quest.5A55878019D2EA01.quest_desc: ["Fuel."]
+	quest.5A5B699003437083.quest_desc: ["And out."]
+	quest.5A91495082AF3400.quest_desc: ["In, or out."]
+	quest.5A91495082AF3400.title: "Power port"
+	quest.5B4125E49E443537.quest_desc: ["Hold it at 1800 turns."]
+	quest.5B4125E49E443537.title: "Power tap"
+	quest.5C44E56608F3196E.quest_desc: ["A battery of many blocks."]
+	quest.5C52C2200AABE872.quest_desc: ["And what holds them back."]
+	quest.5D450F41431590CF.quest_desc: ["Steam in, water out."]
+	quest.5D450F41431590CF.title: "Steam port"
+	quest.5F3BBA7CECE5602B.quest_desc: ["You will want one."]
+	quest.5FE96397CFEBEEC5.quest_desc: ["Burns better."]
+	quest.72050FB3DA9331FB.quest_desc: ["Solid in."]
+	quest.79422BB50CCBE7CF.quest_desc: ["Switch it from afar."]
+	quest.7966AD1275BFE883.quest_desc: ["Let a program run it."]
+	quest.79DE13D5709A766C.quest_desc: ["A tall narrow machine."]
+	quest.79E38D938730B4FD.quest_desc: ["The ash of a reactor."]
+	quest.79E38D938730B4FD.title: "&eBetter fuel"
+	quest.7A488BCDB572F609.quest_desc: ["Columns from floor to ceiling."]
+	quest.7AB6C9588DE497FA.quest_desc: ["Steel in it. It may be much larger."]
+	quest.7AB6C9588DE497FA.title: "&eA large reactor"
+	quest.7C4D30CC6CB1BC68.quest_desc: ["Liquid out."]
+	quest.7C531CD115D1A83A.quest_desc: ["The head."]
+	quest.7E5094AE80DAA3AF.quest_desc: ["The box. Every edge has to be of this."]
+	quest.7EFA23CC6CCD129D.quest_desc: ["For the coil of a turbine. Nothing spins better."]
+}

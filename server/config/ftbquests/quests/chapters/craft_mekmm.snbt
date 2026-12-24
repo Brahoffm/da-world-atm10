@@ -1,0 +1,270 @@
+{
+	autofocus_id: "72A52CC6ABCDA919"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_mekmm"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "mekmm:large_wind_generator" }
+	id: "1C39B4CDB440B4A6"
+	order_index: 66
+	quest_links: [ ]
+	quests: [
+		{
+			id: "72A52CC6ABCDA919"
+			rewards: [
+				{ id: "7684DF16124F2B35", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "55650B1B79D7AD53", item: { count: 1, id: "mekanism:steel_casing" }, type: "item" }
+			]
+			x: -0.42d
+			y: -2.03d
+		}
+		{
+			dependencies: ["72A52CC6ABCDA919"]
+			id: "5035E1C2E9CBA288"
+			rewards: [
+				{ id: "572B37694AF2691F", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "7CC32605E7CAEC4E", item: { count: 1, id: "mekmm:cnc_stamper" }, type: "item" }
+			]
+			x: 2.58d
+			y: -2.03d
+		}
+		{
+			dependencies: ["5035E1C2E9CBA288"]
+			id: "3A2DEEBE35D60442"
+			rewards: [
+				{ id: "763EDC115E030F1D", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "35522E3205CAECFD", item: { count: 1, id: "mekmm:presser" }, type: "item" }
+			]
+			x: 4.17d
+			y: -3.53d
+		}
+		{
+			dependencies: ["5035E1C2E9CBA288"]
+			icon: { id: "mekmm:basic_washing_factory" }
+			id: "3D37DB75DF7708D3"
+			rewards: [
+				{ id: "3DF94CE6FF479A95", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "1102818AA3339D11", item: { components: { "ftbfiltersystem:filter": "or(item(mekmm:basic_oxidizing_factory)item(mekmm:basic_dissolving_factory)item(mekmm:basic_washing_factory)item(mekmm:basic_crystallizing_factory)item(mekmm:basic_centrifuging_factory)item(mekmm:basic_pressurised_reacting_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.17d
+			y: -2.03d
+		}
+		{
+			dependencies: ["5035E1C2E9CBA288"]
+			icon: { id: "mekmm:ultimate_crystallizing_factory" }
+			id: "1DA0997872781A25"
+			rewards: [
+				{ count: 4, id: "1605867A37499012", item: { count: 1, id: "mekanism:advanced_control_circuit" }, type: "item" }
+				{ id: "5E2DE554E29E2132", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "736AD6E214BFE7FF", item: { components: { "ftbfiltersystem:filter": "or(item(mekmm:elite_oxidizing_factory)item(mekmm:elite_dissolving_factory)item(mekmm:elite_washing_factory)item(mekmm:elite_crystallizing_factory)item(mekmm:ultimate_oxidizing_factory)item(mekmm:ultimate_dissolving_factory)item(mekmm:ultimate_washing_factory)item(mekmm:ultimate_crystallizing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.17d
+			y: -0.53d
+		}
+		{
+			dependencies: ["72A52CC6ABCDA919"]
+			id: "521DF3119CC95748"
+			rewards: [
+				{ id: "16C40A2B197C1DDF", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "30AE4D4B049D64FA", item: { count: 1, id: "mekmm:basic_mid_chemical_tank" }, type: "item" }
+			]
+			x: -1.17d
+			y: -5.03d
+		}
+		{
+			dependencies: ["521DF3119CC95748"]
+			icon: { id: "mekmm:elite_mid_chemical_tank" }
+			id: "1FCFFB1F0CDEE98E"
+			rewards: [
+				{ id: "37C811981B526663", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "38C104CA3DCD73B5", item: { components: { "ftbfiltersystem:filter": "or(item(mekmm:advanced_mid_chemical_tank)item(mekmm:elite_mid_chemical_tank)item(mekmm:ultimate_mid_chemical_tank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.43d
+			y: -5.03d
+		}
+		{
+			dependencies: ["1FCFFB1F0CDEE98E"]
+			icon: { id: "mekmm:ultimate_max_chemical_tank" }
+			id: "5AB378757AE663D2"
+			rewards: [
+				{ count: 2, id: "55FAFD77F56ADBA9", item: { count: 1, id: "mekanism:elite_control_circuit" }, type: "item" }
+				{ id: "311C11D50D324B7A", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5AF77759154C3F26", item: { components: { "ftbfiltersystem:filter": "or(item(mekmm:basic_max_chemical_tank)item(mekmm:advanced_max_chemical_tank)item(mekmm:elite_max_chemical_tank)item(mekmm:ultimate_max_chemical_tank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.03d
+			y: -5.03d
+		}
+		{
+			dependencies: ["5035E1C2E9CBA288"]
+			id: "317CACBCEE478513"
+			rewards: [
+				{ id: "54BE4FBB7F71398E", type: "xp", xp: 500 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "73DBEE1D80ED1F7E", item: { count: 1, id: "mekmm:large_rotary_condensentrator" }, type: "item" }
+			]
+			x: 1.83d
+			y: 0.97d
+		}
+		{
+			dependencies: ["317CACBCEE478513"]
+			id: "50FD89F449F9C3F5"
+			rewards: [
+				{ id: "18A9CA5B651086FA", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "7E71CA9639850FD1", item: { count: 1, id: "mekmm:large_electrolytic_separator" }, type: "item" }
+			]
+			x: -0.42d
+			y: 2.57d
+		}
+		{
+			dependencies: ["317CACBCEE478513"]
+			id: "18F7E87FC5A25712"
+			rewards: [
+				{ id: "58C95681C83EC842", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "1BB2674CFAF7EEFE", item: { count: 1, id: "mekmm:large_chemical_infuser" }, type: "item" }
+			]
+			x: 1.08d
+			y: 2.57d
+		}
+		{
+			dependencies: ["317CACBCEE478513"]
+			id: "369C80DBA184E15E"
+			rewards: [
+				{ id: "1614EA65A336FBDD", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "1E38EB4464286421", item: { count: 1, id: "mekmm:large_pigment_mixer" }, type: "item" }
+			]
+			x: 2.58d
+			y: 2.57d
+		}
+		{
+			dependencies: ["317CACBCEE478513"]
+			id: "569D4E50C17BA7E7"
+			rewards: [
+				{ id: "3D3AEF8BA42252F0", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7A31FA16E5320F86", item: { count: 1, id: "mekmm:large_solar_neutron_activator" }, type: "item" }
+			]
+			x: 4.08d
+			y: 2.57d
+		}
+		{
+			dependencies: ["569D4E50C17BA7E7"]
+			id: "57FB7A7DDBEDB42D"
+			rewards: [
+				{ count: 1, id: "7142BBEDD7898CC6", item: { count: 1, id: "mekanism:ultimate_control_circuit" }, type: "item" }
+				{ id: "3078674CA2006CCF", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "31591B12FA4CD8EC", item: { count: 1, id: "mekmm:large_antiprotonic_nucleosynthesizer" }, type: "item" }
+			]
+			x: 4.08d
+			y: 4.17d
+		}
+		{
+			dependencies: ["5035E1C2E9CBA288"]
+			id: "53917B2F6EBAB08A"
+			rewards: [
+				{ id: "5B2AF64F7E3A2924", type: "xp", xp: 500 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "14F07EAF71AE3D8F", item: { count: 1, id: "mekmm:large_heat_generator" }, type: "item" }
+			]
+			x: -3.42d
+			y: 0.22d
+		}
+		{
+			dependencies: ["53917B2F6EBAB08A"]
+			id: "36C8EC0E11001D90"
+			rewards: [
+				{ id: "7852BB2F0FF5AA35", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "77F09D9A547FB288", item: { count: 1, id: "mekmm:large_gas_burning_generator" }, type: "item" }
+			]
+			x: -4.17d
+			y: 1.82d
+		}
+		{
+			dependencies: ["53917B2F6EBAB08A"]
+			id: "5CA1980D8936A299"
+			rewards: [
+				{ id: "70EC63ADD1DAAB24", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "188226064E9E8910", item: { count: 1, id: "mekmm:large_wind_generator" }, type: "item" }
+			]
+			x: -2.67d
+			y: 1.82d
+		}
+		{
+			dependencies: ["5CA1980D8936A299"]
+			id: "74DCA068B4DD0058"
+			rewards: [
+				{ id: "1F96BE5C4F3597B3", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "37F4855B3CEF0116", item: { count: 1, id: "mekmm:wireless_transmission_station" }, type: "item" }
+			]
+			x: -2.67d
+			y: 3.42d
+		}
+		{
+			dependencies: ["74DCA068B4DD0058"]
+			id: "359860D2F152B299"
+			rewards: [
+				{ count: 1, id: "7F58C704AD18F7B9", item: { count: 1, id: "mekanism:ultimate_control_circuit" }, type: "item" }
+				{ id: "54C83F8DDE7D064C", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "52FB8FAA762FD6B2", item: { count: 1, id: "mekmm:wireless_charging_station" }, type: "item" }
+			]
+			x: -2.67d
+			y: 5.03d
+		}
+	]
+}

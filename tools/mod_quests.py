@@ -1,33 +1,34 @@
 """Chapters about the other mods in the pack, one mod each, with every working part in it. Our own words throughout.
-our_quests.py writes them. A chapter is a list of parts. A part: 'left' or 'right', the quest it hangs on, xp each, gifts at its end, and its lines:
+our_quests.py writes them. A chapter is a list of parts. A part: 'left' or 'right' (no longer used), the quest it hangs on (None: by its recipe), xp each, gifts at its end, and its lines:
     item [xCOUNT] [!gear|!big] [<OTHER] [=Title] | text
-Each line follows the one before it, or OTHER ('<^' is the part's first line). 'any a b #tag' takes one of several, and needs '@icon' and a title; {a,b}_x stands for a_x b_x. An id is the item's own name, so never change one once it is live."""
+A quest hangs on the one it is made from (tools/quest_flow.py), else on the last !big one of its part, or on OTHER ('<^' is the part's first line). 'any a b #tag' takes one of several, and needs '@icon' and a title; {a,b}_x stands for a_x b_x. An id is the item's own name, so never change one once it is live."""
 import re
+import quest_flow
 GROUP_NAME = '&eDa World: every craft'
-WIDE = 9
 
 def lay(mod, start, parts):
-    Q = {}; line = re.compile(r'^(any .+? @\S+|\S+)((?: x\d+| ![a-z]+| <\S+)*)(?: =(.+?))? \| (.+)$')
+    """a tab from plain lines: the first quest, then its parts; quest_flow says what hangs on what and where it stands"""
+    Q = {}; own = {}; line = re.compile(r'^(any .+? @\S+|\S+)((?: x\d+| ![a-z]+| <\S+)*)(?: =(.+?))? \| (.+)$')
     def spread(w): m = re.match(r'(.*)\{(.+?)\}(.*)', w); return [x for part in m[2].split(',') for x in spread(m[1] + part + m[3])] if m else [w]
-    def add(text, at, up, xp, gifts, look=''):
+    def add(text, xp, gifts, look=''):
         m = line.match(text.strip()); assert m, text; what, marks, title, words = m.groups(); count = re.search(r' x(\d+)', marks); look = (re.search(r' !(\w+)', marks) or [0, look])[1]
         full = lambda i: i if ':' in i or i[0] == '#' else f'{mod}:{i}'; icon = None
         if what.startswith('any '): *each, icon = what.split()[1:]; each = [x for w in each for x in spread(w)]; icon = full(icon[1:]); item = 'any ' + ' '.join(map(full, each)); key = icon.split(':')[1] + '_any'
-        else: item = full(what); key = item.replace(mod + ':', '')
-        assert key not in Q, key; Q[key] = (*at, up, [(item, int(count[1])) if count else item], xp, gifts, title, words, look, *([icon] if icon else [])); return key
-    first = add(start, (0, 0), [], 25, [], 'huge'); y = {'left': 0, 'right': 0}
+        else:
+            item = full(what); key = item.replace(mod + ':', '')
+            if item in quest_flow.DATA['shared']: t, name = quest_flow.DATA['shared'][item]; icon = item; item = f'any {item} #{t}'; title = title or name; words += ' Any mod\'s will do.'
+        assert key not in Q, key; Q[key] = (0, 0, [], [(item, int(count[1])) if count else item], xp, gifts, title, words, look, *([icon] if icon else [])); h = re.search(r' <(\S+)', marks); return key, h and h[1]
+    first, _ = add(start, 25, [], 'huge'); every = []
     for side, on, xp, gifts, lines in parts:
-        lines = [l for l in lines.strip().split('\n')]; head = last = None
+        lines = lines.strip().split('\n'); part = []
         for n, l in enumerate(lines):
-            row, col = divmod(n, WIDE); x = (4 + 1.5 * (WIDE - 1 - col if row % 2 else col)) * (-1 if side == 'left' else 1); own = re.search(r' <(\S+)', l.split('|')[0])
-            up = [on or first] if not n else [head if own and own[1] == '^' else own[1] if own else last]
-            last = add(l, (x, y[side] + 1.5 * row), up, xp, gifts if n == len(lines) - 1 else [], 'gear' if not n else ''); head = head or last
-        y[side] += 1.5 * ((len(lines) - 1) // WIDE) + 2.5
-    down = max(y.values()) / 2 - 1.25       # the first quest sits halfway down
-    for k, q in Q.items():
-        if k != first: Q[k] = (q[0], q[1] - down, *q[2:])
-        for n in q[2]: assert n in Q, (k, n)
-    return Q
+            k, h = add(l, xp, gifts if n == len(lines) - 1 else [], '' if n else 'gear'); part.append(k)
+            if h and n: own[k] = part[0] if h == '^' else h
+        if on: own[part[0]] = on
+        every.append(part)
+    for k, h in own.items(): assert h in Q, (k, h)
+    up = quest_flow.link(every, Q, own, first); at = quest_flow.place(every, up, first)
+    return {k: (*at[k], [up[k]] if k in up else [], *q[3:]) for k, q in Q.items()}
 
 def create():
     return lay('create', 'andesite_alloy x8 =&6Create | Andesite with a little zinc or iron. Nearly everything in Create starts here, and nothing in it needs cables: it all runs on things that turn. Hold W over any part to see it at work.', [
@@ -368,7 +369,7 @@ def ae2():
 
 CHAPTERS = [('craft_create', '&6Create', 'create:cogwheel', create), ('craft_ae2', '&bApplied Energistics', 'ae2:controller', ae2)]
 def every():
-    import crafts_tech
-    return CHAPTERS + [(f'craft_{m}', title, icon, lambda m=m, start=start, parts=parts: lay(m, start, parts)) for m, title, icon, start, parts in crafts_tech.ALL]
+    import crafts_tech, crafts_magic, crafts_worlds, crafts_rest
+    return CHAPTERS + [(f'craft_{m}', title, icon, lambda m=m, start=start, parts=parts: lay(m, start, parts)) for m, title, icon, start, parts in crafts_tech.ALL + crafts_magic.ALL + crafts_worlds.ALL + crafts_rest.ALL]
 def chapters(write, group):
     return [write(f, title, icon, make(), n, {f'chapter_group.{group}.title': f'"{GROUP_NAME}"'} if not n else None, group=group, base='starwrought') for n, (f, title, icon, make) in enumerate(every())]

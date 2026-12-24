@@ -1,0 +1,920 @@
+{
+	autofocus_id: "537461E5201E3C40"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_neovitae"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "neovitae:blood_orb_archmage" }
+	id: "33A21E46735F01DA"
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			id: "537461E5201E3C40"
+			rewards: [
+				{ id: "5421FB1F99927852", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "79973EFC3B7334A8", item: { count: 1, id: "neovitae:ara_vitae" }, type: "item" }
+			]
+			x: -6.3d
+			y: 4.4d
+		}
+		{
+			dependencies: ["537461E5201E3C40"]
+			id: "58DADBB18DB34E30"
+			rewards: [
+				{ id: "136CBA5AAE0B5F41", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "138CFAA1C769DA9E", item: { count: 1, id: "neovitae:guide_book" }, type: "item" }
+			]
+			x: -4.8d
+			y: 1.4d
+		}
+		{
+			dependencies: ["58DADBB18DB34E30"]
+			id: "7B5A49EB12DE301B"
+			rewards: [
+				{ id: "3DFC9D717282ED98", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3D74B2854F65DAF0", item: { count: 1, id: "neovitae:blood_orb_weak" }, type: "item" }
+			]
+			x: -3.2d
+			y: 1.4d
+		}
+		{
+			dependencies: ["58DADBB18DB34E30"]
+			id: "3086A17E1442C584"
+			rewards: [
+				{ id: "5D6934EE0E9E6E60", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "508C9B9A5CFE6E94", item: { count: 1, id: "neovitae:tabula_rasa" }, type: "item" }
+			]
+			x: -3.2d
+			y: -1.6d
+		}
+		{
+			dependencies: ["3086A17E1442C584"]
+			id: "5A597461370DD1FA"
+			rewards: [
+				{ id: "5DC7DB6F61673089", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "54B57D345C1AF499", item: { count: 1, id: "neovitae:rune_blank" }, type: "item" }
+			]
+			x: -1.6d
+			y: -3.1d
+		}
+		{
+			dependencies: ["58DADBB18DB34E30"]
+			id: "132DF708249FAE8D"
+			rewards: [
+				{ id: "7D3B437AB9AB6804", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "79ACF32329EA65A2", item: { count: 1, id: "neovitae:blood_orb_apprentice" }, type: "item" }
+			]
+			x: -3.2d
+			y: 5.15d
+		}
+		{
+			dependencies: ["3086A17E1442C584"]
+			id: "5DBD6B74041EBB29"
+			rewards: [
+				{ id: "71570C9B7F5D419C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "7818569FCE85A1EB", item: { count: 1, id: "neovitae:tabula_robur" }, type: "item" }
+			]
+			x: -1.6d
+			y: -0.85d
+		}
+		{
+			dependencies: ["132DF708249FAE8D"]
+			id: "7CDDC65D56A92DF8"
+			rewards: [
+				{ id: "52F1A48CA8872AEA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "77AB0C8261D6B33F", item: { count: 1, id: "neovitae:throwing_dagger" }, type: "item" }
+			]
+			x: -1.6d
+			y: 4.4d
+		}
+		{
+			dependencies: ["5DBD6B74041EBB29"]
+			icon: { id: "neovitae:rune_speed" }
+			id: "736F7CA830850F3D"
+			rewards: [
+				{ id: "132E164565910CDF", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "18FA20D5E057241E", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:rune_speed)item(neovitae:rune_capacity)item(neovitae:rune_sacrifice)item(neovitae:rune_sacrifice_self)item(neovitae:rune_dislocation)item(neovitae:rune_orb)item(neovitae:rune_acceleration)item(neovitae:rune_charging)item(neovitae:rune_efficiency)item(neovitae:rune_capacity_augmented))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["132DF708249FAE8D"]
+			id: "1A063865A10DF156"
+			rewards: [
+				{ id: "5A42F2A95D00546D", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "38A8B34DF1581B4F", item: { count: 1, id: "neovitae:blood_orb_magician" }, type: "item" }
+			]
+			x: -1.6d
+			y: 5.9d
+		}
+		{
+			dependencies: ["5DBD6B74041EBB29"]
+			id: "725B6E0473CD4F58"
+			rewards: [
+				{ id: "195825D5616C88F3", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7A5B497D96D26554", item: { count: 1, id: "neovitae:tabula_animata" }, type: "item" }
+			]
+			x: 0.0d
+			y: -0.1d
+		}
+		{
+			dependencies: ["1A063865A10DF156"]
+			id: "19232DE8448CFE33"
+			rewards: [
+				{ id: "1435235613DF84FA", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "30D62DB1D2639F63", item: { count: 1, id: "neovitae:blood_orb_master" }, type: "item" }
+			]
+			x: 0.0d
+			y: 5.9d
+		}
+		{
+			dependencies: ["725B6E0473CD4F58"]
+			id: "1A99FAEBD67566D4"
+			rewards: [
+				{ id: "7035539981A6952B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "165EDE2DC78A613B", item: { count: 1, id: "neovitae:tabula_spiritus" }, type: "item" }
+			]
+			x: 1.6d
+			y: -0.1d
+		}
+		{
+			dependencies: ["736F7CA830850F3D"]
+			icon: { id: "neovitae:rune_2_speed" }
+			id: "5A7924C73DC28E7C"
+			rewards: [
+				{ id: "5DA93430B7E5D4E2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "78F4CD6DACAD3A63", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:rune_2_speed)item(neovitae:rune_2_capacity)item(neovitae:rune_2_sacrifice)item(neovitae:rune_2_sacrifice_self)item(neovitae:rune_2_dislocation)item(neovitae:rune_2_orb)item(neovitae:rune_2_acceleration)item(neovitae:rune_2_charging)item(neovitae:rune_2_efficiency)item(neovitae:rune_2_capacity_augmented))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.6d
+			y: -1.6d
+		}
+		{
+			dependencies: ["19232DE8448CFE33"]
+			id: "5C013AA861FD4384"
+			rewards: [
+				{ id: "3EF6ACA0414A84DE", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5C707B4B757606E3", item: { count: 1, id: "neovitae:blood_orb_archmage" }, type: "item" }
+			]
+			x: 1.6d
+			y: 5.9d
+		}
+		{
+			dependencies: ["5C013AA861FD4384"]
+			id: "50421D5BB66A0E8E"
+			rewards: [
+				{ id: "17E9A50A84A326D7", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "532A8E190FF91B8E", item: { count: 1, id: "neovitae:blood_orb_transcendent" }, type: "item" }
+			]
+			x: 3.2d
+			y: 5.9d
+		}
+		{
+			dependencies: ["58DADBB18DB34E30"]
+			id: "1AA9177B4FD8C8AE"
+			rewards: [
+				{ count: 8, id: "5215273BC4E8D651", item: { count: 1, id: "neovitae:rune_blank" }, type: "item" }
+				{ id: "7A4BEBAD7CBC6BCE", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7B5F174FB716483A", item: { count: 1, id: "neovitae:incense_altar" }, type: "item" }
+			]
+			x: -3.2d
+			y: 2.9d
+		}
+		{
+			dependencies: ["7B5A49EB12DE301B"]
+			id: "3B6DE20FDA01DF0C"
+			rewards: [
+				{ id: "17B8137EA5C36F3A", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3DEFB91F2FA0D829", item: { count: 1, id: "neovitae:hellfire_forge" }, type: "item" }
+			]
+			x: 3.55d
+			y: 1.4d
+		}
+		{
+			dependencies: ["3B6DE20FDA01DF0C"]
+			id: "1A95B3453ABAD33E"
+			rewards: [
+				{ id: "7621A7547EC22FC2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1147FCBA9FD3A858", item: { count: 1, id: "neovitae:spiritus_gem_petty" }, type: "item" }
+			]
+			x: 5.15d
+			y: -3.1d
+		}
+		{
+			dependencies: ["1A95B3453ABAD33E"]
+			id: "375D9A578B54A818"
+			rewards: [
+				{ id: "7CC3E1BE08205400", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "13A60E88EAF3812B", item: { count: 1, id: "neovitae:spiritus_gem_lesser" }, type: "item" }
+			]
+			x: 6.75d
+			y: -3.1d
+		}
+		{
+			dependencies: ["375D9A578B54A818"]
+			id: "3B359E76C9807C7C"
+			rewards: [
+				{ id: "5C155BCB12F8110C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "77CBF491C54E8C68", item: { count: 1, id: "neovitae:spiritus_gem_common" }, type: "item" }
+			]
+			x: 8.35d
+			y: -3.1d
+		}
+		{
+			dependencies: ["3B359E76C9807C7C"]
+			id: "5215EB9CEF4BAEB0"
+			rewards: [
+				{ id: "507F476423C90902", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "175E8AB33303BF3B", item: { count: 1, id: "neovitae:spiritus_gem_greater" }, type: "item" }
+			]
+			x: 9.95d
+			y: -3.1d
+		}
+		{
+			dependencies: ["3B6DE20FDA01DF0C"]
+			id: "312ED161EB1BF107"
+			rewards: [
+				{ id: "7014E54085FE5200", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7AA8BC6FD6BBC561", item: { count: 1, id: "neovitae:vas_maleficum" }, type: "item" }
+			]
+			x: 5.15d
+			y: -0.85d
+		}
+		{
+			dependencies: ["3B6DE20FDA01DF0C"]
+			id: "5E3C426D6854D93D"
+			rewards: [
+				{ id: "30DF8D16E51212FA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1F633E7CCB506D40", item: { count: 1, id: "neovitae:crystallarium_maleficum" }, type: "item" }
+			]
+			x: 5.15d
+			y: 0.65d
+		}
+		{
+			dependencies: ["3B6DE20FDA01DF0C"]
+			id: "7C787E3DA25CE6F7"
+			rewards: [
+				{ id: "33945B98AAD98F8D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3397268DAE34D595", item: { count: 1, id: "neovitae:spira_infernalis" }, type: "item" }
+			]
+			x: 5.15d
+			y: 2.15d
+		}
+		{
+			dependencies: ["3B6DE20FDA01DF0C"]
+			icon: { id: "neovitae:spiritus_ruina_crystal" }
+			id: "7EEFBDC57A73B0FF"
+			rewards: [
+				{ id: "1171273C4F02D192", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "78EC40EEB61D8216", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:spiritus_ruina_crystal)item(neovitae:spiritus_nihilum_crystal)item(neovitae:spiritus_invictus_crystal)item(neovitae:spiritus_vindicta_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.45d
+			y: -1.6d
+		}
+		{
+			dependencies: ["5215EB9CEF4BAEB0"]
+			id: "322FE72369E4AAB4"
+			rewards: [
+				{ id: "3F6606AA99E96DC3", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 2L, id: "373E9DBE5276021B", item: { count: 1, id: "neovitae:ingot_hellforged" }, type: "item" }
+			]
+			x: 11.55d
+			y: -3.1d
+		}
+		{
+			dependencies: ["3B6DE20FDA01DF0C"]
+			id: "7A0B2E4375ECB9F1"
+			rewards: [
+				{ id: "76442633594E06C4", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "11039087627CB2EA", item: { count: 1, id: "neovitae:blood_tank" }, type: "item" }
+			]
+			x: 6.45d
+			y: -0.1d
+		}
+		{
+			dependencies: ["3B6DE20FDA01DF0C"]
+			id: "735E142B4D01EDD4"
+			rewards: [
+				{ id: "76323D9547F39BFC", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "1B5A045243B2BED2", item: { count: 1, id: "neovitae:routing_conduit" }, type: "item" }
+			]
+			x: 5.15d
+			y: 5.15d
+		}
+		{
+			dependencies: ["735E142B4D01EDD4"]
+			id: "500014F72BB2AE1B"
+			rewards: [
+				{ id: "19B83696956E3EF2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7893B648ED8788F0", item: { count: 1, id: "neovitae:input_routing_node" }, type: "item" }
+			]
+			x: 6.75d
+			y: 5.9d
+		}
+		{
+			dependencies: ["500014F72BB2AE1B"]
+			id: "15C947E9990297A9"
+			rewards: [
+				{ id: "309CB9C4BCD69196", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5D8C66F5F8D05E78", item: { count: 1, id: "neovitae:output_routing_node" }, type: "item" }
+			]
+			x: 8.35d
+			y: 5.9d
+		}
+		{
+			dependencies: ["15C947E9990297A9"]
+			id: "3D23FE8FFEE78F8B"
+			rewards: [
+				{ id: "7210799F2CC48470", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "524CC4C44F632CDC", item: { count: 1, id: "neovitae:omni_routing_node" }, type: "item" }
+			]
+			x: 9.95d
+			y: 5.9d
+		}
+		{
+			dependencies: ["735E142B4D01EDD4"]
+			id: "7C43560F22FD5082"
+			rewards: [
+				{ id: "3272C51379BD78F7", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "347A36D851ECB2A5", item: { count: 1, id: "neovitae:master_routing_node" }, type: "item" }
+			]
+			x: 6.75d
+			y: 4.4d
+		}
+		{
+			dependencies: ["3B6DE20FDA01DF0C"]
+			id: "1D6D0035443637B5"
+			rewards: [
+				{ id: "5330CAED47F60D96", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3A48F68D7985F7D6", item: { count: 1, id: "neovitae:master_core" }, type: "item" }
+			]
+			x: 6.45d
+			y: 1.4d
+		}
+		{
+			dependencies: ["3B6DE20FDA01DF0C"]
+			id: "7F4220FA4FE63823"
+			rewards: [
+				{ count: 1, id: "18B7CED45E53D73D", item: { count: 1, id: "neovitae:hellfire_forge" }, type: "item" }
+				{ id: "3644FACE79848872", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7681199E90FDE40B", item: { count: 1, id: "neovitae:master_core_speed" }, type: "item" }
+			]
+			x: 6.45d
+			y: 2.9d
+		}
+		{
+			dependencies: ["5DBD6B74041EBB29"]
+			id: "1B6A7EDF1B905CEB"
+			rewards: [
+				{ id: "55ED8BC371746266", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 8L, id: "3C054D75C32B0E7A", item: { count: 1, id: "neovitae:ritual_stone" }, type: "item" }
+			]
+			x: 0.65d
+			y: -3.85d
+		}
+		{
+			dependencies: ["1B6A7EDF1B905CEB"]
+			id: "3F380751AAF7A311"
+			rewards: [
+				{ id: "351CDA3488187B1E", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "35E28E403FE73D6C", item: { count: 1, id: "neovitae:master_ritual_stone" }, type: "item" }
+			]
+			x: -2.35d
+			y: -5.45d
+		}
+		{
+			dependencies: ["3F380751AAF7A311"]
+			id: "3FE5C85D32C339FB"
+			rewards: [
+				{ id: "3BCE84E2BCE4086B", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "75031D49C628B4D4", item: { count: 1, id: "neovitae:activation_crystal_weak" }, type: "item" }
+			]
+			x: -0.1d
+			y: -7.05d
+		}
+		{
+			dependencies: ["3FE5C85D32C339FB"]
+			id: "5D9F4500AF2E63FA"
+			rewards: [
+				{ id: "315BA79AB4D19BA6", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "51A03E1BE3B64E65", item: { count: 1, id: "neovitae:activation_crystal_awakened" }, type: "item" }
+			]
+			x: -0.1d
+			y: -8.65d
+		}
+		{
+			dependencies: ["5D9F4500AF2E63FA"]
+			id: "1C60D4257176B44B"
+			rewards: [
+				{ id: "19E95C8B8151F5E7", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "1024A207DFEE11B7", item: { count: 1, id: "neovitae:activation_crystal_divinus" }, type: "item" }
+			]
+			x: -0.1d
+			y: -10.25d
+		}
+		{
+			dependencies: ["3F380751AAF7A311"]
+			id: "7C740BD51E090270"
+			rewards: [
+				{ id: "7ABF6E7B127CB3F2", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "769CF40372015364", item: { count: 1, id: "neovitae:air_scribe_tool" }, type: "item" }
+			]
+			x: -4.6d
+			y: -7.05d
+		}
+		{
+			dependencies: ["3F380751AAF7A311"]
+			id: "3AFC263AB944544D"
+			rewards: [
+				{ id: "580E0DAEA5369B6B", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "3FD8C82F406D1BEF", item: { count: 1, id: "neovitae:earth_scribe_tool" }, type: "item" }
+			]
+			x: -3.1d
+			y: -7.05d
+		}
+		{
+			dependencies: ["3F380751AAF7A311"]
+			id: "19ADE99BDBF17F16"
+			rewards: [
+				{ id: "12C6FBAAB65509C4", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "5C3825E8A343C4A9", item: { count: 1, id: "neovitae:fire_scribe_tool" }, type: "item" }
+			]
+			x: -1.6d
+			y: -7.05d
+		}
+		{
+			dependencies: ["3F380751AAF7A311"]
+			id: "18B5DE8E1C620FFA"
+			rewards: [
+				{ id: "753064EAC0B92F20", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7CAEC3504BAE179F", item: { count: 1, id: "neovitae:deus_scribe_tool" }, type: "item" }
+			]
+			x: -3.85d
+			y: -8.35d
+		}
+		{
+			dependencies: ["3F380751AAF7A311"]
+			id: "1849437259E07213"
+			rewards: [
+				{ id: "7E8CD5F7A1469111", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7A70695E99C5F34B", item: { count: 1, id: "neovitae:imperfect_ritual_stone" }, type: "item" }
+			]
+			x: -2.35d
+			y: -8.35d
+		}
+		{
+			dependencies: ["1B6A7EDF1B905CEB"]
+			id: "1CB4D402A8B66437"
+			rewards: [
+				{ id: "578F2B1265715AD9", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "37177A66D0FA268D", item: { count: 1, id: "neovitae:ritual_anchor" }, type: "item" }
+			]
+			x: 1.4d
+			y: -5.45d
+		}
+		{
+			dependencies: ["1B6A7EDF1B905CEB"]
+			id: "7C3367C77729DFA8"
+			rewards: [
+				{ id: "310415000C8F0B0D", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "78702CB4B02F04CF", item: { count: 1, id: "neovitae:teleposer" }, type: "item" }
+			]
+			x: 4.4d
+			y: -5.45d
+		}
+		{
+			dependencies: ["7C3367C77729DFA8"]
+			id: "5485D11BC4CA06BD"
+			rewards: [
+				{ id: "5E8B5CA0F438044B", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "305D2CDE8E898863", item: { count: 1, id: "neovitae:blood_pearl" }, type: "item" }
+			]
+			x: 2.9d
+			y: -7.05d
+		}
+		{
+			dependencies: ["7C3367C77729DFA8"]
+			id: "730E583A09D0563E"
+			rewards: [
+				{ id: "17A77B170500E8BB", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "1FB49A0FA693E03B", item: { count: 1, id: "neovitae:enhanced_teleposer_focus" }, type: "item" }
+			]
+			x: 4.4d
+			y: -7.05d
+		}
+		{
+			dependencies: ["7C3367C77729DFA8"]
+			id: "71F2DC4A15738E5E"
+			rewards: [
+				{ count: 16, id: "519360360FE1C07B", item: { count: 1, id: "neovitae:ritual_stone" }, type: "item" }
+				{ id: "5839142440A697CD", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7CA17B2C6AAF762F", item: { count: 1, id: "neovitae:mine_entrance_key" }, type: "item" }
+			]
+			x: 5.9d
+			y: -7.05d
+		}
+		{
+			dependencies: ["3086A17E1442C584"]
+			icon: { id: "neovitae:reagent_growth" }
+			id: "7098B0C2A020B453"
+			rewards: [
+				{ id: "19DAC883BA95B84C", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "55BA291404CF06EF", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:reagent_water)item(neovitae:reagent_lava)item(neovitae:reagent_void)item(neovitae:reagent_growth)item(neovitae:reagent_air)item(neovitae:reagent_sight)item(neovitae:reagent_binding)item(neovitae:reagent_fast_miner)item(neovitae:reagent_magnetism)item(neovitae:reagent_blood_light)item(neovitae:reagent_frost)item(neovitae:reagent_holding)item(neovitae:reagent_phantom_bridge)item(neovitae:reagent_suppression)item(neovitae:reagent_teleposition))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.45d
+			y: -4.6d
+		}
+		{
+			dependencies: ["7098B0C2A020B453"]
+			id: "55583BFA61759299"
+			rewards: [
+				{ id: "1C9AAD90210B3876", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1C9A16938395585E", item: { count: 1, id: "neovitae:arcane_scribe_tool" }, type: "item" }
+			]
+			x: -7.05d
+			y: -1.6d
+		}
+		{
+			dependencies: ["7098B0C2A020B453"]
+			icon: { id: "neovitae:sigil_divination" }
+			id: "1DE926F31CB12EBD"
+			rewards: [
+				{ id: "77BB61FD5CD6DC7D", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5EE3ACFD91AE6F4E", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:sigil_water)item(neovitae:sigil_lava)item(neovitae:sigil_void)item(neovitae:sigil_green_grove)item(neovitae:sigil_air)item(neovitae:sigil_fast_miner)item(neovitae:sigil_magnetism)item(neovitae:sigil_blood_light)item(neovitae:sigil_frost)item(neovitae:sigil_holding)item(neovitae:sigil_phantom_bridge)item(neovitae:sigil_suppression)item(neovitae:sigil_teleposition)item(neovitae:sigil_necromancy)item(neovitae:sigil_bound_treasures)item(neovitae:sigil_divination)item(neovitae:sigil_seer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.05d
+			y: -6.85d
+		}
+		{
+			dependencies: ["1DE926F31CB12EBD"]
+			id: "30A1B540A27C3BD2"
+			rewards: [
+				{ id: "5ECDBE783A9DA9B8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5E29D0D90665E63A", item: { count: 1, id: "neovitae:lava_crystal" }, type: "item" }
+			]
+			x: -8.65d
+			y: -10.6d
+		}
+		{
+			dependencies: ["1DE926F31CB12EBD"]
+			id: "513C5020F058A26B"
+			rewards: [
+				{ id: "194EAE4E539A18A4", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "744B732AEA1444E6", item: { count: 1, id: "neovitae:plant_oil" }, type: "item" }
+			]
+			x: -8.65d
+			y: -9.1d
+		}
+		{
+			dependencies: ["1DE926F31CB12EBD"]
+			id: "748D55914286ADBC"
+			rewards: [
+				{ id: "54508E96F45CC552", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "12BD904D415D4CA8", item: { count: 1, id: "neovitae:weak_tau" }, type: "item" }
+			]
+			x: -8.65d
+			y: -7.6d
+		}
+		{
+			dependencies: ["1DE926F31CB12EBD"]
+			id: "53740E0F5C813F04"
+			rewards: [
+				{ id: "192FC95BAF024B84", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3E6685685BC42E2C", item: { count: 1, id: "neovitae:strong_tau" }, type: "item" }
+			]
+			x: -9.95d
+			y: -9.1d
+		}
+		{
+			dependencies: ["1DE926F31CB12EBD"]
+			id: "7F8FB57F3C12E3BC"
+			rewards: [
+				{ id: "1D665475FA87817A", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "17429936FC77FE47", item: { count: 1, id: "neovitae:alchemy_flask" }, type: "item" }
+			]
+			x: -8.65d
+			y: -4.6d
+		}
+		{
+			dependencies: ["7F8FB57F3C12E3BC"]
+			icon: { id: "neovitae:alchemy_flask_throwable" }
+			id: "363480926FC83277"
+			rewards: [
+				{ id: "3DA31A4CFDB85CD3", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5C45FADDB43A3CE7", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:alchemy_flask_throwable)item(neovitae:alchemy_flask_lingering))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -10.25d
+			y: -6.1d
+		}
+		{
+			dependencies: ["7F8FB57F3C12E3BC"]
+			icon: { id: "neovitae:melee_anointment" }
+			id: "5328D0FDEE7F2629"
+			rewards: [
+				{ id: "346EEAB41A980470", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "79B7940E04232090", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:melee_anointment)item(neovitae:holy_water_anointment)item(neovitae:hidden_knowledge_anointment)item(neovitae:quick_draw_anointment)item(neovitae:looting_anointment)item(neovitae:fortune_anointment)item(neovitae:bow_power_anointment)item(neovitae:bow_velocity_anointment))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -10.25d
+			y: -4.6d
+		}
+		{
+			dependencies: ["7F8FB57F3C12E3BC"]
+			icon: { id: "neovitae:shaped_charge" }
+			id: "75249E46E787B74C"
+			rewards: [
+				{ id: "386C193B154206B4", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7F16932EFCB37095", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:shaped_charge)item(neovitae:deforester_charge)item(neovitae:veinmine_charge)item(neovitae:fungal_charge))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -10.25d
+			y: -3.1d
+		}
+		{
+			dependencies: ["7F8FB57F3C12E3BC"]
+			id: "542F0ACA4694C3C0"
+			rewards: [
+				{ id: "3C025536154A60F2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "574955083B66E97A", item: { count: 1, id: "neovitae:amethyst_throwing_dagger" }, type: "item" }
+			]
+			x: -11.55d
+			y: -5.35d
+		}
+		{
+			dependencies: ["7F8FB57F3C12E3BC"]
+			icon: { id: "neovitae:furnacecell_primitive" }
+			id: "50A939254C52254D"
+			rewards: [
+				{ id: "354C6A0CDB79F73A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "19E41C6429318924", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:furnacecell_primitive)item(neovitae:primitive_hydration_cell)item(neovitae:primitive_crystalline_resonator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -11.55d
+			y: -3.85d
+		}
+		{
+			dependencies: ["7098B0C2A020B453"]
+			id: "7D526A6A30016635"
+			rewards: [
+				{ id: "5B0CA6EA5E61A8C3", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5316F7B354501F7D", item: { count: 1, id: "neovitae:athanor" }, type: "item" }
+			]
+			x: -7.05d
+			y: 0.65d
+		}
+		{
+			dependencies: ["7D526A6A30016635"]
+			id: "1AC0429584649C6E"
+			rewards: [
+				{ id: "5D3306A2FD744BB9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3E8F4A71C7312EC5", item: { count: 1, id: "neovitae:sanguine_crafter" }, type: "item" }
+			]
+			x: -8.65d
+			y: -0.1d
+		}
+		{
+			dependencies: ["7D526A6A30016635"]
+			id: "3BD50136E6BE7BF6"
+			rewards: [
+				{ count: 1, id: "721D97AF5B861337", item: { count: 1, id: "neovitae:arcane_scribe_tool" }, type: "item" }
+				{ id: "3B908C60D79232EC", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "347676725107C932", item: { count: 1, id: "neovitae:experience_tome" }, type: "item" }
+			]
+			x: -8.65d
+			y: 1.4d
+		}
+		{
+			dependencies: ["1A063865A10DF156"]
+			icon: { id: "neovitae:sentient_plate" }
+			id: "339FDDA73A5920E4"
+			rewards: [
+				{ id: "38B4852AE9813560", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "56028679D88B0D5D", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:sentient_helmet)item(neovitae:sentient_plate)item(neovitae:sentient_leggings)item(neovitae:sentient_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.85d
+			y: 7.4d
+		}
+		{
+			dependencies: ["339FDDA73A5920E4"]
+			icon: { id: "neovitae:sentient_sword" }
+			id: "36BEE9774DC0ED52"
+			rewards: [
+				{ id: "31028C8563CFA9EC", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "5BD8227B5B83AACC", item: { components: { "ftbfiltersystem:filter": "or(item(neovitae:sentient_sword)item(neovitae:sentient_axe)item(neovitae:sentient_pickaxe)item(neovitae:sentient_shovel)item(neovitae:sentient_scythe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.35d
+			y: 9.0d
+		}
+		{
+			dependencies: ["339FDDA73A5920E4"]
+			id: "1A43A35D8A524671"
+			rewards: [
+				{ id: "14A3D150F78F059B", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "7A2D06D3D408DC3E", item: { count: 1, id: "neovitae:training_bracelet" }, type: "item" }
+			]
+			x: -5.35d
+			y: 9.0d
+		}
+		{
+			dependencies: ["339FDDA73A5920E4"]
+			id: "1A89A66C654FC703"
+			rewards: [
+				{ id: "1FA5F903E1F2A6BA", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "306623FB8758D195", item: { count: 1, id: "neovitae:bottled_spite" }, type: "item" }
+			]
+			x: -3.85d
+			y: 9.0d
+		}
+		{
+			dependencies: ["36BEE9774DC0ED52"]
+			id: "1B5BB89768737613"
+			rewards: [
+				{ count: 2, id: "53E45B521F8C1C53", item: { count: 1, id: "neovitae:ingot_hellforged" }, type: "item" }
+				{ id: "5363E315A100FA38", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "15AC8B2BA2302539", item: { count: 1, id: "neovitae:lex_vitae" }, type: "item" }
+			]
+			x: -2.35d
+			y: 10.6d
+		}
+	]
+}

@@ -1,0 +1,222 @@
+{
+	autofocus_id: "3653438A244DDA2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_redstonepen"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "little_big_redstone:redstone_circuit_board" }
+	id: "7EB68C88CF330A84"
+	order_index: 68
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3653438A244DDA2A"
+			rewards: [
+				{ id: "75F913364F70D472", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 16L, id: "37AD70517FDBF9EE", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
+			]
+			x: -0.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3653438A244DDA2A"]
+			icon: { id: "redstonepen:quill" }
+			id: "5D4E3F1D42C3643F"
+			rewards: [
+				{ id: "7D7B41A930CE57A5", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5D55089969398102", item: { components: { "ftbfiltersystem:filter": "or(item(redstonepen:quill)item(redstonepen:pen))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D4E3F1D42C3643F"]
+			icon: { id: "redstonepen:relay" }
+			id: "33975432D72F214D"
+			rewards: [
+				{ id: "3E7450EDA19C38F7", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3B1867C9AA4A9497", item: { components: { "ftbfiltersystem:filter": "or(item(redstonepen:relay)item(redstonepen:inverted_relay)item(redstonepen:bistable_relay)item(redstonepen:pulse_relay)item(redstonepen:bridge_relay))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.8d
+			y: -0.75d
+		}
+		{
+			dependencies: ["5D4E3F1D42C3643F"]
+			id: "5813473BB438B33F"
+			rewards: [
+				{ id: "1918FEA85E6C7CFB", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7743695B477686E5", item: { count: 1, id: "redstonepen:control_box" }, type: "item" }
+			]
+			x: 3.8d
+			y: -2.25d
+		}
+		{
+			dependencies: ["5813473BB438B33F"]
+			id: "3847EE06F07F4B68"
+			rewards: [
+				{ id: "198905A3649ECA49", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3671D897E176A031", item: { count: 1, id: "redstonepen:remote" }, type: "item" }
+			]
+			x: 5.4d
+			y: -2.25d
+		}
+		{
+			dependencies: ["5D4E3F1D42C3643F"]
+			id: "50CB37C5133A0D24"
+			rewards: [
+				{ id: "5681C070360FE95E", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "760AF4057533F8B4", item: { count: 1, id: "little_big_redstone:redstone_circuit_board" }, type: "item" }
+			]
+			x: 3.8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["50CB37C5133A0D24"]
+			id: "3E573136AA511995"
+			rewards: [
+				{ id: "7E552E9078D8478D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "55F176A2A63A95C7", item: { count: 1, id: "little_big_redstone:redstone_bit" }, type: "item" }
+			]
+			x: 5.4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3E573136AA511995"]
+			icon: { id: "little_big_redstone:and_gate" }
+			id: "30C21D432164283F"
+			rewards: [
+				{ id: "759813CFA95168F7", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "354505C060BE7961", item: { components: { "ftbfiltersystem:filter": "or(item(little_big_redstone:and_gate)item(little_big_redstone:or_gate)item(little_big_redstone:not_gate)item(little_big_redstone:xor_gate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3E573136AA511995"]
+			icon: { id: "little_big_redstone:sequencer" }
+			id: "181A7684DE5CB1B3"
+			rewards: [
+				{ count: 16, id: "330750C2F41810CD", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
+				{ id: "38DA96AE9DD9168A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3F72858DD2FCD053", item: { components: { "ftbfiltersystem:filter": "or(item(little_big_redstone:sequencer)item(little_big_redstone:selector)item(little_big_redstone:comparator)item(little_big_redstone:calculator)item(little_big_redstone:randomizer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3653438A244DDA2A"]
+			id: "7039DD0722DC4675"
+			rewards: [
+				{ id: "1C28627B168ED17A", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3315C4A1EF3EDFB3", item: { count: 1, id: "morered:soldering_table" }, type: "item" }
+			]
+			x: -3.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7039DD0722DC4675"]
+			id: "169726F0BB931885"
+			rewards: [
+				{ id: "53EDC800A615F808", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "7ED724554B188F73", item: { count: 1, id: "morered:stone_plate" }, type: "item" }
+			]
+			x: -5.4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["169726F0BB931885"]
+			icon: { id: "morered:latch" }
+			id: "1ECCD7F37D90E7C2"
+			rewards: [
+				{ id: "7A26182D5492C516", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7E9BB948A7B72C71", item: { components: { "ftbfiltersystem:filter": "or(item(morered:and_gate)item(morered:or_gate)item(morered:nor_gate)item(morered:xor_gate)item(morered:latch)item(morered:pulse_gate)item(morered:diode))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7039DD0722DC4675"]
+			id: "5176874E39E38FB1"
+			rewards: [
+				{ id: "384F535ED46834BA", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 2L, id: "3C53518F9B56D529", item: { count: 1, id: "morered:redwire_post" }, type: "item" }
+			]
+			x: -5.4d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7039DD0722DC4675"]
+			id: "512F2B1293A26D84"
+			rewards: [
+				{ id: "3BFF3B69EC200BDF", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5A78A829D4787537", item: { count: 1, id: "morered:redwire_spool" }, type: "item" }
+			]
+			x: -5.4d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7039DD0722DC4675"]
+			icon: { id: "morered:bundled_network_cable" }
+			id: "5EDFBCBF0B7E410D"
+			rewards: [
+				{ id: "11AD12755C04E5D9", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "76F19262828DE8C7", item: { components: { "ftbfiltersystem:filter": "or(item(morered:bundled_network_cable)item(morered:bundled_cable_post))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["169726F0BB931885"]
+			id: "5B8732CC3C4CB101"
+			rewards: [
+				{ count: 16, id: "76C88DC9DE1050D8", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
+				{ id: "50D97124A1A5A7A4", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1D196A7FA67D4E46", item: { count: 1, id: "morered:hexidecrubrometer" }, type: "item" }
+			]
+			x: -7.0d
+			y: 3.0d
+		}
+	]
+}

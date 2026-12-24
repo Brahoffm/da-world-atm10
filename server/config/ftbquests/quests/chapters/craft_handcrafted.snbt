@@ -1,0 +1,417 @@
+{
+	autofocus_id: "1837F16947D27561"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_handcrafted"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "handcrafted:oak_chair" }
+	id: "344F31BA7644ABD0"
+	order_index: 69
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1837F16947D27561"
+			rewards: [
+				{ id: "7C2B30CEC701094A", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "72A8BF34FC5C96A0", item: { count: 1, id: "minecraft:crafting_table" }, type: "item" }
+			]
+			x: 1.5d
+			y: 0.9d
+		}
+		{
+			dependencies: ["1837F16947D27561"]
+			icon: { id: "handcrafted:oak_couch" }
+			id: "7DE5559B2CA690EF"
+			rewards: [
+				{ id: "544AC47C18A8E23A", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5E2E8D60D78249CB", item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:oak_chair)item(handcrafted:spruce_chair)item(handcrafted:birch_chair)item(handcrafted:jungle_chair)item(handcrafted:acacia_chair)item(handcrafted:dark_oak_chair)item(handcrafted:mangrove_chair)item(handcrafted:cherry_chair)item(handcrafted:crimson_chair)item(handcrafted:warped_chair)item(handcrafted:oak_bench)item(handcrafted:spruce_bench)item(handcrafted:birch_bench)item(handcrafted:jungle_bench)item(handcrafted:acacia_bench)item(handcrafted:dark_oak_bench)item(handcrafted:mangrove_bench)item(handcrafted:cherry_bench)item(handcrafted:crimson_bench)item(handcrafted:warped_bench)item(handcrafted:oak_couch)item(handcrafted:spruce_couch)item(handcrafted:birch_couch)item(handcrafted:jungle_couch)item(handcrafted:acacia_couch)item(handcrafted:dark_oak_couch)item(handcrafted:mangrove_couch)item(handcrafted:cherry_couch)item(handcrafted:crimson_couch)item(handcrafted:warped_couch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.5d
+			y: -0.6d
+		}
+		{
+			dependencies: ["7DE5559B2CA690EF"]
+			icon: { id: "handcrafted:oak_table" }
+			id: "15A49AAAD52534AA"
+			rewards: [
+				{ id: "5BD52E89E82172BE", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3F80FEDDD75C2B91", item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:oak_table)item(handcrafted:spruce_table)item(handcrafted:birch_table)item(handcrafted:jungle_table)item(handcrafted:acacia_table)item(handcrafted:dark_oak_table)item(handcrafted:mangrove_table)item(handcrafted:cherry_table)item(handcrafted:crimson_table)item(handcrafted:warped_table)item(handcrafted:oak_desk)item(handcrafted:spruce_desk)item(handcrafted:birch_desk)item(handcrafted:jungle_desk)item(handcrafted:acacia_desk)item(handcrafted:dark_oak_desk)item(handcrafted:mangrove_desk)item(handcrafted:cherry_desk)item(handcrafted:crimson_desk)item(handcrafted:warped_desk)item(handcrafted:oak_side_table)item(handcrafted:spruce_side_table)item(handcrafted:birch_side_table)item(handcrafted:jungle_side_table)item(handcrafted:acacia_side_table)item(handcrafted:dark_oak_side_table)item(handcrafted:mangrove_side_table)item(handcrafted:cherry_side_table)item(handcrafted:crimson_side_table)item(handcrafted:warped_side_table))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.25d
+			y: -2.2d
+		}
+		{
+			dependencies: ["7DE5559B2CA690EF"]
+			icon: { id: "handcrafted:oak_shelf" }
+			id: "18B24A95DA1F2C9D"
+			rewards: [
+				{ id: "311E229C73E05102", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5BAF9030A50D4DEF", item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:oak_shelf)item(handcrafted:spruce_shelf)item(handcrafted:birch_shelf)item(handcrafted:jungle_shelf)item(handcrafted:acacia_shelf)item(handcrafted:dark_oak_shelf)item(handcrafted:mangrove_shelf)item(handcrafted:cherry_shelf)item(handcrafted:crimson_shelf)item(handcrafted:warped_shelf)item(handcrafted:oak_cupboard)item(handcrafted:spruce_cupboard)item(handcrafted:birch_cupboard)item(handcrafted:jungle_cupboard)item(handcrafted:acacia_cupboard)item(handcrafted:dark_oak_cupboard)item(handcrafted:mangrove_cupboard)item(handcrafted:cherry_cupboard)item(handcrafted:crimson_cupboard)item(handcrafted:warped_cupboard)item(handcrafted:oak_drawer)item(handcrafted:spruce_drawer)item(handcrafted:birch_drawer)item(handcrafted:jungle_drawer)item(handcrafted:acacia_drawer)item(handcrafted:dark_oak_drawer)item(handcrafted:mangrove_drawer)item(handcrafted:cherry_drawer)item(handcrafted:crimson_drawer)item(handcrafted:warped_drawer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.75d
+			y: -2.2d
+		}
+		{
+			dependencies: ["7DE5559B2CA690EF"]
+			icon: { id: "refurbished_furniture:light_fridge" }
+			id: "3E6F634F8350300F"
+			rewards: [
+				{ id: "721F674CF615C92A", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7DFD4BF77A70A8BF", item: { components: { "ftbfiltersystem:filter": "or(item(refurbished_furniture:light_fridge)item(refurbished_furniture:dark_fridge)item(refurbished_furniture:light_microwave)item(refurbished_furniture:light_stove)item(refurbished_furniture:light_toaster)item(refurbished_furniture:dark_stove))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.75d
+			y: -2.2d
+		}
+		{
+			dependencies: ["3E6F634F8350300F"]
+			icon: { id: "refurbished_furniture:light_electricity_generator" }
+			id: "7CEC550B484FD5F3"
+			rewards: [
+				{ id: "5C30C5E3CA11C215", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7E3C44E2233568CF", item: { components: { "ftbfiltersystem:filter": "or(item(refurbished_furniture:light_electricity_generator)item(refurbished_furniture:dark_electricity_generator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -0.75d
+			y: -3.8d
+		}
+		{
+			dependencies: ["3E6F634F8350300F"]
+			icon: { id: "refurbished_furniture:post_box" }
+			id: "3019E68EBB2A3E4E"
+			rewards: [
+				{ id: "138E9499F811998D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1EBE38F0AF4241FA", item: { components: { "ftbfiltersystem:filter": "or(item(refurbished_furniture:oak_mail_box)item(refurbished_furniture:post_box)item(refurbished_furniture:doorbell))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.75d
+			y: -3.8d
+		}
+		{
+			dependencies: ["7DE5559B2CA690EF"]
+			icon: { id: "bibliocraft:oak_bookcase" }
+			id: "39DAA4FDED2F9AE0"
+			rewards: [
+				{ id: "144D183624EAD1D2", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "111E9C0312CC5756", item: { components: { "ftbfiltersystem:filter": "or(item(bibliocraft:oak_bookcase)item(bibliocraft:oak_label)item(bibliocraft:oak_shelf)item(bibliocraft:oak_potion_shelf)item(bibliocraft:oak_tool_rack)item(bibliocraft:oak_grandfather_clock))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.25d
+			y: -2.2d
+		}
+		{
+			dependencies: ["3E6F634F8350300F"]
+			icon: { id: "bibliocraft:printing_table" }
+			id: "764FFB68F93AEBEA"
+			rewards: [
+				{ id: "313AAAAC7099DF98", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "37C6FBFF0641CE99", item: { components: { "ftbfiltersystem:filter": "or(item(bibliocraft:printing_table)item(bibliocraft:iron_printing_table))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.25d
+			y: -3.8d
+		}
+		{
+			dependencies: ["7DE5559B2CA690EF"]
+			icon: { id: "mcwfurnitures:oak_desk" }
+			id: "5A408FC7BD7A190F"
+			rewards: [
+				{ id: "54879ED7ED47DF0B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7EDD51946078BA23", item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:oak_desk)item(mcwfurnitures:oak_drawer)item(mcwfurnitures:oak_bookshelf)item(mcwfurnitures:oak_wardrobe)item(mcwfurnitures:oak_modern_wardrobe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.75d
+			y: -3.5d
+		}
+		{
+			dependencies: ["764FFB68F93AEBEA"]
+			icon: { id: "storagedelight:oak_drawer" }
+			id: "7FC2909B7A19750B"
+			rewards: [
+				{ count: 32, id: "51D69BABDDEE4DE7", item: { count: 1, id: "minecraft:oak_log" }, type: "item" }
+				{ id: "1266C9F39AFBED12", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1EFDF4CCF69D0A6C", item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:oak_cabinet)item(storagedelight:oak_drawer)item(storagedelight:glass_oak_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.25d
+			y: -5.4d
+		}
+		{
+			dependencies: ["1837F16947D27561"]
+			icon: { id: "chipped:mason_table" }
+			id: "37BDCEACDDC827AC"
+			rewards: [
+				{ id: "103B001FD3176664", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "55067090CD56A6B5", item: { components: { "ftbfiltersystem:filter": "or(item(chipped:botanist_workbench)item(chipped:carpenters_table)item(chipped:glassblower)item(chipped:mason_table)item(chipped:loom_table)item(chipped:tinkering_table)item(chipped:alchemy_bench))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.0d
+			y: -2.1d
+		}
+		{
+			dependencies: ["37BDCEACDDC827AC"]
+			id: "563FFB773AC8B1EC"
+			rewards: [
+				{ id: "77CBB25F755DD282", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "39FE8BBD33B20581", item: { count: 1, id: "rechiseled:chisel" }, type: "item" }
+			]
+			x: 4.6d
+			y: -5.1d
+		}
+		{
+			dependencies: ["37BDCEACDDC827AC"]
+			icon: { id: "framedblocks:framed_cube" }
+			id: "7ACEBB7E34E02728"
+			rewards: [
+				{ id: "3CAF724033A58442", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "733F730E37A5F312", item: { components: { "ftbfiltersystem:filter": "or(item(framedblocks:framed_cube)item(framedblocks:framed_slope)item(framedblocks:framed_panel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.6d
+			y: -0.6d
+		}
+		{
+			dependencies: ["7ACEBB7E34E02728"]
+			id: "19BC920A0BEC7C85"
+			rewards: [
+				{ id: "3120A345D8E34F0E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "53B50A61511B3664", item: { count: 1, id: "framedblocks:framing_saw" }, type: "item" }
+			]
+			x: 6.2d
+			y: -2.1d
+		}
+		{
+			dependencies: ["7ACEBB7E34E02728"]
+			id: "565E99C84F4FDC9F"
+			rewards: [
+				{ id: "3478EEE368D84C04", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5D55E1261F6DE308", item: { count: 1, id: "domum_ornamentum:architectscutter" }, type: "item" }
+			]
+			x: 6.2d
+			y: -0.6d
+		}
+		{
+			dependencies: ["37BDCEACDDC827AC"]
+			icon: { id: "dyenamics:peach_wool" }
+			id: "16B4EE69F142D040"
+			rewards: [
+				{ id: "12F4063224B3A5DF", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3337CA1D49576DB1", item: { components: { "ftbfiltersystem:filter": "or(item(dyenamics:amber_wool)item(dyenamics:peach_wool)item(dyenamics:mint_wool)item(dyenamics:navy_wool)item(dyenamics:lavender_wool)item(dyenamics:honey_wool))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.6d
+			y: -3.6d
+		}
+		{
+			dependencies: ["7ACEBB7E34E02728"]
+			icon: { id: "connectedglass:borderless_glass" }
+			id: "313B92E0443B4760"
+			rewards: [
+				{ id: "57D8E0BE82DE7330", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "7C18FB26F64AE73C", item: { components: { "ftbfiltersystem:filter": "or(item(connectedglass:borderless_glass)item(connectedglass:clear_glass)item(connectedglass:tinted_borderless_glass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.2d
+			y: 0.9d
+		}
+		{
+			dependencies: ["7ACEBB7E34E02728"]
+			icon: { id: "everythingcopper:copper_anvil" }
+			id: "3AB2BF42D71911F8"
+			rewards: [
+				{ count: 64, id: "766EAB46AA4E932E", item: { count: 1, id: "minecraft:stone" }, type: "item" }
+				{ id: "5B078BED0A15D0F2", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3D0130797CFFCF9F", item: { components: { "ftbfiltersystem:filter": "or(item(everythingcopper:copper_ladder)item(everythingcopper:copper_rail)item(everythingcopper:copper_hopper)item(everythingcopper:copper_anvil))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.5d
+			y: -0.6d
+		}
+		{
+			dependencies: ["7DE5559B2CA690EF"]
+			icon: { id: "mcwroofs:oak_roof" }
+			id: "757528E397D6BD05"
+			rewards: [
+				{ id: "7335361FF733AD5B", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 4L, id: "5E99CBAE6F10E1E8", item: { components: { "ftbfiltersystem:filter": "or(item(mcwroofs:oak_roof)item(mcwroofs:oak_planks_roof)item(mcwroofs:andesite_roof)item(mcwroofs:stone_roof))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.75d
+			y: 0.9d
+		}
+		{
+			dependencies: ["757528E397D6BD05"]
+			icon: { id: "mcwwindows:oak_window" }
+			id: "7899675320E271A7"
+			rewards: [
+				{ id: "1E82090C56038FDD", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "311CC0CA32B32C05", item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:oak_window)item(mcwwindows:oak_plank_window)item(mcwwindows:oak_shutter)item(mcwwindows:oak_blinds))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["757528E397D6BD05"]
+			icon: { id: "mcwdoors:oak_barn_door" }
+			id: "30E2A3A2FAD038C0"
+			rewards: [
+				{ id: "5AE599457E2E18A5", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "559213ED59D0ED5D", item: { components: { "ftbfiltersystem:filter": "or(item(mcwdoors:oak_modern_door)item(mcwdoors:oak_barn_door)item(mcwdoors:garage_white_door)item(mcwdoors:oak_japanese_door))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["757528E397D6BD05"]
+			icon: { id: "mcwtrpdoors:oak_barn_trapdoor" }
+			id: "5E3B9E2F4E2B5932"
+			rewards: [
+				{ id: "510A79E868B9C04A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "356180E66F6A7B8D", item: { components: { "ftbfiltersystem:filter": "or(item(mcwtrpdoors:oak_barn_trapdoor)item(mcwtrpdoors:oak_glass_trapdoor)item(mcwtrpdoors:oak_cottage_trapdoor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["757528E397D6BD05"]
+			icon: { id: "mcwfences:oak_picket_fence" }
+			id: "7AA1B8B3513FD69A"
+			rewards: [
+				{ id: "162BAAA011C63184", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "5E1123A9091D3D3D", item: { components: { "ftbfiltersystem:filter": "or(item(mcwfences:oak_picket_fence)item(mcwfences:oak_highley_gate)item(mcwfences:modern_stone_brick_wall)item(mcwfences:oak_horse_fence))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.75d
+			y: 3.8d
+		}
+		{
+			dependencies: ["757528E397D6BD05"]
+			icon: { id: "mcwbridges:rope_oak_bridge" }
+			id: "1A7F776D0BA45232"
+			rewards: [
+				{ id: "552583F7AEE81385", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "7812EB7DD91D985D", item: { components: { "ftbfiltersystem:filter": "or(item(mcwbridges:oak_log_bridge_middle)item(mcwbridges:rope_oak_bridge)item(mcwbridges:stone_brick_bridge)item(mcwbridges:iron_bridge))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1A7F776D0BA45232"]
+			icon: { id: "mcwpaths:stone_flagstone" }
+			id: "76489AEB1D8F2E02"
+			rewards: [
+				{ id: "3151D7766529FE9E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "78F70DE3C50742B0", item: { components: { "ftbfiltersystem:filter": "or(item(mcwpaths:stone_flagstone)item(mcwpaths:brick_running_bond)item(mcwpaths:gravel_path_block))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.0d
+			y: 4.1d
+		}
+		{
+			dependencies: ["1A7F776D0BA45232"]
+			icon: { id: "mcwstairs:oak_loft_stairs" }
+			id: "7DD1561B71C636A5"
+			rewards: [
+				{ id: "11CC32542EE8CDF5", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "37FEB341437F847F", item: { components: { "ftbfiltersystem:filter": "or(item(mcwstairs:oak_loft_stairs)item(mcwstairs:oak_compact_stairs)item(mcwstairs:oak_skyline_stairs)item(mcwstairs:oak_bulk_stairs))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.5d
+			y: 4.1d
+		}
+		{
+			dependencies: ["757528E397D6BD05"]
+			icon: { id: "mcwlights:iron_chandelier" }
+			id: "5A03BA170D968478"
+			rewards: [
+				{ id: "3B2E71091AC36CFE", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "59E865C24C67A458", item: { components: { "ftbfiltersystem:filter": "or(item(mcwlights:oak_tiki_torch)item(mcwlights:wall_lantern)item(mcwlights:iron_chandelier)item(mcwlights:garden_light)item(mcwlights:classic_street_lamp))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.25d
+			y: 3.8d
+		}
+		{
+			dependencies: ["1A7F776D0BA45232"]
+			icon: { id: "simplylight:wall_lamp" }
+			id: "563CC2AFDFB91E8A"
+			rewards: [
+				{ id: "3AA04DFB699DADE8", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3D7433897AC169E4", item: { components: { "ftbfiltersystem:filter": "or(item(simplylight:illuminant_block)item(simplylight:lamp_post)item(simplylight:wall_lamp))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.0d
+			y: 4.1d
+		}
+		{
+			dependencies: ["1A7F776D0BA45232"]
+			icon: { id: "additional_lights:standing_torch_l_stone_bricks" }
+			id: "5FB8112A777296C9"
+			rewards: [
+				{ count: 16, id: "586D158BA9EB19DE", item: { count: 1, id: "minecraft:glowstone" }, type: "item" }
+				{ id: "16889E8479B5AD83", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "52AC2ABA9F739634", item: { components: { "ftbfiltersystem:filter": "or(item(additional_lights:al_lamp_oak_planks)item(additional_lights:fire_pit_l_stone_bricks)item(additional_lights:standing_torch_l_stone_bricks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.5d
+			y: 5.4d
+		}
+	]
+}

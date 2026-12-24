@@ -1,0 +1,184 @@
+{
+	autofocus_id: "3CE5E91A19D0ACE0"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_mysticalagradditions"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "mysticalagradditions:insanium_essence" }
+	id: "36A899E1DEB7A1E9"
+	order_index: 67
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3CE5E91A19D0ACE0"
+			rewards: [
+				{ id: "55F731D80815D280", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 4L, id: "17E44E29F4F8CB4D", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, type: "item" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CE5E91A19D0ACE0"]
+			id: "59086C0B29C370BC"
+			rewards: [
+				{ id: "75743AEF73D2EAB5", type: "xp", xp: 1000 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "33A2428F33D4AB9F", item: { count: 1, id: "mysticalagradditions:insanium_essence" }, type: "item" }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59086C0B29C370BC"]
+			id: "77A70F429E75EE46"
+			rewards: [
+				{ id: "3A45F543DC9DF56A", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "73DAE951F31D5F9A", item: { count: 1, id: "mysticalagradditions:insanium_ingot" }, type: "item" }
+			]
+			x: 4.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["59086C0B29C370BC"]
+			id: "5C489CD27D347F98"
+			rewards: [
+				{ id: "3F1C3B6283BD9370", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "7B22CFDF44F735A1", item: { count: 1, id: "mysticalagradditions:insanium_gemstone" }, type: "item" }
+			]
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59086C0B29C370BC"]
+			id: "54A19914CD4D3EE4"
+			rewards: [
+				{ id: "746C400D735C3273", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "3AA3EA7F0105699D", item: { count: 1, id: "mysticalagradditions:insanium_farmland" }, type: "item" }
+			]
+			x: 4.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["59086C0B29C370BC"]
+			id: "139B3D51B6B08DCD"
+			rewards: [
+				{ id: "120C484F343C9C81", type: "xp", xp: 1000 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7765428913D50EEC", item: { count: 1, id: "mysticalagradditions:nether_star_crux" }, type: "item" }
+			]
+			x: 5.9d
+			y: -1.5d
+		}
+		{
+			dependencies: ["59086C0B29C370BC"]
+			id: "1E04B60996298954"
+			rewards: [
+				{ id: "1A4AACE243F91B00", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "7D27043D149943CC", item: { count: 1, id: "mysticalagradditions:dragon_egg_crux" }, type: "item" }
+			]
+			x: 5.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59086C0B29C370BC"]
+			icon: { id: "mysticalagradditions:nitro_crystal_crux" }
+			id: "39812B7794F88D8F"
+			rewards: [
+				{ count: 4, id: "5A974EDA219150B2", item: { count: 1, id: "mysticalagradditions:insanium_essence" }, type: "item" }
+				{ id: "7D1427C777BF297E", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "582C1A3BEC92A717", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagradditions:nitro_crystal_crux)item(mysticalagradditions:awakened_draconium_crux)item(mysticalagradditions:neutronium_crux))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.9d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3CE5E91A19D0ACE0"]
+			id: "138A7C3FA0356358"
+			rewards: [
+				{ id: "57F40E52A0940E09", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 3L, id: "19CCA142E495F583", item: { count: 1, id: "mysticalagradditions:nether_star_shard" }, type: "item" }
+			]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["138A7C3FA0356358"]
+			id: "3415B0D29811E9A1"
+			rewards: [
+				{ id: "5B71D43501C66284", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7A46BCC32B7BA463", item: { count: 1, id: "mysticalagradditions:withering_soul" }, type: "item" }
+			]
+			x: -4.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["138A7C3FA0356358"]
+			icon: { id: "mysticalagradditions:tertium_coal" }
+			id: "5688A7AE05D7CB44"
+			rewards: [
+				{ id: "11DCE35DDFCCCC70", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "14406CD483C241DF", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagradditions:inferium_coal)item(mysticalagradditions:prudentium_coal)item(mysticalagradditions:tertium_coal)item(mysticalagradditions:imperium_coal)item(mysticalagradditions:supremium_coal)item(mysticalagradditions:insanium_coal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["138A7C3FA0356358"]
+			icon: { id: "mysticalagradditions:tertium_apple" }
+			id: "314EFDE0A74E8C4F"
+			rewards: [
+				{ id: "33BCB331E84999BD", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "5B94868B00FAECFB", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagradditions:inferium_apple)item(mysticalagradditions:prudentium_apple)item(mysticalagradditions:tertium_apple)item(mysticalagradditions:imperium_apple)item(mysticalagradditions:supremium_apple)item(mysticalagradditions:insanium_apple))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["138A7C3FA0356358"]
+			icon: { id: "mysticalagradditions:supremium_paxel" }
+			id: "7E33F01E3497A8C4"
+			rewards: [
+				{ count: 3, id: "77F91A45D6869042", item: { count: 1, id: "mysticalagradditions:nether_star_shard" }, type: "item" }
+				{ id: "1870F2D00EEBB994", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7EC80BEA359396B2", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagradditions:inferium_paxel)item(mysticalagradditions:prudentium_paxel)item(mysticalagradditions:tertium_paxel)item(mysticalagradditions:imperium_paxel)item(mysticalagradditions:supremium_paxel)item(mysticalagradditions:awakened_supremium_paxel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.9d
+			y: 0.0d
+		}
+	]
+}

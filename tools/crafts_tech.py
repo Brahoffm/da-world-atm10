@@ -692,7 +692,6 @@ PNC = ('pneumaticcraft', '&7PneumaticCraft', 'pneumaticcraft:pressure_gauge', 'a
 IFO = ('industrialforegoing', '&dIndustrial Foregoing', 'industrialforegoing:pink_slime', 'fluid_extractor =&dIndustrial Foregoing | A tree, a machine and some pink slime. In the end, farms of every kind that run without you.', [
     ('right', None, 50, [('industrialforegoing:plastic', 16)], """
         latex_processing_unit =&dPlastic | Latex from the Extractor and water become rubber.
-        tinydryrubber x9 | Nine make one large piece.
         dryrubber x4 | Smelt it.
         plastic x16 !big | For nearly all machines.
         machine_frame_pity x2 | The simplest of four frames.
@@ -870,13 +869,13 @@ EIO = ('enderio', '&aEnder IO', 'enderio:travel_anchor', 'any #c:dusts/grains_of
         painting_machine | Makes one block look like another.
         wired_charger | Charges what you wear and hold."""),
     ('left', 'alloy_smelter', 50, [('enderio:dark_steel_ingot', 4)], """
-        redstone_alloy_ingot x4 =&aAlloys | Redstone and silicon.
-        conductive_alloy_ingot x4 | Iron with redstone and copper.
-        energetic_alloy_ingot x4 | Gold, redstone and glowstone.
-        vibrant_alloy_ingot x4 !big | Energetic Alloy and an Ender Pearl.
+        redstone_alloy_ingot x4 =&aAlloys | Redstone and copper.
+        conductive_alloy_ingot x4 | Iron and copper.
+        energetic_alloy_ingot x4 | Conductive Alloy, gold and redstone.
+        vibrant_alloy_ingot x4 !big | Energetic Alloy, an Ender Pearl and glowstone.
         pulsating_alloy_ingot x4 | Iron and an Ender Pearl.
         dark_steel_ingot x4 !big | Iron, coal and obsidian.
-        soularium_ingot x4 | Gold and soul sand.
+        soularium_ingot x4 | Gold and soul sand, or soul soil.
         end_steel_ingot x4 !big | Dark steel, End Stone and obsidian.
         pulsating_crystal <^ | A diamond in Pulsating Alloy.
         vibrant_crystal | An emerald in Vibrant Alloy.
@@ -970,7 +969,7 @@ MI = ('modern_industrialization', '&7Modern Industrialization', 'modern_industri
         steel_packer | Puts parts together.
         steel_unpacker | Takes them apart.
         any extended_industrialization:steel_{alloy_smelter,canning_machine,brewery,honey_extractor,bending_machine,composter} @extended_industrialization:steel_alloy_smelter =More of steel | An Alloy Smelter saves much mixing.
-        any extended_industrialization:steam_farmer @extended_industrialization:steam_farmer | A field that reaps itself.
+        extended_industrialization:steam_farmer | A field that reaps itself.
         steam_quarry !big | A drill in it, steam, and ore comes up from nothing.
         any {copper,bronze,gold,steel,aluminum,stainless_steel,titanium}_drill @steel_drill =Drills | For a quarry. Better ones find better ore.
         large_steam_boiler !big | A house full of steam.

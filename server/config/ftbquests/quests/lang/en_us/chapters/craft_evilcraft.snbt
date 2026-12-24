@@ -1,0 +1,72 @@
+{
+	chapter.17DD2EECCBE43605.title: "&4EvilCraft"
+	quest.100D2B002FE10DB2.quest_desc: ["Takes a curse, or an enchantment, off a thing."]
+	quest.108CE2C88DCF04E0.quest_desc: ["Worse."]
+	quest.11709248D6EB8E78.quest_desc: ["A bowl."]
+	quest.1206564AE5EDFE1E.quest_desc: ["Flint and steel on it."]
+	quest.1345D556ED4AB8A3.quest_desc: ["It dries when it does not rain."]
+	quest.158D67B82390009D.quest_desc: ["Burns long."]
+	quest.15BD375F39E85367.quest_desc: ["An orb, full."]
+	quest.1692723F4FB76F9F.quest_desc: ["Turns it back to life."]
+	quest.177C58EBD63E9BDD.quest_desc: ["Takes much more from what it kills."]
+	quest.1A0F94442F08F070.quest_desc: ["More room for them."]
+	quest.1A0F94442F08F070.title: "Acceptors"
+	quest.1BA6DEFE878A83C0.quest_desc: ["Monsters walk on it, and bleed."]
+	quest.1C57B7D792221A8E.quest_desc: ["A pearl that comes back, and costs no health."]
+	quest.1C9304A761A66DA6.quest_desc: ["Mends your tools with blood."]
+	quest.1CCA8DF7DA62ECA7.quest_desc: ["Sticks and brushes, of many things."]
+	quest.1CCA8DF7DA62ECA7.title: "&4For yourself"
+	quest.1E0F0C6515DD8151.quest_desc: ["Water without an end."]
+	quest.1EE623E71D2CEC5B.quest_desc: ["Holds a spirit still."]
+	quest.328AE49061033E9C.quest_desc: ["Pushes them away."]
+	quest.3468C50996201C9C.quest_desc: ["Feeds plants, somehow."]
+	quest.3538089C74A4B76F.quest_desc: ["Run."]
+	quest.39AC512DDF8B9B4C.quest_desc: ["A Dark Gem, soaked."]
+	quest.39AC512DDF8B9B4C.title: "&4Dark power"
+	quest.39FED8045132D877.quest_desc: ["An old altar takes the weather. With blood you make your own."]
+	quest.39FED8045132D877.title: "The Accumulator"
+	quest.3B04C32E1E98DC75.quest_desc: ["Rain, and more."]
+	quest.3C65569C52249DD8.quest_desc: ["Holds blood, or anything. The more tanks you craft into one, the larger it is."]
+	quest.3E53EF54F807D9E5.quest_desc: ["A land in a bottle."]
+	quest.5119E570A3215485.quest_desc: ["Power, turned inside out."]
+	quest.51C07199A67C4E6D.quest_desc: ["Digs well. They hear it."]
+	quest.51FDD1D72ADD8546.quest_desc: ["An orb, empty."]
+	quest.52ED8743FD1B3523.quest_desc: ["It grows by itself, and is not pleased."]
+	quest.52ED8743FD1B3523.title: "Undead tree"
+	quest.53F639CED348452B.quest_desc: ["With a storm in it."]
+	quest.54F04FB29F877F2B.quest_desc: ["Heals you, for blood."]
+	quest.554235C0FDFE692F.quest_desc: ["Cut yourself, if you must."]
+	quest.55C558E3F1BE7ED8.quest_desc: ["Spirits come for you. You wanted that."]
+	quest.57612B96261325E8.quest_desc: ["And locks it up."]
+	quest.584085DAC3CC5985.quest_desc: ["Fly on blood. What it is made of matters."]
+	quest.584D5DA3B6414135.quest_desc: ["A blook."]
+	quest.58CF7834F784B23E.quest_desc: ["The book of the mod. It wants to be read."]
+	quest.58CF7834F784B23E.title: "&4Blood"
+	quest.58FD29833C43B1A1.quest_desc: ["Pushes everything away."]
+	quest.5B35832A5C409ADC.quest_desc: ["Pulls things to you."]
+	quest.5B733A3E981CC648.quest_desc: ["Soaked over and over."]
+	quest.5B733A3E981CC648.title: "Bowls"
+	quest.5F735A69A03AA2EB.quest_desc: ["Cooks it, and out falls what it once dropped."]
+	quest.7016246CBEA9AC35.quest_desc: ["Gives you a potion, as long as it lasts."]
+	quest.71A531099660266E.quest_desc: ["Fills when you kill something, or when you let it bite you."]
+	quest.71ED479FDFF0E6D6.quest_desc: ["A workshop and a chest in your hand."]
+	quest.72548E41379D8801.quest_desc: ["Not for you. Feed it to something else."]
+	quest.7408911034AEA3A9.quest_desc: ["Throw it."]
+	quest.745F4849C5E1C4D3.quest_desc: ["With the chest of the End."]
+	quest.753330CA8FEBC181.quest_desc: ["A very large one."]
+	quest.75EE738624D222A2.quest_desc: ["Drinks more of it."]
+	quest.76F8E83641C3F19D.quest_desc: ["They fight for you now."]
+	quest.776C2C1E8801B3C8.quest_desc: ["Pain and sorrow."]
+	quest.7C6074FB204DFEE8.quest_desc: ["For the next one."]
+	quest.7D8D49A0BF35218A.quest_desc: ["From a dark ore deep down. All of this runs on blood. Not yours, if you are careful."]
+	quest.7D8D49A0BF35218A.title: "&4EvilCraft"
+	quest.7DBA65ECC3B7D0DE.quest_desc: ["Carries weather."]
+	quest.7DBA65ECC3B7D0DE.title: "&4Storm and spirits"
+	quest.7DED80F14C773478.quest_desc: ["The heart of a machine."]
+	quest.7DEF62A492323A4A.quest_desc: ["Drinks up the blood on the floor."]
+	quest.7E98FA54F76AD33F.quest_desc: ["Soaks things in blood."]
+	quest.7EA5322ED4D9D139.quest_desc: ["Two cups with the same blood in them."]
+	quest.7EF5BABA53C62FEA.quest_desc: ["Run, jump and climb."]
+	quest.7F79A943CEF94523.quest_desc: ["Upgrades: larger, faster, thriftier."]
+	quest.7F79A943CEF94523.title: "Promises"
+}

@@ -1,0 +1,265 @@
+{
+	autofocus_id: "5C757BAD703E4EAF"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_waystones"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "waystones:warp_stone" }
+	id: "7D865F0551543B2B"
+	order_index: 55
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "waystones:waystone" }
+			id: "5C757BAD703E4EAF"
+			rewards: [
+				{ id: "1A248040479F52DC", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "5B9030745A2D05AE", item: { components: { "ftbfiltersystem:filter": "or(item(waystones:waystone)item(waystones:mossy_waystone)item(waystones:sandy_waystone)item(waystones:blackstone_waystone)item(waystones:deepslate_waystone)item(waystones:end_stone_waystone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C757BAD703E4EAF"]
+			id: "795DB26BE6B919E0"
+			rewards: [
+				{ id: "5DB8AD9373D89F9D", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 4L, id: "35656CA25D47322E", item: { count: 1, id: "waystones:warp_dust" }, type: "item" }
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["795DB26BE6B919E0"]
+			id: "39EF507527D326A8"
+			rewards: [
+				{ id: "7A105DEE46A0FDA3", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7A9DC45E83491087", item: { count: 1, id: "waystones:warp_scroll" }, type: "item" }
+			]
+			x: -3.75d
+			y: -3.1d
+		}
+		{
+			dependencies: ["795DB26BE6B919E0"]
+			id: "123885DC17A94901"
+			rewards: [
+				{ id: "12606A4FC9EC3259", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3C2676C30AB7ED5E", item: { count: 1, id: "waystones:return_scroll" }, type: "item" }
+			]
+			x: -2.25d
+			y: -3.1d
+		}
+		{
+			dependencies: ["795DB26BE6B919E0"]
+			id: "599CE35CF57C69DF"
+			rewards: [
+				{ id: "751F86AB1088017E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "34D6E2E35AA54E77", item: { count: 1, id: "waystones:bound_scroll" }, type: "item" }
+			]
+			x: -0.75d
+			y: -3.1d
+		}
+		{
+			dependencies: ["795DB26BE6B919E0"]
+			id: "331F30CE2ECCDEFA"
+			rewards: [
+				{ id: "1779AF4960F19AE8", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "158BB6CD14985401", item: { count: 1, id: "waystones:warp_stone" }, type: "item" }
+			]
+			x: 2.25d
+			y: -3.1d
+		}
+		{
+			dependencies: ["795DB26BE6B919E0"]
+			id: "32DB6FF0EBE8A51F"
+			rewards: [
+				{ id: "7EE11DD5CAA93470", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 2L, id: "3C0DA36816D807A3", item: { count: 1, id: "waystones:warp_plate" }, type: "item" }
+			]
+			x: -2.25d
+			y: -4.4d
+		}
+		{
+			dependencies: ["331F30CE2ECCDEFA"]
+			id: "7E950D9F9E34B295"
+			rewards: [
+				{ id: "3DF356FEC10A6D06", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "59480653C06611C1", item: { count: 1, id: "waystones:attuned_shard" }, type: "item" }
+			]
+			x: 0.75d
+			y: -4.7d
+		}
+		{
+			dependencies: ["331F30CE2ECCDEFA"]
+			icon: { id: "waystones:black_sharestone" }
+			id: "761C8CF8746EBF28"
+			rewards: [
+				{ id: "3A33B7EF2990257B", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "36DECCA4B9DA42FB", item: { components: { "ftbfiltersystem:filter": "item_tag(waystones:sharestones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.25d
+			y: -4.7d
+		}
+		{
+			dependencies: ["331F30CE2ECCDEFA"]
+			icon: { id: "waystones:black_portstone" }
+			id: "1DC688533189D51E"
+			rewards: [
+				{ count: 8, id: "5B75CB6E38F0A7C3", item: { count: 1, id: "waystones:warp_dust" }, type: "item" }
+				{ id: "5F16530F22BBDBF1", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "33938E95A3501EF2", item: { components: { "ftbfiltersystem:filter": "or(item(waystones:black_portstone)item(waystones:white_portstone)item(waystones:red_portstone)item(waystones:blue_portstone)item(waystones:green_portstone)item(waystones:yellow_portstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.75d
+			y: -4.7d
+		}
+		{
+			dependencies: ["5C757BAD703E4EAF"]
+			icon: { id: "tempad:tempad" }
+			id: "11D1BAEC7377AABA"
+			rewards: [
+				{ id: "51E6360A1555DB36", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "76D23CB5D80C495C", item: { components: { "ftbfiltersystem:filter": "or(item(tempad:tempad)item(tempad:time_twister))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["11D1BAEC7377AABA"]
+			icon: { id: "tempad:timedoor_projector" }
+			id: "7760F67CD1E18C53"
+			rewards: [
+				{ id: "7F463F6C01A7709E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3F2DAD9DD43F0CD2", item: { components: { "ftbfiltersystem:filter": "or(item(tempad:chronomark)item(tempad:timedoor_projector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.25d
+			y: 3.1d
+		}
+		{
+			dependencies: ["11D1BAEC7377AABA"]
+			id: "30BC2A896F90C044"
+			rewards: [
+				{ id: "5A6DB5CB278C5732", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "749381C666C33C87", item: { count: 1, id: "ironjetpacks:strap" }, type: "item" }
+			]
+			x: -0.75d
+			y: 3.1d
+		}
+		{
+			dependencies: ["11D1BAEC7377AABA"]
+			id: "5EB0EED7C897AEFD"
+			rewards: [
+				{ id: "7B1FA298B9E4E59C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "3D06BA83D4CAA6F6", item: { count: 1, id: "ironjetpacks:thruster" }, type: "item" }
+			]
+			x: -3.75d
+			y: 3.1d
+		}
+		{
+			dependencies: ["5EB0EED7C897AEFD"]
+			id: "1CDD402BCAFB3132"
+			rewards: [
+				{ id: "38C645B412449F4A", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "30CBA295ECBA92DB", item: { count: 1, id: "ironjetpacks:jetpack" }, type: "item" }
+			]
+			x: -3.75d
+			y: 4.7d
+		}
+		{
+			dependencies: ["11D1BAEC7377AABA"]
+			icon: { id: "elevatorid:elevator_white" }
+			id: "1E09C4C87ACEA782"
+			rewards: [
+				{ id: "1D92C68A7EDB6E05", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "3F342B885F2298E9", item: { components: { "ftbfiltersystem:filter": "or(item(elevatorid:elevator_white)item_tag(elevatorid:elevators))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.75d
+			y: 3.1d
+		}
+		{
+			dependencies: ["11D1BAEC7377AABA"]
+			icon: { id: "naturescompass:naturescompass" }
+			id: "5C51C9FAC27EBEA7"
+			rewards: [
+				{ id: "7E1A660F3996ABB6", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7FA13DAA1F6D8B74", item: { components: { "ftbfiltersystem:filter": "or(item(explorerscompass:explorerscompass)item(naturescompass:naturescompass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.0d
+			y: 3.1d
+		}
+		{
+			dependencies: ["5C51C9FAC27EBEA7"]
+			icon: { id: "comforts:sleeping_bag_red" }
+			id: "35A49BF873B16FC9"
+			rewards: [
+				{ id: "798A4ECED4B39F4B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5FAEEAE18B31A7E3", item: { components: { "ftbfiltersystem:filter": "or(item_tag(comforts:sleeping_bags)item(comforts:sleeping_bag_red))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.25d
+			y: 4.7d
+		}
+		{
+			dependencies: ["5C51C9FAC27EBEA7"]
+			icon: { id: "comforts:hammock_red" }
+			id: "3A33290C267277B9"
+			rewards: [
+				{ count: 1, id: "56D3117AED5EA89C", item: { count: 1, id: "ironjetpacks:strap" }, type: "item" }
+				{ id: "1C043A5308676D2F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "394DE6D73282D151", item: { components: { "ftbfiltersystem:filter": "or(item_tag(comforts:hammocks)item(comforts:hammock_red))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.75d
+			y: 4.7d
+		}
+	]
+}

@@ -1,0 +1,185 @@
+{
+	autofocus_id: "58DEC821DA96DC0A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_auroral"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "auroral:aurora_shard" }
+	id: "1A4AECBE879F8870"
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			id: "58DEC821DA96DC0A"
+			rewards: [
+				{ id: "5AD0A019CED6ECEE", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "373B6271CC04598F", item: { count: 1, id: "auroral:aurora_shard" }, type: "item" }
+			]
+			x: 0.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58DEC821DA96DC0A"]
+			id: "1454BA3535E67E4F"
+			rewards: [
+				{ id: "7B9CDE5502B42DAF", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "1EA5DE0C24BEFE8D", item: { count: 1, id: "auroral:aurora_bloom" }, type: "item" }
+			]
+			x: 3.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1454BA3535E67E4F"]
+			id: "704F2A8F911C0923"
+			rewards: [
+				{ id: "718D1091B7C02B1D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1A946F3975602C34", item: { count: 1, id: "auroral:glow_leek" }, type: "item" }
+			]
+			x: 5.4d
+			y: -1.5d
+		}
+		{
+			dependencies: ["704F2A8F911C0923"]
+			id: "1152D4CA786FA24A"
+			rewards: [
+				{ id: "56F77971D3B10B46", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "12EAE1028F49FAE8", item: { count: 1, id: "auroral:candied_glow_leek" }, type: "item" }
+			]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1454BA3535E67E4F"]
+			icon: { id: "auroral:hot_cocoa" }
+			id: "769DBFE390CE5268"
+			rewards: [
+				{ id: "57B85C1923C70759", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "10C3876FC32DCDDA", item: { components: { "ftbfiltersystem:filter": "or(item(auroral:hot_cocoa)item(auroral:frosted_cookies)item(auroral:roasted_snowball)item(auroral:sugared_roasted_snowball))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1454BA3535E67E4F"]
+			id: "5266CBECFB846685"
+			rewards: [
+				{ id: "106EAC1A7D52CB4D", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "30F3BBA42725730B", item: { count: 1, id: "auroral:cold_brewing_stand" }, type: "item" }
+			]
+			x: 5.4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5266CBECFB846685"]
+			id: "39B24C936B558B50"
+			rewards: [
+				{ count: 2, id: "5EB904DB56E28788", item: { count: 1, id: "auroral:hot_cocoa" }, type: "item" }
+				{ id: "5BD39A19C36634F7", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "34F164AE0127C93E", item: { count: 1, id: "auroral:aurora_ender_shard" }, type: "item" }
+			]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["58DEC821DA96DC0A"]
+			id: "708D8F9F5647538C"
+			rewards: [
+				{ id: "3E398EB69F73BD18", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "52EEC230CBADF1E6", item: { count: 1, id: "auroral:unrefined_shimmersteel" }, type: "item" }
+			]
+			x: -2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["708D8F9F5647538C"]
+			id: "157DFE4B8E39DD08"
+			rewards: [
+				{ id: "52BC61A4F25FE55A", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 2L, id: "5EEA5E058C4BB3EB", item: { count: 1, id: "auroral:shimmersteel_ingot" }, type: "item" }
+			]
+			x: -3.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["157DFE4B8E39DD08"]
+			id: "7AF858872E1F867D"
+			rewards: [
+				{ id: "37CF6F96F4D22A52", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "53D5F0CD18BECEDF", item: { count: 1, id: "auroral:shimmersteel_upgrade_smithing_template" }, type: "item" }
+			]
+			x: -5.4d
+			y: -0.75d
+		}
+		{
+			dependencies: ["7AF858872E1F867D"]
+			icon: { id: "auroral:shimmersteel_sword" }
+			id: "7FDBBBC37EEAE410"
+			rewards: [
+				{ id: "1F98A6FDAC4CBE38", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "3613EFD249EA9AA3", item: { components: { "ftbfiltersystem:filter": "or(item(auroral:shimmersteel_sword)item(auroral:shimmersteel_pickaxe)item(auroral:shimmersteel_axe)item(auroral:shimmersteel_shovel)item(auroral:shimmersteel_hoe)item(auroral:shimmersteel_bow)item(auroral:shimmer_spear))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["157DFE4B8E39DD08"]
+			id: "7EEEA9029E9E9513"
+			rewards: [
+				{ id: "16F007F2FC0FEDE9", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 2L, id: "5A7D0602DE540E17", item: { count: 1, id: "auroral:shimmerweave_fabric" }, type: "item" }
+			]
+			x: -5.4d
+			y: 0.75d
+		}
+		{
+			dependencies: ["7EEEA9029E9E9513"]
+			icon: { id: "auroral:shimmerweave_skates" }
+			id: "10C4A2A6840EA6FA"
+			rewards: [
+				{ count: 2, id: "3B08CF09014DCC26", item: { count: 1, id: "auroral:shimmerweave_fabric" }, type: "item" }
+				{ id: "58E15B4D39D17B48", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "78082A76F65A0E18", item: { components: { "ftbfiltersystem:filter": "or(item(auroral:shimmerweave_goggles)item(auroral:shimmerweave_tunic)item(auroral:shimmerweave_leggings)item(auroral:shimmerweave_skates))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.0d
+			y: 0.75d
+		}
+	]
+}

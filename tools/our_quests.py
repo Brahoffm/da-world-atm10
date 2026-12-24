@@ -181,7 +181,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         x, y, needs, want, xp, gifts, name, text = q[:8]; look = q[8] if len(q) > 8 else ''; icon = q[9] if len(q) > 9 else None; assert all(n in Q for n in needs), k; assert (x, y) not in spots, ('two in one place', k); spots.add((x, y))
         u = new(k); c.append('\t\t{')
         if needs: c.append('\t\t\tdependencies: [' + ' '.join(f'"{uid(P + n)}"' for n in needs) + ']')
-        if any(abs(Q[n][1] - y) > 5 or abs(Q[n][0] - x) > 9 for n in needs): c.append('\t\t\thide_dependency_lines: true')
+        if not mod.startswith('craft_') and any(abs(Q[n][1] - y) > 5 or abs(Q[n][0] - x) > 9 for n in needs): c.append('\t\t\thide_dependency_lines: true')
         if icon: c.append(f'\t\t\ticon: {{ id: "{item(icon)}" }}')
         c.append(f'\t\t\tid: "{u}"'); c.append('\t\t\trewards: [')
         for n, (i, count) in enumerate(gifts): c.append(f'\t\t\t\t{{ count: {count}, id: "{new(k + "/gift" + str(n))}", item: {stack(i)}, type: "item" }}')

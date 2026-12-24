@@ -1,0 +1,48 @@
+{
+	chapter.546E44C691893365.title: "&6Steve's Carts"
+	quest.1016712CE0A977B2.quest_desc: ["Send it another way."]
+	quest.10A9B56C08B71908.quest_desc: ["For everything cleverer."]
+	quest.17335F808ACAF1C8.quest_desc: ["It goes."]
+	quest.17335F808ACAF1C8.title: "Coal engine"
+	quest.1B0C0F1D4C9D6F17.quest_desc: ["Sows and reaps along the line."]
+	quest.1B0C0F1D4C9D6F17.title: "Farmer"
+	quest.1C1D2CDD073032A7.quest_desc: ["It carries."]
+	quest.1C1D2CDD073032A7.title: "Chests"
+	quest.1E3B755A2C517032.quest_desc: ["Build a cart out of modules, and send it off to work."]
+	quest.1E3B755A2C517032.title: "&6Steve's Carts"
+	quest.30816F49E01FCCCD.quest_desc: ["Under it."]
+	quest.30816F49E01FCCCD.title: "Wheels"
+	quest.3469B9B1F496A2A3.quest_desc: ["Craft, smelt or milk as it goes."]
+	quest.3469B9B1F496A2A3.title: "On board"
+	quest.37829E4AA88A64AF.quest_desc: ["For everything clever."]
+	quest.38683752197BC996.quest_desc: ["It goes for free."]
+	quest.38683752197BC996.title: "Solar engine"
+	quest.3A23615C0A46B089.quest_desc: ["The hull decides how much fits."]
+	quest.3A23615C0A46B089.title: "&6A cart"
+	quest.3B54D1CF15084A5C.quest_desc: ["Water and bone meal."]
+	quest.3B54D1CF15084A5C.title: "For the field"
+	quest.3F1A45C551C1D583.quest_desc: ["It defends itself."]
+	quest.3F1A45C551C1D583.title: "Shooter"
+	quest.50C79334FF1CE8BE.quest_desc: ["It carries liquid."]
+	quest.50C79334FF1CE8BE.title: "Tanks"
+	quest.54F4DD38E36344AE.quest_desc: ["Loads and unloads at the station."]
+	quest.59256B6771D0322E.quest_desc: ["It stops here, until it is done."]
+	quest.59292F307F62D131.quest_desc: ["The best metal."]
+	quest.5E3D6DD8B5F0B3FD.quest_desc: ["Shares things out."]
+	quest.5ED9DE8885F1A3BC.quest_desc: ["Switches modules as it passes."]
+	quest.72B2910E3F358E4B.quest_desc: ["It lays its own track."]
+	quest.72B2910E3F358E4B.title: "Railer"
+	quest.740C391AC09B8E24.quest_desc: ["Nothing stays lying."]
+	quest.740C391AC09B8E24.title: "Cleaner"
+	quest.766AF584DFD1D6F7.quest_desc: ["A miner on wheels."]
+	quest.766AF584DFD1D6F7.title: "&6Work"
+	quest.767E76A467D21CE0.quest_desc: ["Stabilised, and smelted."]
+	quest.7719F6B4E30C9C9C.quest_desc: ["Bridges, torches, and clearing up."]
+	quest.7719F6B4E30C9C9C.title: "Road works"
+	quest.7A9EF36058EA24E7.quest_desc: ["It carries you."]
+	quest.7AC06F4B4917196B.quest_desc: ["Set them on the assembler. One lets you change a cart you have."]
+	quest.7AC06F4B4917196B.title: "Assembler upgrades"
+	quest.7B0FEDAC2A91DD2E.quest_desc: ["The same for liquids."]
+	quest.7E28E48166B2865F.quest_desc: ["Fells, and plants again."]
+	quest.7E28E48166B2865F.title: "Woodcutter"
+}

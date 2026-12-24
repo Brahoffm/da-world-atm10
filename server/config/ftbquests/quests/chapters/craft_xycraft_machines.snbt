@@ -1,0 +1,382 @@
+{
+	autofocus_id: "7683C64A690BC799"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_xycraft_machines"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "xycraft_machines:fabricator" }
+	id: "5BC940AF22C2A805"
+	order_index: 36
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7683C64A690BC799"
+			rewards: [
+				{ id: "552A03B0B2821D1B", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "5EB0B251814512C1", item: { count: 1, id: "xycraft_machines:aluminum_wrench" }, type: "item" }
+			]
+			x: -1.17d
+			y: 0.75d
+		}
+		{
+			dependencies: ["7683C64A690BC799"]
+			id: "39B264942800EF4C"
+			rewards: [
+				{ id: "38C38B22C612ED56", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5F04820D83FB4557", item: { count: 1, id: "xycraft_machines:stake" }, type: "item" }
+			]
+			x: -4.17d
+			y: -0.75d
+		}
+		{
+			dependencies: ["39B264942800EF4C"]
+			id: "700ACD4DFB79F690"
+			rewards: [
+				{ id: "5BE31FB2049BA3D3", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "5862ED30098031D5", item: { count: 1, id: "xycraft_machines:resin_ball" }, type: "item" }
+			]
+			x: -7.92d
+			y: -2.35d
+		}
+		{
+			dependencies: ["700ACD4DFB79F690"]
+			id: "37D7EFEF6D150B96"
+			rewards: [
+				{ id: "1C91DA0FB4F382FA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7CC65C945618DBFD", item: { count: 1, id: "xycraft_machines:resin_block" }, type: "item" }
+			]
+			x: -7.92d
+			y: -3.95d
+		}
+		{
+			dependencies: ["39B264942800EF4C"]
+			id: "78B760E378E4AE72"
+			rewards: [
+				{ id: "1756702AC337998C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "3EB889178066DF48", item: { count: 1, id: "xycraft_machines:polymer_resin" }, type: "item" }
+			]
+			x: -6.42d
+			y: -2.35d
+		}
+		{
+			dependencies: ["39B264942800EF4C"]
+			id: "128061C83DCB41E1"
+			rewards: [
+				{ id: "33706F6295E596AE", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "511536C41FE1EB49", item: { count: 1, id: "xycraft_machines:foil" }, type: "item" }
+			]
+			x: -4.92d
+			y: -2.35d
+		}
+		{
+			dependencies: ["39B264942800EF4C"]
+			id: "53D29737AF7F4D3A"
+			rewards: [
+				{ id: "70908A356285248C", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "7352E47CB6AAB7E9", item: { count: 1, id: "xycraft_machines:machine_base" }, type: "item" }
+			]
+			x: -1.92d
+			y: -2.35d
+		}
+		{
+			dependencies: ["53D29737AF7F4D3A"]
+			id: "79B2CF2A91A6EC26"
+			rewards: [
+				{ id: "56E3F52324DB54D3", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "55DE606EBD0BAB11", item: { count: 1, id: "xycraft_machines:charger" }, type: "item" }
+			]
+			x: -3.42d
+			y: -3.95d
+		}
+		{
+			dependencies: ["53D29737AF7F4D3A"]
+			id: "100564F9126FD049"
+			rewards: [
+				{ id: "7AF113E56F4ACCAC", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "398540E1103AB366", item: { count: 1, id: "xycraft_machines:flare_rod" }, type: "item" }
+			]
+			x: -1.92d
+			y: -3.95d
+		}
+		{
+			dependencies: ["53D29737AF7F4D3A"]
+			icon: { id: "xycraft_machines:light_field" }
+			id: "79DE2FF7877104DE"
+			rewards: [
+				{ id: "318CDCB679EF0536", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5241912D218F12EC", item: { components: { "ftbfiltersystem:filter": "or(item(xycraft_machines:light_field)item(xycraft_machines:illumination_field))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -0.42d
+			y: -3.95d
+		}
+		{
+			dependencies: ["53D29737AF7F4D3A"]
+			id: "139B4452596EF652"
+			rewards: [
+				{ count: 8, id: "34772083E5D3E75E", item: { count: 1, id: "xycraft_machines:resin_ball" }, type: "item" }
+				{ id: "3170BAA7C3414087", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3C789D529BBDD4E8", item: { count: 1, id: "xycraft_machines:ignition_plate" }, type: "item" }
+			]
+			x: -1.92d
+			y: -5.25d
+		}
+		{
+			dependencies: ["53D29737AF7F4D3A"]
+			id: "3D32DC67D6A866CA"
+			rewards: [
+				{ id: "77BDC530E67EDB94", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "1C6BF8EA1A0487B8", item: { count: 1, id: "xycraft_machines:extractor" }, type: "item" }
+			]
+			x: 1.83d
+			y: -2.35d
+		}
+		{
+			dependencies: ["3D32DC67D6A866CA"]
+			id: "705937F97B54E61A"
+			rewards: [
+				{ id: "5B24598C51354ADA", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7A9DD5540377F1A4", item: { count: 1, id: "xycraft_machines:hydro_pump" }, type: "item" }
+			]
+			x: 3.42d
+			y: -2.35d
+		}
+		{
+			dependencies: ["705937F97B54E61A"]
+			id: "7A57C709252AD1E4"
+			rewards: [
+				{ id: "51664D2A1BE5933F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "18D8AA9536CB305C", item: { count: 1, id: "xycraft_machines:collector" }, type: "item" }
+			]
+			x: 5.03d
+			y: -5.35d
+		}
+		{
+			dependencies: ["705937F97B54E61A"]
+			id: "7D97FBDC2A93C93B"
+			rewards: [
+				{ id: "1B4473B067209827", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "122CFECF1ADB9315", item: { count: 1, id: "xycraft_machines:planter" }, type: "item" }
+			]
+			x: 5.03d
+			y: -3.85d
+		}
+		{
+			dependencies: ["705937F97B54E61A"]
+			id: "7235ADF541EE3E5E"
+			rewards: [
+				{ id: "7891FD4F15B695DB", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5E901EB5A3CCA9C4", item: { count: 1, id: "xycraft_machines:fabricator" }, type: "item" }
+			]
+			x: 5.03d
+			y: -0.85d
+		}
+		{
+			dependencies: ["7235ADF541EE3E5E"]
+			id: "53BF302C3F1EEFF1"
+			rewards: [
+				{ id: "7BA5F8A5029CBB7C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "506CCA1BE9E2132E", item: { count: 1, id: "xycraft_machines:isolator" }, type: "item" }
+			]
+			x: 6.63d
+			y: -2.35d
+		}
+		{
+			dependencies: ["7235ADF541EE3E5E"]
+			id: "3493B680EB153177"
+			rewards: [
+				{ id: "71D7796800194BFA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "196EDDE65B8B93C2", item: { count: 1, id: "xycraft_machines:buffer" }, type: "item" }
+			]
+			x: 6.63d
+			y: -0.85d
+		}
+		{
+			dependencies: ["7235ADF541EE3E5E"]
+			id: "7D5CECBCF0D3D241"
+			rewards: [
+				{ id: "3D877B4533622708", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1F892927E42455A0", item: { count: 1, id: "xycraft_machines:void_container" }, type: "item" }
+			]
+			x: 6.63d
+			y: 0.65d
+		}
+		{
+			dependencies: ["7235ADF541EE3E5E"]
+			id: "70BCED9CE52C2B0A"
+			rewards: [
+				{ id: "7BEA9B19C790864D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1560EB8E0D2AF861", item: { count: 1, id: "xycraft_machines:fluid_void" }, type: "item" }
+			]
+			x: 7.92d
+			y: -1.6d
+		}
+		{
+			dependencies: ["7235ADF541EE3E5E"]
+			id: "378CC73EEF584653"
+			rewards: [
+				{ count: 8, id: "3F96CB6259D2BD64", item: { count: 1, id: "xycraft_machines:foil" }, type: "item" }
+				{ id: "59AE44490135F7A8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "76E8CD40086341D4", item: { count: 1, id: "xycraft_machines:soaryn_box" }, type: "item" }
+			]
+			x: 7.92d
+			y: -0.1d
+		}
+		{
+			dependencies: ["53D29737AF7F4D3A"]
+			id: "3EAC62BCE9A5B5D6"
+			rewards: [
+				{ id: "5A7FB1A54125EB8F", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "135261EC5207CBA8", item: { count: 1, id: "xycraft_machines:valve" }, type: "item" }
+			]
+			x: 1.83d
+			y: 2.15d
+		}
+		{
+			dependencies: ["3EAC62BCE9A5B5D6"]
+			id: "153B530F5D0E2E7A"
+			rewards: [
+				{ id: "1E48D6E1BBF60748", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ count: 4L, id: "16CCFCEAF765FA55", item: { count: 1, id: "xycraft_machines:port_fluid" }, type: "item" }
+			]
+			x: 0.33d
+			y: 3.75d
+		}
+		{
+			dependencies: ["3EAC62BCE9A5B5D6"]
+			id: "513E9B1C5D182834"
+			rewards: [
+				{ id: "7D0DF7D4D87E20F6", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ count: 4L, id: "3CEE2FA9CA7B08B9", item: { count: 1, id: "xycraft_machines:port_item" }, type: "item" }
+			]
+			x: 1.83d
+			y: 3.75d
+		}
+		{
+			dependencies: ["3EAC62BCE9A5B5D6"]
+			id: "16D0D03C33D6663A"
+			rewards: [
+				{ id: "10DB3F4C7B02AF05", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ count: 4L, id: "52321E5A43A182E4", item: { count: 1, id: "xycraft_machines:port_energy" }, type: "item" }
+			]
+			x: -1.17d
+			y: 3.75d
+		}
+		{
+			dependencies: ["3EAC62BCE9A5B5D6"]
+			id: "72E616B7F2E05B93"
+			rewards: [
+				{ id: "36019072EA7B2F16", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ count: 4L, id: "3F0C36BB7AFC62B7", item: { count: 1, id: "xycraft_machines:port_chemical" }, type: "item" }
+			]
+			x: 3.33d
+			y: 3.75d
+		}
+		{
+			dependencies: ["16D0D03C33D6663A"]
+			id: "755039BFA08F1540"
+			rewards: [
+				{ id: "51F74048AA79A182", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ count: 6L, id: "15D1C49EA3D5B266", item: { count: 1, id: "xycraft_machines:pipe_energy" }, type: "item" }
+			]
+			x: -1.17d
+			y: 5.35d
+		}
+		{
+			dependencies: ["3EAC62BCE9A5B5D6"]
+			id: "3DBDB49B2D66B992"
+			rewards: [
+				{ id: "583EEFB16759FFA9", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7C542F44022D23DC", item: { count: 1, id: "xycraft_machines:hover_pylon" }, type: "item" }
+			]
+			x: 4.83d
+			y: 3.75d
+		}
+		{
+			dependencies: ["3DBDB49B2D66B992"]
+			id: "7D128EFDF587803C"
+			rewards: [
+				{ count: 4, id: "5022DF2EDFC71153", item: { count: 1, id: "xycraft_machines:port_item" }, type: "item" }
+				{ id: "1952E99EA5C8F809", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "176A6C135F04A5A3", item: { count: 1, id: "xycraft_machines:hover_pack" }, type: "item" }
+			]
+			x: 4.83d
+			y: 5.35d
+		}
+	]
+}

@@ -1,0 +1,535 @@
+{
+	autofocus_id: "376337E7D9B5BB88"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_modularrouters"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "modularrouters:modular_router" }
+	id: "5E06596C36B436E1"
+	order_index: 49
+	quest_links: [ ]
+	quests: [
+		{
+			id: "376337E7D9B5BB88"
+			rewards: [
+				{ id: "3A5BE097912C2D82", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "166B10E21B0AE35A", item: { count: 1, id: "minecraft:hopper" }, type: "item" }
+			]
+			x: -1.77d
+			y: 3.65d
+		}
+		{
+			dependencies: ["376337E7D9B5BB88"]
+			id: "598A0E51644FC5D3"
+			rewards: [
+				{ id: "7594474CBECFB1D5", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5900BC873E111D58", item: { count: 1, id: "modularrouters:modular_router" }, type: "item" }
+			]
+			x: 1.98d
+			y: 3.65d
+		}
+		{
+			dependencies: ["598A0E51644FC5D3"]
+			id: "17E0FDF6CB2A5BB6"
+			rewards: [
+				{ id: "38FBD428E67074BF", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 2L, id: "5F102777032E056F", item: { count: 1, id: "modularrouters:blank_module" }, type: "item" }
+			]
+			x: 1.23d
+			y: 2.05d
+		}
+		{
+			dependencies: ["598A0E51644FC5D3"]
+			id: "110A5C0795B1D97D"
+			rewards: [
+				{ id: "1A265D80D89106DD", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 2L, id: "12340BB7306F1684", item: { count: 1, id: "modularrouters:blank_upgrade" }, type: "item" }
+			]
+			x: 4.97d
+			y: 2.05d
+		}
+		{
+			dependencies: ["17E0FDF6CB2A5BB6"]
+			icon: { id: "modularrouters:puller_module_1" }
+			id: "362F7E3E799B2042"
+			rewards: [
+				{ id: "555EF566BFA2FB9A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7524828513514E15", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:puller_module_1)item(modularrouters:puller_module_2)item(modularrouters:vacuum_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.48d
+			y: 0.45d
+		}
+		{
+			dependencies: ["362F7E3E799B2042"]
+			icon: { id: "modularrouters:sender_module_3" }
+			id: "7AC4C330AD184346"
+			rewards: [
+				{ id: "5C89B6F8A39B0554", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "76EC58B9D84B15B8", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:sender_module_1)item(modularrouters:sender_module_2)item(modularrouters:sender_module_3)item(modularrouters:distributor_module)item(modularrouters:player_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.48d
+			y: -1.15d
+		}
+		{
+			dependencies: ["17E0FDF6CB2A5BB6"]
+			icon: { id: "modularrouters:extruder_module_1" }
+			id: "16D4636CDEE93D22"
+			rewards: [
+				{ id: "3A737F4AC89777F7", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5627007D673081B3", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:breaker_module)item(modularrouters:placer_module)item(modularrouters:extruder_module_1)item(modularrouters:activator_module)item(modularrouters:flinger_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.02d
+			y: 0.45d
+		}
+		{
+			dependencies: ["17E0FDF6CB2A5BB6"]
+			icon: { id: "modularrouters:fluid_module" }
+			id: "7515A4DABD3C5261"
+			rewards: [
+				{ id: "399015719D10EFFF", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7679082B903F51A8", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:fluid_module)item(modularrouters:energy_output_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.48d
+			y: 0.45d
+		}
+		{
+			dependencies: ["110A5C0795B1D97D"]
+			icon: { id: "modularrouters:speed_upgrade" }
+			id: "7D7210E5809963F0"
+			rewards: [
+				{ id: "5E605B7F7F4CF3DA", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3D2DC7A313B52B2D", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:speed_upgrade)item(modularrouters:stack_upgrade)item(modularrouters:redstone_augment))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.97d
+			y: 0.45d
+		}
+		{
+			dependencies: ["17E0FDF6CB2A5BB6"]
+			icon: { id: "modularrouters:bulk_item_filter" }
+			id: "7230A61F3E014728"
+			rewards: [
+				{ count: 4, id: "1133470C683AEA58", item: { count: 1, id: "modularrouters:blank_module" }, type: "item" }
+				{ id: "579318AE44F35D38", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "304AF08136D08AC8", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:bulk_item_filter)item(modularrouters:mod_filter)item(modularrouters:tag_filter)item(modularrouters:regex_filter)item(modularrouters:inspection_filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.98d
+			y: 0.45d
+		}
+		{
+			dependencies: ["376337E7D9B5BB88"]
+			icon: { id: "pipez:item_pipe" }
+			id: "1CDC983AB382C93F"
+			rewards: [
+				{ id: "57F3BD680BBBD92F", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 8L, id: "788116440FD6CA6C", item: { components: { "ftbfiltersystem:filter": "or(item(pipez:item_pipe)item(pipez:fluid_pipe)item(pipez:energy_pipe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.27d
+			y: 0.65d
+		}
+		{
+			dependencies: ["1CDC983AB382C93F"]
+			id: "18C2ED2695D7329C"
+			rewards: [
+				{ id: "323624530203A031", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "54582DBB0ADA4736", item: { count: 1, id: "pipez:universal_pipe" }, type: "item" }
+			]
+			x: -4.88d
+			y: -2.35d
+		}
+		{
+			dependencies: ["1CDC983AB382C93F"]
+			id: "5D451D27C6C69390"
+			rewards: [
+				{ id: "36CFB171869F1994", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "764055C788ABA87C", item: { count: 1, id: "pipez:wrench" }, type: "item" }
+			]
+			x: -4.88d
+			y: -0.85d
+		}
+		{
+			dependencies: ["1CDC983AB382C93F"]
+			icon: { id: "pipez:improved_upgrade" }
+			id: "1993321564801190"
+			rewards: [
+				{ id: "5A93D6C99A3BFC28", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3048D62B0B79D081", item: { components: { "ftbfiltersystem:filter": "or(item(pipez:basic_upgrade)item(pipez:improved_upgrade)item(pipez:advanced_upgrade)item(pipez:ultimate_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.88d
+			y: 0.65d
+		}
+		{
+			dependencies: ["1CDC983AB382C93F"]
+			id: "3E12EF6C08A0C049"
+			rewards: [
+				{ id: "57CC58D529CC0C8A", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "730E143BF339D62D", item: { count: 1, id: "pipez:infinity_upgrade" }, type: "item" }
+			]
+			x: -4.88d
+			y: 2.9d
+		}
+		{
+			dependencies: ["1CDC983AB382C93F"]
+			icon: { id: "moderndynamics:fluid_pipe" }
+			id: "3E707FBB113BD062"
+			rewards: [
+				{ id: "1D2BE8C288A091A3", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 8L, id: "1CC713B04FE38DC6", item: { components: { "ftbfiltersystem:filter": "or(item(moderndynamics:item_pipe)item(moderndynamics:fluid_pipe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.18d
+			y: -0.85d
+		}
+		{
+			dependencies: ["3E12EF6C08A0C049"]
+			icon: { id: "moderndynamics:extractor" }
+			id: "14663014B54DC9CB"
+			rewards: [
+				{ id: "1FC4D7D6D937B7EC", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7E5BDADAF714CE31", item: { components: { "ftbfiltersystem:filter": "or(item(moderndynamics:extractor)item(moderndynamics:attractor)item(moderndynamics:filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.47d
+			y: 2.15d
+		}
+		{
+			dependencies: ["3E12EF6C08A0C049"]
+			icon: { id: "moderndynamics:lv_cable" }
+			id: "5E931986BBFFCC1E"
+			rewards: [
+				{ count: 1, id: "11267960E46A1ED0", item: { count: 1, id: "pipez:basic_upgrade" }, type: "item" }
+				{ id: "52B7C633F74E7978", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3D125A75B4172203", item: { components: { "ftbfiltersystem:filter": "or(item(moderndynamics:lv_cable)item(moderndynamics:mv_cable)item(moderndynamics:hv_cable))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.47d
+			y: 3.65d
+		}
+		{
+			dependencies: ["598A0E51644FC5D3"]
+			id: "10AD02F41A0B5DE3"
+			rewards: [
+				{ id: "1A69F76C39930F69", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 4L, id: "5B947B214ACFAEF8", item: { count: 1, id: "laserio:logic_chip" }, type: "item" }
+			]
+			x: 4.22d
+			y: 4.4d
+		}
+		{
+			dependencies: ["10AD02F41A0B5DE3"]
+			id: "53077BBD7C0959BC"
+			rewards: [
+				{ id: "784885D4B29401A1", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3C4242B15E6C9B01", item: { count: 1, id: "laserio:laser_wrench" }, type: "item" }
+			]
+			x: 1.98d
+			y: 6.0d
+		}
+		{
+			dependencies: ["10AD02F41A0B5DE3"]
+			id: "3ACB306F322FB5B8"
+			rewards: [
+				{ id: "12FA2F8A00FD3E19", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 2L, id: "56F928A37A311EA7", item: { count: 1, id: "laserio:laser_node" }, type: "item" }
+			]
+			x: 3.48d
+			y: 6.0d
+		}
+		{
+			dependencies: ["10AD02F41A0B5DE3"]
+			id: "57FADE4F33548C18"
+			rewards: [
+				{ id: "568C796F96B2864A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7C888541EB839CE8", item: { count: 1, id: "laserio:laser_connector" }, type: "item" }
+			]
+			x: 6.47d
+			y: 6.0d
+		}
+		{
+			dependencies: ["57FADE4F33548C18"]
+			id: "5B5EEBA003C3BA1D"
+			rewards: [
+				{ id: "3F343A87F6331079", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "322DD3B52D59E52C", item: { count: 1, id: "laserio:laser_connector_advanced" }, type: "item" }
+			]
+			x: 6.47d
+			y: 7.6d
+		}
+		{
+			dependencies: ["10AD02F41A0B5DE3"]
+			icon: { id: "laserio:card_item" }
+			id: "337E1BB47477A175"
+			rewards: [
+				{ id: "76790FD68D080122", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "5450D65F244BEBC2", item: { components: { "ftbfiltersystem:filter": "or(item(laserio:card_item)item(laserio:card_fluid)item(laserio:card_energy)item(laserio:card_redstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.97d
+			y: 6.0d
+		}
+		{
+			dependencies: ["10AD02F41A0B5DE3"]
+			icon: { id: "laserio:filter_basic" }
+			id: "7D38F472FAF2A3B9"
+			rewards: [
+				{ id: "5E6BBA408BBBAE6D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3AD6C9B6308B5A03", item: { components: { "ftbfiltersystem:filter": "or(item(laserio:filter_basic)item(laserio:filter_count)item(laserio:filter_tag)item(laserio:filter_mod))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.73d
+			y: 7.3d
+		}
+		{
+			dependencies: ["10AD02F41A0B5DE3"]
+			icon: { id: "laserio:overclocker_card" }
+			id: "78340E24E5AC4D94"
+			rewards: [
+				{ count: 4, id: "38939DC481C224F6", item: { count: 1, id: "laserio:logic_chip" }, type: "item" }
+				{ id: "573987C18432DD21", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "326CD09A047CCF90", item: { components: { "ftbfiltersystem:filter": "or(item(laserio:overclocker_card)item(laserio:overclocker_node))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.22d
+			y: 7.3d
+		}
+		{
+			dependencies: ["18C2ED2695D7329C"]
+			id: "7E24F433D84AAD8A"
+			rewards: [
+				{ id: "119C634C784CAF12", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "52160B0E7382E5DC", item: { count: 1, id: "xnet:controller" }, type: "item" }
+			]
+			x: -2.62d
+			y: -3.1d
+		}
+		{
+			dependencies: ["7E24F433D84AAD8A"]
+			icon: { id: "xnet:netcable_blue" }
+			id: "35B1772F5F9ABC06"
+			rewards: [
+				{ id: "3F3AEEC3E1B5097A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "7F35F1100E247DAF", item: { components: { "ftbfiltersystem:filter": "or(item(xnet:netcable_blue)item(xnet:netcable_red)item(xnet:netcable_green)item(xnet:netcable_yellow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.38d
+			y: -4.7d
+		}
+		{
+			dependencies: ["7E24F433D84AAD8A"]
+			icon: { id: "xnet:connector_blue" }
+			id: "7CB4DFF6CAB41DAE"
+			rewards: [
+				{ id: "3200B6FEB374E05D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "7DB9AE64F1B55512", item: { components: { "ftbfiltersystem:filter": "or(item(xnet:connector_blue)item(xnet:connector_red)item(xnet:connector_green)item(xnet:connector_yellow)item(xnet:advanced_connector_blue))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.88d
+			y: -4.7d
+		}
+		{
+			dependencies: ["7E24F433D84AAD8A"]
+			id: "32DAB31A49307628"
+			rewards: [
+				{ id: "723C0A50DF049259", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5FAB82F585F5197A", item: { count: 1, id: "xnet:router" }, type: "item" }
+			]
+			x: -3.38d
+			y: -4.7d
+		}
+		{
+			dependencies: ["7E24F433D84AAD8A"]
+			id: "3D00F3437B689A8B"
+			rewards: [
+				{ id: "30265AD8ED486698", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "54BCB57126618747", item: { count: 1, id: "xnet:antenna" }, type: "item" }
+			]
+			x: -6.38d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7E24F433D84AAD8A"]
+			id: "7F3A84BB2D99C50B"
+			rewards: [
+				{ id: "11BF4374EF606860", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1D53CB1F1DB34039", item: { count: 1, id: "sfm:manager" }, type: "item" }
+			]
+			x: -0.38d
+			y: -4.7d
+		}
+		{
+			dependencies: ["7F3A84BB2D99C50B"]
+			id: "376185DE52FAC524"
+			rewards: [
+				{ id: "5471A6456D637EF9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "7A03EFA3EF7AC2E2", item: { count: 1, id: "sfm:cable" }, type: "item" }
+			]
+			x: -1.88d
+			y: -6.3d
+		}
+		{
+			dependencies: ["7F3A84BB2D99C50B"]
+			id: "1F0CDB7AFCACBB2A"
+			rewards: [
+				{ id: "1AF28953F28FCE52", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "58E3FE82E02C9A5F", item: { count: 1, id: "sfm:labelgun" }, type: "item" }
+			]
+			x: -0.38d
+			y: -6.3d
+		}
+		{
+			dependencies: ["7F3A84BB2D99C50B"]
+			id: "16497DB960D3FE46"
+			rewards: [
+				{ id: "32365570643E4A4A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1909131E32F81928", item: { count: 1, id: "sfm:disk" }, type: "item" }
+			]
+			x: 1.12d
+			y: -6.3d
+		}
+		{
+			dependencies: ["7E24F433D84AAD8A"]
+			id: "1A6C9EF908C42A61"
+			rewards: [
+				{ id: "56D37D9F0E5F7F2F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "121B3CEE3050911B", item: { count: 1, id: "logisticsnetworks:logistics_node" }, type: "item" }
+			]
+			x: -4.88d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7F3A84BB2D99C50B"]
+			id: "7CD29FCFA48AF9F2"
+			rewards: [
+				{ id: "7F71E2069E737A1E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "30F9AA3B6E3259BF", item: { count: 1, id: "logisticsnetworks:wrench" }, type: "item" }
+			]
+			x: -1.88d
+			y: -7.6d
+		}
+		{
+			dependencies: ["7F3A84BB2D99C50B"]
+			icon: { id: "logisticsnetworks:small_filter" }
+			id: "7D579C97BF9EB3F2"
+			rewards: [
+				{ id: "539429D2F6150E89", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "394F51500A6A4955", item: { components: { "ftbfiltersystem:filter": "or(item(logisticsnetworks:small_filter)item(logisticsnetworks:medium_filter)item(logisticsnetworks:big_filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -0.38d
+			y: -7.6d
+		}
+		{
+			dependencies: ["7F3A84BB2D99C50B"]
+			icon: { id: "logisticsnetworks:diamond_upgrade" }
+			id: "755FFB42C3EA04C9"
+			rewards: [
+				{ id: "1D4980B092484FA2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7E896A8C4CB4125D", item: { components: { "ftbfiltersystem:filter": "or(item(logisticsnetworks:iron_upgrade)item(logisticsnetworks:gold_upgrade)item(logisticsnetworks:diamond_upgrade)item(logisticsnetworks:netherite_upgrade)item(logisticsnetworks:dimensional_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.12d
+			y: -7.6d
+		}
+		{
+			dependencies: ["7E24F433D84AAD8A"]
+			icon: { id: "enderstorage:ender_chest" }
+			id: "714A2442B46C61E7"
+			rewards: [
+				{ count: 8, id: "3254FCB8AF3EDF45", item: { count: 1, id: "xnet:netcable_blue" }, type: "item" }
+				{ id: "7CFFDA6E922C5026", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "72B4CEA2EC87704A", item: { components: { "ftbfiltersystem:filter": "or(item(enderstorage:ender_chest)item(enderstorage:ender_tank)item(enderstorage:ender_pouch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.38d
+			y: -6.0d
+		}
+	]
+}

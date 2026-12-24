@@ -1,0 +1,573 @@
+{
+	autofocus_id: "7CDB6FC68090EF5E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_forbidden_arcanus"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "forbidden_arcanus:eternal_stella" }
+	id: "556E4F990BA25AE9"
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7CDB6FC68090EF5E"
+			rewards: [
+				{ id: "34622DC1E581D5F5", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 4L, id: "1531CD2587B1E8E3", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }, type: "item" }
+			]
+			x: 1.93d
+			y: 5.12d
+		}
+		{
+			dependencies: ["7CDB6FC68090EF5E"]
+			id: "13F3F79196CEA59A"
+			rewards: [
+				{ id: "3978921BDA1D12D8", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 8L, id: "53888E13271D5F48", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }
+			]
+			x: -1.82d
+			y: 5.12d
+		}
+		{
+			dependencies: ["13F3F79196CEA59A"]
+			id: "70313D26A95174D2"
+			rewards: [
+				{ id: "71AD09B6C9FCA6EC", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "5DFD9DE0C0474BE3", item: { count: 1, id: "forbidden_arcanus:mundabitur_dust" }, type: "item" }
+			]
+			x: -1.07d
+			y: 3.52d
+		}
+		{
+			dependencies: ["70313D26A95174D2"]
+			id: "53A9656B8845B62F"
+			rewards: [
+				{ id: "525286A7BABB5684", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "775B53E6FDBF0666", item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }, type: "item" }
+			]
+			x: -1.07d
+			y: 1.92d
+		}
+		{
+			dependencies: ["53A9656B8845B62F"]
+			id: "3DAC4B96F29DC413"
+			rewards: [
+				{ id: "7BFCEB923D369B88", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 16L, id: "74E35F47C0DBB34F", item: { count: 1, id: "forbidden_arcanus:darkstone" }, type: "item" }
+			]
+			x: -4.07d
+			y: 0.32d
+		}
+		{
+			dependencies: ["3DAC4B96F29DC413"]
+			id: "549EB60004DA5325"
+			rewards: [
+				{ id: "164ACBC65AD55DFF", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "138F616C3C89A3E9", item: { count: 1, id: "forbidden_arcanus:polished_darkstone" }, type: "item" }
+			]
+			x: -4.07d
+			y: -1.28d
+		}
+		{
+			dependencies: ["549EB60004DA5325"]
+			id: "74F10AB0C0D79EBE"
+			rewards: [
+				{ id: "76E685865E1248E9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "318270A85B964E68", item: { count: 1, id: "forbidden_arcanus:arcane_polished_darkstone" }, type: "item" }
+			]
+			x: -4.82d
+			y: -2.88d
+		}
+		{
+			dependencies: ["549EB60004DA5325"]
+			id: "14E3154F687843F7"
+			rewards: [
+				{ id: "1E78BA60DA130A09", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "70758A5DCC858D53", item: { count: 1, id: "forbidden_arcanus:darkstone_pedestal" }, type: "item" }
+			]
+			x: -3.32d
+			y: -2.88d
+		}
+		{
+			dependencies: ["53A9656B8845B62F"]
+			id: "19DC7043C69CEF78"
+			rewards: [
+				{ id: "36142C5C43632740", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "72D338E74C006E2E", item: { count: 1, id: "forbidden_arcanus:magic_wand" }, type: "item" }
+			]
+			x: -1.82d
+			y: 0.32d
+		}
+		{
+			dependencies: ["53A9656B8845B62F"]
+			id: "32045C6FB33C203D"
+			rewards: [
+				{ id: "5B1C207CBF7BD050", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "5A252020398B19B2", item: { count: 1, id: "forbidden_arcanus:rune" }, type: "item" }
+			]
+			x: 2.68d
+			y: 0.32d
+		}
+		{
+			dependencies: ["13F3F79196CEA59A"]
+			id: "7437105A261BAC46"
+			rewards: [
+				{ id: "33C42BE4DFC7B951", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3825C77FA3298222", item: { count: 1, id: "forbidden_arcanus:arcane_bone_meal" }, type: "item" }
+			]
+			x: -6.32d
+			y: 3.52d
+		}
+		{
+			dependencies: ["53A9656B8845B62F"]
+			id: "5BFA6F52836780B4"
+			rewards: [
+				{ id: "1377F5CC8F7A38A7", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1D386A2673AA602E", item: { count: 1, id: "forbidden_arcanus:wax" }, type: "item" }
+			]
+			x: -0.32d
+			y: 0.32d
+		}
+		{
+			dependencies: ["32045C6FB33C203D"]
+			id: "7B310461E42F959A"
+			rewards: [
+				{ id: "566A5E3C0898C14C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5D8F13C488EB2F1E", item: { count: 1, id: "forbidden_arcanus:test_tube" }, type: "item" }
+			]
+			x: 2.68d
+			y: -1.28d
+		}
+		{
+			dependencies: ["53A9656B8845B62F"]
+			id: "3B878630AB415370"
+			rewards: [
+				{ count: 8, id: "145B2D3371BF87BE", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }
+				{ id: "30FD317B167FE6E2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7043757F6C27C379", item: { count: 1, id: "forbidden_arcanus:utrem_jar" }, type: "item" }
+			]
+			x: 1.18d
+			y: 0.32d
+		}
+		{
+			dependencies: ["3DAC4B96F29DC413"]
+			id: "1A0B405739A7C09D"
+			rewards: [
+				{ id: "5877C6F8F50D564A", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "17B7B546161947BA", item: { count: 1, id: "forbidden_arcanus:clibano_core" }, type: "item" }
+			]
+			x: -6.32d
+			y: 0.32d
+		}
+		{
+			dependencies: ["1A0B405739A7C09D"]
+			id: "32DC4A300383F251"
+			rewards: [
+				{ id: "755D433CED82A2BC", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 4L, id: "11160982BA022D92", item: { count: 1, id: "forbidden_arcanus:obsidiansteel_ingot" }, type: "item" }
+			]
+			x: -7.92d
+			y: 1.82d
+		}
+		{
+			dependencies: ["1A0B405739A7C09D"]
+			icon: { id: "forbidden_arcanus:soul" }
+			id: "33AD5EE87B1BB435"
+			rewards: [
+				{ id: "5C8BDA6CD5982AE5", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 4L, id: "15028BA0AF411BD0", item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:soul)item(forbidden_arcanus:corrupt_soul)item(forbidden_arcanus:enchanted_soul))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.92d
+			y: -3.43d
+		}
+		{
+			dependencies: ["1A0B405739A7C09D"]
+			id: "5CC8945D7B9C8AA1"
+			rewards: [
+				{ id: "55A1F7064933D88E", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "3155F034C3C57607", item: { count: 1, id: "forbidden_arcanus:soul_extractor" }, type: "item" }
+			]
+			x: -7.92d
+			y: -1.93d
+		}
+		{
+			dependencies: ["32DC4A300383F251"]
+			id: "3EB046DE2C2313EE"
+			rewards: [
+				{ id: "5D1EB03BAB5F0385", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5F1D33AEFA5F8E29", item: { count: 1, id: "forbidden_arcanus:dark_nether_star" }, type: "item" }
+			]
+			x: -9.52d
+			y: 2.57d
+		}
+		{
+			dependencies: ["3EB046DE2C2313EE"]
+			id: "720E8069C51BEA7F"
+			rewards: [
+				{ id: "50ABEF7218A82B85", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "302F39CC533168DD", item: { count: 1, id: "forbidden_arcanus:stellarite_piece" }, type: "item" }
+			]
+			x: -11.12d
+			y: 1.07d
+		}
+		{
+			dependencies: ["3EB046DE2C2313EE"]
+			id: "3E94DAD767C943BE"
+			rewards: [
+				{ id: "5A1C1F700209317F", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "3972491FAE98099C", item: { count: 1, id: "forbidden_arcanus:dark_matter" }, type: "item" }
+			]
+			x: -11.12d
+			y: 2.57d
+		}
+		{
+			dependencies: ["32DC4A300383F251"]
+			id: "5B91310B74F9DFB9"
+			rewards: [
+				{ id: "3EF6025691FAEE7C", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "51AF9045C9D4616E", item: { count: 1, id: "forbidden_arcanus:corrupti_dust" }, type: "item" }
+			]
+			x: -9.52d
+			y: -0.43d
+		}
+		{
+			dependencies: ["3EB046DE2C2313EE"]
+			icon: { id: "forbidden_arcanus:diamond_blacksmith_gavel" }
+			id: "79C0EB264AD205E2"
+			rewards: [
+				{ count: 2, id: "148CB2CCF61E12C8", item: { count: 1, id: "forbidden_arcanus:obsidiansteel_ingot" }, type: "item" }
+				{ id: "79CCAB0167D114F7", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "759EC799819774F3", item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:iron_blacksmith_gavel)item(forbidden_arcanus:golden_blacksmith_gavel)item(forbidden_arcanus:diamond_blacksmith_gavel)item(forbidden_arcanus:netherite_blacksmith_gavel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -11.12d
+			y: 4.07d
+		}
+		{
+			dependencies: ["70313D26A95174D2"]
+			id: "34E0B00243A36221"
+			rewards: [
+				{ id: "7FE10873709BC31D", type: "xp", xp: 500 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "33EA21E642C3C6C3", item: { count: 1, id: "forbidden_arcanus:hephaestus_forge_tier_1" }, type: "item" }
+			]
+			x: 3.43d
+			y: 2.02d
+		}
+		{
+			dependencies: ["34E0B00243A36221"]
+			id: "76EF497D38415F6B"
+			rewards: [
+				{ id: "19CE1F49CF07FA08", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "746282AA0BC44F8F", item: { count: 1, id: "forbidden_arcanus:aureal_bottle" }, type: "item" }
+			]
+			x: 5.03d
+			y: -2.48d
+		}
+		{
+			dependencies: ["34E0B00243A36221"]
+			id: "7F51256A90731B30"
+			rewards: [
+				{ id: "7ABD7D615D064F68", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "55C0975E0EC81BFA", item: { count: 1, id: "forbidden_arcanus:spectral_eye_amulet" }, type: "item" }
+			]
+			x: 5.03d
+			y: -0.98d
+		}
+		{
+			dependencies: ["34E0B00243A36221"]
+			id: "7570FE22FF163E11"
+			rewards: [
+				{ id: "352B06181763ABDE", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3EF6BBF93B9D671B", item: { count: 1, id: "forbidden_arcanus:quantum_core" }, type: "item" }
+			]
+			x: 5.03d
+			y: 3.52d
+		}
+		{
+			dependencies: ["7570FE22FF163E11"]
+			id: "3DE760F3A9A3A9E4"
+			rewards: [
+				{ id: "3D708C92190C1E4F", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "35A639198836B7AE", item: { count: 1, id: "forbidden_arcanus:quantum_injector" }, type: "item" }
+			]
+			x: 6.63d
+			y: 0.52d
+		}
+		{
+			dependencies: ["7570FE22FF163E11"]
+			id: "1C7683D2503AFD86"
+			rewards: [
+				{ id: "167397D731FD4094", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "185473444D7056EE", item: { count: 1, id: "forbidden_arcanus:quantum_catcher" }, type: "item" }
+			]
+			x: 6.63d
+			y: 4.27d
+		}
+		{
+			dependencies: ["1C7683D2503AFD86"]
+			id: "3AF569BB0CF6C655"
+			rewards: [
+				{ id: "7995437FC022093C", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "38AD16C7A966CB81", item: { count: 1, id: "forbidden_arcanus:boss_catcher" }, type: "item" }
+			]
+			x: 8.23d
+			y: 2.02d
+		}
+		{
+			dependencies: ["1C7683D2503AFD86"]
+			id: "799F110C4574DC6D"
+			rewards: [
+				{ id: "3D7F06E37BF01C32", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3ED2A9796CC299A3", item: { count: 1, id: "forbidden_arcanus:eternal_stella" }, type: "item" }
+			]
+			x: 8.23d
+			y: 5.02d
+		}
+		{
+			dependencies: ["799F110C4574DC6D"]
+			icon: { id: "forbidden_arcanus:smelter_prism" }
+			id: "5CF2F1F28FE86990"
+			rewards: [
+				{ id: "1F59829847057F8A", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "54741013B05F812B", item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:sea_prism)item(forbidden_arcanus:whirlwind_prism)item(forbidden_arcanus:smelter_prism)item(forbidden_arcanus:terrastomp_prism))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 9.83d
+			y: 3.52d
+		}
+		{
+			dependencies: ["799F110C4574DC6D"]
+			id: "1F1842A402F0B691"
+			rewards: [
+				{ id: "5B748C825B7786DF", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "1539F9C8C79B4925", item: { count: 1, id: "forbidden_arcanus:apply_modifier_smithing_template" }, type: "item" }
+			]
+			x: 9.83d
+			y: 5.02d
+		}
+		{
+			dependencies: ["799F110C4574DC6D"]
+			id: "782981C69A9BC5A4"
+			rewards: [
+				{ id: "7AE741BA9CF78513", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3B0F72E763AC188B", item: { count: 1, id: "forbidden_arcanus:soul_binding_crystal" }, type: "item" }
+			]
+			x: 9.83d
+			y: 6.52d
+		}
+		{
+			dependencies: ["799F110C4574DC6D"]
+			id: "72F9417B3CB45416"
+			rewards: [
+				{ count: 2, id: "5A8A076CD6077959", item: { count: 1, id: "forbidden_arcanus:aureal_bottle" }, type: "item" }
+				{ id: "1CD1E27FFDE808BA", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "505FC7E1A55EAB77", item: { count: 1, id: "forbidden_arcanus:ferrognetic_mixture" }, type: "item" }
+			]
+			x: 11.12d
+			y: 5.02d
+		}
+		{
+			dependencies: ["53A9656B8845B62F"]
+			icon: { id: "forbidden_arcanus:draco_arcanus_chestplate" }
+			id: "7FFB90DA4B02D01E"
+			rewards: [
+				{ id: "35D8960187C39671", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "77822745D9BD824E", item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:draco_arcanus_helmet)item(forbidden_arcanus:draco_arcanus_chestplate)item(forbidden_arcanus:draco_arcanus_leggings)item(forbidden_arcanus:draco_arcanus_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.07d
+			y: -3.33d
+		}
+		{
+			dependencies: ["7FFB90DA4B02D01E"]
+			id: "1EBA056A183791B7"
+			rewards: [
+				{ id: "130F5498DCA837FF", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3AC8B79BB8599C9B", item: { count: 1, id: "forbidden_arcanus:dragon_scale" }, type: "item" }
+			]
+			x: -3.32d
+			y: -4.92d
+		}
+		{
+			dependencies: ["1EBA056A183791B7"]
+			id: "516B8E844A74717B"
+			rewards: [
+				{ id: "5A202974895F2FF8", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "125C31594FD37BCA", item: { count: 1, id: "forbidden_arcanus:silver_dragon_scale" }, type: "item" }
+			]
+			x: -4.82d
+			y: -6.52d
+		}
+		{
+			dependencies: ["1EBA056A183791B7"]
+			id: "1BABC8ADF6E711A2"
+			rewards: [
+				{ id: "34D7E5C9EC5FC408", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "7A9A3C22415CA683", item: { count: 1, id: "forbidden_arcanus:golden_dragon_scale" }, type: "item" }
+			]
+			x: -3.32d
+			y: -6.52d
+		}
+		{
+			dependencies: ["1EBA056A183791B7"]
+			id: "33AD9804EA746636"
+			rewards: [
+				{ id: "36F93D50A262DABD", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "78E4B5EDFF26E717", item: { count: 1, id: "forbidden_arcanus:aquatic_dragon_scale" }, type: "item" }
+			]
+			x: -1.82d
+			y: -6.52d
+		}
+		{
+			dependencies: ["7FFB90DA4B02D01E"]
+			icon: { id: "forbidden_arcanus:draco_arcanus_sword" }
+			id: "3357C86913844DE5"
+			rewards: [
+				{ id: "3288D98DAFF839F0", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "135F45E9DF637AA4", item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:draco_arcanus_sword)item(forbidden_arcanus:draco_arcanus_pickaxe)item(forbidden_arcanus:draco_arcanus_axe)item(forbidden_arcanus:draco_arcanus_shovel)item(forbidden_arcanus:draco_arcanus_hoe)item(forbidden_arcanus:draco_arcanus_scepter)item(forbidden_arcanus:draco_arcanus_staff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -0.32d
+			y: -4.92d
+		}
+		{
+			dependencies: ["7FFB90DA4B02D01E"]
+			icon: { id: "forbidden_arcanus:boom_arrow" }
+			id: "7D31E824558694C5"
+			rewards: [
+				{ id: "5F8055D3C9131923", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ count: 8L, id: "340ED2B70EC09628", item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:draco_arcanus_arrow)item(forbidden_arcanus:boom_arrow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.18d
+			y: -4.92d
+		}
+		{
+			dependencies: ["7FFB90DA4B02D01E"]
+			icon: { id: "forbidden_arcanus:obsidian_skull" }
+			id: "7F19D3E5B443EA62"
+			rewards: [
+				{ id: "76A571884D9D0C00", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "30E08E66E52A6A1B", item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:obsidian_skull)item(forbidden_arcanus:eternal_obsidian_skull))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.68d
+			y: -4.92d
+		}
+		{
+			dependencies: ["7F19D3E5B443EA62"]
+			id: "542928D118C2C7C6"
+			rewards: [
+				{ count: 8, id: "5678D4598177308E", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }, type: "item" }
+				{ id: "3B892E7C96C7379A", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3ACD95A717BB8D60", item: { count: 1, id: "forbidden_arcanus:bat_soup" }, type: "item" }
+			]
+			x: 2.68d
+			y: -6.52d
+		}
+	]
+}

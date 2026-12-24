@@ -1,0 +1,37 @@
+{
+	chapter.548BC5260DBB767A.title: "&eComputers"
+	quest.105EBB85F1B03FC1.quest_desc: ["Write a program in Lua. Type \"help\" and go from there."]
+	quest.105EBB85F1B03FC1.title: "&eComputers"
+	quest.118ECB7FCC511BAD.quest_desc: ["More sides for redstone."]
+	quest.136595B99778FB00.quest_desc: ["It reads the chat, and answers."]
+	quest.16FD2444F2986C62.quest_desc: ["For disks."]
+	quest.19A337EB19F75CA1.quest_desc: ["Weather, light, moon."]
+	quest.1AD178DA315BE2CE.quest_desc: ["Who is it?"]
+	quest.1BA66493975603DF.quest_desc: ["Set many side by side."]
+	quest.1BA66493975603DF.title: "&eComputers and turtles"
+	quest.1BF32C67AA0DA8CF.quest_desc: ["On the way."]
+	quest.1BF32C67AA0DA8CF.title: "Pocket computer"
+	quest.1D3968DA404D7780.quest_desc: ["Music, or a voice."]
+	quest.1FEA1FB6F8F88C66.quest_desc: ["You can touch it."]
+	quest.302C704170C3AEB8.quest_desc: ["On paper."]
+	quest.30B24F7E86285F75.quest_desc: ["The base."]
+	quest.30B24F7E86285F75.title: "&eMore to talk to"
+	quest.361D989B542D7C8B.quest_desc: ["In colour, with a mouse."]
+	quest.38BB30F59F199928.quest_desc: ["Talk to others."]
+	quest.3C74481A4A70CA3B.quest_desc: ["Let a program ask for things, or have them made."]
+	quest.3C74481A4A70CA3B.title: "Bridge to a store"
+	quest.3DD50370A2669018.quest_desc: ["A turtle with a soul."]
+	quest.3F22CB4B6839615F.quest_desc: ["What lies below."]
+	quest.3F652FA947125405.quest_desc: ["Into your pockets."]
+	quest.52063399F08F426D.quest_desc: ["Carry a program."]
+	quest.54CCE0D40BC4CCBB.quest_desc: ["A computer that walks and digs."]
+	quest.566E67515F63A396.quest_desc: ["Or by cable."]
+	quest.5746CD319D2965DD.quest_desc: ["It never sleeps."]
+	quest.5E805F681B1DFE7F.quest_desc: ["More room for fuel."]
+	quest.701C7952D8DAB797.quest_desc: ["One jumps through space, one minds animals."]
+	quest.701C7952D8DAB797.title: "Stronger cores"
+	quest.7656564990822BC9.quest_desc: ["See what the program says."]
+	quest.7721CEA1A2150379.quest_desc: ["How much runs through."]
+	quest.7C668D15990D5615.quest_desc: ["This one. Chests can hang on it, too."]
+	quest.7F743591A74B19BB.quest_desc: ["Remembers."]
+}

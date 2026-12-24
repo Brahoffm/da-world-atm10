@@ -1,0 +1,43 @@
+{
+	chapter.5E9D61C981ECB731.title: "&cSecurity"
+	quest.109F316A7C29EB19.quest_desc: ["Five levels."]
+	quest.109F316A7C29EB19.title: "Keycards"
+	quest.1264889716D7A7C3.quest_desc: ["Loud."]
+	quest.128979A0F4AFE242.quest_desc: ["On this."]
+	quest.128979A0F4AFE242.title: "Camera monitor"
+	quest.134157061A8E688C.quest_desc: ["Keep what is yours. On this server, ask before you aim anything at a neighbour."]
+	quest.134157061A8E688C.title: "&cSecurity"
+	quest.1D068BFF39EAFE68.quest_desc: ["Who was here?"]
+	quest.1E1E1AC607C81AEF.quest_desc: ["Walls nobody breaks but you."]
+	quest.1E1E1AC607C81AEF.title: "&cSecurityCraft"
+	quest.1E7CCD6695492DEC.quest_desc: ["A beam between two. Someone breaks it, and you know."]
+	quest.1F1C5C1E0540BCB9.quest_desc: ["Rules for all inside."]
+	quest.331E4FC70B2B1AE9.quest_desc: ["Give it to someone."]
+	quest.336E637A25F87121.quest_desc: ["Who may pass."]
+	quest.3424416554BA74E1.quest_desc: ["Your name on a card."]
+	quest.37DF774C6F422900.quest_desc: ["It knows your eyes."]
+	quest.3B44B1BF15777E40.quest_desc: ["On and off, from afar."]
+	quest.3C7F00A5C2C69443.quest_desc: ["No monsters, no weapons."]
+	quest.3C7F00A5C2C69443.title: "Rules"
+	quest.3D7A25CC850BEDD9.quest_desc: ["Holds it."]
+	quest.3DBF07A8A11C5F7A.quest_desc: ["It hides, shocks, joins or dries."]
+	quest.3DBF07A8A11C5F7A.title: "Kinds"
+	quest.3F338A1468508F5B.quest_desc: ["They hold."]
+	quest.3F338A1468508F5B.title: "Doors"
+	quest.3F611B70DBA809DC.quest_desc: ["Larger, over there, turned."]
+	quest.3F611B70DBA809DC.title: "Size and place"
+	quest.52A5DA4E33EC87F3.quest_desc: ["Makes Fortron out of power."]
+	quest.5363C4B313B52B6E.quest_desc: ["A box, a ball, a tube."]
+	quest.5363C4B313B52B6E.title: "Shapes"
+	quest.541093C7DFE3A440.quest_desc: ["Look through it."]
+	quest.55A5541378A0AB42.quest_desc: ["A card."]
+	quest.57E1E66F82E9F924.quest_desc: ["Throws the field."]
+	quest.590130B99EDD8C88.quest_desc: ["Steel, redstone and diamond."]
+	quest.590130B99EDD8C88.title: "&cForce fields"
+	quest.5B70B85CC0A8E9E0.quest_desc: ["A code."]
+	quest.5E69A792DB85CA2A.quest_desc: ["What are you carrying?"]
+	quest.7AE062A2BC766140.quest_desc: ["Mind your step."]
+	quest.7AE062A2BC766140.title: "Mines"
+	quest.7DD92FD5B9ECD7C3.quest_desc: ["It shoots. Tell it at whom."]
+	quest.7FF816EAA6F62833.quest_desc: ["Take it back."]
+}

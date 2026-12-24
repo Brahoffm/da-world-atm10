@@ -1,0 +1,453 @@
+{
+	autofocus_id: "51D6D90045CED9FE"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_eternal_starlight"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "eternal_starlight:starcore" }
+	id: "17151066D85C5C10"
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			id: "51D6D90045CED9FE"
+			rewards: [
+				{ id: "3544DF9B3A4ED207", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "16F79F4D10B28195", item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }, type: "item" }
+			]
+			x: -3.52d
+			y: 3.0d
+		}
+		{
+			dependencies: ["51D6D90045CED9FE"]
+			icon: { id: "eternal_starlight:lunar_log" }
+			id: "72C67C6288018977"
+			rewards: [
+				{ id: "1E15EC797166886E", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 8L, id: "3EA1B2F31217C697", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:lunar_log)item(eternal_starlight:northland_log)item(eternal_starlight:banyin_log)item(eternal_starlight:scarlet_log)item(eternal_starlight:torreya_log))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.02d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72C67C6288018977"]
+			id: "3AF01E34F68DBBB2"
+			rewards: [
+				{ id: "7DC781E7620EBA23", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 16L, id: "1016BB0DD7BB3F10", item: { count: 1, id: "eternal_starlight:grimstone" }, type: "item" }
+			]
+			x: -0.42d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3AF01E34F68DBBB2"]
+			id: "5AC55E3C391500A4"
+			rewards: [
+				{ id: "5BAB715ED341C5C9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "542911EB457DD9B8", item: { count: 1, id: "eternal_starlight:voidstone" }, type: "item" }
+			]
+			x: 1.18d
+			y: -3.0d
+		}
+		{
+			dependencies: ["72C67C6288018977"]
+			id: "1666BEFF8E7EF97B"
+			rewards: [
+				{ id: "3B06FCEA66289E9A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7D8C35B17B294A43", item: { count: 1, id: "eternal_starlight:starlight_flower" }, type: "item" }
+			]
+			x: -0.42d
+			y: 3.0d
+		}
+		{
+			dependencies: ["72C67C6288018977"]
+			id: "70B8B286D5F9786A"
+			rewards: [
+				{ id: "591FFDB594B84E6D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "75760B4936161AAD", item: { count: 1, id: "eternal_starlight:lunar_berries" }, type: "item" }
+			]
+			x: -0.42d
+			y: -1.5d
+		}
+		{
+			dependencies: ["72C67C6288018977"]
+			id: "730C7AFD5C1E76EE"
+			rewards: [
+				{ id: "11D2727B79D0E491", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7976955F8A818BF5", item: { count: 1, id: "eternal_starlight:crinoa_seeds" }, type: "item" }
+			]
+			x: -0.42d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72C67C6288018977"]
+			id: "7C5CCB43B95AEC87"
+			rewards: [
+				{ id: "14296F287FB58C90", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "19C6CD33F9755828", item: { count: 1, id: "eternal_starlight:glowing_mushroom" }, type: "item" }
+			]
+			x: -0.42d
+			y: 1.5d
+		}
+		{
+			dependencies: ["72C67C6288018977"]
+			id: "54475CB010B2DCB7"
+			rewards: [
+				{ id: "76C1342D0AAF9807", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "564487E2ADA4B6CD", item: { count: 1, id: "eternal_starlight:lunaris_cactus_fruit" }, type: "item" }
+			]
+			x: 0.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1666BEFF8E7EF97B"]
+			id: "1A832BEA02B86294"
+			rewards: [
+				{ id: "3158EAF351FDE4B6", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "724CBD97C67266A6", item: { count: 1, id: "eternal_starlight:seeking_eye" }, type: "item" }
+			]
+			x: 1.18d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1A832BEA02B86294"]
+			id: "5C810515CE605ECB"
+			rewards: [
+				{ count: 4, id: "5ABEB76FD1EADAC7", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
+				{ id: "723F812DB60CAC01", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5CA38ED73F066695", item: { count: 1, id: "eternal_starlight:book" }, type: "item" }
+			]
+			x: 2.78d
+			y: 3.0d
+		}
+		{
+			dependencies: ["51D6D90045CED9FE"]
+			id: "765667D9E06F08A4"
+			rewards: [
+				{ id: "18AF62D45BC346F8", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 4L, id: "7D822F2CEDBB1990", item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }, type: "item" }
+			]
+			x: -5.03d
+			y: 0.0d
+		}
+		{
+			dependencies: ["765667D9E06F08A4"]
+			icon: { id: "eternal_starlight:thermal_springstone_hammer" }
+			id: "5099C906CFFDAD18"
+			rewards: [
+				{ id: "3446DDE3A67C456E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3D15CC65BBB74FDB", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:thermal_springstone_sword)item(eternal_starlight:thermal_springstone_pickaxe)item(eternal_starlight:thermal_springstone_axe)item(eternal_starlight:thermal_springstone_hoe)item(eternal_starlight:thermal_springstone_shovel)item(eternal_starlight:thermal_springstone_scythe)item(eternal_starlight:thermal_springstone_hammer)item(eternal_starlight:thermal_springstone_helmet)item(eternal_starlight:thermal_springstone_chestplate)item(eternal_starlight:thermal_springstone_leggings)item(eternal_starlight:thermal_springstone_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.62d
+			y: -2.25d
+		}
+		{
+			dependencies: ["765667D9E06F08A4"]
+			id: "1FFDD6DB5FACD60C"
+			rewards: [
+				{ id: "3A75D867F88F2EB5", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "3883D32F46C58F74", item: { count: 1, id: "eternal_starlight:glacite_shard" }, type: "item" }
+			]
+			x: -6.62d
+			y: -5.25d
+		}
+		{
+			dependencies: ["1FFDD6DB5FACD60C"]
+			icon: { id: "eternal_starlight:glacite_sword" }
+			id: "75F8D770F4F8364E"
+			rewards: [
+				{ id: "7BE1A98333648F2C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "129ADD8221FD74D8", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:glacite_sword)item(eternal_starlight:glacite_pickaxe)item(eternal_starlight:glacite_axe)item(eternal_starlight:glacite_hoe)item(eternal_starlight:glacite_shovel)item(eternal_starlight:glacite_scythe)item(eternal_starlight:glacite_helmet)item(eternal_starlight:glacite_chestplate)item(eternal_starlight:glacite_leggings)item(eternal_starlight:glacite_boots)item(eternal_starlight:glacite_shield))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -8.22d
+			y: -5.25d
+		}
+		{
+			dependencies: ["765667D9E06F08A4"]
+			id: "124FEA97C6F0F652"
+			rewards: [
+				{ id: "56B775B7C9A2BBA2", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "50A0646D9CC922AB", item: { count: 1, id: "eternal_starlight:starlit_diamond" }, type: "item" }
+			]
+			x: -6.62d
+			y: -3.75d
+		}
+		{
+			dependencies: ["124FEA97C6F0F652"]
+			icon: { id: "eternal_starlight:starlit_diamond_pickaxe" }
+			id: "3FF9590BEBF2A6C6"
+			rewards: [
+				{ id: "166FEE32781834B6", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "108A141C36F599F0", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:starlit_diamond_sword)item(eternal_starlight:starlit_diamond_pickaxe)item(eternal_starlight:starlit_diamond_axe)item(eternal_starlight:starlit_diamond_hoe)item(eternal_starlight:starlit_diamond_shovel)item(eternal_starlight:starlit_diamond_helmet)item(eternal_starlight:starlit_diamond_chestplate)item(eternal_starlight:starlit_diamond_leggings)item(eternal_starlight:starlit_diamond_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -8.22d
+			y: -3.75d
+		}
+		{
+			dependencies: ["765667D9E06F08A4"]
+			id: "1F5D9F13215E741B"
+			rewards: [
+				{ id: "3461C0E6A8E13F54", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "7B43641B6A9E917D", item: { count: 1, id: "eternal_starlight:deepsilver_ingot" }, type: "item" }
+			]
+			x: -6.62d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1F5D9F13215E741B"]
+			icon: { id: "eternal_starlight:deepsilver_sickle" }
+			id: "551437D88BDE53D7"
+			rewards: [
+				{ id: "505CE25458F9DBF5", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "165D27F013751F33", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:deepsilver_sword)item(eternal_starlight:deepsilver_pickaxe)item(eternal_starlight:deepsilver_axe)item(eternal_starlight:deepsilver_hoe)item(eternal_starlight:deepsilver_shovel)item(eternal_starlight:deepsilver_sickle)item(eternal_starlight:deepsilver_helmet)item(eternal_starlight:deepsilver_chestplate)item(eternal_starlight:deepsilver_leggings)item(eternal_starlight:deepsilver_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -8.22d
+			y: 0.75d
+		}
+		{
+			dependencies: ["765667D9E06F08A4"]
+			id: "7C2FFECA1A1946F7"
+			rewards: [
+				{ id: "7219793564817A09", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "3630C366E6C767F2", item: { count: 1, id: "eternal_starlight:malarite" }, type: "item" }
+			]
+			x: -6.62d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7C2FFECA1A1946F7"]
+			icon: { id: "eternal_starlight:malarite_spear" }
+			id: "110B348B59690985"
+			rewards: [
+				{ id: "7707696FEA36A387", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1D74143BF59064BE", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:malarite_sword)item(eternal_starlight:malarite_pickaxe)item(eternal_starlight:malarite_axe)item(eternal_starlight:malarite_hoe)item(eternal_starlight:malarite_shovel)item(eternal_starlight:malarite_sickle)item(eternal_starlight:malarite_spear))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -8.22d
+			y: 3.75d
+		}
+		{
+			dependencies: ["765667D9E06F08A4"]
+			id: "76130DAFB41FAC21"
+			rewards: [
+				{ id: "32CE7C4E644DA7C9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "3D1776BF908C2663", item: { count: 1, id: "eternal_starlight:amaramber_ingot" }, type: "item" }
+			]
+			x: -6.62d
+			y: -0.75d
+		}
+		{
+			dependencies: ["765667D9E06F08A4"]
+			id: "73258E39F43CF0DA"
+			rewards: [
+				{ id: "78B3C1979104B6C8", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "14E3E5FAE54577E2", item: { count: 1, id: "eternal_starlight:aethersent_ingot" }, type: "item" }
+			]
+			x: -6.62d
+			y: 5.25d
+		}
+		{
+			dependencies: ["73258E39F43CF0DA"]
+			icon: { id: "eternal_starlight:starfall_longbow" }
+			id: "37C9345B979F76B3"
+			rewards: [
+				{ id: "1998A7D994805574", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "372B89100B18F016", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:starfall_longbow)item(eternal_starlight:rage_of_stars))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -8.22d
+			y: 5.25d
+		}
+		{
+			dependencies: ["1F5D9F13215E741B"]
+			id: "1524C0F633E5B831"
+			rewards: [
+				{ count: 2, id: "72FAA593322CBB7E", item: { count: 1, id: "eternal_starlight:aethersent_ingot" }, type: "item" }
+				{ id: "7296820207ED32FC", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "3E3B4A1C52495C28", item: { count: 1, id: "eternal_starlight:unrealium_ingot" }, type: "item" }
+			]
+			x: -8.22d
+			y: 2.25d
+		}
+		{
+			dependencies: ["1A832BEA02B86294"]
+			icon: { id: "eternal_starlight:golem_steel_ingot" }
+			id: "1D557AB9C038D91E"
+			rewards: [
+				{ id: "7F32456F24EC58F5", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "783733AF1FB234EB", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:golem_steel_ingot)item(eternal_starlight:oxidized_golem_steel_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.43d
+			y: 0.75d
+		}
+		{
+			dependencies: ["1D557AB9C038D91E"]
+			id: "56D7E1126A42B272"
+			rewards: [
+				{ id: "19EA5AECF3276AD9", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "5F5A102CEF243946", item: { count: 1, id: "eternal_starlight:energy_block" }, type: "item" }
+			]
+			x: 5.03d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1D557AB9C038D91E"]
+			icon: { id: "eternal_starlight:energy_sword" }
+			id: "309F4DBE8E0B56E8"
+			rewards: [
+				{ id: "307189D4A64B2AB2", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "12FE356A5432CF5E", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:energy_sword)item(eternal_starlight:golem_steel_greatsword)item(eternal_starlight:mechanical_crossbow)item(eternal_starlight:energy_boomerang))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.03d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1D557AB9C038D91E"]
+			id: "555916671BB9EF04"
+			rewards: [
+				{ id: "1B8914D0CEE2DF35", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "784029161C01A47B", item: { count: 1, id: "eternal_starlight:alloy_furnace" }, type: "item" }
+			]
+			x: 5.03d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D557AB9C038D91E"]
+			icon: { id: "eternal_starlight:tenacious_petal" }
+			id: "32971F537C3B407E"
+			rewards: [
+				{ id: "53D1047469CB9500", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "359B35F34A6C6877", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:tenacious_petal)item(eternal_starlight:tenacious_vine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.03d
+			y: 3.0d
+		}
+		{
+			dependencies: ["32971F537C3B407E"]
+			icon: { id: "eternal_starlight:petal_scythe" }
+			id: "37EE756A1257CB61"
+			rewards: [
+				{ id: "1A5CA23E929DA81C", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "1F57C179BD791F51", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:petal_scythe)item(eternal_starlight:wand_of_teleportation)item(eternal_starlight:wilted_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.62d
+			y: 1.5d
+		}
+		{
+			dependencies: ["32971F537C3B407E"]
+			icon: { id: "eternal_starlight:moonring_greatsword" }
+			id: "1890BF89CDEE69D5"
+			rewards: [
+				{ id: "57ABC8EE20C71890", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "1D26012986BA46B9", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:moonring_bow)item(eternal_starlight:moonring_greatsword)item(eternal_starlight:crescent_spear))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.62d
+			y: 3.0d
+		}
+		{
+			dependencies: ["32971F537C3B407E"]
+			id: "7021319621A06BCA"
+			rewards: [
+				{ id: "7C374ECEBCDFDA85", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "567BB2B7B116AA1A", item: { count: 1, id: "eternal_starlight:starcore" }, type: "item" }
+			]
+			x: 6.62d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7021319621A06BCA"]
+			id: "765CCF8D5D5D556A"
+			rewards: [
+				{ count: 1, id: "1332B8BECFC38305", item: { count: 1, id: "eternal_starlight:starcore" }, type: "item" }
+				{ id: "52982CDE78E39CBB", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "54FDAE267F6C0BE1", item: { count: 1, id: "eternal_starlight:blossom_of_stars" }, type: "item" }
+			]
+			x: 8.22d
+			y: 4.5d
+		}
+	]
+}

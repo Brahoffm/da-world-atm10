@@ -1,0 +1,562 @@
+{
+	autofocus_id: "199EC3846CF0024C"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_farmersdelight"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "farmersdelight:cooking_pot" }
+	id: "1A2E5871F249D3C3"
+	order_index: 50
+	quest_links: [ ]
+	quests: [
+		{
+			id: "199EC3846CF0024C"
+			rewards: [
+				{ id: "74505DF0C7CEE71E", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 8L, id: "53A608FFCC322D1B", item: { count: 1, id: "minecraft:wheat" }, type: "item" }
+			]
+			x: 1.35d
+			y: 1.45d
+		}
+		{
+			dependencies: ["199EC3846CF0024C"]
+			icon: { id: "farmersdelight:iron_knife" }
+			id: "143DE0AA928FDBE1"
+			rewards: [
+				{ id: "73C19BA0449D6548", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "38D4712493497660", item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:flint_knife)item(farmersdelight:iron_knife)item(farmersdelight:diamond_knife)item(farmersdelight:golden_knife))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.65d
+			y: -0.05d
+		}
+		{
+			dependencies: ["143DE0AA928FDBE1"]
+			id: "7BD7B269C3B47613"
+			rewards: [
+				{ id: "3C74DEBDED7FA60E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "57F0F127760AAD9F", item: { count: 1, id: "farmersdelight:straw" }, type: "item" }
+			]
+			x: -3.9d
+			y: -1.65d
+		}
+		{
+			dependencies: ["143DE0AA928FDBE1"]
+			id: "1E8A9EBFD0270429"
+			rewards: [
+				{ id: "5223BD874BBE353F", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "771B22D21E28909C", item: { count: 1, id: "farmersdelight:cutting_board" }, type: "item" }
+			]
+			x: -0.15d
+			y: -1.65d
+		}
+		{
+			dependencies: ["143DE0AA928FDBE1"]
+			id: "774FCAEA1B3AEA6F"
+			rewards: [
+				{ id: "509C2394345277D7", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1BA563EA97F5D40F", item: { count: 1, id: "farmersdelight:stove" }, type: "item" }
+			]
+			x: 1.35d
+			y: -1.65d
+		}
+		{
+			dependencies: ["143DE0AA928FDBE1"]
+			id: "364574815B20EABC"
+			rewards: [
+				{ id: "11A9E629B1B15F00", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3CE724CE746B290E", item: { count: 1, id: "farmersdelight:cooking_pot" }, type: "item" }
+			]
+			x: 2.85d
+			y: -1.65d
+		}
+		{
+			dependencies: ["364574815B20EABC"]
+			id: "5F1DCB19D6E8A0D8"
+			rewards: [
+				{ id: "1C297D92A1FF6A6B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "312BC148FC209D6B", item: { count: 1, id: "farmersdelight:skillet" }, type: "item" }
+			]
+			x: 2.85d
+			y: -3.25d
+		}
+		{
+			dependencies: ["7BD7B269C3B47613"]
+			icon: { id: "farmersdelight:tomato" }
+			id: "3C8D681B5A5D4015"
+			rewards: [
+				{ id: "3CA81195E3A35184", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "3884957A4B719C7A", item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:cabbage)item(farmersdelight:tomato)item(farmersdelight:onion)item(farmersdelight:rice))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.65d
+			y: -3.25d
+		}
+		{
+			dependencies: ["7BD7B269C3B47613"]
+			id: "5ABC9C87D83B9499"
+			rewards: [
+				{ id: "3CB16234B565D6AF", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7BF8E389F4057CFF", item: { count: 1, id: "farmersdelight:organic_compost" }, type: "item" }
+			]
+			x: -1.65d
+			y: -3.25d
+		}
+		{
+			dependencies: ["5ABC9C87D83B9499"]
+			id: "39C70C6578BD72E2"
+			rewards: [
+				{ id: "7CCF4D5D269AAC2B", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 2L, id: "386F55C3DE8AB718", item: { count: 1, id: "farmersdelight:rich_soil" }, type: "item" }
+			]
+			x: -1.65d
+			y: -4.85d
+		}
+		{
+			dependencies: ["3C8D681B5A5D4015"]
+			icon: { id: "farmersdelight:beef_stew" }
+			id: "7F479DF79833E554"
+			rewards: [
+				{ id: "13ABE2F048F56DF2", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "744A8530C25268B3", item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:beef_stew)item(farmersdelight:chicken_soup)item(farmersdelight:vegetable_soup)item(farmersdelight:fish_stew)item(farmersdelight:pumpkin_soup)item(farmersdelight:noodle_soup))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.15d
+			y: -4.85d
+		}
+		{
+			dependencies: ["3C8D681B5A5D4015"]
+			icon: { id: "farmersdelight:hamburger" }
+			id: "1D4D8E06FAA7BCA8"
+			rewards: [
+				{ id: "12E3F12FF0E86C63", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "301FEACC9F9B8A0D", item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:hamburger)item(farmersdelight:bacon_sandwich)item(farmersdelight:egg_sandwich)item(farmersdelight:chicken_sandwich)item(farmersdelight:mutton_wrap))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.65d
+			y: -4.85d
+		}
+		{
+			dependencies: ["3C8D681B5A5D4015"]
+			icon: { id: "farmersdelight:pasta_with_meatballs" }
+			id: "13BA0AB821F598EF"
+			rewards: [
+				{ id: "5B391CDD251CADF2", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3E05B9EA4A5E23C8", item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:pasta_with_meatballs)item(farmersdelight:steak_and_potatoes)item(farmersdelight:ratatouille)item(farmersdelight:grilled_salmon)item(farmersdelight:roasted_mutton_chops))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.15d
+			y: -4.85d
+		}
+		{
+			dependencies: ["3C8D681B5A5D4015"]
+			icon: { id: "farmersdelight:roast_chicken_block" }
+			id: "7B3066D2A6510341"
+			rewards: [
+				{ count: 4, id: "78519D4E25971038", item: { count: 1, id: "farmersdelight:rich_soil" }, type: "item" }
+				{ id: "1166D85F1A928DCD", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5A0AD13D549568C1", item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:roast_chicken_block)item(farmersdelight:honey_glazed_ham_block)item(farmersdelight:stuffed_pumpkin_block)item(farmersdelight:shepherds_pie_block))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.65d
+			y: -6.15d
+		}
+		{
+			dependencies: ["199EC3846CF0024C"]
+			icon: { id: "pamhc2crops:windygarden" }
+			id: "7CF62D6E09F16B61"
+			rewards: [
+				{ id: "586BECBFCB62FA1A", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5B93CDF6440D6141", item: { components: { "ftbfiltersystem:filter": "or(item(pamhc2crops:aridgarden)item(pamhc2crops:frostgarden)item(pamhc2crops:shadedgarden)item(pamhc2crops:soggygarden)item(pamhc2crops:tropicalgarden)item(pamhc2crops:windygarden))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.35d
+			y: 0.7d
+		}
+		{
+			dependencies: ["7CF62D6E09F16B61"]
+			icon: { id: "pamhc2crops:strawberryitem" }
+			id: "1D20B8A6E5B4C290"
+			rewards: [
+				{ id: "739BED7278EC5BAA", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "1041988973DE1278", item: { components: { "ftbfiltersystem:filter": "or(item(pamhc2crops:strawberryitem)item(pamhc2crops:cornitem)item(pamhc2crops:lettuceitem)item(pamhc2crops:garlicitem)item(pamhc2crops:blueberryitem)item(pamhc2crops:peanutitem))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.95d
+			y: -1.55d
+		}
+		{
+			dependencies: ["7CF62D6E09F16B61"]
+			icon: { id: "pamhc2trees:orangeitem" }
+			id: "7D5A6210A4FCB940"
+			rewards: [
+				{ id: "71BB24A25AB62CBE", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "566A194FBA1EFA28", item: { components: { "ftbfiltersystem:filter": "or(item(pamhc2trees:orangeitem)item(pamhc2trees:lemonitem)item(pamhc2trees:bananaitem)item(pamhc2trees:cherryitem)item(pamhc2trees:walnutitem))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.95d
+			y: -0.05d
+		}
+		{
+			dependencies: ["7CF62D6E09F16B61"]
+			icon: { id: "pamhc2foodcore:grinderitem" }
+			id: "31A359EB1471D812"
+			rewards: [
+				{ id: "19E0665839491080", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "71C80BB3B34BB6E3", item: { components: { "ftbfiltersystem:filter": "or(item(pamhc2foodcore:cuttingboarditem)item(pamhc2foodcore:grinderitem)item(pamhc2foodcore:juiceritem)item(pamhc2foodcore:bakewareitem)item(pamhc2foodcore:mixingbowlitem))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.95d
+			y: 2.2d
+		}
+		{
+			dependencies: ["31A359EB1471D812"]
+			icon: { id: "pamhc2foodcore:doughitem" }
+			id: "36B3A82EED729EA5"
+			rewards: [
+				{ id: "1CE0E84D5575A2C3", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5F11844927289AD1", item: { components: { "ftbfiltersystem:filter": "or(item(pamhc2foodcore:doughitem)item(pamhc2foodcore:flouritem)item(pamhc2foodcore:butteritem)item(pamhc2foodcore:cheeseitem))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.55d
+			y: 2.2d
+		}
+		{
+			dependencies: ["36B3A82EED729EA5"]
+			icon: { id: "pamhc2foodcore:cheesecakeitem" }
+			id: "7B4CD4A6B39B27DE"
+			rewards: [
+				{ id: "525E110056D3BEF8", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "14A4903679CE4765", item: { components: { "ftbfiltersystem:filter": "or(item(pamhc2foodcore:icecreamitem)item(pamhc2foodcore:chocolatedonutitem)item(pamhc2foodcore:cheesecakeitem)item(pamhc2foodcore:carrotcakeitem))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 9.15d
+			y: 1.45d
+		}
+		{
+			dependencies: ["36B3A82EED729EA5"]
+			icon: { id: "pamhc2foodcore:chickendinneritem" }
+			id: "1A1FF95958169FE1"
+			rewards: [
+				{ count: 4, id: "3D16A2CD951A1986", item: { count: 1, id: "pamhc2foodcore:doughitem" }, type: "item" }
+				{ id: "3BF4C5D8EFD87087", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3B6B33810360A85B", item: { components: { "ftbfiltersystem:filter": "or(item(pamhc2foodcore:epicbaconitem)item(pamhc2foodcore:hotdogitem)item(pamhc2foodcore:chickendinneritem)item(pamhc2foodcore:meatloafitem)item(pamhc2foodcore:macncheeseitem))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 9.15d
+			y: 2.95d
+		}
+		{
+			dependencies: ["143DE0AA928FDBE1"]
+			id: "794514A8FEFBAA3E"
+			rewards: [
+				{ id: "704595609045BC2B", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "75BEFB9E0A87D4CF", item: { count: 1, id: "cookingforblockheads:recipe_book" }, type: "item" }
+			]
+			x: -4.65d
+			y: 0.7d
+		}
+		{
+			dependencies: ["794514A8FEFBAA3E"]
+			id: "1708F2C15852885D"
+			rewards: [
+				{ id: "358371C98EB21D69", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "520BAB46DCE5C46E", item: { count: 1, id: "cookingforblockheads:cooking_table" }, type: "item" }
+			]
+			x: -6.25d
+			y: -1.55d
+		}
+		{
+			dependencies: ["1708F2C15852885D"]
+			icon: { id: "cookingforblockheads:white_oven" }
+			id: "362634AD5B13F12E"
+			rewards: [
+				{ id: "564BB6334E387D0B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "53E40C54F131E961", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_oven)item_tag(cookingforblockheads:ovens))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.85d
+			y: -3.05d
+		}
+		{
+			dependencies: ["1708F2C15852885D"]
+			icon: { id: "cookingforblockheads:white_fridge" }
+			id: "32BBB6BE500BFD2C"
+			rewards: [
+				{ id: "1C73B3178C70C89D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5BD3A2EFCECA2922", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_fridge)item_tag(cookingforblockheads:fridges))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.85d
+			y: -1.55d
+		}
+		{
+			dependencies: ["1708F2C15852885D"]
+			icon: { id: "cookingforblockheads:sink" }
+			id: "5CD9BD6B1FCEDFC5"
+			rewards: [
+				{ id: "71E7C708B5B748DB", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3511ADCC4B092A00", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:sink)item(cookingforblockheads:counter)item(cookingforblockheads:cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.85d
+			y: -0.05d
+		}
+		{
+			dependencies: ["1708F2C15852885D"]
+			icon: { id: "cookingforblockheads:cow_jar" }
+			id: "320AC5E6C3B3F02A"
+			rewards: [
+				{ id: "7AEC0F51A991A90D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "353E2B3871553C6C", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:milk_jar)item(cookingforblockheads:cow_jar))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -9.15d
+			y: -1.55d
+		}
+		{
+			dependencies: ["794514A8FEFBAA3E"]
+			id: "5E18308836B7A4B2"
+			rewards: [
+				{ id: "33249DDF128B7E9D", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "19ED9F3BAFB73A68", item: { count: 1, id: "farmingforblockheads:market" }, type: "item" }
+			]
+			x: -6.25d
+			y: 3.7d
+		}
+		{
+			dependencies: ["5E18308836B7A4B2"]
+			icon: { id: "botanypots:terracotta_botany_pot" }
+			id: "5E850BC10281DA83"
+			rewards: [
+				{ id: "73FF20F2949BF31E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7B4EFC4B232FC0B3", item: { components: { "ftbfiltersystem:filter": "or(item(botanypots:terracotta_botany_pot)item(botanypots:terracotta_hopper_botany_pot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.85d
+			y: 2.95d
+		}
+		{
+			dependencies: ["794514A8FEFBAA3E"]
+			icon: { id: "sushigocrafting:roller" }
+			id: "5B04E0FFAA63E156"
+			rewards: [
+				{ id: "16530034C1C020F5", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7BBB30C200598A2A", item: { components: { "ftbfiltersystem:filter": "or(item(sushigocrafting:rice_cooker)item(sushigocrafting:roller)item(sushigocrafting:cutting_board))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.25d
+			y: 1.45d
+		}
+		{
+			dependencies: ["5E18308836B7A4B2"]
+			icon: { id: "sushigocrafting:salmon_maki" }
+			id: "3BD5782D01AA67B9"
+			rewards: [
+				{ count: 16, id: "3AE87713FAE975D2", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
+				{ id: "339D0A10E71C0EE4", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5E71570A082E9155", item: { components: { "ftbfiltersystem:filter": "or(item(sushigocrafting:salmon_maki)item(sushigocrafting:tuna_maki)item(sushigocrafting:salmon_nigiri)item(sushigocrafting:tuna_nigiri)item(sushigocrafting:onigiri))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.85d
+			y: 4.45d
+		}
+		{
+			dependencies: ["199EC3846CF0024C"]
+			icon: { id: "aquaculture:iron_fishing_rod" }
+			id: "5BE32D7381F2973F"
+			rewards: [
+				{ id: "1703C23B80FAB317", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "3B785AFAFCFBCB6E", item: { components: { "ftbfiltersystem:filter": "or(item(aquaculture:iron_fishing_rod)item(aquaculture:gold_fishing_rod)item(aquaculture:diamond_fishing_rod))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.65d
+			y: 2.95d
+		}
+		{
+			dependencies: ["5BE32D7381F2973F"]
+			id: "56A50579338774C3"
+			rewards: [
+				{ id: "18B0A9A12B09AA03", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "1644D916978401D8", item: { count: 1, id: "aquaculture:worm" }, type: "item" }
+			]
+			x: -3.9d
+			y: 4.55d
+		}
+		{
+			dependencies: ["5BE32D7381F2973F"]
+			id: "70FF288BB520E3D3"
+			rewards: [
+				{ id: "5FC5E35ED3A3BC1D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "599D703B530C3B88", item: { count: 1, id: "aquaculture:worm_farm" }, type: "item" }
+			]
+			x: -2.4d
+			y: 4.55d
+		}
+		{
+			dependencies: ["5BE32D7381F2973F"]
+			icon: { id: "aquaculture:gold_hook" }
+			id: "59E243D1774690D3"
+			rewards: [
+				{ id: "17D4F2EECD733F50", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "52844C6106251934", item: { components: { "ftbfiltersystem:filter": "or(item(aquaculture:iron_hook)item(aquaculture:gold_hook)item(aquaculture:diamond_hook)item(aquaculture:double_hook)item(aquaculture:light_hook)item(aquaculture:heavy_hook))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -0.9d
+			y: 4.55d
+		}
+		{
+			dependencies: ["5BE32D7381F2973F"]
+			id: "141C36853D6EAE45"
+			rewards: [
+				{ id: "72A75CC175146DE4", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "74199682C78C0396", item: { count: 1, id: "aquaculture:tackle_box" }, type: "item" }
+			]
+			x: -4.65d
+			y: 5.85d
+		}
+		{
+			dependencies: ["5BE32D7381F2973F"]
+			icon: { id: "aquaculture:tuna" }
+			id: "5BC19EEF70F7FC96"
+			rewards: [
+				{ id: "1F6B156CDCC48D91", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "59A16C70DCA58EAA", item: { components: { "ftbfiltersystem:filter": "or(item(aquaculture:atlantic_cod)item(aquaculture:tuna)item(aquaculture:catfish)item(aquaculture:rainbow_trout)item(aquaculture:piranha)item(aquaculture:carp)item(aquaculture:perch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.15d
+			y: 5.85d
+		}
+		{
+			dependencies: ["5BE32D7381F2973F"]
+			icon: { id: "aquaculture:iron_fillet_knife" }
+			id: "1724C22996D945DB"
+			rewards: [
+				{ id: "5B3DDDEBE7B9990B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "76BFA3556C51E127", item: { components: { "ftbfiltersystem:filter": "or(item(aquaculture:iron_fillet_knife)item(aquaculture:diamond_fillet_knife)item(aquaculture:stone_fillet_knife))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.65d
+			y: 5.85d
+		}
+		{
+			dependencies: ["5BE32D7381F2973F"]
+			icon: { id: "aquaculture:treasure_chest" }
+			id: "5F2748B9153B95F4"
+			rewards: [
+				{ id: "5201232B97D59C31", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "725F22688BB9D67B", item: { components: { "ftbfiltersystem:filter": "or(item(aquaculture:box)item(aquaculture:lockbox)item(aquaculture:treasure_chest)item(aquaculture:message_in_a_bottle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -0.15d
+			y: 5.85d
+		}
+		{
+			dependencies: ["5BE32D7381F2973F"]
+			id: "5EB200378A6E6C36"
+			rewards: [
+				{ id: "504A3FDF805F6398", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5435A05A1287DCD8", item: { count: 1, id: "aquaculture:neptunium_ingot" }, type: "item" }
+			]
+			x: 1.35d
+			y: 4.55d
+		}
+		{
+			dependencies: ["5EB200378A6E6C36"]
+			icon: { id: "aquaculture:neptunium_chestplate" }
+			id: "5419CE78FF55ABA4"
+			rewards: [
+				{ count: 4, id: "7211D280710310DD", item: { count: 1, id: "aquaculture:worm" }, type: "item" }
+				{ id: "5C003F84882C2FE5", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1FD7E74A36F5B8AC", item: { components: { "ftbfiltersystem:filter": "or(item(aquaculture:neptunium_helmet)item(aquaculture:neptunium_chestplate)item(aquaculture:neptunium_leggings)item(aquaculture:neptunium_boots)item(aquaculture:neptunium_sword)item(aquaculture:neptunium_pickaxe)item(aquaculture:neptunium_axe)item(aquaculture:neptunium_bow)item(aquaculture:neptunium_fishing_rod))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.35d
+			y: 6.15d
+		}
+	]
+}

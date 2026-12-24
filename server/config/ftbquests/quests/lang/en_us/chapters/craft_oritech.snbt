@@ -55,7 +55,8 @@
 	quest.37A1244B37950E15.quest_desc: ["A small battery."]
 	quest.37F6B95BE9EDE7CE.quest_desc: ["Makes the rod beside it work harder."]
 	quest.3811D03407D1409F.quest_desc: ["Takes in power faster, also from the side."]
-	quest.388C8870B2C103D4.quest_desc: ["For circuits."]
+	quest.388C8870B2C103D4.quest_desc: ["For circuits. Any mod's will do."]
+	quest.388C8870B2C103D4.title: "Silicon"
 	quest.3A29F524452F555D.quest_desc: ["Points the laser at a place."]
 	quest.3A2A3D02381EA78F.quest_desc: ["An extender with a battery in it."]
 	quest.3A394277081DF79D.quest_desc: ["A small brain."]
@@ -83,7 +84,8 @@
 	quest.532FF74F8B5F5C54.quest_desc: ["Plants and sets blocks."]
 	quest.53636360FAFD222A.quest_desc: ["Carries power."]
 	quest.53636360FAFD222A.title: "&3Lines"
-	quest.53B03571CFC21BF9.quest_desc: ["A light, bright sheet."]
+	quest.53B03571CFC21BF9.quest_desc: ["A light, bright sheet. Any mod's will do."]
+	quest.53B03571CFC21BF9.title: "Plastic Sheet"
 	quest.53C337DA0EE208C0.quest_desc: ["Reaps and breaks."]
 	quest.54589CBEBB95E37C.quest_desc: ["Fuel or power, up it goes."]
 	quest.54750A2506B79B64.quest_desc: ["Lets a pipe reach one slot."]
@@ -131,7 +133,7 @@
 	quest.788DFD211D554F93.quest_desc: ["The cage around it."]
 	quest.794E87C90A3A4575.quest_desc: ["A ring of guides and motors. Shoot two things at each other and see."]
 	quest.7B3397AA4F180E32.quest_desc: ["Iron, wound up."]
-	quest.7B6D972777D90579.quest_desc: ["Gold and silver, or gold and redstone, in the Foundry."]
+	quest.7B6D972777D90579.quest_desc: ["Gold and silver, or gold and redstone, in the Foundry. Any mod's will do."]
 	quest.7B6D972777D90579.title: "&3Metals"
 	quest.7B7702BE53C76859.quest_desc: ["Strong thread."]
 	quest.7BE11D5092B5D90C.quest_desc: ["With a jetpack version."]

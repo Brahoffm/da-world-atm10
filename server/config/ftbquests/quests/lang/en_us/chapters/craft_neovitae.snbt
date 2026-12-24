@@ -1,0 +1,91 @@
+{
+	chapter.33A21E46735F01DA.title: "&4Neo Vitae"
+	quest.132DF708249FAE8D.quest_desc: ["Second altar. An emerald."]
+	quest.15C947E9990297A9.quest_desc: ["Out."]
+	quest.1849437259E07213.quest_desc: ["One stone, a block on top, and something small happens."]
+	quest.18B5DE8E1C620FFA.quest_desc: ["Of the one nobody names."]
+	quest.19232DE8448CFE33.quest_desc: ["Fourth altar."]
+	quest.19ADE99BDBF17F16.quest_desc: ["Of fire."]
+	quest.1A063865A10DF156.quest_desc: ["Third altar."]
+	quest.1A43A35D8A524671.quest_desc: ["Decides what it may learn."]
+	quest.1A89A66C654FC703.quest_desc: ["It is angry."]
+	quest.1A95B3453ABAD33E.quest_desc: ["Holds a little spirit. Fill it with a sentient sword."]
+	quest.1A99FAEBD67566D4.quest_desc: ["It breathes."]
+	quest.1AA9177B4FD8C8AE.quest_desc: ["Calm yourself beside it, and one cut gives much more."]
+	quest.1AC0429584649C6E.quest_desc: ["Crafts by blood."]
+	quest.1B5BB89768737613.quest_desc: ["The law of it."]
+	quest.1B6A7EDF1B905CEB.quest_desc: ["Laid out in a pattern."]
+	quest.1B6A7EDF1B905CEB.title: "&4Rituals"
+	quest.1C60D4257176B44B.quest_desc: ["For anything."]
+	quest.1CB4D402A8B66437.quest_desc: ["Holds the place."]
+	quest.1D6D0035443637B5.quest_desc: ["More at a time."]
+	quest.1DE926F31CB12EBD.quest_desc: ["Water without a bucket, a leap, a light, a magnet. Each use costs blood."]
+	quest.1DE926F31CB12EBD.title: "Sigils"
+	quest.3086A17E1442C584.quest_desc: ["Stone, soaked."]
+	quest.30A1B540A27C3BD2.quest_desc: ["A furnace that burns you."]
+	quest.312ED161EB1BF107.quest_desc: ["Fills the air with it."]
+	quest.322FE72369E4AAB4.quest_desc: ["From the ore of another place."]
+	quest.339FDDA73A5920E4.quest_desc: ["It learns from what you do and what is done to you."]
+	quest.339FDDA73A5920E4.title: "&4Sentient armour"
+	quest.363480926FC83277.quest_desc: ["Splash, or a cloud."]
+	quest.363480926FC83277.title: "To throw"
+	quest.36BEE9774DC0ED52.quest_desc: ["They live on will."]
+	quest.36BEE9774DC0ED52.title: "Sentient tools"
+	quest.375D9A578B54A818.quest_desc: ["Holds more."]
+	quest.3AFC263AB944544D.quest_desc: ["Of earth."]
+	quest.3B359E76C9807C7C.quest_desc: ["More again."]
+	quest.3B6DE20FDA01DF0C.quest_desc: ["Runs on the will of dead things."]
+	quest.3B6DE20FDA01DF0C.title: "&4Spirits"
+	quest.3BD50136E6BE7BF6.quest_desc: ["Keeps levels."]
+	quest.3D23FE8FFEE78F8B.quest_desc: ["Both."]
+	quest.3F380751AAF7A311.quest_desc: ["In the middle. An activation crystal wakes it."]
+	quest.3FE5C85D32C339FB.quest_desc: ["For most."]
+	quest.500014F72BB2AE1B.quest_desc: ["In."]
+	quest.50421D5BB66A0E8E.quest_desc: ["Sixth, and last."]
+	quest.50A939254C52254D.quest_desc: ["For the great table."]
+	quest.50A939254C52254D.title: "Tools of the forge"
+	quest.513C5020F058A26B.quest_desc: ["Out of beets and such."]
+	quest.5215EB9CEF4BAEB0.quest_desc: ["A great deal."]
+	quest.5328D0FDEE7F2629.quest_desc: ["Rub one on a blade or bow. It lasts for a while."]
+	quest.5328D0FDEE7F2629.title: "Oils"
+	quest.53740E0F5C813F04.quest_desc: ["A stranger one. It eats what comes near."]
+	quest.537461E5201E3C40.quest_desc: ["An altar that drinks. Give it your blood, or someone else's, and it gives back more than you would think."]
+	quest.537461E5201E3C40.title: "&4Neo Vitae"
+	quest.542F0ACA4694C3C0.quest_desc: ["Throw it."]
+	quest.5485D11BC4CA06BD.quest_desc: ["For that."]
+	quest.55583BFA61759299.quest_desc: ["Draws circles on the floor."]
+	quest.58DADBB18DB34E30.quest_desc: ["How it all works."]
+	quest.58DADBB18DB34E30.title: "&4The altar"
+	quest.5A597461370DD1FA.quest_desc: ["Eight around the altar make it grow."]
+	quest.5A7924C73DC28E7C.quest_desc: ["Twice as good."]
+	quest.5A7924C73DC28E7C.title: "Reinforced runes"
+	quest.5C013AA861FD4384.quest_desc: ["Fifth altar."]
+	quest.5D9F4500AF2E63FA.quest_desc: ["For the great ones."]
+	quest.5DBD6B74041EBB29.quest_desc: ["Stronger."]
+	quest.5E3C426D6854D93D.quest_desc: ["Grows crystals from the air."]
+	quest.7098B0C2A020B453.quest_desc: ["Up to six things and some blood become one. There is a reagent for every sigil."]
+	quest.7098B0C2A020B453.title: "&4The table"
+	quest.71F2DC4A15738E5E.quest_desc: ["A door to the demon's mines."]
+	quest.725B6E0473CD4F58.quest_desc: ["It moves a little."]
+	quest.730E583A09D0563E.quest_desc: ["A larger piece at once."]
+	quest.735E142B4D01EDD4.quest_desc: ["Pipes of will."]
+	quest.735E142B4D01EDD4.title: "Routing"
+	quest.736F7CA830850F3D.quest_desc: ["Faster, larger, or more from each drop."]
+	quest.736F7CA830850F3D.title: "Runes"
+	quest.748D55914286ADBC.quest_desc: ["A strange plant."]
+	quest.75249E46E787B74C.quest_desc: ["For stone, for trees, for a whole vein."]
+	quest.75249E46E787B74C.title: "Charges"
+	quest.7A0B2E4375ECB9F1.quest_desc: ["For liquids."]
+	quest.7B5A49EB12DE301B.quest_desc: ["A diamond. It ties the altar to you."]
+	quest.7C3367C77729DFA8.quest_desc: ["Swaps two places, blocks and all."]
+	quest.7C43560F22FD5082.quest_desc: ["One runs them all."]
+	quest.7C740BD51E090270.quest_desc: ["Draws the sign of air on a stone."]
+	quest.7C787E3DA25CE6F7.quest_desc: ["Leads it on."]
+	quest.7CDDC65D56A92DF8.quest_desc: ["A syringe on one brings the blood home."]
+	quest.7CDDC65D56A92DF8.title: "Blades to throw"
+	quest.7D526A6A30016635.quest_desc: ["Crushes and cuts ore for more."]
+	quest.7EEFBDC57A73B0FF.quest_desc: ["Each makes your tools something else."]
+	quest.7EEFBDC57A73B0FF.title: "Four tempers"
+	quest.7F4220FA4FE63823.quest_desc: ["Sooner."]
+	quest.7F8FB57F3C12E3BC.quest_desc: ["A potion of your own mixing."]
+}

@@ -1,0 +1,240 @@
+{
+	autofocus_id: "7EC5D283B1ECF794"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_productivemetalworks"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "productivemetalworks:black_foundry_controller" }
+	id: "7D10B72DC175622A"
+	order_index: 45
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7EC5D283B1ECF794"
+			rewards: [
+				{ id: "3C4BD9A0C631D76A", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 8L, id: "5C8A78E1313DA4EE", item: { count: 1, id: "productivemetalworks:fire_clay" }, type: "item" }
+			]
+			x: 1.08d
+			y: 3.15d
+		}
+		{
+			dependencies: ["7EC5D283B1ECF794"]
+			id: "3C424CFBFD525ADD"
+			rewards: [
+				{ id: "11B190AFFFAD1297", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 8L, id: "3E0F5AC7C4B789EE", item: { count: 1, id: "productivemetalworks:fire_brick" }, type: "item" }
+			]
+			x: -1.92d
+			y: 1.65d
+		}
+		{
+			dependencies: ["3C424CFBFD525ADD"]
+			icon: { id: "productivemetalworks:black_fire_bricks" }
+			id: "595DEC08BF77D65A"
+			rewards: [
+				{ id: "3813134406AB8470", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 16L, id: "53905B1E16D7B1C0", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_fire_bricks)item(productivemetalworks:white_fire_bricks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.67d
+			y: 0.05d
+		}
+		{
+			dependencies: ["3C424CFBFD525ADD"]
+			icon: { id: "productivemetalworks:black_foundry_controller" }
+			id: "1A8C2A885CFE0679"
+			rewards: [
+				{ id: "5452069AABCC95AD", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "336490D988F2DB83", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_foundry_controller)item(productivemetalworks:white_foundry_controller))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.17d
+			y: 0.05d
+		}
+		{
+			dependencies: ["3C424CFBFD525ADD"]
+			icon: { id: "productivemetalworks:black_foundry_tank" }
+			id: "37EFC71B92E8D57B"
+			rewards: [
+				{ id: "3BD3BF1A5E6A03E6", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3A0C13F90FA7E90E", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_foundry_tank)item(productivemetalworks:white_foundry_tank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.67d
+			y: 0.05d
+		}
+		{
+			dependencies: ["3C424CFBFD525ADD"]
+			icon: { id: "productivemetalworks:black_foundry_drain" }
+			id: "751EB50EEF90CA66"
+			rewards: [
+				{ id: "788116DCB246640B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1842E7576CAE299E", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_foundry_drain)item(productivemetalworks:white_foundry_drain))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.17d
+			y: 0.05d
+		}
+		{
+			dependencies: ["3C424CFBFD525ADD"]
+			icon: { id: "productivemetalworks:black_foundry_window" }
+			id: "5E53EFA0C8A2DAFA"
+			rewards: [
+				{ id: "10A68D03C422792A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "31D9524750D64E0F", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_foundry_window)item(productivemetalworks:white_foundry_window))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.67d
+			y: -1.25d
+		}
+		{
+			dependencies: ["3C424CFBFD525ADD"]
+			id: "5C16A1980D31E436"
+			rewards: [
+				{ id: "18F13F7CF77CB8DF", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "79E4A19F96627375", item: { count: 1, id: "productivemetalworks:foundry_tap" }, type: "item" }
+			]
+			x: -4.17d
+			y: -1.25d
+		}
+		{
+			dependencies: ["3C424CFBFD525ADD"]
+			id: "7AF4224C28FCE8B4"
+			rewards: [
+				{ id: "133B373059CF3F73", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7353CCCC6294B1EC", item: { count: 1, id: "productivemetalworks:casting_table" }, type: "item" }
+			]
+			x: 1.08d
+			y: 0.05d
+		}
+		{
+			dependencies: ["3C424CFBFD525ADD"]
+			id: "78205B627C9D19EE"
+			rewards: [
+				{ id: "36F4BBB48511B537", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "17FEFD73B945D334", item: { count: 1, id: "productivemetalworks:casting_basin" }, type: "item" }
+			]
+			x: -2.67d
+			y: -1.25d
+		}
+		{
+			dependencies: ["7AF4224C28FCE8B4"]
+			id: "1F2F5A70334C189A"
+			rewards: [
+				{ id: "37DCED40C83255E1", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "15E55C91D74C30CF", item: { count: 1, id: "productivemetalworks:ingot_cast" }, type: "item" }
+			]
+			x: 1.83d
+			y: -1.55d
+		}
+		{
+			dependencies: ["7AF4224C28FCE8B4"]
+			icon: { id: "productivemetalworks:gear_cast" }
+			id: "56AC14072BF6778C"
+			rewards: [
+				{ id: "3EB562F02B08BDD1", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "77B8F42998034A9E", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:gem_cast)item(productivemetalworks:plate_cast)item(productivemetalworks:rod_cast)item(productivemetalworks:gear_cast))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.33d
+			y: -1.55d
+		}
+		{
+			dependencies: ["3C424CFBFD525ADD"]
+			icon: { id: "productivemetalworks:powered_heating_coil" }
+			id: "1A08D8139FC6C082"
+			rewards: [
+				{ id: "1D6D32C835C05B6C", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "306CAD4438486BCF", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:liquid_heating_coil)item(productivemetalworks:powered_heating_coil)item(productivemetalworks:high_powered_heating_coil))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.17d
+			y: -1.25d
+		}
+		{
+			dependencies: ["1F2F5A70334C189A"]
+			id: "173E9A2CC627415B"
+			rewards: [
+				{ count: 16, id: "7212CE8F623B4E56", item: { count: 1, id: "productivemetalworks:fire_brick" }, type: "item" }
+				{ id: "1836F71C8B75F2AE", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5251F1EE79F49545", item: { count: 1, id: "productivemetalworks:meat_ingot" }, type: "item" }
+			]
+			x: 1.83d
+			y: -3.15d
+		}
+		{
+			dependencies: ["7EC5D283B1ECF794"]
+			icon: { id: "sgearmetalworks:pickaxe_cast" }
+			id: "1DDE706CC6B54355"
+			rewards: [
+				{ id: "158E5DF377AB830A", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "54E1FDA74E6CB485", item: { components: { "ftbfiltersystem:filter": "or(item(sgearmetalworks:pickaxe_cast)item(sgearmetalworks:axe_cast)item(sgearmetalworks:shovel_cast)item(sgearmetalworks:sword_cast)item(sgearmetalworks:hoe_cast)item(sgearmetalworks:hammer_cast)item(sgearmetalworks:katana_cast)item(sgearmetalworks:spear_cast)item(sgearmetalworks:dagger_cast))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.08d
+			y: 2.4d
+		}
+		{
+			dependencies: ["1DDE706CC6B54355"]
+			icon: { id: "sgearmetalworks:chestplate_cast" }
+			id: "32CC66A723AAD5E9"
+			rewards: [
+				{ id: "1A366F87BF9D3AB3", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "16A73C23269EE086", item: { components: { "ftbfiltersystem:filter": "or(item(sgearmetalworks:helmet_cast)item(sgearmetalworks:chestplate_cast)item(sgearmetalworks:leggings_cast)item(sgearmetalworks:boots_cast)item(sgearmetalworks:shield_cast))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.67d
+			y: 1.65d
+		}
+		{
+			dependencies: ["1DDE706CC6B54355"]
+			icon: { id: "sgearmetalworks:ring_cast" }
+			id: "5202CE7ABC37CE3B"
+			rewards: [
+				{ count: 16, id: "7617A2B82FDD3DFE", item: { count: 1, id: "productivemetalworks:fire_brick" }, type: "item" }
+				{ id: "525A09862DB67418", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "552B69E3D636B0ED", item: { components: { "ftbfiltersystem:filter": "or(item(sgearmetalworks:ring_cast)item(sgearmetalworks:bracelet_cast)item(sgearmetalworks:necklace_cast))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.67d
+			y: 3.15d
+		}
+	]
+}

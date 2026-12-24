@@ -1,0 +1,103 @@
+{
+	chapter.3311770263D01F85.title: "&6Mystical Agriculture"
+	quest.1009CAD7E01DCFED.quest_desc: ["A seed that could be anything."]
+	quest.1009CAD7E01DCFED.title: "&6Seeds"
+	quest.1174E4666C43E2DE.quest_desc: ["Waters more at once."]
+	quest.13408AD8138E9A33.quest_desc: ["Under the field. The better it is, the deeper it works."]
+	quest.14D36AD890C9031B.quest_desc: ["Grow what they drop."]
+	quest.14D36AD890C9031B.title: "Beasts on a stalk"
+	quest.15767B3FFA0023F4.quest_desc: ["Reaps the field."]
+	quest.1624BAB18B948F57.quest_desc: ["Faster with every upgrade."]
+	quest.177C2ABBA5AEBFED.quest_desc: ["Better."]
+	quest.17CF13436EDD181B.quest_desc: ["Each tier has more room for augments."]
+	quest.17CF13436EDD181B.title: "Armour of Prudentium"
+	quest.1AF8B6B6017E72EF.quest_desc: ["This one never does."]
+	quest.1C52FEB667C90072.quest_desc: ["You need not go down there again."]
+	quest.1C52FEB667C90072.title: "Netherite on a stalk"
+	quest.1CACBB60F2FA4E04.quest_desc: ["Under the field. The better it is, the deeper it works."]
+	quest.1F26F6E1C56D78E2.quest_desc: ["From its ore, and from monsters now and then."]
+	quest.1F26F6E1C56D78E2.title: "&6Inferium"
+	quest.1FEF2A8AA07DE346.quest_desc: ["Under the field. The better it is, the deeper it works."]
+	quest.300A6D76C86D4CB7.quest_desc: ["A higher one does it all better."]
+	quest.300A6D76C86D4CB7.title: "Upgrades"
+	quest.3017CFD39FBD2FED.quest_desc: ["Better than netherite."]
+	quest.3017CFD39FBD2FED.title: "Tools of Imperium"
+	quest.304E16106783FBEA.quest_desc: ["Kill with it, and a Soul Jar fills."]
+	quest.316B7EA8ED7920AB.quest_desc: ["One kind of soul in each."]
+	quest.3296FD5F5112A755.quest_desc: ["Four Inferium."]
+	quest.3296FD5F5112A755.title: "&6Prudentium"
+	quest.3431139B23F25013.quest_desc: ["Four Imperium."]
+	quest.3431139B23F25013.title: "&6Supremium"
+	quest.354109C3F1F4188F.quest_desc: ["Four lower essences and this make one higher. It wears out."]
+	quest.365B365273AFCF3E.quest_desc: ["Things grow while you walk around with it."]
+	quest.37A7B073BA5E4DD7.quest_desc: ["Better."]
+	quest.382B0A2AB4513084.quest_desc: ["Grow metal, monsters and stars in a field. It begins with two ores, and ends with never needing an ore again."]
+	quest.382B0A2AB4513084.title: "&6Mystical Agriculture"
+	quest.395C8D872682AEDD.quest_desc: ["Gets souls out of what monsters drop."]
+	quest.39789E8BACE0AFD4.quest_desc: ["Better than iron."]
+	quest.39789E8BACE0AFD4.title: "Tools of Inferium"
+	quest.39798D884499268C.quest_desc: ["Makes any plant ripe at once."]
+	quest.39798D884499268C.title: "Fertiliser"
+	quest.3AFCAF30DF66D1F5.quest_desc: ["Iron, coal, wood, stone: whichever you need most."]
+	quest.3AFCAF30DF66D1F5.title: "The first of them"
+	quest.3BBDD4BAC161A127.quest_desc: ["For Imperium and up."]
+	quest.3BBDD4BAC161A127.title: "Gems on a stalk"
+	quest.3BDEDBA358207404.quest_desc: ["Nearly the best there is."]
+	quest.3BDEDBA358207404.title: "Tools of Supremium"
+	quest.3C3FE761853B82F0.quest_desc: ["Holds the four elements for the altar."]
+	quest.3C3FE761853B82F0.title: "&6Awakened"
+	quest.3D7BF57BF4BDA61F.quest_desc: ["Pearls, rods, tears and skulls."]
+	quest.3D7BF57BF4BDA61F.title: "Worse things on a stalk"
+	quest.3FF24BF1236E6B7C.quest_desc: ["Wear all four."]
+	quest.3FF24BF1236E6B7C.title: "Awakened armour"
+	quest.50E2B598338B05FB.quest_desc: ["The best soil there is."]
+	quest.5154FDEB59BD0517.quest_desc: ["Each tier has more room for augments."]
+	quest.5154FDEB59BD0517.title: "Armour of Imperium"
+	quest.523387D56033A661.quest_desc: ["Better."]
+	quest.52D516566B14231A.quest_desc: ["Waters more at once."]
+	quest.5328AF5D3CC6920D.quest_desc: ["Carries levels."]
+	quest.53C3948B63E573B1.quest_desc: ["Waters more at once."]
+	quest.546532AA6D1580E3.quest_desc: ["The strongest."]
+	quest.55307565E3CE1A06.quest_desc: ["Each tier has more room for augments."]
+	quest.55307565E3CE1A06.title: "Armour of Inferium"
+	quest.554E9BBE32FBDACC.quest_desc: ["For the machines of this mod."]
+	quest.5615B40F9C514C37.quest_desc: ["A lump of many things, for the simple seeds."]
+	quest.5615B40F9C514C37.title: "Agglomeratio"
+	quest.56F1CC7CB55A212B.quest_desc: ["Four, and four vessels between them."]
+	quest.570367321C66FC54.quest_desc: ["For seeds of monsters."]
+	quest.57E56C031E6DA43F.quest_desc: ["Speed, sight, more hearts, larger holes. One lets you fly."]
+	quest.57E56C031E6DA43F.title: "Augments"
+	quest.580CA6E3615D4E66.quest_desc: ["Waters more at once."]
+	quest.58BB957B37E4DA54.quest_desc: ["Better again."]
+	quest.58BB957B37E4DA54.title: "Tools of Tertium"
+	quest.59936CB91FF2E482.quest_desc: ["Eight around it. Metal and essence on them, the seed in the middle."]
+	quest.59E3B9C8830FD580.quest_desc: ["Waters more at once."]
+	quest.5AF9F52402068241.quest_desc: ["Four Tertium."]
+	quest.5AF9F52402068241.title: "&6Imperium"
+	quest.5AFC69FFE1CC5D4C.quest_desc: ["Four Prudentium."]
+	quest.5AFC69FFE1CC5D4C.title: "&6Tertium"
+	quest.5B086ECA66404F96.quest_desc: ["Better soil gives more."]
+	quest.5B4B6DD13A18AA47.quest_desc: ["Under the field. The better it is, the deeper it works."]
+	quest.5BA593E4371136E5.quest_desc: ["Makes them out of essence."]
+	quest.5D2229A54A80C583.quest_desc: ["Each tier has more room for augments."]
+	quest.5D2229A54A80C583.title: "Armour of Tertium"
+	quest.5D6F68CAAB38A381.quest_desc: ["Turns spare seeds back to essence."]
+	quest.5E6F72AF291E5923.quest_desc: ["It does nothing yet."]
+	quest.70B45BDF09C5483E.quest_desc: ["A greater altar."]
+	quest.70E392FDB64C1CDB.quest_desc: ["Lies in soul sand valleys."]
+	quest.70E392FDB64C1CDB.title: "&6Souls"
+	quest.7303A5A0DB6E5FFD.quest_desc: ["Under the field. The better it is, the deeper it works."]
+	quest.7386973BF8741F7A.quest_desc: ["Puts augments into tools and armour."]
+	quest.7386973BF8741F7A.title: "&6Machines and augments"
+	quest.76FAB137BE1882F1.quest_desc: ["From its ore, down there."]
+	quest.78BA8B5736FD5997.quest_desc: ["For the five below."]
+	quest.790BB294D92888B3.quest_desc: ["Each tier has more room for augments."]
+	quest.790BB294D92888B3.title: "Armour of Supremium"
+	quest.791371D1CC359C86.quest_desc: ["It could be anyone's."]
+	quest.79A63978CA0D4040.quest_desc: ["Essence, from a field."]
+	quest.7A673DCB997651D5.quest_desc: ["In the middle."]
+	quest.7A914F16E114FB3F.quest_desc: ["Better than diamond."]
+	quest.7A914F16E114FB3F.title: "Tools of Prudentium"
+	quest.7BAD9C96A5F3566E.quest_desc: ["It woke up."]
+	quest.7C6EB283133D596C.quest_desc: ["Enchants with essence, and you choose."]
+}

@@ -1,0 +1,390 @@
+{
+	autofocus_id: "3BD94A5C84049E9E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_undergarden"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "undergarden:utherium_crystal" }
+	id: "59BDE9D200782B3B"
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3BD94A5C84049E9E"
+			rewards: [
+				{ id: "1315311832494C27", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "56FDCF15412A2DBD", item: { count: 1, id: "undergarden:catalyst" }, type: "item" }
+			]
+			x: -1.6d
+			y: 1.12d
+		}
+		{
+			dependencies: ["3BD94A5C84049E9E"]
+			id: "119A87DD50F781D8"
+			rewards: [
+				{ id: "11E573ED9EA5CD05", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 16L, id: "3C43C54570694C2F", item: { count: 1, id: "undergarden:depthrock" }, type: "item" }
+			]
+			x: -0.1d
+			y: -1.88d
+		}
+		{
+			dependencies: ["119A87DD50F781D8"]
+			icon: { id: "undergarden:droopvine_item" }
+			id: "706FFC7423C1F2A9"
+			rewards: [
+				{ id: "5263FDBB4CEF7C91", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "5B100E35C2EBE413", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:underbeans)item(undergarden:droopvine_item)item(undergarden:blisterberry))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.5d
+			y: -4.12d
+		}
+		{
+			dependencies: ["119A87DD50F781D8"]
+			id: "1CD8FCEAD53CF05D"
+			rewards: [
+				{ id: "5467C6AAEF4CA68D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "52AD9AFB4DBE2749", item: { count: 1, id: "undergarden:ditchbulb" }, type: "item" }
+			]
+			x: 1.5d
+			y: -5.62d
+		}
+		{
+			dependencies: ["1CD8FCEAD53CF05D"]
+			id: "18417ED07A8AE8A2"
+			rewards: [
+				{ id: "11F5FF9EF18B90D8", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1AB9DFB870401E45", item: { count: 1, id: "undergarden:ditchbulb_paste" }, type: "item" }
+			]
+			x: 3.1d
+			y: -5.62d
+		}
+		{
+			dependencies: ["119A87DD50F781D8"]
+			id: "7394A8E5F90E9D20"
+			rewards: [
+				{ id: "5EEDB8C19123CB3F", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "7C98A8C8A3652420", item: { count: 1, id: "undergarden:shard_torch" }, type: "item" }
+			]
+			x: 1.5d
+			y: -2.62d
+		}
+		{
+			dependencies: ["119A87DD50F781D8"]
+			icon: { id: "undergarden:smogstem_log" }
+			id: "759BB88EB595D79B"
+			rewards: [
+				{ id: "55C21F9C43B278F6", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 8L, id: "3F26E9434A957625", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:smogstem_log)item(undergarden:wigglewood_log)item(undergarden:grongle_log))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.5d
+			y: 1.12d
+		}
+		{
+			dependencies: ["119A87DD50F781D8"]
+			icon: { id: "undergarden:indigo_mushroom" }
+			id: "3AB6A10BF5B838E7"
+			rewards: [
+				{ id: "72CB9B4F67A74155", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3A146068D633AC6B", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:blood_mushroom)item(undergarden:ink_mushroom)item(undergarden:indigo_mushroom)item(undergarden:veil_mushroom))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.5d
+			y: -1.12d
+		}
+		{
+			dependencies: ["759BB88EB595D79B"]
+			id: "14D3A014160E276A"
+			rewards: [
+				{ id: "3640B17EA97C1622", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3DA5E59397A53029", item: { count: 1, id: "undergarden:twistytwig" }, type: "item" }
+			]
+			x: 3.1d
+			y: 1.12d
+		}
+		{
+			dependencies: ["14D3A014160E276A"]
+			id: "11E8924A1BCF8149"
+			rewards: [
+				{ id: "782999E1899A66C3", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "35D465726A93B0C5", item: { count: 1, id: "undergarden:slingshot" }, type: "item" }
+			]
+			x: 4.7d
+			y: 1.88d
+		}
+		{
+			dependencies: ["14D3A014160E276A"]
+			id: "71FF01E95DB698C9"
+			rewards: [
+				{ id: "343256431A303D4C", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "57E8244164D714FE", item: { count: 1, id: "undergarden:blisterbomb" }, type: "item" }
+			]
+			x: 4.7d
+			y: 0.38d
+		}
+		{
+			dependencies: ["11E8924A1BCF8149"]
+			id: "32B2D87A2CCDBCAC"
+			rewards: [
+				{ count: 2, id: "10B9EC34FFB2A78C", item: { count: 1, id: "undergarden:cloggrum_ingot" }, type: "item" }
+				{ id: "13767B51B69AA44F", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1092507EEB42FE46", item: { count: 1, id: "undergarden:infuser" }, type: "item" }
+			]
+			x: 6.3d
+			y: 1.88d
+		}
+		{
+			dependencies: ["3BD94A5C84049E9E"]
+			id: "562BA5D6642BF5EA"
+			rewards: [
+				{ id: "355D066BA8A31985", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 4L, id: "197BD4C248E9D11A", item: { count: 1, id: "undergarden:cloggrum_ingot" }, type: "item" }
+			]
+			x: -3.1d
+			y: -1.88d
+		}
+		{
+			dependencies: ["562BA5D6642BF5EA"]
+			icon: { id: "undergarden:cloggrum_battleaxe" }
+			id: "35F4E56A46749321"
+			rewards: [
+				{ id: "3E3F0A2969E5A25E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5C77FAF7740D3D68", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:cloggrum_pickaxe)item(undergarden:cloggrum_axe)item(undergarden:cloggrum_shovel)item(undergarden:cloggrum_sword)item(undergarden:cloggrum_hoe)item(undergarden:cloggrum_battleaxe)item(undergarden:cloggrum_shield))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.7d
+			y: -3.38d
+		}
+		{
+			dependencies: ["562BA5D6642BF5EA"]
+			icon: { id: "undergarden:cloggrum_boots" }
+			id: "7EB6DA26BC1E5123"
+			rewards: [
+				{ id: "3ED03F4F58B2FE56", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "702C6BB03C009892", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:cloggrum_helmet)item(undergarden:cloggrum_chestplate)item(undergarden:cloggrum_leggings)item(undergarden:cloggrum_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.7d
+			y: -1.88d
+		}
+		{
+			dependencies: ["562BA5D6642BF5EA"]
+			id: "7AED87A427BAF063"
+			rewards: [
+				{ id: "398FAD93FE8B27E9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "5BEEE3EE5B3C86D1", item: { count: 1, id: "undergarden:froststeel_ingot" }, type: "item" }
+			]
+			x: -4.7d
+			y: -5.62d
+		}
+		{
+			dependencies: ["7AED87A427BAF063"]
+			icon: { id: "undergarden:froststeel_sword" }
+			id: "7E6F927C91E82823"
+			rewards: [
+				{ id: "7FACAF957A74229A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1C67777D6F7805A0", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:froststeel_pickaxe)item(undergarden:froststeel_axe)item(undergarden:froststeel_shovel)item(undergarden:froststeel_sword)item(undergarden:froststeel_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.3d
+			y: -6.38d
+		}
+		{
+			dependencies: ["7AED87A427BAF063"]
+			icon: { id: "undergarden:froststeel_chestplate" }
+			id: "1CC6D619617CFC63"
+			rewards: [
+				{ id: "758BCBCE65E66FA8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "71D9590476F3DE47", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:froststeel_helmet)item(undergarden:froststeel_chestplate)item(undergarden:froststeel_leggings)item(undergarden:froststeel_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.3d
+			y: -4.88d
+		}
+		{
+			dependencies: ["562BA5D6642BF5EA"]
+			id: "1DB62B6414DDC0BC"
+			rewards: [
+				{ id: "707B92C435698437", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 4L, id: "1CD23F385123F25C", item: { count: 1, id: "undergarden:utherium_crystal" }, type: "item" }
+			]
+			x: -4.7d
+			y: 1.12d
+		}
+		{
+			dependencies: ["1DB62B6414DDC0BC"]
+			icon: { id: "undergarden:utherium_sword" }
+			id: "370645AD34B73453"
+			rewards: [
+				{ id: "14298F7C0B1CBC72", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3965E26FE80DC788", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:utherium_pickaxe)item(undergarden:utherium_axe)item(undergarden:utherium_shovel)item(undergarden:utherium_sword)item(undergarden:utherium_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.3d
+			y: -0.38d
+		}
+		{
+			dependencies: ["1DB62B6414DDC0BC"]
+			icon: { id: "undergarden:utherium_chestplate" }
+			id: "50BC9B77960B43EC"
+			rewards: [
+				{ id: "3DF70F4E3FF3CD1A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "17EAF7F0FF87DCF7", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:utherium_helmet)item(undergarden:utherium_chestplate)item(undergarden:utherium_leggings)item(undergarden:utherium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.3d
+			y: 1.12d
+		}
+		{
+			dependencies: ["1DB62B6414DDC0BC"]
+			id: "513D9E315D2BFDF9"
+			rewards: [
+				{ count: 4, id: "1210B58764C68047", item: { count: 1, id: "undergarden:utheric_shard" }, type: "item" }
+				{ id: "533B56DEBF297609", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 2L, id: "35118F1110C5B3BB", item: { count: 1, id: "undergarden:regalium_crystal" }, type: "item" }
+			]
+			x: -6.3d
+			y: 2.62d
+		}
+		{
+			dependencies: ["1DB62B6414DDC0BC"]
+			id: "51BB2678AF8F2380"
+			rewards: [
+				{ id: "3D50DF5DE99AFA8E", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 2L, id: "7BB3CFCAE550F1C1", item: { count: 1, id: "undergarden:forgotten_ingot" }, type: "item" }
+			]
+			x: -3.2d
+			y: 4.88d
+		}
+		{
+			dependencies: ["51BB2678AF8F2380"]
+			id: "12B29CC451F192C2"
+			rewards: [
+				{ id: "5EA1772880B77318", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "32A582D011FAC9E9", item: { count: 1, id: "undergarden:forgotten_upgrade_smithing_template" }, type: "item" }
+			]
+			x: -1.6d
+			y: 4.88d
+		}
+		{
+			dependencies: ["12B29CC451F192C2"]
+			icon: { id: "undergarden:forgotten_battleaxe" }
+			id: "1377BABD35BCD814"
+			rewards: [
+				{ id: "76B29033D02CC5BC", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3165F5420E3BDE2A", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:forgotten_pickaxe)item(undergarden:forgotten_axe)item(undergarden:forgotten_shovel)item(undergarden:forgotten_sword)item(undergarden:forgotten_hoe)item(undergarden:forgotten_battleaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 0.0d
+			y: 4.88d
+		}
+		{
+			dependencies: ["1377BABD35BCD814"]
+			icon: { id: "undergarden:denizen_mask" }
+			id: "5E07BFAA10AB7051"
+			rewards: [
+				{ id: "197F8EC48BDFE56E", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3C09F9B1C804DAE2", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:denizen_mask)item(undergarden:ancient_helmet)item(undergarden:ancient_chestplate)item(undergarden:ancient_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.6d
+			y: 3.38d
+		}
+		{
+			dependencies: ["1377BABD35BCD814"]
+			id: "35E1CA2D51CB9D26"
+			rewards: [
+				{ id: "37C3F830DE0B86C7", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "1BA6998C5A4EE4B6", item: { count: 1, id: "undergarden:rogdorium" }, type: "item" }
+			]
+			x: 1.6d
+			y: 4.88d
+		}
+		{
+			dependencies: ["1377BABD35BCD814"]
+			id: "5388E822DD8F8FD6"
+			rewards: [
+				{ id: "533AC75AE4E76E55", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "306E96C90AA0F75B", item: { count: 1, id: "undergarden:mogmoss" }, type: "item" }
+			]
+			x: 1.6d
+			y: 6.38d
+		}
+		{
+			dependencies: ["1377BABD35BCD814"]
+			id: "78A7AAE62F131785"
+			rewards: [
+				{ count: 4, id: "3F52EF79FF96A050", item: { count: 1, id: "undergarden:utherium_crystal" }, type: "item" }
+				{ id: "1AA5F2A87DAEDAA4", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3FF1159657DF2B49", item: { count: 1, id: "undergarden:gloomper_leg" }, type: "item" }
+			]
+			x: 2.9d
+			y: 4.88d
+		}
+	]
+}

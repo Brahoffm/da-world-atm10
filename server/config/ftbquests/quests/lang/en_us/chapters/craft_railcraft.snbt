@@ -1,0 +1,76 @@
+{
+	chapter.1D96678F12002792.title: "&6Railcraft"
+	quest.100159FB0E6A4877.quest_desc: ["By hand, by redstone or by name."]
+	quest.100159FB0E6A4877.title: "Switch stands"
+	quest.106B70AC2418419C.quest_desc: ["Fill a train as it stands."]
+	quest.106B70AC2418419C.title: "Loaders"
+	quest.10D8770F79CCB26A.quest_desc: ["What it lies on."]
+	quest.1210FCB363015C7E.quest_desc: ["Straight up."]
+	quest.1589E3BAA02C7379.quest_desc: ["It keeps the place awake."]
+	quest.1589E3BAA02C7379.title: "World spike"
+	quest.192FB35036738B2B.quest_desc: ["Out of it, with creosote."]
+	quest.19F05585E3170361.quest_desc: ["Three by three by four. Iron and coke make steel."]
+	quest.1A662F62B0DDDEA5.quest_desc: ["Very fast. Slow down for curves."]
+	quest.1C997579E9C5C82E.quest_desc: ["To redstone."]
+	quest.1DE2AC8DA1F7A5ED.quest_desc: ["And empty it."]
+	quest.1DE2AC8DA1F7A5ED.title: "Unloaders"
+	quest.1EAEB07D0DEE5B2F.quest_desc: ["They show how tracks and signals talk."]
+	quest.306059B9478DABB6.quest_desc: ["The largest."]
+	quest.317FF81080826A42.quest_desc: ["Swaps one for another."]
+	quest.31A1FB9CE3A2E720.quest_desc: ["For the signals."]
+	quest.31A1FB9CE3A2E720.title: "&6Signals"
+	quest.3228BB4C2CDB0C74.quest_desc: ["Here the way splits."]
+	quest.3228BB4C2CDB0C74.title: "Switches"
+	quest.34925009781080E0.quest_desc: ["Creosote and wood."]
+	quest.365A7F018925A4D2.quest_desc: ["Two lamps, or for a crossing."]
+	quest.365A7F018925A4D2.title: "More signals"
+	quest.366C37B727412E93.quest_desc: ["Couple, launch, stop, turn around. There are more than twenty."]
+	quest.366C37B727412E93.title: "Special tracks"
+	quest.379C21BC1CAA15A7.quest_desc: ["Silent. It takes power from the track."]
+	quest.3A35804F4CC92232.quest_desc: ["It links carts. Every railwayman has one."]
+	quest.3A35804F4CC92232.title: "Crowbar"
+	quest.3AE3BCEB8EB42565.quest_desc: ["So you look the part."]
+	quest.3B58A4ABB509D88B.quest_desc: ["Three by three by three, hollow."]
+	quest.3B58A4ABB509D88B.title: "&6Coke and steel"
+	quest.3B89CD3143CEB860.quest_desc: ["Cheap, and slow."]
+	quest.3B89CD3143CEB860.title: "Strap iron"
+	quest.3E6BB069A9EF50F8.quest_desc: ["Water, coal, and a whistle."]
+	quest.3E6BB069A9EF50F8.title: "&6Engines and carts"
+	quest.50B006FA5BF14042.quest_desc: ["What just went by?"]
+	quest.50B006FA5BF14042.title: "Detectors"
+	quest.50E8ED76727C713F.quest_desc: ["Better, if it is hot."]
+	quest.512E0E7F272C7054.quest_desc: ["Rolls metal by hand."]
+	quest.512E0E7F272C7054.title: "&6Making rails"
+	quest.5135C8345C94C22A.quest_desc: ["Rolls by itself."]
+	quest.521CE4252CD163AC.quest_desc: ["For the special ones."]
+	quest.5392A6872BEEB1B2.quest_desc: ["Faster, and it stands a bang."]
+	quest.5396C88B3AFD0DA8.quest_desc: ["A middle one."]
+	quest.58036C8B9FC623CC.quest_desc: ["From redstone."]
+	quest.588F23D25C19B8E3.quest_desc: ["For electric engines."]
+	quest.58CE58A4F4CF8482.quest_desc: ["A large one."]
+	quest.590A3470CAD6E71E.quest_desc: ["It turns, and wears out."]
+	quest.591410B24AEF8380.quest_desc: ["A tank that fills when it rains."]
+	quest.5B70E7EC392DF830.quest_desc: ["Eats through a mountain."]
+	quest.5D22D03175FF1A11.quest_desc: ["It wears down."]
+	quest.5E1164CC27A3786F.quest_desc: ["Hard and heavy."]
+	quest.5E1164CC27A3786F.title: "Steel gear"
+	quest.5E1DD0C15A76D232.quest_desc: ["For liquids, for power, or to keep the way loaded."]
+	quest.5E1DD0C15A76D232.title: "Carts"
+	quest.5EDE258991450D1D.quest_desc: ["Takes it up behind."]
+	quest.706B81B7CB21326C.quest_desc: ["Two by three by two. It crushes, for power."]
+	quest.70E33EADBEC5212F.quest_desc: ["A small one."]
+	quest.7381C7BE2A52CAC2.quest_desc: ["Under a boiler."]
+	quest.7381C7BE2A52CAC2.title: "&6Steam"
+	quest.7528A42C4634301A.quest_desc: ["Turns a track into another shape."]
+	quest.7655B52D4B0F43A2.quest_desc: ["Puts carts on the track."]
+	quest.77B7F976022FD80B.quest_desc: ["This one."]
+	quest.7880EC6E1F2B5DD4.quest_desc: ["And this one, between two signals."]
+	quest.7AE9D6A78AD77D3E.quest_desc: ["Rails, engines, steam and signals. Here a railway is work, and worth it. Any mod's will do."]
+	quest.7AE9D6A78AD77D3E.title: "&6Railcraft"
+	quest.7C505B58641F4218.quest_desc: ["One train to a block. Link pairs with a tuner."]
+	quest.7E2727249315B714.quest_desc: ["Above it."]
+	quest.7E2AB7922D8AFB75.quest_desc: ["Half of a track."]
+	quest.7E34B1082931E23D.quest_desc: ["Lays track before it."]
+	quest.7E4363D2075BC684.quest_desc: ["Smelts nine at once, by steam."]
+	quest.7EC102151D7F684B.quest_desc: ["Tells what the next one shows."]
+}

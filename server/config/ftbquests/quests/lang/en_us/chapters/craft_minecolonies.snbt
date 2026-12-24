@@ -1,0 +1,42 @@
+{
+	chapter.39B68FFCDBF0AC73.title: "&eMineColonies"
+	quest.1254B81AAF73553B.quest_desc: ["What do they want now?"]
+	quest.14B6668F68798600.quest_desc: ["Found a town. The people build it, you bring what they lack."]
+	quest.14B6668F68798600.title: "&eMineColonies"
+	quest.19AE102615537C24.quest_desc: ["For the children."]
+	quest.1CA90F8BCA587EBA.quest_desc: ["Fish."]
+	quest.304A4A3907A1E50A.quest_desc: ["Better bread."]
+	quest.348FF8EB7F33836C.quest_desc: ["Here it begins."]
+	quest.3585DE8C864F3FB6.quest_desc: ["A ship by the water, or a camp. You get one."]
+	quest.3585DE8C864F3FB6.title: "&eA town"
+	quest.37873A7029198EC1.quest_desc: ["He goes, so that you need not."]
+	quest.38F7CB5AFF18EAA3.quest_desc: ["He carries it."]
+	quest.3AC4D72A0A1C41C4.quest_desc: ["A warm meal."]
+	quest.3C9CE97D923E0C75.quest_desc: ["They get better."]
+	quest.3C9CE97D923E0C75.title: "Training"
+	quest.3EFEEE483A220744.quest_desc: ["More come, if it is nice here."]
+	quest.3F5608FCEC135765.quest_desc: ["Stone."]
+	quest.525BBCBCCF29DA2C.quest_desc: ["Research makes the whole town better."]
+	quest.5466F77BA0F4B884.quest_desc: ["One store for all."]
+	quest.5819947154681AC9.quest_desc: ["For everyone."]
+	quest.59A9058162DCE7B6.quest_desc: ["Many guards."]
+	quest.5B75D60A7CC7358D.quest_desc: ["They will come for you. Be ready."]
+	quest.5B75D60A7CC7358D.title: "&eA city"
+	quest.5BA591BB565EF528.quest_desc: ["Home, or help."]
+	quest.5BA591BB565EF528.title: "Scrolls"
+	quest.5C44913DD961DB8C.quest_desc: ["Teach them recipes, and they make things for the rest."]
+	quest.5C44913DD961DB8C.title: "Crafts"
+	quest.5CB580A35DA5FF56.quest_desc: ["It pleases them."]
+	quest.7233F13C23912387.quest_desc: ["Bread."]
+	quest.75313CFE4775E947.quest_desc: ["Cane, flowers, soil."]
+	quest.75313CFE4775E947.title: "Gardeners"
+	quest.75467D20D09CB25C.quest_desc: ["The first one you need. He needs a lot."]
+	quest.7590B9C6058AD523.quest_desc: ["Wood."]
+	quest.7835FCB93E46C913.quest_desc: ["A bed for everyone."]
+	quest.79789F47F5094701.quest_desc: ["Books, and scrolls for you."]
+	quest.7B3E7C5670DE6DE4.quest_desc: ["Smelt, crush and sift."]
+	quest.7B3E7C5670DE6DE4.title: "Works"
+	quest.7D35D993A136621A.quest_desc: ["They get well."]
+	quest.7F22A2E4D6C5DF8A.quest_desc: ["Someone has to."]
+	quest.7F22A2E4D6C5DF8A.title: "Herders"
+}

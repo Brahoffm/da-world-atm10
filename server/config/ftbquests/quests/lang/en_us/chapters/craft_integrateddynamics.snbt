@@ -1,0 +1,46 @@
+{
+	chapter.5F5EED7F587C09D8.title: "&aIntegrated Dynamics"
+	quest.11BC336BFCF02649.quest_desc: ["From a blue tree comes a net that reads the world, thinks about it, and does something."]
+	quest.11BC336BFCF02649.title: "&aIntegrated Dynamics"
+	quest.15F9559C1783E376.quest_desc: ["For power."]
+	quest.18990D06DB3CA329.quest_desc: ["One net in two places."]
+	quest.18990D06DB3CA329.title: "Connectors"
+	quest.199740DD4C26825D.quest_desc: ["Or on the way."]
+	quest.1ABC85BDE3E67952.quest_desc: ["A chest on the net."]
+	quest.1ABC85BDE3E67952.title: "&aMoving things"
+	quest.1ACC7D9E80C46F72.quest_desc: ["Let it dry."]
+	quest.1E4046628C728114.quest_desc: ["Its sap runs out by itself."]
+	quest.1E4046628C728114.title: "&aThe blue tree"
+	quest.300F3488D03A712A.quest_desc: ["Cards live here."]
+	quest.303CC398E8AB2195.quest_desc: ["Feeds that."]
+	quest.3052CD11BD1F09D1.quest_desc: ["The same with chorus."]
+	quest.34D0C4FE57177ADC.quest_desc: ["Write a card here."]
+	quest.36EA5E150CAA3C4B.quest_desc: ["Clicks as if you were there."]
+	quest.37EC92052842C1D0.quest_desc: ["In."]
+	quest.37EC92052842C1D0.title: "Importers"
+	quest.3B8BF174E6A0A06A.quest_desc: ["You see in the dark."]
+	quest.3BC61A11887405C4.quest_desc: ["A card with a value on it."]
+	quest.3BC61A11887405C4.title: "&aThinking"
+	quest.3C622C79EB371FAB.quest_desc: ["Breaks blocks, picks things up."]
+	quest.3C622C79EB371FAB.title: "From the world"
+	quest.3F05FDC6229F46DB.quest_desc: ["One card stands for whatever lies in here."]
+	quest.50C9E7E4ACB4CBD5.quest_desc: ["Feeds it."]
+	quest.537B2C213C48AC79.quest_desc: ["Freezes a value."]
+	quest.54BF959D43A204CF.quest_desc: ["Jump on it."]
+	quest.58B76B421E87D186.quest_desc: ["The net."]
+	quest.5BC3403D556E0FA9.quest_desc: ["Remembers the past."]
+	quest.5D4D51E6EDB58259.quest_desc: ["For power."]
+	quest.5F195C2ABDD1F9DC.quest_desc: ["Turns and takes off."]
+	quest.72D59053C80268E2.quest_desc: ["Show it on the wall."]
+	quest.72D59053C80268E2.title: "Panels"
+	quest.7684DC9E5ADAE55D.quest_desc: ["If this, then that."]
+	quest.7684DC9E5ADAE55D.title: "Writers"
+	quest.79745540ADB54CCE.quest_desc: ["Name them, before you go mad."]
+	quest.7A21F4029D974DC1.quest_desc: ["And puts them down."]
+	quest.7A21F4029D974DC1.title: "Into the world"
+	quest.7AB7C80FC07C44FE.quest_desc: ["Dried sap."]
+	quest.7CB64D6B211CC12A.quest_desc: ["Out, but only what a card allows."]
+	quest.7CB64D6B211CC12A.title: "Exporters"
+	quest.7D863C1FC3585B3F.quest_desc: ["Of blocks, chests, creatures, light or sound."]
+	quest.7D863C1FC3585B3F.title: "Readers"
+}

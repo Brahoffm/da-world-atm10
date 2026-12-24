@@ -1,0 +1,607 @@
+{
+	autofocus_id: "76412286F11C439E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_cataclysm"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "cataclysm:the_incinerator" }
+	id: "166BACEE5CFA24AF"
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			id: "76412286F11C439E"
+			rewards: [
+				{ id: "190A56477C87F183", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "597BE91A35C79D4D", item: { count: 1, id: "cataclysm:mechanical_fusion_anvil" }, type: "item" }
+			]
+			x: -5.27d
+			y: -0.15d
+		}
+		{
+			dependencies: ["76412286F11C439E"]
+			id: "59B57360219F5171"
+			rewards: [
+				{ id: "3AB382C9FDB186EB", type: "xp", xp: 500 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "1C9A17D2097D8088", item: { count: 1, id: "cataclysm:mech_eye" }, type: "item" }
+			]
+			x: -3.77d
+			y: -3.15d
+		}
+		{
+			dependencies: ["59B57360219F5171"]
+			id: "352EA9C49A544B48"
+			rewards: [
+				{ id: "7EB8F84A45CE393F", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 2L, id: "7F600A7373FF9085", item: { count: 1, id: "cataclysm:witherite_ingot" }, type: "item" }
+			]
+			x: -2.17d
+			y: -0.15d
+		}
+		{
+			dependencies: ["59B57360219F5171"]
+			id: "7A35D86024334A95"
+			rewards: [
+				{ id: "10A4F8E47400AF10", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "77838D51842F45D1", item: { count: 1, id: "cataclysm:monstrous_eye" }, type: "item" }
+			]
+			x: -2.17d
+			y: -5.4d
+		}
+		{
+			dependencies: ["352EA9C49A544B48"]
+			id: "3E7751482C4AA744"
+			rewards: [
+				{ id: "5E88EE8D74B1DF21", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "72A67D71157C96A7", item: { count: 1, id: "cataclysm:monstrous_horn" }, type: "item" }
+			]
+			x: -0.57d
+			y: -0.15d
+		}
+		{
+			dependencies: ["59B57360219F5171"]
+			id: "3393FE24BC2753F1"
+			rewards: [
+				{ id: "1A08C6538C90B968", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "7024B71038296429", item: { count: 1, id: "cataclysm:void_eye" }, type: "item" }
+			]
+			x: -2.17d
+			y: -3.9d
+		}
+		{
+			dependencies: ["3E7751482C4AA744"]
+			id: "72366907D9437128"
+			rewards: [
+				{ id: "314CE4CC4A788D2A", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "59725D410F88DB68", item: { count: 1, id: "cataclysm:gauntlet_of_guard" }, type: "item" }
+			]
+			x: 1.03d
+			y: -0.15d
+		}
+		{
+			dependencies: ["59B57360219F5171"]
+			id: "1351BC34F9499BBB"
+			rewards: [
+				{ id: "5B0817BE8545B4A7", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "5F0B159B929142B4", item: { count: 1, id: "cataclysm:flame_eye" }, type: "item" }
+			]
+			x: -2.17d
+			y: -2.4d
+		}
+		{
+			dependencies: ["72366907D9437128"]
+			id: "32A38ABC973DA5AD"
+			rewards: [
+				{ id: "3732E9C7F2D09CA0", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 2L, id: "5CA758D0304B515B", item: { count: 1, id: "cataclysm:ignitium_ingot" }, type: "item" }
+			]
+			x: 2.63d
+			y: -0.15d
+		}
+		{
+			dependencies: ["59B57360219F5171"]
+			id: "75451B4F11F62F65"
+			rewards: [
+				{ id: "332D00252EE13C6A", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "708FA379DC71EF8A", item: { count: 1, id: "cataclysm:abyss_eye" }, type: "item" }
+			]
+			x: -0.87d
+			y: -6.15d
+		}
+		{
+			dependencies: ["32A38ABC973DA5AD"]
+			id: "5B3EB4D9208C3AF4"
+			rewards: [
+				{ id: "1B509EAFACC8E9AF", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "70587788E9E304A7", item: { count: 1, id: "cataclysm:tidal_claws" }, type: "item" }
+			]
+			x: 4.23d
+			y: -0.15d
+		}
+		{
+			dependencies: ["59B57360219F5171"]
+			id: "7C14654E6011D235"
+			rewards: [
+				{ id: "50C0D275AF2184D3", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3CF10243DD3F8CEA", item: { count: 1, id: "cataclysm:desert_eye" }, type: "item" }
+			]
+			x: -0.87d
+			y: -4.65d
+		}
+		{
+			dependencies: ["5B3EB4D9208C3AF4"]
+			id: "5D29E4AB7D946282"
+			rewards: [
+				{ id: "54BC9490B7FB7F0C", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "72B3381C53C0FDB8", item: { count: 1, id: "cataclysm:remnant_skull" }, type: "item" }
+			]
+			x: 5.83d
+			y: -0.15d
+		}
+		{
+			dependencies: ["59B57360219F5171"]
+			id: "37A4934C34A7EB17"
+			rewards: [
+				{ id: "365D977F77AD11E0", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "72B297E047EA28C5", item: { count: 1, id: "cataclysm:cursed_eye" }, type: "item" }
+			]
+			x: -0.87d
+			y: -3.15d
+		}
+		{
+			dependencies: ["5D29E4AB7D946282"]
+			id: "77A61EFB13D6B86E"
+			rewards: [
+				{ id: "72F930789ED5839D", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 2L, id: "3908E04C33DE8287", item: { count: 1, id: "cataclysm:cursium_ingot" }, type: "item" }
+			]
+			x: 7.42d
+			y: -0.15d
+		}
+		{
+			dependencies: ["59B57360219F5171"]
+			id: "710BC113830AB459"
+			rewards: [
+				{ id: "19DB48A0A3552BCB", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "34BFF7DFC0C30CDF", item: { count: 1, id: "cataclysm:storm_eye" }, type: "item" }
+			]
+			x: -0.87d
+			y: -1.65d
+		}
+		{
+			dependencies: ["77A61EFB13D6B86E"]
+			id: "14434A91654F7B53"
+			rewards: [
+				{ count: 4, id: "75D610B5B23AC755", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "394FDCD88232D6D5", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1EEF0FD891664AF0", item: { count: 1, id: "cataclysm:essence_of_the_storm" }, type: "item" }
+			]
+			x: 9.02d
+			y: -0.15d
+		}
+		{
+			dependencies: ["32A38ABC973DA5AD"]
+			id: "502FB5ED0561FE67"
+			rewards: [
+				{ id: "5B265C089DCC4E3A", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "54DE5D4ECE77FD4E", item: { count: 1, id: "cataclysm:ignitium_upgrade_smithing_template" }, type: "item" }
+			]
+			x: 4.88d
+			y: -3.15d
+		}
+		{
+			dependencies: ["502FB5ED0561FE67"]
+			icon: { id: "cataclysm:ignitium_chestplate" }
+			id: "3C3610889EA65095"
+			rewards: [
+				{ id: "1D9B79BB3F0CBBE0", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "30DDFBA9D744F78B", item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:ignitium_helmet)item(cataclysm:ignitium_chestplate)item(cataclysm:ignitium_leggings)item(cataclysm:ignitium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.48d
+			y: -3.15d
+		}
+		{
+			dependencies: ["3C3610889EA65095"]
+			id: "352CB79BBF4D5ED4"
+			rewards: [
+				{ id: "7A072B1ECE1CAC74", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "76298CBF884EBCA0", item: { count: 1, id: "cataclysm:ignitium_elytra_chestplate" }, type: "item" }
+			]
+			x: 8.08d
+			y: -3.15d
+		}
+		{
+			dependencies: ["352CB79BBF4D5ED4"]
+			icon: { id: "cataclysm:cursium_chestplate" }
+			id: "1C6A30296995493B"
+			rewards: [
+				{ id: "7785DC07FCEE8F4F", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "51DE92A6E47AA9F1", item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:cursium_helmet)item(cataclysm:cursium_chestplate)item(cataclysm:cursium_leggings)item(cataclysm:cursium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 9.68d
+			y: -6.15d
+		}
+		{
+			dependencies: ["352CB79BBF4D5ED4"]
+			id: "7838BC1E4B4CC780"
+			rewards: [
+				{ id: "595DF9EC4E3EABCC", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3A8FB0EFBA0BDFC2", item: { count: 1, id: "cataclysm:the_incinerator" }, type: "item" }
+			]
+			x: 9.68d
+			y: -2.4d
+		}
+		{
+			dependencies: ["7838BC1E4B4CC780"]
+			id: "5CF40AE612C7538C"
+			rewards: [
+				{ id: "172C4AC53EC9CFAC", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3241D966F6A8B3A4", item: { count: 1, id: "cataclysm:bulwark_of_the_flame" }, type: "item" }
+			]
+			x: 11.28d
+			y: -0.15d
+		}
+		{
+			dependencies: ["5CF40AE612C7538C"]
+			id: "12740C0168622018"
+			rewards: [
+				{ id: "7F9AA43B094A82BE", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "7C79793CADB07F55", item: { count: 1, id: "cataclysm:gauntlet_of_bulwark" }, type: "item" }
+			]
+			x: 12.88d
+			y: -0.15d
+		}
+		{
+			dependencies: ["7838BC1E4B4CC780"]
+			id: "337E5B535E896673"
+			rewards: [
+				{ id: "596B79D9A7323633", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "5CF599CEC70C8357", item: { count: 1, id: "cataclysm:the_annihilator" }, type: "item" }
+			]
+			x: 11.28d
+			y: -4.65d
+		}
+		{
+			dependencies: ["7838BC1E4B4CC780"]
+			id: "162458D296B5D6BD"
+			rewards: [
+				{ id: "50C58140C7C6EBF4", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "540445897D312C56", item: { count: 1, id: "cataclysm:soul_render" }, type: "item" }
+			]
+			x: 11.28d
+			y: -3.15d
+		}
+		{
+			dependencies: ["7838BC1E4B4CC780"]
+			id: "7D5FB6011A5689A2"
+			rewards: [
+				{ count: 1, id: "1FA97CDF45C4C4F6", item: { count: 1, id: "cataclysm:burning_ashes" }, type: "item" }
+				{ id: "75A36FF84BB3498F", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "79C4A0F02BF35091", item: { count: 1, id: "cataclysm:cursed_bow" }, type: "item" }
+			]
+			x: 11.28d
+			y: -1.65d
+		}
+		{
+			dependencies: ["352EA9C49A544B48"]
+			id: "5496CBA067F05486"
+			rewards: [
+				{ id: "7FFF7FA115BE669F", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "154DE2DF80A3C3D6", item: { count: 1, id: "cataclysm:wither_assault_shoulder_weapon" }, type: "item" }
+			]
+			x: -2.17d
+			y: 2.1d
+		}
+		{
+			dependencies: ["5496CBA067F05486"]
+			id: "152E8A2D36AEBFBD"
+			rewards: [
+				{ id: "5FE384A4C22B3582", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "3312409CF9A130BC", item: { count: 1, id: "cataclysm:void_assault_shoulder_weapon" }, type: "item" }
+			]
+			x: -5.17d
+			y: 3.7d
+		}
+		{
+			dependencies: ["5496CBA067F05486"]
+			id: "388D435F0246847C"
+			rewards: [
+				{ id: "588C2168F00A7E33", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "575B11FE70903A7F", item: { count: 1, id: "cataclysm:laser_gatling" }, type: "item" }
+			]
+			x: -3.67d
+			y: 3.7d
+		}
+		{
+			dependencies: ["5496CBA067F05486"]
+			id: "7CF3E65FF412FCF3"
+			rewards: [
+				{ id: "7E902D1D6272380E", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "1125501884EA0C25", item: { count: 1, id: "cataclysm:meat_shredder" }, type: "item" }
+			]
+			x: -2.17d
+			y: 3.7d
+		}
+		{
+			dependencies: ["5496CBA067F05486"]
+			id: "70DEC69841BBBF1E"
+			rewards: [
+				{ id: "762E5ED671E86BF6", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "304E74868B18E640", item: { count: 1, id: "cataclysm:void_core" }, type: "item" }
+			]
+			x: 0.08d
+			y: 3.7d
+		}
+		{
+			dependencies: ["70DEC69841BBBF1E"]
+			id: "7A3C1CE3B1ACFF0D"
+			rewards: [
+				{ id: "5E208D072CCE9C88", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5FC1DD02FA38522E", item: { count: 1, id: "cataclysm:void_forge" }, type: "item" }
+			]
+			x: 0.08d
+			y: 5.3d
+		}
+		{
+			dependencies: ["7A3C1CE3B1ACFF0D"]
+			id: "1415975E76317395"
+			rewards: [
+				{ id: "708902E603F0558C", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "31D05992FDDCB5E6", item: { count: 1, id: "cataclysm:infernal_forge" }, type: "item" }
+			]
+			x: -0.67d
+			y: 6.9d
+		}
+		{
+			dependencies: ["7A3C1CE3B1ACFF0D"]
+			id: "52D7620D0984C8FC"
+			rewards: [
+				{ count: 8, id: "37FD12932162469B", item: { count: 1, id: "cataclysm:void_scatter_arrow" }, type: "item" }
+				{ id: "7CA332AFD88E3AE5", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "11AA739C66B45C50", item: { count: 1, id: "cataclysm:gauntlet_of_maelstrom" }, type: "item" }
+			]
+			x: 0.83d
+			y: 6.9d
+		}
+		{
+			dependencies: ["59B57360219F5171"]
+			id: "52CFDA7C0A43CBAE"
+			rewards: [
+				{ id: "384B09027B90B9E7", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 2L, id: "1983F26767B2253C", item: { count: 1, id: "cataclysm:ancient_metal_ingot" }, type: "item" }
+			]
+			x: -6.77d
+			y: -3.15d
+		}
+		{
+			dependencies: ["52CFDA7C0A43CBAE"]
+			icon: { id: "cataclysm:khopesh" }
+			id: "79A3BAA0DBE06F82"
+			rewards: [
+				{ id: "30557A6E746AB551", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "3D339EAE819E63AD", item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:khopesh)item(cataclysm:athame))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -8.38d
+			y: -6.9d
+		}
+		{
+			dependencies: ["52CFDA7C0A43CBAE"]
+			id: "3418F8F46D3A52C4"
+			rewards: [
+				{ id: "3136301CD0E7BC92", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ count: 4L, id: "1B70A9F4F1ECF1A3", item: { count: 1, id: "cataclysm:coral_chunk" }, type: "item" }
+			]
+			x: -8.38d
+			y: -5.4d
+		}
+		{
+			dependencies: ["52CFDA7C0A43CBAE"]
+			icon: { id: "cataclysm:coral_bardiche" }
+			id: "1761D25AAB46359D"
+			rewards: [
+				{ id: "3863AE18D2506A6D", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "11A913636F34CCA1", item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:coral_spear)item(cataclysm:coral_bardiche))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -8.38d
+			y: -3.9d
+		}
+		{
+			dependencies: ["52CFDA7C0A43CBAE"]
+			id: "7801CD05641FED27"
+			rewards: [
+				{ id: "344B5DBCD8C9EF25", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7234421164740D99", item: { count: 1, id: "cataclysm:amethyst_crab_shell" }, type: "item" }
+			]
+			x: -8.38d
+			y: -0.9d
+		}
+		{
+			dependencies: ["7801CD05641FED27"]
+			id: "51B81C26D293F90F"
+			rewards: [
+				{ id: "15651B24D7B5A0F9", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1D2BDF8ABA33646F", item: { count: 1, id: "cataclysm:bloom_stone_pauldrons" }, type: "item" }
+			]
+			x: -9.97d
+			y: -0.9d
+		}
+		{
+			dependencies: ["51B81C26D293F90F"]
+			id: "733A668EBAFAFFD8"
+			rewards: [
+				{ id: "1990CA9423CC0A82", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "564A783254E56E7A", item: { count: 1, id: "cataclysm:blessed_amethyst_crab_meat" }, type: "item" }
+			]
+			x: -11.57d
+			y: -2.4d
+		}
+		{
+			dependencies: ["52CFDA7C0A43CBAE"]
+			icon: { id: "cataclysm:monstrous_helm" }
+			id: "7C7C7B67482D95E0"
+			rewards: [
+				{ id: "7A26061832EB041A", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "51799C04499CADB8", item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:monstrous_helm)item(cataclysm:bone_reptile_helmet)item(cataclysm:bone_reptile_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -9.68d
+			y: -5.4d
+		}
+		{
+			dependencies: ["51B81C26D293F90F"]
+			id: "5BEE20EE3D3DD921"
+			rewards: [
+				{ id: "19AA8F4E56FDF378", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "5B4CA53614B1435E", item: { count: 1, id: "cataclysm:sandstorm_in_a_bottle" }, type: "item" }
+			]
+			x: -11.57d
+			y: -0.9d
+		}
+		{
+			dependencies: ["51B81C26D293F90F"]
+			id: "1E01CB8F8EAF10F6"
+			rewards: [
+				{ id: "5943D69FB98EC2DA", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7B25566ED128CD83", item: { count: 1, id: "cataclysm:sticky_gloves" }, type: "item" }
+			]
+			x: -11.57d
+			y: 0.6d
+		}
+		{
+			dependencies: ["51B81C26D293F90F"]
+			id: "713322855EC4100D"
+			rewards: [
+				{ count: 4, id: "744DF32FF85D6120", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "792B26F2FD18F6BC", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "19C159C47EAC82BB", item: { count: 1, id: "cataclysm:necklace_of_the_desert" }, type: "item" }
+			]
+			x: -12.88d
+			y: -0.9d
+		}
+	]
+}

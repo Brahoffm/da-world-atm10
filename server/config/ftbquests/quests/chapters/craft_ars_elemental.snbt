@@ -1,0 +1,434 @@
+{
+	autofocus_id: "3F1645C3FDBB2097"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_ars_elemental"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "ars_elemental:fire_focus" }
+	id: "19D7A620111C00D1"
+	order_index: 62
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3F1645C3FDBB2097"
+			rewards: [
+				{ id: "5B5A393AFED7019A", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 4L, id: "541F1E9D69956890", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
+			]
+			x: 1.72d
+			y: 0.43d
+		}
+		{
+			dependencies: ["3F1645C3FDBB2097"]
+			icon: { id: "ars_elemental:lesser_fire_focus" }
+			id: "17E3179E5572872F"
+			rewards: [
+				{ id: "161D32F826C8319E", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "124ED3E8B7AAA1B8", item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemental:lesser_fire_focus)item(ars_elemental:lesser_water_focus)item(ars_elemental:lesser_air_focus)item(ars_elemental:lesser_earth_focus))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.28d
+			y: 0.43d
+		}
+		{
+			dependencies: ["17E3179E5572872F"]
+			icon: { id: "ars_elemental:fire_focus" }
+			id: "5CC474E72BE002E9"
+			rewards: [
+				{ id: "3FB68780EED9375A", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "39CD685E1DEA3217", item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemental:fire_focus)item(ars_elemental:water_focus)item(ars_elemental:air_focus)item(ars_elemental:earth_focus))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.28d
+			y: -1.18d
+		}
+		{
+			dependencies: ["5CC474E72BE002E9"]
+			icon: { id: "ars_elemental:fire_hat" }
+			id: "3E3F0C1DA6C38F36"
+			rewards: [
+				{ id: "39FD7B37E99A2D6A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1F96358291388975", item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemental:fire_hat)item(ars_elemental:fire_robes)item(ars_elemental:fire_leggings)item(ars_elemental:fire_boots)item(ars_elemental:aqua_hat)item(ars_elemental:aqua_robes)item(ars_elemental:air_hat)item(ars_elemental:air_robes)item(ars_elemental:earth_hat)item(ars_elemental:earth_robes))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.53d
+			y: -2.78d
+		}
+		{
+			dependencies: ["5CC474E72BE002E9"]
+			icon: { id: "ars_elemental:fire_bangle" }
+			id: "5CF0A5884E36E46C"
+			rewards: [
+				{ id: "1A4E0954AEC9624D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3F30BCC7CFDFB6F0", item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemental:fire_bangle)item(ars_elemental:water_bangle)item(ars_elemental:air_bangle)item(ars_elemental:earth_bangle)item(ars_elemental:summon_bangle)item(ars_elemental:anima_bangle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.03d
+			y: -2.78d
+		}
+		{
+			dependencies: ["5CC474E72BE002E9"]
+			icon: { id: "ars_elemental:firenando_charm" }
+			id: "7EB604CA1CEE53CF"
+			rewards: [
+				{ id: "5F3738F16CB88C1A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1DAFCF7A8EC93693", item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemental:siren_charm)item(ars_elemental:firenando_charm)item(ars_elemental:flashjack_charm))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -0.53d
+			y: -2.78d
+		}
+		{
+			dependencies: ["5CC474E72BE002E9"]
+			icon: { id: "ars_elemental:fire_turret" }
+			id: "5678B34593EF0E2E"
+			rewards: [
+				{ id: "3E24C46F8C9B774E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3CE15EA3574271E3", item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemental:fire_turret)item(ars_elemental:water_turret)item(ars_elemental:air_turret)item(ars_elemental:earth_turret))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.28d
+			y: -4.08d
+		}
+		{
+			dependencies: ["5CC474E72BE002E9"]
+			icon: { id: "ars_elemental:homing_prism_lens" }
+			id: "1C90F5BAA510F577"
+			rewards: [
+				{ id: "5B7AC1A5F7FB9E31", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5E48D160A89ED2B5", item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemental:homing_prism_lens)item(ars_elemental:arc_prism_lens)item(ars_elemental:piercing_prism_lens)item(ars_elemental:rainbow_prism_lens)item(ars_elemental:acceleration_prism_lens))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.78d
+			y: -4.08d
+		}
+		{
+			dependencies: ["5CC474E72BE002E9"]
+			id: "5B5C678677F89E02"
+			rewards: [
+				{ id: "311369C56818ACB4", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5AACF03E480E80F9", item: { count: 1, id: "ars_elemental:advanced_prism" }, type: "item" }
+			]
+			x: -1.28d
+			y: -4.08d
+		}
+		{
+			dependencies: ["5CC474E72BE002E9"]
+			id: "3C374B2E96ED5CC4"
+			rewards: [
+				{ id: "7E28951214ACB8E7", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "508CE646BE335A70", item: { count: 1, id: "ars_elemental:anima_essence" }, type: "item" }
+			]
+			x: 0.22d
+			y: -4.08d
+		}
+		{
+			dependencies: ["5CC474E72BE002E9"]
+			id: "58E82F577FBDABE5"
+			rewards: [
+				{ id: "1D218D6046C2AB48", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "531358C4CBEFF2B0", item: { count: 1, id: "ars_elemental:necrotic_focus" }, type: "item" }
+			]
+			x: 1.72d
+			y: -2.78d
+		}
+		{
+			dependencies: ["58E82F577FBDABE5"]
+			id: "1C6AFC321F03EA37"
+			rewards: [
+				{ count: 1, id: "19E8B18DAD6BECA1", item: { count: 1, id: "ars_elemental:mark_of_mastery" }, type: "item" }
+				{ id: "567106B06FB36CDF", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3E5DB4115A300CF3", item: { count: 1, id: "ars_elemental:spell_mirror" }, type: "item" }
+			]
+			x: 1.72d
+			y: -4.38d
+		}
+		{
+			dependencies: ["5CC474E72BE002E9"]
+			icon: { id: "ars_elemancy:tempest_focus" }
+			id: "550E0EADEC0F31B4"
+			rewards: [
+				{ id: "547F3E8464C19E81", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "59E589E24B0AE36E", item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemancy:tempest_focus)item(ars_elemancy:cinder_focus)item(ars_elemancy:vapor_focus)item(ars_elemancy:mire_focus)item(ars_elemancy:lava_focus)item(ars_elemancy:silt_focus))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.03d
+			y: -0.43d
+		}
+		{
+			dependencies: ["550E0EADEC0F31B4"]
+			id: "7E7B8AF548D4F451"
+			rewards: [
+				{ id: "1D0314447744AA17", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "50E81A03854753CE", item: { count: 1, id: "ars_elemancy:elemancer_focus" }, type: "item" }
+			]
+			x: -3.53d
+			y: 1.18d
+		}
+		{
+			dependencies: ["7E7B8AF548D4F451"]
+			icon: { id: "ars_elemancy:elemancer_robes" }
+			id: "7F22E1239EC8458E"
+			rewards: [
+				{ id: "5FBDC708B5053A44", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "762C367892F8B52C", item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemancy:elemancer_hat)item(ars_elemancy:elemancer_robes)item(ars_elemancy:elemancer_leggings)item(ars_elemancy:elemancer_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.53d
+			y: 2.78d
+		}
+		{
+			dependencies: ["550E0EADEC0F31B4"]
+			id: "5505711B7D2BA6AD"
+			rewards: [
+				{ id: "3FA5106E4EEDD4CA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5EAF62FB746C24CD", item: { count: 1, id: "ars_additions:ender_source_jar" }, type: "item" }
+			]
+			x: -9.53d
+			y: 1.18d
+		}
+		{
+			dependencies: ["7E7B8AF548D4F451"]
+			id: "387F7E2DDA2A9EA5"
+			rewards: [
+				{ id: "3BF63059D85CF1F4", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "76DC13712F6665FD", item: { count: 1, id: "ars_additions:warp_index" }, type: "item" }
+			]
+			x: -5.03d
+			y: 2.78d
+		}
+		{
+			dependencies: ["7E7B8AF548D4F451"]
+			icon: { id: "ars_additions:handy_haversack" }
+			id: "101BE9FBF3861745"
+			rewards: [
+				{ id: "738716B463EB7005", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "51849558AB34A28E", item: { components: { "ftbfiltersystem:filter": "or(item(ars_additions:wayfinder)item(ars_additions:handy_haversack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.53d
+			y: 2.78d
+		}
+		{
+			dependencies: ["7E7B8AF548D4F451"]
+			icon: { id: "ars_additions:undying_charm" }
+			id: "7BB2B7BAC238854C"
+			rewards: [
+				{ id: "5DCDF4211D11A6A8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5BBEE9592AE1732B", item: { components: { "ftbfiltersystem:filter": "or(item(ars_additions:undying_charm)item(ars_additions:fall_prevention_charm)item(ars_additions:void_protection_charm)item(ars_additions:fire_resistance_charm))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.03d
+			y: 4.08d
+		}
+		{
+			dependencies: ["7E7B8AF548D4F451"]
+			id: "3CE8154E4A82DAF5"
+			rewards: [
+				{ id: "757FB96FDF05651F", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3132806CD09448A5", item: { count: 1, id: "ars_additions:warp_nexus" }, type: "item" }
+			]
+			x: -1.28d
+			y: 2.78d
+		}
+		{
+			dependencies: ["550E0EADEC0F31B4"]
+			id: "7626FF26B354EDC3"
+			rewards: [
+				{ id: "7B5B344ADB4D0507", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3AFC14A67BDE9B7D", item: { count: 1, id: "not_enough_glyphs:spell_binder" }, type: "item" }
+			]
+			x: -8.03d
+			y: 1.18d
+		}
+		{
+			dependencies: ["3CE8154E4A82DAF5"]
+			id: "175B0DC18D5E4AD7"
+			rewards: [
+				{ id: "369CE9E5A201A4BB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5C4C0ACAC26F72A4", item: { count: 1, id: "ars_controle:warping_spell_prism" }, type: "item" }
+			]
+			x: -2.03d
+			y: 4.38d
+		}
+		{
+			dependencies: ["3CE8154E4A82DAF5"]
+			id: "5952549F31C50760"
+			rewards: [
+				{ count: 16, id: "5AC48A08750472E8", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
+				{ id: "367FC50318A9A4A6", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3211601E3E3ADC49", item: { count: 1, id: "ars_controle:remote" }, type: "item" }
+			]
+			x: -0.53d
+			y: 4.38d
+		}
+		{
+			dependencies: ["3F1645C3FDBB2097"]
+			id: "7407DABF242B6769"
+			rewards: [
+				{ id: "38EF173855960AA5", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "388B6F20909BFDBA", item: { count: 1, id: "ars_technica:runic_spanner" }, type: "item" }
+			]
+			x: 4.72d
+			y: 0.43d
+		}
+		{
+			dependencies: ["7407DABF242B6769"]
+			id: "5E46E636EFF86F96"
+			rewards: [
+				{ id: "7A07A7E9D01054AA", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1CD1461F0D709F59", item: { count: 1, id: "ars_technica:source_motor" }, type: "item" }
+			]
+			x: 6.32d
+			y: 1.18d
+		}
+		{
+			dependencies: ["5E46E636EFF86F96"]
+			id: "53FBBBF07275CBD1"
+			rewards: [
+				{ id: "160B21C729482DBB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "71CC9EFDC00CF737", item: { count: 1, id: "ars_technica:transmutation_focus" }, type: "item" }
+			]
+			x: 7.92d
+			y: 0.43d
+		}
+		{
+			dependencies: ["5E46E636EFF86F96"]
+			icon: { id: "ars_technica:technomancer_chestplate" }
+			id: "7E4E78D160505147"
+			rewards: [
+				{ id: "7843D1179607B6DB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7A1B1C6D10ECE911", item: { components: { "ftbfiltersystem:filter": "or(item(ars_technica:technomancer_helmet)item(ars_technica:technomancer_chestplate)item(ars_technica:technomancer_leggings)item(ars_technica:technomancer_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.92d
+			y: 1.93d
+		}
+		{
+			dependencies: ["5E46E636EFF86F96"]
+			id: "36D176335E0899E6"
+			rewards: [
+				{ id: "32F848C883870632", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "176F9D62FD5E9BCB", item: { count: 1, id: "starbunclemania:fluid_jar" }, type: "item" }
+			]
+			x: 7.92d
+			y: -1.07d
+		}
+		{
+			dependencies: ["5E46E636EFF86F96"]
+			icon: { id: "starbunclemania:star_hat" }
+			id: "5145D37991118687"
+			rewards: [
+				{ id: "13F2821E3C98E8FC", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "31A5421766053D7C", item: { components: { "ftbfiltersystem:filter": "or(item(starbunclemania:star_hat)item(starbunclemania:star_balloon)item(starbunclemania:star_battery)item(starbunclemania:star_bin)item(starbunclemania:star_miner)item(starbunclemania:star_saddle)item(starbunclemania:star_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.92d
+			y: 3.42d
+		}
+		{
+			dependencies: ["36D176335E0899E6"]
+			id: "71D1FE977FDD0D68"
+			rewards: [
+				{ id: "3B69A378CB84A753", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7B74EA6B64F1D547", item: { count: 1, id: "starbunclemania:source_condenser" }, type: "item" }
+			]
+			x: 9.53d
+			y: -1.07d
+		}
+		{
+			dependencies: ["7407DABF242B6769"]
+			id: "7C86302AEFC43783"
+			rewards: [
+				{ id: "5AA6ACFA137ECE25", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3F23F3F3414D99EB", item: { count: 1, id: "arseng:source_acceptor" }, type: "item" }
+			]
+			x: 6.32d
+			y: -2.58d
+		}
+		{
+			dependencies: ["5145D37991118687"]
+			id: "71470ABE42D49D69"
+			rewards: [
+				{ count: 16, id: "504BC2D529B37FD3", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
+				{ id: "3381B7C966B20909", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "53885D61E1DE1A7B", item: { count: 1, id: "arseng:me_source_jar" }, type: "item" }
+			]
+			x: 9.53d
+			y: 3.42d
+		}
+	]
+}

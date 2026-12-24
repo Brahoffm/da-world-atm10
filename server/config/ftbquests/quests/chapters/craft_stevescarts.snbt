@@ -1,0 +1,380 @@
+{
+	autofocus_id: "1E3B755A2C517032"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_stevescarts"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "stevescarts:blockcartassembler" }
+	id: "546E44C691893365"
+	order_index: 53
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1E3B755A2C517032"
+			rewards: [
+				{ id: "51FC0B34B83EB767", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "5BBE67CAA1C5EBB5", item: { count: 1, id: "stevescarts:blockcartassembler" }, type: "item" }
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1E3B755A2C517032"]
+			icon: { id: "stevescarts:module_standard_hull" }
+			id: "3A23615C0A46B089"
+			rewards: [
+				{ id: "19ED598D735B5AD5", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5E3417F135A962F3", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_wooden_hull)item(stevescarts:module_standard_hull)item(stevescarts:module_reinforced_hull)item(stevescarts:module_galgadorian_hull))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3A23615C0A46B089"]
+			icon: { id: "stevescarts:component_iron_wheels" }
+			id: "30816F49E01FCCCD"
+			rewards: [
+				{ id: "13F66B2258CDF891", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "54BD3C9CE36A81F4", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:component_wooden_wheels)item(stevescarts:component_iron_wheels)item(stevescarts:component_reinforced_wheels)item(stevescarts:component_galgadorian_wheels))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.5d
+			y: 1.4d
+		}
+		{
+			dependencies: ["3A23615C0A46B089"]
+			icon: { id: "stevescarts:module_coal_engine" }
+			id: "17335F808ACAF1C8"
+			rewards: [
+				{ id: "39B887318E3E6AA7", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1395C4D6B5732EFB", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_tiny_coal_engine)item(stevescarts:module_coal_engine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.0d
+			y: 1.4d
+		}
+		{
+			dependencies: ["3A23615C0A46B089"]
+			icon: { id: "stevescarts:module_solar_engine" }
+			id: "38683752197BC996"
+			rewards: [
+				{ id: "719CA7996E8B3311", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3F9D85B0FAD1D7D4", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_basic_solar_engine)item(stevescarts:module_solar_engine)item(stevescarts:module_compact_solar_engine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.5d
+			y: 1.4d
+		}
+		{
+			dependencies: ["38683752197BC996"]
+			icon: { id: "stevescarts:module_side_chests" }
+			id: "1C1D2CDD073032A7"
+			rewards: [
+				{ id: "503290B0952C4FC4", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3A04B671A9DF413A", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_side_chests)item(stevescarts:module_top_chest)item(stevescarts:module_front_chest)item(stevescarts:module_internal_storage))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.5d
+			y: -0.2d
+		}
+		{
+			dependencies: ["38683752197BC996"]
+			id: "7A9EF36058EA24E7"
+			rewards: [
+				{ id: "1CB8FB41615A7000", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3E0965EF98F2A336", item: { count: 1, id: "stevescarts:module_seat" }, type: "item" }
+			]
+			x: -3.0d
+			y: -0.2d
+		}
+		{
+			dependencies: ["38683752197BC996"]
+			icon: { id: "stevescarts:module_side_tanks" }
+			id: "50C79334FF1CE8BE"
+			rewards: [
+				{ id: "742073F29E378931", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7F86358FC3484547", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_side_tanks)item(stevescarts:module_top_sctank)item(stevescarts:module_front_sctank)item(stevescarts:module_internal_sctank)item(stevescarts:module_open_sctank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.5d
+			y: -0.2d
+		}
+		{
+			dependencies: ["38683752197BC996"]
+			id: "37829E4AA88A64AF"
+			rewards: [
+				{ id: "7077CCB3C2308233", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 2L, id: "163C0B318A4F5990", item: { count: 1, id: "stevescarts:component_simple_pcb" }, type: "item" }
+			]
+			x: 0.75d
+			y: -0.2d
+		}
+		{
+			dependencies: ["37829E4AA88A64AF"]
+			id: "10A9B56C08B71908"
+			rewards: [
+				{ id: "7423C6DC8411D52E", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3C52094D7C580820", item: { count: 1, id: "stevescarts:component_advanced_pcb" }, type: "item" }
+			]
+			x: 0.75d
+			y: -1.8d
+		}
+		{
+			dependencies: ["10A9B56C08B71908"]
+			id: "767E76A467D21CE0"
+			rewards: [
+				{ id: "19D14A15C7887250", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 2L, id: "5871A9DEF20E25C4", item: { count: 1, id: "stevescarts:reinforced_metal" }, type: "item" }
+			]
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			dependencies: ["10A9B56C08B71908"]
+			id: "59292F307F62D131"
+			rewards: [
+				{ count: 2, id: "5B6C962015D8453A", item: { count: 1, id: "stevescarts:component_simple_pcb" }, type: "item" }
+				{ id: "3B007FC7CDE24C8A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "56045C245CD87DDC", item: { count: 1, id: "stevescarts:galgadorian_metal" }, type: "item" }
+			]
+			x: 1.5d
+			y: -3.4d
+		}
+		{
+			dependencies: ["1E3B755A2C517032"]
+			icon: { id: "stevescarts:module_iron_drill" }
+			id: "766AF584DFD1D6F7"
+			rewards: [
+				{ id: "59ED53F171330689", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "543934C1EB189A93", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_basic_drill)item(stevescarts:module_iron_drill)item(stevescarts:module_hardened_drill)item(stevescarts:module_galgadorian_drill))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["766AF584DFD1D6F7"]
+			icon: { id: "stevescarts:module_railer" }
+			id: "72B2910E3F358E4B"
+			rewards: [
+				{ id: "103D57CA9D25AC7D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "14ADAF83DE9C7DE4", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_railer)item(stevescarts:module_large_railer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.6d
+			y: -0.75d
+		}
+		{
+			dependencies: ["766AF584DFD1D6F7"]
+			icon: { id: "stevescarts:module_bridge_builder" }
+			id: "7719F6B4E30C9C9C"
+			rewards: [
+				{ id: "74A50015D7FCA090", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5A1FF5677347D345", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_bridge_builder)item(stevescarts:module_torch_placer)item(stevescarts:module_track_remover))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.6d
+			y: 0.75d
+		}
+		{
+			dependencies: ["766AF584DFD1D6F7"]
+			icon: { id: "stevescarts:module_basic_farmer" }
+			id: "1B0C0F1D4C9D6F17"
+			rewards: [
+				{ id: "1597762D0FABD556", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1007F21B5BA3921C", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_basic_farmer)item(stevescarts:module_galgadorian_farmer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.6d
+			y: -3.75d
+		}
+		{
+			dependencies: ["1B0C0F1D4C9D6F17"]
+			icon: { id: "stevescarts:module_basic_wood_cutter" }
+			id: "7E28E48166B2865F"
+			rewards: [
+				{ id: "7BE272EBE33AB97E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5B3B1D24D7393A46", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_basic_wood_cutter)item(stevescarts:module_hardened_wood_cutter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.2d
+			y: -5.25d
+		}
+		{
+			dependencies: ["1B0C0F1D4C9D6F17"]
+			icon: { id: "stevescarts:module_hydrator" }
+			id: "3B54D1CF15084A5C"
+			rewards: [
+				{ id: "74EF470B14C32E29", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1D1D2ACA60ABA2CE", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_hydrator)item(stevescarts:module_fertilizer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.2d
+			y: -3.75d
+		}
+		{
+			dependencies: ["1B0C0F1D4C9D6F17"]
+			icon: { id: "stevescarts:module_shooter" }
+			id: "3F1A45C551C1D583"
+			rewards: [
+				{ id: "14E4966425DC9345", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7602CE6EAAEF50E1", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_shooter)item(stevescarts:module_advanced_shooter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.2d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1B0C0F1D4C9D6F17"]
+			icon: { id: "stevescarts:module_cleaning_machine" }
+			id: "740C391AC09B8E24"
+			rewards: [
+				{ id: "5A8184834E8DD302", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5AB32CCA69A8DDC5", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_cleaning_machine)item(stevescarts:module_liquid_cleaner))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1B0C0F1D4C9D6F17"]
+			icon: { id: "stevescarts:module_crafter" }
+			id: "3469B9B1F496A2A3"
+			rewards: [
+				{ id: "17CFBF6B09C2D9A1", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "37F82351CCD91967", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:module_crafter)item(stevescarts:module_smelter)item(stevescarts:module_advanced_crafter)item(stevescarts:module_advanced_smelter)item(stevescarts:module_milker))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["766AF584DFD1D6F7"]
+			id: "54F4DD38E36344AE"
+			rewards: [
+				{ id: "7CD0EA4023A59EB2", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7B9E8F99763C9EAA", item: { count: 1, id: "stevescarts:blockcargomanager" }, type: "item" }
+			]
+			x: 4.6d
+			y: 3.75d
+		}
+		{
+			dependencies: ["54F4DD38E36344AE"]
+			id: "7B0FEDAC2A91DD2E"
+			rewards: [
+				{ id: "52475D8A7AF235B5", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5D3F499CB6A18C04", item: { count: 1, id: "stevescarts:blockliquidmanager" }, type: "item" }
+			]
+			x: 6.2d
+			y: 2.25d
+		}
+		{
+			dependencies: ["54F4DD38E36344AE"]
+			id: "5E3D6DD8B5F0B3FD"
+			rewards: [
+				{ id: "15C6E104B83100E3", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5BEBAD455B56AD38", item: { count: 1, id: "stevescarts:blockdistributor" }, type: "item" }
+			]
+			x: 6.2d
+			y: 3.75d
+		}
+		{
+			dependencies: ["54F4DD38E36344AE"]
+			id: "1016712CE0A977B2"
+			rewards: [
+				{ id: "1EA644B6105BB3C5", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "36B047DF837E22FC", item: { count: 1, id: "stevescarts:blockjunction" }, type: "item" }
+			]
+			x: 6.2d
+			y: 5.25d
+		}
+		{
+			dependencies: ["54F4DD38E36344AE"]
+			id: "59256B6771D0322E"
+			rewards: [
+				{ id: "5E1D54C7A2EF84A5", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "36470B9968B62E90", item: { count: 1, id: "stevescarts:blockadvdetector" }, type: "item" }
+			]
+			x: 7.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["54F4DD38E36344AE"]
+			id: "5ED9DE8885F1A3BC"
+			rewards: [
+				{ id: "5C51F64C1F047709", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "552BB0E856DC653A", item: { count: 1, id: "stevescarts:blockactivator" }, type: "item" }
+			]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["54F4DD38E36344AE"]
+			icon: { id: "stevescarts:upgrade_cart_modifier" }
+			id: "7AC06F4B4917196B"
+			rewards: [
+				{ count: 1, id: "178D85D82E7BDF4E", item: { count: 1, id: "stevescarts:reinforced_metal" }, type: "item" }
+				{ id: "19092C335C40042D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1DF4C2442790A6B1", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:upgrade_batteries)item(stevescarts:upgrade_power_crystal)item(stevescarts:upgrade_experienced_assembler)item(stevescarts:upgrade_cart_modifier)item(stevescarts:upgrade_cart_deployer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 7.5d
+			y: 5.25d
+		}
+	]
+}

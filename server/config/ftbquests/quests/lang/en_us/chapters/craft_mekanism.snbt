@@ -58,7 +58,8 @@
 	quest.1F887EC8FAC098BB.quest_desc: ["A window you may want to look through."]
 	quest.1FB6DC5FEAAB81F2.quest_desc: ["Decide how fast it gives."]
 	quest.1FB6DC5FEAAB81F2.title: "Providers"
-	quest.3020D398991A91B7.quest_desc: ["From the bed of a river, or from brine."]
+	quest.3020D398991A91B7.quest_desc: ["From the bed of a river, or from brine. Any mod's will do."]
+	quest.3020D398991A91B7.title: "Salt"
 	quest.303A559D39A6ABBA.quest_desc: ["The same kind of box, for power."]
 	quest.30492E47F04508F9.quest_desc: ["A great deal of one thing. Hit it to take some out."]
 	quest.30492E47F04508F9.title: "Bins"

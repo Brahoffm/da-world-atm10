@@ -1,0 +1,369 @@
+{
+	autofocus_id: "105EBB85F1B03FC1"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_computercraft"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "computercraft:computer_advanced" }
+	id: "548BC5260DBB767A"
+	order_index: 40
+	quest_links: [ ]
+	quests: [
+		{
+			id: "105EBB85F1B03FC1"
+			rewards: [
+				{ id: "72D9BC85C7B38B7F", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "723FC5FBA009C0F6", item: { count: 1, id: "computercraft:computer_normal" }, type: "item" }
+			]
+			x: -0.15d
+			y: 1.65d
+		}
+		{
+			dependencies: ["105EBB85F1B03FC1"]
+			id: "1BA66493975603DF"
+			rewards: [
+				{ id: "38C525F22763B18E", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ count: 4L, id: "3FDE7E7F5C9D4CC2", item: { count: 1, id: "computercraft:monitor_normal" }, type: "item" }
+			]
+			x: -3.15d
+			y: 0.15d
+		}
+		{
+			dependencies: ["1BA66493975603DF"]
+			id: "16FD2444F2986C62"
+			rewards: [
+				{ id: "7DD305F143326638", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "58D448A6A85BC778", item: { count: 1, id: "computercraft:disk_drive" }, type: "item" }
+			]
+			x: -6.15d
+			y: -1.45d
+		}
+		{
+			dependencies: ["1BA66493975603DF"]
+			id: "52063399F08F426D"
+			rewards: [
+				{ id: "10CBB8B699F98763", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3C88EB546918E571", item: { count: 1, id: "computercraft:disk" }, type: "item" }
+			]
+			x: -4.65d
+			y: -1.45d
+		}
+		{
+			dependencies: ["1BA66493975603DF"]
+			id: "38BB30F59F199928"
+			rewards: [
+				{ id: "732B3AEAB0563A33", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5F35938772E6859F", item: { count: 1, id: "computercraft:wireless_modem_normal" }, type: "item" }
+			]
+			x: -3.15d
+			y: -1.45d
+		}
+		{
+			dependencies: ["1BA66493975603DF"]
+			id: "566E67515F63A396"
+			rewards: [
+				{ id: "13AE274E0394D656", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5D11B1787978DCD2", item: { count: 1, id: "computercraft:wired_modem" }, type: "item" }
+			]
+			x: -7.65d
+			y: -1.45d
+		}
+		{
+			dependencies: ["1BA66493975603DF"]
+			id: "7C668D15990D5615"
+			rewards: [
+				{ id: "543EE7BE1321CA60", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 8L, id: "306543D7B9E54AE6", item: { count: 1, id: "computercraft:cable" }, type: "item" }
+			]
+			x: -5.4d
+			y: -2.75d
+		}
+		{
+			dependencies: ["1BA66493975603DF"]
+			id: "1D3968DA404D7780"
+			rewards: [
+				{ id: "3DB4200977443F17", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1570BF49F5D96FB8", item: { count: 1, id: "computercraft:speaker" }, type: "item" }
+			]
+			x: -0.9d
+			y: -1.45d
+		}
+		{
+			dependencies: ["1BA66493975603DF"]
+			id: "302C704170C3AEB8"
+			rewards: [
+				{ id: "58EBE12C3B59621E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "54A06A16C1840759", item: { count: 1, id: "computercraft:printer" }, type: "item" }
+			]
+			x: -3.9d
+			y: -2.75d
+		}
+		{
+			dependencies: ["566E67515F63A396"]
+			id: "118ECB7FCC511BAD"
+			rewards: [
+				{ id: "3D5F954A583AB9CF", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7E473D9AFDE1D4B3", item: { count: 1, id: "computercraft:redstone_relay" }, type: "item" }
+			]
+			x: -7.65d
+			y: -3.05d
+		}
+		{
+			dependencies: ["1BA66493975603DF"]
+			id: "361D989B542D7C8B"
+			rewards: [
+				{ id: "1132540155132692", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5791E82079E8E282", item: { count: 1, id: "computercraft:computer_advanced" }, type: "item" }
+			]
+			x: 1.35d
+			y: -1.45d
+		}
+		{
+			dependencies: ["361D989B542D7C8B"]
+			id: "1FEA1FB6F8F88C66"
+			rewards: [
+				{ id: "5E6D057991BC7799", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 4L, id: "580178932441B257", item: { count: 1, id: "computercraft:monitor_advanced" }, type: "item" }
+			]
+			x: 1.35d
+			y: -3.05d
+		}
+		{
+			dependencies: ["1D3968DA404D7780"]
+			icon: { id: "computercraft:pocket_computer_advanced" }
+			id: "1BF32C67AA0DA8CF"
+			rewards: [
+				{ id: "317259CA5143ACF6", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3A00BEE26B38C2C3", item: { components: { "ftbfiltersystem:filter": "or(item(computercraft:pocket_computer_normal)item(computercraft:pocket_computer_advanced))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.65d
+			y: -3.05d
+		}
+		{
+			dependencies: ["1D3968DA404D7780"]
+			id: "54CCE0D40BC4CCBB"
+			rewards: [
+				{ id: "5A05D8B1037E9C96", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "551298471BE07FF0", item: { count: 1, id: "computercraft:turtle_normal" }, type: "item" }
+			]
+			x: -0.15d
+			y: -3.05d
+		}
+		{
+			dependencies: ["54CCE0D40BC4CCBB"]
+			id: "5E805F681B1DFE7F"
+			rewards: [
+				{ count: 16, id: "556667FD53007FA5", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
+				{ id: "5439FEC20CB4D3E3", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1DB2F62D43B75422", item: { count: 1, id: "computercraft:turtle_advanced" }, type: "item" }
+			]
+			x: -0.15d
+			y: -4.65d
+		}
+		{
+			dependencies: ["105EBB85F1B03FC1"]
+			id: "30B24F7E86285F75"
+			rewards: [
+				{ id: "34E3442B6C53500C", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5B9DD18FE08352A1", item: { count: 1, id: "advancedperipherals:peripheral_casing" }, type: "item" }
+			]
+			x: 2.85d
+			y: 0.9d
+		}
+		{
+			dependencies: ["30B24F7E86285F75"]
+			id: "136595B99778FB00"
+			rewards: [
+				{ id: "11CCB20B06766A5D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1C90330DA78D27F6", item: { count: 1, id: "advancedperipherals:chat_box" }, type: "item" }
+			]
+			x: 4.45d
+			y: -2.85d
+		}
+		{
+			dependencies: ["30B24F7E86285F75"]
+			id: "1AD178DA315BE2CE"
+			rewards: [
+				{ id: "75D5A330FB68D1E8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7F47640C539F3678", item: { count: 1, id: "advancedperipherals:player_detector" }, type: "item" }
+			]
+			x: 4.45d
+			y: -1.35d
+		}
+		{
+			dependencies: ["30B24F7E86285F75"]
+			id: "19A337EB19F75CA1"
+			rewards: [
+				{ id: "5D677D3B4161A800", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "316CD5FBACB43889", item: { count: 1, id: "advancedperipherals:environment_detector" }, type: "item" }
+			]
+			x: 4.45d
+			y: 0.15d
+		}
+		{
+			dependencies: ["30B24F7E86285F75"]
+			id: "3F652FA947125405"
+			rewards: [
+				{ id: "538091905449AA5F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3192F195A95349BC", item: { count: 1, id: "advancedperipherals:inventory_manager" }, type: "item" }
+			]
+			x: 4.45d
+			y: 1.65d
+		}
+		{
+			dependencies: ["30B24F7E86285F75"]
+			id: "7721CEA1A2150379"
+			rewards: [
+				{ id: "1FE3AB84E1F2994B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "716D57B665018245", item: { count: 1, id: "advancedperipherals:energy_detector" }, type: "item" }
+			]
+			x: 5.75d
+			y: -2.85d
+		}
+		{
+			dependencies: ["30B24F7E86285F75"]
+			id: "3F22CB4B6839615F"
+			rewards: [
+				{ id: "3C21827DABBE5967", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "30E00F322E7A26D6", item: { count: 1, id: "advancedperipherals:geo_scanner" }, type: "item" }
+			]
+			x: 5.75d
+			y: -1.35d
+		}
+		{
+			dependencies: ["30B24F7E86285F75"]
+			id: "7F743591A74B19BB"
+			rewards: [
+				{ id: "72C60948B8D50321", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7A305026183F30DE", item: { count: 1, id: "advancedperipherals:nbt_storage" }, type: "item" }
+			]
+			x: 5.75d
+			y: 0.15d
+		}
+		{
+			dependencies: ["30B24F7E86285F75"]
+			icon: { id: "advancedperipherals:me_bridge" }
+			id: "3C74481A4A70CA3B"
+			rewards: [
+				{ id: "7050093AFF27AFCA", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3DB3EA7696D0058B", item: { components: { "ftbfiltersystem:filter": "or(item(advancedperipherals:me_bridge)item(advancedperipherals:rs_bridge))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.45d
+			y: 3.9d
+		}
+		{
+			dependencies: ["30B24F7E86285F75"]
+			id: "3DD50370A2669018"
+			rewards: [
+				{ id: "3CA27670985C15A5", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "14E03F864B2A64BE", item: { count: 1, id: "advancedperipherals:weak_automata_core" }, type: "item" }
+			]
+			x: 5.75d
+			y: 1.65d
+		}
+		{
+			dependencies: ["3C74481A4A70CA3B"]
+			icon: { id: "advancedperipherals:end_automata_core" }
+			id: "701C7952D8DAB797"
+			rewards: [
+				{ id: "354E0A950C76E3A4", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7231601C32A7D999", item: { components: { "ftbfiltersystem:filter": "or(item(advancedperipherals:end_automata_core)item(advancedperipherals:husbandry_automata_core))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.05d
+			y: 3.9d
+		}
+		{
+			dependencies: ["701C7952D8DAB797"]
+			id: "5746CD319D2965DD"
+			rewards: [
+				{ id: "7D637577AF2035DD", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1F884FD333E92F54", item: { count: 1, id: "advancedperipherals:chunk_controller" }, type: "item" }
+			]
+			x: 7.65d
+			y: 3.15d
+		}
+		{
+			dependencies: ["701C7952D8DAB797"]
+			id: "7656564990822BC9"
+			rewards: [
+				{ count: 1, id: "78D7F3FCAE816308", item: { count: 1, id: "advancedperipherals:peripheral_casing" }, type: "item" }
+				{ id: "3A3B999E28173E51", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "50ABACE178B91B7C", item: { count: 1, id: "advancedperipherals:smart_glasses" }, type: "item" }
+			]
+			x: 7.65d
+			y: 4.65d
+		}
+	]
+}

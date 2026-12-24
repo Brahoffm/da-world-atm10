@@ -1,0 +1,215 @@
+{
+	autofocus_id: "569AAC8C41BF1C07"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_productivetrees"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "productivetrees:time_traveller_display" }
+	id: "1000867597218D8F"
+	order_index: 44
+	quest_links: [ ]
+	quests: [
+		{
+			id: "569AAC8C41BF1C07"
+			rewards: [
+				{ id: "32C132B2DCF61CC3", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "370E3064EF79446F", item: { count: 1, id: "minecraft:oak_sapling" }, type: "item" }
+			]
+			x: 0.38d
+			y: 2.4d
+		}
+		{
+			dependencies: ["569AAC8C41BF1C07"]
+			id: "5D5E3367F6503129"
+			rewards: [
+				{ id: "50F2EC20D76FF3C3", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "1B2E95CE6348A0A5", item: { count: 1, id: "productivetrees:pollen" }, type: "item" }
+			]
+			x: -2.62d
+			y: 0.9d
+		}
+		{
+			dependencies: ["5D5E3367F6503129"]
+			id: "3AFBC0BEF8FE2849"
+			rewards: [
+				{ id: "5D2BD3217790D962", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1325601B12A2D108", item: { count: 1, id: "productivetrees:upgrade_pollen_sieve" }, type: "item" }
+			]
+			x: -4.12d
+			y: -0.7d
+		}
+		{
+			dependencies: ["5D5E3367F6503129"]
+			icon: { id: "productivetrees:elm_sapling" }
+			id: "1F5A3B646CDAE8F5"
+			rewards: [
+				{ id: "1131A50E740F917C", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3892D416BEC4B428", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:elm_sapling)item(productivetrees:ash_sapling)item(productivetrees:beech_sapling)item(productivetrees:alder_sapling)item(productivetrees:aspen_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.62d
+			y: -0.7d
+		}
+		{
+			dependencies: ["5D5E3367F6503129"]
+			icon: { id: "productivetrees:hazel_sapling" }
+			id: "1CAEFD8C5D92B394"
+			rewards: [
+				{ id: "5BFF5A81AAB1D5A2", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "12D299DF0945C464", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:walnut_sapling)item(productivetrees:sweet_chestnut_sapling)item(productivetrees:hazel_sapling)item(productivetrees:almond_sapling)item(productivetrees:pecan_sapling)item(productivetrees:cashew_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.12d
+			y: -0.7d
+		}
+		{
+			dependencies: ["5D5E3367F6503129"]
+			icon: { id: "productivetrees:lemon_sapling" }
+			id: "3C1109E76877EC3D"
+			rewards: [
+				{ id: "1958A93A24025571", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "171A815CD8EF6887", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:lemon_sapling)item(productivetrees:lime_sapling)item(productivetrees:mandarin_sapling)item(productivetrees:orange_sapling)item(productivetrees:grapefruit_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.88d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5D5E3367F6503129"]
+			icon: { id: "productivetrees:apricot_sapling" }
+			id: "5F1CB81140CB8997"
+			rewards: [
+				{ id: "5F7E172354990800", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "76271ACCCACEB582", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:apricot_sapling)item(productivetrees:peach_sapling)item(productivetrees:plum_sapling)item(productivetrees:cherry_plum_sapling)item(productivetrees:nectarine_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.38d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5D5E3367F6503129"]
+			icon: { id: "productivetrees:banana_sapling" }
+			id: "30F47D0B147B2197"
+			rewards: [
+				{ id: "3FCC3AA60A8F7123", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "139D63D5A41567DF", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:banana_sapling)item(productivetrees:coconut_sapling)item(productivetrees:mango_sapling)item(productivetrees:papaya_sapling)item(productivetrees:avocado_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.88d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5D5E3367F6503129"]
+			icon: { id: "productivetrees:cinnamon_sapling" }
+			id: "58D72609AC59FA50"
+			rewards: [
+				{ count: 16, id: "1A3FFCD1DFE2F08E", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
+				{ id: "341DAED2ACEF7E8B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7FAAF5760844454C", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:cinnamon_sapling)item(productivetrees:clove_sapling)item(productivetrees:nutmeg_sapling)item(productivetrees:star_anise_sapling)item(productivetrees:cacao_sapling)item(productivetrees:coffea_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -0.38d
+			y: -2.0d
+		}
+		{
+			dependencies: ["569AAC8C41BF1C07"]
+			id: "181851283B23E48D"
+			rewards: [
+				{ id: "5451906503B56262", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "7DDA3AF02E540081", item: { count: 1, id: "productivetrees:stripper" }, type: "item" }
+			]
+			x: 3.38d
+			y: 2.4d
+		}
+		{
+			dependencies: ["181851283B23E48D"]
+			id: "16C9E30DC7A8D71B"
+			rewards: [
+				{ id: "138DCE5FC151BA94", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "74B1D9EC69CB6F75", item: { count: 1, id: "productivetrees:sawmill" }, type: "item" }
+			]
+			x: 3.38d
+			y: 0.8d
+		}
+		{
+			dependencies: ["16C9E30DC7A8D71B"]
+			id: "7314123A4D8F5102"
+			rewards: [
+				{ id: "3247CB7A81EBC87B", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3DEBD682DB432484", item: { count: 1, id: "productivetrees:time_traveller_display" }, type: "item" }
+			]
+			x: 3.38d
+			y: -0.8d
+		}
+		{
+			dependencies: ["7314123A4D8F5102"]
+			icon: { id: "productivetrees:sawdust" }
+			id: "3AE014F620208C50"
+			rewards: [
+				{ id: "7B53392518B1C91D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 4L, id: "37A41D018A3EDB42", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:sawdust)item_tag(c:dusts/wood))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.88d
+			y: -2.4d
+		}
+		{
+			dependencies: ["7314123A4D8F5102"]
+			icon: { id: "productivetrees:mahogany_sapling" }
+			id: "75EDDFDC62A1519D"
+			rewards: [
+				{ id: "30605192A80015AE", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1C41F14BE7A7FE1E", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:mahogany_sapling)item(productivetrees:teak_sapling)item(productivetrees:rosewood_sapling)item(productivetrees:purpleheart_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.38d
+			y: -2.4d
+		}
+		{
+			dependencies: ["7314123A4D8F5102"]
+			icon: { id: "productivetrees:cave_dweller_sapling" }
+			id: "70BAAAF1BD853B5C"
+			rewards: [
+				{ count: 16, id: "5BE1ACA986941E97", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
+				{ id: "5E5D42058A896538", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "15C58D912CDB5875", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:foggy_blast_sapling)item(productivetrees:black_ember_sapling)item(productivetrees:cave_dweller_sapling)item(productivetrees:blue_yonder_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.88d
+			y: -2.4d
+		}
+	]
+}

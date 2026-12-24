@@ -1,0 +1,256 @@
+{
+	autofocus_id: "7592F738427549C9"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "craft_extradisks"
+	group: "31EF7579F31D7E1F"
+	icon: { id: "extradisks:infinite_item_storage_disk" }
+	id: "37977D3B7DEC1C5B"
+	order_index: 65
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7592F738427549C9"
+			rewards: [
+				{ id: "3AFFD7308B0CA8ED", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 8L, id: "14C6872C1087FE25", item: { count: 1, id: "refinedstorage:quartz_enriched_iron" }, type: "item" }
+			]
+			x: -0.95d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7592F738427549C9"]
+			id: "71BCD7E0288FB3BB"
+			rewards: [
+				{ id: "5A4FC7C7CBDDF86A", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "35CA1EE6678FD215", item: { count: 1, id: "extradisks:withering_processor" }, type: "item" }
+			]
+			x: -4.7d
+			y: 3.0d
+		}
+		{
+			dependencies: ["71BCD7E0288FB3BB"]
+			id: "779E2484C56E6865"
+			rewards: [
+				{ id: "7E34CF864041A095", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "70AD1B6863AF31A6", item: { count: 1, id: "extradisks:advanced_storage_housing" }, type: "item" }
+			]
+			x: -3.95d
+			y: 1.4d
+		}
+		{
+			dependencies: ["779E2484C56E6865"]
+			icon: { id: "extradisks:1024k_item_storage_disk" }
+			id: "10D3D1B21FF76367"
+			rewards: [
+				{ id: "3010DEDA4B0A2132", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7ED912A831F2794F", item: { components: { "ftbfiltersystem:filter": "or(item(extradisks:256k_item_storage_disk)item(extradisks:1024k_item_storage_disk)item(extradisks:4096k_item_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.45d
+			y: -0.2d
+		}
+		{
+			dependencies: ["779E2484C56E6865"]
+			icon: { id: "extradisks:65536k_item_storage_disk" }
+			id: "1534B0DC9D44F23D"
+			rewards: [
+				{ id: "3657561E5ED8EA63", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3AEC93C9E8FB9225", item: { components: { "ftbfiltersystem:filter": "or(item(extradisks:16384k_item_storage_disk)item(extradisks:65536k_item_storage_disk)item(extradisks:262144k_item_storage_disk)item(extradisks:1048576k_item_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.45d
+			y: -0.2d
+		}
+		{
+			dependencies: ["1534B0DC9D44F23D"]
+			id: "378AE361DE7BDF60"
+			rewards: [
+				{ id: "1E713C21D90B4D4A", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5F7517C980EF7149", item: { count: 1, id: "extradisks:infinite_item_storage_disk" }, type: "item" }
+			]
+			x: -2.45d
+			y: -1.8d
+		}
+		{
+			dependencies: ["71BCD7E0288FB3BB"]
+			icon: { id: "extradisks:65536b_fluid_storage_disk" }
+			id: "3BDC3276129DF35E"
+			rewards: [
+				{ id: "134174B37CEDAB30", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "12EE97A027CC6729", item: { components: { "ftbfiltersystem:filter": "or(item(extradisks:16384b_fluid_storage_disk)item(extradisks:65536b_fluid_storage_disk)item(extradisks:262144b_fluid_storage_disk)item(extradisks:1048576b_fluid_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.95d
+			y: 1.4d
+		}
+		{
+			dependencies: ["779E2484C56E6865"]
+			icon: { id: "extradisks:65536b_chemical_storage_disk" }
+			id: "7E05B24F6F5FC46F"
+			rewards: [
+				{ count: 1, id: "18D5A64DD5C13A9C", item: { count: 1, id: "extradisks:withering_processor" }, type: "item" }
+				{ id: "7A41DA065DCDA961", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "15DDAC1AB81D1EC7", item: { components: { "ftbfiltersystem:filter": "or(item(extradisks:65536b_chemical_storage_disk)item(extradisks:262144b_chemical_storage_disk)item(extradisks:1048576b_chemical_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.95d
+			y: -0.2d
+		}
+		{
+			dependencies: ["7592F738427549C9"]
+			id: "1F0F9880FA77D1BC"
+			rewards: [
+				{ id: "7075E473810B7543", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5B831EF161A7AE48", item: { count: 1, id: "extrastorage:neural_processor" }, type: "item" }
+			]
+			x: 0.55d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F0F9880FA77D1BC"]
+			icon: { id: "extrastorage:gold_crafter" }
+			id: "73245852277FD9AB"
+			rewards: [
+				{ id: "53BFB6F202F8D1B9", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "70A3399CBA57B78F", item: { components: { "ftbfiltersystem:filter": "or(item(extrastorage:iron_crafter)item(extrastorage:gold_crafter)item(extrastorage:diamond_crafter)item(extrastorage:netherite_crafter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.15d
+			y: -3.0d
+		}
+		{
+			dependencies: ["73245852277FD9AB"]
+			icon: { id: "extrastorage:advanced_importer" }
+			id: "76F1E74D5BAAF3A1"
+			rewards: [
+				{ id: "32A1D6C08BF9F3AE", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "582BB12817745CCA", item: { components: { "ftbfiltersystem:filter": "or(item(extrastorage:advanced_importer)item(extrastorage:advanced_exporter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1F0F9880FA77D1BC"]
+			icon: { id: "cabletiers:elite_importer" }
+			id: "71F7CDC744185A2E"
+			rewards: [
+				{ id: "5AC4E824108E3298", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "514CB465C8CF79E8", item: { components: { "ftbfiltersystem:filter": "or(item(cabletiers:elite_importer)item(cabletiers:elite_exporter)item(cabletiers:elite_constructor)item(cabletiers:elite_destructor)item(cabletiers:elite_disk_interface))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 2.15d
+			y: 1.5d
+		}
+		{
+			dependencies: ["71F7CDC744185A2E"]
+			icon: { id: "cabletiers:ultra_importer" }
+			id: "35D5D3340CA34DD3"
+			rewards: [
+				{ id: "10A5CD37A31E200B", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "185CCDD9C2DB4A57", item: { components: { "ftbfiltersystem:filter": "or(item(cabletiers:ultra_importer)item(cabletiers:ultra_exporter)item(cabletiers:ultra_constructor)item(cabletiers:ultra_destructor)item(cabletiers:ultra_disk_interface))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 3.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["35D5D3340CA34DD3"]
+			icon: { id: "cabletiers:mega_importer" }
+			id: "7C15DCF1C84A26F0"
+			rewards: [
+				{ id: "315B0EC96C016DDF", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "52EC7C95B805F2F3", item: { components: { "ftbfiltersystem:filter": "or(item(cabletiers:mega_importer)item(cabletiers:mega_exporter)item(cabletiers:mega_constructor)item(cabletiers:mega_destructor)item(cabletiers:mega_disk_interface))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.35d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1F0F9880FA77D1BC"]
+			id: "1B2E8EEB05AFC81D"
+			rewards: [
+				{ id: "57E6B6BD4E075F67", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7CF3D0F207ECDEF8", item: { count: 1, id: "refinedtypes:network_energizer" }, type: "item" }
+			]
+			x: 2.15d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7C15DCF1C84A26F0"]
+			icon: { id: "refinedtypes:256k_energy_storage_disk" }
+			id: "553314F76AF7BDDD"
+			rewards: [
+				{ id: "3DA591AB53D12E33", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "3E6F5694F00BE15A", item: { components: { "ftbfiltersystem:filter": "or(item(refinedtypes:64k_energy_storage_disk)item(refinedtypes:256k_energy_storage_disk)item(refinedtypes:1024k_energy_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.95d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C15DCF1C84A26F0"]
+			icon: { id: "refinedtypes:256b_source_storage_disk" }
+			id: "7749A497838EBE15"
+			rewards: [
+				{ id: "54CC3D95527D648E", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "348F884F55C47E01", item: { components: { "ftbfiltersystem:filter": "or(item(refinedtypes:64b_source_storage_disk)item(refinedtypes:256b_source_storage_disk)item(refinedtypes:1024b_source_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.95d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7C15DCF1C84A26F0"]
+			icon: { id: "refinedtypes:8k_soul_storage_disk" }
+			id: "1AA840C2791567B3"
+			rewards: [
+				{ count: 16, id: "56F97C4E3DC2F177", item: { count: 1, id: "refinedstorage:quartz_enriched_iron" }, type: "item" }
+				{ id: "55CD76C2ACD3156F", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "5B2BCDC912A4F782", item: { components: { "ftbfiltersystem:filter": "or(item(refinedtypes:1k_soul_storage_disk)item(refinedtypes:8k_soul_storage_disk)item(refinedtypes:64k_soul_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.95d
+			y: 3.0d
+		}
+	]
+}

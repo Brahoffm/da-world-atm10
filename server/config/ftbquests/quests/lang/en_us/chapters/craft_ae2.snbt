@@ -52,7 +52,8 @@
 	quest.34D270E6AA1DD8AA.quest_desc: ["An ear for the network."]
 	quest.360C32A4FBCBB40F.quest_desc: ["Every kind in a cell gets the same room."]
 	quest.36496D0D4DAD20FF.quest_desc: ["Swaps the space in the box for what is in the cell."]
-	quest.36B10BAD4E9F2422.quest_desc: ["Certus Dust, smelted."]
+	quest.36B10BAD4E9F2422.quest_desc: ["Certus Dust, smelted. Any mod's will do."]
+	quest.36B10BAD4E9F2422.title: "Silicon"
 	quest.3833BD052EBBF00E.quest_desc: ["Shows what is being made."]
 	quest.384DFAC5912A58B8.quest_desc: ["Keeps a little for busy moments."]
 	quest.3865449930A7648A.quest_desc: ["A diamond under the Engineering Press."]
@@ -87,7 +88,8 @@
 	quest.577C2DCE2F041641.quest_desc: ["Reach the network from around here. Link your terminal in it first."]
 	quest.5782B124AC4A495A.quest_desc: ["Moves everything between a cell and the network, very fast."]
 	quest.57B9D64786CA85EF.quest_desc: ["Set one in a terminal to show only what you choose."]
-	quest.57D5F7633D6B0800.quest_desc: ["An ender pearl, ground."]
+	quest.57D5F7633D6B0800.quest_desc: ["An ender pearl, ground. Any mod's will do."]
+	quest.57D5F7633D6B0800.title: "Ender Dust"
 	quest.58D471DC4A7B7122.quest_desc: ["What meteorites are made of. Bring a good pickaxe."]
 	quest.59BA87C0D5DBC72C.quest_desc: ["One cable that carries many. Link two ends with a Memory Card."]
 	quest.59BA87C0D5DBC72C.title: "Tunnels"
