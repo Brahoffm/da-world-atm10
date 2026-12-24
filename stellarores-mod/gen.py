@@ -1,4 +1,5 @@
-"""Stellar Ores: draws every texture and writes every model, blockstate, name, recipe, loot table, tag and world generation file into src/main/resources.
+"""Stellar Ores, an original mod by Da World Inc. The pictures are drawn and the recipes are written by this script and ore_art.py; nothing is copied from another mod.
+Draws every texture and writes every model, blockstate, name, recipe, loot table, tag and world generation file into src/main/resources.
 usage: python gen.py   (from stellarores-mod; needs Pillow and numpy). The list of materials is read from Mat.java."""
 import json, math, os, re, shutil
 import numpy as np
