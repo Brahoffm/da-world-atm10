@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "startouched:rift_compass"
+  },
+  "title": {
+   "translate": "advancement.startouched.aboard"
+  },
+  "description": {
+   "translate": "advancement.startouched.aboard.text"
+  },
+  "frame": "task",
+  "background": "startouched:textures/block/inner_shell.png"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

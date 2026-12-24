@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "dwquests"
+  }
+ ],
+ "type": "startouched:star",
+ "star": 3,
+ "power": 8000000,
+ "parts": [
+  {
+   "item": "ironstar:nightsteel_plate",
+   "count": 8
+  },
+  {
+   "item": "dwquests:void_ingot",
+   "count": 1
+  }
+ ]
+}

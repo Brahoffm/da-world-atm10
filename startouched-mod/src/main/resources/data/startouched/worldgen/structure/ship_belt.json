@@ -1,0 +1,14 @@
+{
+ "type": "startouched:ship",
+ "biomes": "#startouched:has_ship_belt",
+ "spawn_overrides": {
+  "monster": {
+   "bounding_box": "full",
+   "spawns": []
+  }
+ },
+ "step": "top_layer_modification",
+ "terrain_adaptation": "none",
+ "height": 204,
+ "in_belt": true
+}

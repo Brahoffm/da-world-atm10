@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:not",
+   "value": {
+    "type": "neoforge:and",
+    "values": [
+     {
+      "type": "neoforge:mod_loaded",
+      "modid": "ironstar"
+     },
+     {
+      "type": "neoforge:mod_loaded",
+      "modid": "dwquests"
+     }
+    ]
+   }
+  }
+ ],
+ "type": "startouched:star",
+ "star": 3,
+ "power": 8000000,
+ "parts": [
+  {
+   "item": "starwrought:stellar_alloy",
+   "count": 8
+  },
+  {
+   "item": "starwrought:void_alloy",
+   "count": 2
+  }
+ ]
+}

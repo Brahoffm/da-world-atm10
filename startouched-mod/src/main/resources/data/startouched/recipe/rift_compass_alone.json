@@ -1,0 +1,45 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:not",
+   "value": {
+    "type": "neoforge:and",
+    "values": [
+     {
+      "type": "neoforge:mod_loaded",
+      "modid": "ironstar"
+     },
+     {
+      "type": "neoforge:mod_loaded",
+      "modid": "dwquests"
+     }
+    ]
+   }
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "NVN",
+  "QCQ",
+  "NVN"
+ ],
+ "key": {
+  "N": {
+   "item": "starwrought:stellar_alloy"
+  },
+  "V": {
+   "item": "starwrought:void_crystal"
+  },
+  "Q": {
+   "item": "minecraft:echo_shard"
+  },
+  "C": {
+   "item": "minecraft:compass"
+  }
+ },
+ "result": {
+  "id": "startouched:rift_compass",
+  "count": 1
+ }
+}

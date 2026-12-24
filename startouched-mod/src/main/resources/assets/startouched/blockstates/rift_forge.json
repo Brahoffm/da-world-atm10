@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "bound=false,facing=south": {
+   "model": "startouched:block/rift_forge"
+  },
+  "bound=false,facing=west": {
+   "model": "startouched:block/rift_forge",
+   "y": 90
+  },
+  "bound=false,facing=north": {
+   "model": "startouched:block/rift_forge",
+   "y": 180
+  },
+  "bound=false,facing=east": {
+   "model": "startouched:block/rift_forge",
+   "y": 270
+  },
+  "bound=true,facing=south": {
+   "model": "startouched:block/rift_forge"
+  },
+  "bound=true,facing=west": {
+   "model": "startouched:block/rift_forge",
+   "y": 90
+  },
+  "bound=true,facing=north": {
+   "model": "startouched:block/rift_forge",
+   "y": 180
+  },
+  "bound=true,facing=east": {
+   "model": "startouched:block/rift_forge",
+   "y": 270
+  }
+ }
+}

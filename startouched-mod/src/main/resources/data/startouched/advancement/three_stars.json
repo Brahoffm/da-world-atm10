@@ -1,0 +1,20 @@
+{
+ "parent": "startouched:first_star",
+ "display": {
+  "icon": {
+   "id": "starwrought:stardust_singularity"
+  },
+  "title": {
+   "translate": "advancement.startouched.three_stars"
+  },
+  "description": {
+   "translate": "advancement.startouched.three_stars.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

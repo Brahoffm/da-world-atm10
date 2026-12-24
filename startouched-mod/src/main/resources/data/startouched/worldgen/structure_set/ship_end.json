@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "startouched:ship_end",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 48,
+  "separation": 22,
+  "salt": 902113586,
+  "exclusion_zone": {
+   "other_set": "minecraft:end_cities",
+   "chunk_count": 7
+  }
+ }
+}

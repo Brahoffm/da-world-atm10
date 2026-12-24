@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "EVE",
+  "VOV",
+  "EVE"
+ ],
+ "key": {
+  "E": {
+   "item": "minecraft:ender_pearl"
+  },
+  "V": {
+   "item": "starwrought:void_matter"
+  },
+  "O": {
+   "item": "minecraft:crying_obsidian"
+  }
+ },
+ "result": {
+  "id": "startouched:rift_veil",
+  "count": 8
+ }
+}

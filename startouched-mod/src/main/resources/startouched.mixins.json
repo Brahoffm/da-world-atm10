@@ -1,0 +1,8 @@
+{
+ "required": true,
+ "package": "com.daworld.startouched.mixin",
+ "compatibilityLevel": "JAVA_21",
+ "minVersion": "0.8",
+ "client": ["ItemRendererMixin"],
+ "injectors": { "defaultRequire": 0 }
+}

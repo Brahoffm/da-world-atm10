@@ -1,0 +1,22 @@
+{
+	chapter.1EA7618D4F55C037.title: "Star Touched"
+	quest.35576776CA3C07E3.quest_desc: ["All five stars on one weapon."]
+	quest.35576776CA3C07E3.title: "&dFull sky"
+	quest.35C5C843D82496B8.quest_desc: ["Step aboard. The compass takes you back again too."]
+	quest.35C5C843D82496B8.title: "&bOut of the void"
+	quest.372EA42F031B68EB.quest_desc: ["The fifth star wants a relic of one of the three bosses in the &5Hollow Rift&r. Any of them will do. Tick this once you have one."]
+	quest.372EA42F031B68EB.title: "&5A relic of the Rift"
+	quest.3C9AB8A788EC6F9D.quest_desc: ["Bring Oru the weapon and a &6Cosmic Singularity&r. It never breaks again, every power grows, and it can open a black hole."]
+	quest.3C9AB8A788EC6F9D.title: "&6Awakened"
+	quest.5099EEFB32B221B9.quest_desc: ["Hold it and right-click in the &6End&r or the &6Shattered Belt&r. It points to the nearest ship. Within 200 blocks it takes you aboard."]
+	quest.55C26AEF5BCA0759.quest_desc: ["Every star is a singularity. Make them in Starwrought's Singularity Press."]
+	quest.561D64C44D9D5EA7.quest_desc: ["Speak with Oru, beside the forge. They walk you through your first weapon and reward each step."]
+	quest.561D64C44D9D5EA7.title: "&bThe last of the Sereth"
+	quest.5AC0D733771A3C47.quest_desc: ["A ship that no one here built hangs in the void. Its forge fuses singularities into the weapons you already have. The &6Da World Guide&r has its chapters."]
+	quest.5AC0D733771A3C47.title: "&dStar Touched"
+	quest.7394A428C89F802E.quest_desc: ["Three stars on one weapon. From the third on, the forge asks for metal and void as well."]
+	quest.7394A428C89F802E.title: "&dConstellation"
+	quest.7545D6A5ECB00064.quest_desc: ["Oru gives you a forge of your own. Set it up at home and feed it power."]
+	quest.7B4E6BC67D3AAD73.quest_desc: ["Lay a weapon and a singularity in the Rift Forge. The singularity decides its power and its look."]
+	quest.7B4E6BC67D3AAD73.title: "&dThe first star"
+}

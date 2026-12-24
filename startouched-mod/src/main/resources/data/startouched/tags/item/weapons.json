@@ -1,0 +1,28 @@
+{
+ "values": [
+  "#minecraft:swords",
+  "#minecraft:axes",
+  "minecraft:trident",
+  "minecraft:mace",
+  {
+   "id": "#c:tools/melee_weapon",
+   "required": false
+  },
+  {
+   "id": "#c:tools/ranged_weapon",
+   "required": false
+  },
+  {
+   "id": "#minecraft:enchantable/weapon",
+   "required": false
+  },
+  {
+   "id": "#minecraft:enchantable/bow",
+   "required": false
+  },
+  {
+   "id": "#minecraft:enchantable/crossbow",
+   "required": false
+  }
+ ]
+}

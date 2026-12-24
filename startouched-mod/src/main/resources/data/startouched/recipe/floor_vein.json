@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SSS",
+  "SVS",
+  "SSS"
+ ],
+ "key": {
+  "S": {
+   "item": "startouched:inner_shell"
+  },
+  "V": {
+   "item": "startouched:vein"
+  }
+ },
+ "result": {
+  "id": "startouched:floor_vein",
+  "count": 8
+ }
+}

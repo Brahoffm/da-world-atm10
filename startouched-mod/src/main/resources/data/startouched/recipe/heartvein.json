@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GDG",
+  "DVD",
+  "GDG"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:glowstone_dust"
+  },
+  "D": {
+   "item": "minecraft:magenta_dye"
+  },
+  "V": {
+   "item": "starwrought:void_crystal"
+  }
+ },
+ "result": {
+  "id": "startouched:heartvein",
+  "count": 8
+ }
+}

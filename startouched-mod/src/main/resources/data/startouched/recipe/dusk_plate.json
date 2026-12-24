@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "BVD",
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:end_stone_bricks"
+  },
+  "V": {
+   "item": "starwrought:void_matter"
+  },
+  "D": {
+   "item": "minecraft:blue_dye"
+  }
+ },
+ "result": {
+  "id": "startouched:dusk_plate",
+  "count": 8
+ }
+}

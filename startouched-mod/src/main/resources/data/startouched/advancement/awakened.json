@@ -1,0 +1,20 @@
+{
+ "parent": "startouched:five_stars",
+ "display": {
+  "icon": {
+   "id": "starwrought:cosmic_singularity"
+  },
+  "title": {
+   "translate": "advancement.startouched.awakened"
+  },
+  "description": {
+   "translate": "advancement.startouched.awakened.text"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "parent": "startouched:aboard",
+ "display": {
+  "icon": {
+   "id": "starwrought:star_core"
+  },
+  "title": {
+   "translate": "advancement.startouched.met"
+  },
+  "description": {
+   "translate": "advancement.startouched.met.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

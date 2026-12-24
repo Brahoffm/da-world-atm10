@@ -1,0 +1,20 @@
+{
+ "parent": "startouched:met",
+ "display": {
+  "icon": {
+   "id": "startouched:rift_forge"
+  },
+  "title": {
+   "translate": "advancement.startouched.first_star"
+  },
+  "description": {
+   "translate": "advancement.startouched.first_star.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

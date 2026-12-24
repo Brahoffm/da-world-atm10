@@ -125,7 +125,7 @@ public final class StageSevenTests {
     @GameTest(template = "arena", timeoutTicks = 40)
     public static void linkedRecipes(GameTestHelper h) {
         var srv = h.getLevel().getServer(); var rm = srv.getRecipeManager(); var mods = net.neoforged.fml.ModList.get(); int n = 0, twins = 0; StringBuilder bad = new StringBuilder();
-        for (var e : srv.getResourceManager().listResources("recipe", r -> java.util.Set.of("ironstar", "starhold", "starwrought", "dwquests").contains(r.getNamespace())).entrySet()) {
+        for (var e : srv.getResourceManager().listResources("recipe", r -> java.util.Set.of("ironstar", "starhold", "starwrought", "dwquests", "startouched").contains(r.getNamespace())).entrySet()) {
             var id = e.getKey().withPath(e.getKey().getPath().substring(7, e.getKey().getPath().length() - 5)); boolean on = rm.byKey(id).isPresent(), has; n++;
             try (var in = e.getValue().openAsReader()) { has = com.google.gson.JsonParser.parseReader(in).getAsJsonObject().has("neoforge:conditions"); } catch (java.io.IOException x) { throw new java.io.UncheckedIOException(x); }
             if (!has && !on) bad.append(id).append(" does not load; ");

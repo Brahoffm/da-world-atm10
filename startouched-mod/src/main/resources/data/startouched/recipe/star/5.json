@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "dwquests"
+  }
+ ],
+ "type": "startouched:star",
+ "star": 5,
+ "power": 50000000,
+ "parts": [
+  {
+   "item": "ironstar:faultsteel_plate",
+   "count": 8
+  },
+  {
+   "item": "dwquests:void_ingot",
+   "count": 2
+  },
+  {
+   "tag": "startouched:relics",
+   "count": 1
+  }
+ ]
+}

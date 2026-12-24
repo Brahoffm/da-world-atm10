@@ -6,7 +6,7 @@ Once a chapter is live, its texts sit in the server's merged lang file: a change
 import glob, hashlib, json, os
 OUT = 'server/config/ftbquests/quests/'
 def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
-KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'))}
+KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'))}
 def uid(s): return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
 GROUP = uid('daworld/group'); PACK_GROUPS = '2084F3F6FB861C5B 15E5B587D291A4AA 1AC60211DE7427FC 3D4E23B1100491AB 6614EE2378B8AFB9 2B51AC12041E3F89 6700DB960E16A321 49AECADBA9E79A3B 02FE661031A105D8 5A4775CCD6D26C80'.split()
 
@@ -106,6 +106,20 @@ HOLLOW = {
  'ingot': (8, 0, ['seal'], ['void_ingot'], 1000, [('minecraft:echo_shard', 8)], None, 'Made in Starwrought\'s &6Star Forge&r, from two Marks, a Seal, Rift Essence and more. The strongest metal for Silent Gear.', 'big'),
 }
 
+TOUCHED = {
+ 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:golden_carrot', 8)], '&dStar Touched', 'A ship that no one here built hangs in the void. Its forge fuses singularities into the weapons you already have. The &6Da World Guide&r has its chapters.', 'gear', 'rift_forge'),
+ 'press': (2, -1.5, ['start'], ['starwrought:singularity_press'], 250, [], None, 'Every star is a singularity. Make them in Starwrought\'s Singularity Press.'),
+ 'compass': (2, 0, ['start'], ['rift_compass'], 250, [('minecraft:ender_pearl', 8)], None, 'Hold it and right-click in the &6End&r or the &6Shattered Belt&r. It points to the nearest ship. Within 200 blocks it takes you aboard.'),
+ 'aboard': (4, 0, ['compass'], 'adv:startouched:aboard', 500, [('minecraft:golden_apple', 2)], '&bOut of the void', 'Step aboard. The compass takes you back again too.', 'big', 'rift_veil'),
+ 'oru': (6, 0, ['aboard'], 'adv:startouched:met', 250, [], '&bThe last of the Sereth', 'Speak with Oru, beside the forge. They walk you through your first weapon and reward each step.', '', 'violet_plate'),
+ 'one': (8, 0, ['oru', 'press'], 'adv:startouched:first_star', 500, [('starwrought:void_matter', 4)], '&dThe first star', 'Lay a weapon and a singularity in the Rift Forge. The singularity decides its power and its look.', 'big', 'starwrought:copper_singularity'),
+ 'three': (10, 0, ['one'], 'adv:startouched:three_stars', 1000, [('starwrought:void_crystal', 2)], '&dConstellation', 'Three stars on one weapon. From the third on, the forge asks for metal and void as well.', '', 'starwrought:stardust_singularity'),
+ 'relic': (10, 1.5, ['one'], 'check', 0, [], '&5A relic of the Rift', 'The fifth star wants a relic of one of the three bosses in the &5Hollow Rift&r. Any of them will do. Tick this once you have one.', '', 'starwrought:unmade_heart'),
+ 'five': (12, 0, ['three', 'relic'], 'adv:startouched:five_stars', 2000, [('starwrought:rift_essence', 1)], '&dFull sky', 'All five stars on one weapon.', 'big', 'starwrought:diamond_singularity'),
+ 'awake': (14, 0, ['five'], 'adv:startouched:awakened', 5000, [('minecraft:nether_star', 2)], '&6Awakened', 'Bring Oru the weapon and a &6Cosmic Singularity&r. It never breaks again, every power grows, and it can open a black hole.', 'gear', 'starwrought:cosmic_singularity'),
+ 'home': (16, 0, ['awake'], ['rift_forge'], 1000, [], None, 'Oru gives you a forge of your own. Set it up at home and feed it power.'),
+}
+
 # ---- IronStar: one quest for each of the mod's own advancements, a row of them for each stage
 STAGES = [('root', '&6Stage 1: by hand', 25), ('casing', '&6Stage 2: drilling', 50), ('pressteel', '&6Stage 3: the works', 100), ('canister', '&6Stage 4: cold power', 250), ('platform_frame', '&6Stage 5: the Leviathan', 500), ('belt', '&6Stage 6: the Worldeater', 1000), ('fault_start', '&6Stage 7: the Faultbreaker', 2000)]
 GIFTS = {'seep': [('bogsalt', 4)], 'crucible': [('minecraft:coal', 16)], 'ferrotite': [('ferrotite_ingot', 4)], 'bench': [('ferrotite_ingot', 8)], 'kiln': [('bog_bricks', 16)], 'rigsteel': [('rigsteel_ingot', 8)], 'power': [('minecraft:coal_block', 4)], 'pressium': [('pressium_ingot', 4)], 'pressteel': [('pressteel_ingot', 4)], 'works': [('machine_casing', 2)],
@@ -166,7 +180,7 @@ def write(mod, title, icon, Q, order, extra=None):
     print(title + ':', len(Q), 'quests,', len(ids), 'ids; chapter', uid(P + 'chapter')); return ids
 
 def main():
-    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3)]
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4)]
     assert len(set().union(*all)) == sum(map(len, all))
     open(OUT + 'chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [\n' + ''.join(f'\t\t{{ id: "{g}" }}\n' for g in [GROUP] + PACK_GROUPS) + '\t]\n}\n')
 if __name__ == '__main__': main()

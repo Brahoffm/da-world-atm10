@@ -1,0 +1,318 @@
+{
+ "name": "startouched.guide.book",
+ "icon": "startouched:rift_forge",
+ "tabs": [
+  {
+   "name": "startouched.guide.tab.0",
+   "icon": "startouched:rift_compass"
+  },
+  {
+   "name": "startouched.guide.tab.1",
+   "icon": "startouched:rift_forge"
+  },
+  {
+   "name": "startouched.guide.tab.2",
+   "icon": "starwrought:redstone_singularity"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "startouched:welcome",
+   "name": "startouched.guide.welcome",
+   "tab": 0,
+   "icon": "startouched:rift_compass",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.welcome.1"
+    },
+    {
+     "text": "startouched.guide.welcome.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "startouched:finding",
+   "name": "startouched.guide.finding",
+   "tab": 0,
+   "icon": "startouched:rift_compass",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.finding.1",
+     "items": [
+      "startouched:rift_compass"
+     ]
+    },
+    {
+     "text": "startouched.guide.finding.2"
+    }
+   ],
+   "make": [
+    "startouched:rift_compass"
+   ]
+  },
+  {
+   "id": "startouched:oru",
+   "name": "startouched.guide.oru",
+   "tab": 0,
+   "icon": "starwrought:cosmic_singularity",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.oru.1",
+     "who": "startouched:keeper",
+     "tall": 5.2
+    },
+    {
+     "text": "startouched.guide.oru.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "startouched:hull",
+   "name": "startouched.guide.hull",
+   "tab": 0,
+   "icon": "startouched:violet_plate",
+   "blocks": [
+    "startouched:umbral_plate",
+    "startouched:dusk_plate",
+    "startouched:tide_plate",
+    "startouched:violet_plate",
+    "startouched:inner_shell",
+    "startouched:pale_bone",
+    "startouched:vein",
+    "startouched:heartvein",
+    "startouched:rift_edge",
+    "startouched:floor_vein",
+    "startouched:rift_veil"
+   ],
+   "pages": [
+    {
+     "text": "startouched.guide.hull.1",
+     "items": [
+      "startouched:umbral_plate",
+      "startouched:dusk_plate",
+      "startouched:tide_plate",
+      "startouched:violet_plate",
+      "startouched:inner_shell",
+      "startouched:pale_bone",
+      "startouched:vein",
+      "startouched:heartvein",
+      "startouched:rift_edge",
+      "startouched:floor_vein",
+      "startouched:rift_veil"
+     ]
+    }
+   ],
+   "make": [
+    "startouched:umbral_plate",
+    "startouched:dusk_plate",
+    "startouched:tide_plate",
+    "startouched:violet_plate",
+    "startouched:inner_shell",
+    "startouched:pale_bone",
+    "startouched:vein",
+    "startouched:heartvein",
+    "startouched:rift_edge",
+    "startouched:floor_vein",
+    "startouched:rift_veil"
+   ]
+  },
+  {
+   "id": "startouched:forge",
+   "name": "startouched.guide.forge",
+   "tab": 1,
+   "icon": "startouched:rift_forge",
+   "blocks": [
+    "startouched:rift_forge"
+   ],
+   "pages": [
+    {
+     "text": "startouched.guide.forge.1",
+     "items": [
+      "startouched:rift_forge"
+     ]
+    },
+    {
+     "text": "startouched.guide.forge.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "startouched:stars",
+   "name": "startouched.guide.stars",
+   "tab": 1,
+   "icon": "starwrought:star_core",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.stars.1"
+    },
+    {
+     "text": "startouched.guide.stars.2",
+     "items": [
+      "starwrought:unmade_heart",
+      "starwrought:devourer_fang",
+      "starwrought:echo_mirror"
+     ]
+    }
+   ],
+   "make": [
+    "startouched:star/1",
+    "startouched:star/2",
+    "startouched:star/3",
+    "startouched:star/4",
+    "startouched:star/5"
+   ]
+  },
+  {
+   "id": "startouched:awaken",
+   "name": "startouched.guide.awaken",
+   "tab": 1,
+   "icon": "starwrought:cosmic_singularity",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.awaken.1",
+     "items": [
+      "starwrought:cosmic_singularity"
+     ]
+    },
+    {
+     "text": "startouched.guide.awaken.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "startouched:powers",
+   "name": "startouched.guide.powers",
+   "tab": 2,
+   "icon": "starwrought:diamond_singularity",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.powers.1"
+    },
+    {
+     "text": "startouched.guide.powers.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "startouched:powers1",
+   "name": "startouched.guide.powers1",
+   "tab": 2,
+   "icon": "starwrought:iron_singularity",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.powers1.1",
+     "items": [
+      "starwrought:iron_singularity",
+      "starwrought:lapis_singularity",
+      "starwrought:quartz_singularity"
+     ]
+    },
+    {
+     "text": "startouched.guide.powers1.2",
+     "items": [
+      "starwrought:silver_singularity",
+      "starwrought:diamond_singularity"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "startouched:powers2",
+   "name": "startouched.guide.powers2",
+   "tab": 2,
+   "icon": "starwrought:copper_singularity",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.powers2.1",
+     "items": [
+      "starwrought:copper_singularity",
+      "starwrought:uranium_singularity",
+      "starwrought:stardust_singularity"
+     ]
+    },
+    {
+     "text": "startouched.guide.powers2.2",
+     "items": [
+      "starwrought:osmium_singularity",
+      "starwrought:coal_singularity"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "startouched:powers3",
+   "name": "startouched.guide.powers3",
+   "tab": 2,
+   "icon": "starwrought:zinc_singularity",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.powers3.1",
+     "items": [
+      "starwrought:zinc_singularity",
+      "starwrought:lead_singularity",
+      "starwrought:redstone_singularity"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "startouched:powers4",
+   "name": "startouched.guide.powers4",
+   "tab": 2,
+   "icon": "starwrought:cobblestone_singularity",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.powers4.1",
+     "items": [
+      "starwrought:cobblestone_singularity",
+      "starwrought:netherite_singularity",
+      "starwrought:tin_singularity"
+     ]
+    },
+    {
+     "text": "startouched.guide.powers4.2",
+     "items": [
+      "starwrought:aluminum_singularity"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "startouched:powers5",
+   "name": "startouched.guide.powers5",
+   "tab": 2,
+   "icon": "starwrought:gold_singularity",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "startouched.guide.powers5.1",
+     "items": [
+      "starwrought:gold_singularity",
+      "starwrought:emerald_singularity",
+      "starwrought:nickel_singularity"
+     ]
+    }
+   ],
+   "make": []
+  }
+ ]
+}

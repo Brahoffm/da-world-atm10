@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:not",
+   "value": {
+    "type": "neoforge:and",
+    "values": [
+     {
+      "type": "neoforge:mod_loaded",
+      "modid": "ironstar"
+     },
+     {
+      "type": "neoforge:mod_loaded",
+      "modid": "dwquests"
+     }
+    ]
+   }
+  }
+ ],
+ "type": "startouched:star",
+ "star": 4,
+ "power": 20000000,
+ "parts": [
+  {
+   "item": "starwrought:void_alloy",
+   "count": 6
+  },
+  {
+   "item": "starwrought:void_crystal",
+   "count": 4
+  }
+ ]
+}

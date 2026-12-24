@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "startouched:ship_belt",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 44,
+  "separation": 22,
+  "salt": 516204377
+ }
+}
