@@ -11,3 +11,13 @@ Put together by Da World Inc. for the coming pack in which [Stellar Ores](../ste
 Written by `tools/next_pack.py` and `tools/our_quests.py`; don't edit by hand.
 
 Extreme Reactors keeps its own yellorite and yellorium, because they are part of its fuel system.
+
+## Can everything be found early enough?
+`tools/reach.py` works out the earliest place each item can come from, using every recipe of the running pack. Side routes such as bees, seeds and transmutation are left out. Run PackCheck of `stellarores-mod` on the pack first; it writes the two files the tool reads.
+
+Result with IronStar 0.5.0 and Stellar Ores 0.1.0, without the ATM mods:
+- Beltium is the only material that needs the Shattered Belt.
+- Titanium ore grows only in the Belt, but titanium also comes out of bauxite, which is common in the Overworld.
+- Platinum and iridium ore grow in the End and the Belt. Platinum is also a by-product of grinding nickel or osmium.
+- Soulium is in the soulstone of the Nether.
+- No recipe asks by name for a metal that Stellar Ores replaced.
