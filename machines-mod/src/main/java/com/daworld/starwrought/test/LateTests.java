@@ -111,7 +111,12 @@ public final class LateTests {
     /** the drill works by itself in that dimension, and brings up everything on its list there and nothing else */
     static void drillsIn(GameTestHelper h, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dim) {
         DrillBE m = elsewhere(h, dim, Reg.DRILL.get(), 4);
-        h.runAfterDelay(230, () -> {
+        firstDrop(h, m, dim, 230);
+    }
+    /** the chunks around it load in the background, so its first job may start late; it has 600 ticks */
+    static void firstDrop(GameTestHelper h, DrillBE m, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dim, int wait) {
+        h.runAfterDelay(wait, () -> {
+            if (out(m) == 0 && m.status() == MachineBE.Status.WORKING && h.getTick() < 600) { firstDrop(h, m, dim, 10); return; }
             check(h, out(m) > 0 && m.status() == MachineBE.Status.WORKING, "after 230 ticks of the game: " + m.status() + ", holds " + out(m));
             java.util.Map<String, Integer> times = new java.util.TreeMap<>(); java.util.Set<String> want = new java.util.TreeSet<>();
             var r = m.ground().orElseThrow(); eq(h, dim.location(), r.dimension().orElse(null), "list used"); for (var d : r.drops()) { check(h, d.get().isPresent(), "unknown item " + d.item()); want.add(d.item().toString()); }
@@ -124,8 +129,8 @@ public final class LateTests {
             Integer relics = times.remove("starwrought:fallen_core"); eq(h, 1, relics == null ? 0 : relics, "relics in " + 3000 * m.ground().get().time() + " ticks of work"); eq(h, want, times.keySet(), "kinds of items"); ((net.minecraft.server.level.ServerLevel) m.getLevel()).setChunkForced(4, 4, false); h.succeed();
         });
     }
-    @GameTest(template = "arena", timeoutTicks = 400) public static void drillsInTheNether(GameTestHelper h) { drillsIn(h, net.minecraft.world.level.Level.NETHER); }
-    @GameTest(template = "arena", timeoutTicks = 400) public static void drillsInTheEnd(GameTestHelper h) { drillsIn(h, net.minecraft.world.level.Level.END); }
+    @GameTest(template = "arena", timeoutTicks = 800) public static void drillsInTheNether(GameTestHelper h) { drillsIn(h, net.minecraft.world.level.Level.NETHER); }
+    @GameTest(template = "arena", timeoutTicks = 800) public static void drillsInTheEnd(GameTestHelper h) { drillsIn(h, net.minecraft.world.level.Level.END); }
     @GameTest(template = "arena") public static void collectorIsFasterInTheEnd(GameTestHelper h) {
         CollectorBE m = elsewhere(h, net.minecraft.world.level.Level.END, Reg.COLLECTOR.get(), 8); run(m, 299); eq(h, 0, held(m, Reg.MATTER_ITEM.get()), "too early"); run(m, 1); eq(h, 1, held(m, Reg.MATTER_ITEM.get()), "Void Matter after 300 ticks");
         ((net.minecraft.server.level.ServerLevel) m.getLevel()).setChunkForced(8, 8, false); h.succeed();
