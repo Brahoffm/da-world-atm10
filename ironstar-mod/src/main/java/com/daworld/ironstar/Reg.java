@@ -204,7 +204,7 @@ public final class Reg {
     static { for (Making.Kind k : Making.Kind.values()) { MAKING.put(k, TYPES.register(k.id, () -> RecipeType.simple(IronStar.rl(k.id)))); MAKER.put(k, SERIALIZERS.register(k.id, () -> new Making.Serializer(k))); } }
 
     static {
-        FEATURES.register("seep_pool", () -> new SeepPool(NoneFeatureConfiguration.CODEC)); FEATURES.register("tarstone", () -> new TarstoneFeature(NoneFeatureConfiguration.CODEC));
+        FEATURES.register("seep_pool", () -> new SeepPool(NoneFeatureConfiguration.CODEC)); FEATURES.register("tarstone", () -> new TarstoneFeature(NoneFeatureConfiguration.CODEC)); FEATURES.register("lost_ores", com.daworld.ironstar.world.LostOres::new);
         TABS.register("ironstar", () -> CreativeModeTab.builder().title(Component.translatable("itemGroup.ironstar")).icon(() -> new ItemStack(SCANNER.get())).displayItems((p, out) -> { ITEMS.getEntries().forEach(i -> { if (i.get() == Reg3.COREMELT.bucket().get()) out.accept(Reg3.MELT_BUCKET.get()); if (i.get() != Reg3.MELT_BUCKET.get()) out.accept(i.get()); }); ItemStack full = new ItemStack(DRILL.get()); full.set(CHARGE.get(), DrillItem.HOLDS); out.accept(full); for (var t : Reg4.TOOLS.values()) { ItemStack q = new ItemStack(t.get()); q.set(CHARGE.get(), t.get().holds); out.accept(q); } }).build());
     }
 

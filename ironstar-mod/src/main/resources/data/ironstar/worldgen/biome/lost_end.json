@@ -1,0 +1,38 @@
+{
+ "carvers": {},
+ "downfall": 0.5,
+ "temperature": 0.7,
+ "has_precipitation": false,
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "ironstar:lost_end_ores"
+  ],
+  [],
+  [],
+  [
+   "ironstar:lost_chorus",
+   "ironstar:star_shards"
+  ],
+  []
+ ],
+ "spawn_costs": {},
+ "spawners": {},
+ "effects": {
+  "fog_color": 2760760,
+  "sky_color": 1051162,
+  "water_color": 6970056,
+  "water_fog_color": 2760760,
+  "particle": {
+   "options": {
+    "type": "minecraft:portal"
+   },
+   "probability": 0.004
+  }
+ }
+}

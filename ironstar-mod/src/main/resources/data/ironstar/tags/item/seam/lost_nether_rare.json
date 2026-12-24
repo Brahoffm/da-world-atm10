@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "stellarores:raw_uranium",
+   "required": false
+  },
+  {
+   "id": "stellarores:ruby",
+   "required": false
+  },
+  {
+   "id": "rftoolsbase:dimensionalshard",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:prosperity_shard",
+   "required": false
+  },
+  {
+   "id": "draconicevolution:draconium_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:raw_iesnium",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "values": [
+  {
+   "id": "stellarores:peridot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:raw_titanium",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:prosperity_shard",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:soulium_dust",
+   "required": false
+  },
+  {
+   "id": "theurgy:sal_ammoniac_crystal",
+   "required": false
+  },
+  {
+   "id": "evilcraft:dark_gem",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:raw_mithril",
+   "required": false
+  },
+  {
+   "id": "xycraft_world:xychorium_gem_blue",
+   "required": false
+  },
+  {
+   "id": "xycraft_world:xychorium_gem_red",
+   "required": false
+  },
+  {
+   "id": "xycraft_world:xychorium_gem_green",
+   "required": false
+  },
+  {
+   "id": "xycraft_world:xychorium_gem_dark",
+   "required": false
+  },
+  {
+   "id": "xycraft_world:xychorium_gem_light",
+   "required": false
+  }
+ ]
+}

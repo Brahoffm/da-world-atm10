@@ -1,0 +1,15 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#stellarores:lost_meadow",
+ "features": [
+  "stellarores:lost_meadow/tin",
+  "stellarores:lost_meadow/zinc",
+  "stellarores:lost_meadow/aluminum",
+  "stellarores:lost_meadow/lead",
+  "stellarores:lost_meadow/nickel",
+  "stellarores:lost_meadow/silver",
+  "stellarores:lost_meadow/salt",
+  "stellarores:lost_meadow/peridot"
+ ],
+ "step": "underground_ores"
+}

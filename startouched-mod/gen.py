@@ -153,7 +153,7 @@ for t in ('bypasses_cooldown', 'no_knockback', 'bypasses_armor'): tag(f'minecraf
 # ---------------------------------------------------------------- the world
 BELT = S + 'ship_belt'; END = S + 'ship_end'
 def ship(n, biomes, **k): js(D + f'{ID}/worldgen/structure/{n}.json', {'type': S + 'ship', 'biomes': biomes, 'spawn_overrides': {c: {'bounding_box': 'full', 'spawns': []} for c in ('monster',)}, 'step': 'top_layer_modification', 'terrain_adaptation': 'none', **k})
-tag(f'{ID}/tags/worldgen/biome/has_ship_belt', may('ironstar:shattered_belt')); tag(f'{ID}/tags/worldgen/biome/has_ship_end', '#minecraft:is_end'); ship('ship_belt', '#startouched:has_ship_belt', height=204, in_belt=True); ship('ship_end', '#startouched:has_ship_end', height=190, in_belt=False, away_from_middle=1100)
+tag(f'{ID}/tags/worldgen/biome/has_ship_belt', *(may('ironstar:' + b) for b in ('shattered_belt', 'lost_meadow', 'lost_depths', 'lost_nether', 'lost_end'))); tag(f'{ID}/tags/worldgen/biome/has_ship_end', '#minecraft:is_end'); ship('ship_belt', '#startouched:has_ship_belt', height=204, in_belt=True); ship('ship_end', '#startouched:has_ship_end', height=190, in_belt=False, away_from_middle=1100)
 tag(f'{ID}/tags/worldgen/structure/ships', BELT, END)
 for n, salt, sp in (('ship_belt', 516204377, 44), ('ship_end', 902113586, 48)): js(D + f'{ID}/worldgen/structure_set/{n}.json', {'structures': [{'structure': S + n, 'weight': 1}], 'placement': {'type': 'minecraft:random_spread', 'spacing': sp, 'separation': 22, 'salt': salt, **({'exclusion_zone': {'other_set': 'minecraft:end_cities', 'chunk_count': 7}} if n == 'ship_end' else {})}})
 

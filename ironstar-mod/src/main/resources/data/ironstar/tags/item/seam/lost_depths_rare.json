@@ -1,0 +1,60 @@
+{
+ "values": [
+  {
+   "id": "stellarores:raw_uranium",
+   "required": false
+  },
+  {
+   "id": "stellarores:ruby",
+   "required": false
+  },
+  {
+   "id": "stellarores:sapphire",
+   "required": false
+  },
+  {
+   "id": "stellarores:peridot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:monazite_dust",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:prosperity_shard",
+   "required": false
+  },
+  {
+   "id": "forbidden_arcanus:arcane_crystal",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:raw_mithril",
+   "required": false
+  },
+  {
+   "id": "silentgear:bort",
+   "required": false
+  },
+  {
+   "id": "evilcraft:dark_gem",
+   "required": false
+  },
+  {
+   "id": "ad_astra:raw_desh",
+   "required": false
+  },
+  {
+   "id": "ad_astra:raw_ostrum",
+   "required": false
+  },
+  {
+   "id": "ad_astra:raw_calorite",
+   "required": false
+  },
+  {
+   "id": "draconicevolution:draconium_dust",
+   "required": false
+  }
+ ]
+}

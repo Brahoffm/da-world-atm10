@@ -1,0 +1,39 @@
+{
+ "carvers": {},
+ "downfall": 0.5,
+ "temperature": 0.7,
+ "has_precipitation": false,
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "ironstar:lost_meadow_ores"
+  ],
+  [],
+  [],
+  [
+   "minecraft:patch_grass_plain",
+   "minecraft:flower_default",
+   "ironstar:star_shards"
+  ],
+  []
+ ],
+ "spawn_costs": {},
+ "spawners": {},
+ "effects": {
+  "fog_color": 2243164,
+  "sky_color": 792624,
+  "water_color": 6970056,
+  "water_fog_color": 2243164,
+  "particle": {
+   "options": {
+    "type": "minecraft:white_ash"
+   },
+   "probability": 0.004
+  }
+ }
+}

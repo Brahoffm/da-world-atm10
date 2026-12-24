@@ -43,6 +43,11 @@ for p in sorted(glob.glob(sys.argv[1] + '/*.jar')):
         if len(keep) == len(fs): continue
         off[m[1]].append(m[2] if not keep else f'{m[2]} ({len(fs) - len(keep)} of {len(fs)})'); js(f'kubejs/{n}', {**d, 'features': keep} if keep else {'type': 'neoforge:none'})
 for k, d in left['texts'].items(): done.add(k); js(f"kubejs/data/{k.replace(':', '/recipe/', 1)}.json", swapped(d))
+# IronStar's drills and diggers name the raw metals of other mods; here they bring up ours
+for n in ('core_drill_extras', 'worldeater_picks'):
+    v = json.load(open(f'ironstar-mod/src/main/resources/data/ironstar/tags/item/{n}.json', encoding='utf-8'))['values']; own = ('osmium', 'tin', 'lead', 'uranium', 'zinc', 'aluminum', 'silver', 'nickel')
+    v = [{**x, 'id': 'stellarores:' + x['id'].split(':')[1]} if isinstance(x, dict) and re.fullmatch('(mekanism|create|immersiveengineering):raw_(%s)' % '|'.join(own), x['id']) else x for x in v]
+    js(f'kubejs/data/ironstar/tags/item/{n}.json', {'replace': True, 'values': list({json.dumps(x): x for x in v}.values())})
 print('recipes rewritten:', len(done), 'of', len(left['recipes']), sorted(set(left['recipes']) - done)[:20])
 js('config/almostunified/unification/materials.json', {
  'mod_priorities': ['minecraft', 'stellarores', 'ironstar', 'starwrought', 'mekanism', 'immersiveengineering', 'create', 'modern_industrialization', 'enderio', 'ae2', 'occultism', 'oritech', 'industrialforegoing', 'pneumaticcraft'], 'priority_overrides': {},

@@ -1,0 +1,37 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "stellarores:raw_osmium",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_tin",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_lead",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_uranium",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_zinc",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_aluminum",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_silver",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_nickel",
+      "required": false
+    }
+  ]
+}

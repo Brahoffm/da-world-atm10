@@ -151,6 +151,7 @@ tag('item', 'c:items/salt', I('salt')); tag('item', 'c:tools/hammer', I('star_ha
 for n in CUBES: tag('block', 'minecraft:mineable/pickaxe', I(n)); tag('block', f'minecraft:needs_{"diamond" if n == "star_heart" else "stone"}_tool', I(n))
 tag('block', 'minecraft:beacon_base_blocks', *[I(m + '_block') for m in METAL + ALLOY]); tag('item', 'minecraft:beacon_payment_items', *[I(m + '_ingot') for m in METAL + ALLOY])
 tag('block', I('belt_ground'), {'id': 'ironstar:beltrock', 'required': False}); TG['worldgen/biome', I('belt')] = [{'id': 'ironstar:shattered_belt', 'required': False}]
+for w in ('meadow', 'depths', 'nether', 'end'): TG['worldgen/biome', I('lost_' + w)] = [{'id': 'ironstar:lost_' + w, 'required': False}]
 TG['worldgen/biome', I('fallen_stars')] = ['#minecraft:is_overworld']
 for (w, n), v in TG.items(): ns, p = n.split(':'); js(D + f'{ns}/tags/{w}/{p}.json', {'values': list({json.dumps(x): x for x in v}.values())})
 
@@ -248,7 +249,7 @@ TARGET = {'stone': {'predicate_type': 'minecraft:tag_match', 'tag': 'minecraft:s
  'end_stone': {'predicate_type': 'minecraft:tag_match', 'tag': 'c:end_stones'}, 'beltrock': {'predicate_type': 'minecraft:tag_match', 'tag': I('belt_ground')}}
 # per chunk: how many veins, how big, from where to where. Fewer but bigger away from home
 OVER = dict(tin=(8, 9, -20, 112), zinc=(7, 9, -40, 90), aluminum=(7, 9, 0, 160), lead=(5, 8, -64, 40), nickel=(5, 8, -48, 56), silver=(4, 7, -64, 32), osmium=(5, 7, -64, 48), uranium=(3, 5, -64, 8), cinnabar=(3, 6, -32, 48), fluorite=(3, 7, -64, 32), peridot=(2, 4, -64, 24), ruby=(2, 4, -64, 16), sapphire=(2, 4, -64, 16), salt=(3, 10, 20, 90), sulfur=(4, 8, -64, 24))
-NETHER = dict(tin=(6, 12), lead=(5, 12), nickel=(5, 12), uranium=(3, 8), cinnabar=(4, 9), ruby=(3, 6), sulfur=(7, 13)); END = dict(aluminum=(5, 13), zinc=(5, 13), silver=(4, 12), osmium=(4, 11), platinum=(2, 6), iridium=(1, 4), fluorite=(4, 10), peridot=(3, 7), sapphire=(3, 7)); BELT = dict(nickel=(20, 12), osmium=(26, 12), uranium=(14, 10), platinum=(44, 10), iridium=(22, 7))
+NETHER = dict(tin=(6, 12), lead=(5, 12), nickel=(5, 12), uranium=(3, 8), cinnabar=(4, 9), ruby=(3, 6), sulfur=(7, 13)); END = dict(aluminum=(5, 13), zinc=(5, 13), silver=(4, 12), osmium=(4, 11), platinum=(2, 6), iridium=(1, 4), fluorite=(4, 10), peridot=(3, 7), sapphire=(3, 7)); BELT = dict(nickel=(20, 12), osmium=(26, 12), uranium=(14, 10), platinum=(30, 10), iridium=(18, 7))
 ADD = {}
 def place(where, m, n, size, lo, hi, shape, rocks, biomes):
     t = [{'target': TARGET[k], 'state': {'Name': I(o)}} for o, k in ORES[m] if k in rocks]; assert t, (where, m); i = f'{where}/{m}'
@@ -259,6 +260,13 @@ for m, v in OVER.items(): place('overworld', m, *v, 'trapezoid', ('stone', 'deep
 for m, v in NETHER.items(): place('nether', m, *v, 8, 118, 'uniform', ('netherrack',), '#minecraft:is_nether')
 for m, v in END.items(): place('end', m, *v, 4, 72, 'uniform', ('end_stone',), '#minecraft:is_end')
 for m, v in BELT.items(): place('belt', m, *v, 30, 165, 'uniform', ('beltrock',), '#' + I('belt'))
+# IronStar's lost islands: pieces of other worlds that drift in the Belt, each with the ores of its world, and more of them than at home
+LOST = {'lost_meadow': ('stone', dict(tin=(22, 10), zinc=(20, 10), aluminum=(20, 10), lead=(12, 8), nickel=(12, 8), silver=(8, 8), salt=(10, 11), peridot=(5, 5))),
+ 'lost_depths': ('deepslate', dict(lead=(14, 9), nickel=(14, 9), silver=(14, 8), osmium=(18, 8), uranium=(10, 7), cinnabar=(10, 7), fluorite=(10, 8), ruby=(7, 5), sapphire=(7, 5), sulfur=(12, 9))),
+ 'lost_nether': ('netherrack', dict(tin=(16, 12), lead=(14, 12), nickel=(14, 12), uranium=(8, 8), cinnabar=(12, 9), ruby=(8, 6), sulfur=(18, 13))),
+ 'lost_end': ('end_stone', dict(aluminum=(16, 13), zinc=(16, 13), silver=(12, 12), osmium=(14, 11), platinum=(10, 6), iridium=(5, 5), fluorite=(12, 10), peridot=(8, 7), sapphire=(8, 7)))}
+for w, (rock, d) in LOST.items():
+    for m, v in d.items(): place(w, m, round(v[0] * 1.6), v[1], 6, 166, 'uniform', (rock,), '#' + I(w))
 for m, v in ORES.items():
     for k, d in (('s', OVER), ('n', NETHER), ('e', END), ('b', BELT)): assert (k in MATS[m][1]) == (m in d), (m, k)
 for (w, bi), f in ADD.items(): js(D + f'{ID}/neoforge/biome_modifier/{w}.json', {'type': 'neoforge:add_features', 'biomes': bi, 'features': f, 'step': 'underground_ores'})

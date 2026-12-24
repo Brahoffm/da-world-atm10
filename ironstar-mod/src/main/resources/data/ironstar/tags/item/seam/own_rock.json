@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "stellarores:raw_nickel",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_osmium",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_uranium",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_platinum",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_iridium",
+   "required": false
+  }
+ ]
+}

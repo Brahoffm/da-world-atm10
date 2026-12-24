@@ -1,0 +1,14 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#stellarores:lost_nether",
+ "features": [
+  "stellarores:lost_nether/tin",
+  "stellarores:lost_nether/lead",
+  "stellarores:lost_nether/nickel",
+  "stellarores:lost_nether/uranium",
+  "stellarores:lost_nether/cinnabar",
+  "stellarores:lost_nether/ruby",
+  "stellarores:lost_nether/sulfur"
+ ],
+ "step": "underground_ores"
+}

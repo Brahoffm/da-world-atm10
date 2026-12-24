@@ -241,12 +241,15 @@ Our own ores and metals, made for our next pack. **It isn't on the server, and y
 Many mods bring their own version of the same metal. This is our own fix: one set that the whole pack shares, so a steel ingot is a steel ingot in every recipe. It works with the machines of other mods and with our own.
 
 - **17 ores, each with its own look:** ruby breaks out in jagged clusters, sapphire in long columns, nickel in fine golden needles, and uranium glows. They grow in the Overworld, the Nether, the End and the Shattered Belt.
+- **A place to dig:** in the next pack the Shattered Belt becomes the mining world. Pieces of an Overworld, its deep rock, a Nether and an End drift there, each with the ores of its world, and the Worldeater digs up what its island is made of.
 - **Fallen stars:** craters with a Star Heart in the middle. After dark a thin golden light rises from them.
 - **9 alloys**, from bronze and steel to enderium, with plates, gears, rods and dusts for every metal.
 - **The Star Hammer** makes parts by hand before you have a machine.
 - **With our own mods:** Starwrought's Star Sieve and Meteor Drill find these ores, its Alloy Fuser and Star Foundry make the alloys, and the Da World Guide has the chapters.
 
 ![Stellar Ores: the ores by day and in the dark, a fallen star and its light at night](images/stellar_ores.png)
+
+![The Shattered Belt as a mining world: a green island, one of deep rock, a red one and a pale one](images/lost_islands.png)
 
 Not released yet: it stays on the `stellar-ores` branch, out of the downloads and off the server, until the new pack is ready. Source in `stellarores-mod/`, settings for the next pack in `next-pack/`.
 

@@ -1221,6 +1221,28 @@
    ]
   },
   {
+   "id": "ironstar:lost",
+   "name": "ironstar.guide.lost",
+   "tab": 6,
+   "icon": "ironstar:seam_finder",
+   "pages": [
+    {
+     "text": "ironstar.guide.lost.1"
+    },
+    {
+     "text": "ironstar.guide.lost.2",
+     "pic": "lost"
+    },
+    {
+     "text": "ironstar.guide.lost.3"
+    },
+    {
+     "text": "ironstar.guide.lost.4"
+    }
+   ],
+   "make": []
+  },
+  {
    "id": "ironstar:site6",
    "name": "ironstar.guide.site6",
    "tab": 6,

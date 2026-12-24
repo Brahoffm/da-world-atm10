@@ -1,0 +1,165 @@
+{
+ "type": "ironstar:lost_ores",
+ "config": {
+  "rock": "minecraft:stone",
+  "low": 6,
+  "high": 166,
+  "veins": [
+   {
+    "ore": "minecraft:coal_ore",
+    "count": 51.0,
+    "size": 16
+   },
+   {
+    "ore": "minecraft:iron_ore",
+    "count": 54.4,
+    "size": 11
+   },
+   {
+    "ore": "minecraft:copper_ore",
+    "count": 40.8,
+    "size": 13
+   },
+   {
+    "ore": "minecraft:lapis_ore",
+    "count": 15.3,
+    "size": 8
+   },
+   {
+    "ore": "minecraft:emerald_ore",
+    "count": 20.4,
+    "size": 4
+   },
+   {
+    "ore": "minecraft:gold_ore",
+    "count": 13.6,
+    "size": 9
+   },
+   {
+    "ore": "modern_industrialization:antimony_ore",
+    "count": 11.9,
+    "size": 8
+   },
+   {
+    "ore": "modern_industrialization:lignite_coal_ore",
+    "count": 10.2,
+    "size": 14
+   },
+   {
+    "ore": "modern_industrialization:monazite_ore",
+    "count": 5.1,
+    "size": 5
+   },
+   {
+    "ore": "modern_industrialization:tungsten_ore",
+    "count": 5.1,
+    "size": 5
+   },
+   {
+    "ore": "modern_industrialization:titanium_ore",
+    "count": 11.9,
+    "size": 7
+   },
+   {
+    "ore": "mysticalagriculture:inferium_ore",
+    "count": 23.8,
+    "size": 9
+   },
+   {
+    "ore": "mysticalagriculture:prosperity_ore",
+    "count": 13.6,
+    "size": 8
+   },
+   {
+    "ore": "mysticalagriculture:soulium_ore",
+    "count": 6.8,
+    "size": 6
+   },
+   {
+    "ore": "powah:uraninite_ore",
+    "count": 10.2,
+    "size": 7
+   },
+   {
+    "ore": "bigreactors:yellorite_ore",
+    "count": 13.6,
+    "size": 8
+   },
+   {
+    "ore": "irons_spellbooks:mithril_ore",
+    "count": 4.2,
+    "size": 4
+   },
+   {
+    "ore": "forbidden_arcanus:arcane_crystal_ore",
+    "count": 5.1,
+    "size": 4
+   },
+   {
+    "ore": "forbidden_arcanus:runic_stone",
+    "count": 2.5,
+    "size": 4
+   },
+   {
+    "ore": "theurgy:sal_ammoniac_ore",
+    "count": 6.8,
+    "size": 7
+   },
+   {
+    "ore": "evilcraft:dark_ore",
+    "count": 6.8,
+    "size": 5
+   },
+   {
+    "ore": "actuallyadditions:black_quartz_ore",
+    "count": 11.9,
+    "size": 7
+   },
+   {
+    "ore": "railcraft:saltpeter_ore",
+    "count": 6.8,
+    "size": 8
+   },
+   {
+    "ore": "xycraft_world:xychorium_ore_stone_blue",
+    "count": 4.2,
+    "size": 5
+   },
+   {
+    "ore": "xycraft_world:xychorium_ore_stone_red",
+    "count": 4.2,
+    "size": 5
+   },
+   {
+    "ore": "xycraft_world:xychorium_ore_stone_green",
+    "count": 4.2,
+    "size": 5
+   },
+   {
+    "ore": "xycraft_world:xychorium_ore_stone_dark",
+    "count": 4.2,
+    "size": 5
+   },
+   {
+    "ore": "xycraft_world:xychorium_ore_stone_light",
+    "count": 4.2,
+    "size": 5
+   },
+   {
+    "ore": "draconicevolution:overworld_draconium_ore",
+    "count": 2.5,
+    "size": 4
+   },
+   {
+    "ore": "rftoolsbase:dimensionalshard_overworld",
+    "count": 5.1,
+    "size": 5
+   },
+   {
+    "ore": "silentgear:bort_ore",
+    "count": 3.4,
+    "size": 4
+   }
+  ]
+ }
+}

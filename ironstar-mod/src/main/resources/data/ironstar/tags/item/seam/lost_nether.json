@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "stellarores:raw_tin",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_lead",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_nickel",
+   "required": false
+  },
+  {
+   "id": "stellarores:cinnabar",
+   "required": false
+  },
+  {
+   "id": "stellarores:sulfur",
+   "required": false
+  },
+  {
+   "id": "silentgear:raw_crimson_iron",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:inferium_essence",
+   "required": false
+  }
+ ]
+}

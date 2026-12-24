@@ -1,0 +1,70 @@
+{
+ "type": "ironstar:lost_ores",
+ "config": {
+  "rock": "minecraft:netherrack",
+  "low": 6,
+  "high": 166,
+  "veins": [
+   {
+    "ore": "minecraft:nether_quartz_ore",
+    "count": 61.2,
+    "size": 14
+   },
+   {
+    "ore": "minecraft:nether_gold_ore",
+    "count": 40.8,
+    "size": 11
+   },
+   {
+    "ore": "minecraft:ancient_debris",
+    "count": 6.8,
+    "size": 4
+   },
+   {
+    "ore": "minecraft:glowstone",
+    "count": 10.2,
+    "size": 14
+   },
+   {
+    "ore": "mysticalagradditions:nether_inferium_ore",
+    "count": 23.8,
+    "size": 10
+   },
+   {
+    "ore": "mysticalagradditions:nether_prosperity_ore",
+    "count": 13.6,
+    "size": 9
+   },
+   {
+    "ore": "forbidden_arcanus:stella_arcanum",
+    "count": 2.5,
+    "size": 4
+   },
+   {
+    "ore": "railcraft:firestone_ore",
+    "count": 2.5,
+    "size": 4
+   },
+   {
+    "ore": "draconicevolution:nether_draconium_ore",
+    "count": 5.1,
+    "size": 6
+   },
+   {
+    "ore": "rftoolsbase:dimensionalshard_nether",
+    "count": 6.8,
+    "size": 6
+   },
+   {
+    "ore": "silentgear:crimson_iron_ore",
+    "count": 15.3,
+    "size": 7
+   },
+   {
+    "ore": "occultism:iesnium_ore",
+    "count": 3.4,
+    "size": 4
+   }
+  ]
+ }
+}
