@@ -1,0 +1,52 @@
+{
+ "values": [
+  {
+   "id": "stellarores:raw_lead",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_nickel",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_silver",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_osmium",
+   "required": false
+  },
+  {
+   "id": "stellarores:fluorite",
+   "required": false
+  },
+  {
+   "id": "stellarores:sulfur",
+   "required": false
+  },
+  {
+   "id": "stellarores:cinnabar",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:raw_antimony",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:raw_tungsten",
+   "required": false
+  },
+  {
+   "id": "powah:uraninite_raw",
+   "required": false
+  },
+  {
+   "id": "bigreactors:raw_yellorium",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:inferium_essence",
+   "required": false
+  }
+ ]
+}

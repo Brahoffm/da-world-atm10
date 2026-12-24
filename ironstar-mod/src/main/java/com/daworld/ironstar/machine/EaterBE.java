@@ -148,9 +148,12 @@ public class EaterBE extends GiantBE implements Belt.Air {
     public Item wanted() { Item i = want.isEmpty() ? null : BuiltInRegistries.ITEM.getOptional(ResourceLocation.parse(want)).orElse(null); return i; }
     public static List<Item> picks() { return BuiltInRegistries.ITEM.getTag(PICKS).map(t -> t.stream().map(Holder::value).toList()).orElse(List.of()); }
     public void look(int by) { List<Item> l = picks(); int k = Math.floorMod(l.indexOf(wanted()) + 1 + by, l.size() + 1) - 1; want = k < 0 ? "" : BuiltInRegistries.ITEM.getKey(l.get(k)).toString(); sync(); }
+    /** what kind of island the wheel digs in: each has its own ore. {@code seam} is the Belt's own rock */
+    public String seamKind() { double[] w = turned(print.mark("wheel")); return seamKind(level, BlockPos.containing(w[0], worldPosition.getY(), w[2])); }
+    public static String seamKind(Level l, BlockPos at) { String n = l.getBiome(at).unwrapKey().map(k -> k.location()).filter(r -> r.getNamespace().equals(IronStar.MODID) && r.getPath().startsWith("lost_")).map(ResourceLocation::getPath).orElse(null); return n == null ? "seam" : "seam_" + n; }
     /** one bucket of the wheel */
     private void scoop() {
-        Item w = wanted(); int tries = w == null ? 1 : 1 + 2 * room(Deck.SORTER); List<ItemStack> up = List.of(); for (int k = 0; k < tries; k++) { up = loot("seam"); if (w == null || up.stream().anyMatch(s -> s.is(w))) break; }
+        Item w = wanted(); int tries = w == null ? 1 : 1 + 2 * room(Deck.SORTER); List<ItemStack> up = List.of(); for (int k = 0; k < tries; k++) { up = loot(seamKind()); if (w == null || up.stream().anyMatch(s -> s.is(w))) break; }
         int mill = room(Deck.CRUSHER); float more = .1f * mill + .1f * Upgrade.YIELD.in(ups);
         for (ItemStack s : up) { if (mill > 0 && crush) s = crushed(s); float extra = s.getCount() * more; int n = s.getCount() + whole(extra) + (level.random.nextFloat() < extra - whole(extra) ? 1 : 0); if ((drawn += s.getCount()) >= 1) { wet = draw((int) drawn); drawn -= (int) drawn; } while (n > 0) { ItemStack o = s.copyWithCount(Math.min(n, s.getMaxStackSize())); n -= o.getCount(); pending.add(o); } }
     }

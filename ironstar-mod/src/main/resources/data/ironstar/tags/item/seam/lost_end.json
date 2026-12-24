@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "stellarores:raw_aluminum",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_zinc",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_silver",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_osmium",
+   "required": false
+  },
+  {
+   "id": "stellarores:fluorite",
+   "required": false
+  },
+  {
+   "id": "silentgear:raw_azure_silver",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:inferium_essence",
+   "required": false
+  }
+ ]
+}

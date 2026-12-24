@@ -45,7 +45,7 @@ displayName="${mod_name}" #mandatory
 authors="Da World Inc."
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''An alien ship has torn its way out of the void. In its Rift Forge you fuse singularities into the weapons you already own, up to five stars and beyond, and each singularity brings its own power and its own look. The last of the ship's people shows you how.'''
+description='''An original mod by Da World Inc. An alien ship has torn its way out of the void. In its Rift Forge you fuse singularities into the weapons you already own, up to five stars and beyond, and each singularity brings its own power and its own look. The last of the ship's people shows you how.'''
 
 [[mixins]]
 config="startouched.mixins.json"

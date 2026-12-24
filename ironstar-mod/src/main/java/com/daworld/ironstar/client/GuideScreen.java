@@ -47,7 +47,7 @@ public final class GuideScreen extends Screen {
     public static BiConsumer<ItemStack, Boolean> jei;
     static final int W = 352, H = 250, NAV = 116, ROW = 16, ROWS = 11, TOP = 42, CW = W - NAV - 18, ROOM = 186;
     /** whose chapters, in this order, and where they are written down */
-    private static final Map<String, ResourceLocation> BOOKS = new LinkedHashMap<>(); static { BOOKS.put(IronStar.MODID, IronStar.rl("guide.json")); BOOKS.put("starhold", ResourceLocation.parse("starhold:guide.json")); BOOKS.put("starwrought", IronStar.rl("guide_starwrought.json")); BOOKS.put("dwquests", IronStar.rl("guide_hollow.json")); BOOKS.put("startouched", ResourceLocation.parse("startouched:guide.json")); }
+    private static final Map<String, ResourceLocation> BOOKS = new LinkedHashMap<>(); static { BOOKS.put(IronStar.MODID, IronStar.rl("guide.json")); BOOKS.put("stellarores", ResourceLocation.parse("stellarores:guide.json")); BOOKS.put("starhold", ResourceLocation.parse("starhold:guide.json")); BOOKS.put("starwrought", IronStar.rl("guide_starwrought.json")); BOOKS.put("dwquests", IronStar.rl("guide_hollow.json")); BOOKS.put("startouched", ResourceLocation.parse("startouched:guide.json")); }
     private static List<Chapter> chapters; private static final List<Book> books = new ArrayList<>(); private static final Map<String, Integer> BLOCKS = new HashMap<>();
     private static int chapter, page, scroll;                            // the book opens where it was closed
     private final List<Spot> spots = new ArrayList<>(); private List<Page> pages = List.of(); private EditBox search; private int x0, y0; private float yaw = -28, pitch = 22; private boolean turned; private int layers;

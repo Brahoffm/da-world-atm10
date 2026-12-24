@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "stellarores:raw_platinum",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_iridium",
+   "required": false
+  },
+  {
+   "id": "stellarores:peridot",
+   "required": false
+  },
+  {
+   "id": "stellarores:sapphire",
+   "required": false
+  },
+  {
+   "id": "rftoolsbase:dimensionalshard",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:prosperity_shard",
+   "required": false
+  },
+  {
+   "id": "draconicevolution:draconium_dust",
+   "required": false
+  }
+ ]
+}

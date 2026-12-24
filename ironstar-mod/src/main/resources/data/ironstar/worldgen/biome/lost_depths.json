@@ -1,0 +1,37 @@
+{
+ "carvers": {},
+ "downfall": 0.5,
+ "temperature": 0.7,
+ "has_precipitation": false,
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "ironstar:lost_depths_ores"
+  ],
+  [],
+  [],
+  [
+   "ironstar:star_shards"
+  ],
+  []
+ ],
+ "spawn_costs": {},
+ "spawners": {},
+ "effects": {
+  "fog_color": 1316898,
+  "sky_color": 526866,
+  "water_color": 6970056,
+  "water_fog_color": 1316898,
+  "particle": {
+   "options": {
+    "type": "minecraft:white_ash"
+   },
+   "probability": 0.004
+  }
+ }
+}

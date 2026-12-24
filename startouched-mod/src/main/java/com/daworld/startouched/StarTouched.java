@@ -15,6 +15,13 @@ import net.neoforged.neoforge.common.*;
 import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
+/**
+ * Star Touched, an original mod by Da World Inc. All rights reserved.
+ * <p>
+ * Alien ships, their keeper Oru, and the Rift Forge, which fuses weapons with singularities.
+ * <p>
+ * The code, the pictures, the models and the recipes were made for this mod; none of it is taken from another mod. The animations run on GeckoLib, a separate library by its own makers.
+ */
 @Mod(StarTouched.MODID)
 public final class StarTouched {
     public static final String MODID = "startouched"; public static final int STARS = 5;

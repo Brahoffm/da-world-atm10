@@ -3,6 +3,22 @@
   {
    "id": "ironstar:shattered_belt",
    "required": false
+  },
+  {
+   "id": "ironstar:lost_meadow",
+   "required": false
+  },
+  {
+   "id": "ironstar:lost_depths",
+   "required": false
+  },
+  {
+   "id": "ironstar:lost_nether",
+   "required": false
+  },
+  {
+   "id": "ironstar:lost_end",
+   "required": false
   }
  ]
 }

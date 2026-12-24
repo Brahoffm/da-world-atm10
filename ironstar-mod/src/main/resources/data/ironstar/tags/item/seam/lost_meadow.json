@@ -1,0 +1,48 @@
+{
+ "values": [
+  {
+   "id": "stellarores:raw_tin",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_zinc",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_aluminum",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_lead",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_nickel",
+   "required": false
+  },
+  {
+   "id": "stellarores:raw_silver",
+   "required": false
+  },
+  {
+   "id": "stellarores:salt",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:raw_antimony",
+   "required": false
+  },
+  {
+   "id": "mysticalagriculture:inferium_essence",
+   "required": false
+  },
+  {
+   "id": "bigreactors:raw_yellorium",
+   "required": false
+  },
+  {
+   "id": "actuallyadditions:black_quartz",
+   "required": false
+  }
+ ]
+}

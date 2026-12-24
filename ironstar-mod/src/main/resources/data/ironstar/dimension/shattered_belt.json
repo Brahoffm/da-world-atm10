@@ -4,8 +4,159 @@
   "type": "minecraft:noise",
   "settings": "ironstar:shattered_belt",
   "biome_source": {
-   "type": "minecraft:fixed",
-   "biome": "ironstar:shattered_belt"
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "ironstar:shattered_belt",
+     "parameters": {
+      "temperature": [
+       -0.11,
+       0.11
+      ],
+      "humidity": [
+       -2,
+       2
+      ],
+      "continentalness": [
+       -2,
+       2
+      ],
+      "erosion": [
+       -2,
+       2
+      ],
+      "depth": [
+       -2,
+       2
+      ],
+      "weirdness": [
+       -2,
+       2
+      ],
+      "offset": 0
+     }
+    },
+    {
+     "biome": "ironstar:lost_meadow",
+     "parameters": {
+      "temperature": [
+       0.11,
+       2
+      ],
+      "humidity": [
+       0,
+       2
+      ],
+      "continentalness": [
+       -2,
+       2
+      ],
+      "erosion": [
+       -2,
+       2
+      ],
+      "depth": [
+       -2,
+       2
+      ],
+      "weirdness": [
+       -2,
+       2
+      ],
+      "offset": 0
+     }
+    },
+    {
+     "biome": "ironstar:lost_depths",
+     "parameters": {
+      "temperature": [
+       0.11,
+       2
+      ],
+      "humidity": [
+       -2,
+       0
+      ],
+      "continentalness": [
+       -2,
+       2
+      ],
+      "erosion": [
+       -2,
+       2
+      ],
+      "depth": [
+       -2,
+       2
+      ],
+      "weirdness": [
+       -2,
+       2
+      ],
+      "offset": 0
+     }
+    },
+    {
+     "biome": "ironstar:lost_nether",
+     "parameters": {
+      "temperature": [
+       -2,
+       -0.11
+      ],
+      "humidity": [
+       0,
+       2
+      ],
+      "continentalness": [
+       -2,
+       2
+      ],
+      "erosion": [
+       -2,
+       2
+      ],
+      "depth": [
+       -2,
+       2
+      ],
+      "weirdness": [
+       -2,
+       2
+      ],
+      "offset": 0
+     }
+    },
+    {
+     "biome": "ironstar:lost_end",
+     "parameters": {
+      "temperature": [
+       -2,
+       -0.11
+      ],
+      "humidity": [
+       -2,
+       0
+      ],
+      "continentalness": [
+       -2,
+       2
+      ],
+      "erosion": [
+       -2,
+       2
+      ],
+      "depth": [
+       -2,
+       2
+      ],
+      "weirdness": [
+       -2,
+       2
+      ],
+      "offset": 0
+     }
+    }
+   ]
   }
  }
 }

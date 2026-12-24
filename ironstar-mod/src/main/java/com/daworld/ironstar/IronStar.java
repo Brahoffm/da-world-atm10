@@ -10,7 +10,17 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
 
-/** Resource generation: find it, reach it, bring it up. Stage 1 is the prospector's kit. */
+/**
+ * IronStar Industries, an original mod by Da World Inc. All rights reserved.
+ * <p>
+ * Resource generation: find it, reach it, bring it up. Stage 1 is the prospector's kit.
+ * <p>
+ * The Shattered Belt is our own mining world. Its land, its lost islands, the way ore is placed in them and how the Worldeater digs them were made for this mod; none of it is taken from another mod.
+ * <ul>
+ * <li>With other mods: their ores are only named, in the list in lost.py. An ore appears when its own mod is there, and stays that mod's work.
+ * <li>With our own mods: Stellar Ores fills the islands with its metals and gems, and the ships of Star Touched hang above them.
+ * </ul>
+ */
 @Mod(IronStar.MODID)
 public final class IronStar {
     public static final String MODID = "ironstar";
