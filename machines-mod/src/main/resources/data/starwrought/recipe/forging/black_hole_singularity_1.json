@@ -1,0 +1,19 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "H H",
+    " H ",
+    "H H"
+  ],
+  "key": {
+    "H": {
+      "item": "starwrought:black_hole_singularity"
+    }
+  },
+  "result": {
+    "id": "starwrought:black_hole_singularity_1",
+    "count": 1
+  },
+  "time": 2400,
+  "power": 833334
+}

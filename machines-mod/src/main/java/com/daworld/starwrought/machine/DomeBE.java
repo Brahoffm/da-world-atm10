@@ -18,6 +18,7 @@ public class DomeBE extends MultiBE {
             {"X   X", " GGG ", " GGG ", " GGG ", "X   X"}, {"     ", "     ", "  L  ", "     ", "     "}};
     public DomeBE(BlockPos p, BlockState s) { super(Reg.DOME_BE.get(), p, s, 4, 9, 60_000, 1_200); }
     @Override protected String[][] shape() { return SHAPE; }
+    @Override protected MachineRelic relic() { return MachineRelic.DOME; }
     @Override protected boolean accepts(int slot, ItemStack s) {
         if (recipe(RollRecipe.Kind.GROWING, s).isEmpty()) return false;
         for (int i = 0; i < ins; i++) if (i != slot && in(i).is(s.getItem())) return false;                 // one bed for each plant

@@ -314,12 +314,14 @@
 			y: 10.0d
 		}
 		{
-			dependencies: ["1B122676B8B4E54B"]
+			dependencies: ["5DD2F434C2E6E695"]
 			id: "311455317836DD7D"
 			rewards: [
 				{ count: 1, id: "18EBB8A12B69E883", item: { count: 1, id: "starwrought:compressed_cobblestone_4" }, type: "item" }
 				{ id: "7156315C3DB9106B", type: "xp", xp: 250 }
 			]
+			shape: "hexagon"
+			size: 1.3d
 			tasks: [
 				{ id: "7D880F21D831B4A9", item: { count: 1, id: "starwrought:singularity_press" }, type: "item" }
 			]
@@ -334,10 +336,75 @@
 				{ id: "13B82B75B28F33CF", type: "xp", xp: 500 }
 			]
 			tasks: [
-				{ id: "565DADDEFEDB3518", item: { count: 1, id: "starwrought:iron_singularity" }, type: "item" }
+				{ id: "565DADDEFEDB3518", item: { count: 1, id: "starwrought:matter_singularity" }, type: "item" }
 			]
 			x: 6.0d
 			y: 8.5d
+		}
+		{
+			dependencies: ["311455317836DD7D"]
+			id: "1F0627017364F8C9"
+			rewards: [
+				{ count: 1, id: "7F408120932C8BDC", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
+				{ id: "1C9D33298C75C0CD", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "58BBA2489DFBA9F8", item: { count: 1, id: "starwrought:tidal_singularity" }, type: "item" }
+			]
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["311455317836DD7D"]
+			id: "190D61F3F95CFC2B"
+			rewards: [
+				{ count: 1, id: "75AECC9967353A2B", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
+				{ id: "36A3EF1DDAD5E9B3", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "15B3B33338556874", item: { count: 1, id: "starwrought:light_singularity" }, type: "item" }
+			]
+			x: 9.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["311455317836DD7D"]
+			id: "120AC59824BEC95A"
+			rewards: [
+				{ count: 16, id: "5951D0B7F3306738", item: { count: 1, id: "starwrought:soul" }, type: "item" }
+				{ id: "73C19083726C2C8F", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7B83A8129BDCE54F", item: { count: 1, id: "starwrought:soul_lantern" }, type: "item" }
+			]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["120AC59824BEC95A"]
+			id: "3CC8B43B407A6DA9"
+			rewards: [
+				{ count: 1, id: "1E6B7D82F91971E2", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
+				{ id: "52BA57C950E927E2", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "1E6647CC6F32B7BE", item: { count: 1, id: "starwrought:soul_singularity" }, type: "item" }
+			]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["311455317836DD7D"]
+			id: "7B0D8804F617C9B4"
+			rewards: [
+				{ count: 1, id: "58E3608D1A735F2E", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
+				{ id: "1F7AABD3111757A3", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ id: "755888C42FDC890A", item: { count: 1, id: "starwrought:living_singularity" }, type: "item" }
+			]
+			x: 7.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["36EA22A80502820B"]
@@ -437,7 +504,7 @@
 			y: 11.5d
 		}
 		{
-			dependencies: ["7ACE20A4397B5D61" "554562825F1B3FA8" "794A23F7CB12A4E2"]
+			dependencies: ["7ACE20A4397B5D61" "554562825F1B3FA8" "794A23F7CB12A4E2" "1F0627017364F8C9" "190D61F3F95CFC2B" "7B0D8804F617C9B4" "3CC8B43B407A6DA9"]
 			id: "58F9C2B29328DBCC"
 			rewards: [
 				{ count: 2, id: "3E184667FE44A77D", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
@@ -446,7 +513,7 @@
 			shape: "hexagon"
 			size: 1.3d
 			tasks: [
-				{ id: "7962029A1B5775A6", item: { count: 1, id: "starwrought:cosmic_singularity" }, type: "item" }
+				{ id: "7962029A1B5775A6", item: { count: 1, id: "starwrought:black_hole_singularity" }, type: "item" }
 			]
 			x: 10.0d
 			y: 10.0d
@@ -521,6 +588,147 @@
 				{ id: "11FC4161ED7959B4", item: { count: 1, id: "starwrought:cosmic_boots" }, type: "item" }
 			]
 			x: 12.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["58F9C2B29328DBCC"]
+			id: "1CB1A35443724039"
+			rewards: [
+				{ count: 4, id: "34A65A1FF647FB67", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ id: "5FF618B60282D7B5", type: "xp", xp: 3000 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "36F77C9661B593A7", item: { count: 1, id: "starwrought:black_hole_singularity_1" }, type: "item" }
+			]
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5659DEE7167B5EEB"]
+			hide_dependency_lines: true
+			id: "5B6E5679DCAB8DF5"
+			rewards: [
+				{ count: 1, id: "36A3965B8650FC5E", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ id: "1261A64251D901FD", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "72E1F39C0ED147DB", item: { count: 1, id: "starwrought:fallen_core" }, type: "item" }
+			]
+			x: 16.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["15B18A1717DDA2BC"]
+			hide_dependency_lines: true
+			id: "7DD3EBA3864AC086"
+			rewards: [
+				{ count: 1, id: "761013FAE5830931", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ id: "70FFD67F2B9D809D", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "5F8F89ED5FABBF99", item: { count: 1, id: "starwrought:eternal_seed" }, type: "item" }
+			]
+			x: 16.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["10E9A4BF5C5C2EEC"]
+			hide_dependency_lines: true
+			id: "7B29020E327C6DF9"
+			rewards: [
+				{ count: 1, id: "3E22948D5910857B", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ id: "52BCEB1D1CE74F9C", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "1658CD25F88FD020", item: { count: 1, id: "starwrought:drifter_compass" }, type: "item" }
+			]
+			x: 16.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["554922C2A3228728"]
+			hide_dependency_lines: true
+			id: "58A3EF8C9B478DBC"
+			rewards: [
+				{ count: 1, id: "1FD3F618AC222F8E", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ id: "548FCEE7B19FE29D", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "36CAA19E4A2BAEF1", item: { count: 1, id: "starwrought:undying_ember" }, type: "item" }
+			]
+			x: 16.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3702CD5A3CA8FAA8"]
+			hide_dependency_lines: true
+			id: "115E3D451F508697"
+			rewards: [
+				{ count: 1, id: "52E7725245DA0D9F", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ id: "14D3F14C60A0FE57", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "19A870683D7DF0DF", item: { count: 1, id: "starwrought:rift_shard" }, type: "item" }
+			]
+			x: 16.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7ACE20A4397B5D61"]
+			hide_dependency_lines: true
+			id: "71CB12814DB44974"
+			rewards: [
+				{ count: 1, id: "5946042D11F01DA3", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ id: "3B98657E83DE1B4F", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "5E5EC952FCDA8520", item: { count: 1, id: "starwrought:first_spark" }, type: "item" }
+			]
+			x: 16.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["5508F6AC82F8B5C9"]
+			id: "70B5473915F29F94"
+			rewards: [
+				{ count: 1, id: "1A085B3DD6A48286", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ id: "372A40D0216C514C", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "712D7FA81E33279A", item: { count: 1, id: "starwrought:captured_horizon" }, type: "item" }
+			]
+			x: 16.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["311455317836DD7D"]
+			hide_dependency_lines: true
+			id: "1BC08EBC9E6A0549"
+			rewards: [
+				{ count: 1, id: "361814556D1E6F1C", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
+				{ id: "13E8F8850F19B4CA", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "7B51FB80C9899DA5", item: { count: 1, id: "starwrought:folded_space" }, type: "item" }
+			]
+			x: 16.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["1CB1A35443724039" "5B6E5679DCAB8DF5" "7DD3EBA3864AC086" "7B29020E327C6DF9" "58A3EF8C9B478DBC" "115E3D451F508697" "71CB12814DB44974" "70B5473915F29F94" "1BC08EBC9E6A0549"]
+			id: "3D10C47112517EA8"
+			rewards: [
+				{ count: 8, id: "31C81C03712C756F", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "3E141D6342AB91A6", type: "xp", xp: 10000 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "171360F07A774DAE", item: { count: 1, id: "starwrought:cosmic_black_hole" }, type: "item" }
+			]
+			x: 18.5d
 			y: 11.0d
 		}
 	]

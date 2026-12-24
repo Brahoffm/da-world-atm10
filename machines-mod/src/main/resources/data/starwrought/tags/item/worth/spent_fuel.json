@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "ironstar:spent_rod",
+      "required": false
+    },
+    {
+      "id": "mekanism:pellet_plutonium",
+      "required": false
+    },
+    {
+      "id": "mekanism:pellet_polonium",
+      "required": false
+    }
+  ]
+}

@@ -16,12 +16,14 @@ public final class ForgeMenu extends AbstractContainerMenu {
     public static final int WEAPON = 0, SINGULARITY = 1, PARTS = 2, OWN = 5;
     /** what stands in the way of the next star, READY when nothing does */
     public enum Say { NO_WEAPON, FULL, SLEEPING, NO_SINGULARITY, COSMIC, NO_PARTS, NO_POWER, BUSY, READY }
+    /** which of the powers its singularity offers the player wants */
+    private int pick;
     public final SimpleContainer in = new SimpleContainer(5) { @Override public void setChanged() { super.setChanged(); slotsChanged(this); } };
     private final ForgeBE forge; private final ContainerData data; private final Level level; private final Player player;
     public static ForgeMenu client(int id, Inventory inv, RegistryFriendlyByteBuf b) { return new ForgeMenu(id, inv, inv.player.level().getBlockEntity(b.readBlockPos()) instanceof ForgeBE f ? f : null); }
     public ForgeMenu(int id, Inventory inv, ForgeBE f) {
         super(Reg.FORGE_MENU.get(), id); forge = f; player = inv.player; level = player.level();
-        data = level.isClientSide || f == null ? new SimpleContainerData(4) : new ContainerData() { @Override public int get(int k) { return switch (k) { case 0 -> f.energy.getEnergyStored() & 0xFFFF; case 1 -> f.energy.getEnergyStored() >>> 16; case 2 -> f.working() ? 1 : 0; default -> f.at(); }; } @Override public void set(int k, int v) { } @Override public int getCount() { return 4; } };
+        data = level.isClientSide || f == null ? new SimpleContainerData(5) : new ContainerData() { @Override public int get(int k) { return switch (k) { case 0 -> f.energy.getEnergyStored() & 0xFFFF; case 1 -> f.energy.getEnergyStored() >>> 16; case 2 -> f.working() ? 1 : 0; case 3 -> f.at(); default -> pick; }; } @Override public void set(int k, int v) { } @Override public int getCount() { return 5; } };
         addDataSlots(data);
         addSlot(new Slot(in, 0, 40, 49) { @Override public boolean mayPlace(ItemStack s) { return Touch.fits(s); } @Override public int getMaxStackSize() { return 1; } });
         addSlot(new Slot(in, 1, 92, 49) { @Override public boolean mayPlace(ItemStack s) { return Power.of(s) != null; } @Override public int getMaxStackSize() { return 1; } });
@@ -30,7 +32,9 @@ public final class ForgeMenu extends AbstractContainerMenu {
     }
     public ForgeBE forge() { return forge; }
     public int power() { return data.get(1) << 16 | data.get(0) & 0xFFFF; } public boolean busy() { return data.get(2) != 0; } public int at() { return data.get(3); }
-    public ItemStack weapon() { return in.getItem(WEAPON); } public Power chosen() { return Power.of(in.getItem(SINGULARITY)); }
+    public ItemStack weapon() { return in.getItem(WEAPON); } public Power.Source source() { return Power.of(in.getItem(SINGULARITY)); } public int pick() { return data.get(4); }
+    public Power chosen() { Power.Source s = source(); return s == null ? null : s.pick(pick()); }
+    public void choose(Power p) { Power.Source s = source(); if (s != null && s.powers().contains(p)) pick = s.powers().indexOf(p); }
     public int stars() { Touch t = Touch.of(weapon()); return t == null ? 0 : t.count(); }
     /** what the next star costs */
     public StarRecipe next() { return StarRecipe.of(level, stars() + 1); }
@@ -40,10 +44,10 @@ public final class ForgeMenu extends AbstractContainerMenu {
         if (busy()) return Say.BUSY; if (weapon().isEmpty()) return Say.NO_WEAPON; Touch t = Touch.of(weapon()); if (t != null && t.awakened()) return Say.FULL; StarRecipe r = next(); if (stars() >= StarTouched.STARS || r == null) return Say.SLEEPING;
         if (chosen() == null) return Say.NO_SINGULARITY; for (int k = 0; k < r.parts().size(); k++) if (have(r, k) < r.parts().get(k).count()) return Say.NO_PARTS; return power() < r.power() ? Say.NO_POWER : Say.READY;
     }
-    public ItemStack preview() { Say s = say(); return s == Say.BUSY || s == Say.NO_WEAPON || s == Say.FULL || s == Say.SLEEPING || chosen() == null ? ItemStack.EMPTY : Touch.add(weapon(), chosen()); }
-    @Override public boolean clickMenuButton(Player p, int id) { return id == 0 && p instanceof ServerPlayer s && work(s); }
+    public ItemStack preview() { Say s = say(); return s == Say.BUSY || s == Say.NO_WEAPON || s == Say.FULL || s == Say.SLEEPING || chosen() == null ? ItemStack.EMPTY : Touch.add(weapon(), chosen(), source().step()); }
+    @Override public boolean clickMenuButton(Player p, int id) { if (id >= 1 && id <= 4) { pick = id - 1; return true; } return id == 0 && p instanceof ServerPlayer s && work(s); }
     public boolean work(ServerPlayer p) {
-        if (forge == null || forge.working() || !stillValid(p) || say() != Say.READY || !Touch.fits(weapon())) return false; StarRecipe r = next(); Power q = chosen(); ItemStack out = Touch.add(weapon(), q);
+        if (forge == null || forge.working() || !stillValid(p) || say() != Say.READY || !Touch.fits(weapon())) return false; StarRecipe r = next(); Power q = chosen(); ItemStack out = Touch.add(weapon(), q, source().step());
         for (var part : r.parts()) { int left = part.count(); for (int i = 0; i < 3 && left > 0; i++) if (part.ingredient().test(in.getItem(PARTS + i))) left -= in.removeItem(PARTS + i, left).getCount(); }
         in.setItem(WEAPON, ItemStack.EMPTY); in.removeItem(SINGULARITY, 1); forge.energy.set(forge.energy.getEnergyStored() - r.power()); Keep.of(p.server).put(p.getUUID(), out); forge.begin(p, out, q); return true;
     }

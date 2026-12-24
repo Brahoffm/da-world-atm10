@@ -44,7 +44,7 @@ final class DevShowcase {
             if (mc.player == null || mc.level == null) { world(mc); return; }
             mc.options.pauseOnLostFocus = false; mc.getTutorial().setStep(net.minecraft.client.tutorial.TutorialSteps.NONE); mc.getToasts().clear();
             if (mc.screen instanceof PauseScreen) mc.setScreen(null);
-            if (QUESTS) quests(mc, ++time); else if (LATE) late(mc, ++time); else tick(mc, ++time);
+            if ("film".equals(System.getProperty("starwrought.showcaseMode"))) film(mc, ++time); else if ("sing".equals(System.getProperty("starwrought.showcaseMode"))) sing(mc, ++time); else if (QUESTS) quests(mc, ++time); else if (LATE) late(mc, ++time); else tick(mc, ++time);
         });
     }
     static void world(Minecraft mc) {
@@ -117,9 +117,9 @@ final class DevShowcase {
             case 30 -> { mc.options.hideGui = true; server(p -> {
                 o = p.blockPosition(); ServerLevel l = p.serverLevel(); l.setDayTime(5000); l.getGameRules().getRule(GameRules.RULE_DAYLIGHT).set(false, l.getServer());
                 for (BlockPos q : BlockPos.betweenClosed(o.offset(-32, -1, -4), o.offset(36, -1, 28))) l.setBlock(q, Blocks.DEEPSLATE_TILES.defaultBlockState(), 2);
-                place(p, o.offset(-3, 0, 4), Reg.CELL.get()).energy.set(4_000_000); put(place(p, o.offset(-1, 0, 4), Reg.FUSER.get()), Items.GOLD_INGOT, Items.DIAMOND, Reg.ALLOY.get()); place(p, o.offset(1, 0, 4), Reg.COLLECTOR.get()); put(place(p, o.offset(3, 0, 4), Reg.PRESS.get()), Items.IRON_BLOCK);
+                place(p, o.offset(-3, 0, 4), Reg.CELL.get()).energy.set(4_000_000); put(place(p, o.offset(-1, 0, 4), Reg.FUSER.get()), Items.GOLD_INGOT, Items.DIAMOND, Reg.ALLOY.get()); place(p, o.offset(1, 0, 4), Reg.COLLECTOR.get()); place(p, o.offset(3, 0, 4), Reg.LANTERN.get());
                 for (BlockPos b : new BlockPos[]{SAL, FOU, RIF, FOR, REA}) { MultiBE m = (MultiBE) place(p, o.offset(b), b == SAL ? Reg.SALVAGE.get() : b == FOU ? Reg.FOUNDRY.get() : b == RIF ? Reg.RIFT.get() : b == FOR ? Reg.FORGE.get() : Reg.REACTOR.get()); m.build(p); m.energy.set(b == REA ? 0 : m.energy.getMaxEnergyStored()); if (!m.look()) Starwrought.LOG.warn("showcase: not whole {}", m.missing()); }
-                put(at(p, FOU), Items.RAW_IRON, Items.RAW_GOLD, Items.SAND, Reg.ALLOY.get(), Items.DIAMOND, Items.GOLD_INGOT); at(p, RIF).items.setStackInSlot(0, new ItemStack(Reg.HEART.get(), 4)); at(p, REA).items.setStackInSlot(0, new ItemStack(Reg.SINGULARITY.get("gold").get(), 5)); at(p, REA).items.setStackInSlot(1, new ItemStack(Reg.MATTER_ITEM.get(), 40));
+                put(at(p, FOU), Items.RAW_IRON, Items.RAW_GOLD, Items.SAND, Reg.ALLOY.get(), Items.DIAMOND, Items.GOLD_INGOT); at(p, RIF).items.setStackInSlot(0, new ItemStack(Reg.HEART.get(), 4)); at(p, REA).items.setStackInSlot(0, new ItemStack(Reg.KINDS.get(com.daworld.starwrought.singularity.Kind.LIGHT).get(2).get(), 5)); at(p, REA).items.setStackInSlot(1, new ItemStack(Reg.MATTER_ITEM.get(), 40));
                 fill(p, 3); for (int i = 0; i < 12; i++) l.addFreshEntity(new net.minecraft.world.entity.item.ItemEntity(l, o.getX() - 26 + i, o.getY() + 1, o.getZ() + 9, new ItemStack(i % 2 == 0 ? Items.BONE : Items.GUNPOWDER, 3)));
             }); view(.5, .6, .8, 0, 18); }
             case 90 -> shot("30_late_singles");
@@ -136,7 +136,7 @@ final class DevShowcase {
             case 410 -> { shot("40_forge_night"); view(-6, 4.8, 7.4, 38, 22); }
             case 430 -> { shot("41_foundry_night"); view(-18, 2.6, 7.6, 35, 6); }
             case 450 -> { shot("42_salvage_night"); view(.5, .6, .8, 0, 18); }
-            case 470 -> { shot("43_singles_night"); mc.options.hideGui = false; server(p -> { p.serverLevel().setDayTime(5000); p.getInventory().clearContent(); int k = 9; for (var i : Reg.SINGULARITY.values()) p.getInventory().setItem(k++, new ItemStack(i.get())); for (var i : new net.minecraft.world.level.ItemLike[]{Reg.COSMIC, Reg.ESSENCE, Reg.FANG, Reg.MIRROR, Reg.CORE, Reg.CIRCUIT, Reg.VOID_ALLOY}) p.getInventory().setItem(k++, new ItemStack(i)); }); open(o.offset(-3, 0, 4)); }
+            case 470 -> { shot("43_singles_night"); mc.options.hideGui = false; server(p -> { p.serverLevel().setDayTime(5000); p.getInventory().clearContent(); int k = 9; for (var l : Reg.KINDS.values()) for (var i : l.subList(0, 3)) p.getInventory().setItem(k++, new ItemStack(i.get())); for (var i : new net.minecraft.world.level.ItemLike[]{Reg.BLACK_HOLE, Reg.ESSENCE, Reg.FANG, Reg.MIRROR, Reg.CORE, Reg.CIRCUIT, Reg.VOID_ALLOY}) p.getInventory().setItem(k++, new ItemStack(i)); }); open(o.offset(-3, 0, 4)); }
             case 490 -> { shot("44_cell_window"); open(o.offset(-1, 0, 4)); }
             case 510 -> { shot("45_fuser_window"); server(p -> { MachineBE m = at(p, 3, 4); m.items.setStackInSlot(0, ItemStack.EMPTY); }); open(o.offset(3, 0, 4)); }
             case 530 -> { shot("46_press_window"); mc.player.closeContainer(); view(.5, 1, 1.5, 0, 20); open(o.offset(1, 0, 4)); }
@@ -166,13 +166,87 @@ final class DevShowcase {
             case 875 -> { shot("63_jei_fusing"); jei(Reg.PRESS, false); }
             case 900 -> { shot("64_jei_pressing"); jei(Reg.RIFT, false); }
             case 925 -> { shot("65_jei_rift"); jei(Reg.REACTOR, false); }
-            case 950 -> { shot("66_jei_reactor"); jei(Reg.COSMIC, true); }
+            case 950 -> { shot("66_jei_reactor"); jei(Reg.BLACK_HOLE, true); }
             case 975 -> { shot("67_jei_forge"); jei(Reg.COLLECTOR, false); }
             case 1000 -> { shot("68_jei_collector"); mc.setScreen(null); mc.options.hideGui = true; server(p -> { p.getInventory().clearContent();
                 p.setItemSlot(net.minecraft.world.entity.EquipmentSlot.HEAD, new ItemStack(Reg.HELMET.get())); p.setItemSlot(net.minecraft.world.entity.EquipmentSlot.CHEST, new ItemStack(Reg.CHEST.get())); p.setItemSlot(net.minecraft.world.entity.EquipmentSlot.LEGS, new ItemStack(Reg.LEGS.get())); p.setItemSlot(net.minecraft.world.entity.EquipmentSlot.FEET, new ItemStack(Reg.BOOTS.get())); p.getInventory().setItem(0, new ItemStack(Reg.BLADE.get())); p.getInventory().selected = 0; }); view(6.5, 0, 6, 160, 10); mc.options.setCameraType(net.minecraft.client.CameraType.THIRD_PERSON_FRONT); }
             case 1030 -> { shot("69_gear"); mc.options.setCameraType(net.minecraft.client.CameraType.THIRD_PERSON_BACK); server(p -> p.getInventory().setItem(0, new ItemStack(Reg.BREAKER.get()))); }
             case 1050 -> shot("70_gear_back");
             case 1060 -> mc.stop();
+            default -> { }
+        }
+    }
+    /** the pointer, in the window's own pixels */
+    static void mouse(double x, double y) {
+        Minecraft mc = Minecraft.getInstance(); double g = mc.getWindow().getGuiScale();
+        try { for (var f : new Object[][]{{"xpos", x * g}, {"ypos", y * g}}) { var d = net.minecraft.client.MouseHandler.class.getDeclaredField((String) f[0]); d.setAccessible(true); d.setDouble(mc.mouseHandler, (double) f[1]); } } catch (ReflectiveOperationException e) { Starwrought.LOG.error("showcase", e); }
+    }
+    /** -PdwShowcase=sing: the five kinds, the press, the lantern, the relics and the last two patterns */
+    /** -PdwShowcase=film: the press at work, finishing a singularity, and folding five into one, a picture every other tick */
+    static void film(Minecraft mc, int t) {
+        BlockPos pr = new BlockPos(0, 0, 8);
+        if (t == 5) { mc.getWindow().setWindowed(960, 720); mc.options.fov().set(60); mc.resizeDisplay(); }
+        if (t == 30) { mc.options.hideGui = true; server(p -> {
+            o = p.blockPosition(); ServerLevel l = p.serverLevel(); l.setDayTime(13500); l.getGameRules().getRule(GameRules.RULE_DAYLIGHT).set(false, l.getServer());
+            for (BlockPos q : BlockPos.betweenClosed(o.offset(-16, -1, -8), o.offset(16, -1, 24))) l.setBlock(q, Blocks.DEEPSLATE_TILES.defaultBlockState(), 2);
+            PressBE m = (PressBE) place(p, o.offset(pr), Reg.PRESS.get()); m.build(p); m.look(); m.energy.set(m.energy.getMaxEnergyStored()); m.put(com.daworld.starwrought.singularity.Kind.MATTER, 105_000);
+        }); view(-2.6, 3.1, 1.6, -26, 5); }
+        if (t >= 60 && t < 330 && t % 10 == 0) server(p -> { PressBE m = (PressBE) at(p, pr); m.energy.set(m.energy.getMaxEnergyStored()); Item[] i = {Items.COBBLESTONE, Items.IRON_BLOCK, Items.OAK_LOG, Items.DIAMOND_BLOCK, Items.GOLD_ORE, Items.WHEAT}; for (int k = 0; k < i.length; k++) m.items.setStackInSlot(k, new ItemStack(i[k], 64)); m.tank.fill(new net.neoforged.neoforge.fluids.FluidStack(net.minecraft.world.level.material.Fluids.WATER, 100_000), net.neoforged.neoforge.fluids.capability.IFluidHandler.FluidAction.EXECUTE); });
+        if (t == 200) server(p -> { PressBE m = (PressBE) at(p, pr); m.put(com.daworld.starwrought.singularity.Kind.MATTER, Math.max(0, 128_000 - m.points())); });
+        if (t == 340) server(p -> { PressBE m = (PressBE) at(p, pr); m.clear(); for (int k = 0; k < m.items.getSlots(); k++) m.items.setStackInSlot(k, ItemStack.EMPTY); m.items.setStackInSlot(0, new ItemStack(Reg.KINDS.get(com.daworld.starwrought.singularity.Kind.SOUL).get(0).get(), 5)); });
+        if (t >= 120 && t < 430 && t % 2 == 0) shot("film_" + t);
+        if (t == 440) mc.stop();
+    }
+    static void sing(Minecraft mc, int t) {
+        var K = com.daworld.starwrought.singularity.Kind.values(); BlockPos box = new BlockPos(-3, 0, 4), pr = new BlockPos(-8, 0, 12), lan = new BlockPos(2, 0, 4), dr = new BlockPos(10, 0, 14);
+        switch (t) {
+            case 5 -> { mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(3); mc.options.fov().set(60); mc.resizeDisplay(); }
+            case 30 -> { mc.options.hideGui = true; server(p -> {
+                o = p.blockPosition(); ServerLevel l = p.serverLevel(); l.setDayTime(5000); l.getGameRules().getRule(GameRules.RULE_DAYLIGHT).set(false, l.getServer());
+                for (BlockPos q : BlockPos.betweenClosed(o.offset(-16, -1, -4), o.offset(28, -1, 28))) l.setBlock(q, Blocks.DEEPSLATE_TILES.defaultBlockState(), 2);
+                l.setBlock(o.offset(box), Blocks.BARREL.defaultBlockState(), 3); var c = (net.minecraft.world.Container) l.getBlockEntity(o.offset(box)); int n = 0; for (var k : Reg.MACHINE_RELICS.values()) c.setItem(n++, new ItemStack(k.get(), 9)); c.setItem(9, new ItemStack(Reg.HEART.get())); c.setItem(10, new ItemStack(Reg.FANG.get())); c.setItem(11, new ItemStack(Reg.MIRROR.get())); c.setItem(12, new ItemStack(Reg.SOUL.get(), 64)); c.setItem(18, new ItemStack(Reg.BLACK_HOLE.get())); c.setItem(19, new ItemStack(Reg.BLACK_HOLE_1.get())); c.setItem(20, new ItemStack(Reg.COSMIC_HOLE.get()));
+                p.getInventory().clearContent(); for (int a = 0; a < 5; a++) for (int b = 0; b < 6; b++) p.getInventory().setItem(a < 3 ? 9 + a * 9 + b : a == 3 ? 15 + b % 3 + b / 3 * 9 : b, new ItemStack(Reg.KINDS.get(K[a]).get(b).get()));
+                PressBE m = (PressBE) place(p, o.offset(pr), Reg.PRESS.get()); m.build(p); if (!m.look()) Starwrought.LOG.warn("showcase: not whole {}", m.missing()); m.energy.set(m.energy.getMaxEnergyStored()); m.put(K[0], 61_000); m.put(K[1], 9_000); m.put(K[2], 12_000); m.put(K[3], 7_000); m.put(K[4], 4_000); m.tank.fill(new net.neoforged.neoforge.fluids.FluidStack(net.minecraft.world.level.material.Fluids.WATER, 640_000), net.neoforged.neoforge.fluids.capability.IFluidHandler.FluidAction.EXECUTE); put(m, Items.COBBLESTONE, Items.WHEAT, Reg.SOUL.get(), Reg.COMPRESSED.values().iterator().next().get(2).get().asItem());
+                place(p, o.offset(lan), Reg.LANTERN.get()); LanternBE q = (LanternBE) l.getBlockEntity(o.offset(lan)); q.take(150);
+                MultiBE d = (MultiBE) place(p, o.offset(dr), Reg.DRILL.get()); d.build(p); try { var w = MultiBE.class.getDeclaredField("worked"); w.setAccessible(true); w.setLong(d, 181_000); } catch (ReflectiveOperationException x) { Starwrought.LOG.error("showcase", x); }
+                MultiBE f = (MultiBE) place(p, o.offset(20, 0, 20), Reg.FORGE.get()); f.build(p);
+            }); view(-1.5, 4.4, 5.4, 38, 14); }
+            case 70 -> { shot("90_press_a"); view(-7.5, 2.4, 4.4, 0, 4); }
+            case 84 -> { shot("90_press_b"); view(-14.5, 8, 6, -36, 34); }
+            case 90 -> { shot("90_press_c"); view(-7.5, .1, 9.6, 0, 5); }
+            case 97 -> { mc.options.hideGui = false; open(o.offset(pr)); }
+            case 110 -> mouse(2, 2);
+            case 125 -> shot("91_press_window");
+            case 126 -> { mc.player.closeContainer(); server(p -> { PressBE m = (PressBE) at(p, pr); m.clear(); for (int k = 0; k < 9; k++) m.items.setStackInSlot(k, ItemStack.EMPTY); m.put(K[0], 60_000); m.put(K[1], 50_000); m.put(K[4], 40_000); }); }
+            case 130 -> open(o.offset(pr));
+            case 140 -> mouse(2, 2);
+            case 155 -> shot("92_press_mixed");
+            case 156 -> { mc.player.closeContainer(); view(.5, .1, 1.8, 0, 20); }
+            case 163 -> open(o.offset(lan));
+            case 180 -> shot("93_lantern_window");
+            case 181 -> { mc.player.closeContainer(); server(p -> { var c = (net.minecraft.world.level.block.entity.BarrelBlockEntity) p.level().getBlockEntity(o.offset(box)); p.openMenu(c); }); }
+            case 210 -> shot("94_items");
+            case 212 -> { mc.player.closeContainer(); view(10, 1, 11.5, 0, 10); }
+            case 220 -> open(o.offset(dr));
+            case 235 -> mouse(252, 105);
+            case 250 -> shot("95_drill_window");
+            case 252 -> { mc.player.closeContainer(); GuideScreen.open("singularities", 0); }
+            case 260 -> mouse(2, 2);
+            case 270 -> { shot("96_guide_1"); GuideScreen.open("singularities", 1); }
+            case 285 -> { shot("96_guide_2"); GuideScreen.open("singularities", 2); }
+            case 300 -> { shot("96_guide_3"); GuideScreen.open("singularities", 3); }
+            case 315 -> { shot("96_guide_4"); GuideScreen.open("singularities", 5); }
+            case 322 -> { shot("96_guide_6"); GuideScreen.open("soul_lantern", 0); }
+            case 330 -> { shot("96_guide_lantern"); GuideScreen.open("singularity_press", 0); }
+            case 338 -> { shot("96_guide_press"); GuideScreen.open("singularity_press", 1); }
+            case 345 -> { shot("96_guide_press_layers"); jei(Reg.COSMIC_HOLE, true); }
+            case 360 -> mouse(2, 2);
+            case 375 -> { shot("97_jei_cosmic"); jei(Reg.BLACK_HOLE, true); }
+            case 400 -> { shot("97_jei_black_hole"); jei(Reg.BLACK_HOLE_1, true); }
+            case 425 -> { shot("97_jei_black_hole_1"); jei(Reg.PRESS, false); }
+            case 450 -> { shot("98_jei_press"); jei(Reg.MACHINE_RELICS.get(MachineRelic.DRILL), true); }
+            case 475 -> shot("98_jei_relic");
+            case 480 -> mc.stop();
             default -> { }
         }
     }

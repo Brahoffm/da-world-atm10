@@ -21,18 +21,19 @@ final class Look {
     private static int bx, by, bw, bh;
 
     static MutableComponent name(Touch t, String was) {
-        String s = t.awakened() ? StarTouched.tr("awakened", was).getString() : StarTouched.tr("touched", StarTouched.tr("kind." + t.look().getSerializedName()), was).getString(); MutableComponent c = Component.empty(); double at = Shimmer.time() * .9; int n = 0;
+        String s = t.awakened() ? StarTouched.tr("awakened", was).getString() : StarTouched.tr("touched", StarTouched.tr("kind." + t.look().sort().id()), was).getString(); MutableComponent c = Component.empty(); double at = Shimmer.time() * .9; int n = 0;
         for (int cp : s.codePoints().toArray()) c.append(Component.literal(Character.toString(cp)).withColor(Shimmer.tint(t, at - n++ * .09))); return c;
     }
-    static String roman(int n) { String[] r = {"I", "II", "III", "IV", "V", "VI", "VII"}; return n >= 1 && n <= 7 ? r[n - 1] : String.valueOf(n); }
+    /** whole levels as Roman numbers, those in between as they are: 2.4 */
+    static String roman(double n) { String[] r = {"I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI"}; int w = (int) Math.rint(n); return Math.abs(n - w) < 1e-6 && w >= 1 && w <= r.length ? r[w - 1] : String.format(java.util.Locale.ROOT, "%.1f", n); }
     private static String pct(double d) { return String.valueOf(Math.round(d * 100)); }
     /** a bow has no attack speed of its own to add to */
     static List<Component> stats(Touch t, boolean far) { return far ? List.of(stats(t, false).get(0), stats(t, false).get(2)) : List.of(StarTouched.tr("stat.damage", pct(StarTouched.damage(t.count(), t.awakened()))), StarTouched.tr("stat.speed", pct(StarTouched.speed(t.count()))), StarTouched.tr("stat.crit", pct(StarTouched.crit(t.count())))); }
 
     /** the lines of text: also what a search through your items finds */
     static void lines(ItemTooltipEvent e) {
-        ItemStack s = e.getItemStack(); List<Component> l = e.getToolTip(); Power q = Power.of(s); if (l.isEmpty()) return;
-        if (q != null) { l.add(StarTouched.tr("sing.tip", q.title()).withColor(0x9A92B4)); l.add(q.text(1).withColor(0x9A92B4)); return; } if (Power.cosmic(s)) { l.add(StarTouched.tr("sing.cosmic").withColor(0x9A92B4)); return; }
+        ItemStack s = e.getItemStack(); List<Component> l = e.getToolTip(); Power.Source q = Power.of(s); if (l.isEmpty()) return;
+        if (q != null) { boolean all = Screen.hasShiftDown() || q.powers().size() == 1; l.add(StarTouched.tr(q.powers().size() == 1 ? "sing.tip.one" : "sing.tip").withColor(0x9A92B4)); for (Power p : q.powers()) { l.add(Component.literal("\u2726 ").withColor(p.color).append(p.title())); if (all) l.add(Component.literal("  ").append(p.text(1 + q.step() / 5.)).withColor(0x9A92B4)); } if (!all) l.add(StarTouched.tr("hold").withColor(0x7A7296)); return; } if (Power.cosmic(s)) { l.add(StarTouched.tr("sing.cosmic").withColor(0x9A92B4)); return; }
         Touch t = Touch.of(s); if (t == null || t.count() == 0) return; List<Component> add = new ArrayList<>(); boolean more = Screen.hasShiftDown() || t.kinds().size() == 1; for (Component c : stats(t, Touch.ranged(s))) add.add(c.copy().withColor(0xC9C2DE));
         for (Power p : t.kinds()) { add.add(Component.literal("\u2726 ").withColor(p.color).append(StarTouched.tr("level", p.title(), roman(t.level(p))).withColor(p.color))); if (more) add.add(Component.literal("  ").append(p.text(t.level(p), Touch.ranged(s))).withColor(0x9A92B4)); }
         if (t.awakened()) { add.add(Component.literal("\u2726 ").append(StarTouched.tr("horizon")).withColor(0xE2C8FF)); if (more) add.add(Component.literal("  ").append(StarTouched.tr(Touch.ranged(s) ? "horizon.tip.far" : "horizon.tip")).withColor(0x9A92B4)); } else add.add(StarTouched.tr(Touch.ready(s) ? "star.sleeps" : "star.next").withColor(0x7A7296));

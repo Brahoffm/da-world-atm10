@@ -19,13 +19,13 @@ import java.util.Optional;
 
 /**
  * A machine recipe with one sure result. The files are in data/starwrought/recipe and can be changed with a datapack or KubeJS.
- * fusing: every part of "in" is needed, "n" of each. pressing: any part of "in" counts, "n" is what one is worth, and "amount" is what a singularity takes.
+ * fusing: every part of "in" is needed, "n" of each.
  * fueling: each part burns for "time" ticks and makes "power" FE in each of them.
  * The result is named by id: when its mod isn't installed the recipe is left out instead of failing.
  */
 public record MakeRecipe(Kind kind, List<Part> in, Optional<ResourceLocation> result, int count, int amount, int time, int power) implements Recipe<SingleRecipeInput> {
     public enum Kind {
-        FUSING("fusing"), PRESSING("pressing"), FUELING("fueling");
+        FUSING("fusing"), FUELING("fueling");
         public final String id;
         Kind(String id) { this.id = id; }
     }
@@ -55,7 +55,7 @@ public record MakeRecipe(Kind kind, List<Part> in, Optional<ResourceLocation> re
             codec = RecordCodecBuilder.mapCodec(i -> i.group(
                     Part.CODEC.listOf(1, 16).fieldOf("in").forGetter(MakeRecipe::in), ResourceLocation.CODEC.optionalFieldOf("result").forGetter(MakeRecipe::result),
                     Codec.intRange(1, 64).optionalFieldOf("count", 1).forGetter(MakeRecipe::count), Codec.intRange(1, 100_000_000).optionalFieldOf("amount", 1).forGetter(MakeRecipe::amount),
-                    Codec.intRange(1, 1_000_000).optionalFieldOf("time", 100).forGetter(MakeRecipe::time), Codec.intRange(0, 100_000_000).optionalFieldOf("power", 100).forGetter(MakeRecipe::power)).apply(i, (a, b, c, d, e, f) -> new MakeRecipe(k, a, b, c, d, e, f)));
+                    Codec.intRange(1, 1_000_000).optionalFieldOf("time", 100).forGetter(MakeRecipe::time), Codec.intRange(0, 1_000_000_000).optionalFieldOf("power", 100).forGetter(MakeRecipe::power)).apply(i, (a, b, c, d, e, f) -> new MakeRecipe(k, a, b, c, d, e, f)));
             stream = StreamCodec.composite(Part.STREAM.apply(ByteBufCodecs.list()), MakeRecipe::in, ByteBufCodecs.optional(ResourceLocation.STREAM_CODEC), MakeRecipe::result, ByteBufCodecs.VAR_INT, MakeRecipe::count,
                     ByteBufCodecs.VAR_INT, MakeRecipe::amount, ByteBufCodecs.VAR_INT, MakeRecipe::time, ByteBufCodecs.VAR_INT, MakeRecipe::power, (a, b, c, d, e, f) -> new MakeRecipe(k, a, b, c, d, e, f));
         }

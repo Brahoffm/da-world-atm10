@@ -4,6 +4,7 @@ import com.daworld.starwrought.Starwrought;
 import com.daworld.starwrought.Reg;
 import com.daworld.starwrought.machine.*;
 import com.daworld.starwrought.recipe.ForgeRecipe;
+import com.daworld.starwrought.singularity.Kind;
 import com.daworld.starwrought.recipe.MakeRecipe;
 import com.daworld.starwrought.recipe.RollRecipe;
 import mezz.jei.api.IModPlugin;
@@ -38,24 +39,29 @@ public final class JeiPages implements IModPlugin {
     static final Map<RollRecipe.Kind, RecipeType<RollRecipe>> PAGE = new EnumMap<>(RollRecipe.Kind.class);
     static { for (RollRecipe.Kind k : RollRecipe.Kind.values()) PAGE.put(k, RecipeType.create(Starwrought.MODID, k.id, RollRecipe.class)); }
     static ItemLike machine(RollRecipe.Kind k) { return switch (k) { case SIFTING -> Reg.SIEVE; case DRILLING -> Reg.DRILL; case GROWING -> Reg.DOME; case COLLECTING -> Reg.COLLECTOR; case EXTRACTING -> Reg.RIFT; }; }
-    static ItemLike machine(MakeRecipe.Kind k) { return switch (k) { case FUSING -> Reg.FUSER; case PRESSING -> Reg.PRESS; case FUELING -> Reg.REACTOR; }; }
+    static ItemLike machine(MakeRecipe.Kind k) { return switch (k) { case FUSING -> Reg.FUSER; case FUELING -> Reg.REACTOR; }; }
     static final Map<MakeRecipe.Kind, RecipeType<MakeRecipe>> MAKE = new EnumMap<>(MakeRecipe.Kind.class);
     static { for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) MAKE.put(k, RecipeType.create(Starwrought.MODID, k.id, MakeRecipe.class)); }
     static final RecipeType<ForgeRecipe> FORGE = RecipeType.create(Starwrought.MODID, "forging", ForgeRecipe.class);
 
+    record Pressing(Kind kind, int step) { }
+    static final RecipeType<Pressing> PRESS = RecipeType.create(Starwrought.MODID, "pressing", Pressing.class); static final RecipeType<MachineRelic> RELIC = RecipeType.create(Starwrought.MODID, "relics", MachineRelic.class);
+    static ItemLike machine(MachineRelic k) { return switch (k) { case DRILL -> Reg.DRILL; case DOME -> Reg.DOME; case SALVAGE -> Reg.SALVAGE; case FOUNDRY -> Reg.FOUNDRY; case RIFT -> Reg.RIFT; case FORGE -> Reg.FORGE; case REACTOR -> Reg.REACTOR; case PRESS -> Reg.PRESS; }; }
+
     @Override public ResourceLocation getPluginUid() { return Starwrought.rl("jei"); }
-    @Override public void registerCategories(IRecipeCategoryRegistration r) { for (RollRecipe.Kind k : RollRecipe.Kind.values()) r.addRecipeCategories(new Page(k, r.getJeiHelpers().getGuiHelper())); for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) r.addRecipeCategories(new MakePage(k, r.getJeiHelpers().getGuiHelper())); r.addRecipeCategories(new ForgePage(r.getJeiHelpers().getGuiHelper())); }
+    @Override public void registerCategories(IRecipeCategoryRegistration r) { for (RollRecipe.Kind k : RollRecipe.Kind.values()) r.addRecipeCategories(new Page(k, r.getJeiHelpers().getGuiHelper())); for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) r.addRecipeCategories(new MakePage(k, r.getJeiHelpers().getGuiHelper())); r.addRecipeCategories(new ForgePage(r.getJeiHelpers().getGuiHelper()), new PressPage(r.getJeiHelpers().getGuiHelper()), new RelicPage(r.getJeiHelpers().getGuiHelper())); }
     @Override public void registerRecipes(IRecipeRegistration r) {
         var rm = Minecraft.getInstance().level.getRecipeManager();
         for (RollRecipe.Kind k : RollRecipe.Kind.values()) r.addRecipes(PAGE.get(k), rm.getAllRecipesFor(Reg.TYPE.get(k).get()).stream().map(RecipeHolder::value).filter(x -> !x.real().isEmpty()).toList());
         for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) r.addRecipes(MAKE.get(k), rm.getAllRecipesFor(Reg.MAKE.get(k).get()).stream().map(RecipeHolder::value).filter(MakeRecipe::possible).toList());
+        r.addRecipes(PRESS, java.util.Arrays.stream(Kind.ALL).flatMap(k -> java.util.stream.IntStream.rangeClosed(0, Kind.STEPS).mapToObj(s -> new Pressing(k, s))).toList()); r.addRecipes(RELIC, List.of(MachineRelic.values()));
         r.addRecipes(FORGE, rm.getAllRecipesFor(Reg.FORGING.get()).stream().map(RecipeHolder::value).toList());
     }
     @Override public void registerRecipeCatalysts(IRecipeCatalystRegistration r) {
         for (RollRecipe.Kind k : RollRecipe.Kind.values()) r.addRecipeCatalyst(new ItemStack(machine(k)), PAGE.get(k));
         r.addRecipeCatalyst(new ItemStack(Reg.KILN), RecipeTypes.SMELTING); r.addRecipeCatalyst(new ItemStack(Reg.FOUNDRY), RecipeTypes.SMELTING);
         for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) r.addRecipeCatalyst(new ItemStack(machine(k)), MAKE.get(k));
-        r.addRecipeCatalyst(new ItemStack(Reg.FOUNDRY), MAKE.get(MakeRecipe.Kind.FUSING)); r.addRecipeCatalyst(new ItemStack(Reg.FORGE), FORGE);
+        r.addRecipeCatalyst(new ItemStack(Reg.FOUNDRY), MAKE.get(MakeRecipe.Kind.FUSING)); r.addRecipeCatalyst(new ItemStack(Reg.FORGE), FORGE); r.addRecipeCatalyst(new ItemStack(Reg.PRESS), PRESS); r.addRecipeCatalyst(new ItemStack(Reg.LANTERN), PRESS); for (MachineRelic k : MachineRelic.values()) r.addRecipeCatalyst(new ItemStack(machine(k)), RELIC);
     }
     /** the + on a recipe page moves the ingredients into an open Star Forge or Alloy Fuser */
     @Override public void registerRecipeTransferHandlers(mezz.jei.api.registration.IRecipeTransferRegistration r) {
@@ -133,7 +139,7 @@ public final class JeiPages implements IModPlugin {
                 if (i >= in.size()) continue;
                 MakeRecipe.Part p = in.get(i);
                 if (kind == MakeRecipe.Kind.FUSING) s.addItemStacks(java.util.Arrays.stream(p.item().getItems()).map(x -> x.copyWithCount(p.n())).toList());
-                else { s.addIngredients(p.item()); if (kind == MakeRecipe.Kind.PRESSING) s.addRichTooltipCallback((v, t) -> t.add(Component.translatable("starwrought.jei.worth", num(p.n())).withColor(Page.MCOLOR))); }
+                else s.addIngredients(p.item());
             }
             if (kind != MakeRecipe.Kind.FUELING) b.addSlot(RecipeIngredientRole.OUTPUT, 152, 19).setBackground(slot, -1, -1).addItemStack(r.out());
         }
@@ -141,9 +147,52 @@ public final class JeiPages implements IModPlugin {
             var font = Minecraft.getInstance().font; whole(g, machine(kind), r.in().stream().limit(kind == MakeRecipe.Kind.FUSING ? 3 : 1).map(p -> p.exists() ? p.item().getItems()[0] : ItemStack.EMPTY).toArray(ItemStack[]::new));
             if (kind != MakeRecipe.Kind.FUELING) arrow.draw(g, 120, 19);
             else { g.drawString(font, Component.translatable("starwrought.jei.power", big(r.power())), 80, 14, 0xFF404040, false); g.drawString(font, Component.translatable("starwrought.jei.total", big((long) r.power() * r.time())), 80, 26, 0xFF707070, false); }
-            Component s = kind == MakeRecipe.Kind.PRESSING ? Component.translatable("starwrought.jei.needs", num(r.amount())) : kind == MakeRecipe.Kind.FUSING ? Component.translatable("starwrought.jei.power", num(r.power())) : Component.empty();
+            Component s = kind == MakeRecipe.Kind.FUSING ? Component.translatable("starwrought.jei.power", num(r.power())) : Component.empty();
             g.drawString(font, s, 2, 68, 0xFF606060, false);
-            if (kind != MakeRecipe.Kind.PRESSING) { String t = String.format("%,.0f s", r.time() / 20f); g.drawString(font, t, 174 - font.width(t), 68, 0xFF606060, false); }
+            String t = String.format("%,.0f s", r.time() / 20f); g.drawString(font, t, 174 - font.width(t), 68, 0xFF606060, false);
+        }
+    }
+
+    /** each kind and step: five of the one before, or anything of its kind. The things shown are only examples */
+    static final class PressPage implements IRecipeCategory<Pressing> {
+        private final IDrawable icon, slot, arrow;
+        PressPage(IGuiHelper g) { icon = g.createDrawableItemStack(new ItemStack(Reg.PRESS)); slot = g.getSlotDrawable(); arrow = g.getRecipeArrow(); }
+        @Override public RecipeType<Pressing> getRecipeType() { return PRESS; }
+        @Override public Component getTitle() { return Component.translatable("starwrought.jei.pressing"); }
+        @Override public IDrawable getIcon() { return icon; }
+        @Override public int getWidth() { return 176; }
+        @Override public int getHeight() { return 90; }
+        static List<ItemStack> examples(Kind k) {
+            var all = switch (k) { case MATTER -> List.of("minecraft:cobblestone", "minecraft:iron_block", "minecraft:diamond", "starwrought:void_matter", "starwrought:compressed_cobblestone_4"); case LIVING -> List.of("minecraft:wheat", "minecraft:oak_log", "minecraft:hay_block", "mysticalagriculture:inferium_essence");
+                case SOUL -> List.of("starwrought:soul"); case LIGHT -> List.of("ironstar:spent_rod", "mekanism:pellet_polonium", "mekanism:pellet_plutonium", "bigreactors:cyanite_ingot"); case TIDAL -> List.<String>of(); };
+            return all.stream().map(ResourceLocation::parse).map(net.minecraft.core.registries.BuiltInRegistries.ITEM::getOptional).flatMap(java.util.Optional::stream).map(i -> new ItemStack(i)).toList();
+        }
+        @Override public void setRecipe(IRecipeLayoutBuilder b, Pressing r, IFocusGroup f) {
+            if (r.step > 0) b.addSlot(RecipeIngredientRole.INPUT, 57, 19).setBackground(slot, -1, -1).addItemStack(new ItemStack(Reg.KINDS.get(r.kind).get(r.step - 1).get(), Kind.FACTOR));
+            else if (r.kind == Kind.TIDAL) { int i = 0; for (var l : new net.minecraft.world.level.material.Fluid[]{net.minecraft.world.level.material.Fluids.WATER, net.minecraft.world.level.material.Fluids.LAVA}) { b.addSlot(RecipeIngredientRole.INPUT, 57 + 18 * i++, 19).setBackground(slot, -1, -1).addFluidStack(l, 1000).addRichTooltipCallback((v, t) -> t.add(worth(com.daworld.starwrought.singularity.Worth.of(l)))); } }
+            else { int i = 0; for (ItemStack s : examples(r.kind)) { b.addSlot(RecipeIngredientRole.INPUT, 57 + i % 3 * 18, 10 + i / 3 * 18).setBackground(slot, -1, -1).addItemStack(s).addRichTooltipCallback((v, t) -> { var w = com.daworld.starwrought.singularity.Worth.of(Minecraft.getInstance().level, s); if (w != null) t.add(worth(w)); }); i++; } }
+            b.addSlot(RecipeIngredientRole.OUTPUT, 152, 19).setBackground(slot, -1, -1).addItemStack(new ItemStack(Reg.KINDS.get(r.kind).get(r.step).get()));
+        }
+        private static Component worth(com.daworld.starwrought.singularity.Worth w) { return Component.translatable("starwrought.worth", com.daworld.starwrought.client.MachineScreen.num(w.points()), w.kind().title()).withColor(Page.MCOLOR); }
+        @Override public void draw(Pressing r, IRecipeSlotsView v, GuiGraphics g, double mx, double my) {
+            var font = Minecraft.getInstance().font; whole(g, Reg.PRESS); arrow.draw(g, 120, 19);
+            g.drawString(font, Component.translatable("starwrought.jei.needs", num(Kind.points(r.step))), 2, 68, 0xFF606060, false);
+            g.drawString(font, Component.translatable(r.step > 0 ? "starwrought.jei.press.step" : "starwrought.jei.press." + r.kind.id, num(com.daworld.starwrought.Config.fePerPoint())), 2, 79, 0xFF606060, false);
+        }
+    }
+    /** what each big machine makes on the side */
+    static final class RelicPage implements IRecipeCategory<MachineRelic> {
+        private final IDrawable icon, slot, arrow;
+        RelicPage(IGuiHelper g) { icon = g.createDrawableItemStack(new ItemStack(Reg.MACHINE_RELICS.get(MachineRelic.DRILL).get())); slot = g.getSlotDrawable(); arrow = g.getRecipeArrow(); }
+        @Override public RecipeType<MachineRelic> getRecipeType() { return RELIC; }
+        @Override public Component getTitle() { return Component.translatable("starwrought.jei.relics"); }
+        @Override public IDrawable getIcon() { return icon; }
+        @Override public int getWidth() { return 176; }
+        @Override public int getHeight() { return 78; }
+        @Override public void setRecipe(IRecipeLayoutBuilder b, MachineRelic r, IFocusGroup f) { b.addSlot(RecipeIngredientRole.OUTPUT, 152, 19).setBackground(slot, -1, -1).addItemStack(new ItemStack(Reg.MACHINE_RELICS.get(r).get())); }
+        @Override public void draw(MachineRelic r, IRecipeSlotsView v, GuiGraphics g, double mx, double my) {
+            var font = Minecraft.getInstance().font; whole(g, machine(r)); arrow.draw(g, 90, 19);
+            g.drawString(font, Component.translatable("starwrought.jei.relic", num(Math.round(r.work * com.daworld.starwrought.Config.relicTime() / 1200))), 2, 68, 0xFF606060, false);
         }
     }
 

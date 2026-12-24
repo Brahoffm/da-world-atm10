@@ -12,7 +12,7 @@
   },
   {
    "name": "startouched.guide.tab.2",
-   "icon": "starwrought:redstone_singularity"
+   "icon": "starwrought:light_singularity"
   }
  ],
  "chapters": [
@@ -57,7 +57,7 @@
    "id": "startouched:oru",
    "name": "startouched.guide.oru",
    "tab": 0,
-   "icon": "starwrought:cosmic_singularity",
+   "icon": "starwrought:black_hole_singularity",
    "blocks": [],
    "pages": [
     {
@@ -173,13 +173,13 @@
    "id": "startouched:awaken",
    "name": "startouched.guide.awaken",
    "tab": 1,
-   "icon": "starwrought:cosmic_singularity",
+   "icon": "starwrought:black_hole_singularity",
    "blocks": [],
    "pages": [
     {
      "text": "startouched.guide.awaken.1",
      "items": [
-      "starwrought:cosmic_singularity"
+      "starwrought:black_hole_singularity"
      ]
     },
     {
@@ -192,7 +192,7 @@
    "id": "startouched:powers",
    "name": "startouched.guide.powers",
    "tab": 2,
-   "icon": "starwrought:diamond_singularity",
+   "icon": "starwrought:matter_singularity",
    "blocks": [],
    "pages": [
     {
@@ -208,22 +208,23 @@
    "id": "startouched:powers1",
    "name": "startouched.guide.powers1",
    "tab": 2,
-   "icon": "starwrought:iron_singularity",
+   "icon": "starwrought:matter_singularity",
    "blocks": [],
    "pages": [
     {
      "text": "startouched.guide.powers1.1",
      "items": [
-      "starwrought:iron_singularity",
-      "starwrought:lapis_singularity",
-      "starwrought:quartz_singularity"
+      "starwrought:matter_singularity",
+      "starwrought:matter_singularity_1",
+      "starwrought:matter_singularity_2"
      ]
     },
     {
      "text": "startouched.guide.powers1.2",
      "items": [
-      "starwrought:silver_singularity",
-      "starwrought:diamond_singularity"
+      "starwrought:matter_singularity_3",
+      "starwrought:matter_singularity_4",
+      "starwrought:matter_singularity_5"
      ]
     }
    ],
@@ -233,22 +234,23 @@
    "id": "startouched:powers2",
    "name": "startouched.guide.powers2",
    "tab": 2,
-   "icon": "starwrought:copper_singularity",
+   "icon": "starwrought:tidal_singularity",
    "blocks": [],
    "pages": [
     {
      "text": "startouched.guide.powers2.1",
      "items": [
-      "starwrought:copper_singularity",
-      "starwrought:uranium_singularity",
-      "starwrought:stardust_singularity"
+      "starwrought:tidal_singularity",
+      "starwrought:tidal_singularity_1",
+      "starwrought:tidal_singularity_2"
      ]
     },
     {
      "text": "startouched.guide.powers2.2",
      "items": [
-      "starwrought:osmium_singularity",
-      "starwrought:coal_singularity"
+      "starwrought:tidal_singularity_3",
+      "starwrought:tidal_singularity_4",
+      "starwrought:tidal_singularity_5"
      ]
     }
    ],
@@ -258,15 +260,23 @@
    "id": "startouched:powers3",
    "name": "startouched.guide.powers3",
    "tab": 2,
-   "icon": "starwrought:zinc_singularity",
+   "icon": "starwrought:light_singularity",
    "blocks": [],
    "pages": [
     {
      "text": "startouched.guide.powers3.1",
      "items": [
-      "starwrought:zinc_singularity",
-      "starwrought:lead_singularity",
-      "starwrought:redstone_singularity"
+      "starwrought:light_singularity",
+      "starwrought:light_singularity_1",
+      "starwrought:light_singularity_2"
+     ]
+    },
+    {
+     "text": "startouched.guide.powers3.2",
+     "items": [
+      "starwrought:light_singularity_3",
+      "starwrought:light_singularity_4",
+      "starwrought:light_singularity_5"
      ]
     }
    ],
@@ -276,21 +286,23 @@
    "id": "startouched:powers4",
    "name": "startouched.guide.powers4",
    "tab": 2,
-   "icon": "starwrought:cobblestone_singularity",
+   "icon": "starwrought:living_singularity",
    "blocks": [],
    "pages": [
     {
      "text": "startouched.guide.powers4.1",
      "items": [
-      "starwrought:cobblestone_singularity",
-      "starwrought:netherite_singularity",
-      "starwrought:tin_singularity"
+      "starwrought:living_singularity",
+      "starwrought:living_singularity_1",
+      "starwrought:living_singularity_2"
      ]
     },
     {
      "text": "startouched.guide.powers4.2",
      "items": [
-      "starwrought:aluminum_singularity"
+      "starwrought:living_singularity_3",
+      "starwrought:living_singularity_4",
+      "starwrought:living_singularity_5"
      ]
     }
    ],
@@ -300,15 +312,23 @@
    "id": "startouched:powers5",
    "name": "startouched.guide.powers5",
    "tab": 2,
-   "icon": "starwrought:gold_singularity",
+   "icon": "starwrought:soul_singularity",
    "blocks": [],
    "pages": [
     {
      "text": "startouched.guide.powers5.1",
      "items": [
-      "starwrought:gold_singularity",
-      "starwrought:emerald_singularity",
-      "starwrought:nickel_singularity"
+      "starwrought:soul_singularity",
+      "starwrought:soul_singularity_1",
+      "starwrought:soul_singularity_2"
+     ]
+    },
+    {
+     "text": "startouched.guide.powers5.2",
+     "items": [
+      "starwrought:soul_singularity_3",
+      "starwrought:soul_singularity_4",
+      "starwrought:soul_singularity_5"
      ]
     }
    ],

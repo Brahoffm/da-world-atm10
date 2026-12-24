@@ -1,0 +1,16 @@
+{
+  "values": {
+    "minecraft:water": {
+      "kind": "tidal",
+      "points": 0.25
+    },
+    "minecraft:lava": {
+      "kind": "tidal",
+      "points": 2
+    },
+    "#starwrought:worth/rich": {
+      "kind": "tidal",
+      "points": 10
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "VV  K  VV",
+    "V  XaX  V",
+    " X     X ",
+    " b  h  c ",
+    "K  fEm  K",
+    " X     X ",
+    "  d X e  ",
+    "V  X X  V",
+    "VV  K  VV"
+  ],
+  "key": {
+    "V": {
+      "item": "starwrought:void_alloy"
+    },
+    "K": {
+      "item": "starwrought:star_core"
+    },
+    "X": {
+      "item": "starwrought:void_crystal"
+    },
+    "E": {
+      "item": "starwrought:rift_essence"
+    },
+    "h": {
+      "item": "starwrought:unmade_heart"
+    },
+    "f": {
+      "item": "starwrought:devourer_fang"
+    },
+    "m": {
+      "item": "starwrought:echo_mirror"
+    },
+    "a": {
+      "item": "starwrought:matter_singularity_3"
+    },
+    "b": {
+      "item": "starwrought:tidal_singularity_3"
+    },
+    "c": {
+      "item": "starwrought:light_singularity_3"
+    },
+    "d": {
+      "item": "starwrought:living_singularity_3"
+    },
+    "e": {
+      "item": "starwrought:soul_singularity_3"
+    }
+  },
+  "result": {
+    "id": "starwrought:black_hole_singularity",
+    "count": 1
+  },
+  "time": 12000,
+  "power": 833334
+}

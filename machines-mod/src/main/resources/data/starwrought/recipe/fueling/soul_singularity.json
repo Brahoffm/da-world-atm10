@@ -1,0 +1,12 @@
+{
+  "type": "starwrought:fueling",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:soul_singularity"
+      }
+    }
+  ],
+  "time": 12000,
+  "power": 1500000
+}

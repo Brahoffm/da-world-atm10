@@ -16,8 +16,14 @@ public class ForgeBE extends MultiBE {
     static final String[][] SHAPE = {
             {"FCNCF", "CLCLC", "LCLCL", "CLCLC", "FCLCF"}, {"P   P", " KKK ", " KKK ", " KKK ", "P   P"}, {"P   P", " ... ", " ... ", " ... ", "P   P"},
             {"X   X", " ... ", " ... ", " ... ", "X   X"}, {"     ", "     ", "  .  ", "     ", "     "}};
-    public ForgeBE(BlockPos p, BlockState s) { super(Reg.FORGE_BE.get(), p, s, 81, 1, 20_000_000, 400_000); }
+    public ForgeBE(BlockPos p, BlockState s) { super(Reg.FORGE_BE.get(), p, s, 81, 2, 200_000_000, 20_000_000); }
     @Override protected String[][] shape() { return SHAPE; }
+    @Override protected MachineRelic relic() { return MachineRelic.FORGE; }
+    /** from before there was a place for its relic: the runes move up by one */
+    @Override protected void loadAdditional(net.minecraft.nbt.CompoundTag t, net.minecraft.core.HolderLookup.Provider r) {
+        if (t.getCompound("items").getInt("Size") == 85) { t = t.copy(); for (var e : t.getCompound("items").getList("Items", 10)) { var s = (net.minecraft.nbt.CompoundTag) e; if (s.getInt("Slot") > 81) s.putInt("Slot", s.getInt("Slot") + 1); } }
+        super.loadAdditional(t, r);
+    }
     private ForgeRecipe now;
     public ForgeRecipe pattern() {
         List<ItemStack> l = new ArrayList<>(ins); boolean any = false;

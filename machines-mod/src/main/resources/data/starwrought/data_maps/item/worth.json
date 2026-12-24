@@ -1,0 +1,180 @@
+{
+  "values": {
+    "#c:ingots": {
+      "kind": "matter",
+      "points": 1
+    },
+    "#c:nuggets": {
+      "kind": "matter",
+      "points": 0.1
+    },
+    "#minecraft:planks": {
+      "kind": "matter",
+      "points": 0.25
+    },
+    "minecraft:stick": {
+      "kind": "matter",
+      "points": 0.25
+    },
+    "#minecraft:slabs": {
+      "kind": "matter",
+      "points": 0.5
+    },
+    "#minecraft:wooden_slabs": {
+      "kind": "matter",
+      "points": 0.1
+    },
+    "#c:glass_panes": {
+      "kind": "matter",
+      "points": 0.3
+    },
+    "#starwrought:worth/essence": {
+      "kind": "living",
+      "points": 0.1
+    },
+    "#starwrought:worth/spent_fuel": {
+      "kind": "light",
+      "points": 1000
+    },
+    "#starwrought:worth/spent_ingot": {
+      "kind": "light",
+      "points": 100
+    },
+    "minecraft:gold_ingot": {
+      "kind": "matter",
+      "points": 2
+    },
+    "starwrought:star_alloy": {
+      "kind": "matter",
+      "points": 2
+    },
+    "minecraft:quartz_block": {
+      "kind": "matter",
+      "points": 4
+    },
+    "minecraft:diamond": {
+      "kind": "matter",
+      "points": 8
+    },
+    "minecraft:emerald": {
+      "kind": "matter",
+      "points": 8
+    },
+    "starwrought:stellar_alloy": {
+      "kind": "matter",
+      "points": 10
+    },
+    "minecraft:netherite_scrap": {
+      "kind": "matter",
+      "points": 20
+    },
+    "minecraft:ancient_debris": {
+      "kind": "matter",
+      "points": 20
+    },
+    "starwrought:void_matter": {
+      "kind": "matter",
+      "points": 50
+    },
+    "minecraft:netherite_ingot": {
+      "kind": "matter",
+      "points": 100
+    },
+    "starwrought:void_alloy": {
+      "kind": "matter",
+      "points": 100
+    },
+    "starwrought:star_core": {
+      "kind": "matter",
+      "points": 200
+    },
+    "minecraft:nether_star": {
+      "kind": "matter",
+      "points": 1000
+    },
+    "starwrought:soul": {
+      "kind": "soul",
+      "points": 1
+    },
+    "starwrought:compressed_cobblestone_1": {
+      "kind": "matter",
+      "points": 8
+    },
+    "starwrought:compressed_cobblestone_2": {
+      "kind": "matter",
+      "points": 72
+    },
+    "starwrought:compressed_cobblestone_3": {
+      "kind": "matter",
+      "points": 648
+    },
+    "starwrought:compressed_cobblestone_4": {
+      "kind": "matter",
+      "points": 5832
+    },
+    "starwrought:compressed_iron_1": {
+      "kind": "matter",
+      "points": 72
+    },
+    "starwrought:compressed_iron_2": {
+      "kind": "matter",
+      "points": 648
+    },
+    "starwrought:compressed_iron_3": {
+      "kind": "matter",
+      "points": 5832
+    },
+    "starwrought:compressed_iron_4": {
+      "kind": "matter",
+      "points": 52488
+    },
+    "starwrought:compressed_copper_1": {
+      "kind": "matter",
+      "points": 72
+    },
+    "starwrought:compressed_copper_2": {
+      "kind": "matter",
+      "points": 648
+    },
+    "starwrought:compressed_copper_3": {
+      "kind": "matter",
+      "points": 5832
+    },
+    "starwrought:compressed_copper_4": {
+      "kind": "matter",
+      "points": 52488
+    },
+    "starwrought:compressed_gold_1": {
+      "kind": "matter",
+      "points": 144
+    },
+    "starwrought:compressed_gold_2": {
+      "kind": "matter",
+      "points": 1296
+    },
+    "starwrought:compressed_gold_3": {
+      "kind": "matter",
+      "points": 11664
+    },
+    "starwrought:compressed_gold_4": {
+      "kind": "matter",
+      "points": 104976
+    },
+    "starwrought:compressed_stardust_1": {
+      "kind": "matter",
+      "points": 81
+    },
+    "starwrought:compressed_stardust_2": {
+      "kind": "matter",
+      "points": 729
+    },
+    "starwrought:compressed_stardust_3": {
+      "kind": "matter",
+      "points": 6561
+    },
+    "starwrought:compressed_stardust_4": {
+      "kind": "matter",
+      "points": 59049
+    }
+  }
+}

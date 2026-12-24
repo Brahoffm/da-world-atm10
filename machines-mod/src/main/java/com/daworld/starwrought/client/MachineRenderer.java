@@ -34,7 +34,7 @@ public final class MachineRenderer<T extends MachineBE> implements BlockEntityRe
     private static ResourceLocation[] tiers(String n) { return new ResourceLocation[]{null, fx(n), fx(n + "2"), fx(n + "3")}; }
     /** the same picture in each stage's colours; the first is for stage 1 */
     static final ResourceLocation[] SIGILS = tiers("sigil"), CRYSTALS = tiers("crystal"), TRIMS = tiers("trim"), GLOWS = tiers("glow"), CASES = tiers("case"), COILS = tiers("coil");
-    static final ResourceLocation MOLTEN = fx("molten"), PORTAL = fx("portal"), VOID = fx("void"), GRID = fx("grid"), DISC = fx("disc");
+    static final ResourceLocation MOLTEN = fx("molten"), SOUL = fx("soul"), PORTAL = fx("portal"), VOID = fx("void"), GRID = fx("grid"), LUMP = fx("lump"), WHITE = fx("white"), WAVE = fx("wave"), DISC = fx("disc");
     static final ResourceLocation[][] RUNES = {null, new ResourceLocation[6], new ResourceLocation[6], new ResourceLocation[6]};
     static { for (int t = 1; t < 4; t++) for (int i = 0; i < 6; i++) RUNES[t][i] = fx((t == 1 ? "rune" : "rune" + t + "_") + i); }
     static final ResourceLocation[] RUNE = {fx("rune0"), fx("rune1"), fx("rune2"), fx("rune3"), fx("rune4"), fx("rune5")};
@@ -61,11 +61,23 @@ public final class MachineRenderer<T extends MachineBE> implements BlockEntityRe
             quad(v, new float[][]{{-x, -y, z}, {x, -y, z}, {x, -y, -z}, {-x, -y, -z}}, 0, glow ? 1 : -1, 0, l, -1);
         }
         /** a box that shines: no shading, the same from every side whichever way it's turned */
-        private void lit(ResourceLocation tex, float x, float y, float z) {
-            VertexConsumer v = b.getBuffer(RenderType.beaconBeam(tex, false)); int l = LightTexture.FULL_BRIGHT;
-            quad(v, new float[][]{{-x, -y, z}, {x, -y, z}, {x, y, z}, {-x, y, z}}, 0, 1, 0, l, -1); quad(v, new float[][]{{x, -y, -z}, {-x, -y, -z}, {-x, y, -z}, {x, y, -z}}, 0, 1, 0, l, -1);
-            quad(v, new float[][]{{x, -y, z}, {x, -y, -z}, {x, y, -z}, {x, y, z}}, 0, 1, 0, l, -1); quad(v, new float[][]{{-x, -y, -z}, {-x, -y, z}, {-x, y, z}, {-x, y, -z}}, 0, 1, 0, l, -1);
-            quad(v, new float[][]{{-x, y, z}, {x, y, z}, {x, y, -z}, {-x, y, -z}}, 0, 1, 0, l, 0xFFFFFFFF); quad(v, new float[][]{{-x, -y, -z}, {x, -y, -z}, {x, -y, z}, {-x, -y, z}}, 0, 1, 0, l, 0xFFD8D8D8);
+        private void lit(ResourceLocation tex, float x, float y, float z) { lit(tex, x, y, z, -1); }
+        private void lit(ResourceLocation tex, float x, float y, float z, int c) {
+            VertexConsumer v = b.getBuffer(RenderType.beaconBeam(tex, c >>> 24 < 255)); int l = LightTexture.FULL_BRIGHT;
+            quad(v, new float[][]{{-x, -y, z}, {x, -y, z}, {x, y, z}, {-x, y, z}}, 0, 1, 0, l, c); quad(v, new float[][]{{x, -y, -z}, {-x, -y, -z}, {-x, y, -z}, {x, y, -z}}, 0, 1, 0, l, c);
+            quad(v, new float[][]{{x, -y, z}, {x, -y, -z}, {x, y, -z}, {x, y, z}}, 0, 1, 0, l, c); quad(v, new float[][]{{-x, -y, -z}, {-x, -y, z}, {-x, y, z}, {-x, y, -z}}, 0, 1, 0, l, c);
+            quad(v, new float[][]{{-x, y, z}, {x, y, z}, {x, y, -z}, {-x, y, -z}}, 0, 1, 0, l, c); quad(v, new float[][]{{-x, -y, -z}, {x, -y, -z}, {x, -y, z}, {-x, -y, z}}, 0, 1, 0, l, c == -1 ? 0xFFD8D8D8 : c);
+        }
+        /** something round that shines in a colour, see-through if that has alpha */
+        void shine(ResourceLocation tex, float x, float y, float z, float s, int cubes, float turn, int argb) {
+            for (int i = 0; i < cubes; i++) { int k = i; at(x, y, z, () -> { p.mulPose(Axis.YP.rotationDegrees(turn + k * 31)); p.mulPose(Axis.XP.rotationDegrees(turn * .7f + k * 47)); p.mulPose(Axis.ZP.rotationDegrees(k * 29)); lit(tex, s / 2, s / 2, s / 2, argb); }); }
+        }
+        /** a ray along x */
+        void beam(float len, float w, int argb) { lit(WHITE, len / 2, w / 2, w / 2, argb); }
+        /** a ring of light, lying flat */
+        void shock(float x, float y, float z, float r, float turn, int hue, float a) {
+            at(x, y, z, () -> { p.mulPose(Axis.YP.rotationDegrees(turn)); VertexConsumer v = b.getBuffer(RenderType.beaconBeam(WAVE, true)); int c = (int) (Mth.clamp(a, 0, 1) * 255) << 24 | hue & 0xFFFFFF;
+                quad(v, new float[][]{{-r, 0, -r}, {r, 0, -r}, {r, 0, r}, {-r, 0, r}}, 0, 1, 0, LightTexture.FULL_BRIGHT, c); quad(v, new float[][]{{-r, 0, r}, {r, 0, r}, {r, 0, -r}, {-r, 0, -r}}, 0, 1, 0, LightTexture.FULL_BRIGHT, c); });
         }
         /** a coloured plate on the base, showing what a side is set to */
         void port(Port.Side s, int color) {
@@ -146,7 +158,7 @@ public final class MachineRenderer<T extends MachineBE> implements BlockEntityRe
     static void art(MachineBE m, Pen n, float t) {
         switch (m) { case SieveBE s -> sieve(s, n, t, true); case KilnBE k -> kiln(k, n, t, true); case DrillBE d -> drill(d, n, t, true); case DomeBE d -> dome(d, n, t, true);
             case CellBE c -> cell(c, n, t, true); case FuserBE f -> fuser(f, n, t, true); case SalvageBE s -> salvage(s, n, t, true); case FoundryBE f -> foundry(f, n, t, true); case CollectorBE c -> collector(c, n, t, true);
-            case PressBE r -> press(r, n, t, true); case RiftBE r -> rift(r, n, t, true); case ForgeBE f -> forge(f, n, t, true); case ReactorBE r -> reactor(r, n, t, true); default -> { } }
+            case PressBE r -> press(r, n, t, true); case LanternBE l -> lantern(l, n, t, true); case RiftBE r -> rift(r, n, t, true); case ForgeBE f -> forge(f, n, t, true); case ReactorBE r -> reactor(r, n, t, true); default -> { } }
     }
     static void sieve(SieveBE m, Pen n, float t, boolean on) {
         n.sigil(8, 13.7f, 8, 5.2f, on ? t * 3 : 0, on ? .95f : .35f);
@@ -231,12 +243,78 @@ public final class MachineRenderer<T extends MachineBE> implements BlockEntityRe
         n.ball(VOID, 8, 10.6f, 8, 4.2f + (on ? Mth.sin(t * .1f) * .3f : 0), 3, on ? t * 2 : t * .3f, false);
         n.ring(GLOWS[3], STAR, false, 8, 10.6f, 8, 5.6f, 18, .7f, .7f, 1.5f, on ? t * 5 : t * .5f); n.runes(8, 10, 8, 8.4f, 7, 2.2f, on ? t * 2 : t * .3f, on ? .9f : .35f);
     }
+    /**
+     * Its middle is three blocks behind its front. One blow of the ram: what goes in flies up from the hatches and spirals into the middle, the ram winds up, trembles, and crushes it all into one glowing lump.
+     * The lump grows and heats up as the press fills. When it's enough, one last blow makes it collapse, and it bursts: the singularity is thrown out over the front and drops into the controller.
+     */
     static void press(PressBE m, Pen n, float t, boolean on) {
-        n.tier = 3; float beat = on ? (t % 20) / 20f : 0, down = on ? beat < .3f ? beat / .3f : 1 - (beat - .3f) / .7f : 0;
-        n.sigil(8, 6.8f, 8, 5.8f, on ? t * 3 : 0, on ? 1 : .4f);
-        n.at(8, 12.4f - down * 1.2f, 8, () -> { n.box(STEEL, 5.6f, 3, 5.6f, false); n.at(0, -1.7f, 0, () -> n.box(TRIMS[3], 7.6f, .9f, 7.6f, false)); });
-        n.ball(VOID, 8, 8.4f, 8, m.matter() == null ? 1.4f : 2.4f, 2, t * 3, false);
-        if (m.matter() != null || on) n.ring(GLOWS[3], STAR, false, 8, 8.4f, 8, 3.4f, 12, .5f, .4f, 1.2f, t * 8);
+        n.tier = 3; float cz = -40, by, c = on ? t % PressBE.BLOW / PressBE.BLOW : 0, b = m.burstAge(t - Mth.floor(t)); boolean pop = b < PressBE.LAST, shut = b < PressBE.POP; float e = b - PressBE.POP, hit = PressBE.HIT;
+        // how far down the ram is: 0 up, 1 on the plate, a little below 0 when it winds up
+        float down = !on ? 0 : c < hit - .16f ? 0 : c < hit - .04f ? -.1f * ease((c - hit + .16f) / .12f) : c < hit ? Mth.lerp(sq((c - hit + .04f) / .04f), -.1f, 1) : c < hit + .1f ? 1 : 1 - ease((c - hit - .1f) / (.9f - hit)), shake = on && c > hit - .16f && c < hit ? .5f : 0;
+        if (pop) { float back = Mth.clamp((b - 45) / 15, 0, 1); down = b < 0 ? 0 : b < 5 ? -.1f * ease(b / 5) : b < 8 ? Mth.lerp(sq((b - 5) / 3), -.1f, 1) : shut ? 1 : e < 3 ? Mth.lerp(e / 3, 1, -.12f) : Mth.lerp(back, -.12f * Mth.cos((e - 3) * .5f) * (float) Math.exp(-(e - 3) * .12f), down); shake = shut && b > 8 ? .9f : b > 0 && b < 5 ? .4f : e >= 0 && e < 8 ? .8f * (1 - e / 8) : 0; }
+        float press = Math.max(0, down), ram = 71 - down * 27, sx = shake * Mth.sin(t * 7.3f), sz = shake * Mth.sin(t * 9.1f + 1); by = 46 - press * 8;
+        var most = m.most(); boolean scene = m.getLevel() == null || on && m.show().isEmpty() && m.shownDrops() == 0; float full = scene && m.empty() ? .6f : m.fullness(); if (shut) { full = Mth.lerp(ease((b + 8) / 14), full, 1); most = m.burstKind(); }
+        int hue = most == null ? 0xBA68FF : most.color;
+        n.sigil(8, 16.4f, cz, 37, on ? t : 0, on ? .95f : .4f); n.sigil(8, 32.4f, cz, 22 + press * 3, on ? -t * 2 : 0, on ? 1 : .5f);
+        for (int i = 0; i < 4; i++) { int k = i; n.at(8, 0, cz, () -> { n.p.mulPose(Axis.YP.rotationDegrees(45 + k * 90));
+            n.at(26, 56, 0, () -> n.box(STEEL, 3.4f, 48, 3.4f, false)); n.at(26, 33.5f, 0, () -> n.box(TRIMS[3], 6.4f, 3, 6.4f, false)); n.at(44, 77, 0, () -> n.box(TRIMS[3], 46, 6, 5, false)); }); }
+        n.at(8 + sx, (ram + 80) / 2, cz + sz, () -> n.box(STEEL, 12, 80 - ram, 12, false)); n.at(8, 77.5f, cz, () -> n.box(TRIMS[3], 20, 5, 20, false));
+        n.at(8 + sx, ram, cz + sz, () -> { n.box(CASES[3], 46, 5, 46, false); n.at(0, -3.4f, 0, () -> n.box(TRIMS[3], 30, 2, 30, false)); n.at(0, -4.8f, 0, () -> n.box(GLOWS[3], 22, 1, 22, true)); });
+        // the lump: dark at first, then the colour of what there is most of, white hot right after a blow and when it collapses
+        float since = on && c >= hit ? (c - hit) / (1 - hit) : on ? 1 : 1, hot = shut && b >= 0 ? Mth.clamp(b / 10, .4f, 1) : 1 - since, size = 5 + 11 * (float) Math.cbrt(full), shrink = shut && b > 8 ? Math.max(.12f, 1 - (b - 8) / 6) : pop && !shut ? Mth.clamp((e - 20) / 20, 0, 1) : 1;
+        int glow = mix(mix(0x3A2A54, hue, .25f + full * .75f), 0xFFFFFF, hot * .85f); float s = size * shrink;
+        if ((full > 0 || on || shut) && s > .1f) n.at(8, by, cz, () -> {
+            n.p.scale(1 + press * .55f, 1 - press * .62f, 1 + press * .55f); n.shine(LUMP, 0, 0, 0, s, 4, t * (on ? 2.5f : .5f), 0xFF000000 | glow); if (hot > .3f) n.shine(WHITE, 0, 0, 0, s * 1.02f, 4, t * (on ? 2.5f : .5f), (int) ((hot - .3f) * 300) << 24 | glow); n.shine(WHITE, 0, 0, 0, s * (1.22f + .05f * Mth.sin(t * .4f)), 3, -t, (int) (40 + hot * 80) << 24 | glow);
+        });
+        if (full > .5f && !pop || shut) n.at(8, by, cz, () -> { n.p.mulPose(Axis.ZP.rotationDegrees(14)); float a = shut ? 1 : (m.fullness() - .5f) * 2; n.sheet(DISC, false, 0, 0, 0, (14 + a * 14) * (.3f + .7f * shrink), t * (2 + a * 6), a); });
+        if (on && !pop) {
+            var in = scene ? DEMO : m.show(); int drops = scene ? 3 : m.shownDrops(), k = 0, all = in.size() + Integer.bitCount(drops), turns = Math.max(1, 9 / Math.max(1, all));
+            for (int r = 0; r < turns; r++) { for (var i : in) fly(n, i, 0, c, t, k++, all * turns, cz, by, press); if ((drops & 1) != 0) fly(n, null, com.daworld.starwrought.singularity.Kind.TIDAL.color, c, t, k++, all * turns, cz, by, press); if ((drops & 2) != 0) fly(n, null, com.daworld.starwrought.singularity.Kind.LIGHT.color, c, t, k++, all * turns, cz, by, press); }
+            float f = (c - hit) * PressBE.BLOW;
+            if (f >= 0 && f < 16) { n.shock(8, 34, cz, 14 + f * 4.4f, t * 3, hue, 1 - f / 16); sparks(n, 8, 36, cz, f, 14, 2.9f, 2.4f, 1.7f, mix(hue, 0xFFFFFF, .5f), 1 - f / 16); }
+        }
+        if (pop) burst(m, n, t, b, e, cz, by);
+        for (var k : com.daworld.starwrought.singularity.Kind.ALL) { float a = (t * (on ? 2.2f : .4f) + k.ordinal() * 72) * Mth.DEG_TO_RAD, q = shut && b > 8 ? 38 - (b - 8) * 1.2f : e >= 0 && e < 12 ? 31 + 7 * ease(e / 12) + 9 * Mth.sin(e / 12 * Mth.PI) : 38; item(n, KIND[k.ordinal()], 8 + q * Mth.cos(a), 58 + Mth.sin(t * .07f + k.ordinal() * 1.3f) * 3, cz + q * Mth.sin(a), k == most ? 17 : 11, t * 2); }
+        n.runes(8, 88, cz, 40, 12, 7, on ? -t : -t * .2f, on ? .95f : .4f); for (int i = 0; i < 4; i++) n.crystal(8 + (i % 2 == 0 ? -16 : 16), 102, cz + (i < 2 ? -16 : 16), 1.8f, on ? t + i * 9 : t * .3f + i * 9);
+    }
+    /** one of the things on their way in: out of the floor's edge, up and around, and into the middle, where the ram flattens it */
+    private static void fly(Pen n, net.minecraft.world.item.ItemStack s, int hue, float c, float t, int i, int all, float cz, float by, float press) {
+        float u = Mth.clamp((c - i * .22f / all) / .42f, 0, 1), gone = Mth.clamp((c - PressBE.HIT - .02f) / .05f, 0, 1); if (u <= 0 || gone >= 1) return;
+        float k = u * u * (3 - 2 * u), a = (i * 360f / all + k * 250 + t * 1.5f) * Mth.DEG_TO_RAD, q = Mth.lerp(k, 48, 11 + i % 3 * 2) * (1 + press * .5f), y = Mth.lerp(k, 18, by + (i % 5 - 2) * 2.4f * (1 - press)) + 22 * Mth.sin(u * Mth.PI), z = Math.min(1, u * 6) * Mth.lerp(k, 20, 15) * (1 - gone);
+        n.at(8 + q * Mth.cos(a), y, cz + q * Mth.sin(a), () -> { n.p.scale(1 + press * .4f, 1 - press * .8f, 1 + press * .4f); if (s != null) item(n, s, 0, 0, 0, z, t * 9 + i * 50); else n.shine(WHITE, 0, 0, 0, z * .42f, 3, t * 8 + i * 40, 0xFF000000 | hue); });
+    }
+    /** the last blow: everything is drawn in, then thrown out */
+    private static void burst(PressBE m, Pen n, float t, float b, float e, float cz, float by) {
+        int hue = m.burstKind().color, pale = mix(hue, 0xFFFFFF, .6f), step = m.burstStep();
+        if (b < 8 && m.folds() && step > 0) { var one = new net.minecraft.world.item.ItemStack(com.daworld.starwrought.Reg.KINDS.get(m.burstKind()).get(step - 1).get()); float u = Mth.clamp((b + 20) / 22, 0, 1), k = u * u;
+            for (int i = 0; i < 5; i++) { float a = (i * 72 + k * 420) * Mth.DEG_TO_RAD, q = Mth.lerp(k, 44, 5); item(n, one, 8 + q * Mth.cos(a), Mth.lerp(k, 24, by) + 16 * Mth.sin(u * Mth.PI), cz + q * Mth.sin(a), 16 * Math.min(1, u * 5) * (b > 6 ? (8 - b) / 2 : 1), t * 8); } }
+        if (b >= 0 && e < 0) for (int i = 0; i < 3; i++) { float u = (b / PressBE.POP * 2 + i / 3f) % 1; n.shock(8, by, cz, 58 * (1 - u) + 4, -t * 6, hue, u); }          // drawn in
+        if (e < 0) return;
+        if (e < 7) { float a = 1 - e / 7; n.shine(WHITE, 8, 46, cz, 8 + e * 6, 4, t * 4, (int) (a * 235) << 24 | mix(0xFFFFFF, hue, e / 9)); n.shine(WHITE, 8, 46, cz, 11 + e * 6, 6, -t * 3, (int) (a * 60) << 24 | hue); }
+        if (e < 16) { float a = 1 - e / 16; n.shock(8, 34, cz, 10 + e * 7, t * 3, pale, a); for (int i = 0; i < 2; i++) { int k = i; n.at(8, 46, cz, () -> { n.p.mulPose(Axis.ZP.rotationDegrees(k == 0 ? 38 : -38)); n.shock(0, 0, 0, 8 + e * 5.4f, -t * 4, hue, a * .85f); }); } }
+        if (e < 11) for (int i = 0; i < 12; i++) { int k = i; float a = 1 - e / 11; n.at(8, 46, cz, () -> { n.p.mulPose(Axis.YP.rotationDegrees(k * 30 + e * 2)); n.p.mulPose(Axis.ZP.rotationDegrees((k * 53) % 70 - 28)); n.at(12 + e * 3.4f, 0, 0, () -> n.beam(16 + e * 2, 1.7f * a + .2f, (int) (a * 220) << 24 | pale)); }); }
+        if (e < 24) sparks(n, 8, 46, cz, e, 26, 3.1f, 3.4f, 2.6f, pale, 1 - e / 24);
+        // the singularity: over the front, a moment in the air, then down into the controller
+        if (e < 46) { float z = e < 22 ? 0 : e < 34 ? 1 : 1 - ease((e - 34) / 12); var made = new net.minecraft.world.item.ItemStack(com.daworld.starwrought.Reg.KINDS.get(m.burstKind()).get(step).get());
+            for (int i = 6; i >= 0; i--) { float w = e - i * .9f; if (w < 0) continue; float u = Math.min(1, w / 20), fly = 1 - (1 - u) * (1 - u) * .35f - .65f * (1 - u), drop = ease((w - 34) / 12), x = 8, y = Mth.lerp(fly, 46, 40) + 78 * u * (1 - u) + (w > 20 && w < 34 ? Mth.sin((w - 20) * .45f) * 1.5f : 0), at = Mth.lerp(fly, cz, 30); y = Mth.lerp(drop, y, 9); at = Mth.lerp(drop, at, 10); float big = Mth.lerp(Math.min(1, w / 7), 10, 38) * (1 - drop * .9f);
+                if (i == 0) { item(n, made, x, y, at, big, t * 11); n.shock(x, y, at, big * .75f, t * 7, hue, .7f * (1 - drop)); }
+                else if (w < 24) n.shine(WHITE, x, y, at, big * (.34f - i * .035f), 2, t * 6 + i * 30, (150 - i * 20) << 24 | hue); }
+        }
+    }
+    /** bits thrown out in all directions, falling again */
+    private static void sparks(Pen n, float x, float y, float z, float f, int many, float out, float up, float s, int hue, float a) {
+        for (int i = 0; i < many; i++) { float g = i * 137.5f * Mth.DEG_TO_RAD, v = .55f + (i * 37 % 10) * .05f, h = y + f * up * (.4f + (i * 53 % 10) * .07f) - f * f * .13f; if (h > 17) n.shine(WHITE, x + Mth.cos(g) * (12 + f * out * v), h, z + Mth.sin(g) * (12 + f * out * v), s * (.4f + a * .6f), 1, f * 23 + i * 40, 0xFF000000 | hue); }
+    }
+    private static float ease(float u) { u = Mth.clamp(u, 0, 1); return u * u * (3 - 2 * u); }
+    private static float sq(float u) { return u * u; }
+    /** a colour between two, without alpha */
+    private static int mix(int a, int b, float u) { return net.minecraft.util.FastColor.ARGB32.lerp(Mth.clamp(u, 0, 1), 0xFF000000 | a, 0xFF000000 | b) & 0xFFFFFF; }
+    /** for JEI and the guide, where nothing is really in it */
+    private static final java.util.List<net.minecraft.world.item.ItemStack> DEMO = java.util.stream.Stream.of(Blocks.COBBLESTONE, Blocks.IRON_BLOCK, Blocks.OAK_LOG, Blocks.DIAMOND_BLOCK).map(net.minecraft.world.item.ItemStack::new).toList();
+    private static final net.minecraft.world.item.ItemStack[] KIND = java.util.Arrays.stream(com.daworld.starwrought.singularity.Kind.ALL).map(k -> new net.minecraft.world.item.ItemStack(com.daworld.starwrought.Reg.KINDS.get(k).get(0).get())).toArray(net.minecraft.world.item.ItemStack[]::new);
+    static void lantern(LanternBE m, Pen n, float t, boolean on) {
+        n.tier = 3; float up = Mth.sin(t * .07f) * .5f; n.sigil(8, 4.3f, 8, 4.6f, on ? -t * 4 : -t * .4f, on ? .9f : .35f);
+        n.ball(SOUL, 8, 8.4f + up, 8, on ? 3.2f + Mth.sin(t * .6f) * .4f : 2.4f, 3, t * (on ? 6 : 1.2f), true); n.ring(SOUL, null, false, 8, 8.4f + up, 8, 3.7f, 5, .5f, .5f, .5f, -t * (on ? 7 : 1.5f));
     }
     /** the ring stands one block behind the front */
     static void rift(RiftBE m, Pen n, float t, boolean on) {

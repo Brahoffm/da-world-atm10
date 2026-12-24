@@ -38,7 +38,7 @@ public final class StoreTests {
 
     @GameTest(template = "arena") public static void everyFileLoads(GameTestHelper h) {
         var srv = h.getLevel().getServer(); var files = srv.getResourceManager().listResources("recipe", r -> r.getNamespace().equals(Starhold.MODID)).keySet(); StringBuilder bad = new StringBuilder(); for (var f : files) { var id = f.withPath(f.getPath().substring(7, f.getPath().length() - 5)); if (srv.getRecipeManager().byKey(id).isEmpty()) bad.append(id).append(' '); }
-        check(h, bad.isEmpty(), "recipes that didn't load: " + bad); eq(h, 33, files.size(), "recipes"); var tag = BuiltInRegistries.ITEM.getTag(Reg.SINGULARITIES); check(h, tag.isPresent() && tag.get().size() == 21, "singularities " + tag.map(t -> t.size()).orElse(0));
+        check(h, bad.isEmpty(), "recipes that didn't load: " + bad); eq(h, 33, files.size(), "recipes"); var tag = BuiltInRegistries.ITEM.getTag(Reg.SINGULARITIES); check(h, tag.isPresent() && tag.get().size() == 54, "singularities " + tag.map(t -> t.size()).orElse(0));
         for (Item i : BuiltInRegistries.ITEM) if (BuiltInRegistries.ITEM.getKey(i).getNamespace().equals(Starhold.MODID)) { boolean made = srv.getRecipeManager().getRecipes().stream().anyMatch(r -> r.value().getResultItem(srv.registryAccess()).is(i)); check(h, made || i instanceof DrumItem d && d.tier != Tier.RIGSTEEL, "no way to make " + i); } h.succeed();
     }
     @GameTest(template = "arena") public static void drumHoldsOneLiquid(GameTestHelper h) {

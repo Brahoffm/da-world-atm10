@@ -1,0 +1,12 @@
+{
+  "type": "starwrought:fueling",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:tidal_singularity_5"
+      }
+    }
+  ],
+  "time": 384000,
+  "power": 146484375
+}

@@ -20,6 +20,7 @@ public class DrillBE extends MultiBE {
     public static final int FOCUS = 4;
     public DrillBE(BlockPos p, BlockState s) { super(Reg.DRILL_BE.get(), p, s, 1, 12, 100_000, 2_000); }
     @Override protected String[][] shape() { return SHAPE; }
+    @Override protected MachineRelic relic() { return MachineRelic.DRILL; }
 
     /** this dimension's recipe, or the one for everywhere else */
     public Optional<RollRecipe> ground() {

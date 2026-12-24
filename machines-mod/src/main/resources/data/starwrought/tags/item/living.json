@@ -1,0 +1,65 @@
+{
+  "values": [
+    {
+      "id": "#minecraft:logs",
+      "required": false
+    },
+    {
+      "id": "#minecraft:saplings",
+      "required": false
+    },
+    {
+      "id": "#minecraft:leaves",
+      "required": false
+    },
+    {
+      "id": "#minecraft:flowers",
+      "required": false
+    },
+    {
+      "id": "#c:crops",
+      "required": false
+    },
+    {
+      "id": "#c:seeds",
+      "required": false
+    },
+    {
+      "id": "#c:mushrooms",
+      "required": false
+    },
+    {
+      "id": "#c:foods",
+      "required": false
+    },
+    "minecraft:wheat",
+    "minecraft:wheat_seeds",
+    "minecraft:melon_seeds",
+    "minecraft:pumpkin_seeds",
+    "minecraft:beetroot_seeds",
+    "minecraft:sugar_cane",
+    "minecraft:bamboo",
+    "minecraft:cactus",
+    "minecraft:kelp",
+    "minecraft:dried_kelp",
+    "minecraft:vine",
+    "minecraft:lily_pad",
+    "minecraft:pumpkin",
+    "minecraft:melon",
+    "minecraft:nether_wart",
+    "minecraft:cocoa_beans",
+    "minecraft:brown_mushroom",
+    "minecraft:red_mushroom",
+    "minecraft:crimson_fungus",
+    "minecraft:warped_fungus",
+    "minecraft:short_grass",
+    "minecraft:fern",
+    "minecraft:moss_block",
+    "minecraft:seagrass",
+    "minecraft:sea_pickle",
+    "minecraft:weeping_vines",
+    "minecraft:twisting_vines",
+    "minecraft:egg",
+    "minecraft:honeycomb"
+  ]
+}

@@ -50,6 +50,11 @@ public class MachineBlock extends Block implements EntityBlock {
         return l.isClientSide ? (lv, p, st, be) -> { if (be instanceof MultiBE m) m.clientTick(); } : (lv, p, st, be) -> { if (be instanceof MachineBE m) m.serverTick(); };
     }
 
+    /** a bucket or tank in the hand is emptied into the press */
+    @Override protected net.minecraft.world.ItemInteractionResult useItemOn(net.minecraft.world.item.ItemStack st, BlockState s, Level l, BlockPos p, Player pl, net.minecraft.world.InteractionHand h, BlockHitResult hit) {
+        if (l.getBlockEntity(p) instanceof PressBE m && m.built() && net.neoforged.neoforge.fluids.FluidUtil.getFluidContained(st).isPresent() && (l.isClientSide || net.neoforged.neoforge.fluids.FluidUtil.interactWithFluidHandler(pl, h, m.liquid()))) return net.minecraft.world.ItemInteractionResult.sidedSuccess(l.isClientSide);
+        return super.useItemOn(st, s, l, p, pl, h, hit);
+    }
     @Override protected InteractionResult useWithoutItem(BlockState s, Level l, BlockPos p, Player pl, BlockHitResult hit) {
         if (!(l.getBlockEntity(p) instanceof MachineBE m)) return InteractionResult.PASS;
         if (m instanceof MultiBE multi && !multi.look()) {                    // not finished: show what's missing, or build it from the inventory
@@ -66,10 +71,12 @@ public class MachineBlock extends Block implements EntityBlock {
     }
     /** a Star Cell keeps its power and a Singularity Press what it holds when they are picked up */
     @Override public void appendHoverText(net.minecraft.world.item.ItemStack s, net.minecraft.world.item.Item.TooltipContext c, java.util.List<net.minecraft.network.chat.Component> out, net.minecraft.world.item.TooltipFlag f) {
-        Integer e = s.get(com.daworld.starwrought.Reg.STORED.get()); PressBE.Matter m = s.get(com.daworld.starwrought.Reg.MATTER.get());
+        Integer e = s.get(com.daworld.starwrought.Reg.STORED.get()); PressBE.Mix m = s.get(com.daworld.starwrought.Reg.MIX.get());
         if (e != null) out.add(net.minecraft.network.chat.Component.translatable("starwrought.stored", String.format("%,d", e)).withColor(0x5AE4FF));
-        if (m != null) out.add(net.minecraft.network.chat.Component.translatable("starwrought.holds", String.format("%,d", m.amount()), m.name()).withColor(0xBA68FF));
+        if (m != null) out.add(net.minecraft.network.chat.Component.translatable("starwrought.holds", String.format("%,d", m.total())).withColor(0xBA68FF));
     }
+    /** passes on what a machine shows to everyone near it */
+    @Override protected boolean triggerEvent(BlockState s, Level l, BlockPos p, int id, int n) { return l.getBlockEntity(p) instanceof MachineBE m && m.triggerEvent(id, n); }
     @Override protected boolean hasAnalogOutputSignal(BlockState s) { return true; }
     @Override protected int getAnalogOutputSignal(BlockState s, Level l, BlockPos p) { return l.getBlockEntity(p) instanceof MachineBE m ? m.signal() : 0; }
 }

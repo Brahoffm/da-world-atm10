@@ -5,6 +5,14 @@
    "required": false
   },
   {
+   "id": "starwrought:black_hole_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:black_hole_singularity_1",
+   "required": false
+  },
+  {
    "id": "starwrought:coal_singularity",
    "required": false
   },
@@ -14,6 +22,10 @@
   },
   {
    "id": "starwrought:copper_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:cosmic_black_hole",
    "required": false
   },
   {
@@ -45,6 +57,78 @@
    "required": false
   },
   {
+   "id": "starwrought:light_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:light_singularity_1",
+   "required": false
+  },
+  {
+   "id": "starwrought:light_singularity_2",
+   "required": false
+  },
+  {
+   "id": "starwrought:light_singularity_3",
+   "required": false
+  },
+  {
+   "id": "starwrought:light_singularity_4",
+   "required": false
+  },
+  {
+   "id": "starwrought:light_singularity_5",
+   "required": false
+  },
+  {
+   "id": "starwrought:living_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:living_singularity_1",
+   "required": false
+  },
+  {
+   "id": "starwrought:living_singularity_2",
+   "required": false
+  },
+  {
+   "id": "starwrought:living_singularity_3",
+   "required": false
+  },
+  {
+   "id": "starwrought:living_singularity_4",
+   "required": false
+  },
+  {
+   "id": "starwrought:living_singularity_5",
+   "required": false
+  },
+  {
+   "id": "starwrought:matter_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:matter_singularity_1",
+   "required": false
+  },
+  {
+   "id": "starwrought:matter_singularity_2",
+   "required": false
+  },
+  {
+   "id": "starwrought:matter_singularity_3",
+   "required": false
+  },
+  {
+   "id": "starwrought:matter_singularity_4",
+   "required": false
+  },
+  {
+   "id": "starwrought:matter_singularity_5",
+   "required": false
+  },
+  {
    "id": "starwrought:netherite_singularity",
    "required": false
   },
@@ -69,7 +153,55 @@
    "required": false
   },
   {
+   "id": "starwrought:soul_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:soul_singularity_1",
+   "required": false
+  },
+  {
+   "id": "starwrought:soul_singularity_2",
+   "required": false
+  },
+  {
+   "id": "starwrought:soul_singularity_3",
+   "required": false
+  },
+  {
+   "id": "starwrought:soul_singularity_4",
+   "required": false
+  },
+  {
+   "id": "starwrought:soul_singularity_5",
+   "required": false
+  },
+  {
    "id": "starwrought:stardust_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:tidal_singularity",
+   "required": false
+  },
+  {
+   "id": "starwrought:tidal_singularity_1",
+   "required": false
+  },
+  {
+   "id": "starwrought:tidal_singularity_2",
+   "required": false
+  },
+  {
+   "id": "starwrought:tidal_singularity_3",
+   "required": false
+  },
+  {
+   "id": "starwrought:tidal_singularity_4",
+   "required": false
+  },
+  {
+   "id": "starwrought:tidal_singularity_5",
    "required": false
   },
   {

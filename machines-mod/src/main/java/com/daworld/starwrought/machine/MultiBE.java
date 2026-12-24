@@ -66,8 +66,20 @@ public abstract class MultiBE extends MachineBE {
     }
     public List<Part> missing() { return parts().stream().filter(q -> level.isLoaded(q.pos) && !q.fits(level.getBlockState(q.pos))).toList(); }
 
+    // ---- its relic
+    private long worked;
+    protected abstract MachineRelic relic();
+    public ItemStack relicItem() { return new ItemStack(Reg.MACHINE_RELICS.get(relic()).get()); }
+    public long relicWork() { return Math.max(1, Math.round(relic().work * com.daworld.starwrought.Config.relicTime())); }
+    @Override protected void done(int ticks) { worked += ticks; relicDue(); }
+    /** a finished relic waits until there is room for it */
+    private void relicDue() { if (worked < relicWork()) return; ItemStack s = relicItem(); if (fits(s)) { put(s, 0, outs); worked -= relicWork(); level.playSound(null, worldPosition, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.BLOCKS, 1, .7f); setChanged(); } }
+    @Override protected int more(int i) { return i == 0 ? (int) Math.min(1000, worked * 1000 / relicWork()) : 0; }
+    @Override protected void saveAdditional(net.minecraft.nbt.CompoundTag t, net.minecraft.core.HolderLookup.Provider r) { super.saveAdditional(t, r); t.putLong("worked", worked); }
+    @Override protected void loadAdditional(net.minecraft.nbt.CompoundTag t, net.minecraft.core.HolderLookup.Provider r) { super.loadAdditional(t, r); worked = t.getLong("worked"); }
+
     @Override protected boolean built() { return formed; }
-    @Override protected void everyTick() { if ((level.getGameTime() + worldPosition.asLong()) % 20 == 0) look(); }
+    @Override protected void everyTick() { if ((level.getGameTime() + worldPosition.asLong()) % 20 == 0) { look(); if (formed) relicDue(); } }
     @Override public void onLoad() { super.onLoad(); if (level != null && level.isClientSide) formed = true; }
     /** checks the shape again; parts in chunks that aren't loaded count as they were */
     public boolean look() {

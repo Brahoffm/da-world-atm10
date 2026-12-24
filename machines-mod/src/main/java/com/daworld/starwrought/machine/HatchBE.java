@@ -23,6 +23,8 @@ public class HatchBE extends BlockEntity {
     public IItemHandler slots() { MultiBE m = machine(); return m == null ? null : port().items(m); }
     public net.neoforged.neoforge.energy.IEnergyStorage power() { MultiBE m = machine(); return m == null ? null : m.hatchPower(port()); }
 
+    public net.neoforged.neoforge.fluids.capability.IFluidHandler liquid() { return machine() instanceof PressBE m && port().in ? m.liquid() : null; }
+
     void serverTick() {
         MultiBE m = machine();
         if (m == null) return;

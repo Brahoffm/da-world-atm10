@@ -12,6 +12,7 @@ public class RiftBE extends MultiBE {
     static final String[][] SHAPE = {{"CLNLC", "FCCCF", "FCCCF"}, {"X   X", "P...P", "     "}, {"     ", "P...P", "     "}, {"     ", "L...L", "     "}, {"     ", " ... ", "     "}, {"     ", " ... ", "     "}};
     public RiftBE(BlockPos p, BlockState s) { super(Reg.RIFT_BE.get(), p, s, 1, 12, 5_000_000, 100_000); }
     @Override protected String[][] shape() { return SHAPE; }
+    @Override protected MachineRelic relic() { return MachineRelic.RIFT; }
     @Override protected boolean accepts(int slot, ItemStack s) { return recipe(RollRecipe.Kind.EXTRACTING, s).isPresent(); }
     @Override protected Status check() { return recipe(RollRecipe.Kind.EXTRACTING, in(0)).isEmpty() ? Status.IDLE : freeSlot() ? Status.WORKING : Status.FULL; }
     @Override protected int time() { return recipe(RollRecipe.Kind.EXTRACTING, in(0)).map(RollRecipe::time).orElse(1200); }

@@ -1,0 +1,49 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "aaabbbccc",
+    "aaabbbccc",
+    "aaabbbccc",
+    "dddHHHeee",
+    "dddHHHeee",
+    "dddHHHeee",
+    "fffhhhggg",
+    "fffhhhggg",
+    "fffhhhggg"
+  ],
+  "key": {
+    "H": {
+      "item": "starwrought:black_hole_singularity_1"
+    },
+    "a": {
+      "item": "starwrought:fallen_core"
+    },
+    "b": {
+      "item": "starwrought:eternal_seed"
+    },
+    "c": {
+      "item": "starwrought:drifter_compass"
+    },
+    "d": {
+      "item": "starwrought:undying_ember"
+    },
+    "e": {
+      "item": "starwrought:rift_shard"
+    },
+    "f": {
+      "item": "starwrought:first_spark"
+    },
+    "g": {
+      "item": "starwrought:captured_horizon"
+    },
+    "h": {
+      "item": "starwrought:folded_space"
+    }
+  },
+  "result": {
+    "id": "starwrought:cosmic_black_hole",
+    "count": 1
+  },
+  "time": 24000,
+  "power": 833334
+}

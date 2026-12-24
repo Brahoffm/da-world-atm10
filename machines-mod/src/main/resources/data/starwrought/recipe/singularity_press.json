@@ -8,25 +8,25 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "PAP",
-    "VCV",
-    "ARA"
+    "PXP",
+    "ACA",
+    "AKA"
   ],
   "key": {
     "P": {
       "item": "ironstar:hydraulic_piston"
     },
-    "A": {
-      "item": "starwrought:stellar_alloy"
+    "X": {
+      "item": "starwrought:void_crystal"
     },
-    "V": {
+    "A": {
       "item": "starwrought:void_alloy"
     },
     "C": {
-      "item": "starwrought:stellar_casing"
+      "item": "starwrought:void_casing"
     },
-    "R": {
-      "item": "starwrought:rune_circuit"
+    "K": {
+      "item": "starwrought:star_core"
     }
   },
   "result": {

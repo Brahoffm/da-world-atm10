@@ -36,9 +36,9 @@ import java.util.Optional;
  * A machine says when it can work ({@link #check}), how long and how much power that takes, and what one finished cycle does ({@link #finish}).
  */
 public abstract class MachineBE extends BlockEntity implements MenuProvider {
-    public static final int DATA = 8;
+    public static final int DATA = 8 + PressBE.MORE;
     /** why a machine is or isn't working; shown in its window */
-    public enum Status { WORKING, SLOW, IDLE, FULL, NO_POWER, NOT_BUILT }
+    public enum Status { WORKING, SLOW, IDLE, FULL, NO_POWER, NOT_BUILT, MIXED }
 
     /** energy that machines can also set and spend themselves; cables can only fill it, or on a generator only empty it */
     public final class Energy extends EnergyStorage {
@@ -68,7 +68,7 @@ public abstract class MachineBE extends BlockEntity implements MenuProvider {
     };
     public final ContainerData data = new ContainerData() {
         @Override public int get(int i) {
-            return switch (i) { case 0 -> shownProgress(); case 1 -> shownEnergy() & 0xFFFF; case 2 -> shownEnergy() >>> 16; case 3 -> status.ordinal(); case 4 -> cost() & 0xFFFF; case 5 -> cost() >>> 16; case 6 -> extra() & 0xFFFF; default -> extra() >>> 16; };
+            return switch (i) { case 0 -> shownProgress(); case 1 -> shownEnergy() & 0xFFFF; case 2 -> shownEnergy() >>> 16; case 3 -> status.ordinal(); case 4 -> cost() & 0xFFFF; case 5 -> cost() >>> 16; case 6 -> extra() & 0xFFFF; case 7 -> extra() >>> 16; default -> more(i - 8); };
         }
         @Override public void set(int i, int v) { }
         @Override public int getCount() { return DATA; }
@@ -93,6 +93,8 @@ public abstract class MachineBE extends BlockEntity implements MenuProvider {
     /** FE a tick, before runes */
     protected abstract int power();
     protected abstract void finish();
+    /** after a finished cycle, with the ticks it would have taken without runes */
+    protected void done(int ticks) { }
     protected boolean built() { return true; }
     protected boolean runsWithoutPower() { return false; }
     /** no Fortune in the kiln: more metal than went in would let players crush and smelt in circles */
@@ -106,6 +108,8 @@ public abstract class MachineBE extends BlockEntity implements MenuProvider {
     protected boolean pipeable(int slot, ItemStack s) { return true; }
     /** one more number for the window; each machine decides what it means */
     protected int extra() { return 0; }
+    /** further numbers, 16 bits each, for a window that shows more than the rest */
+    protected int more(int i) { return 0; }
     protected int shownProgress() { return (int) (progress * 1000L / Math.max(1, total())); }
     protected int shownEnergy() { return energy.getEnergyStored(); }
     /** what cables find on one face of the block */
@@ -136,7 +140,7 @@ public abstract class MachineBE extends BlockEntity implements MenuProvider {
         else if (runsWithoutPower()) { progress += 1; status = Status.SLOW; }
         else { status = Status.NO_POWER; light(false); return; }
         setChanged(); light(true);
-        if (progress >= total()) { progress = 0; finish(); dirty = true; }
+        if (progress >= total()) { int worked = time(); progress = 0; finish(); done(worked); dirty = true; }
     }
     /** turned on at once, off only a moment later, so a machine waiting on its next item doesn't flicker */
     private int off;

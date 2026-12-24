@@ -2,7 +2,7 @@
  "parent": "startouched:three_stars",
  "display": {
   "icon": {
-   "id": "starwrought:diamond_singularity"
+   "id": "starwrought:soul_singularity_3"
   },
   "title": {
    "translate": "advancement.startouched.five_stars"

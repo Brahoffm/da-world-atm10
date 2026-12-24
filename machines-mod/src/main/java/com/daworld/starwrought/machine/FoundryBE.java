@@ -17,6 +17,7 @@ public class FoundryBE extends MultiBE {
     public static final int ALLOYS = 8, SMELTS = 16, SAME = 3;
     public FoundryBE(BlockPos p, BlockState s) { super(Reg.FOUNDRY_BE.get(), p, s, 9, 12, 2_000_000, 40_000); }
     @Override protected String[][] shape() { return SHAPE; }
+    @Override protected MachineRelic relic() { return MachineRelic.FOUNDRY; }
     ItemStack smelt(ItemStack s) {
         if (s.isEmpty() || level == null) return ItemStack.EMPTY;
         SingleRecipeInput in = new SingleRecipeInput(s);

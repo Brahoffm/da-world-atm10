@@ -23,11 +23,11 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2
    - [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
-   - **Da World: Hollow Void** 1.3.0: [`dwquests-1.3.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/dwquests-1.3.0.jar) (our own mod)
-   - **Starwrought** 1.1.0: [`starwrought-1.1.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/starwrought-1.1.0.jar) (our own mod)
-   - **IronStar Industries** 0.4.1: [`ironstar-0.4.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.10/ironstar-0.4.1.jar) (our own mod)
-   - **Star Touched** 0.1.0: [`startouched-0.1.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.10/startouched-0.1.0.jar) (our own mod)
-   - **Starhold** 0.2.0: [`starhold-0.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.7/starhold-0.2.0.jar) (our own mod)
+   - **Da World: Hollow Void** 1.3.1: [`dwquests-1.3.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/dwquests-1.3.1.jar) (our own mod)
+   - **Starwrought** 1.2.0: [`starwrought-1.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starwrought-1.2.0.jar) (our own mod)
+   - **IronStar Industries** 0.4.2: [`ironstar-0.4.2.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/ironstar-0.4.2.jar) (our own mod)
+   - **Star Touched** 0.2.0: [`startouched-0.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/startouched-0.2.0.jar) (our own mod)
+   - **Starhold** 0.2.1: [`starhold-0.2.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starhold-0.2.1.jar) (our own mod)
    - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
    `kubejs/startup_scripts/dw_villagers.js`
@@ -46,7 +46,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Error says | Fix |
 | --- | --- |
 | `server send registries with unknown keys ... dwquests` | `dw_villagers.js` is missing from `kubejs/startup_scripts`, or the game was open when you added it. Check the path, then fully restart Minecraft. |
-| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `startouched`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.10 or later), or add the required mods from step 3. |
+| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `startouched`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.11 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
 ## Our own mods
@@ -85,12 +85,12 @@ One book explains them. Craft the **Da World Guide** from a book and an iron nug
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| **Da World: Hollow Void** 1.3.0 (`dwquests-1.3.0.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.9) |
+| **Da World: Hollow Void** 1.3.1 (`dwquests-1.3.1.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.11) |
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
-| **Starwrought** 1.1.0 (`starwrought-1.1.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with quests | Yes | Required (player pack v2.9) |
-| **IronStar Industries** 0.4.1 (`ironstar-0.4.1.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Da World Guide, the book about all our mods | Yes | Required (player pack v2.10) |
-| **Star Touched** 0.1.0 (`startouched-0.1.0.jar`, our own mod, source in `startouched-mod/`) | Mod – alien ships in the Shattered Belt and the End, their keeper Oru, and the Rift Forge, which fuses weapons with singularities | Yes | Required (player pack v2.10) |
-| **Starhold** 0.2.0 (`starhold-0.2.0.jar`, our own mod, source in `starhold-mod/`) | Mod – storage and transport: four self-building silos, drums, shuttle docks and conveyors in five speeds | Yes | Required (player pack v2.8) |
+| **Starwrought** 1.2.0 (`starwrought-1.2.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with quests | Yes | Required (player pack v2.11) |
+| **IronStar Industries** 0.4.2 (`ironstar-0.4.2.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Da World Guide, the book about all our mods | Yes | Required (player pack v2.11) |
+| **Star Touched** 0.2.0 (`startouched-0.2.0.jar`, our own mod, source in `startouched-mod/`) | Mod – alien ships in the Shattered Belt and the End, their keeper Oru, and the Rift Forge, which fuses weapons with singularities | Yes | Required (player pack v2.11) |
+| **Starhold** 0.2.1 (`starhold-0.2.1.jar`, our own mod, source in `starhold-mod/`) | Mod – storage and transport: four self-building silos, drums, shuttle docks and conveyors in five speeds | Yes | Required (player pack v2.11) |
 | **Da World: Join Fix** 1.0.0 (`dwnetfix-1.0.0.jar`, our own mod, source in `netfix-mod/`) | Mod – splits join data that is over Minecraft's 2 MB limit, which dropped players with "Packet too large" | Yes | Not needed (server only) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
@@ -210,7 +210,7 @@ To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancym
 
 ### IronStar Industries
 
-Our own resource mod, from the first scan to three giant machines. You need it to join; the player pack (v2.10 or later) installs it.
+Our own resource mod, from the first scan to three giant machines. You need it to join; the player pack (v2.11 or later) installs it.
 
 - **Starting out:** scan chunks for what lies below, find Seep, and use it to turn iron into the mod's first own metal.
 - **Mid game:** drills, separators, generators, circuits, conveyors and survey stations, then reactors and Sunmelt, a lava far hotter than lava.
@@ -222,12 +222,12 @@ The Da World Guide has 59 illustrated chapters on it, from the first hour to the
 
 ### Star Touched
 
-Our own mod for the weapons you already have. You need it to join; the player pack (v2.10 or later) installs it.
+Our own mod for the weapons you already have. You need it to join; the player pack (v2.11 or later) installs it.
 
 - **The ships:** alien ships, torn out of the void, hang in the Shattered Belt and over the outer End, in areas nobody has visited yet. A Rift Compass leads you to one and takes you aboard.
 - **Oru:** the keeper, last of the Sereth. Oru tells you about the ship, gives you tasks and has a use for your spare finds.
-- **The Rift Forge:** the black hole aboard fuses a sword, axe, bow or other weapon with a singularity. Each star adds damage and a power, up to five stars, and the singularity used most decides how the weapon glows. There is a power for each of 20 singularities, such as Arc, Midas and Starfall.
-- **Awakening:** at five stars, Oru awakens the weapon with a Cosmic Singularity. An awakened weapon can open a black hole of its own.
+- **The Rift Forge:** the black hole aboard fuses a sword, axe, bow or other weapon with a singularity. Each star adds damage and a power, up to five stars. Each of the five kinds of singularity offers four powers, such as Arc, Midas and Starfall. You pick one, and it's stronger the more often the singularity was stepped up. The power you picked most decides how the weapon glows.
+- **Awakening:** at five stars, Oru awakens the weapon with a Black Hole. An awakened weapon can open a black hole of its own.
 
 The later stars need metals from IronStar Industries, Void Ingots and a relic from a Rift boss. The Da World Guide has 13 chapters on it, and the quest book a chapter of its own.
 
@@ -235,7 +235,7 @@ The later stars need metals from IronStar Industries, Void Ingots and a relic fr
 
 ### Starhold
 
-Our own storage and transport mod, for the liquids, gases and singularities of IronStar and Starwrought. You need it to join; the player pack (v2.9 or later) installs it.
+Our own storage and transport mod, for the liquids, gases and singularities of IronStar and Starwrought. You need it to join; the player pack (v2.11 or later) installs it.
 
 - **Silos:** place a Silo Controller, pick plain, gas, hot or cold and bring the parts; it builds itself on 11 by 11 blocks. They hold 125,000 to 500,000 buckets, four times that with a Stellar Upgrade Kit.
 - **Shuttle docks:** link docks with a Dock Key and shuttles fly items, liquids, gas and power between them. Flight chips set how far.
@@ -246,14 +246,14 @@ Our own storage and transport mod, for the liquids, gases and singularities of I
 
 ### Starwrought
 
-Our own machines mod, part tech and part magic. You need it to join; the player pack (v2.3 or later) installs it.
+Our own machines mod, part tech and part magic. You need it to join; the player pack (v2.11 or later) installs it.
 
 - **Starting out:** the Star Sieve shakes ores and Stardust out of cobblestone, gravel or sand. Then come the Solar Kiln, the Meteor Drill (different finds in the Overworld, the Nether and the End) and the Biodome.
 - **Mid game:** the Alloy Fuser, Star Cell, Star Foundry and Salvage Beacon.
-- **Very late game:** the Void Collector, Singularity Press, Rift Extractor, Hollow Reactor and Star Forge, 20 singularities, and cosmic tools and armor. The Hollow Rift's three bosses drop relics for it.
+- **Very late game:** the Void Collector, Singularity Press, Soul Lantern, Rift Extractor, Hollow Reactor and Star Forge, singularities up to the Cosmic Black Hole, and cosmic tools and armor. The Hollow Rift's three bosses drop relics for it.
 - **Built with IronStar parts:** from the Meteor Drill on, the bigger machines need drill heads, circuits, pistons and cells from IronStar Industries. In return, the controllers of its three giants need Starwrought alloys.
 
-The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Da World Guide explains everything in order, and JEI shows the whole machine on its recipe pages. The quest book has a section of its own for our mods, Da World Inc.: 38 quests for Starwrought, and chapters for IronStar Industries, Starhold, Hollow Void and Star Touched. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
+The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Da World Guide explains everything in order, and JEI shows the whole machine on its recipe pages. The quest book has a section of its own for our mods, Da World Inc.: 52 quests for Starwrought, and chapters for IronStar Industries, Starhold, Hollow Void and Star Touched. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
 
 The first machines: the Star Sieve, Solar Kiln, Meteor Drill and Biodome.
 
@@ -262,6 +262,22 @@ The first machines: the Star Sieve, Solar Kiln, Meteor Drill and Biodome.
 Mid game and later:
 
 ![The later machines](images/starwrought.png)
+
+#### Singularities
+
+They're made of whatever you put in, not of one material. The Singularity Press, 7 by 7 blocks, pulls your ingredients in, crushes them, and throws out a singularity after 128,000 points.
+
+![The Singularity Press crushing its ingredients and bursting out a singularity](images/singularity_press.gif)
+
+- **Five kinds:** Matter from blocks and items, Tidal from liquids, Light from power and spent fuel, Living from plants and food, Soul from mobs. Whatever makes up 51% of the points decides which one you get.
+- **Any farm counts:** pipes, cables and tanks from other mods go into the press's Rune Hatches. A Soul Lantern near a mob farm gathers the souls.
+- **Five steps:** five of a step make one of the next, from 1x to 5x. A 5x holds 400 million points.
+- **The Black Hole:** all five kinds, stepped up and forged together with relics of the Hollow Rift's bosses. Five of them make a Black Hole 1x.
+- **The Cosmic Black Hole:** the last thing to make. It takes nine Black Holes 1x and nine of the relic each big machine makes as it works.
+
+Singularities from before still work, but no more of them can be made. A press that was already placed waits until the rest of it is built, and keeps what's inside.
+
+![Every singularity, the relics and the Cosmic Black Hole](images/singularities.png)
 
 The guide book, the Star Forge, cosmic armor and the quests:
 

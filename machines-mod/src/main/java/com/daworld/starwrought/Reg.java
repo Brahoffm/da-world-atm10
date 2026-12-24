@@ -5,6 +5,8 @@ import com.daworld.starwrought.gear.Gear;
 import com.daworld.starwrought.recipe.ForgeRecipe;
 import com.daworld.starwrought.recipe.MakeRecipe;
 import com.daworld.starwrought.recipe.RollRecipe;
+import com.daworld.starwrought.singularity.Kind;
+import com.daworld.starwrought.singularity.SingularityItem;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -86,7 +88,7 @@ public final class Reg {
     private static DeferredBlock<MachineBlock> single(String id, java.util.function.BiFunction<BlockPos, BlockState, ? extends MachineBE> f, int tier) { return block(id, () -> new MachineBlock(metal().noOcclusion().lightLevel(Reg::lit), f, Shapes.block(), tier)); }
     private static DeferredBlock<MachineBlock> multi(String id, java.util.function.BiFunction<BlockPos, BlockState, ? extends MachineBE> f, int tier) { return block(id, () -> new MachineBlock(metal().lightLevel(Reg::lit), f, Shapes.block(), tier)); }
     public static final DeferredBlock<MachineBlock> CELL = single("star_cell", CellBE::new, 2), FUSER = single("alloy_fuser", FuserBE::new, 2), SALVAGE = multi("salvage_beacon", SalvageBE::new, 2), FOUNDRY = multi("star_foundry", FoundryBE::new, 2);
-    public static final DeferredBlock<MachineBlock> COLLECTOR = single("void_collector", CollectorBE::new, 3), PRESS = single("singularity_press", PressBE::new, 3), RIFT = multi("rift_extractor", RiftBE::new, 3), FORGE = multi("star_forge", ForgeBE::new, 3), REACTOR = multi("hollow_reactor", ReactorBE::new, 3);
+    public static final DeferredBlock<MachineBlock> COLLECTOR = single("void_collector", CollectorBE::new, 3), PRESS = multi("singularity_press", PressBE::new, 3), LANTERN = single("soul_lantern", LanternBE::new, 3), RIFT = multi("rift_extractor", RiftBE::new, 3), FORGE = multi("star_forge", ForgeBE::new, 3), REACTOR = multi("hollow_reactor", ReactorBE::new, 3);
     // ---- our own compressed blocks: tier 1 is 8 of the block bound with a Stardust, each tier after it 9 of the one before. A new material is one more word here and in tools/machines_art.py
     public static final int TIERS = 4;
     public static final DeferredBlock<Block> STARDUST_BLOCK = block("stardust_block", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).strength(1.5f).sound(SoundType.AMETHYST).lightLevel(s -> 9)));
@@ -105,11 +107,25 @@ public final class Reg {
     // ---- parts, late materials, and what the Rift's bosses leave behind
     public static final DeferredItem<Item> STELLAR = ITEMS.registerSimpleItem("stellar_alloy"), CIRCUIT = ITEMS.registerSimpleItem("rune_circuit"), CORE = ITEMS.registerSimpleItem("star_core"), MATTER_ITEM = ITEMS.registerSimpleItem("void_matter"), VOID_ALLOY = ITEMS.registerSimpleItem("void_alloy");
     private static DeferredItem<Item> relic(String id) { return ITEMS.registerSimpleItem(id, new Item.Properties().rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant()); }
+    private static DeferredItem<Item> tipped(String id, int most) { return ITEMS.registerItem(id, p -> new Item(p) {
+        @Override public void appendHoverText(net.minecraft.world.item.ItemStack s, TooltipContext c, java.util.List<net.minecraft.network.chat.Component> out, net.minecraft.world.item.TooltipFlag f) { out.add(net.minecraft.network.chat.Component.translatable(getDescriptionId() + ".tip").withColor(0x9AA0BC)); }
+    }, new Item.Properties().rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant().stacksTo(most)); }
     public static final DeferredItem<Item> HEART = relic("unmade_heart"), FANG = relic("devourer_fang"), MIRROR = relic("echo_mirror"), ESSENCE = relic("rift_essence");
-    /** a new one is one more word here, and a colour and a recipe in tools/machines_art.py */
+    /** one soul: what a Soul Lantern catches, and a point of Soul in the press */
+    public static final DeferredItem<Item> SOUL = ITEMS.registerSimpleItem("soul", new Item.Properties().rarity(net.minecraft.world.item.Rarity.UNCOMMON));
+    private static DeferredItem<SingularityItem> singularity(String id, Kind k, int step) { return ITEMS.registerItem(id, p -> new SingularityItem(p, k, step), new Item.Properties().rarity(k != null && step > 2 ? net.minecraft.world.item.Rarity.EPIC : net.minecraft.world.item.Rarity.RARE).fireResistant()); }
+    /** the five kinds, each plain and from 1x to 5x */
+    public static final Map<Kind, java.util.List<DeferredItem<SingularityItem>>> KINDS = new EnumMap<>(Kind.class);
+    static { for (Kind k : Kind.ALL) { java.util.List<DeferredItem<SingularityItem>> l = new java.util.ArrayList<>(); for (int s = 0; s <= Kind.STEPS; s++) l.add(singularity(k.item(s), k, s)); KINDS.put(k, l); } }
+    public static final DeferredItem<Item> BLACK_HOLE = relic("black_hole_singularity"), BLACK_HOLE_1 = relic("black_hole_singularity_1");
+    /** the last thing there is to make */
+    public static final DeferredItem<Item> COSMIC_HOLE = tipped("cosmic_black_hole", 1);
+    public static final Map<MachineRelic, DeferredItem<Item>> MACHINE_RELICS = new EnumMap<>(MachineRelic.class);
+    static { for (MachineRelic r : MachineRelic.values()) MACHINE_RELICS.put(r, tipped(r.id, 64)); }
+    /** the twenty from before: what players have still works, but they can't be made any more */
     public static final String[] SINGULARITIES = {"cobblestone", "coal", "copper", "iron", "gold", "redstone", "lapis", "quartz", "diamond", "emerald", "netherite", "stardust", "osmium", "tin", "lead", "uranium", "zinc", "aluminum", "nickel", "silver"};
-    public static final Map<String, DeferredItem<Item>> SINGULARITY = new java.util.LinkedHashMap<>();
-    static { for (String s : SINGULARITIES) SINGULARITY.put(s, ITEMS.registerSimpleItem(s + "_singularity", new Item.Properties().rarity(net.minecraft.world.item.Rarity.RARE).fireResistant())); }
+    public static final Map<String, DeferredItem<SingularityItem>> SINGULARITY = new java.util.LinkedHashMap<>();
+    static { for (String s : SINGULARITIES) SINGULARITY.put(s, singularity(s + "_singularity", null, 0)); }
     public static final DeferredItem<Item> COSMIC = relic("cosmic_singularity");
     static final DeferredRegister<net.minecraft.world.item.ArmorMaterial> ARMOR = DeferredRegister.create(Registries.ARMOR_MATERIAL, Starwrought.MODID);
     static final DeferredHolder<net.minecraft.world.item.ArmorMaterial, net.minecraft.world.item.ArmorMaterial> COSMIC_ARMOR = ARMOR.register("cosmic", Gear::material);
@@ -132,6 +148,7 @@ public final class Reg {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FoundryBE>> FOUNDRY_BE = be("star_foundry", FoundryBE::new, FOUNDRY);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CollectorBE>> COLLECTOR_BE = be("void_collector", CollectorBE::new, COLLECTOR);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PressBE>> PRESS_BE = be("singularity_press", PressBE::new, PRESS);
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<LanternBE>> LANTERN_BE = be("soul_lantern", LanternBE::new, LANTERN);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<RiftBE>> RIFT_BE = be("rift_extractor", RiftBE::new, RIFT);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ForgeBE>> FORGE_BE = be("star_forge", ForgeBE::new, FORGE);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ReactorBE>> REACTOR_BE = be("hollow_reactor", ReactorBE::new, REACTOR);
@@ -141,6 +158,8 @@ public final class Reg {
     /** the power in a Star Cell that was picked up, and what a Singularity Press held */
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> STORED = DATA.registerComponentType("stored", b -> b.persistent(com.mojang.serialization.Codec.INT).networkSynchronized(net.minecraft.network.codec.ByteBufCodecs.VAR_INT));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<PressBE.Matter>> MATTER = DATA.registerComponentType("matter", b -> b.persistent(PressBE.Matter.CODEC).networkSynchronized(PressBE.Matter.STREAM));
+
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<PressBE.Mix>> MIX = DATA.registerComponentType("mix", b -> b.persistent(PressBE.Mix.CODEC).networkSynchronized(PressBE.Mix.STREAM));
 
     public static final DeferredHolder<MenuType<?>, MenuType<MachineMenu>> MENU = MENUS.register("machine", () -> IMenuTypeExtension.create((id, inv, buf) -> {
         BlockPos at = buf.readBlockPos();
@@ -164,13 +183,14 @@ public final class Reg {
             SERIALIZER.put(k, SERIALIZERS.register(k.id, () -> new RollRecipe.Serializer(k)));
         }
         TABS.register("machines", () -> CreativeModeTab.builder().title(Component.translatable("itemGroup.starwrought")).icon(() -> SIEVE.toStack())
-                .displayItems((p, out) -> ITEMS.getEntries().forEach(i -> { if (i != GUIDE || !net.neoforged.fml.ModList.get().isLoaded("ironstar")) out.accept(i.get()); })).build());
+                .displayItems((p, out) -> ITEMS.getEntries().forEach(i -> { if (i.get() instanceof SingularityItem s && s.kind == null || i == COSMIC) return; if (i != GUIDE || !net.neoforged.fml.ModList.get().isLoaded("ironstar")) out.accept(i.get()); })).build());
     }
 
     static void register(IEventBus bus) {
         BLOCKS.register(bus); ITEMS.register(bus); BES.register(bus); MENUS.register(bus); TYPES.register(bus); SERIALIZERS.register(bus); DATA.register(bus); ARMOR.register(bus); TABS.register(bus);
         bus.addListener((RegisterCapabilitiesEvent e) -> {
-            for (var t : java.util.List.of(SIEVE_BE, KILN_BE, DRILL_BE, DOME_BE, CELL_BE, FUSER_BE, SALVAGE_BE, FOUNDRY_BE, COLLECTOR_BE, PRESS_BE, RIFT_BE, FORGE_BE, REACTOR_BE)) machine(e, t.get());
+            for (var t : java.util.List.of(SIEVE_BE, KILN_BE, DRILL_BE, DOME_BE, CELL_BE, FUSER_BE, SALVAGE_BE, FOUNDRY_BE, COLLECTOR_BE, PRESS_BE, LANTERN_BE, RIFT_BE, FORGE_BE, REACTOR_BE)) machine(e, t.get());
+            e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, HATCH_BE.get(), (h, side) -> h.liquid());
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, HATCH_BE.get(), (h, side) -> h.slots());
             e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, HATCH_BE.get(), (h, side) -> h.power());
         });

@@ -80,7 +80,7 @@
 		}
 		{
 			dependencies: ["561D64C44D9D5EA7" "55C26AEF5BCA0759"]
-			icon: { id: "starwrought:copper_singularity" }
+			icon: { id: "starwrought:light_singularity" }
 			id: "7B4E6BC67D3AAD73"
 			rewards: [
 				{ count: 4, id: "329761608ABEDC39", item: { count: 1, id: "starwrought:void_matter" }, type: "item" }
@@ -96,7 +96,7 @@
 		}
 		{
 			dependencies: ["7B4E6BC67D3AAD73"]
-			icon: { id: "starwrought:stardust_singularity" }
+			icon: { id: "starwrought:matter_singularity_1" }
 			id: "7394A428C89F802E"
 			rewards: [
 				{ count: 2, id: "33CC2DBC8AF80280", item: { count: 1, id: "starwrought:void_crystal" }, type: "item" }
@@ -122,7 +122,7 @@
 		}
 		{
 			dependencies: ["7394A428C89F802E" "372EA42F031B68EB"]
-			icon: { id: "starwrought:diamond_singularity" }
+			icon: { id: "starwrought:soul_singularity_3" }
 			id: "35576776CA3C07E3"
 			rewards: [
 				{ count: 1, id: "5A689A05F52D5D8D", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
@@ -138,7 +138,7 @@
 		}
 		{
 			dependencies: ["35576776CA3C07E3"]
-			icon: { id: "starwrought:cosmic_singularity" }
+			icon: { id: "starwrought:black_hole_singularity" }
 			id: "3C9AB8A788EC6F9D"
 			rewards: [
 				{ count: 2, id: "773BD09376903A98", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }

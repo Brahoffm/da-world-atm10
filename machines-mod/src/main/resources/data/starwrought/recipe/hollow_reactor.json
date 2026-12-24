@@ -8,16 +8,16 @@
   ],
   "key": {
     "I": {
-      "item": "starwrought:iron_singularity"
+      "item": "starwrought:matter_singularity"
     },
     "G": {
-      "item": "starwrought:gold_singularity"
+      "item": "starwrought:tidal_singularity"
     },
     "R": {
-      "item": "starwrought:redstone_singularity"
+      "item": "starwrought:light_singularity"
     },
     "D": {
-      "item": "starwrought:diamond_singularity"
+      "item": "starwrought:living_singularity"
     },
     "E": {
       "item": "starwrought:rift_essence"

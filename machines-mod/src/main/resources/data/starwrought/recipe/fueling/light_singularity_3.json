@@ -1,0 +1,12 @@
+{
+  "type": "starwrought:fueling",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:light_singularity_3"
+      }
+    }
+  ],
+  "time": 19200,
+  "power": 3250000
+}

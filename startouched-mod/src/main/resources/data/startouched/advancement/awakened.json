@@ -2,7 +2,7 @@
  "parent": "startouched:five_stars",
  "display": {
   "icon": {
-   "id": "starwrought:cosmic_singularity"
+   "id": "starwrought:black_hole_singularity"
   },
   "title": {
    "translate": "advancement.startouched.awakened"

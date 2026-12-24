@@ -1,0 +1,23 @@
+{
+  "values": {
+    "#c:bosses": 400,
+    "#starwrought:rift_bosses": 2000,
+    "minecraft:slime": 1,
+    "minecraft:magma_cube": 1,
+    "minecraft:silverfish": 1,
+    "minecraft:endermite": 1,
+    "minecraft:vex": 1,
+    "minecraft:bat": 1,
+    "minecraft:cod": 1,
+    "minecraft:salmon": 1,
+    "minecraft:tropical_fish": 1,
+    "minecraft:evoker": 20,
+    "minecraft:piglin_brute": 20,
+    "minecraft:ravager": 40,
+    "minecraft:iron_golem": 40,
+    "minecraft:elder_guardian": 200,
+    "minecraft:warden": 500,
+    "minecraft:wither": 1000,
+    "minecraft:ender_dragon": 2000
+  }
+}

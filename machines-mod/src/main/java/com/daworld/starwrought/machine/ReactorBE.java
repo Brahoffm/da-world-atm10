@@ -21,8 +21,9 @@ public class ReactorBE extends MultiBE {
     /** ticks from cold to full strength, and the part of its power it makes cold */
     public static final int WARM = 2400; public static final float COLD = .25f;
     private int left, full, rate, heat;
-    public ReactorBE(BlockPos p, BlockState s) { super(Reg.REACTOR_BE.get(), p, s, 4, 0, 1_000_000_000, 0); }
+    public ReactorBE(BlockPos p, BlockState s) { super(Reg.REACTOR_BE.get(), p, s, 4, 1, 1_000_000_000, 0); }
     @Override protected String[][] shape() { return SHAPE; }
+    @Override protected MachineRelic relic() { return MachineRelic.REACTOR; }
     MakeRecipe fuel(ItemStack s) { if (!s.isEmpty()) for (MakeRecipe r : makes(MakeRecipe.Kind.FUELING)) if (r.worth(s) > 0) return r; return null; }
     @Override protected boolean accepts(int slot, ItemStack s) { return fuel(s) != null; }
     @Override protected Status check() { return Status.IDLE; }
@@ -46,7 +47,7 @@ public class ReactorBE extends MultiBE {
             if (r != null) { items.extractItem(k, 1, false); left = this.full = r.time(); rate = r.power(); break; }
         }
         status = full ? Status.FULL : left > 0 ? Status.WORKING : Status.IDLE;
-        if (status == Status.WORKING) { heat = Math.min(WARM, heat + 1); energy.add(made()); left--; setChanged(); }
+        if (status == Status.WORKING) { heat = Math.min(WARM, heat + 1); energy.add(made()); left--; done(1); setChanged(); }
         else if (heat > 0) { heat = Math.max(0, heat - 4); setChanged(); }
         light(status == Status.WORKING);
     }

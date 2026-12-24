@@ -22,6 +22,7 @@ public class SalvageBE extends MultiBE {
     public static final int REACH = 16, HIGH = 8, AGE = 40, BATCH = 24;
     public SalvageBE(BlockPos p, BlockState s) { super(Reg.SALVAGE_BE.get(), p, s, 9, 16, 400_000, 8_000); }
     @Override protected String[][] shape() { return SHAPE; }
+    @Override protected MachineRelic relic() { return MachineRelic.SALVAGE; }
     private BlockPos middle() { return worldPosition.relative(front().getOpposite()); }
     @Override protected boolean accepts(int slot, ItemStack s) { return true; }
     @Override protected boolean pipeable(int slot, ItemStack s) { return false; }

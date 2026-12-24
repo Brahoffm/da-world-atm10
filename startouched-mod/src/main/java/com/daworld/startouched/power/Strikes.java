@@ -37,7 +37,7 @@ import java.util.*;
 /** What star-touched weapons do in a fight. Everything beyond the hit itself strikes monsters only: never players, pets or villagers. */
 public final class Strikes {
     /** what is going on around one player */
-    private static final class State { boolean crit, strong = true; int fast, hits; long fastUntil, shellUntil, areaAt, holeAt; int shell; }
+    private static final class State { boolean crit, strong = true; int fast, hits; long fastUntil, shellUntil, areaAt, holeAt; double shell; }
     private record Cloud(ServerLevel level, Vec3 at, double r, long until, float damage, UUID owner) { }
     private static final class Rust { int n; long until; }
     private static final Map<UUID, State> STATES = new HashMap<>(); private static final List<Cloud> CLOUDS = new ArrayList<>(); private static final Map<LivingEntity, Rust> RUST = new WeakHashMap<>();
@@ -51,25 +51,25 @@ public final class Strikes {
         var bus = NeoForge.EVENT_BUS;
         bus.addListener(EventPriority.LOWEST, Strikes::attributes); bus.addListener(Strikes::luck); bus.addListener((AttackEntityEvent e) -> { if (!e.getEntity().level().isClientSide) { State s = state(e.getEntity()); s.strong = e.getEntity().getAttackStrengthScale(.5f) > .8f; s.crit = false; } });
         bus.addListener(EventPriority.LOW, Strikes::crit); bus.addListener(EventPriority.LOW, Strikes::incoming); bus.addListener(Strikes::hit); bus.addListener(Strikes::killed); bus.addListener(Strikes::drops);
-        bus.addListener((LivingExperienceDropEvent e) -> { Touch t = e.getAttackingPlayer() == null ? null : Touch.of(e.getAttackingPlayer().getMainHandItem()); int n = t == null ? 0 : t.level(Power.GOLD); if (n > 0) e.setDroppedExperience((int) Math.round(e.getDroppedExperience() * (1 + Power.GOLD.share(n, 0)))); });
+        bus.addListener((LivingExperienceDropEvent e) -> { Touch t = e.getAttackingPlayer() == null ? null : Touch.of(e.getAttackingPlayer().getMainHandItem()); double n = t == null ? 0 : t.level(Power.GOLD); if (n > 0) e.setDroppedExperience((int) Math.round(e.getDroppedExperience() * (1 + Power.GOLD.share(n, 0)))); });
         bus.addListener(Strikes::use); bus.addListener(Strikes::draw); bus.addListener((PlayerTickEvent.Post e) -> { if (e.getEntity() instanceof ServerPlayer p) tick(p); }); bus.addListener(Strikes::world); bus.addListener(Strikes::shot);
         bus.addListener((PlayerEvent.PlayerLoggedOutEvent e) -> STATES.remove(e.getEntity().getUUID())); bus.addListener((ServerStoppedEvent e) -> { STATES.clear(); CLOUDS.clear(); RUST.clear(); });
     }
 
     // ---- the weapon's own numbers
     private static void attributes(ItemAttributeModifierEvent e) {
-        Touch t = Touch.of(e.getItemStack()); if (t == null) return; var g = EquipmentSlotGroup.MAINHAND; double hit = Touch.own(e.getModifiers(), Attributes.ATTACK_DAMAGE), pace = 4 + Touch.own(e.getModifiers(), Attributes.ATTACK_SPEED); int n;
+        Touch t = Touch.of(e.getItemStack()); if (t == null) return; var g = EquipmentSlotGroup.MAINHAND; double hit = Touch.own(e.getModifiers(), Attributes.ATTACK_DAMAGE), pace = 4 + Touch.own(e.getModifiers(), Attributes.ATTACK_SPEED); double n;
         if (hit > 0) add(e, Attributes.ATTACK_DAMAGE, (1 + hit) * StarTouched.damage(t.count(), t.awakened())); if (hit > 0 && pace > 0) add(e, Attributes.ATTACK_SPEED, pace * StarTouched.speed(t.count()));
         if ((n = t.level(Power.TIN)) > 0 && !Touch.ranged(e.getItemStack())) add(e, Attributes.ENTITY_INTERACTION_RANGE, Power.TIN.at(n, 0));
         if ((n = t.level(Power.ALUMINUM)) > 0) e.addModifier(Attributes.MOVEMENT_SPEED, new AttributeModifier(ID, Power.ALUMINUM.share(n, 0), AttributeModifier.Operation.ADD_MULTIPLIED_BASE), g);
         if ((n = t.level(Power.NETHERITE)) > 0) { add(e, Attributes.ARMOR, Power.NETHERITE.at(n, 0)); add(e, Attributes.KNOCKBACK_RESISTANCE, Power.NETHERITE.at(n, 1) / 100); }
     }
     private static void add(ItemAttributeModifierEvent e, net.minecraft.core.Holder<Attribute> a, double v) { if (v != 0) e.addModifier(a, new AttributeModifier(ID, Math.round(v * 100) / 100., AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND); }
-    private static void luck(GetEnchantmentLevelEvent e) { Touch t = Touch.of(e.getStack()); int n = t == null ? 0 : t.level(Power.EMERALD); if (n > 0 && e.isTargetting(Enchantments.LOOTING)) e.getHolder(Enchantments.LOOTING).ifPresent(h -> e.getEnchantments().set(h, e.getEnchantments().getLevel(h) + n)); }
+    private static void luck(GetEnchantmentLevelEvent e) { Touch t = Touch.of(e.getStack()); double n = t == null ? 0 : t.level(Power.EMERALD); if (n > 0 && e.isTargetting(Enchantments.LOOTING)) e.getHolder(Enchantments.LOOTING).ifPresent(h -> e.getEnchantments().set(h, e.getEnchantments().getLevel(h) + (int) (n + 1e-6))); }
 
     /** Long Arm on a bow: its shots leave faster. Marked, since a shot joins a world again when it goes through a portal */
     private static void shot(EntityJoinLevelEvent e) {
-        if (e.getLevel().isClientSide || e.loadedFromDisk() || !(e.getEntity() instanceof Projectile a) || !(a.getOwner() instanceof Player) || a.getWeaponItem() == null || !Touch.ranged(a.getWeaponItem())) return; Touch t = Touch.of(a.getWeaponItem()); int n = t == null ? 0 : t.level(Power.TIN); String mark = ID.toString();
+        if (e.getLevel().isClientSide || e.loadedFromDisk() || !(e.getEntity() instanceof Projectile a) || !(a.getOwner() instanceof Player) || a.getWeaponItem() == null || !Touch.ranged(a.getWeaponItem())) return; Touch t = Touch.of(a.getWeaponItem()); double n = t == null ? 0 : t.level(Power.TIN); String mark = ID.toString();
         if (n == 0 || a.getPersistentData().getBoolean(mark)) return; a.getPersistentData().putBoolean(mark, true); a.setDeltaMovement(a.getDeltaMovement().scale(1 + Power.TIN.share(n, 1)));
     }
 
@@ -82,8 +82,8 @@ public final class Strikes {
     static DamageSource starfire(Player p) { return p.level().damageSources().source(Reg.STARFIRE, p); }
     static void strike(Player p, LivingEntity e, double damage) { if (damage <= 0 || !e.isAlive()) return; boolean was = busy; busy = true; try { e.hurt(starfire(p), (float) damage); } finally { busy = was; } }
 
-    private static double critChance(Touch t) { int n = t.level(Power.QUARTZ); return StarTouched.crit(t.count()) + (n > 0 ? Power.QUARTZ.at(n, 0) / 100 : 0); }
-    private static float critForce(Touch t) { int n = t.level(Power.QUARTZ); return n > 0 ? (float) Power.QUARTZ.share(n, 1) : 0; }
+    private static double critChance(Touch t) { double n = t.level(Power.QUARTZ); return StarTouched.crit(t.count()) + (n > 0 ? Power.QUARTZ.at(n, 0) / 100 : 0); }
+    private static float critForce(Touch t) { double n = t.level(Power.QUARTZ); return n > 0 ? (float) Power.QUARTZ.share(n, 1) : 0; }
     private static void crit(CriticalHitEvent e) {
         Player p = e.getEntity(); Touch t = Touch.of(p.getMainHandItem()); if (t == null || p.level().isClientSide) return; State s = state(p); if (!e.isCriticalHit() && s.strong && p.getRandom().nextDouble() < critChance(t)) { e.setCriticalHit(true); e.setDisableSweep(false); e.setDamageMultiplier(Math.max(1.5f, e.getDamageMultiplier())); }
         if (e.isCriticalHit()) { s.crit = true; e.setDamageMultiplier(e.getDamageMultiplier() + critForce(t)); }
@@ -91,7 +91,7 @@ public final class Strikes {
     private static void incoming(LivingIncomingDamageEvent e) {
         LivingEntity v = e.getEntity(); if (!(v.level() instanceof ServerLevel l)) return; long now = l.getGameTime();
         if (v instanceof ServerPlayer p) { State s = STATES.get(p.getUUID()); if (s != null && s.shellUntil > now) e.setAmount(e.getAmount() * (float) (1 - Math.min(.6, Power.COBBLESTONE.share(s.shell, 0)))); }
-        if (busy || !(e.getSource().getEntity() instanceof ServerPlayer p)) return; ItemStack w = weapon(e.getSource()); Touch t = Touch.of(w); if (t == null) return; double k = 1; int n;
+        if (busy || !(e.getSource().getEntity() instanceof ServerPlayer p)) return; ItemStack w = weapon(e.getSource()); Touch t = Touch.of(w); if (t == null) return; double k = 1; double n;
         if (e.getSource().getDirectEntity() instanceof Projectile) { State s = state(p); s.strong = true; k += StarTouched.damage(t.count(), t.awakened()); s.crit = p.getRandom().nextDouble() < critChance(t); if (s.crit) k *= 1.5 + critForce(t); }
         if ((n = t.level(Power.COAL)) > 0 && v.isOnFire()) k += Power.COAL.share(n, 1); if ((n = t.level(Power.IRON)) > 0) k += Power.IRON.share(n, 0) * Math.min(20, v.getArmorValue()) / 20;
         if ((n = t.level(Power.SILVER)) > 0) { if (v.getType().is(EntityTypeTags.UNDEAD)) k += Power.SILVER.share(n, 0); if (dark(l)) k += Power.SILVER.share(n, 1); } if (k != 1) e.setAmount((float) (e.getAmount() * k));
@@ -101,7 +101,7 @@ public final class Strikes {
 
     private static void hit(LivingDamageEvent.Post e) {
         LivingEntity v = e.getEntity(); if (busy || !(e.getSource().getEntity() instanceof ServerPlayer p) || p == v || !(v.level() instanceof ServerLevel l) || e.getNewDamage() <= 0) return; ItemStack w = weapon(e.getSource()); Touch t = Touch.of(w); if (t == null || !fair(v)) return;
-        State s = state(p); boolean far = e.getSource().getDirectEntity() instanceof Projectile; if (!far && !s.strong) return; long now = l.getGameTime(); float d = e.getNewDamage(); Vec3 at = v.getBoundingBox().getCenter(); int n; boolean first = s.areaAt != now; s.areaAt = now;
+        State s = state(p); boolean far = e.getSource().getDirectEntity() instanceof Projectile; if (!far && !s.strong) return; long now = l.getGameTime(); float d = e.getNewDamage(); Vec3 at = v.getBoundingBox().getCenter(); double n; boolean first = s.areaAt != now; s.areaAt = now;
         for (Power q : t.kinds()) { sparks(l, q, at, 5 + t.count(), v.getBbWidth() / 2); }
         // what each hit does to the one it lands on
         if ((n = t.level(Power.COAL)) > 0) v.igniteForSeconds((float) Power.COAL.at(n, 0));
@@ -125,14 +125,14 @@ public final class Strikes {
         Set<Entity> done = new HashSet<>(Set.of(from)); Vec3 at = from.getBoundingBox().getCenter();
         for (int k = 0; k < jumps; k++) { Vec3 a = at; LivingEntity to = foes(l, at, 5, null).stream().filter(e -> !done.contains(e)).min(Comparator.comparingDouble(e -> e.distanceToSqr(a))).orElse(null); if (to == null) return; done.add(to); Vec3 b = to.getBoundingBox().getCenter(); for (int j = 0; j <= 10; j++) { Vec3 q = a.lerp(b, j / 10.); l.sendParticles(ParticleTypes.ELECTRIC_SPARK, q.x, q.y, q.z, 1, .06, .06, .06, 0); } strike(p, to, damage); at = b; }
     }
-    private static void rust(LivingEntity v, int n, long now) { Rust r = RUST.computeIfAbsent(v, k -> new Rust()); r.n = Math.min(10, r.n + 1); r.until = now + 120; var a = v.getAttribute(Attributes.ARMOR); if (a != null) a.addOrUpdateTransientModifier(new AttributeModifier(RUSTED, -Math.min(.9, r.n * Power.ZINC.share(n, 0)), AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)); }
+    private static void rust(LivingEntity v, double n, long now) { Rust r = RUST.computeIfAbsent(v, k -> new Rust()); r.n = Math.min(10, r.n + 1); r.until = now + 120; var a = v.getAttribute(Attributes.ARMOR); if (a != null) a.addOrUpdateTransientModifier(new AttributeModifier(RUSTED, -Math.min(.9, r.n * Power.ZINC.share(n, 0)), AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)); }
     private static void cloud(ServerLevel l, ServerPlayer p, Vec3 at, double r, double damage) { CLOUDS.removeIf(c -> c.owner.equals(p.getUUID()) && c.level == l && c.at.distanceTo(at) < 1); if (CLOUDS.size() < 200) CLOUDS.add(new Cloud(l, at, r, l.getGameTime() + 80, (float) damage, p.getUUID())); }
     static void pull(LivingEntity e, Vec3 to, double force) { Vec3 d = to.subtract(e.getBoundingBox().getCenter()); if (d.lengthSqr() < .2 || e.getAttributeValue(Attributes.KNOCKBACK_RESISTANCE) >= 1) return; e.setDeltaMovement(e.getDeltaMovement().scale(.6).add(d.normalize().scale(Math.min(force, d.length() * .3)))); e.hurtMarked = true; }
 
     // ---- a kill
     private static void killed(LivingDeathEvent e) { if (e.getSource().getEntity() instanceof ServerPlayer p && e.getEntity() instanceof Enemy && Touch.of(weapon(e.getSource())) != null) Story.of(p).kill(p); }
     private static void drops(LivingDropsEvent e) {
-        if (!(e.getSource().getEntity() instanceof ServerPlayer p) || !(e.getEntity().level() instanceof ServerLevel l) || !(e.getEntity() instanceof Enemy)) return; Touch t = Touch.of(weapon(e.getSource())); if (t == null) return; int n; Vec3 at = e.getEntity().position();
+        if (!(e.getSource().getEntity() instanceof ServerPlayer p) || !(e.getEntity().level() instanceof ServerLevel l) || !(e.getEntity() instanceof Enemy)) return; Touch t = Touch.of(weapon(e.getSource())); if (t == null) return; double n; Vec3 at = e.getEntity().position();
         if ((n = t.level(Power.GOLD)) > 0 && p.getRandom().nextInt(100) < Power.GOLD.at(n, 1)) e.getDrops().add(new ItemEntity(l, at.x, at.y + .3, at.z, new ItemStack(Items.GOLD_NUGGET, 1 + p.getRandom().nextInt(3))));
         if ((n = t.level(Power.NICKEL)) > 0) { for (ItemEntity i : e.getDrops()) i.setPos(p.getX(), p.getY() + .2, p.getZ()); for (ItemEntity i : l.getEntitiesOfClass(ItemEntity.class, new AABB(at, at).inflate(Power.NICKEL.at(n, 0)), i -> !i.hasPickUpDelay())) i.teleportTo(p.getX(), p.getY() + .2, p.getZ()); }
     }

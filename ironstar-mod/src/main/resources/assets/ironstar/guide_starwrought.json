@@ -325,6 +325,12 @@
       "minecraft:iron_block"
      ],
      "text": "starwrought.guide.singularity_press.1"
+    },
+    {
+     "layers": "starwrought:singularity_press",
+     "show": [
+      "minecraft:iron_block"
+     ]
     }
    ],
    "make": [
@@ -332,17 +338,40 @@
    ]
   },
   {
-   "id": "starwrought:singularities",
-   "name": "starwrought.guide.singularities",
+   "id": "starwrought:soul_lantern",
+   "name": "starwrought.guide.soul_lantern",
    "tab": 2,
-   "icon": "starwrought:gold_singularity",
+   "icon": "starwrought:soul_lantern",
    "pages": [
     {
-     "text": "starwrought.guide.singularities.1"
+     "scene": "starwrought:soul_lantern",
+     "text": "starwrought.guide.soul_lantern.1"
     }
    ],
    "make": [
-    "starwrought:forging/cosmic_singularity"
+    "starwrought:soul_lantern"
+   ]
+  },
+  {
+   "id": "starwrought:singularities",
+   "name": "starwrought.guide.singularities",
+   "tab": 2,
+   "icon": "starwrought:light_singularity_2",
+   "pages": [
+    {
+     "text": "starwrought.guide.singularities.1"
+    },
+    {
+     "text": "starwrought.guide.singularities.2"
+    },
+    {
+     "text": "starwrought.guide.singularities.3"
+    }
+   ],
+   "make": [
+    "starwrought:forging/black_hole_singularity",
+    "starwrought:forging/black_hole_singularity_1",
+    "starwrought:forging/cosmic_black_hole"
    ]
   },
   {

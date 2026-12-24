@@ -2,21 +2,30 @@
 	chapter.76F924C7A725FD7B.title: "Starwrought"
 	quest.10B770F68FAB91D0.quest_desc: ["The Hollow Merchant sells it for 8 &6Sigils&r. Bring him what he seeks, and beat the weekly boss, to earn them."]
 	quest.10E9A4BF5C5C2EEC.quest_desc: ["Gathers dropped items within 16 blocks, and sorts them into chests."]
+	quest.115E3D451F508697.quest_desc: ["The Rift Extractor makes one after about ten extractions of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine."]
+	quest.120AC59824BEC95A.quest_desc: ["Catches the souls of all that dies within 16 blocks. Put one in your mob farm."]
 	quest.146267187A71BEB1.quest_desc: ["Shakes ores and &6Stardust&r out of cobblestone, gravel or sand. It works without power, only slower."]
 	quest.146BED1E944F4997.quest_desc: ["The &bAlloy Fuser&r melts up to three things together. It opens up everything that follows."]
 	quest.146BED1E944F4997.title: "&bMid game"
 	quest.15B18A1717DDA2BC.quest_desc: ["Grows four crops or trees at once, and keeps the seeds."]
 	quest.16DF407E7D4D9353.quest_desc: ["Digs 3 by 3 through anything."]
 	quest.175D285407EACA00.quest_desc: ["Iron, copper and two Stardust make two ingots. Nearly every early machine needs them."]
+	quest.190D61F3F95CFC2B.quest_desc: ["Made of spent fuel, or of plain power once you switch the press to it."]
 	quest.1B122676B8B4E54B.quest_desc: ["Void Matter, Stellar Alloy and netherite, fused."]
 	quest.1B75878010297C1A.quest_desc: ["Runes make a machine faster, cheaper to run or luckier. Each machine has room for three."]
 	quest.1B75878010297C1A.title: "Runes"
-	quest.311455317836DD7D.quest_desc: ["Crushes thousands of one material into a singularity. Compressed blocks count for everything in them."]
+	quest.1BC08EBC9E6A0549.quest_desc: ["The Singularity Press makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine."]
+	quest.1CB1A35443724039.quest_desc: ["Five Black Holes in one. The last recipe wants nine of these."]
+	quest.1F0627017364F8C9.quest_desc: ["Made of liquids, by pipe or by bucket."]
+	quest.311455317836DD7D.quest_desc: ["Crushes 128,000 points of almost anything into one singularity. What makes up 51% of it decides the kind. Point at an item in its window to see what it counts for."]
 	quest.36EA22A80502820B.quest_desc: ["The &dVoid Collector&r pulls Void Matter out of nothing. It is slow, so start early, and give it Speed and Fortune Runes."]
 	quest.36EA22A80502820B.title: "&dVery late game"
 	quest.3702CD5A3CA8FAA8.quest_desc: ["Turns the relics of the Rift bosses into &dRift Essence&r and more. A Nether Star works too, but rarely gives Essence."]
 	quest.39FC30B85AC90303.quest_desc: ["Swap a casing for a Rune Hatch to connect pipes and cables. Every big machine that needs power needs one."]
 	quest.3AB026721D3D5528.quest_desc: ["Everything here starts with Stardust. Keep the sieve running."]
+	quest.3CC8B43B407A6DA9.quest_desc: ["Made of the souls a Soul Lantern catches."]
+	quest.3D10C47112517EA8.quest_desc: ["Nine Black Holes 1x, and nine relics of each of the eight big machines. There is nothing beyond it."]
+	quest.3D10C47112517EA8.title: "&dCosmic Black Hole"
 	quest.3DA27903A0DC62E9.quest_desc: ["Beat &dthe Devourer&r in the Hollow Rift. Everyone who is there when it dies gets one."]
 	quest.3EE6C7A268AB7EA4.quest_desc: ["Redstone, quartz and Star Alloy, fused."]
 	quest.3F8C44607E99AB32.quest_desc: ["Beat &dthe Unmade&r in the Hollow Rift. Everyone who is there when it dies gets one."]
@@ -25,8 +34,10 @@
 	quest.554562825F1B3FA8.quest_desc: ["What is left when a boss of the Rift comes undone."]
 	quest.554922C2A3228728.quest_desc: ["Smelts and fuses in bulk."]
 	quest.5659DEE7167B5EEB.quest_desc: ["Pulls ores out of the ground without digging a hole. Each dimension gives different ones."]
-	quest.58F9C2B29328DBCC.quest_desc: ["All twenty singularities in one. The heart of all cosmic gear."]
+	quest.58A3EF8C9B478DBC.quest_desc: ["The Star Foundry makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine."]
+	quest.58F9C2B29328DBCC.quest_desc: ["All five kinds at 3x, and a relic of each Rift boss, in the Star Forge. The heart of all cosmic gear."]
 	quest.5AAC1370E72975BE.quest_desc: ["Beat &dthe Echo&r in the Hollow Rift. Everyone who is there when it dies gets one."]
+	quest.5B6E5679DCAB8DF5.quest_desc: ["The Meteor Drill makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine."]
 	quest.5B88300911993957.quest_desc: ["Craft a &6Da World Guide&r from a book and an iron nugget. Its Starwrought bookmark explains every machine, in the same order as these quests."]
 	quest.5B88300911993957.title: "&6Starting out"
 	quest.5D31295DA883F054.quest_desc: ["Big machines are built from casings, frames and lamps. Place the machine's controller and right-click it: a hologram shows what goes where."]
@@ -36,15 +47,20 @@
 	quest.5DD2F434C2E6E695.quest_desc: ["The last and strongest set of blocks."]
 	quest.5DD2F434C2E6E695.title: "Void blocks"
 	quest.5DEC98F1E20000B3.quest_desc: ["Stores 5 million FE. Put cells side by side and they act as one."]
-	quest.5DF2285E881038FF.quest_desc: ["All four pieces of cosmic armour. There is nothing left to build, only things to do with it."]
+	quest.5DF2285E881038FF.quest_desc: ["All four pieces of cosmic armour. Only one thing is left to build now."]
 	quest.5DF2285E881038FF.title: "&dStarwrought"
 	quest.5F4ADF47E8B7E63D.quest_desc: ["Calls stars down on monsters, and never on players or pets."]
 	quest.7001BF3E1E4B8F04.quest_desc: ["Forged in the Star Forge, with a Hollow Seal, two Hollow Marks and Rift Essence. The strongest metal there is."]
+	quest.70B5473915F29F94.quest_desc: ["The Hollow Reactor makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine."]
+	quest.71CB12814DB44974.quest_desc: ["The Star Forge makes one after about 50 minutes of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine."]
 	quest.7498E52DEC3F7C49.quest_desc: ["Turn Copper Casings into Stellar Casings, for the next two big machines."]
 	quest.7498E52DEC3F7C49.title: "Stellar blocks"
 	quest.7617FFF022E524C4.quest_desc: ["A tiny star that never goes out. The strongest machines are built around one."]
 	quest.77F0B3358E03D66E.quest_desc: ["Smelts four things at once, and makes some of its own power by day."]
-	quest.794A23F7CB12A4E2.quest_desc: ["One down, nineteen to go."]
+	quest.794A23F7CB12A4E2.quest_desc: ["Made of blocks and items. Five of one step make the next, from plain up to 5x."]
 	quest.794A23F7CB12A4E2.title: "The first singularity"
 	quest.7ACE20A4397B5D61.quest_desc: ["A crafting table of 9 by 9. The recipe pages show every pattern, and the + there fills it in."]
+	quest.7B0D8804F617C9B4.quest_desc: ["Made of crops, wood and food."]
+	quest.7B29020E327C6DF9.quest_desc: ["The Salvage Beacon makes one after about an hour of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine."]
+	quest.7DD3EBA3864AC086.quest_desc: ["The Biodome makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine."]
 }

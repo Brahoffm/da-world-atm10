@@ -20,28 +20,28 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.10'
+$PackVersion = '2.11'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $required = @(
-    @{ Name = 'Da World: Hollow Void 1.3.0 (the menus, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.3.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/dwquests-1.3.0.jar';
-       Sha512 = 'dd252e68ed6bcb94008c65c0bf4936ad3ac55a8857ef5b89544851867d8644a1dbf43f368a15bac8340e4abd3c157bd9565524d6ca2111219c44a009e0a33882' },
-    @{ Name = 'Starwrought 1.1.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.1.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.9/starwrought-1.1.0.jar';
-       Sha512 = 'ea848a4e3c0092df36bb05585fc4e9f8af6806ffda90eeaf4e4fb3752c8f2499f1e3de410b34fdcab8c6715002adcd876430d56d27343eeddd2e0e8155b98446' },
-    @{ Name = 'IronStar Industries 0.4.1 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.4.1.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.10/ironstar-0.4.1.jar';
-       Sha512 = '0deea1d17118fd77d190a6af3673e7ad36344f022cdf5027ff8e547d4f73de215efd3b7fe5f54763e65834cb94fc2fd9f3fd332924dd08eef72231099fefaaae' },
-    @{ Name = 'Star Touched 0.1.0 (alien ships, the Rift Forge and star-touched weapons)'; Prefix = 'startouched-'; File = 'startouched-0.1.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.10/startouched-0.1.0.jar';
-       Sha512 = '217fc9ecd081dc1d0ddbacb983f56c58432268a819eb43343fb4af706c8553ef0e2fbcbf1cf19ee971ae1e1cde50be0964a1f566f6565defb8dd5a8c6b399a90' },
-    @{ Name = 'Starhold 0.2.0 (silos, drums, shuttle docks and conveyors)'; Prefix = 'starhold-'; File = 'starhold-0.2.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.7/starhold-0.2.0.jar';
-       Sha512 = 'e512c2b96447d56003c9ce7733d505b22179fa590d79a1607995bbaca47b374ac2886c71086cd70a01ee50cca72b9c1943a8aedd3ab40399ae12ec08b5f136d1' },
+    @{ Name = 'Da World: Hollow Void 1.3.1 (the menus, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.3.1.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/dwquests-1.3.1.jar';
+       Sha512 = '61302fbbb917b45c6517f3759de1f8746d7c72f5402374c7de712e97c3fa795d850130b9781a5f476e92e0811e634fb1e97506530491e7fef63934d2d4d6daca' },
+    @{ Name = 'Starwrought 1.2.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.2.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starwrought-1.2.0.jar';
+       Sha512 = '1411f386802f9bd8e5e6553297f9f7c6b68ca94bc5114fdfdfa97703409009ddc9d0e393bb228f6437663bc81136732b6ff7e2fa08f4b1af7f3ab13d673f410f' },
+    @{ Name = 'IronStar Industries 0.4.2 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.4.2.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/ironstar-0.4.2.jar';
+       Sha512 = '656dffe308603025a037ce4a3c0760d179ddf14e3746e1d7a537ddca502339737791167c1dbd2583837df83bce69c9d3300c3ff9a4d0d8593d1d4ae0e7317442' },
+    @{ Name = 'Star Touched 0.2.0 (alien ships, the Rift Forge and star-touched weapons)'; Prefix = 'startouched-'; File = 'startouched-0.2.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/startouched-0.2.0.jar';
+       Sha512 = '1139ebc54e0fdd10640e906279cb75817ef2bbfc00761c91f6cc8a2a0e0f351901dbc8567390f48cb3d740f9885223c47d1e6a8068a8d53465ca856b883afac0' },
+    @{ Name = 'Starhold 0.2.1 (silos, drums, shuttle docks and conveyors)'; Prefix = 'starhold-'; File = 'starhold-0.2.1.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starhold-0.2.1.jar';
+       Sha512 = '8ecdaa85a76822179b987a56ced9598bac5c19ccbaacd922422645451e2f93536914fdf3736d25a7080ac1317a76a2f9b6d8414b28e8552f05d69bc68087cf2f' },
     @{ Name = 'Da World: The Vault 1.0.0 (Nyx, Orion and the banks)'; Prefix = 'dwvault-'; File = 'dwvault-1.0.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar';
        Sha512 = '28443bdd155b15be2ec1fe9b9a984d4adfce5b53d0c556a82b14237c17c67f48b565c35029b5f39d1d7db4133e1c870920adaefee3247b0d21091f720708d4f1' },

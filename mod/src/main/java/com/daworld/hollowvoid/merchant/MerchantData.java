@@ -46,8 +46,8 @@ public final class MerchantData {
                     new Req(1, "draconicevolution:chaotic_core", "Chaotic Core"),
                     new Req(1, "mekanism:pellet_antimatter", "Antimatter Pellet"),
                     new Req(1, "megacells:cell_component_256m", "256M MEGA Storage Component")),
-                    new Req(1, "starwrought:diamond_singularity", "Diamond Singularity"),
-                    new Req(1, "starwrought:stardust_singularity", "Stardust Singularity"))));
+                    new Req(1, "starwrought:matter_singularity", "Matter Singularity"),
+                    new Req(1, "starwrought:light_singularity", "Light Singularity"))));
 
     public static final Ware SEAL = new Ware("seal", 8, "Hollow Seal", "For the Void Ingot", 0);
     public static final List<Ware> SHOP = plus(List.of(

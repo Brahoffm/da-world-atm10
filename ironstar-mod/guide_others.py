@@ -25,8 +25,8 @@ def starwrought():
         sw(1, 'stellar', 'stellar_alloy', 1, 'fusing/stellar_alloy', 'fusing/rune_circuit', 'fusing/star_core', 'stellar_casing'),
         small(1, 'alloy_fuser', 'alloy_fuser', 'fusing/stellar_alloy', show=mc('gold_ingot', 'diamond') + [W + 'star_alloy']), small(1, 'star_cell', 'star_cell', 'star_glass'),
         big(1, 'salvage_beacon', 'salvage_beacon', 'sky_crystal'), big(1, 'star_foundry', 'star_foundry', 'stellar_pillar'),
-        sw(2, 'beyond', 'void_alloy', 1, 'fusing/void_alloy', 'void_casing'), small(2, 'void_collector', 'void_collector', 'void_crystal'), small(2, 'singularity_press', 'singularity_press', show=mc('iron_block')),
-        sw(2, 'singularities', 'gold_singularity', 1, 'forging/cosmic_singularity'), big(2, 'rift_extractor', 'rift_extractor', 'void_pillar', show=[W + 'unmade_heart']), big(2, 'star_forge', 'star_forge', pattern=W + 'forging/starfall_blade'),
+        sw(2, 'beyond', 'void_alloy', 1, 'fusing/void_alloy', 'void_casing'), small(2, 'void_collector', 'void_collector', 'void_crystal'), big(2, 'singularity_press', 'singularity_press', show=mc('iron_block')), small(2, 'soul_lantern', 'soul_lantern'),
+        sw(2, 'singularities', 'light_singularity_2', 3, 'forging/black_hole_singularity', 'forging/black_hole_singularity_1', 'forging/cosmic_black_hole'), big(2, 'rift_extractor', 'rift_extractor', 'void_pillar', show=[W + 'unmade_heart']), big(2, 'star_forge', 'star_forge', pattern=W + 'forging/starfall_blade'),
         big(2, 'hollow_reactor', 'hollow_reactor', show=[W + 'void_matter']), sw(2, 'cosmic', 'starfall_blade', 1, 'forging/starfall_blade', 'forging/worldbreaker', 'forging/cosmic_helmet', 'forging/cosmic_chestplate', 'forging/cosmic_leggings', 'forging/cosmic_boots')])
 
 # ================================================================ Hollow Void

@@ -14,8 +14,9 @@ public final class Starwrought {
     public static final Logger LOG = LogUtils.getLogger();
     public static ResourceLocation rl(String path) { return ResourceLocation.fromNamespaceAndPath(MODID, path); }
 
-    public Starwrought(IEventBus modBus) {
-        Reg.register(modBus);
+    public Starwrought(IEventBus modBus, net.neoforged.fml.ModContainer mod) {
+        Reg.register(modBus); mod.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, Config.SPEC);
+        com.daworld.starwrought.singularity.Worth.init(modBus); com.daworld.starwrought.singularity.Souls.init();
         net.minecraft.world.item.crafting.ShapedRecipePattern.setCraftingSize(9, 9);        // lets recipe files hold the Star Forge's big patterns
         com.daworld.starwrought.gear.Relics.init();
         if (FMLEnvironment.dist.isClient()) com.daworld.starwrought.client.ClientSetup.init(modBus);

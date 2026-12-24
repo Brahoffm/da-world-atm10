@@ -19,7 +19,7 @@
       "item": "starwrought:stellar_alloy"
     },
     "C": {
-      "item": "starwrought:cosmic_singularity"
+      "tag": "starwrought:black_holes"
     },
     "E": {
       "item": "starwrought:rift_essence"

@@ -1,0 +1,12 @@
+{
+  "type": "starwrought:fueling",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:black_hole_singularity"
+      }
+    }
+  ],
+  "time": 144000,
+  "power": 80000000
+}

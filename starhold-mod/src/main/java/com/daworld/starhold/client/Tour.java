@@ -91,7 +91,7 @@ final class Tour {
     private static void stores(ServerLevel l) {
         String[] in = {"crude_oil", "seep", "brine", "natural_gas", "crude_oil", "duskwater", "tarfire", "seep", null}; for (int k = 0; k < 9; k++) { BlockPos q = p(k % 3, k / 3, -3); face(l, q, Reg.RACK.get(), Direction.SOUTH); RackBE r = (RackBE) l.getBlockEntity(q); r.put(new ItemStack(Reg.DRUMS.get(Tier.values()[k == 6 ? 2 : k == 5 ? 1 : 0]).get())); if (in[k] != null) r.tank.fill(f(in[k], (int) (r.tank.getCapacity() * (.35f + .08f * k))), net.neoforged.neoforge.fluids.capability.IFluidHandler.FluidAction.EXECUTE); }
         String[] own = {"crude_oil", "natural_gas", "duskwater", "tarfire", "nebula_gas"}; for (Tier t : Tier.values()) drum(l, p(4 + t.ordinal() * 2 - (t.ordinal() > 9 ? 1 : 0), 0, -3), t, own[t.ordinal()], .5f + .1f * t.ordinal());
-        String[] s = {"iron", "gold", "diamond", "redstone", "emerald", "lapis"}; for (int k = 0; k < 6; k++) { BlockPos q = p(5 + k + k / 2, 0, 0); set(l, q, Reg.STAND.get()); ((StandBE) l.getBlockEntity(q)).set(i("starwrought:" + s[k] + "_singularity")); }
+        String[] s = {"matter", "tidal", "light", "living", "soul", "black_hole"}; for (int k = 0; k < 6; k++) { BlockPos q = p(5 + k + k / 2, 0, 0); set(l, q, Reg.STAND.get()); ((StandBE) l.getBlockEntity(q)).set(i("starwrought:" + s[k] + "_singularity")); }
     }
     private static void lines(ServerLevel l) {
         // row 1: chest to barrel over a wall, and to a chest up on a tower

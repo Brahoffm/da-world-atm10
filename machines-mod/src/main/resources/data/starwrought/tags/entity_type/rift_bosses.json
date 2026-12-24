@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "dwquests:unmade",
+      "required": false
+    },
+    {
+      "id": "dwquests:devourer",
+      "required": false
+    },
+    {
+      "id": "dwquests:echo",
+      "required": false
+    }
+  ]
+}

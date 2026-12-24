@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "ironstar:coremelt",
+      "required": false
+    },
+    {
+      "id": "ironstar:faultlight",
+      "required": false
+    }
+  ]
+}

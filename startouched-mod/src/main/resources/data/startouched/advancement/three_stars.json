@@ -2,7 +2,7 @@
  "parent": "startouched:first_star",
  "display": {
   "icon": {
-   "id": "starwrought:stardust_singularity"
+   "id": "starwrought:light_singularity_1"
   },
   "title": {
    "translate": "advancement.startouched.three_stars"
