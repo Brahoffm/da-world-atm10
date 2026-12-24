@@ -1,0 +1,140 @@
+{
+	chapter.726558C1EE13299B.title: "&aChapter 2&r: &5The Road to the Stars"
+	quest.1094D2791B5DF652.quest_desc: ["The more power it makes, the colder it gets. Do not let it freeze."]
+	quest.1094D2791B5DF652.title: "It Gets Colder"
+	quest.10A2486B207AEB68.quest_desc: ["A hungry block. Feed it, and it turns blocks beside it into something better."]
+	quest.10A2486B207AEB68.title: "&2Just Dire Things"
+	quest.10ABF1FB4865CFB8.quest_desc: ["It wants a Nether Star."]
+	quest.11333A876C2F1D85.quest_desc: ["Four crops or trees at once, day and night."]
+	quest.1165F386268CE17F.quest_desc: ["Coal, clay and lava."]
+	quest.1165F386268CE17F.title: "&cPowah"
+	quest.126CD88631B5DCB8.quest_desc: ["Iron, copper and Stardust. The first metal of the stars."]
+	quest.158ACF8D96B6E558.quest_desc: ["All you own, in one window."]
+	quest.167B0FD80BF4F220.quest_desc: ["Carry a bucket of it home. It changes iron."]
+	quest.167B0FD80BF4F220.title: "Something Green Down There"
+	quest.17112DA8D90E909D.quest_desc: ["Speak with Oru. Then lay a weapon and a singularity in the forge."]
+	quest.17112DA8D90E909D.title: "&dStar touched"
+	quest.17B9698710CAC3B6.quest_desc: ["Picks up all that lies around within 16 blocks. Good beside a mob farm."]
+	quest.18F3E8A374739EB0.quest_desc: ["Wheels, belts and shafts. Nothing looks better at work."]
+	quest.1A8B9C805D9FA4F4.quest_desc: ["The first of six circuits."]
+	quest.1A8B9C805D9FA4F4.title: "It Glows, So It Works"
+	quest.1B7AC3203C519683.quest_desc: ["Grow essence like wheat."]
+	quest.1CC9301D69DFFF63.quest_desc: ["Ore of it fades in your hands, so be quick or bring a canister."]
+	quest.1CC9301D69DFFF63.title: "The Dark Metal"
+	quest.1D0D9179C8FFF260.quest_desc: ["The &5Hollow Merchant&r comes every other day. &6/hollow&r says whether he is here. Bring him what he seeks. Tick this once you have met him."]
+	quest.1D0D9179C8FFF260.title: "&5A stranger at spawn"
+	quest.1DF0D7DC03F519B4.quest_desc: ["Nothing in the next chapters asks for these. They are here because they are good. Tick this to go on."]
+	quest.1DF0D7DC03F519B4.title: "&bRoads aside"
+	quest.1DF5DA5BB458029F.quest_desc: ["Holds your storage cells."]
+	quest.1E901EA2921EC8FF.quest_desc: ["Hold the Hand Scanner and look for Seep. It is green, and lies in caves and swamps."]
+	quest.1E901EA2921EC8FF.title: "Prospector"
+	quest.1FCD9B0498890794.quest_desc: ["For when a drum is far too small."]
+	quest.1FFAD0A66F2B2493.quest_desc: ["The metal of the Belt."]
+	quest.1FFAD0A66F2B2493.title: "Pieces of a World"
+	quest.3047E7644628AAE5.quest_desc: ["Where it grows, something may be listening. Chapter 3 wants the heart of what listens."]
+	quest.3047E7644628AAE5.title: "&3The Deep Dark"
+	quest.3111364E0713CC70.quest_desc: ["Draws Void Matter out of nothing. It is slow, so build it early."]
+	quest.319013C562817CA8.quest_desc: ["What the second giant is built from."]
+	quest.319013C562817CA8.title: "Light and Strong"
+	quest.32AF30D2A5966792.quest_desc: ["A reactor makes power, and waste. In Chapter 3 the waste is what you want. Cool it well."]
+	quest.33428B6BAD242431.quest_desc: ["Hotter, and with it comes the rest."]
+	quest.34A3F9D9200D430D.quest_desc: ["Bees that make metal."]
+	quest.34B5B9163615739E.quest_desc: ["Put it down, open it and pick a plan: a pump, a still and more."]
+	quest.34B5B9163615739E.title: "Pick a Plan"
+	quest.34BB05AC286E59C9.quest_desc: ["What goo makes of iron."]
+	quest.352CB382276C0A88.quest_desc: ["Puts together the fine parts."]
+	quest.35662FEF74571DEC.quest_desc: ["The first of three giants stands in deep ocean."]
+	quest.35662FEF74571DEC.title: "Out to Sea"
+	quest.356DF7730EA53096.quest_desc: ["Pitchstone cooks into Pitch Uranium, and every mod takes it as uranium."]
+	quest.356DF7730EA53096.title: "Hot Metal"
+	quest.3587206F6871589E.quest_desc: ["Makes Source Gems out of lapis or amethyst."]
+	quest.364F41D870A08034.quest_desc: ["Meteorites hide the presses you need for it."]
+	quest.379E6439CFFE4613.quest_desc: ["Ferrotite and Coke, in the Field Kiln. Tarstone gives you the Tar for the Coke."]
+	quest.379E6439CFFE4613.title: "Ready to Drill"
+	quest.38D9240C266D6F27.quest_desc: ["Within 200 blocks the compass takes you aboard."]
+	quest.38D9240C266D6F27.title: "&bNot from here"
+	quest.39109E983D0AC5C8.quest_desc: ["Rods, plates, wires and gears are made here."]
+	quest.39109E983D0AC5C8.title: "Made to Measure"
+	quest.3988E272A6D94778.quest_desc: ["The heart of a large furnace."]
+	quest.3A662DC484DAFB58.quest_desc: ["You need air out there, so make a Sealed Suit first."]
+	quest.3A662DC484DAFB58.title: "One Small Step"
+	quest.3A781E9EB5BD1B5A.quest_desc: ["Dust before ingots."]
+	quest.3A781E9EB5BD1B5A.title: "&3Oritech"
+	quest.3D8A0407B6FCA5B1.quest_desc: ["Fill the Launch Gate and step through."]
+	quest.3D8A0407B6FCA5B1.title: "The Way Is Open"
+	quest.3E8CBF5155A6E933.quest_desc: ["Void Matter, Stellar Alloy and netherite."]
+	quest.3F3C6F7CB5ED7400.quest_desc: ["Something fell from the sky here, long ago. This chapter leads from the first strange metal to the &6Star Forge&r. Our own machines lie in the middle. Around them wait twelve old crafts, and Chapter 3 asks something of each. The &6Da World Guide&r explains every machine on the way."]
+	quest.3F3C6F7CB5ED7400.title: "&5Look up"
+	quest.3FCC4E4B307C2063.quest_desc: ["One controller, fourteen machines."]
+	quest.3FCC4E4B307C2063.title: "The Works"
+	quest.3FE313BED40970E2.quest_desc: ["The last metal before the stars."]
+	quest.3FE313BED40970E2.title: "Shade Upon Shade"
+	quest.505A09E117F5A940.quest_desc: ["Hammer your first plates by hand."]
+	quest.505A09E117F5A940.title: "&7Modern Industrialization"
+	quest.505E27E71F89408D.quest_desc: ["In all its machines."]
+	quest.509BB7E805194EF7.quest_desc: ["What cold machines are made of."]
+	quest.509BB7E805194EF7.title: "Reactor Grade"
+	quest.517E86E670C3F709.quest_desc: ["One stage of four. It works with one already."]
+	quest.517E86E670C3F709.title: "Four Legs in the Deep"
+	quest.51B8CDBE65D8B3BB.quest_desc: ["Splits water into gases, and the gases feed everything after."]
+	quest.51B8CDBE65D8B3BB.title: "&aMekanism"
+	quest.522A6292D2AC31D1.quest_desc: ["One for each gift. You will need them for the void metal."]
+	quest.539A857428AECA3A.quest_desc: ["Its beam digs, powers and changes crystals."]
+	quest.55021CEC5A428685.quest_desc: ["Raise a Pumpjack over shallow oil."]
+	quest.55021CEC5A428685.title: "Nodding Donkey"
+	quest.55BCE6EBC64E5938.quest_desc: ["Pulls the Rift Essence out of what they leave."]
+	quest.5952977F39429798.quest_desc: ["Each Eye flies towards the lair of one great monster. Throw it like an Eye of Ender."]
+	quest.5952977F39429798.title: "&4Cataclysm"
+	quest.5A338D802B13725B.quest_desc: ["Charges Certus Quartz."]
+	quest.5A338D802B13725B.title: "&bApplied Energistics"
+	quest.5A64CA5F586AF4B5.quest_desc: ["Now the machines run without you."]
+	quest.5A64CA5F586AF4B5.title: "Warm Hum"
+	quest.5A8BEAFA5B266F1B.quest_desc: ["The third goo wants dragon's breath."]
+	quest.5AAC894E9C577FC4.quest_desc: ["The fifth and best of the plain ones."]
+	quest.5B892E35025E9DD3.quest_desc: ["Machines that run on pressure."]
+	quest.5C22A3BDC19F9836.quest_desc: ["From ores deep down. It opens the way to all that is heavy."]
+	quest.5C22A3BDC19F9836.title: "Under Pressure"
+	quest.5C2F95C3A4A9F98A.quest_desc: ["Ores from below, without a mine. Give it time and it leaves a relic, too."]
+	quest.5C6843A607AD5078.quest_desc: ["Turns essence and metal into seeds of that metal."]
+	quest.5CC9160C30DFE713.quest_desc: ["The first of four cores."]
+	quest.5CDC7BD0CACB104B.quest_desc: ["Stands on an Arcane Core, with pedestals around it."]
+	quest.5D800CB768EB494C.quest_desc: ["Catches the souls of all that dies near it."]
+	quest.5DE15C9C1039580B.quest_desc: ["Call a spirit and give it work."]
+	quest.70D2F8FB79E83719.quest_desc: ["A small star that never goes out."]
+	quest.7224A12387882AAF.quest_desc: ["Cook iron in Seep, in a Seep Crucible."]
+	quest.7224A12387882AAF.title: "First Metal"
+	quest.74557D3E6682F281.quest_desc: ["Large machines you build and form with a hammer."]
+	quest.757CE5ED3D34EE6D.quest_desc: ["Nine by nine, and hot as the sky. Everything that is truly hard is made here. &dChapter 3&r begins with it."]
+	quest.757CE5ED3D34EE6D.title: "&6&lThe Star Forge"
+	quest.759ACA58BF235B55.quest_desc: ["Several of them around an Energizing Orb share the work."]
+	quest.761FB3D044204C75.quest_desc: ["Presses mountains of anything into a point."]
+	quest.765FBEFF4F4745D9.quest_desc: ["Its ore is in the End, and some of it lies elsewhere."]
+	quest.765FBEFF4F4745D9.title: "&5Draconic Evolution"
+	quest.76BA733E745B3AD9.quest_desc: ["Little shuttles fly your goods from dock to dock."]
+	quest.7711CBE521645751.quest_desc: ["Crude oil, distilled. A turbine makes good power from it."]
+	quest.7711CBE521645751.title: "Distilled"
+	quest.771941DE2F799D6B.quest_desc: ["Rituals are burned in it."]
+	quest.779496929BEE7448.quest_desc: ["Write your own spells."]
+	quest.779496929BEE7448.title: "&dArs Nouveau"
+	quest.77CA93898B17B325.quest_desc: ["Teach a model to be a monster, and get the loot without the fight."]
+	quest.7829308EC15A0E62.quest_desc: ["The last set of blocks."]
+	quest.79F36683DFF073FF.quest_desc: ["Steam, and then steel."]
+	quest.7A553ADA4AAE1E3C.quest_desc: ["Use it in the End or the Shattered Belt. It points to a ship nobody here has built."]
+	quest.7ABCEA75FFD93277.quest_desc: ["Smelts and fuses in bulk."]
+	quest.7B34A844CDD6ECFA.quest_desc: ["32 buckets of one liquid or gas, and it stays inside when you break the drum."]
+	quest.7BE80C0309230BD5.quest_desc: ["Beat whichever boss waits in the Rift this week. The guide knows how each one fights."]
+	quest.7BE80C0309230BD5.title: "&5One of three"
+	quest.7D5D31DFA992B33C.quest_desc: ["From an ore deep underground."]
+	quest.7D5D31DFA992B33C.title: "&eForbidden & Arcanus"
+	quest.7D5EBC08940AA452.quest_desc: ["A gate of void stands on a ledge beside the spawn island. Bring your best gear, and friends. Tick this once you have stood on the other side."]
+	quest.7D5EBC08940AA452.title: "&5Past the west edge"
+	quest.7D5F3C615CFA6F42.quest_desc: ["Any of the five kinds. What you feed the press decides which."]
+	quest.7D5F3C615CFA6F42.title: "&bA point of no size"
+	quest.7D79436AB3FC5D83.quest_desc: ["The age of electricity."]
+	quest.7E6E62DEB26D3080.quest_desc: ["From its ore, all over the underground."]
+	quest.7E6E62DEB26D3080.title: "&6Mystical Agriculture"
+	quest.7EC47ADA7BD7349A.quest_desc: ["Up to three things become one."]
+	quest.7F07D330A95A5FB6.quest_desc: ["Gold with a will of its own. The rituals build on it."]
+	quest.7F1CE47283489D04.quest_desc: ["Five million FE in one block. Set them side by side, and they are one."]
+	quest.7FCFFC4B9B7C2A55.quest_desc: ["Shakes ores and &6Stardust&r out of gravel, sand and cobblestone. No power needed."]
+}

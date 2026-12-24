@@ -276,7 +276,7 @@ They're made of whatever you put in, not of one material. The Singularity Press,
 - **Any farm counts:** pipes, cables and tanks from other mods go into the press's Rune Hatches. A Soul Lantern near a mob farm gathers the souls.
 - **Five steps:** five of a step make one of the next, from 1x to 5x. A 5x holds 400 million points.
 - **The Black Hole:** all five kinds, stepped up and forged together with relics of the Hollow Rift's bosses. Five of them make a Black Hole 1x.
-- **The Cosmic Black Hole:** the last thing to make. It takes nine Black Holes 1x and nine of the relic each big machine makes as it works.
+- **The Cosmic Black Hole:** the last thing to make. It takes four Black Holes 1x, four of the relic each big machine makes as it works, and much more.
 
 Singularities from before still work, but no more of them can be made. A press that was already placed waits until the rest of it is built, and keeps what's inside.
 

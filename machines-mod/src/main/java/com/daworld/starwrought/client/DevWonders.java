@@ -138,7 +138,7 @@ final class DevWonders {
         at(40, () -> { log("DONE"); mc.stop(); });
     }
     // ---- mode "book": Chapters 3 and 4 in the quest book. Every quest is done as a player would, by holding what it asks for
-    private static final String[] CHAPTERS = {"74F1222CD8518B11", "54C16A818A88AA6C"};
+    private static final String[] CHAPTERS = {"75A950A027D5C810", "726558C1EE13299B", "74F1222CD8518B11", "54C16A818A88AA6C"};
     private static Object call(Object on, String name, Object... a) throws ReflectiveOperationException {
         ReflectiveOperationException last = new NoSuchMethodException(name); Class<?> c = on instanceof Class<?> k ? k : on.getClass();
         for (var m : c.getMethods()) if (m.getName().equals(name) && m.getParameterCount() == a.length) { try { return m.invoke(on instanceof Class<?> ? null : on, a); } catch (IllegalArgumentException wrong) { last = new NoSuchMethodException(name + " for these"); } }
@@ -150,9 +150,16 @@ final class DevWonders {
     private interface Job { void run() throws Exception; }
     private static Runnable safe(String what, Job j) { return () -> { try { j.run(); } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED {}", what, e); } }; }
     private static Object gui;
+    /** a smart filter asks for one of several: the test brings the first, and checks that all of them exist */
+    private static ItemStack one(ItemStack f, String quest) {
+        if (!BuiltInRegistries.ITEM.getKey(f.getItem()).toString().equals("ftbfiltersystem:smart_filter")) return f;
+        var c = BuiltInRegistries.DATA_COMPONENT_TYPE.get(id("ftbfiltersystem:filter")); var m = java.util.regex.Pattern.compile("(item|item_tag)\\(([a-z0-9_:/]+)\\)").matcher(String.valueOf(f.get(c))); ItemStack first = ItemStack.EMPTY;
+        while (m.find()) { ItemStack s = m.group(1).equals("item") ? item(m.group(2), 1) : BuiltInRegistries.ITEM.getTag(net.minecraft.tags.TagKey.create(Registries.ITEM, id(m.group(2)))).filter(t -> t.size() > 0).map(t -> new ItemStack(t.get(0))).orElse(ItemStack.EMPTY); if (s.isEmpty()) log("FAILED nothing called {} in {}", m.group(2), quest); else if (first.isEmpty()) first = s; }
+        return first;
+    }
     private static void look(String shot) {
-        for (int c = 0; c < 2; c++) { int n = c; at(10, safe("open", () -> { gui = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "openGui"); })); at(15, safe("chapter", () -> call(gui, "selectChapter", call(file(true), "getChapter", Long.parseLong(CHAPTERS[n], 16)))));
-            at(20, () -> shot("q" + (n + 3) + shot)); at(5, safe("middle", () -> call(gui.getClass().getField("questPanel").get(gui), "scrollTo", 0d, n == 0 ? -1.5 : 1d))); at(20, () -> shot("q" + (n + 3) + shot + "_far")); }
+        for (int c = 0; c < CHAPTERS.length; c++) { int n = c; at(10, safe("open", () -> { gui = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "openGui"); })); at(15, safe("chapter", () -> call(gui, "selectChapter", call(file(true), "getChapter", Long.parseLong(CHAPTERS[n], 16)))));
+            at(20, () -> shot("q" + (n + 1) + shot)); at(5, safe("zoom", () -> { for (int z = 0; z < 2; z++) call(gui, "addZoom", n == 3 ? 0d : -1d); })); at(5, safe("middle", () -> call(gui.getClass().getField("questPanel").get(gui), "scrollTo", new double[]{11.5, 1, 0, 0}[n], new double[]{0, 0, -1.5, 1}[n]))); at(20, () -> shot("q" + (n + 1) + shot + "_far")); }
         at(5, () -> Minecraft.getInstance().setScreen(null));
     }
     private static void book(Minecraft mc) {
@@ -165,7 +172,7 @@ final class DevWonders {
                 at(3, () -> server(p -> { try { Object q = quests(c, false).get(n), team = call(file(false), "getOrCreateTeamData", p); had[0] = (boolean) call(team, "isCompleted", q); if (had[0]) log("done before its turn: {}", title(q)); if (!(boolean) call(team, "canStartTasks", q)) log("FAILED can't start: {}", title(q));
                     p.getInventory().clearContent();
                     for (Object t : (java.util.Collection<?>) call(q, "getTasks")) switch (t.getClass().getSimpleName()) {
-                        case "ItemTask" -> { ItemStack i = (ItemStack) call(t, "getItemStack"); if (i.isEmpty() || BuiltInRegistries.ITEM.getKey(i.getItem()).toString().contains("missing")) log("FAILED no item in {}", title(q)); for (long left = (long) call(t, "getMaxProgress"); left > 0; left -= i.getMaxStackSize()) p.getInventory().add(i.copyWithCount((int) Math.min(left, i.getMaxStackSize()))); }
+                        case "ItemTask" -> { ItemStack i = one((ItemStack) call(t, "getItemStack"), title(q)); if (i.isEmpty() || BuiltInRegistries.ITEM.getKey(i.getItem()).toString().contains("missing")) log("FAILED no item in {}", title(q)); for (long left = (long) call(t, "getMaxProgress"); left > 0; left -= i.getMaxStackSize()) p.getInventory().add(i.copyWithCount((int) Math.min(left, i.getMaxStackSize()))); }
                         case "AdvancementTask" -> { var f = t.getClass().getDeclaredField("advancement"); f.setAccessible(true); p.server.getCommands().performPrefixedCommand(p.createCommandSourceStack().withPermission(4), "advancement grant @s only " + f.get(t)); }
                         default -> call(team, "setProgress", t, 1L); }
                 } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED quest {}", n, e); } }));
@@ -175,7 +182,7 @@ final class DevWonders {
                 ok(done == quests(c, false).size() && bad == 0, "chapter " + c + ": " + done + " of " + quests(c, false).size() + " done, " + gifts + " rewards"); } } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED rewards", e); } }));
             look("_done");
             at(10, safe("open", () -> { gui = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "openGui"); call(gui, "selectChapter", call(file(true), "getChapter", Long.parseLong(CHAPTERS[0], 16))); }));
-            for (String w : new String[]{"0:Cosmic Black Hole", "0:Twice the spoils", "0:Fallen Core", "0:Spike", "1:Unmaker", "1:Not for sale"}) {
+            for (String w : new String[]{"2:Cosmic Black Hole", "2:Twice the spoils", "2:Fallen Core", "2:Spike", "3:Unmaker", "3:Not for sale", "0:First light", "0:First power", "1:Look up", "1:Applied", "1:One of three"}) {
                 at(5, safe("view " + w, () -> { boolean found = false; for (Object q : quests(CHAPTERS[w.charAt(0) - '0'], true)) if (title(q).contains(w.substring(2))) { call(gui, "selectChapter", call(q, "getChapter")); call(gui, "viewQuest", q); found = true; } if (!found) log("no quest called {}", w); })); at(20, () -> shot("q_page_" + w.replaceAll("[^A-Za-z0-9]", "").toLowerCase())); }
             at(10, () -> { log("DONE"); mc.stop(); });
         }));

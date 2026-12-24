@@ -1,0 +1,82 @@
+# Leaving ATM10: what has to be ready first
+
+Counted in pack version 8.8 on 2026-12-24: 506 mods, about 104,000 recipes. Nothing here has been switched yet.
+
+## 1. Not ours to give away
+
+ATM10 is All Rights Reserved for two folders, by its own LICENSE and readme files: the quests (`config/ftbquests/quests`) and the scripts (`kubejs`). A pack of our own can't contain them, so each part needs a new version of our own or gets dropped.
+
+- [x] Main questline: Chapters 1 to 4 written (`tools/main_quests.py`)
+- [ ] The other 63 chapters about single mods, about 4,600 quests
+- [ ] 63 reward tables
+- [ ] Scripts: 248 files, about 20,000 lines. They remove and change recipes in many mods, and add about 670 of their own
+- [ ] Extra files in `kubejs/data` (loot, ore placement, tags) and the pictures in `kubejs/assets/atm`
+- [ ] Title screen, loading screen and backgrounds (`config/fancymenu`, `config/drippyloadingscreen`)
+- [ ] Settings of the 500 mods: start from each mod's defaults and set what we want ourselves
+
+## 2. Mods made by the ATM team
+
+No other mod needs any of these to start.
+
+| Mod | What goes with it | What to do |
+| --- | --- | --- |
+| All the Modium | Three metals, the Mining Dimension, the Other, the Beyond, teleport pads | Our late metals and the Shattered Belt cover the metals; a place for mining is still missing |
+| All the Ores | Common ores, plates, gears, rods, hammers | See part 3 |
+| All the Compressed | Compressed blocks | Starwrought compresses cobblestone and Stardust; others would go |
+| All the Tweaks | The ATM Star and its parts | Replaced by the Cosmic Black Hole |
+| Wizard Gear, Arcanist Gear | Armour for two magic mods | Goes, or we make our own |
+| Potions Master | Potions that show ores | The scanners of IronStar Industries |
+| ATM Compat, KubeJS Tweaks, All the Leaks | Glue, and fixes for memory leaks | Test the server for a day without All the Leaks |
+| Quests Lang Splitter | Joins our quest texts | Our own quest mod, or write the texts into one file |
+
+KubeJS Tweaks, All the Leaks and the Lang Splitter are open (MIT), so they could legally stay.
+
+## 3. Ores and metals
+
+Other mods in the pack also have tin, lead, nickel, silver, osmium, uranium, zinc, aluminium, platinum and iridium. Their ore placement still has to be checked in a fresh world.
+
+- [ ] Choose which mod's version of each metal everything turns into (Almost Unified)
+- [ ] Only All the Ores has ruby, peridot and cinnabar ore. Chromium in Modern Industrialization has a recipe from ruby
+- [ ] Only All the Ores makes osmium plates, needed for three Mekanism modules
+- [ ] Only All the Ores makes lumium, signalum and enderium; no other mod's machines need them
+
+## 4. Things that would have no recipe
+
+At least 500 items of other mods are only made with ATM's items. 366 are coloured BiblioCraft furniture in ATM woods, which would simply go. These need a recipe of ours, mostly by giving back the mod's own:
+
+- [ ] Mekanism: MekaSuit pieces and several modules, Atomic Disassembler, Digital Miner
+- [ ] About 25 Mystical Agriculture seeds
+- [ ] Building Gadget, the RFTools Builder, Infinity Card
+- [ ] Modern Industrialization's runic machines and Auto Forge, which are ATM's own additions
+- [ ] Every other mod's creative items: our Chapter 4 replaces them, so better none
+
+## 5. Our own mods still use ATM
+
+- [ ] The Vault: tab prices (`Banks.java`)
+- [ ] Hollow Merchant: two gifts he seeks (`MerchantData.java`)
+- [ ] Void Ingot recipe: 4x compressed obsidian (`void_ingot.json`)
+- [ ] Skill trees: three metals (`skilltrees_perks.js`)
+- [ ] Spawn hub: four display blocks (`make_spawnhub.py`)
+- [ ] Our server scripts run on KubeJS itself, which may stay
+
+## 6. The world on the server
+
+This is the one that can't be undone. When a mod is taken out, its blocks and items disappear from the world, chests and backpacks the next time it loads.
+
+- [ ] Decide: start a new world, or trade everyone's ATM items for ours first
+- [ ] Empty the three ATM dimensions of anything players built
+- [ ] Test on a copy of the world before the real one
+- [ ] Full backup
+
+## 7. The pack itself
+
+- [ ] Name, logo, version number, and a CurseForge or Modrinth page
+- [ ] Each mod's licence allows it in a pack; mods from outside the site need a look
+- [ ] The installer now builds on ATM10 and has to become a full pack
+
+## An order that works
+
+1. Our remaining quests, and part 5, while still on ATM10
+2. A test pack on one PC: the same mods without ATM's, no scripts, default settings
+3. Fix what is missing there (parts 3 and 4), and test the four chapters again
+4. The world, then the release

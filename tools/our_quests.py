@@ -57,16 +57,16 @@ STARWROUGHT = {
  'seal': (8, 13, ['collector'], ['dwquests:hollow_seal'], 250, [('minecraft:echo_shard', 4)], None, 'The Hollow Merchant sells it for 8 &6Sigils&r. Bring him what he seeks, and beat the weekly boss, to earn them.'),
  'voidingot': (10, 13, ['seal', 'essence', 'forge'], ['dwquests:void_ingot'], 1000, [('void_alloy', 4)], None, 'Forged in the Star Forge, with a Hollow Seal, two Hollow Marks and Rift Essence. The strongest metal there is.', 'big'),
  'armour': (12, 11, ['cosmic'], ['cosmic_helmet', 'cosmic_chestplate', 'cosmic_leggings', 'cosmic_boots'], 5000, [('minecraft:nether_star', 3)], '&dStarwrought', 'All four pieces of cosmic armour. Only one thing is left to build now.', 'big'),
- 'hole1': (12, 7.5, ['cosmic'], ['black_hole_singularity_1'], 3000, [('rift_essence', 4)], None, 'Five Black Holes in one. The last recipe wants nine of these.', 'big'),
- 'fallen_core': (16, 7.5, ['drill'], ['fallen_core'], 1000, [('rift_essence', 1)], None, 'The Meteor Drill makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine.'),
- 'eternal_seed': (16, 8.5, ['dome'], ['eternal_seed'], 1000, [('rift_essence', 1)], None, 'The Biodome makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine.'),
- 'drifter_compass': (16, 9.5, ['salvage'], ['drifter_compass'], 1000, [('rift_essence', 1)], None, 'The Salvage Beacon makes one after about an hour of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine.'),
- 'undying_ember': (16, 10.5, ['foundry'], ['undying_ember'], 1000, [('rift_essence', 1)], None, 'The Star Foundry makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine.'),
- 'rift_shard': (16, 11.5, ['rift'], ['rift_shard'], 1000, [('rift_essence', 1)], None, 'The Rift Extractor makes one after about ten extractions of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine.'),
- 'first_spark': (16, 12.5, ['forge'], ['first_spark'], 1000, [('rift_essence', 1)], None, 'The Star Forge makes one after about 50 minutes of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine.'),
- 'captured_horizon': (16, 13.5, ['reactor'], ['captured_horizon'], 1000, [('rift_essence', 1)], None, 'The Hollow Reactor makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine.'),
- 'folded_space': (16, 14.5, ['press'], ['folded_space'], 1000, [('rift_essence', 1)], None, 'The Singularity Press makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants nine.'),
- 'last': (18.5, 11, ['hole1', 'fallen_core', 'eternal_seed', 'drifter_compass', 'undying_ember', 'rift_shard', 'first_spark', 'captured_horizon', 'folded_space'], ['cosmic_black_hole'], 10000, [('minecraft:enchanted_golden_apple', 8)], '&dCosmic Black Hole', 'Nine Black Holes 1x, and nine relics of each of the eight big machines. There is nothing beyond it.', 'gear'),
+ 'hole1': (12, 7.5, ['cosmic'], ['black_hole_singularity_1'], 3000, [('rift_essence', 4)], None, 'Five Black Holes in one. The last recipe wants four of these.', 'big'),
+ 'fallen_core': (16, 7.5, ['drill'], ['fallen_core'], 1000, [('rift_essence', 1)], None, 'The Meteor Drill makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four.'),
+ 'eternal_seed': (16, 8.5, ['dome'], ['eternal_seed'], 1000, [('rift_essence', 1)], None, 'The Biodome makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four.'),
+ 'drifter_compass': (16, 9.5, ['salvage'], ['drifter_compass'], 1000, [('rift_essence', 1)], None, 'The Salvage Beacon makes one after about an hour of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four.'),
+ 'undying_ember': (16, 10.5, ['foundry'], ['undying_ember'], 1000, [('rift_essence', 1)], None, 'The Star Foundry makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four.'),
+ 'rift_shard': (16, 11.5, ['rift'], ['rift_shard'], 1000, [('rift_essence', 1)], None, 'The Rift Extractor makes one after about ten extractions of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four.'),
+ 'first_spark': (16, 12.5, ['forge'], ['first_spark'], 1000, [('rift_essence', 1)], None, 'The Star Forge makes one after about 50 minutes of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four.'),
+ 'captured_horizon': (16, 13.5, ['reactor'], ['captured_horizon'], 1000, [('rift_essence', 1)], None, 'The Hollow Reactor makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four.'),
+ 'folded_space': (16, 14.5, ['press'], ['folded_space'], 1000, [('rift_essence', 1)], None, 'The Singularity Press makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four.'),
+ 'last': (18.5, 11, ['hole1', 'fallen_core', 'eternal_seed', 'drifter_compass', 'undying_ember', 'rift_shard', 'first_spark', 'captured_horizon', 'folded_space'], ['cosmic_black_hole'], 10000, [('minecraft:enchanted_golden_apple', 8)], '&dCosmic Black Hole', 'Four Black Holes 1x, four relics of each of the eight big machines, and much more. Chapter 3 shows every road to it. Each one becomes a thing without end.', 'gear'),
 }
 
 STARHOLD = {
@@ -193,7 +193,11 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         elif isinstance(want, str): c.append(f'\t\t\t\t{{ advancement: "{want[4:]}", criterion: "", id: "{new(k + "/task0")}", type: "advancement" }}')
         else:
             for n, w in enumerate(want):
-                i, count = w if isinstance(w, tuple) else (w, 1); c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {stack(i)}, type: "item" }}')
+                i, count = w if isinstance(w, tuple) else (w, 1)
+                if i.startswith('any '):      # one of several: "any <item> <item> #<tag>"
+                    each = [f'item_tag({a[1:]})' if a[0] == '#' else f'item({item(a)})' for a in i.split()[1:]]; f = each[0] if len(each) == 1 else 'or(' + ''.join(each) + ')'; assert name and icon, k
+                    c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {{ components: {{ "ftbfiltersystem:filter": "{f}" }}, count: 1, id: "ftbfiltersystem:smart_filter" }}, type: "item" }}'); continue
+                c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {stack(i)}, type: "item" }}')
         c.append('\t\t\t]'); c.append(f'\t\t\tx: {float(x)}d'); c.append(f'\t\t\ty: {float(y)}d'); c.append('\t\t}')
         L[f'quest.{u}.quest_desc'] = '[' + ' '.join('"' + t.replace("\\'", "'").replace('"', '\\"') + '"' for t in text.split('\\n')) + ']'
         if name: L[f'quest.{u}.title'] = '"' + name.replace('"', '\\"') + '"'

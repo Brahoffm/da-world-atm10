@@ -1,0 +1,103 @@
+{
+	chapter.75A950A027D5C810.title: "&aChapter 1&r: &bFirst Light"
+	quest.107716E46BBF8E48.quest_desc: ["Press B to open it while you wear it. It grows with better metals, and takes upgrades."]
+	quest.107716E46BBF8E48.title: "Carry more"
+	quest.128E67AF6A18549C.quest_desc: ["Ten obsidian make a gate, flint and steel opens it. Wear a piece of gold, and the piglins leave you alone."]
+	quest.128E67AF6A18549C.title: "&cDeeper"
+	quest.129CE1E30E0C3745.quest_desc: ["No monsters appear anywhere near it. The end of a thousand torches."]
+	quest.12C5468AB8B90254.quest_desc: ["Start with water, a blaze rod and nether wart."]
+	quest.12C5468AB8B90254.title: "Something bubbling"
+	quest.1337C6A8878F3472.quest_desc: ["Turn anything made of diamond into netherite, on a smithing table."]
+	quest.1337C6A8878F3472.title: "Made to last"
+	quest.13D591A2889CBFFD.quest_desc: ["Any kind of cable. Do not mix two kinds in one line."]
+	quest.13D591A2889CBFFD.title: "A line to somewhere"
+	quest.1572B09C9F9F95FF.quest_desc: ["One finds the kind of land you name, the other finds buildings and ruins."]
+	quest.1572B09C9F9F95FF.title: "Where to?"
+	quest.15C7845CF7165689.quest_desc: ["Any generator that burns something will do. Our own Burner Generator comes with the first machines of IronStar Industries."]
+	quest.15C7845CF7165689.title: "&eFirst power"
+	quest.161189562DFCC19D.quest_desc: ["Quests, claims and the vault are shared with your party. Make one with &6/ftbteams party create&r. Tick this once you have one, or if you walk alone."]
+	quest.161189562DFCC19D.title: "&bBetter together"
+	quest.1613035385007F6C.quest_desc: ["Dig low in the Nether, around level 15. It does not burn, and no blast breaks it."]
+	quest.1613035385007F6C.title: "Hidden in the depths"
+	quest.1627250CF0E59503.quest_desc: ["Throw one, and follow where it flies. A full gate takes twelve."]
+	quest.1651EE5B0C5303F6.quest_desc: ["Bookshelves around the table make it stronger. The special ones take it far beyond level 30."]
+	quest.1651EE5B0C5303F6.title: "A little magic"
+	quest.17FFDA9138C68635.quest_desc: ["On the wall of a ship beside an End City."]
+	quest.183FD6E1FFF21D8A.quest_desc: ["Keeps what your generators make while nobody needs it."]
+	quest.183FD6E1FFF21D8A.title: "Saved for later"
+	quest.19B2B49A01723EE8.quest_desc: ["Gems fall from monsters. Set them into your gear for more damage, health and luck."]
+	quest.19DEE24A0731514C.quest_desc: ["Bring a bow, blocks and food."]
+	quest.19DEE24A0731514C.title: "&dThe far end"
+	quest.1A030351C813E0E4.quest_desc: ["Under the sand, in warm ruins at the bottom of the sea."]
+	quest.1A2BD251968A7F2B.quest_desc: ["Two shells and a chest make a box that keeps its load."]
+	quest.1DD004026813FFFB.quest_desc: ["Many ways lead to it. Any steel will do."]
+	quest.1DD004026813FFFB.title: "Steel"
+	quest.1F82C0FCA6B6F281.quest_desc: ["Burns lava, and the Nether is full of it."]
+	quest.1F82C0FCA6B6F281.title: "Hot stuff"
+	quest.1FA09D3B80A7EB98.quest_desc: ["Two ingots from every ore. There are longer lines that give up to five."]
+	quest.3197A58F6E624DD2.quest_desc: ["The body of most Mekanism machines."]
+	quest.31A90A8FC22C5674.quest_desc: ["Something to burn."]
+	quest.31A90A8FC22C5674.title: "&eWarm hands"
+	quest.323820B8D8A214F2.quest_desc: ["Break the crystals on the towers first. They heal her."]
+	quest.323820B8D8A214F2.title: "&dDown she comes"
+	quest.328A663D2035D90F.quest_desc: ["Give it a name, and travel between all the ones you have touched."]
+	quest.3301ECE9EB0828CD.quest_desc: ["Faster with every better metal, and it takes augments."]
+	quest.3301ECE9EB0828CD.title: "A better furnace"
+	quest.33D543D2137F321A.quest_desc: ["Eight cobblestone."]
+	quest.3614CCAA5EA14D7E.quest_desc: ["Carries items from one block to the next. Sneak and right-click an end with a wrench to make it pull."]
+	quest.3614CCAA5EA14D7E.title: "Hands free"
+	quest.3958CEEDE0C850CA.quest_desc: ["A crafting table you can use from your hand."]
+	quest.3958CEEDE0C850CA.title: "Workshop to go"
+	quest.3D706864901F12F6.quest_desc: ["Brush sand and gravel that looks odd, near ruins and wells."]
+	quest.3E336987A70897BB.quest_desc: ["Whatever lies on the ground comes to you."]
+	quest.505E0BE9714DF648.quest_desc: ["Only in the chests of an Ancient City. Lay wool where you walk."]
+	quest.507493EA61E8C26B.quest_desc: ["Sculk grows in the deep dark. Do not let it hear you."]
+	quest.507493EA61E8C26B.title: "&3Hush"
+	quest.51219510CDE1FFA2.quest_desc: ["Any piece of diamond armour."]
+	quest.51219510CDE1FFA2.title: "Shiny"
+	quest.52ABAD9BBA274D7F.quest_desc: ["Do it far from home, or deep below."]
+	quest.52ABAD9BBA274D7F.title: "&8Three heads"
+	quest.532F0C736271AA03.quest_desc: ["Wood first, then stone."]
+	quest.532F0C736271AA03.title: "Dig in"
+	quest.540480A248875439.quest_desc: ["Set it over a fire. A warm meal keeps you full for a long time."]
+	quest.549887FF07F690B4.quest_desc: ["A bed, or a sleeping bag to carry along. A sleeping bag does not change where you wake up after a death."]
+	quest.549887FF07F690B4.title: "A good night"
+	quest.557F54138621EAF4.quest_desc: ["Iron and copper are in nearly everything. Save what you find."]
+	quest.557F54138621EAF4.title: "First metals"
+	quest.56D250ABDA17FC21.quest_desc: ["Gives your gear new traits, as often as you can pay for it."]
+	quest.57F8A5D10B9102B8.quest_desc: ["Point at any item and press R to see how it is made, or U to see what it is good for."]
+	quest.58F3CABB0F6477EF.quest_desc: ["Hello, and welcome to &bDa World&r. Everything starts with a tree. Follow the line to the right, and take the side roads whenever you like."]
+	quest.58F3CABB0F6477EF.title: "&bFirst light"
+	quest.5A52FC164B7772EE.quest_desc: ["It counts all the different things you eat. Variety gives you more hearts, for good."]
+	quest.5AD4B84E64D82CCA.quest_desc: ["Holds tools at your side. Hold R to pick one."]
+	quest.5BCA12527C65FBB8.quest_desc: ["Throw a pearl through a small gate at the rim, and go looking."]
+	quest.5BCA12527C65FBB8.title: "Islands beyond"
+	quest.5C2F84D143D0D0BE.quest_desc: ["A pattern for your armour. Every kind of ruin hides another."]
+	quest.5C2F84D143D0D0BE.title: "Dressed up"
+	quest.5D0B0E28954A7F2A.quest_desc: ["Cutting tall grass with it gives straw."]
+	quest.5D5804A1A6731B84.quest_desc: ["Keep a few. Rifts, cores and reactors all ask for them."]
+	quest.5DBD88D24CD1BC2D.quest_desc: ["Break grass for seeds, and plant them near water."]
+	quest.5DBD88D24CD1BC2D.title: "A seedy place"
+	quest.5E5D38459AB59DAB.quest_desc: ["The &6Da World Guide&r explains all we have built. Craft it from a book and an iron nugget, and go on to &5Chapter 2&r. You need not wait for the dragon to do that."]
+	quest.5E5D38459AB59DAB.title: "&6What comes next"
+	quest.5E7925DA6EDA8DE2.quest_desc: ["One drawer holds a great deal of one thing. The front shows what is inside."]
+	quest.5E7925DA6EDA8DE2.title: "Everything in its place"
+	quest.5E971E560F4D1A14.quest_desc: ["A pyramid of metal blocks under it, and everyone near it gains strength."]
+	quest.70E05E974D5F89AE.quest_desc: ["Link your drawers to it with a Linking Tool, and one block opens them all."]
+	quest.7137906C06EA57E1.quest_desc: ["Steel, alloys and circuits all begin here."]
+	quest.72D5A8E117AE0C56.quest_desc: ["Four scraps and four gold."]
+	quest.7434EC823AF15785.quest_desc: ["&6/hollow&r says whether the Hollow Merchant is at spawn today. You earn skill points as you play, for five skill trees. Press ; for the menu of this world. Tick this once you have looked around."]
+	quest.7434EC823AF15785.title: "&bDa World"
+	quest.757973A9248884DA.quest_desc: ["A cutting board cuts more out of what you have."]
+	quest.757973A9248884DA.title: "In the kitchen"
+	quest.75CE2D734706BD0D.quest_desc: ["In the chests of a bastion. Seven diamonds and one netherrack copy it, so copy it before you use it."]
+	quest.75D1D3687F8F4B2B.quest_desc: ["Most of them lie near the bottom of the world."]
+	quest.7703B7690D9357F8.quest_desc: ["You will need far more than this. Much of what we build begins with a sieve and a pile of cobblestone."]
+	quest.7703B7690D9357F8.title: "Something solid"
+	quest.77118229ADA72AEE.quest_desc: ["Power without fuel. Wind turns faster high up, and panels want a clear sky."]
+	quest.77118229ADA72AEE.title: "Sun and wind"
+	quest.7830AE2361F9ADCB.quest_desc: ["The tall black skeletons in the fortress drop them, now and then. Looting helps."]
+	quest.785FE727D67A1054.quest_desc: ["Look for a dark fortress over the lava."]
+	quest.78A1F21957B520C1.quest_desc: ["Dig deep. Every machine wants some."]
+	quest.7DF3CB0D7ED4DFB3.quest_desc: ["Now gold, redstone and diamonds will not break to dust."]
+}
