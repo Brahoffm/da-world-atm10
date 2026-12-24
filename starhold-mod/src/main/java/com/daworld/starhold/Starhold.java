@@ -9,6 +9,13 @@ import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
+/**
+ * Starhold, an original mod by Da World Inc. All rights reserved.
+ * <p>
+ * Storage and transport for the big machines: drums, silos, docks, pipes and conveyors.
+ * <p>
+ * The code, the pictures, the models and the recipes were made for this mod; none of it is taken from another mod.
+ */
 @Mod(Starhold.MODID)
 public final class Starhold {
     public static final String MODID = "starhold";

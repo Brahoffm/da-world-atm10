@@ -7,7 +7,13 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.loading.FMLEnvironment;
 import org.slf4j.Logger;
 
-/** Starwrought. Single blocks and multiblocks on one shared base; it stands alone, like the Vault. */
+/**
+ * Starwrought, an original mod by Da World Inc. All rights reserved.
+ * <p>
+ * Single blocks and multiblocks on one shared base; it stands alone, like the Vault.
+ * <p>
+ * The code, the pictures, the models and the recipes were made for this mod; none of it is taken from another mod.
+ */
 @Mod(Starwrought.MODID)
 public final class Starwrought {
     public static final String MODID = "starwrought";

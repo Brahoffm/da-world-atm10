@@ -45,7 +45,7 @@ displayName="${mod_name}" #mandatory
 authors="Da World Inc."
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''Storage and transport for the big machines: drums that keep their liquid, racks that act as one tank, one pipe for items, liquids, gas and power, and belts that climb, share and sort.'''
+description='''An original mod by Da World Inc. Storage and transport for the big machines: drums that keep their liquid, racks that act as one tank, one pipe for items, liquids, gas and power, and belts that climb, share and sort.'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]

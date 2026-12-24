@@ -10,7 +10,13 @@ import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
 import org.slf4j.Logger;
 
-/** Da World: The Vault. Nyx, Orion and the bank. It stands alone: it doesn't need the Hollow Void mod. */
+/**
+ * The Vault, an original mod by Da World Inc. All rights reserved.
+ * <p>
+ * Da World: The Vault. Nyx, Orion and the bank. It stands alone: it doesn't need the Hollow Void mod.
+ * <p>
+ * The code, the pictures, the models and the recipes were made for this mod; none of it is taken from another mod. The animations run on GeckoLib, a separate library by its own makers.
+ */
 @Mod(DaVault.MODID)
 public final class DaVault {
     public static final String MODID = "dwvault";

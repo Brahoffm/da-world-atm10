@@ -45,7 +45,7 @@ displayName="${mod_name}" #mandatory
 authors="Da World Inc."
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''Machines of metal and magic: single blocks and multiblocks, all built on one shared base.'''
+description='''An original mod by Da World Inc. Machines of metal and magic: single blocks and multiblocks, all built on one shared base.'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]
