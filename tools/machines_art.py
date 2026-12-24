@@ -194,12 +194,7 @@ def worn(name, parts):                                                       # e
 worn('cosmic_layer_1', [(0, 0, 8, 8, 8, 0, 6), (16, 16, 8, 12, 4, 0, 12), (40, 16, 4, 12, 4, 0, 7), (0, 16, 4, 12, 4, 7, 12)]); worn('cosmic_layer_2', [(16, 16, 8, 12, 4, 8, 12), (0, 16, 4, 12, 4, 0, 9)])
 p = A + 'textures/models/armor/cosmic_layer_1.png'; a = np.array(Image.open(p)); a[11:14, 9:15] = 0; Image.fromarray(a).save(p)       # open at the face
 
-a = np.array(Image.open(A + 'textures/models/armor/cosmic_layer_1.png')) * 0                  # the Voidwalker's Crown: a gold band with points, and the five colours in it
-for x in range(32):
-    for y in range(8, 11 + 1): a[y, x] = (*((255, 236, 160) if y == 8 and x % 4 == 1 else (232, 176, 64) if y < 11 else (150, 96, 28)), 255)
-    if x % 4 in (0, 1, 2): a[8, x] = (232, 176, 64, 255)
-    if x % 4 == 3: a[8, x] = 0
-    if x % 4 == 1: a[10, x] = (*ca.KC[x // 4 % 5], 255); a[9, x] = (250, 226, 255, 255)
+a = np.array(Image.open(A + 'textures/models/armor/cosmic_layer_1.png')) * 0                  # the Voidwalker's Crown is drawn in space (CrownLayer); nothing on the flat layer
 save(A + 'textures/models/armor/voidwalker_crown.png', a)
 
 # ---- models

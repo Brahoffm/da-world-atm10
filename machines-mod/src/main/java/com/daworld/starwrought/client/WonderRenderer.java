@@ -20,9 +20,10 @@ import static com.daworld.starwrought.client.MachineRenderer.*;
 final class WonderRenderer implements BlockEntityRenderer<WonderBE> {
     private static int hue(float t) { return Mth.hsvToRgb(Mth.positiveModulo(t, 1), .5f, 1) & 0xFFFFFF; }
     /** the black hole: dark in the middle, a bright rim, two tilted discs */
-    private static void hole(Pen n, float y, float r, float t) {
-        n.ball(VOID, 8, y, 8, r, 3, t * 1.5f, false); n.shine(WHITE, 8, y, 8, r * 1.25f, 2, -t * 2, 0x30000000 | hue(t * .004f));
-        for (int k = 0; k < 2; k++) { int i = k; n.at(8, y, 8, () -> { n.p.mulPose(Axis.YP.rotationDegrees(t * (i == 0 ? .7f : -.5f))); n.p.mulPose(Axis.ZP.rotationDegrees(i == 0 ? 24 : -32)); n.sheet(DISC, false, 0, 0, 0, r * (1.9f + Mth.sin(t * .08f + i) * .1f), t * (i == 0 ? 5 : -4), 1); n.shock(0, .1f, 0, r * 2.1f, -t * 3, hue(t * .006f + i * .5f), .8f); }); }
+    static void hole(Pen n, float y, float r, float t) { hole(n, 8, y, 8, r, t); }
+    static void hole(Pen n, float x, float y, float z, float r, float t) {
+        n.shine(WHITE, x, y, z, r, 5, t * 1.5f, 0xFF050209);
+        for (int k = 0; k < 2; k++) { int i = k; n.at(x, y, z, () -> { n.p.mulPose(Axis.YP.rotationDegrees(t * (i == 0 ? .7f : -.5f))); n.p.mulPose(Axis.ZP.rotationDegrees(i == 0 ? 24 : -32)); n.sheet(DISC, false, 0, 0, 0, r * (1.9f + Mth.sin(t * .08f + i) * .1f), t * (i == 0 ? 5 : -4), 1); n.shock(0, .1f, 0, r * 2.1f, -t * 3, hue(t * .006f + i * .5f), .8f); }); }
     }
     @Override public void render(WonderBE m, float pt, PoseStack p, MultiBufferSource b, int light, int overlay) {
         if (m.getLevel() == null) return;

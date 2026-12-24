@@ -32,6 +32,10 @@ public final class ClientSetup {
             e.registerBlockEntityRenderer(Reg.WONDER_BE.get(), c -> new WonderRenderer());
             e.registerBlockEntityRenderer(Reg.DOME_BE.get(), c -> new MachineRenderer<>(MachineRenderer::dome));
         });
+        modBus.addListener((EntityRenderersEvent.AddLayers e) -> {
+            for (var s : e.getSkins()) if (e.getSkin(s) instanceof net.minecraft.client.renderer.entity.player.PlayerRenderer r) r.addLayer(new CrownLayer<>(r));
+            if (e.getRenderer(net.minecraft.world.entity.EntityType.ARMOR_STAND) instanceof net.minecraft.client.renderer.entity.ArmorStandRenderer r) r.addLayer(new CrownLayer<>(r));
+        });
         com.daworld.starwrought.creative.HorizonKey.open = h -> net.minecraft.client.Minecraft.getInstance().setScreen(new KeyScreen(h));
         modBus.addListener((RegisterMenuScreensEvent e) -> e.register(Reg.MENU.get(), MachineScreen::new));
         // which step it is, small in the corner of the icon
