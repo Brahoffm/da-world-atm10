@@ -207,8 +207,9 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
     print(title + ':', len(Q), 'quests,', len(ids), 'ids; chapter', uid(P + 'chapter')); return ids
 
 def main():
-    import main_quests
-    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), *main_quests.chapters(write)]
+    import main_quests, mod_quests
+    crafts = uid('daworld/group/crafts')
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), *main_quests.chapters(write), *mod_quests.chapters(write, crafts)]
     assert len(set().union(*all)) == sum(map(len, all))
-    open(OUT + 'chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [\n' + ''.join(f'\t\t{{ id: "{g}" }}\n' for g in [GROUP] + PACK_GROUPS) + '\t]\n}\n')
+    open(OUT + 'chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [\n' + ''.join(f'\t\t{{ id: "{g}" }}\n' for g in [GROUP, PACK_GROUPS[0], crafts] + PACK_GROUPS[1:]) + '\t]\n}\n')
 if __name__ == '__main__': main()
