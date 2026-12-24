@@ -32,6 +32,12 @@ bosses = Image.new('RGB', (W, PIC), (8, 5, 14)); q = 'images/rift_bosses.png'; b
 card('hollow_void', 'Hollow Void', 'The Merchant, three Rift bosses, void gear', (140, 80, 220), bosses, [(H, i) for i in ('hollow_mark', 'hollow_seal', 'void_ingot', 'emptiness')])
 T = ('startouched-mod', 'startouched')
 card('star_touched', 'Star Touched', 'Alien ships, the Rift Forge and star-touched weapons', (200, 120, 255), cut('images/star_touched.png', W, PIC, (0, .02, .5, .49)))
+O = ('stellarores-mod', 'stellarores')
+card('stellar_ores', 'Stellar Ores', 'One set of ores and metals, and fallen stars', (120, 200, 255), cut('stellarores-mod/guide_pics/ores.png', W, PIC, (0, 0, 1, 1)), [(O, i) for i in ('star_hammer', 'raw_iridium', 'raw_uranium', 'ruby', 'steel_ingot', 'platinum_gear')])
+o = 'stellarores-mod/run/screenshots/so_'
+if os.path.exists(o + 'near.png'): collage('stellar_ores', [('Every ore grows its own way', o + 'near.png'), ('In the dark they catch the light', o + 'ores_night.png', (.1, .1, .75, .86)), ('A fallen star', o + 'star_near.png'), ('After dark, its light shows the way', o + 'star_far.png')])
+o = 'ironstar-mod/run/screenshots/sb_lost_lost_'
+if os.path.exists(o + 'end.png'): collage('lost_islands', [('Lost Meadow', o + 'meadow.png'), ('Lost Depths', o + 'depths.png'), ('Lost Nether', o + 'nether.png'), ('Lost End', o + 'end_ground.png')])
 card('the_vault', 'The Vault', 'Personal banks and faction vaults', (230, 190, 70), cut('images/bankers.png', W, PIC, (0, .08, 1, .78)))
 fix = Image.new('RGB', (W, PIC), (16, 20, 27)); d = ImageDraw.Draw(fix); y = PIC // 2
 d.rounded_rectangle((60, y - 62, 200, y + 62), 8, fill=(150, 58, 46), outline=(255, 130, 110), width=3); d.text((130, y), 'too large', TEXT, font(22), anchor='mm'); d.line((226, y, 296, y), fill=DIM, width=5); d.polygon([(296, y - 13), (322, y), (296, y + 13)], fill=DIM)

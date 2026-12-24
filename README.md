@@ -25,8 +25,8 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
    - **Da World: Hollow Void** 1.3.1: [`dwquests-1.3.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/dwquests-1.3.1.jar) (our own mod)
    - **Starwrought** 1.2.0: [`starwrought-1.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starwrought-1.2.0.jar) (our own mod)
-   - **IronStar Industries** 0.4.2: [`ironstar-0.4.2.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/ironstar-0.4.2.jar) (our own mod)
-   - **Star Touched** 0.2.0: [`startouched-0.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/startouched-0.2.0.jar) (our own mod)
+   - **IronStar Industries** 0.5.0: [`ironstar-0.5.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12/ironstar-0.5.0.jar) (our own mod)
+   - **Star Touched** 0.2.0: [`startouched-0.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12/startouched-0.2.0.jar) (our own mod)
    - **Starhold** 0.2.1: [`starhold-0.2.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starhold-0.2.1.jar) (our own mod)
    - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
@@ -46,7 +46,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 | Error says | Fix |
 | --- | --- |
 | `server send registries with unknown keys ... dwquests` | `dw_villagers.js` is missing from `kubejs/startup_scripts`, or the game was open when you added it. Check the path, then fully restart Minecraft. |
-| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `startouched`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.11 or later), or add the required mods from step 3. |
+| Missing mods: `dwquests`, `dwvault`, `starwrought`, `ironstar`, `starhold`, `startouched`, `lucky`, `puffish_skills`, `puffish_attributes`, `sliceanddice` | Run the player pack again (v2.12 or later), or add the required mods from step 3. |
 | Mod version mismatch | Your ATM10 or one of the added mods is a different version. Match the versions on this page. |
 
 ## Our own mods
@@ -88,7 +88,7 @@ One book explains them. Craft the **Da World Guide** from a book and an iron nug
 | **Da World: Hollow Void** 1.3.1 (`dwquests-1.3.1.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.11) |
 | **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
 | **Starwrought** 1.2.0 (`starwrought-1.2.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with quests | Yes | Required (player pack v2.11) |
-| **IronStar Industries** 0.4.2 (`ironstar-0.4.2.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Da World Guide, the book about all our mods | Yes | Required (player pack v2.11) |
+| **IronStar Industries** 0.5.0 (`ironstar-0.5.0.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Da World Guide, the book about all our mods | Yes | Required (player pack v2.11) |
 | **Star Touched** 0.2.0 (`startouched-0.2.0.jar`, our own mod, source in `startouched-mod/`) | Mod – alien ships in the Shattered Belt and the End, their keeper Oru, and the Rift Forge, which fuses weapons with singularities | Yes | Required (player pack v2.11) |
 | **Starhold** 0.2.1 (`starhold-0.2.1.jar`, our own mod, source in `starhold-mod/`) | Mod – storage and transport: four self-building silos, drums, shuttle docks and conveyors in five speeds | Yes | Required (player pack v2.11) |
 | **Da World: Join Fix** 1.0.0 (`dwnetfix-1.0.0.jar`, our own mod, source in `netfix-mod/`) | Mod – splits join data that is over Minecraft's 2 MB limit, which dropped players with "Packet too large" | Yes | Not needed (server only) |
@@ -210,15 +210,18 @@ To go back to ATM10's own menus, move the files from `mods_backup_daworld/fancym
 
 ### IronStar Industries
 
-Our own resource mod, from the first scan to three giant machines. You need it to join; the player pack (v2.11 or later) installs it.
+Our own resource mod, from the first scan to three giant machines. You need it to join; the player pack (v2.12 or later) installs it.
 
 - **Starting out:** scan chunks for what lies below, find Seep, and use it to turn iron into the mod's first own metal.
 - **Mid game:** drills, separators, generators, circuits, conveyors and survey stations, then reactors and Sunmelt, a lava far hotter than lava.
 - **End game:** three giants that build themselves in stages: the Leviathan (offshore oil), the Worldeater (digs in the Shattered Belt, a dimension of its own) and the Faultbreaker (fracking rig). Each works alone, takes add-on rooms with circuits that stay for good, and burns catalysts such as Void Ingots for rare finds.
+- **A place to dig:** the Shattered Belt is our own mining world. Pieces of an Overworld, its deep rock, a Nether and an End drift there, each with the ores of its world, and far more of them than at home. The Worldeater digs up what its island is made of. The islands grow in areas nobody has visited yet.
 
 ![IronStar Industries: first rigs, reactors, the three giants and the Launch Gate](images/ironstar.png)
 
-The Da World Guide has 59 illustrated chapters on it, from the first hour to the last giant, with every parts list. JEI shows every recipe, and the advancements lead you through in order.
+![The lost islands of the Shattered Belt: Lost Meadow, Lost Depths, Lost Nether and Lost End](images/lost_islands.png)
+
+The Da World Guide has 60 illustrated chapters on it, from the first hour to the last giant, with every parts list. JEI shows every recipe, and the advancements lead you through in order.
 
 ### Star Touched
 

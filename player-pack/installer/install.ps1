@@ -20,7 +20,7 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.11'
+$PackVersion = '2.12'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -33,12 +33,12 @@ $required = @(
     @{ Name = 'Starwrought 1.2.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.2.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starwrought-1.2.0.jar';
        Sha512 = '1411f386802f9bd8e5e6553297f9f7c6b68ca94bc5114fdfdfa97703409009ddc9d0e393bb228f6437663bc81136732b6ff7e2fa08f4b1af7f3ab13d673f410f' },
-    @{ Name = 'IronStar Industries 0.4.2 (drilling, own metals, reactors and the three giants)'; Prefix = 'ironstar-'; File = 'ironstar-0.4.2.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/ironstar-0.4.2.jar';
-       Sha512 = '656dffe308603025a037ce4a3c0760d179ddf14e3746e1d7a537ddca502339737791167c1dbd2583837df83bce69c9d3300c3ff9a4d0d8593d1d4ae0e7317442' },
+    @{ Name = 'IronStar Industries 0.5.0 (drilling, own metals, reactors, the three giants and the lost islands)'; Prefix = 'ironstar-'; File = 'ironstar-0.5.0.jar';
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12/ironstar-0.5.0.jar';
+       Sha512 = 'da167427de13b567e666b785b77c181be331d0183fb1ba5f7b84c7cdb879bd586f7f1cb9397127ef3809cfe78a81b77a5520f583993a27c8862994f8ed736968' },
     @{ Name = 'Star Touched 0.2.0 (alien ships, the Rift Forge and star-touched weapons)'; Prefix = 'startouched-'; File = 'startouched-0.2.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/startouched-0.2.0.jar';
-       Sha512 = '1139ebc54e0fdd10640e906279cb75817ef2bbfc00761c91f6cc8a2a0e0f351901dbc8567390f48cb3d740f9885223c47d1e6a8068a8d53465ca856b883afac0' },
+       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12/startouched-0.2.0.jar';
+       Sha512 = '056508fcd4450be6e8c9a483e4b2b5f331c1497a8f9479dc8a5ce490ca10ec3df77d46ba2d735342ce149622ae31b5f6ff2748e760d34f47804ad946a15e4e3c' },
     @{ Name = 'Starhold 0.2.1 (silos, drums, shuttle docks and conveyors)'; Prefix = 'starhold-'; File = 'starhold-0.2.1.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starhold-0.2.1.jar';
        Sha512 = '8ecdaa85a76822179b987a56ced9598bac5c19ccbaacd922422645451e2f93536914fdf3736d25a7080ac1317a76a2f9b6d8414b28e8552f05d69bc68087cf2f' },
