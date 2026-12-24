@@ -50,7 +50,10 @@ public enum Power implements StringRepresentable {
     /** what a singularity can give, or null */
     public static synchronized Source of(ItemStack s) {
         if (OF.isEmpty()) { for (Power p : values()) OF.put(p.old(), new Source(List.of(p), 0)); for (Sort k : Sort.values()) for (int n = 0; n <= Sort.STEPS; n++) OF.put(k.item(n), new Source(k.powers, n)); OF.remove(Items.AIR); }
-        return OF.get(s.getItem());
+        return endless(s) ? new Source(Sort.values()[turned(s)].powers, Sort.STEPS) : OF.get(s.getItem());
     }
+    /** Starwrought's Perfect Singularity: a 5x of the kind it is turned to, and the forge gives it back */
+    public static boolean endless(ItemStack s) { return !s.isEmpty() && BuiltInRegistries.ITEM.getKey(s.getItem()).toString().equals("starwrought:perfect_singularity"); }
+    private static int turned(ItemStack s) { var t = BuiltInRegistries.DATA_COMPONENT_TYPE.get(net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("starwrought", "turned")); return t != null && s.get(t) instanceof Integer n ? Math.floorMod(n, Sort.values().length) : 0; }
     public static boolean cosmic(ItemStack s) { if (s.isEmpty()) return false; String n = BuiltInRegistries.ITEM.getKey(s.getItem()).toString(); return n.equals("starwrought:black_hole_singularity") || n.equals("starwrought:cosmic_singularity"); }
 }

@@ -49,7 +49,7 @@ public final class ForgeMenu extends AbstractContainerMenu {
     public boolean work(ServerPlayer p) {
         if (forge == null || forge.working() || !stillValid(p) || say() != Say.READY || !Touch.fits(weapon())) return false; StarRecipe r = next(); Power q = chosen(); ItemStack out = Touch.add(weapon(), q, source().step());
         for (var part : r.parts()) { int left = part.count(); for (int i = 0; i < 3 && left > 0; i++) if (part.ingredient().test(in.getItem(PARTS + i))) left -= in.removeItem(PARTS + i, left).getCount(); }
-        in.setItem(WEAPON, ItemStack.EMPTY); in.removeItem(SINGULARITY, 1); forge.energy.set(forge.energy.getEnergyStored() - r.power()); Keep.of(p.server).put(p.getUUID(), out); forge.begin(p, out, q); return true;
+        in.setItem(WEAPON, ItemStack.EMPTY); if (!Power.endless(in.getItem(SINGULARITY))) in.removeItem(SINGULARITY, 1); forge.energy.set(forge.energy.getEnergyStored() - r.power()); Keep.of(p.server).put(p.getUUID(), out); forge.begin(p, out, q); return true;
     }
     @Override public void removed(Player p) { super.removed(p); if (!level.isClientSide) clearContainer(p, in); }
     @Override public boolean stillValid(Player p) { return forge != null && !forge.isRemoved() && p.distanceToSqr(forge.getBlockPos().getCenter()) < 100; }

@@ -1,0 +1,34 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    " a ",
+    "bOc",
+    "d e"
+  ],
+  "key": {
+    "O": {
+      "item": "starwrought:cosmic_black_hole"
+    },
+    "a": {
+      "item": "starwrought:matter_singularity"
+    },
+    "b": {
+      "item": "starwrought:tidal_singularity"
+    },
+    "c": {
+      "item": "starwrought:light_singularity"
+    },
+    "d": {
+      "item": "starwrought:living_singularity"
+    },
+    "e": {
+      "item": "starwrought:soul_singularity"
+    }
+  },
+  "result": {
+    "id": "starwrought:perfect_singularity",
+    "count": 1
+  },
+  "time": 2400,
+  "power": 833334
+}

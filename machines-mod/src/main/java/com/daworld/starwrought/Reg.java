@@ -1,5 +1,6 @@
 package com.daworld.starwrought;
 
+import com.daworld.starwrought.creative.*;
 import com.daworld.starwrought.machine.*;
 import com.daworld.starwrought.gear.Gear;
 import com.daworld.starwrought.recipe.ForgeRecipe;
@@ -133,6 +134,20 @@ public final class Reg {
     public static final DeferredItem<Gear.Breaker> BREAKER = ITEMS.registerItem("worldbreaker", Gear.Breaker::new);
     private static DeferredItem<Gear.Armor> armor(String id, ArmorItem.Type t) { return ITEMS.registerItem(id, p -> new Gear.Armor(COSMIC_ARMOR, t, p)); }
     public static final DeferredItem<Gear.Armor> HELMET = armor("cosmic_helmet", ArmorItem.Type.HELMET), CHEST = armor("cosmic_chestplate", ArmorItem.Type.CHESTPLATE), LEGS = armor("cosmic_leggings", ArmorItem.Type.LEGGINGS), BOOTS = armor("cosmic_boots", ArmorItem.Type.BOOTS);
+    // ---- the creative items: each is made from one whole Cosmic Black Hole
+    private static DeferredBlock<WonderBlock> wonder(String id, WonderBlock.Kind k) {
+        DeferredBlock<WonderBlock> b = BLOCKS.register(id, () -> new WonderBlock(metal().strength(5, 1200).noOcclusion().lightLevel(s -> 12), k));
+        ITEMS.registerItem(id, p -> new net.minecraft.world.item.BlockItem(b.get(), p) {
+            @Override public void appendHoverText(net.minecraft.world.item.ItemStack s, TooltipContext c, java.util.List<net.minecraft.network.chat.Component> out, net.minecraft.world.item.TooltipFlag f) { for (int n = 1; n < 3; n++) out.add(net.minecraft.network.chat.Component.translatable("item.starwrought." + id + ".tip" + n).withColor(0x9AA0BC)); }
+        }, one());
+        return b;
+    }
+    private static Item.Properties one() { return new Item.Properties().rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant().stacksTo(1); }
+    public static final DeferredBlock<WonderBlock> ENDLESS_CELL = wonder("endless_cell", WonderBlock.Kind.CELL), ENDLESS_DRUM = wonder("endless_drum", WonderBlock.Kind.DRUM), BOUNDLESS_CRATE = wonder("boundless_crate", WonderBlock.Kind.CRATE), TIMELESS_RUNE = wonder("timeless_rune", WonderBlock.Kind.RUNE);
+    public static final DeferredItem<PerfectItem> PERFECT = ITEMS.registerItem("perfect_singularity", PerfectItem::new, one());
+    public static final DeferredItem<Crown> CROWN = ITEMS.registerItem("voidwalker_crown", p -> new Crown(COSMIC_ARMOR, p), one());
+    public static final DeferredItem<Unmaker> UNMAKER = ITEMS.registerItem("the_unmaker", Unmaker::new, one());
+    public static final DeferredItem<HorizonKey> KEY = ITEMS.registerItem("horizon_key", HorizonKey::new, one());
     public static final DeferredItem<GuideItem> GUIDE = ITEMS.registerItem("machine_guide", GuideItem::new);
 
     static <T extends net.minecraft.world.level.block.entity.BlockEntity> DeferredHolder<BlockEntityType<?>, BlockEntityType<T>> be(String id, BlockEntityType.BlockEntitySupplier<T> f, DeferredBlock<?>... b) {
@@ -154,12 +169,18 @@ public final class Reg {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ReactorBE>> REACTOR_BE = be("hollow_reactor", ReactorBE::new, REACTOR);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<HatchBE>> HATCH_BE = be("rune_hatch", HatchBE::new, HATCH, MID.hatch, LATE.hatch);
 
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<WonderBE>> WONDER_BE = be("wonder", WonderBE::new, ENDLESS_CELL, ENDLESS_DRUM, BOUNDLESS_CRATE, TIMELESS_RUNE);
+
     static final DeferredRegister.DataComponents DATA = DeferredRegister.createDataComponents(Registries.DATA_COMPONENT_TYPE, Starwrought.MODID);
     /** the power in a Star Cell that was picked up, and what a Singularity Press held */
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> STORED = DATA.registerComponentType("stored", b -> b.persistent(com.mojang.serialization.Codec.INT).networkSynchronized(net.minecraft.network.codec.ByteBufCodecs.VAR_INT));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<PressBE.Matter>> MATTER = DATA.registerComponentType("matter", b -> b.persistent(PressBE.Matter.CODEC).networkSynchronized(PressBE.Matter.STREAM));
 
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<PressBE.Mix>> MIX = DATA.registerComponentType("mix", b -> b.persistent(PressBE.Mix.CODEC).networkSynchronized(PressBE.Mix.STREAM));
+
+    /** which kind a Perfect Singularity is turned to, and the places in a Horizon Key */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> TURNED = DATA.registerComponentType("turned", b -> b.persistent(com.mojang.serialization.Codec.INT).networkSynchronized(net.minecraft.network.codec.ByteBufCodecs.VAR_INT));
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<java.util.List<HorizonKey.Mark>>> MARKS = DATA.registerComponentType("marks", b -> b.persistent(HorizonKey.Mark.CODEC.listOf()).networkSynchronized(HorizonKey.Mark.STREAM.apply(net.minecraft.network.codec.ByteBufCodecs.list())));
 
     public static final DeferredHolder<MenuType<?>, MenuType<MachineMenu>> MENU = MENUS.register("machine", () -> IMenuTypeExtension.create((id, inv, buf) -> {
         BlockPos at = buf.readBlockPos();
@@ -190,6 +211,10 @@ public final class Reg {
         BLOCKS.register(bus); ITEMS.register(bus); BES.register(bus); MENUS.register(bus); TYPES.register(bus); SERIALIZERS.register(bus); DATA.register(bus); ARMOR.register(bus); TABS.register(bus);
         bus.addListener((RegisterCapabilitiesEvent e) -> {
             for (var t : java.util.List.of(SIEVE_BE, KILN_BE, DRILL_BE, DOME_BE, CELL_BE, FUSER_BE, SALVAGE_BE, FOUNDRY_BE, COLLECTOR_BE, PRESS_BE, LANTERN_BE, RIFT_BE, FORGE_BE, REACTOR_BE)) machine(e, t.get());
+            for (var t : java.util.List.of(SIEVE_BE, KILN_BE, DRILL_BE, DOME_BE, FUSER_BE, SALVAGE_BE, FOUNDRY_BE, COLLECTOR_BE, PRESS_BE, RIFT_BE, FORGE_BE)) e.registerBlockEntity(WonderBE.TIMELESS, t.get(), (m, v) -> m::hurry);
+            e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, WONDER_BE.get(), (w, side) -> w.kind() == WonderBlock.Kind.CELL ? w.power : null);
+            e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, WONDER_BE.get(), (w, side) -> w.kind() == WonderBlock.Kind.DRUM ? w.liquid : null);
+            e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, WONDER_BE.get(), (w, side) -> w.kind() == WonderBlock.Kind.CRATE ? w.items : null);
             e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, HATCH_BE.get(), (h, side) -> h.liquid());
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, HATCH_BE.get(), (h, side) -> h.slots());
             e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, HATCH_BE.get(), (h, side) -> h.power());

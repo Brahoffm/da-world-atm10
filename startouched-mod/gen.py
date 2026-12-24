@@ -79,6 +79,7 @@ for f in range(F):
     an = f / F * math.tau; ux, uy = math.sin(an), -math.cos(an); al, ac = x * ux + y * uy, np.abs(x * uy - y * ux); m = (ac < .85 - .1 * np.maximum(al, 0) * .5) & (al > 0) & (al < 5.6); a[m] = solid(LIGHT['vein'], .55 + al / 12)[m]; m = (ac < .8) & (al < 0) & (al > -4.2); a[m] = solid(LIGHT['heartvein'], .35 - al / 14)[m]; a[d < 1.3] = (4, 2, 9, 255)
     for q in ((0, -7), (0, 7), (-7, 0), (7, 0)): k = (np.abs(x - q[0]) < 1) & (np.abs(y - q[1]) < 1); a[k] = (255, 96, 218, 255)
     itex(f'rift_compass_{f:02d}', a); js(A + f'models/item/rift_compass_{f:02d}.json', {'parent': 'item/generated', 'textures': {'layer0': S + f'item/rift_compass_{f:02d}'}})
+sys.path.insert(0, '../tools'); import creative_art; save(A + 'textures/item/star_of_the_sereth.png', creative_art.strip('sereth'), 3); js(A + 'models/item/star_of_the_sereth.json', {'parent': 'item/generated', 'textures': {'layer0': S + 'item/star_of_the_sereth'}})
 js(A + 'models/item/rift_compass.json', {'parent': 'item/generated', 'textures': {'layer0': S + 'item/rift_compass_00'}, 'overrides': [{'predicate': {'angle': 0}, 'model': S + 'item/rift_compass_00'}] + [{'predicate': {'angle': round((f - .5) / F, 5)}, 'model': S + f'item/rift_compass_{f % F:02d}'} for f in range(1, F + 1)]})
 
 # ---------------------------------------------------------------- what is drawn over the world: white, so that each weapon can tint it

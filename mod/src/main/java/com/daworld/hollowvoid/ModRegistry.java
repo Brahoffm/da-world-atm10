@@ -28,6 +28,9 @@ public final class ModRegistry {
     public static final DeferredItem<Item> HOLLOW_MARK = ITEMS.registerSimpleItem("hollow_mark", new Item.Properties().rarity(Rarity.EPIC));
     /** the Hollow Merchant sells it for sigils; the Star Forge's Void Ingot takes it (data/dwquests/recipe/forging) */
     public static final DeferredItem<Item> HOLLOW_SEAL = ITEMS.registerSimpleItem("hollow_seal", new Item.Properties().rarity(Rarity.EPIC).fireResistant());
+    /** each calls its boss back to the Hollow */
+    public static final java.util.Map<com.daworld.hollowvoid.rift.HollowRift.Boss, DeferredItem<com.daworld.hollowvoid.rift.CallItem>> CALLS = new java.util.EnumMap<>(com.daworld.hollowvoid.rift.HollowRift.Boss.class);
+    static { for (var b : com.daworld.hollowvoid.rift.HollowRift.Boss.values()) CALLS.put(b, ITEMS.registerItem("call_" + b.name().toLowerCase(java.util.Locale.ROOT), p -> new com.daworld.hollowvoid.rift.CallItem(p, b), new Item.Properties().rarity(Rarity.EPIC).fireResistant().stacksTo(16))); }
     /** the guide book */
     public static final DeferredItem<HollowGuideItem> HOLLOW_GUIDE = ITEMS.registerItem("hollow_guide", HollowGuideItem::new, new Item.Properties().rarity(Rarity.UNCOMMON));
     /** Emptiness, the Hollow Blade: 10 attack damage (5 + netherite's 4 + the player's 1), sword speed */
@@ -35,7 +38,7 @@ public final class ModRegistry {
             new Item.Properties().rarity(Rarity.EPIC).fireResistant().attributes(SwordItem.createAttributes(net.minecraft.world.item.Tiers.NETHERITE, 5, -2.4f))));
 
     static void creativeTabs(net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent e) {
-        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.INGREDIENTS) { e.accept(VOID_INGOT.get()); e.accept(HOLLOW_MARK.get()); e.accept(HOLLOW_SEAL.get()); if (!net.neoforged.fml.ModList.get().isLoaded("ironstar")) e.accept(HOLLOW_GUIDE.get()); }
+        if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.INGREDIENTS) { e.accept(VOID_INGOT.get()); e.accept(HOLLOW_MARK.get()); e.accept(HOLLOW_SEAL.get()); CALLS.values().forEach(c -> e.accept(c.get())); if (!net.neoforged.fml.ModList.get().isLoaded("ironstar")) e.accept(HOLLOW_GUIDE.get()); }
         if (e.getTabKey() == net.minecraft.world.item.CreativeModeTabs.COMBAT) { e.accept(EMPTINESS.get()); }
     }
 

@@ -65,7 +65,8 @@ public final class GuideScreen extends Screen {
                     new Chapter("rift_extractor", Reg.RIFT, Reg.RIFT.get(), 1, some(Reg.HEART), "rift_extractor", "void_pillar"),
                     new Chapter("star_forge", Reg.FORGE, Reg.FORGE.get(), 1, pattern(), "star_forge"),
                     new Chapter("hollow_reactor", Reg.REACTOR, Reg.REACTOR.get(), 1, some(Reg.MATTER_ITEM), "hollow_reactor"),
-                    new Chapter("cosmic", Reg.BLADE, null, 1, none(), "forging/starfall_blade", "forging/worldbreaker", "forging/cosmic_helmet", "forging/cosmic_chestplate", "forging/cosmic_leggings", "forging/cosmic_boots"));
+                    new Chapter("cosmic", Reg.BLADE, null, 1, none(), "forging/starfall_blade", "forging/worldbreaker", "forging/cosmic_helmet", "forging/cosmic_chestplate", "forging/cosmic_leggings", "forging/cosmic_boots"),
+                    new Chapter("wonders", Reg.COSMIC_HOLE, null, 4, none(), "forging/endless_cell", "forging/endless_drum", "forging/boundless_crate", "forging/timeless_rune", "forging/perfect_singularity", "forging/voidwalker_crown", "forging/the_unmaker", "forging/horizon_key"));
             // the Hollow Void mod's ingot, when it is there: its recipe is in that mod
             var ingot = net.minecraft.core.registries.BuiltInRegistries.ITEM.getOptional(net.minecraft.resources.ResourceLocation.parse("dwquests:void_ingot"));
             if (ingot.isPresent()) { rows.add(chapters.size()); chapters.add(new Chapter("void_ingot", ingot.get(), null, 1, none(), "dwquests:forging/void_ingot")); }

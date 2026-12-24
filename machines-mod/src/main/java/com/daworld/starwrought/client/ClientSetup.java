@@ -29,8 +29,10 @@ public final class ClientSetup {
             e.registerBlockEntityRenderer(Reg.RIFT_BE.get(), c -> new MachineRenderer<>(MachineRenderer::rift));
             e.registerBlockEntityRenderer(Reg.FORGE_BE.get(), c -> new MachineRenderer<>(MachineRenderer::forge));
             e.registerBlockEntityRenderer(Reg.REACTOR_BE.get(), c -> new MachineRenderer<>(MachineRenderer::reactor));
+            e.registerBlockEntityRenderer(Reg.WONDER_BE.get(), c -> new WonderRenderer());
             e.registerBlockEntityRenderer(Reg.DOME_BE.get(), c -> new MachineRenderer<>(MachineRenderer::dome));
         });
+        com.daworld.starwrought.creative.HorizonKey.open = h -> net.minecraft.client.Minecraft.getInstance().setScreen(new KeyScreen(h));
         modBus.addListener((RegisterMenuScreensEvent e) -> e.register(Reg.MENU.get(), MachineScreen::new));
         // which step it is, small in the corner of the icon
         modBus.addListener((net.neoforged.neoforge.client.event.RegisterItemDecorationsEvent e) -> { for (var l : Reg.KINDS.values()) for (int k = 1; k < l.size(); k++) step(e, l.get(k), k); step(e, Reg.BLACK_HOLE_1, 1); });

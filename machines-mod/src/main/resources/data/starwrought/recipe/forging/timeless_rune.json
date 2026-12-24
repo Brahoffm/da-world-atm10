@@ -1,0 +1,25 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "XSX",
+    "SOS",
+    "XSX"
+  ],
+  "key": {
+    "O": {
+      "item": "starwrought:cosmic_black_hole"
+    },
+    "X": {
+      "item": "starwrought:void_crystal"
+    },
+    "S": {
+      "item": "starwrought:speed_rune"
+    }
+  },
+  "result": {
+    "id": "starwrought:timeless_rune",
+    "count": 1
+  },
+  "time": 2400,
+  "power": 833334
+}

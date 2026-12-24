@@ -27,7 +27,8 @@ def starwrought():
         big(1, 'salvage_beacon', 'salvage_beacon', 'sky_crystal'), big(1, 'star_foundry', 'star_foundry', 'stellar_pillar'),
         sw(2, 'beyond', 'void_alloy', 1, 'fusing/void_alloy', 'void_casing'), small(2, 'void_collector', 'void_collector', 'void_crystal'), big(2, 'singularity_press', 'singularity_press', show=mc('iron_block')), small(2, 'soul_lantern', 'soul_lantern'),
         sw(2, 'singularities', 'light_singularity_2', 3, 'forging/black_hole_singularity', 'forging/black_hole_singularity_1', 'forging/cosmic_black_hole'), big(2, 'rift_extractor', 'rift_extractor', 'void_pillar', show=[W + 'unmade_heart']), big(2, 'star_forge', 'star_forge', pattern=W + 'forging/starfall_blade'),
-        big(2, 'hollow_reactor', 'hollow_reactor', show=[W + 'void_matter']), sw(2, 'cosmic', 'starfall_blade', 1, 'forging/starfall_blade', 'forging/worldbreaker', 'forging/cosmic_helmet', 'forging/cosmic_chestplate', 'forging/cosmic_leggings', 'forging/cosmic_boots')])
+        big(2, 'hollow_reactor', 'hollow_reactor', show=[W + 'void_matter']), sw(2, 'cosmic', 'starfall_blade', 1, 'forging/starfall_blade', 'forging/worldbreaker', 'forging/cosmic_helmet', 'forging/cosmic_chestplate', 'forging/cosmic_leggings', 'forging/cosmic_boots'),
+        sw(2, 'wonders', 'cosmic_black_hole', 4, 'forging/cosmic_black_hole', *('forging/' + w for w in 'endless_cell endless_drum boundless_crate timeless_rune perfect_singularity voidwalker_crown the_unmaker horizon_key'.split()))])
 
 # ================================================================ Hollow Void
 H = 'dwquests:'; J = 'dwquests.guide.'
@@ -42,6 +43,7 @@ def hollow():
         hv(0, 'start', 'hollow_guide', 2, first=text('Before the first block was placed, there was only the Hollow. This part of the book is about what came out of it.\n\n1. Find the Hollow Merchant at spawn, and bring him what he seeks.\n\n2. Beat the week\'s boss in the Hollow Rift.\n\n3. Spend the Sigils you earn on his wares.\n\n4. Forge the Void Metal.')),
         hv(0, 'merchant', 'minecraft:ender_eye', 1, who=who('hollow_merchant', 2.9, .1)), hv(0, 'sigils', 'hollow_mark', 1), hv(0, 'wares', 'minecraft:chest', 1, wares=True),
         hv(1, 'rift', 'minecraft:crying_obsidian', 2), hv(1, 'unmade', 'minecraft:ender_pearl', 2, who=who('unmade', 21, 0, True)), hv(1, 'devourer', 'minecraft:dragon_head', 2, who=who('devourer', 9, 0, True)), hv(1, 'echo', 'minecraft:echo_shard', 2, who=who('echo', 8.8, 1.1)),
+        hv(1, 'calls', 'call_unmade', 2, 'fusing/call_unmade', 'fusing/call_devourer', 'fusing/call_echo'),
         hv(2, 'voidrend', 'minecraft:enchanted_book', 2),
         hv(2, 'metal', 'void_ingot', 1, 'forging/void_ingot', first=text('The strongest metal for Silent Gear.\n\nA Void Ingot is made in the *Star Forge*, a big machine of Starwrought. The chapters under that bookmark show how to get there.\n\nEach ingot takes two Hollow Marks, a Hollow Seal, Rift Essence, a Star Core, Void Alloy and echo shards.\n\nThe Merchant sells the Seal for 8 Sigils.'))])
 

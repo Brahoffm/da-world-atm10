@@ -240,11 +240,11 @@ public final class LateTests {
         int n = held(m, Reg.ESSENCE.get()); check(h, n >= 6 && n <= 9, n + " essence"); check(h, held(m, Reg.MATTER_ITEM.get()) >= 24, "Void Matter"); eq(h, 0, held(m, Reg.HEART.get()), "hearts left"); h.succeed();
     }
     @GameTest(template = "arena") public static void forgeMakesEveryPattern(GameTestHelper h) {
-        ForgeBE m = built(h, Reg.FORGE.get(), Direction.SOUTH); var all = h.getLevel().getRecipeManager().getAllRecipesFor(Reg.FORGING.get()); eq(h, net.neoforged.fml.ModList.get().isLoaded("dwquests") ? 10 : 9, all.size(), "patterns");
+        ForgeBE m = built(h, Reg.FORGE.get(), Direction.SOUTH); var all = h.getLevel().getRecipeManager().getAllRecipesFor(Reg.FORGING.get()); eq(h, net.neoforged.fml.ModList.get().isLoaded("dwquests") ? 18 : 17, all.size(), "patterns");
         for (var r : all) {
             ForgeRecipe f = r.value(); for (int k = 0; k < 81; k++) { ItemStack[] i = f.at(k).getItems(); m.items.setStackInSlot(k, i.length == 0 ? ItemStack.EMPTY : i[0].copyWithCount(1)); }
             for (int i = 0; i < f.time(); i++) { if (i % 100 == 0) full(m); m.serverTick(); }
-            if (f.result().is(Reg.COSMIC_HOLE.get())) { eq(h, 9, (int) java.util.stream.IntStream.range(0, 81).filter(k -> f.at(k).test(new ItemStack(Reg.BLACK_HOLE_1.get()))).count(), "Black Holes 1x in the last recipe"); for (var q : Reg.MACHINE_RELICS.values()) eq(h, 9, (int) java.util.stream.IntStream.range(0, 81).filter(k -> f.at(k).test(new ItemStack(q.get()))).count(), "in the last recipe: " + q.getId()); }
+            if (f.result().is(Reg.COSMIC_HOLE.get())) { eq(h, 4, (int) java.util.stream.IntStream.range(0, 81).filter(k -> f.at(k).test(new ItemStack(Reg.BLACK_HOLE_1.get()))).count(), "Black Holes 1x in the last recipe"); for (var q : Reg.MACHINE_RELICS.values()) eq(h, 4, (int) java.util.stream.IntStream.range(0, 81).filter(k -> f.at(k).test(new ItemStack(q.get()))).count(), "in the last recipe: " + q.getId()); }
             eq(h, 1, held(m, f.result().getItem()), "made of " + r.id()); for (int k = 0; k < 81; k++) check(h, m.items.getStackInSlot(k).isEmpty(), "left in slot " + k); m.items.setStackInSlot(81, ItemStack.EMPTY);
         }
         m.items.setStackInSlot(4, new ItemStack(Items.DIRT)); eq(h, 5, m.automation.insertItem(3, new ItemStack(Items.DIRT, 5), false).getCount(), "pipe into an empty place"); eq(h, 0, m.automation.insertItem(4, new ItemStack(Items.DIRT, 5), false).getCount(), "pipe topping up"); h.succeed();

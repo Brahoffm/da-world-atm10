@@ -145,6 +145,25 @@
    "make": []
   },
   {
+   "id": "dwquests:calls",
+   "name": "dwquests.guide.calls",
+   "tab": 1,
+   "icon": "dwquests:call_unmade",
+   "pages": [
+    {
+     "text": "dwquests.guide.calls.1"
+    },
+    {
+     "text": "dwquests.guide.calls.2"
+    }
+   ],
+   "make": [
+    "dwquests:fusing/call_unmade",
+    "dwquests:fusing/call_devourer",
+    "dwquests:fusing/call_echo"
+   ]
+  },
+  {
    "id": "dwquests:voidrend",
    "name": "dwquests.guide.voidrend",
    "tab": 2,

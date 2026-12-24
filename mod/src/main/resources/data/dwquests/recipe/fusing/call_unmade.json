@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "starwrought"
+    }
+  ],
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:matter_singularity"
+      }
+    },
+    {
+      "item": {
+        "item": "starwrought:void_matter"
+      },
+      "n": 16
+    },
+    {
+      "item": {
+        "item": "minecraft:ender_eye"
+      },
+      "n": 8
+    }
+  ],
+  "result": "dwquests:call_unmade",
+  "time": 600,
+  "power": 1000
+}

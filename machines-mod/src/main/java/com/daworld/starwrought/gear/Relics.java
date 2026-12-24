@@ -24,14 +24,16 @@ public final class Relics {
     public static void init() {
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, (LivingDeathEvent e) -> { if (e.getEntity().level() instanceof ServerLevel l) died(l, BuiltInRegistries.ENTITY_TYPE.getKey(e.getEntity().getType()), e.getEntity().position()); });
     }
+    /** the chance of a second relic: a fifth for each level of Looting on what the player holds, so Looting V always brings one */
+    public static float second(ServerPlayer p) { return Math.min(1, .2f * p.getMainHandItem().getEnchantmentLevel(p.registryAccess().lookupOrThrow(net.minecraft.core.registries.Registries.ENCHANTMENT).getOrThrow(net.minecraft.world.item.enchantment.Enchantments.LOOTING))); }
     /** @return how many players got one */
     public static int died(ServerLevel l, ResourceLocation type, net.minecraft.world.phys.Vec3 at) {
         Supplier<Item> item = OF.get(type);
         if (item == null) return 0;
         int n = 0;
         for (ServerPlayer p : l.players()) if (!p.isSpectator() && p.position().distanceToSqr(at) < NEAR * NEAR) {
-            ItemStack s = new ItemStack(item.get());
-            p.sendSystemMessage(Component.translatable("starwrought.relic", s.getHoverName().copy().withStyle(ChatFormatting.LIGHT_PURPLE)).withStyle(ChatFormatting.GRAY));
+            ItemStack s = new ItemStack(item.get(), 1 + (l.random.nextFloat() < second(p) ? 1 : 0));
+            p.sendSystemMessage(Component.translatable("starwrought.relic", s.getHoverName().copy().append(s.getCount() > 1 ? " x" + s.getCount() : "").withStyle(ChatFormatting.LIGHT_PURPLE)).withStyle(ChatFormatting.GRAY));
             if (!p.getInventory().add(s)) p.drop(s, false);
             n++;
         }

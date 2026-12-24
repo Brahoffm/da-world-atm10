@@ -106,7 +106,7 @@ public final class Gear {
     }
 
     /** what each piece does comes from attributes, so it ends the moment it's taken off */
-    public static final class Armor extends ArmorItem {
+    public static class Armor extends ArmorItem {
         public Armor(Holder<ArmorMaterial> m, Type t, Properties p) { super(m, t, p.fireResistant().rarity(Rarity.EPIC).stacksTo(1)); }
         @Override public ItemAttributeModifiers getDefaultAttributeModifiers() {
             ItemAttributeModifiers base = super.getDefaultAttributeModifiers(); EquipmentSlotGroup g = EquipmentSlotGroup.bySlot(type.getSlot());

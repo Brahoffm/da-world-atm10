@@ -71,6 +71,17 @@ public final class StarTests {
         var r = h.getLevel().registryAccess(); check(h, ItemStack.matches(s, ItemStack.parseOptional(r, (net.minecraft.nbt.CompoundTag) s.save(r))), "saved and loaded"); var old = com.google.gson.JsonParser.parseString("{\"stars\":[\"coal\",\"coal\"]}"); eq(h, 2., Touch.CODEC.parse(com.mojang.serialization.JsonOps.INSTANCE, old).getOrThrow().level(Power.COAL), "an old weapon");
         for (Power p : Power.values()) for (int k = 5; k <= 55; k++) p.text(k / 5.); h.succeed();
     }
+    /** Starwrought's Perfect Singularity counts as a 5x of the kind it is turned to, and stays */
+    @GameTest(template = "arena") public static void aPerfectOneIsNotUsedUp(GameTestHelper h) {
+        ServerPlayer p = player(h); ForgeMenu m = open(p, forge(h)); fill(h, m, new ItemStack(Items.IRON_SWORD), Power.IRON); ItemStack s = new ItemStack(item("starwrought:perfect_singularity")); p.setItemInHand(InteractionHand.MAIN_HAND, s); s.use(h.getLevel(), p, InteractionHand.MAIN_HAND); p.setItemInHand(InteractionHand.OFF_HAND, s); s.use(h.getLevel(), p, InteractionHand.OFF_HAND);
+        eq(h, 5, Power.of(s).step(), "its step"); eq(h, Power.Sort.LIGHT.powers, Power.of(s).powers(), "turned twice"); m.in.setItem(1, s.copy()); m.choose(Power.STARDUST); check(h, m.work(p), "the forge: " + m.say()); check(h, Power.endless(m.in.getItem(1)), "it was used up"); h.succeed();
+    }
+    /** Oru makes a Star of the Sereth for those who finished their story, as often as they bring what it takes */
+    @GameTest(template = "arena", timeoutTicks = 400) public static void oruMakesStars(GameTestHelper h) {
+        ServerPlayer p = player(h); var k = Reg.KEEPER.get().create(h.getLevel()); k.moveTo(h.absolutePos(MID).getCenter()); h.getLevel().addFreshEntity(k); eq(h, com.daworld.startouched.oru.Talk.Star.NOT_YET, com.daworld.startouched.oru.Talk.star(p, k), "too early");
+        com.daworld.startouched.oru.Story.of(p).step = com.daworld.startouched.oru.Story.DONE; eq(h, com.daworld.startouched.oru.Talk.Star.NO_PARTS, com.daworld.startouched.oru.Talk.star(p, k), "nothing to give"); com.daworld.startouched.oru.Talk.STAR_PARTS.forEach((i, n) -> { for (int c = n; c > 0; c -= 64) p.getInventory().add(new ItemStack(item(i), Math.min(64, c))); });
+        check(h, com.daworld.startouched.oru.Talk.star(p, k, true), "begun"); com.daworld.startouched.oru.Talk.STAR_PARTS.forEach((i, n) -> eq(h, 0, count(p, item(i)), "left of " + i)); eq(h, com.daworld.startouched.oru.Talk.Star.BUSY, com.daworld.startouched.oru.Talk.star(p, k), "at work"); h.succeedWhen(() -> h.assertTrue(count(p, Reg.SERETH.get()) == 1, "no star yet"));
+    }
     @GameTest(template = "arena") public static void thePlayerPicksThePower(GameTestHelper h) {
         ServerPlayer p = player(h); ForgeMenu m = open(p, forge(h)); m.in.setItem(0, new ItemStack(Items.IRON_SWORD)); m.in.setItem(1, new ItemStack(Power.Sort.SOUL.item(2))); for (int k = 0; k < 4; k++) { check(h, m.clickMenuButton(p, k + 1), "button"); eq(h, Power.Sort.SOUL.powers.get(k), m.chosen(), "power " + k); eq(h, List.of(2), Touch.of(m.preview()).steps(), "step"); }
         m.in.setItem(1, new ItemStack(Power.GOLD.old())); eq(h, Power.GOLD, m.chosen(), "an old one has only its own"); h.succeed();

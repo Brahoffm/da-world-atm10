@@ -1,0 +1,28 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "EXE",
+    " OB",
+    "X  "
+  ],
+  "key": {
+    "O": {
+      "item": "starwrought:cosmic_black_hole"
+    },
+    "E": {
+      "item": "starwrought:rift_essence"
+    },
+    "X": {
+      "item": "starwrought:void_crystal"
+    },
+    "B": {
+      "item": "starwrought:worldbreaker"
+    }
+  },
+  "result": {
+    "id": "starwrought:the_unmaker",
+    "count": 1
+  },
+  "time": 2400,
+  "power": 833334
+}

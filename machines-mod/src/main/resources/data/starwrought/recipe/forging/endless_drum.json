@@ -1,0 +1,25 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "TGT",
+    "GOG",
+    "TGT"
+  ],
+  "key": {
+    "O": {
+      "item": "starwrought:cosmic_black_hole"
+    },
+    "T": {
+      "item": "starwrought:tidal_singularity"
+    },
+    "G": {
+      "item": "starwrought:star_glass"
+    }
+  },
+  "result": {
+    "id": "starwrought:endless_drum",
+    "count": 1
+  },
+  "time": 2400,
+  "power": 833334
+}

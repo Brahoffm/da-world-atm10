@@ -1,0 +1,25 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "LCL",
+    "COC",
+    "LCL"
+  ],
+  "key": {
+    "O": {
+      "item": "starwrought:cosmic_black_hole"
+    },
+    "L": {
+      "item": "starwrought:light_singularity"
+    },
+    "C": {
+      "item": "starwrought:star_cell"
+    }
+  },
+  "result": {
+    "id": "starwrought:endless_cell",
+    "count": 1
+  },
+  "time": 2400,
+  "power": 833334
+}

@@ -99,8 +99,10 @@ public class PressBE extends MultiBE {
     /** thousandths of a point a tick, with its runes */
     public long speed() { return Math.max(1, (long) (Config.pressSpeed() * Worth.ONE * Math.pow(1 / .65, runes(Reg.SPEED.get())))); }
 
+    /** how much more a press takes in beside a Timeless Rune: it has no single job that could be finished */
+    public static final int HURRY = 10;
     @Override public void serverTick() {
-        everyTick(); if (!built()) { status = Status.NOT_BUILT; light(false); return; }
+        boolean fast = takeHurry(); everyTick(); if (!built()) { status = Status.NOT_BUILT; light(false); return; }
         long need = need(), sum = sum(); Kind won = sum >= need ? leads() : null;
         if (won != null) {
             ItemStack out = new ItemStack(Reg.KINDS.get(won).get(step).get());
@@ -111,9 +113,9 @@ public class PressBE extends MultiBE {
         int cost = cost(); boolean working = false; fold(); publish();
         if (owed > 0 || waiting()) {
             if (energy.getEnergyStored() < cost) { status = Status.NO_POWER; light(false); return; }
-            long speed = speed(); owed = Math.max(0, owed - speed);
+            long slow = speed(), speed = fast ? slow * HURRY : slow; owed = Math.max(0, owed - speed);
             if (owed == 0) { long most = sum >= need ? Long.MAX_VALUE : need - sum; working = take(speed, most); } else working = true;
-            if (working) { energy.add(-cost); changed(); part += speed; long tick = Math.max(1, Config.pressSpeed()) * Worth.ONE; if (part >= tick) { done((int) (part / tick)); part %= tick; } }
+            if (working) { energy.add(-cost); changed(); part += slow; long tick = Math.max(1, Config.pressSpeed()) * Worth.ONE; if (part >= tick) { done((int) (part / tick)); part %= tick; } }
         }
         status = working ? Status.WORKING : sum() >= need && leads() == null ? Status.MIXED : Status.IDLE; light(working);
     }

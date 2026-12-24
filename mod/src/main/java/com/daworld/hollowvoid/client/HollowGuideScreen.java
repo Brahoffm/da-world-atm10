@@ -48,6 +48,7 @@ public final class HollowGuideScreen extends Screen {
                     new Chapter(2, "unmade", Items.ENDER_PEARL, 2, ModRegistry.UNMADE_CORE, 21, 0),
                     new Chapter(2, "devourer", Items.DRAGON_HEAD, 2, ModRegistry.DEVOURER, 9, 0),
                     new Chapter(2, "echo", Items.ECHO_SHARD, 2, ModRegistry.ECHO, 6.4f, .7f),
+                    new Chapter(2, "calls", ModRegistry.CALLS.get(com.daworld.hollowvoid.rift.HollowRift.Boss.UNMADE), 2, null, 0, 0),
                     new Chapter(3, "voidrend", Items.ENCHANTED_BOOK, 2, null, 0, 0),
                     new Chapter(3, "metal", ModRegistry.VOID_INGOT, 1, null, 0, 0, INGOT));
             int stage = 0; for (int i = 0; i < chapters.size(); i++) { if (chapters.get(i).stage != stage) rows.add(-(stage = chapters.get(i).stage)); rows.add(i); }

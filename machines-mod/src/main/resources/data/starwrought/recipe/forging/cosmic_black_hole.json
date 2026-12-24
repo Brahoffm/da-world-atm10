@@ -1,20 +1,88 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "advanced_ae"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "ars_nouveau"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "cataclysm"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "deeperdarker"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "draconicevolution"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "dwquests"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "forbidden_arcanus"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "ironstar"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "justdirethings"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "mekanism"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "modern_industrialization"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "mysticalagriculture"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "oritech"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "powah"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "starhold"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "startouched"
+        }
+      ]
+    }
+  ],
   "type": "starwrought:forging",
   "pattern": [
-    "aaabbbccc",
-    "aaabbbccc",
-    "aaabbbccc",
-    "dddHHHeee",
-    "dddHHHeee",
-    "dddHHHeee",
-    "fffhhhggg",
-    "fffhhhggg",
-    "fffhhhggg"
+    "abcdefgha",
+    "hiFjSkFlb",
+    "gS1K2KvSc",
+    "ftKHMHKmd",
+    "eFvDZP3Fe",
+    "dsKHBHKnf",
+    "cSvK5K4Sg",
+    "brFqSpFoh",
+    "ahgfedcba"
   ],
   "key": {
-    "H": {
-      "item": "starwrought:black_hole_singularity_1"
-    },
     "a": {
       "item": "starwrought:fallen_core"
     },
@@ -38,6 +106,87 @@
     },
     "h": {
       "item": "starwrought:folded_space"
+    },
+    "1": {
+      "item": "starwrought:matter_singularity_5"
+    },
+    "2": {
+      "item": "starwrought:tidal_singularity_5"
+    },
+    "3": {
+      "item": "starwrought:light_singularity_5"
+    },
+    "4": {
+      "item": "starwrought:living_singularity_5"
+    },
+    "5": {
+      "item": "starwrought:soul_singularity_5"
+    },
+    "H": {
+      "item": "starwrought:black_hole_singularity_1"
+    },
+    "K": {
+      "item": "starwrought:star_core"
+    },
+    "i": {
+      "item": "draconicevolution:chaotic_core"
+    },
+    "j": {
+      "item": "mekanism:pellet_antimatter"
+    },
+    "k": {
+      "item": "modern_industrialization:quantum_upgrade"
+    },
+    "l": {
+      "item": "powah:crystal_nitro"
+    },
+    "m": {
+      "item": "advanced_ae:quantum_storage_component"
+    },
+    "n": {
+      "item": "mysticalagriculture:awakened_supremium_essence"
+    },
+    "o": {
+      "item": "forbidden_arcanus:eternal_stella"
+    },
+    "p": {
+      "item": "justdirethings:eclipsealloy_ingot"
+    },
+    "q": {
+      "item": "deeperdarker:heart_of_the_deep"
+    },
+    "r": {
+      "item": "cataclysm:void_core"
+    },
+    "s": {
+      "item": "oritech:overcharged_crystal"
+    },
+    "t": {
+      "item": "ars_nouveau:wilden_tribute"
+    },
+    "F": {
+      "item": "ironstar:faultsteel_block"
+    },
+    "S": {
+      "item": "ironstar:shadesteel_block"
+    },
+    "v": {
+      "item": "dwquests:void_ingot"
+    },
+    "M": {
+      "item": "ironstar:drowned_moon"
+    },
+    "P": {
+      "item": "ironstar:planet_seed"
+    },
+    "B": {
+      "item": "ironstar:first_ember"
+    },
+    "D": {
+      "item": "starhold:singularity_drum"
+    },
+    "Z": {
+      "item": "startouched:star_of_the_sereth"
     }
   },
   "result": {

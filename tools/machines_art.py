@@ -153,6 +153,9 @@ for k in KINDS:
     for st in range(6): animated(kind(k, st), lambda f: sg.frame(k, st, f))
 for st in (0, 1): animated(kind('black_hole', st), lambda f: sg.frame('hole', st, f))
 animated('cosmic_black_hole', sg.cosmic)
+import creative_art as ca
+WONDERS = dict(endless_cell='cell', endless_drum='drum', boundless_crate='crate', timeless_rune='rune', perfect_singularity='perfect', voidwalker_crown='crown', the_unmaker='unmaker', horizon_key='key')
+for n, i in WONDERS.items(): animated(n, ca.framed(i))
 item('soul', ['', '.......r', '......rR', '...r..rRr', '...rr.rRRr', '....rrRRRr', '...rRRwwRRr', '..rRRwwwwRRr', '..rRwwwwwwRr', '..rRwkwwkwRr', '..rRwkwwkwRr', '..rRwwwwwwRr', '...rRwkkwRr', '....rRRRRr', '.....rrrr'], {'r': (150, 26, 44), 'R': (240, 72, 88), 'w': (255, 214, 214), 'k': (40, 4, 14)})
 # what the big machines make on the side
 RELICS = dict(
@@ -190,6 +193,14 @@ def worn(name, parts):                                                       # e
     save(A + f'textures/models/armor/{name}.png', a)
 worn('cosmic_layer_1', [(0, 0, 8, 8, 8, 0, 6), (16, 16, 8, 12, 4, 0, 12), (40, 16, 4, 12, 4, 0, 7), (0, 16, 4, 12, 4, 7, 12)]); worn('cosmic_layer_2', [(16, 16, 8, 12, 4, 8, 12), (0, 16, 4, 12, 4, 0, 9)])
 p = A + 'textures/models/armor/cosmic_layer_1.png'; a = np.array(Image.open(p)); a[11:14, 9:15] = 0; Image.fromarray(a).save(p)       # open at the face
+
+a = np.array(Image.open(A + 'textures/models/armor/cosmic_layer_1.png')) * 0                  # the Voidwalker's Crown: a gold band with points, and the five colours in it
+for x in range(32):
+    for y in range(8, 11 + 1): a[y, x] = (*((255, 236, 160) if y == 8 and x % 4 == 1 else (232, 176, 64) if y < 11 else (150, 96, 28)), 255)
+    if x % 4 in (0, 1, 2): a[8, x] = (232, 176, 64, 255)
+    if x % 4 == 3: a[8, x] = 0
+    if x % 4 == 1: a[10, x] = (*ca.KC[x // 4 % 5], 255); a[9, x] = (250, 226, 255, 255)
+save(A + 'textures/models/armor/voidwalker_crown.png', a)
 
 # ---- models
 FULL = {'block_light': 15, 'sky_light': 15}
@@ -311,6 +322,15 @@ if os.path.exists(D + 'recipe/forging/cosmic_singularity.json'): os.remove(D + '
 
 # ---- names
 TIER = ['', 'Double ', 'Triple ', 'Quadruple ']
+# the four blocks without end: a frame of the last stage, open in the middle, where WonderRenderer draws what moves. In the inventory they show their moving picture
+def wonder_block(n, build):
+    m = Model(tn('case', 3)); build(m); q = A + f'models/item/{n}.json'; keep = json.load(open(q)); m.done(n); js(q, keep); state(n)
+def b_cell(m): base(m, 3); posts(m, 4, 9, 2.4, 3); m.box(0, 13, 0, 16, 1, 16, tn('trim', 3)).box(1, 14, 1, 14, 2, 14, tn('plate', 3))
+def b_drum(m): m.box(1, 0, 1, 14, 2, 14, tn('dark', 3), tn('plate', 3)).box(.5, 2, .5, 15, 1, 15, tn('trim', 3)); [m.box(x, 3, z, 1.4, 11, 1.4, tn('trim', 3)) for x in (1, 13.6) for z in (1, 13.6)]; m.box(.5, 14, .5, 15, 1.2, 1.6, tn('trim', 3)).box(.5, 14, 13.9, 15, 1.2, 1.6, tn('trim', 3)).box(.5, 14, 2.1, 1.6, 1.2, 11.8, tn('trim', 3)).box(13.9, 14, 2.1, 1.6, 1.2, 11.8, tn('trim', 3))
+def b_crate(m): m.box(0, 0, 0, 16, 9, 16, tn('case', 3), tn('plate', 3)); [m.box(x, 0, z, 2, 11, 2, tn('trim', 3)) for x in (-.1, 14.1) for z in (-.1, 14.1)]; m.box(2, 9, 2, 12, 1, 12, tn('trim', 3), tn('dark', 3))
+def b_rune(m): m.box(1, 0, 1, 14, 2, 14, tn('dark', 3), tn('plate', 3)).box(3, 2, 3, 10, 1, 10, tn('trim', 3)).box(5, 3, 5, 6, 2, 6, tn('case', 3))
+for n, b in (('endless_cell', b_cell), ('endless_drum', b_drum), ('boundless_crate', b_crate), ('timeless_rune', b_rune)): wonder_block(n, b)
+
 L = {'itemGroup.starwrought': 'Starwrought'}
 for k, v in dict(copper_frame='Copper Rune Frame', copper_casing='Copper Casing', copper_lamp='Copper Lamp Casing', copper_vent='Copper Vent', copper_pillar='Copper Coil Pillar', dome_glass='Dome Glass', sun_crystal='Sun Crystal', rune_hatch='Rune Hatch',
                  star_sieve='Star Sieve', solar_kiln='Solar Kiln', meteor_drill='Meteor Drill', biodome='Biodome', stardust_block='Block of Stardust').items(): L[f'block.{ID}.{k}'] = v
@@ -327,7 +347,7 @@ for k in SING: L[f'item.{ID}.{k}_singularity'] = f'{k.capitalize()} Singularity'
 for k in KINDS:
     L[f'{ID}.kind.{k}'] = k.capitalize()
     for st in range(6): L[f'item.{ID}.{kind(k, st)}'] = f'{k.capitalize()} Singularity' + (f' {st}x' if st else '')
-L.update({f'item.{ID}.black_hole_singularity': 'Black Hole', f'item.{ID}.black_hole_singularity_1': 'Black Hole 1x', f'item.{ID}.cosmic_black_hole': 'Cosmic Black Hole', f'item.{ID}.cosmic_black_hole.tip': 'The last thing there is to make', f'item.{ID}.soul': 'Soul'})
+L.update({f'item.{ID}.black_hole_singularity': 'Black Hole', f'item.{ID}.black_hole_singularity_1': 'Black Hole 1x', f'item.{ID}.cosmic_black_hole': 'Cosmic Black Hole', f'item.{ID}.cosmic_black_hole.tip': 'The hardest thing there is to make. A whole one becomes one thing without end', f'item.{ID}.soul': 'Soul'})
 for k, (n, m) in dict(fallen_core=('Fallen Core', 'Meteor Drill'), eternal_seed=('Eternal Seed', 'Biodome'), drifter_compass=("Drifter's Compass", 'Salvage Beacon'), undying_ember=('Undying Ember', 'Star Foundry'), rift_shard=('Rift Shard', 'Rift Extractor'), first_spark=('First Spark', 'Star Forge'), captured_horizon=('Captured Horizon', 'Hollow Reactor'), folded_space=('Folded Space', 'Singularity Press')).items():
     L[f'item.{ID}.{k}'] = n; L[f'item.{ID}.{k}.tip'] = f'A {m} makes one after working for a very long time'
 L.update({f'{ID}.singularity.old': 'From before. It still works, but no more can be made.', f'{ID}.singularity.holds': 'Holds %s points, mostly %s', f'{ID}.singularity.next': '%s of these in a Singularity Press make the next step',
@@ -337,6 +357,18 @@ L.update({f'{ID}.singularity.old': 'From before. It still works, but no more can
     f'{ID}.status.mixed': 'Too mixed', f'tag.item.{ID}.never_pressed': 'Too precious to press', f'tag.item.{ID}.black_holes': 'Black Holes', f'tag.item.{ID}.kinds': 'Singularities of the five kinds', f'tag.item.{ID}.living': 'Counts as Living', f'tag.item.{ID}.rift_bosses': 'Relics of the Rift bosses', f'{ID}.status.press_idle': 'Waiting for more', f'{ID}.status.lantern_idle': 'Listening', f'{ID}.status.lantern_working': 'Caught a soul', f'{ID}.status.lantern_full': 'Full of souls',
     f'{ID}.jei.relics': 'Relics of the big machines', f'{ID}.jei.relic': 'One for every %s minutes of work', f'{ID}.jei.press.step': '5 of the step before', f'{ID}.jei.press.matter': 'Any block or item. 51% decides.', f'{ID}.jei.press.tidal': 'Any liquid. 51% decides.',
     f'{ID}.jei.press.light': 'Spent fuel, or power: %s FE a point', f'{ID}.jei.press.living': 'Anything that grows. 51% decides.', f'{ID}.jei.press.soul': 'Caught by a Soul Lantern'})
+L.update({f'block.{ID}.endless_cell': 'Endless Cell', f'block.{ID}.endless_drum': 'Endless Drum', f'block.{ID}.boundless_crate': 'Boundless Crate', f'block.{ID}.timeless_rune': 'Timeless Rune', f'item.{ID}.perfect_singularity': 'Perfect Singularity', f'item.{ID}.voidwalker_crown': "Voidwalker's Crown", f'item.{ID}.the_unmaker': 'The Unmaker', f'item.{ID}.horizon_key': 'Horizon Key',
+    f'item.{ID}.endless_cell.tip1': 'Power without end, for whatever touches it', f'item.{ID}.endless_cell.tip2': 'Use a battery or a tool on it to charge that', f'item.{ID}.endless_drum.tip1': 'Show it a liquid once: it never runs dry again', f'item.{ID}.endless_drum.tip2': 'Fills buckets, pipes and whatever touches it',
+    f'item.{ID}.boundless_crate.tip1': 'Show it an item once: 64 of it every second, for ever', f'item.{ID}.boundless_crate.tip2': 'Not the rarest things of all', f'item.{ID}.timeless_rune.tip1': 'Our machines within 8 blocks finish their work at once', f'item.{ID}.timeless_rune.tip2': 'Relics still take their time, and a press is ten times as fast',
+    f'item.{ID}.perfect_singularity.tip1': 'Counts as a 5x in the Rift Forge, which gives it back', f'item.{ID}.perfect_singularity.tip2': 'Right-click to turn it to another kind', f'item.{ID}.voidwalker_crown.tip1': 'Nothing can hurt you', f'item.{ID}.voidwalker_crown.tip2': 'Fall into the void, and it carries you back', f'item.{ID}.voidwalker_crown.tip3': 'It sleeps in the Hollow Rift',
+    f'item.{ID}.the_unmaker.tip1': 'Breaks anything in one hit, even bedrock', f'item.{ID}.the_unmaker.tip2': 'Not in land that others have claimed', f'item.{ID}.horizon_key.tip': 'Right-click: mark this place, or go to one you marked',
+    f'{ID}.wonder.charged': 'Charged', f'{ID}.wonder.holds': 'Without end: %s', f'{ID}.wonder.cell': 'Power without end', f'{ID}.wonder.drum': 'Use a bucket or a tank on it to choose the liquid', f'{ID}.wonder.crate': 'Use an item on it to choose what it holds', f'{ID}.wonder.crate.wait': 'It gives 64 a second. A moment more', f'{ID}.wonder.crate.never': 'Even this crate can\'t hold that', f'{ID}.wonder.crate.plain': 'It only holds plain things, with nothing in or on them', f'{ID}.wonder.rune': 'Machines it hurries: %s, within %s blocks',
+    f'{ID}.perfect.now': 'Now: %s', f'{ID}.crown.back': 'The void carries you back', f'{ID}.key.go': 'Go', f'{ID}.key.forget': 'Forget this place', f'{ID}.key.mark': 'Mark here', f'{ID}.key.name': 'Name this place', f'{ID}.key.none': 'No places yet', f'{ID}.key.full': 'It remembers no more than 12 places', f'{ID}.key.hollow': 'Nothing stays marked in the Hollow', f'{ID}.key.marked': 'Marked: %s', f'{ID}.key.gone': 'That world is gone', f'{ID}.key.there': '%s',
+    f'tag.item.{ID}.never_copied': 'Too rare for a Boundless Crate',
+    f'{ID}.guide.wonders': 'Things without end', f'{ID}.guide.wonders.1': 'The *Cosmic Black Hole* is the hardest thing there is to make. Each of these takes a whole one.\n\nIt needs all you have built: four relics of each big machine, four Black Holes 1x, a 5x of every kind, and rare parts from all over the pack.\n\nIn its middle sits a *Star of the Sereth*. Oru makes one when your weapon is awake.',
+    f'{ID}.guide.wonders.2': '*Endless Cell:* power for whatever touches it.\n\n*Endless Drum:* use a full bucket or tank on it, and it holds that liquid for ever.\n\n*Boundless Crate:* use an item on it. It gives 64 a second, to you, to pipes and to what touches it. Sneak and right-click to empty it. It can\'t hold singularities, relics or other parts of the last recipes.',
+    f'{ID}.guide.wonders.3': '*Timeless Rune:* machines of Starwrought and IronStar Industries within 8 blocks finish each job at once. Relics keep their time, and a Singularity Press works ten times as fast.\n\n*Perfect Singularity:* a 5x of any kind for the Rift Forge, which never uses it up. Right-click to turn it.',
+    f'{ID}.guide.wonders.4': '*Voidwalker\'s Crown:* nothing hurts you, and the void carries you back. In the Hollow Rift it sleeps.\n\n*The Unmaker:* breaks anything in one hit, even bedrock.\n\n*Horizon Key:* marks up to 12 places and takes you to them, from any world.'})
 L.update({f'item.{ID}.starfall_blade.tip1': 'Right-click: stars fall on every monster within 12 blocks', f'item.{ID}.worldbreaker.tip1': 'Pickaxe, axe, shovel and hoe in one', f'item.{ID}.worldbreaker.tip2': 'Breaks 3 by 3. Sneak to break one block.',
     f'item.{ID}.cosmic_helmet.tip1': 'See in the dark and breathe under water', f'item.{ID}.cosmic_chestplate.tip1': 'Fly, and 10 extra hearts', f'item.{ID}.cosmic_leggings.tip1': 'Run 35% faster and step up whole blocks', f'item.{ID}.cosmic_boots.tip1': 'No fall damage and higher jumps',
     f'{ID}.cosmic_set': 'All four: healing, no hunger, and no fire, poison or wither', f'{ID}.stored': 'Holds %s FE', f'{ID}.holds': 'Holds %s for %s', f'{ID}.relic': 'You take the %s from what is left of it.',
@@ -381,10 +413,10 @@ G.update({
  'singularity_press': ('Singularity Press', ['Presses 128,000 points of anything into one singularity. The kind with 51% of the points decides which. Without one, nothing is lost: feed it more. Hatches take items, liquids and power. It presses 100 points a tick; Speed Runes help.']),
  'soul_lantern': ('Soul Lantern', ['Catches the souls of all that dies within 16 blocks, whoever kills it. Mobs from spawners have fewer. It needs no power, and pushes souls into a chest or a press\'s hatch beside it.']),
  'void_ingot': ('The Void Ingot', ['The strongest metal for Silent Gear.\n\nThe Hollow Merchant sells Hollow Seals for sigils, and gives a Hollow Mark for each gift you bring him.\n\nEach ingot takes a Seal, two Marks and Rift Essence, from a relic of a Rift boss.']),
- 'rift_extractor': ('Rift Extractor', ['When a boss of the Hollow Rift dies, everyone there gets its relic. Each relic becomes Rift Essence, Void Matter, netherite and more. A Nether Star works too, but rarely gives Essence.']),
+ 'rift_extractor': ('Rift Extractor', ['When a boss of the Hollow Rift dies, everyone there gets its relic. Looting can bring a second one. Each relic becomes Rift Essence, Void Matter, netherite and more. A Nether Star works too, but rarely gives Essence.']),
  'star_forge': ('Star Forge', ['A crafting table of 9 by 9 that starts by itself once a pattern is complete. The recipe pages show every pattern; the + there fills it in for you. Pipes only add to places that already hold something.']),
  'hollow_reactor': ('Hollow Reactor', ['Feed it matter: Void Matter, compressed cobblestone, even singularities. It starts at a quarter of its strength and is at full after two minutes. Hatches on Power push the energy out.']),
- 'singularities': ('Singularities', ['Matter: blocks and items\n\nTidal: liquids, by pipe or bucket\n\nLight: spent fuel, or power once you switch the press to it\n\nLiving: crops, wood, food\n\nSoul: what a Soul Lantern catches\n\nOpen a press and point at any item to see what it counts for.', 'Each kind goes on from plain to 1x, 2x, 3x, 4x and 5x. Every step takes five times as much.\n\nFive of one step in a press make one of the next. Or set the press to a step and feed it the full amount.\n\nThey burn in the Hollow Reactor, higher steps longer and stronger.', 'Black Hole: all five kinds at 3x, with a relic of each Rift boss. Five make a Black Hole 1x.\n\nCosmic Black Hole: nine Black Holes 1x and nine relics of every big machine. A big machine makes a relic after a very long time at work. Point at the circle in its window to see how far it is.']),
+ 'singularities': ('Singularities', ['Matter: blocks and items\n\nTidal: liquids, by pipe or bucket\n\nLight: spent fuel, or power once you switch the press to it\n\nLiving: crops, wood, food\n\nSoul: what a Soul Lantern catches\n\nOpen a press and point at any item to see what it counts for.', 'Each kind goes on from plain to 1x, 2x, 3x, 4x and 5x. Every step takes five times as much.\n\nFive of one step in a press make one of the next. Or set the press to a step and feed it the full amount.\n\nThey burn in the Hollow Reactor, higher steps longer and stronger.', 'Black Hole: all five kinds at 3x, with a relic of each Rift boss. Five make a Black Hole 1x.\n\nCosmic Black Hole: four Black Holes 1x, four relics of every big machine, and much more. A big machine makes a relic after a very long time at work. Point at the circle in its window to see how far it is.']),
  'cosmic': ('Cosmic gear', ['Forged in the Star Forge. It never wears out and fire cannot burn it.\n\nThe Starfall Blade calls stars down on monsters, never on players or pets.\n\nThe Worldbreaker digs 3 by 3 through anything.\n\nEach piece of armour does something of its own. All four together also heal you, feed you, and keep fire, poison and wither away.'])})
 for k, (t, ps) in G.items():
     L[f'{ID}.guide.{k}'] = t
@@ -464,7 +496,7 @@ SOULS['#c:bosses'] = 400; SOULS[own_tag('entity_type', 'rift_bosses', ['dwquests
 for n, l in ((1, 'slime magma_cube silverfish endermite vex bat cod salmon tropical_fish'), (20, 'evoker piglin_brute'), (40, 'ravager iron_golem'), (200, 'elder_guardian'), (500, 'warden'), (1000, 'wither'), (2000, 'ender_dragon')):
     for i in l.split(): SOULS[f'minecraft:{i}'] = n
 js(D + 'data_maps/item/worth.json', {'values': WORTH}); js(D + 'data_maps/fluid/worth.json', {'values': FLUIDS}); js(D + 'data_maps/entity_type/souls.json', {'values': SOULS})
-js(D + 'tags/item/never_pressed.json', {'values': [f'{ID}:{i}' for i in ('black_hole_singularity', 'black_hole_singularity_1', 'cosmic_black_hole', 'cosmic_singularity', 'unmade_heart', 'devourer_fang', 'echo_mirror', 'rift_essence', 'machine_guide', *RELICS)]})
+js(D + 'tags/item/never_pressed.json', {'values': [f'{ID}:{i}' for i in ('black_hole_singularity', 'black_hole_singularity_1', 'cosmic_black_hole', 'cosmic_singularity', 'unmade_heart', 'devourer_fang', 'echo_mirror', 'rift_essence', 'machine_guide', *RELICS, *WONDERS)]})
 js(D + 'tags/item/black_holes.json', {'values': [f'{ID}:black_hole_singularity', f'{ID}:cosmic_singularity']})
 
 # fuel for the Hollow Reactor: ticks each one burns, and FE a tick at full strength
@@ -481,8 +513,25 @@ def gearup(n, rows): forge(n, rows, {k: v for k, v in gear.items() if any(k in x
 KEY5 = dict(zip('abcde', (kind(k, 3) for k in KINDS)))
 forge('black_hole_singularity', ['VV  K  VV', 'V  XaX  V', ' X     X ', ' b  h  c ', 'K  fEm  K', ' X     X ', '  d X e  ', 'V  X X  V', 'VV  K  VV'], dict(V=V3, K='star_core', X='void_crystal', E='rift_essence', h='unmade_heart', f='devourer_fang', m='echo_mirror', **KEY5), 12_000, 833_334)
 forge('black_hole_singularity_1', ['H H', ' H ', 'H H'], dict(H='black_hole_singularity'), 2_400, 833_334)
-# the last recipe of the mod: nine Black Holes 1x in the middle, and nine relics of each of the seven big machines around them
-r7 = dict(zip('abcdefgh', RELICS)); forge('cosmic_black_hole', ['aaabbbccc'] * 3 + ['dddHHHeee'] * 3 + ['fffhhhggg'] * 3, dict(H='black_hole_singularity_1', **r7), 24_000, 833_334)
+# the hardest recipe there is, ring by ring from the outside: four relics of each of the eight big machines; rare parts of twelve other mods between our own hard metals; a 5x of each kind, Void Ingots and Star Cores;
+# Black Holes 1x in the corners between the relics of the three giants and a Singularity Drum; and a Star of the Sereth in the middle. Without those mods, the _alone file makes it from our own things
+def ring(r): a, b = 4 - r, 4 + r; return [(4, 4)] if r == 0 else [(x, a) for x in range(a, b)] + [(b, y) for y in range(a, b)] + [(x, b) for x in range(b, a, -1)] + [(a, y) for y in range(b, a, -1)]
+OTHERS = dict(i='draconicevolution:chaotic_core', j='mekanism:pellet_antimatter', k='modern_industrialization:quantum_upgrade', l='powah:crystal_nitro', m='advanced_ae:quantum_storage_component', n='mysticalagriculture:awakened_supremium_essence', o='forbidden_arcanus:eternal_stella', p='justdirethings:eclipsealloy_ingot', q='deeperdarker:heart_of_the_deep', r='cataclysm:void_core', s='oritech:overcharged_crystal', t='ars_nouveau:wilden_tribute')
+def cosmic(name, r3, r2, r1, mid, key, cond):
+    g = {}
+    for r, w in ((4, 'abcdefgh' * 4), (3, r3), (2, r2), (1, r1), (0, mid)):
+        assert len(w) == max(1, 8 * r), (name, r, len(w)); g.update(zip(ring(r), w))
+    used = set(g.values()); rows = [''.join(g[x, y] for x in range(9)) for y in range(9)]
+    js(D + f'recipe/forging/{name}.json', {'neoforge:conditions': cond, 'type': f'{ID}:forging', 'pattern': rows, 'key': {k: ing(v) for k, v in key.items() if k in used}, 'result': res('cosmic_black_hole'), 'time': 24_000, 'power': 833_334})
+ALL_MODS = [{'type': 'neoforge:mod_loaded', 'modid': m} for m in sorted({v.split(':')[0] for v in OTHERS.values()} | {'ironstar', 'starhold', 'startouched', 'dwquests'})]
+mine = {**dict(zip('abcdefgh', RELICS)), **dict(zip('12345', (kind(k, 5) for k in KINDS))), 'H': 'black_hole_singularity_1', 'K': 'star_core', 'V': V3, 'X': 'void_crystal', 'E': 'rift_essence'}
+cosmic('cosmic_black_hole', ''.join(o + 'FS'[n % 2] for n, o in enumerate(OTHERS)), '1K2KVK3K4K5KVKVK'.replace('V', 'v'), 'HMHPHBHD', 'Z', {**mine, **OTHERS, 'F': 'ironstar:faultsteel_block', 'S': 'ironstar:shadesteel_block', 'v': 'dwquests:void_ingot', 'M': 'ironstar:drowned_moon', 'P': 'ironstar:planet_seed', 'B': 'ironstar:first_ember', 'D': 'starhold:singularity_drum', 'Z': 'startouched:star_of_the_sereth'}, [{'type': 'neoforge:and', 'values': ALL_MODS}])
+cosmic('cosmic_black_hole_alone', 'XV' * 12, '1K2KVK3K4K5KVKVK', 'HEHEHEHE', 'K', mine, [{'type': 'neoforge:not', 'value': {'type': 'neoforge:and', 'values': ALL_MODS}}])
+# one whole Cosmic Black Hole for each of these
+def wonder(n, rows, **key): forge(n, rows, dict(O='cosmic_black_hole', **key), 2_400, 833_334)
+wonder('endless_cell', ['LCL', 'COC', 'LCL'], L=kind('light', 0), C='star_cell'); wonder('endless_drum', ['TGT', 'GOG', 'TGT'], T=kind('tidal', 0), G='star_glass'); wonder('boundless_crate', ['MBM', 'BOB', 'MBM'], M=kind('matter', 0), B='compressed_stardust_1')
+wonder('timeless_rune', ['XSX', 'SOS', 'XSX'], X='void_crystal', S='speed_rune'); wonder('perfect_singularity', [' a ', 'bOc', 'd e'], **dict(zip('abcde', (kind(k, 0) for k in KINDS)))); wonder('voidwalker_crown', ['K K K', 'VKVKV', 'VOHOV'.replace('OHO', 'VHV'), ' VOV '], K='star_core', V=V3, H='cosmic_helmet')
+wonder('the_unmaker', ['EXE', ' OB', 'X  '], E='rift_essence', X='void_crystal', B='worldbreaker'); wonder('horizon_key', [' X ', 'XOX', ' VP', '  V'], X='void_crystal', V=V3, P='ender_pearl')
 gearup('starfall_blade', ['      VVV', '     VXSV', '    VXSXV', '   VXSXV ', 'E VXSXV  ', 'EEXSXV   ', ' ECKV    ', ' SEE     ', 'S   EE   '])
 gearup('worldbreaker', ['  VVVVVV ', ' VSSXXSSV', 'V    CXSV', '    SKXSV', '   SES VV', '  SES  VV', ' SES   V ', 'SES      ', 'ES       '])
 gearup('cosmic_helmet', [' VVVVVVV ', 'VSSXCXSSV', 'VSEEKEESV', 'VS     SV', 'VS     SV', 'VV     VV'])
@@ -526,6 +575,11 @@ for w in ('oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'cherry', 'm
 
 # ---- loot and tags
 BL = [k.split('.')[2] for k in L if k.startswith('block.') and k.count('.') == 2]
+may = lambda *n: [{'id': i, 'required': False} for i in n]
+js(D + 'tags/item/never_copied.json', {'values': [f'#{ID}:kinds', f'#{ID}:singularities', f'#{ID}:never_pressed', *(f'{ID}:{i}' for i in ('star_core', 'soul')),
+    *may(*OTHERS.values(), *(f'dwquests:{i}' for i in ('void_ingot', 'hollow_mark', 'hollow_seal', 'emptiness', 'call_unmade', 'call_devourer', 'call_echo')), *(f'ironstar:{i}' for i in ('faultsteel_block', 'shadesteel_block', 'faultsteel_ingot', 'shadesteel_ingot', 'drowned_moon', 'planet_seed', 'first_ember')), 'starhold:singularity_drum', 'startouched:star_of_the_sereth', 'startouched:rift_forge', 'startouched:rift_compass',
+         'allthetweaks:atm_star', 'allthetweaks:patrick_star', 'allthetweaks:atm_star_shard'), *(f'minecraft:{i}' for i in ('bedrock', 'command_block', 'chain_command_block', 'repeating_command_block', 'structure_block', 'structure_void', 'jigsaw', 'barrier', 'light', 'debug_stick', 'spawner', 'trial_spawner', 'vault', 'end_portal_frame', 'reinforced_deepslate', 'player_head'))]})
+js(D + 'tags/block/never_unmade.json', {'values': [f'minecraft:{i}' for i in ('command_block', 'chain_command_block', 'repeating_command_block', 'structure_block', 'jigsaw', 'barrier', 'light', 'end_portal', 'end_gateway', 'nether_portal', 'moving_piston')]})
 STORES = {'star_cell': 'stored', 'singularity_press': 'mix'}                       # these keep what's in them when they're picked up
 for b in BL: js(D + f'loot_table/blocks/{b}.json', {'type': 'minecraft:block', 'pools': [{'rolls': 1, 'entries': [{'type': 'minecraft:item', 'name': f'{ID}:{b}', **({'functions': [{'function': 'minecraft:copy_components', 'source': 'block_entity', 'include': [f'{ID}:{STORES[b]}']}]} if b in STORES else {})}], 'conditions': [{'condition': 'minecraft:survives_explosion'}]}]})
 full = lambda l: {'values': [f'{ID}:{b}' for b in l]}
@@ -533,7 +587,7 @@ js(ROOT + 'data/minecraft/tags/block/mineable/pickaxe.json', full(BL)); js(D + '
 for p in ('stellar', 'void'): js(D + f'tags/block/{p}_casings.json', full([f'{p}_casing', f'{p}_lamp', f'{p}_vent', f'{p}_hatch']))
 js(D + 'tags/item/singularities.json', full([f'{k}_singularity' for k in SING])); js(D + 'tags/item/kinds.json', full([kind(k, st) for k in KINDS for st in range(6)])); js(D + 'tags/block/mineable/cosmic.json', {'values': [f'#minecraft:mineable/{t}' for t in ('pickaxe', 'axe', 'shovel', 'hoe')]})
 MC = ROOT + 'data/minecraft/tags/item/'
-for t, v in (('swords', 'starfall_blade'), ('pickaxes', 'worldbreaker'), ('axes', 'worldbreaker'), ('shovels', 'worldbreaker'), ('head_armor', 'cosmic_helmet'), ('chest_armor', 'cosmic_chestplate'), ('leg_armor', 'cosmic_leggings'), ('foot_armor', 'cosmic_boots')): js(MC + t + '.json', full([v]))
+for t, v in (('swords', 'starfall_blade'), ('pickaxes', 'worldbreaker'), ('axes', 'worldbreaker'), ('shovels', 'worldbreaker'), ('head_armor', 'cosmic_helmet voidwalker_crown'), ('chest_armor', 'cosmic_chestplate'), ('leg_armor', 'cosmic_leggings'), ('foot_armor', 'cosmic_boots')): js(MC + t + '.json', full(v.split()))
 for n in ('stellar_alloy', 'void_alloy'): js(ROOT + f'data/c/tags/item/ingots/{n}.json', full([n]))
 js(ROOT + 'data/c/tags/item/ingots/star_alloy.json', full(['star_alloy'])); js(ROOT + 'data/c/tags/item/ingots.json', {'values': [f'#c:ingots/{n}' for n in ('star_alloy', 'stellar_alloy', 'void_alloy')]}); js(ROOT + 'data/c/tags/item/dusts/stardust.json', full(['stardust'])); js(ROOT + 'data/c/tags/item/dusts.json', {'values': ['#c:dusts/stardust']})
 print(len(BL), 'blocks', sum(len(f) for _, _, f in os.walk(ROOT)), 'files')

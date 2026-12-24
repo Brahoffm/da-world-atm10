@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "starwrought"
+    }
+  ],
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "item": "starwrought:tidal_singularity"
+      }
+    },
+    {
+      "item": {
+        "item": "starwrought:void_matter"
+      },
+      "n": 16
+    },
+    {
+      "item": {
+        "item": "minecraft:shulker_shell"
+      },
+      "n": 4
+    }
+  ],
+  "result": "dwquests:call_devourer",
+  "time": 600,
+  "power": 1000
+}

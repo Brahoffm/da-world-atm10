@@ -233,6 +233,7 @@ public final class Reg {
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, CRUCIBLE_BE.get(), HeatBE::piped); e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, KILN_BE.get(), HeatBE::piped);
             e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, CRUCIBLE_BE.get(), (b, side) -> b.pipes);
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, CRUSHER_BE.get(), (b, side) -> b.automation);
+            for (var t : List.of(CRUCIBLE_BE, KILN_BE, POWER_BE, Reg3.RECYCLER_BE, Reg3.AUTO_BE)) e.registerBlockEntity(HeatBE.TIMELESS, t.get(), (b, v) -> ((HeatBE) b)::hurry);
             for (var t : List.of(CRUCIBLE_BE, KILN_BE, POWER_BE, GENERATOR_BE)) { e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, t.get(), (b, side) -> ((HeatBE) b).cell); if (t != CRUCIBLE_BE) e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, t.get(), (b, side) -> ((HeatBE) b).in.getCapacity() > 0 ? ((HeatBE) b).pipes : null); }
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, POWER_BE.get(), HeatBE::piped); e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, GENERATOR_BE.get(), HeatBE::piped);
             e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, TANK_BE.get(), (b, side) -> b.piped()); e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, WINCH_BE.get(), (b, side) -> b.cell);

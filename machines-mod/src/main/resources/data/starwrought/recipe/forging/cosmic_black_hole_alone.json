@@ -1,0 +1,150 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:and",
+        "values": [
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "advanced_ae"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "ars_nouveau"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "cataclysm"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "deeperdarker"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "draconicevolution"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "dwquests"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "forbidden_arcanus"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "ironstar"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "justdirethings"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "mekanism"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "modern_industrialization"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "mysticalagriculture"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "oritech"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "powah"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "starhold"
+          },
+          {
+            "type": "neoforge:mod_loaded",
+            "modid": "startouched"
+          }
+        ]
+      }
+    }
+  ],
+  "type": "starwrought:forging",
+  "pattern": [
+    "abcdefgha",
+    "hXVXVXVXb",
+    "gV1K2KVVc",
+    "fXKHEHKXd",
+    "eVVEKE3Ve",
+    "dXKHEHKXf",
+    "cVVK5K4Vg",
+    "bXVXVXVXh",
+    "ahgfedcba"
+  ],
+  "key": {
+    "a": {
+      "item": "starwrought:fallen_core"
+    },
+    "b": {
+      "item": "starwrought:eternal_seed"
+    },
+    "c": {
+      "item": "starwrought:drifter_compass"
+    },
+    "d": {
+      "item": "starwrought:undying_ember"
+    },
+    "e": {
+      "item": "starwrought:rift_shard"
+    },
+    "f": {
+      "item": "starwrought:first_spark"
+    },
+    "g": {
+      "item": "starwrought:captured_horizon"
+    },
+    "h": {
+      "item": "starwrought:folded_space"
+    },
+    "1": {
+      "item": "starwrought:matter_singularity_5"
+    },
+    "2": {
+      "item": "starwrought:tidal_singularity_5"
+    },
+    "3": {
+      "item": "starwrought:light_singularity_5"
+    },
+    "4": {
+      "item": "starwrought:living_singularity_5"
+    },
+    "5": {
+      "item": "starwrought:soul_singularity_5"
+    },
+    "H": {
+      "item": "starwrought:black_hole_singularity_1"
+    },
+    "K": {
+      "item": "starwrought:star_core"
+    },
+    "V": {
+      "item": "starwrought:void_alloy"
+    },
+    "X": {
+      "item": "starwrought:void_crystal"
+    },
+    "E": {
+      "item": "starwrought:rift_essence"
+    }
+  },
+  "result": {
+    "id": "starwrought:cosmic_black_hole",
+    "count": 1
+  },
+  "time": 24000,
+  "power": 833334
+}

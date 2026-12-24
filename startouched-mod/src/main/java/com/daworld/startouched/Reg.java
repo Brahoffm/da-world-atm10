@@ -68,6 +68,9 @@ public final class Reg {
     static { ITEMS.registerItem("rift_forge", p -> new BlockItem(FORGE.get(), p.stacksTo(1).rarity(Rarity.EPIC).fireResistant())); }
     public static final DeferredItem<RiftCompassItem> COMPASS = ITEMS.registerItem("rift_compass", p -> new RiftCompassItem(p.stacksTo(1).rarity(Rarity.RARE).fireResistant()));
 
+    /** what Oru makes for those who finished their story; it belongs in the middle of a Cosmic Black Hole */
+    public static final DeferredItem<Item> SERETH = ITEMS.registerItem("star_of_the_sereth", p -> new Item(p.stacksTo(16).rarity(Rarity.EPIC).fireResistant()) { @Override public void appendHoverText(ItemStack s, TooltipContext c, List<Component> out, TooltipFlag f) { out.add(StarTouched.tr("sereth.tip").withColor(0x9A92B4)); } });
+
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ForgeBE>> FORGE_BE = BES.register("rift_forge", () -> BlockEntityType.Builder.of(ForgeBE::new, FORGE.get()).build(null));
     public static final DeferredHolder<MenuType<?>, MenuType<ForgeMenu>> FORGE_MENU = MENUS.register("rift_forge", () -> IMenuTypeExtension.create(ForgeMenu::client));
     public static final DeferredHolder<RecipeType<?>, RecipeType<StarRecipe>> STAR = RECIPES.register("star", () -> RecipeType.simple(StarTouched.rl("star")));

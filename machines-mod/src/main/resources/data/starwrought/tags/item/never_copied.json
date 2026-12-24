@@ -1,0 +1,157 @@
+{
+  "values": [
+    "#starwrought:kinds",
+    "#starwrought:singularities",
+    "#starwrought:never_pressed",
+    "starwrought:star_core",
+    "starwrought:soul",
+    {
+      "id": "draconicevolution:chaotic_core",
+      "required": false
+    },
+    {
+      "id": "mekanism:pellet_antimatter",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:quantum_upgrade",
+      "required": false
+    },
+    {
+      "id": "powah:crystal_nitro",
+      "required": false
+    },
+    {
+      "id": "advanced_ae:quantum_storage_component",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_supremium_essence",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:eternal_stella",
+      "required": false
+    },
+    {
+      "id": "justdirethings:eclipsealloy_ingot",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:heart_of_the_deep",
+      "required": false
+    },
+    {
+      "id": "cataclysm:void_core",
+      "required": false
+    },
+    {
+      "id": "oritech:overcharged_crystal",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:wilden_tribute",
+      "required": false
+    },
+    {
+      "id": "dwquests:void_ingot",
+      "required": false
+    },
+    {
+      "id": "dwquests:hollow_mark",
+      "required": false
+    },
+    {
+      "id": "dwquests:hollow_seal",
+      "required": false
+    },
+    {
+      "id": "dwquests:emptiness",
+      "required": false
+    },
+    {
+      "id": "dwquests:call_unmade",
+      "required": false
+    },
+    {
+      "id": "dwquests:call_devourer",
+      "required": false
+    },
+    {
+      "id": "dwquests:call_echo",
+      "required": false
+    },
+    {
+      "id": "ironstar:faultsteel_block",
+      "required": false
+    },
+    {
+      "id": "ironstar:shadesteel_block",
+      "required": false
+    },
+    {
+      "id": "ironstar:faultsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "ironstar:shadesteel_ingot",
+      "required": false
+    },
+    {
+      "id": "ironstar:drowned_moon",
+      "required": false
+    },
+    {
+      "id": "ironstar:planet_seed",
+      "required": false
+    },
+    {
+      "id": "ironstar:first_ember",
+      "required": false
+    },
+    {
+      "id": "starhold:singularity_drum",
+      "required": false
+    },
+    {
+      "id": "startouched:star_of_the_sereth",
+      "required": false
+    },
+    {
+      "id": "startouched:rift_forge",
+      "required": false
+    },
+    {
+      "id": "startouched:rift_compass",
+      "required": false
+    },
+    {
+      "id": "allthetweaks:atm_star",
+      "required": false
+    },
+    {
+      "id": "allthetweaks:patrick_star",
+      "required": false
+    },
+    {
+      "id": "allthetweaks:atm_star_shard",
+      "required": false
+    },
+    "minecraft:bedrock",
+    "minecraft:command_block",
+    "minecraft:chain_command_block",
+    "minecraft:repeating_command_block",
+    "minecraft:structure_block",
+    "minecraft:structure_void",
+    "minecraft:jigsaw",
+    "minecraft:barrier",
+    "minecraft:light",
+    "minecraft:debug_stick",
+    "minecraft:spawner",
+    "minecraft:trial_spawner",
+    "minecraft:vault",
+    "minecraft:end_portal_frame",
+    "minecraft:reinforced_deepslate",
+    "minecraft:player_head"
+  ]
+}

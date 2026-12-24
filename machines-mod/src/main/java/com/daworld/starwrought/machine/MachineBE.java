@@ -130,7 +130,13 @@ public abstract class MachineBE extends BlockEntity implements MenuProvider {
     }
     public void refresh() { dirty = true; }
 
+    private boolean hurried; private double worth;
+    /** a Timeless Rune is near: what it works on this tick is finished this tick */
+    public final void hurry() { hurried = true; }
+    protected final boolean takeHurry() { boolean h = hurried; hurried = false; return h; }
+
     public void serverTick() {
+        boolean fast = takeHurry();
         everyTick(); pushOut();
         if (!built()) { status = Status.NOT_BUILT; progress = 0; light(false); return; }
         if (dirty || level.getGameTime() % 40 == 0) { dirty = false; ready = check(); }
@@ -140,6 +146,9 @@ public abstract class MachineBE extends BlockEntity implements MenuProvider {
         else if (runsWithoutPower()) { progress += 1; status = Status.SLOW; }
         else { status = Status.NO_POWER; light(false); return; }
         setChanged(); light(true);
+        if (fast) {                                    // work for its relic counts the real time that went by, as if it weren't hurried
+            worth += time() * 4.0 / total(); progress = 0; finish(); int n = (int) worth; worth -= n; if (n > 0) done(n); dirty = true; return;
+        }
         if (progress >= total()) { int worked = time(); progress = 0; finish(); done(worked); dirty = true; }
     }
     /** turned on at once, off only a moment later, so a machine waiting on its next item doesn't flicker */

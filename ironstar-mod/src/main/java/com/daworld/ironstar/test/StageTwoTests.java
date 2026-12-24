@@ -58,6 +58,11 @@ public final class StageTwoTests {
         m = batch(h, "wire_mill", 100, null, 0, ItemStack.EMPTY, new ItemStack(it("chimegold_ingot"))); check(h, count(m, it("chimegold_contact")) == 4, "no contacts from Chimegold");
         h.succeed();
     }
+    /** what a Timeless Rune of Starwrought does to our machines: a batch a tick */
+    @GameTest(template = "arena") public static void hurriedMachinesFinishAtOnce(GameTestHelper h) {
+        PowerBE m = batch(h, "powered_crusher", 0, null, 0, ItemStack.EMPTY, new ItemStack(Items.RAW_IRON, 8)); Runnable r = h.getLevel().getCapability(HeatBE.TIMELESS, m.getBlockPos()); check(h, r != null, "a rune can't find it");
+        for (int k = 0; k < 3; k++) { r.run(); m.serverTick(); } int three = m.items.getStackInSlot(0).getCount(); eq(h, 5, three, "raw iron left after three hurried ticks"); m.serverTick(); eq(h, three, m.items.getStackInSlot(0).getCount(), "without the rune it takes its time"); h.succeed();
+    }
     @GameTest(template = "arena") public static void crusherAndCapacitor(GameTestHelper h) {
         PowerBE m = batch(h, "powered_crusher", 120, null, 0, ItemStack.EMPTY, new ItemStack(Items.RAW_IRON)); int slow = count(m, it("iron_dust")); check(h, slow > 0, "no iron dust, " + m.status());
         m = batch(h, "powered_crusher", 60, null, 0, new ItemStack(it("capacitor")), new ItemStack(Items.RAW_IRON)); eq(h, slow, count(m, it("iron_dust")), "with a Capacitor, in half the time"); eq(h, 40_000 - 60 * 100, m.cell.getEnergyStored(), "power left with a Capacitor");;

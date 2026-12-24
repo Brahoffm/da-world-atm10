@@ -1,0 +1,29 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "K K K",
+    "VKVKV",
+    "VVHVV",
+    " VOV "
+  ],
+  "key": {
+    "O": {
+      "item": "starwrought:cosmic_black_hole"
+    },
+    "K": {
+      "item": "starwrought:star_core"
+    },
+    "V": {
+      "item": "starwrought:void_alloy"
+    },
+    "H": {
+      "item": "starwrought:cosmic_helmet"
+    }
+  },
+  "result": {
+    "id": "starwrought:voidwalker_crown",
+    "count": 1
+  },
+  "time": 2400,
+  "power": 833334
+}

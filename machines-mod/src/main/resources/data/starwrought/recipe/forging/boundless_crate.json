@@ -1,0 +1,25 @@
+{
+  "type": "starwrought:forging",
+  "pattern": [
+    "MBM",
+    "BOB",
+    "MBM"
+  ],
+  "key": {
+    "O": {
+      "item": "starwrought:cosmic_black_hole"
+    },
+    "M": {
+      "item": "starwrought:matter_singularity"
+    },
+    "B": {
+      "item": "starwrought:compressed_stardust_1"
+    }
+  },
+  "result": {
+    "id": "starwrought:boundless_crate",
+    "count": 1
+  },
+  "time": 2400,
+  "power": 833334
+}

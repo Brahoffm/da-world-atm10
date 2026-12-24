@@ -461,6 +461,37 @@
     "starwrought:forging/cosmic_leggings",
     "starwrought:forging/cosmic_boots"
    ]
+  },
+  {
+   "id": "starwrought:wonders",
+   "name": "starwrought.guide.wonders",
+   "tab": 2,
+   "icon": "starwrought:cosmic_black_hole",
+   "pages": [
+    {
+     "text": "starwrought.guide.wonders.1"
+    },
+    {
+     "text": "starwrought.guide.wonders.2"
+    },
+    {
+     "text": "starwrought.guide.wonders.3"
+    },
+    {
+     "text": "starwrought.guide.wonders.4"
+    }
+   ],
+   "make": [
+    "starwrought:forging/cosmic_black_hole",
+    "starwrought:forging/endless_cell",
+    "starwrought:forging/endless_drum",
+    "starwrought:forging/boundless_crate",
+    "starwrought:forging/timeless_rune",
+    "starwrought:forging/perfect_singularity",
+    "starwrought:forging/voidwalker_crown",
+    "starwrought:forging/the_unmaker",
+    "starwrought:forging/horizon_key"
+   ]
   }
  ]
 }

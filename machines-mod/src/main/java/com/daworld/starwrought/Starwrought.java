@@ -18,7 +18,8 @@ public final class Starwrought {
         Reg.register(modBus); mod.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, Config.SPEC);
         com.daworld.starwrought.singularity.Worth.init(modBus); com.daworld.starwrought.singularity.Souls.init();
         net.minecraft.world.item.crafting.ShapedRecipePattern.setCraftingSize(9, 9);        // lets recipe files hold the Star Forge's big patterns
-        com.daworld.starwrought.gear.Relics.init();
+        com.daworld.starwrought.gear.Relics.init(); com.daworld.starwrought.creative.Crown.init(); com.daworld.starwrought.creative.Unmaker.init();
+        modBus.addListener(com.daworld.starwrought.creative.HorizonKey::register);
         if (FMLEnvironment.dist.isClient()) com.daworld.starwrought.client.ClientSetup.init(modBus);
     }
 }

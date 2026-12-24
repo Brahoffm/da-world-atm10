@@ -152,7 +152,11 @@ public abstract class HeatBE extends BlockEntity implements MenuProvider {
     }
     /** what to say when it can't make anything out of what is in it */
     protected Status nothing() { return Status.NO_RECIPE; }
+    /** offered to a Timeless Rune, which finishes the work of what is near it. Starwrought makes the same capability by its name, so neither mod needs the other */
+    public static final net.neoforged.neoforge.capabilities.BlockCapability<Runnable, Void> TIMELESS = net.neoforged.neoforge.capabilities.BlockCapability.createVoid(net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("starwrought", "timeless"), Runnable.class);
+    private boolean hurried; public final void hurry() { hurried = true; }
     public void serverTick() {
+        boolean now = hurried; hurried = false;
         if (!built()) { rest(Status.NOT_BUILT); return; }
         if (dirty || level.getGameTime() % 40 == 0) {
             dirty = false; Job was = job; job = find();
@@ -166,7 +170,7 @@ public abstract class HeatBE extends BlockEntity implements MenuProvider {
             boolean fast = items.getStackInSlot(ins).is(Reg.CAPACITOR.get()); int cost = watts == 0 ? 40 : fast ? watts * 5 / 2 : watts;
             if (!cell.use(cost)) { rest(Status.NO_POWER); return; } speed = fast ? 2 : 1;
         } else { if (burn <= 0 && !light()) { rest(Status.NO_FUEL); return; } burn--; }
-        progress += speed; status = Status.WORKING; lit(true); setChanged();
+        progress += now ? job.time : speed; status = Status.WORKING; lit(true); setChanged();
         if (progress >= job.time) { Job j = job; progress = 0; finish(j); dirty = true; }
     }
     /** anything else the machine needs; says so itself with rest() */
