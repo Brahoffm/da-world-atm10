@@ -26,7 +26,7 @@ def ch(tab, id, title, icon, *pages, make=''): C.append((tab, id, title, icon, [
 
 # ================================================================ 0
 ch(0, 'welcome', 'Welcome', 'guide',
- T('One book for all our mods. The *bookmarks* on its left edge open them:\n\n*IronStar Industries:* rigs, works, reactors and the three giants. It makes the raw goods.\n\n*Starhold:* silos, drums, shuttle docks and conveyors. It stores and moves them.\n\n*Starwrought:* machines that run on Stardust, singularities and cosmic gear.\n\n*Hollow Void:* the Merchant, the Rift and its bosses, the Void Metal.'),
+ T('One book for all our mods. The *bookmarks* on its left edge open them:\n\n*IronStar Industries:* rigs, works, reactors and the three giants. It makes the raw goods.\n\n*Starhold:* silos, drums, shuttle docks and conveyors. It stores and moves them.\n\n*Starwrought:* machines that run on Stardust, singularities and cosmic gear.\n\n*Hollow Void:* the Merchant, the Rift and its bosses, the Void Metal.\n\n*Star Touched:* alien ships, and the forge that gives your weapons stars.'),
  T('IronStar Industries takes you from one iron ingot and a pool of green liquid to three machines the size of ships.\n\nThis part of the book follows the way there. The tabs above are the stages.', pic='lev'),
  'How to use this book\n\n*Click a chapter* on the left, turn pages with the arrows or the mouse wheel.\n\n*Search* at the bottom left looks through every chapter.\n\n*Click any item* in the book to see how it is made, right-click to see what it is used for (with JEI).\n\n*Drag a machine* to turn it.\n\n*Sneak and right-click* one of our machines with the book in your hand, and it opens at the page about it.', make='guide')
 ch(0, 'road', 'The way ahead', 'core_sampler',

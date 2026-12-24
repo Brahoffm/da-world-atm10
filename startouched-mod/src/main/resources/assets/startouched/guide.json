@@ -63,7 +63,7 @@
     {
      "text": "startouched.guide.oru.1",
      "who": "startouched:keeper",
-     "tall": 5.2
+     "tall": 5.2, "up": 0
     },
     {
      "text": "startouched.guide.oru.2"

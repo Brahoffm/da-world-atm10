@@ -65,7 +65,7 @@ final class Others {
     static void somebody(GuiGraphics g, JsonObject o, int x, int y, int w, int h, int mx, int my) {
         String id = o.get("who").getAsString(); var level = Minecraft.getInstance().level;
         if (!id.equals(who) || shown == null || shown.level() != level) { who = id; shown = BuiltInRegistries.ENTITY_TYPE.get(ResourceLocation.parse(id)).create(level) instanceof LivingEntity e ? e : null; if (shown != null && o.has("pose")) try { ask(shown, "pose"); } catch (Exception e) { oops(id, e, null); } }
-        if (shown != null) InventoryScreen.renderEntityInInventoryFollowsMouse(g, x, y, x + w, y + h, Math.max(3, (int) ((h - 12) / o.get("tall").getAsFloat())), o.get("up").getAsFloat(), mx, my, shown);
+        if (shown != null) InventoryScreen.renderEntityInInventoryFollowsMouse(g, x, y, x + w, y + h, Math.max(3, (int) ((h - 12) / o.get("tall").getAsFloat())), o.has("up") ? o.get("up").getAsFloat() : 0, mx, my, shown);
     }
     /** what the Hollow Merchant sells, from the list his own window uses. Says how far down it got */
     static int wares(GuiGraphics g, Font font, int x, int y, int w) {
