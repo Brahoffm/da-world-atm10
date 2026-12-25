@@ -1,4 +1,4 @@
-"""Design mock for the Hollow Merchant as a custom GeckoLib entity (Da World: Hollow Void mod).
+"""Design mock for the Hollow Merchant as a custom GeckoLib entity (Hollow Void mod).
 
 Builds the model from boxes (1 unit = 1 texel = 1/16 block, y up, he faces -z), animates it and renders:
   previews/merchant/merchant_turntable.gif   idle loop while the view turns around him

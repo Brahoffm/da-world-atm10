@@ -42,10 +42,10 @@ displayName="${mod_name}" #mandatory
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-authors="Da World Inc."
+authors="Event Horizon"
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''An original mod by Da World Inc.: resource generation from the first scan to the biggest rigs: find Seep, make your own metals, then drill, pump and mine what lies under a chunk. Home of the Shattered Belt, our own mining world, made to hold the ores of other mods and of our own Stellar Ores.'''
+description='''An original mod of the Event Horizon pack: resource generation from the first scan to the biggest rigs: find Seep, make your own metals, then drill, pump and mine what lies under a chunk. Home of the Shattered Belt, our own mining world, made to hold the ores of other mods and of our own Stellar Ores.'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]

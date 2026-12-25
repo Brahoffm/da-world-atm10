@@ -1,4 +1,4 @@
-// Da World Inc. - modded villager jobs (Engineer, Network Tech, Technician) + the Vault's bankers  [version 6]
+// Event Horizon - modded villager jobs (Engineer, Network Tech, Technician) + the Vault's bankers  [version 6]
 //
 // INSTALL (every player AND the server need this exact file):
 //   Put this file in   <your ATM10 instance>/kubejs/startup_scripts/dw_villagers.js
@@ -47,5 +47,5 @@
     event.create('dwquests:faction_banker').poiType('dwquests:hollow_merchant').workSound('minecraft:block.beacon.ambient')
   })
 
-  // The Hollow Mark, Emptiness, the Void Ingot and the Void Scythe moved into the Da World: Hollow Void mod in v6.
+  // The Hollow Mark, Emptiness, the Void Ingot and the Void Scythe moved into the Hollow Void mod in v6.
 })()

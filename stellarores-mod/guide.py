@@ -1,4 +1,4 @@
-"""The Stellar Ores chapters of the Da World Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py after everything else is written.
+"""The Stellar Ores chapters of the Event Horizon Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py after everything else is written.
 On its own, "python guide.py" cuts the pictures out of screenshots in run/screenshots (not kept) into guide_pics (kept in git). In a text, *word* is shown in amber."""
 import json, os, shutil
 PICS = {'ores': ('ores', .4, .385, .56), 'night': ('ores_night', .4, .385, .56), 'star': ('star_day', .5, .56, .66), 'beam': ('star_far', .5, .5, .8), 'blocks': ('blocks', .5, .4, .62)}

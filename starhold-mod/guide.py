@@ -1,4 +1,4 @@
-"""The Starhold chapters of the Da World Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py just before the names are written.
+"""The Starhold chapters of the Event Horizon Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py just before the names are written.
 On its own, "python guide.py" cuts the pictures out of screenshots in guide_src (not kept) into guide_pics (kept in git). In a text, *word* is shown in amber."""
 import json, os, shutil
 PICS = {  # name: (screenshot, middle x, middle y, width), all as a share of the picture

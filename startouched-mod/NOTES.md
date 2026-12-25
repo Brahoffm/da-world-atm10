@@ -17,7 +17,7 @@ While a test game loads, click nowhere outside its window.
 - `design/ship_plan.py` writes the ship (`ship.bin`), from the drawing in `design/alien.py`.
 - `check.py` checks that every text, texture and item exists.
 - Java: `power` (stars and powers), `forge`, `oru` (guide, story, weapons being worked on), `ship`, `client`, `test`.
-- Changed elsewhere: IronStar 0.4.1 shows the chapters in the Da World Guide, and `tools/our_quests.py` has the Star Touched quests.
+- Changed elsewhere: IronStar 0.4.1 shows the chapters in the Event Horizon Guide, and `tools/our_quests.py` has the Star Touched quests.
 
 ## Approved design
 - An alien ship torn out of the void, in the Shattered Belt and over the outer End, only in new chunks. A guide of a unique race: no robot, and no ship from Earth.
@@ -31,4 +31,4 @@ While a test game loads, click nowhere outside its window.
 The ship is drawn at two cells to a block. `ship/CarvedBlock.java` is a hull block with some of its eight corners missing; the ship uses 254 shapes of it to look round. It breaks into the whole block. End ships only appear where the ground stays below them.
 
 ## Rules for our mods
-Nothing made by the ATM team. Don't name or compare with other mods in descriptions. New mods get chapters in the one Da World Guide, quests, and recipes linked to our other mods (`_alone` files for packs without them). Never change ids in `tools/our_quests.py`.
+Nothing made by the ATM team. Don't name or compare with other mods in descriptions. New mods get chapters in the one Event Horizon Guide, quests, and recipes linked to our other mods (`_alone` files for packs without them). Never change ids in `tools/our_quests.py`.

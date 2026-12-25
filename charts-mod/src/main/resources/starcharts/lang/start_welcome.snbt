@@ -1,6 +1,6 @@
 {
 	chapter.5006A7F68887F4B6.title: "&bWelcome"
-	chapter_group.538559BEC52CED6F.title: "&bDa World: first steps"
+	chapter_group.538559BEC52CED6F.title: "&bEvent Horizon: first steps"
 	quest.1034440EFAAAD163.quest_desc: ["Open the big map with M, choose claims, and draw over the squares of land you live on. Then nobody else can break what stands there."]
 	quest.1034440EFAAAD163.title: "Claim it"
 	quest.10491F8E4396BA75.quest_desc: ["Building tips has a tab of its own. So do furniture and color."]
@@ -23,7 +23,7 @@
 	quest.32939E049A101196.title: "Settle down"
 	quest.3763F69296AC78CB.quest_desc: ["Create if you want to see it turn. Immersive Engineering for heavy industry. Mekanism if you want it quick and strong."]
 	quest.3763F69296AC78CB.title: "I like machines"
-	quest.391649C86199D863.quest_desc: ["Made for Da World, and found nowhere else. They stand right below this section, in the list on the left."]
+	quest.391649C86199D863.quest_desc: ["Made for Event Horizon, and found nowhere else. They stand right below this section, in the list on the left."]
 	quest.391649C86199D863.title: "&bOur own mods"
 	quest.399C2864F5AD048A.quest_desc: ["Pressed matter and starlight, up to the black hole."]
 	quest.399C2864F5AD048A.title: "Starwrought"
@@ -31,6 +31,8 @@
 	quest.3BDD3B2724CFD2F6.title: "Play together"
 	quest.3C43B61671B82DF2.quest_desc: ["Four chapters, one road. The Main Questline in the list on the left has them all."]
 	quest.3C43B61671B82DF2.title: "&bWhere it all leads"
+	quest.3C788D8273B48893.quest_desc: ["One book for all of them. A book and an iron nugget make it."]
+	quest.3C788D8273B48893.title: "The Event Horizon Guide"
 	quest.50E88C8C7F8B4437.quest_desc: ["Real power, real storage, and the End."]
 	quest.50E88C8C7F8B4437.title: "Chapter 2"
 	quest.5187F03A75852703.quest_desc: ["Wood, stone, food, a bed. The oldest advice is still right. Chapter 1 goes through it with you."]
@@ -39,8 +41,6 @@
 	quest.51FD5B40E7C287C8.title: "I like a fight"
 	quest.53EE7B0B428A94CC.quest_desc: ["Ars Nouveau for spells you put together. Iron's Spells for a fight. Occultism if you do not mind the company."]
 	quest.53EE7B0B428A94CC.title: "I like magic"
-	quest.574067BE44AAAFC4.quest_desc: ["One book for all of them. A book and an iron nugget make it."]
-	quest.574067BE44AAAFC4.title: "The Da World Guide"
 	quest.57509C03770DC627.quest_desc: ["The exploring tabs list the lands, ruins and worlds that are really out there."]
 	quest.57509C03770DC627.title: "I like to look around"
 	quest.5F14C39D29B9B3A9.quest_desc: ["Your bed is where you wake after a fall. Until you have one, a sleeping bag gets you through the night."]

@@ -1,6 +1,6 @@
 # Star Armory
 
-**An original mod by Da World Inc.** All rights reserved.
+**An original mod of the Event Horizon pack.** All rights reserved.
 
 Four sets of late gear. The first three are made from the metals of the three giants, the last one melts all three around a Cosmic Black Hole. Each set has armor, robes, a main weapon, a bow, a shield, a mace, a universal tool and a spell book: 56 items.
 

@@ -1,4 +1,4 @@
-// Da World Inc. - the Execute perk's void beam and tendril (server only: kubejs/server_scripts/dw_execute_fx.js)
+// Event Horizon - the Execute perk's void beam and tendril (server only: kubejs/server_scripts/dw_execute_fx.js)
 //
 // skilltrees_perks.js calls dwExecuteFx(player, mob) when Execute procs (server scripts share one scope). This plays:
 //   tick 0     a void beam from the player's weapon hand to the mob, sparks where it lands

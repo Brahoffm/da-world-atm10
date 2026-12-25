@@ -14,7 +14,7 @@ import net.neoforged.neoforge.common.NeoForge;
 import org.lwjgl.glfw.GLFW;
 
 /**
- * The menus' client hooks: the ; key (Options > Controls > Da World Inc.; was the player pack's kubejs dw_keys.js),
+ * The menus' client hooks: the ; key (Options > Controls > Event Horizon; was the player pack's kubejs dw_keys.js),
  * the server's menu messages, and the Esc menu swapped for DwPauseScreen.
  */
 public final class DwKeys {

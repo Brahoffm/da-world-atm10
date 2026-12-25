@@ -1,0 +1,14 @@
+{
+ "entity.minecraft.villager.dwquests.engineer": "Engineer",
+ "entity.minecraft.villager.dwquests.network_tech": "Network Tech",
+ "entity.minecraft.villager.dwquests.technician": "Technician",
+ "entity.minecraft.villager.dwquests.hollow_merchant": "The Hollow Merchant",
+ "gateways.hollow_gate": "The Hollow Gate",
+ "gateways.dwquests.hollow_gate": "The Hollow Gate",
+ "dwquests.hollow_gate": "The Hollow Gate",
+ "key.kubejs.dw_menu": "Open Event Horizon Menu",
+ "key.categories.daworld": "Event Horizon",
+ "entity.minecraft.villager.dwquests.personal_banker": "Personal Banker",
+ "entity.minecraft.villager.dwquests.faction_banker": "Faction Banker",
+ "material.dwquests.void_metal": "Void Metal"
+}

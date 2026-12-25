@@ -42,10 +42,10 @@ displayName="${mod_name}" #mandatory
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-authors="Da World Inc."
+authors="Event Horizon"
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''An original mod by Da World Inc. The Hollow Void: the Hollow Merchant, the Void Metal, the Hollow Rift boss and the Da World menus for the Da World Inc. server.'''
+description='''An original mod of the Event Horizon pack. The Hollow Void: the Hollow Merchant, the Void Metal, the Hollow Rift boss and the Event Horizon menu.'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]

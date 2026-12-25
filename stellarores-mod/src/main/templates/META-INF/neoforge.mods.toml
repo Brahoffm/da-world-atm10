@@ -42,10 +42,10 @@ displayName="${mod_name}" #mandatory
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-authors="Da World Inc."
+authors="Event Horizon"
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''An original mod by Da World Inc.: one set of ores, metals, gems and alloys for the whole pack, all their parts, and fallen stars to go looking for. Made to work with the machines of other mods, and with our own Starwrought and IronStar Industries.'''
+description='''An original mod of the Event Horizon pack: one set of ores, metals, gems and alloys for the whole pack, all their parts, and fallen stars to go looking for. Made to work with the machines of other mods, and with our own Starwrought and IronStar Industries.'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]

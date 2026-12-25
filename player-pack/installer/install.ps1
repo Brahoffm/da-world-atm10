@@ -1,11 +1,11 @@
-﻿# Da World Inc. player pack installer
-# Adds everything a player needs to join the Da World Inc. ATM10 server:
-#   - the Da World: Hollow Void mod (the Hollow Merchant, the rift bosses, the Void Ingot)
-#   - the Da World: Vault mod (the banks) Starwrought (the machines) and IronStar Industries (rigs, metals and the three giants)
+﻿# Event Horizon player pack installer
+# Adds everything a player needs to join the ATM10 server:
+#   - the Hollow Void mod (the Hollow Merchant, the rift bosses, the Void Ingot)
+#   - The Vault mod (the banks) Starwrought (the machines) and IronStar Industries (rigs, metals and the three giants)
 #   - Star Touched (alien ships, the Rift Forge and star-touched weapons)
 #   - Starhold (silos, drums, shuttle docks and conveyors)
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
-#   - the Da World title and loading screens (the Esc menu, the Da World Menu and its ; key are in the mod)
+#   - the Event Horizon title and loading screens (the Esc menu, the Event Horizon Menu and its ; key are in the mod)
 #   - the required extra mods, downloaded from CurseForge (Lucky Block 0.5.0 only exists on Modrinth)
 #     and checked against the exact files the server runs (SHA-512)
 #   - config/daworld/pack_version.txt, so the game can tell players when a newer pack is out
@@ -27,7 +27,7 @@ $ErrorActionPreference = 'Stop'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $required = @(
-    @{ Name = 'Da World: Hollow Void 1.3.1 (the menus, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.3.1.jar';
+    @{ Name = 'Hollow Void 1.3.1 (the menus, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.3.1.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/dwquests-1.3.1.jar';
        Sha512 = '61302fbbb917b45c6517f3759de1f8746d7c72f5402374c7de712e97c3fa795d850130b9781a5f476e92e0811e634fb1e97506530491e7fef63934d2d4d6daca' },
     @{ Name = 'Starwrought 1.2.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.2.0.jar';
@@ -42,7 +42,7 @@ $required = @(
     @{ Name = 'Starhold 0.2.1 (silos, drums, shuttle docks and conveyors)'; Prefix = 'starhold-'; File = 'starhold-0.2.1.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starhold-0.2.1.jar';
        Sha512 = '8ecdaa85a76822179b987a56ced9598bac5c19ccbaacd922422645451e2f93536914fdf3736d25a7080ac1317a76a2f9b6d8414b28e8552f05d69bc68087cf2f' },
-    @{ Name = 'Da World: The Vault 1.0.0 (Nyx, Orion and the banks)'; Prefix = 'dwvault-'; File = 'dwvault-1.0.0.jar';
+    @{ Name = 'The Vault 1.0.0 (Nyx, Orion and the banks)'; Prefix = 'dwvault-'; File = 'dwvault-1.0.0.jar';
        Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar';
        Sha512 = '28443bdd155b15be2ec1fe9b9a984d4adfce5b53d0c556a82b14237c17c67f48b565c35029b5f39d1d7db4133e1c870920adaefee3247b0d21091f720708d4f1' },
     @{ Name = 'Create Slice & Dice 4.3.4'; Prefix = 'sliceanddice-'; File = 'sliceanddice-4.3.4-neoforge.jar';
@@ -116,7 +116,7 @@ function Install-Mod($mod, $modsDir, $backupDir) {
 
 try {
     Write-Host ''
-    Write-Host '=== Da World Inc. player pack ===' -ForegroundColor Cyan
+    Write-Host '=== Event Horizon player pack ===' -ForegroundColor Cyan
     Write-Host 'Close Minecraft before continuing.'
     Write-Host ''
 
@@ -145,14 +145,14 @@ try {
     }
     $tex = Join-Path $kjItems 'textures\item'
     if (Test-Path -LiteralPath $tex) { Get-ChildItem -LiteralPath $tex -File -Filter 'void_scythe*' | Remove-Item -Force }
-    # v2.1: the ; key and the Da World Menu now come from the mod, so the old KubeJS key script goes
+    # v2.1: the ; key and the Event Horizon Menu now come from the mod, so the old KubeJS key script goes
     foreach ($f in @('kubejs\client_scripts\dw_keys.js', 'kubejs\startup_scripts\dw_keys.js')) {
         $old = Join-Path $InstancePath $f
         if (Test-Path -LiteralPath $old) { Remove-Item -LiteralPath $old -Force }
     }
 
     Write-Host ''
-    Write-Host 'Adding the Da World menus (title screen, loading screen, Esc menu)...'
+    Write-Host 'Adding the Event Horizon menus (title screen, loading screen, Esc menu)...'
     $fm = Join-Path $InstancePath 'config\fancymenu'
     $cfg = Join-Path $here 'config\fancymenu'
     if ((Test-Path -LiteralPath $fm) -and (Test-Path -LiteralPath $cfg)) {
@@ -183,7 +183,7 @@ try {
             $text = $text -replace '(?m)^(\s*layout_index = 0)\r?$', ('$1' + "`n  universal_layout_blacklist = net.minecraft.client.gui.screens.PauseScreen;pause_screen;")
             Set-Content -LiteralPath $uni -Value $text -NoNewline
         }
-        Write-Host '  done: Da World title screen, loading screen and Esc menu' -ForegroundColor Green
+        Write-Host '  done: Event Horizon title screen, loading screen and Esc menu' -ForegroundColor Green
     } else {
         Write-Host '  skipped: FancyMenu not found in this install' -ForegroundColor Yellow
     }
@@ -206,7 +206,7 @@ try {
     New-Item -ItemType Directory -Force -Path $dwConfig | Out-Null
     Set-Content -LiteralPath (Join-Path $dwConfig 'pack_version.txt') -Value $PackVersion -NoNewline -Encoding ascii
     Write-Host ''
-    Write-Host ('All set! Player pack v' + $PackVersion + ' is installed. Launch Minecraft and join Da World Inc.') -ForegroundColor Cyan
+    Write-Host ('All set! Player pack v' + $PackVersion + ' is installed. Launch Minecraft and join the server.') -ForegroundColor Cyan
 } catch {
     Write-Host ''
     Write-Host ('Something went wrong: ' + $_.Exception.Message) -ForegroundColor Red

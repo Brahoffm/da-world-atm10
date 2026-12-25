@@ -1,10 +1,10 @@
-"""Design mocks for the Da World menus rebuilt as real mod screens (replacing the KubeJS chest windows and the FancyMenu pause layout).
+"""Design mocks for the Event Horizon menus rebuilt as real mod screens (replacing the KubeJS chest windows and the FancyMenu pause layout).
 
 Drawn in GUI pixels and shown at GUI scale 3 over a blurred in-game shot of spawn:
-  previews/menus/dw_menu.png         the Da World Menu (; or /dw): a live map of the island to travel, today's news, you
+  previews/menus/dw_menu.png         the Event Horizon Menu (; or /dw): a live map of the island to travel, today's news, you
   previews/menus/dw_menu_rules.png   the same window with the Server page open
-  previews/menus/pause.png           the Esc menu with a "right now on Da World" card
-  previews/menus/dw_menu_open.gif    the Da World Menu opening and a hover on the map
+  previews/menus/pause.png           the Esc menu with a "right now on Event Horizon" card
+  previews/menus/dw_menu_open.gif    the Event Horizon Menu opening and a hover on the map
 """
 import math, os, random
 import numpy as np
@@ -19,7 +19,7 @@ SHOT = os.path.expanduser(r"~/curseforge/minecraft/Instances/All the Mods 10 - A
 S = 3
 CW, CH = 427, 240
 
-# the Da World family: night navy + ice + gold (the title screen); the Vault: charcoal + gold; the Hollow: violet
+# the Event Horizon family: night navy + ice + gold (the title screen); the Vault: charcoal + gold; the Hollow: violet
 NIGHT, NAVY, NAVY2, NAVY3 = (8, 12, 28), (14, 22, 46), (22, 34, 68), (36, 52, 96)
 ICE, ICEL, ICED = (150, 196, 245), (222, 238, 255), (70, 100, 150)
 GOLD, GOLD_D, GOLD_L = (214, 168, 70), (120, 86, 30), (250, 215, 120)
@@ -248,7 +248,7 @@ def island_map(img, x0, y0, x1, y1, t, hover=None, merchant=2):
     return cx, cy, k
 
 
-# ---------------- the Da World Menu ----------------
+# ---------------- the Event Horizon Menu ----------------
 MX0, MY0, MX1, MY1 = 12, 10, 414, 230
 
 
@@ -256,7 +256,7 @@ def dw_menu(t=0.0, hover=1, page="home", mouse=None, open_k=1.0):
     base = Image.new("RGBA", (CW, CH), (0, 0, 0, 0)); top = Image.new("RGBA", (CW, CH), (0, 0, 0, 0))
     window(base, MX0, MY0, MX1, MY1, t)
     dome_glyph(base, MX0 + 8, MY0 + 7)
-    text(base, MX0 + 28, MY0 + 9, "Da World Menu", ICEL)
+    text(base, MX0 + 28, MY0 + 9, "Event Horizon Menu", ICEL)
     # you: head, name, sigils, skill points
     x = MX1 - 8
     s = "2"; x -= tw(s); text(base, x, MY0 + 9, s, GREEN); x -= 18; put(base, icon("experience_bottle"), x, MY0 + 5)
@@ -431,7 +431,7 @@ def pause():
     base.alpha_composite(logo, ((CW - lw) // 2, 8))
     bx, by, bw = 64, 76, 170
     button(base, bx, by, bw, 20, "Back to Game")
-    button(base, bx, by + 24, bw, 22, "Da World Menu   [ ; ]", kind="gold")
+    button(base, bx, by + 24, bw, 22, "Event Horizon Menu   [ ; ]", kind="gold")
     button(base, bx, by + 50, 83, 20, "Advancements"); button(base, bx + 87, by + 50, 83, 20, "Statistics")
     button(base, bx, by + 74, 83, 20, "Options..."); button(base, bx + 87, by + 74, 83, 20, "Reporting")
     button(base, bx, by + 98, 83, 20, "Player Pack", ic=None); button(base, bx + 87, by + 98, 83, 20, "Guide")
@@ -447,7 +447,7 @@ def pause():
     text(base, X0 + 7, Y0 + 70, "Merchant", VIOL); text(base, X0 + 7, Y0 + 80, "Mushroom Hub", ICEL)
     text(base, X0 + 7, Y0 + 94, "Rift boss", (255, 170, 230)); text(base, X0 + 7, Y0 + 104, "The Devourer", ICEL)
     sigil(base, X0 + 5, Y0 + 118); text(base, X0 + 23, Y0 + 122, "7 Sigils", GOLD_L)
-    text(base, 8, CH - 11, "Da World Inc.  -  ATM10 8.8  -  pack v2.0", DIM)
+    text(base, 8, CH - 11, "Event Horizon  -  ATM10 8.8  -  pack v2.0", DIM)
     cursor(top, bx + 120, by + 34)
     return finish(base, top)
 

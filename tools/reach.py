@@ -1,4 +1,4 @@
-"""The earliest place each item of the next pack can come from, worked out from every recipe. Original work by Da World Inc.
+"""The earliest place each item of the next pack can come from, worked out from every recipe. Original work by Event Horizon
 usage: python reach.py <pack folder>   (needs where.json and dump.json, which PackCheck of stellarores-mod writes there)
 Steps: 0 Overworld, 1 Nether, 2 End, 3 other dimensions, 4 only the Shattered Belt, - no way found."""
 import json, sys, os, collections, heapq

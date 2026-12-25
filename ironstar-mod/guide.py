@@ -1,4 +1,4 @@
-"""The IronStar chapters of the Da World Guide, with their pictures and recipe pages. Run inside gen.py just before the names are written.
+"""The IronStar chapters of the Event Horizon Guide, with their pictures and recipe pages. Run inside gen.py just before the names are written.
 The chapters about Starwrought and Hollow Void are in guide_others.py, those about Starhold in that mod.
 On its own, "python guide.py" cuts the pictures out of the tours' screenshots in run/screenshots into guide_pics (kept in git).
 In a text, *word* is shown in amber. A page is a text, or T(text, pic=, model=, items=), PARTS(plan) or STAGE(giant, n)."""

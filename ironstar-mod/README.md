@@ -1,6 +1,6 @@
 # IronStar Industries
 
-**An original mod by Da World Inc.** All rights reserved.
+**An original mod of the Event Horizon pack.** All rights reserved.
 
 Resource generation from the first scan to three giant machines, with its own metals, fuels, reactors and dimension.
 
@@ -18,4 +18,4 @@ The land, the lost islands, the ore placement and the way the Worldeater digs th
 | `src/main/java/.../world/LostOres.java` | places the ores and skips mods that aren't there |
 | `src/main/java/.../world/Belt.java` | air, weight, and the way there and back |
 | `gen.py`, `stage2.py` to `stage7.py` | write every texture, model, recipe, tag and world file |
-| `guide.py` | the chapters in the Da World Guide |
+| `guide.py` | the chapters in the Event Horizon Guide |

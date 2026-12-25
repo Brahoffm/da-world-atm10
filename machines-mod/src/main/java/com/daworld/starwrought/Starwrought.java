@@ -8,7 +8,7 @@ import net.neoforged.fml.loading.FMLEnvironment;
 import org.slf4j.Logger;
 
 /**
- * Starwrought, an original mod by Da World Inc. All rights reserved.
+ * Starwrought, an original mod of the Event Horizon pack. All rights reserved.
  * <p>
  * Single blocks and multiblocks on one shared base; it stands alone, like the Vault.
  * <p>
@@ -16,6 +16,7 @@ import org.slf4j.Logger;
  */
 @Mod(Starwrought.MODID)
 public final class Starwrought {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "starwrought";
     public static final Logger LOG = LogUtils.getLogger();
     public static ResourceLocation rl(String path) { return ResourceLocation.fromNamespaceAndPath(MODID, path); }

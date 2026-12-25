@@ -154,7 +154,7 @@ public final class MerchantShop {
                 pd.putBoolean("dw_mantle", true);
                 pd.putBoolean("dw_mantle_on", true);
                 announce(s, n + " has taken up the Void Mantle.");
-                tell(p, "The Void Mantle is yours. Show or hide it with /hollow mantle or in the Da World Menu.", ChatFormatting.LIGHT_PURPLE);
+                tell(p, "The Void Mantle is yours. Show or hide it with /hollow mantle or in the Event Horizon Menu.", ChatFormatting.LIGHT_PURPLE);
             }
             case "voidrend" -> {
                 run(s, "give " + n + " minecraft:enchanted_book[minecraft:stored_enchantments={levels:{\"dwquests:voidrend\":" + w.level() + "}}," + loreOf("voidrend") + "]");

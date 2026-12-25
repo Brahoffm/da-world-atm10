@@ -9,7 +9,7 @@ import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 
 /**
- * Star Armory, an original mod by Da World Inc. All rights reserved.
+ * Star Armory, an original mod of the Event Horizon pack. All rights reserved.
  * <p>
  * Armor, weapons, tools and spell gear out of the metals of the three giants, and one set with a Cosmic Black Hole in it.
  * <p>
@@ -17,6 +17,7 @@ import net.neoforged.fml.common.Mod;
  */
 @Mod(StarArmory.MODID)
 public final class StarArmory {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "stararmory", IRONS = "irons_spellbooks", ARS = "ars_nouveau";
     public static ResourceLocation rl(String p) { return ResourceLocation.fromNamespaceAndPath(MODID, p); }
     public static MutableComponent tr(String k, Object... a) { return Component.translatable(MODID + "." + k, a); }

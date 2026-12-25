@@ -19,7 +19,7 @@ import java.util.UUID;
 /**
  * His visits: every other day (server's local date) he appears at one of four spots on the spawn island and leaves
  * at midnight. Server data keys are the script's own (dw_hollow_here, dw_hollow_visit, dw_hollow_uuid), which the
- * Da World menu reads to show where he is.
+ * Event Horizon menu reads to show where he is.
  */
 public final class MerchantVisits {
     static int ticks;

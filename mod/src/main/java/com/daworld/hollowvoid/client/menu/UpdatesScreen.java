@@ -17,7 +17,7 @@ import static com.daworld.hollowvoid.client.menu.DwGui.*;
 
 /**
  * What's new: the player pack's GitHub release notes, newest first, with this player's version marked and a
- * Download button. Opens from the title screen notice, the Da World Menu and the Esc menu.
+ * Download button. Opens from the title screen notice, the Event Horizon Menu and the Esc menu.
  */
 public class UpdatesScreen extends Screen {
     static final int W = 320, H = 220;

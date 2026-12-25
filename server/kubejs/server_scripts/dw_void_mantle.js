@@ -1,4 +1,4 @@
-// Da World Inc. - the Void Mantle (server only: kubejs/server_scripts/dw_void_mantle.js)
+// Event Horizon - the Void Mantle (server only: kubejs/server_scripts/dw_void_mantle.js)
 //
 // The Hollow Merchant's top ware (100 sigils, dw_hollow_merchant.js). Six void tendrils grow from the wearer's back and a
 // black hole crown floats over their head: a black core, a white-hot inner band, a violet outer band, seven spikes and
@@ -6,7 +6,7 @@
 // It unfurls over 1.5 s when switched on (or on joining).
 //
 // It is all server particles, so everyone within 32 blocks sees it with nothing installed.
-// Player data: dw_mantle (owned), dw_mantle_on (showing). Toggle with /hollow mantle or the Da World Menu.
+// Player data: dw_mantle (owned), dw_mantle_on (showing). Toggle with /hollow mantle or the Event Horizon Menu.
 // It hides while the wearer is invisible, a spectator, gliding, swimming, asleep or dead.
 
 ;(function () {

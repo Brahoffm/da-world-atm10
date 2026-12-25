@@ -1,4 +1,4 @@
-"""Design mocks for the three weekly Hollow bosses (Da World: Hollow Void mod), on the Merchant mock's renderer.
+"""Design mocks for the three weekly Hollow bosses (Hollow Void mod), on the Merchant mock's renderer.
 
   The Unmade   - a hunched void titan rising out of a whirling column, ribcage open on a black-hole heart
   The Devourer - a void wyrm that swims the dark around the arena, its maw a black hole

@@ -537,7 +537,7 @@ element {
   nine_slice_custom_background = true
   nine_slice_border_x = 2
   nine_slice_border_y = 2
-  label = Da World Menu
+  label = Event Horizon Menu
   navigatable = true
   widget_active_state_requirement_container_identifier = e12e9663-601d-490d-a4a4-e575458598f2-1766200000000
   [loading_requirement_container_meta:e12e9663-601d-490d-a4a4-e575458598f2-1766200000000] = [groups:][instances:]

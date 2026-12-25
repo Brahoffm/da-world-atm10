@@ -92,7 +92,7 @@ fl_rem = f"execute at {C} run forceload remove ~-80 ~-80 ~80 ~80"
 nomark = 'execute unless entity ' + C + ' run tellraw @a {"text":"No spawnhub marker found, so the spawn island could not be lit.","color":"red"}'
 
 files = {
-    "pack.mcmeta": json.dumps({"pack": {"pack_format": 48, "description": "Da World: spawn island lighting"}}, indent=1),
+    "pack.mcmeta": json.dumps({"pack": {"pack_format": 48, "description": "Event Horizon: spawn island lighting"}}, indent=1),
     "data/spawnlights/function/place.mcfunction": "\n".join([nomark, fl_add, "schedule function spawnlights:place_go 40t"]),
     "data/spawnlights/function/place_go.mcfunction": "\n".join(place + [fl_rem,
         'tellraw @a [{"text":"Spawn island lit: ","color":"gold"},{"text":"%d light blocks placed","color":"yellow"}]' % len(lights)]),

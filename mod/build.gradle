@@ -202,3 +202,6 @@ idea {
         downloadJavadoc = true
     }
 }
+
+// goes into every jar
+tasks.withType(Jar).configureEach { from('../tools/mark/ownership.txt') { into 'META-INF' } }

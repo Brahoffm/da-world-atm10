@@ -1,4 +1,4 @@
-"""The chapters of the Da World Guide about Starwrought and Hollow Void. Most of their texts are in those mods' own language files; only what reads differently in the one book is written here."""
+"""The chapters of the Event Horizon Guide about Starwrought and Hollow Void. Most of their texts are in those mods' own language files; only what reads differently in the one book is written here."""
 import json
 OWN = {}
 def text(t): k = f'ironstar.guide.o.{len(OWN)}'; OWN[k] = t; return {'text': k}

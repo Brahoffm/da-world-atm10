@@ -1,6 +1,6 @@
 {
 	chapter.56EFB2F0F491424D.title: "IronStar Industries"
-	chapter_group.34E6D11269B5C1E2.title: "&bDa World Inc."
+	chapter_group.34E6D11269B5C1E2.title: "&bEvent Horizon"
 	quest.10233E756A6EC3CF.quest_desc: ["Make a Dense Cell."]
 	quest.10233E756A6EC3CF.title: "Four Times the Charge"
 	quest.11BF9FB66678E541.quest_desc: ["Join gold and Singing Quartz into Chimegold."]
@@ -97,7 +97,7 @@
 	quest.35CEB8997C2BD317.title: "One Small Step"
 	quest.35EF10A006B5AE97.quest_desc: ["Make a Hard Hat and Rig Boots."]
 	quest.35EF10A006B5AE97.title: "Dressed for Work"
-	quest.361CAA000CBDE9EA.quest_desc: ["From one iron ingot and a pool of green liquid to three machines the size of ships. Craft the &6Da World Guide&r from a book and an iron nugget: it goes with these quests, stage by stage."]
+	quest.361CAA000CBDE9EA.quest_desc: ["From one iron ingot and a pool of green liquid to three machines the size of ships. Craft the &6Event Horizon Guide&r from a book and an iron nugget: it goes with these quests, stage by stage."]
 	quest.361CAA000CBDE9EA.title: "&6IronStar Industries"
 	quest.37FCF7D8881E74FB.quest_desc: ["Find an Abyssal Heart."]
 	quest.37FCF7D8881E74FB.title: "It Beats"

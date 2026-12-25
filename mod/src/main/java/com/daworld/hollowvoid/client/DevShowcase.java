@@ -158,7 +158,7 @@ public final class DevShowcase {
     static void mat(Minecraft mc, int rx, int ry) { var s = dm(mc); if (s != null) mouse(mc, s.x0 + rx, s.y0 + ry); }
     static void mpress(Minecraft mc, int rx, int ry) { var s = dm(mc); if (s != null) { mouse(mc, s.x0 + rx, s.y0 + ry); s.mouseClicked(s.x0 + rx, s.y0 + ry, 0); } }
 
-    /** -PdwShowcase=menu: the Da World Menu opened, the map hovered, the pages, a trip, then the Esc menu */
+    /** -PdwShowcase=menu: the Event Horizon Menu opened, the map hovered, the pages, a trip, then the Esc menu */
     static void menu(Minecraft mc) {
         if ((t < 196 || t > 252) && mc.screen instanceof com.daworld.hollowvoid.client.menu.DwPauseScreen) mc.setScreen(null);
         if (t >= 41 && t <= 50) shot("menu_open_" + String.format("%03d", t));

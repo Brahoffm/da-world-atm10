@@ -66,7 +66,7 @@
 	quest.557F54138621EAF4.title: "First metals"
 	quest.56D250ABDA17FC21.quest_desc: ["Gives your gear new traits, as often as you can pay for it."]
 	quest.57F8A5D10B9102B8.quest_desc: ["Point at any item and press R to see how it is made, or U to see what it is good for."]
-	quest.58F3CABB0F6477EF.quest_desc: ["Hello, and welcome to &bDa World&r. Everything starts with a tree. Follow the line to the right, and take the side roads whenever you like."]
+	quest.58F3CABB0F6477EF.quest_desc: ["Hello, and welcome to &bEvent Horizon&r. Everything starts with a tree. Follow the line to the right, and take the side roads whenever you like."]
 	quest.58F3CABB0F6477EF.title: "&bFirst light"
 	quest.5A52FC164B7772EE.quest_desc: ["It counts all the different things you eat. Variety gives you more hearts, for good."]
 	quest.5AD4B84E64D82CCA.quest_desc: ["Holds tools at your side. Hold R to pick one."]
@@ -78,7 +78,7 @@
 	quest.5D5804A1A6731B84.quest_desc: ["Keep a few. Rifts, cores and reactors all ask for them."]
 	quest.5DBD88D24CD1BC2D.quest_desc: ["Break grass for seeds, and plant them near water."]
 	quest.5DBD88D24CD1BC2D.title: "A seedy place"
-	quest.5E5D38459AB59DAB.quest_desc: ["The &6Da World Guide&r explains all we have built. Craft it from a book and an iron nugget, and go on to &5Chapter 2&r. You need not wait for the dragon to do that."]
+	quest.5E5D38459AB59DAB.quest_desc: ["The &6Event Horizon Guide&r explains all we have built. Craft it from a book and an iron nugget, and go on to &5Chapter 2&r. You need not wait for the dragon to do that."]
 	quest.5E5D38459AB59DAB.title: "&6What comes next"
 	quest.5E7925DA6EDA8DE2.quest_desc: ["One drawer holds a great deal of one thing. The front shows what is inside."]
 	quest.5E7925DA6EDA8DE2.title: "Everything in its place"
@@ -87,7 +87,7 @@
 	quest.7137906C06EA57E1.quest_desc: ["Steel, alloys and circuits all begin here."]
 	quest.72D5A8E117AE0C56.quest_desc: ["Four scraps and four gold."]
 	quest.7434EC823AF15785.quest_desc: ["&6/hollow&r says whether the Hollow Merchant is at spawn today. You earn skill points as you play, for five skill trees. Press ; for the menu of this world. Tick this once you have looked around."]
-	quest.7434EC823AF15785.title: "&bDa World"
+	quest.7434EC823AF15785.title: "&bEvent Horizon"
 	quest.757973A9248884DA.quest_desc: ["A cutting board cuts more out of what you have."]
 	quest.757973A9248884DA.title: "In the kitchen"
 	quest.75CE2D734706BD0D.quest_desc: ["In the chests of a bastion. Seven diamonds and one netherrack copy it, so copy it before you use it."]

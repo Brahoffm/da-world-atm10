@@ -1,6 +1,6 @@
 # Star Touched
 
-**An original mod by Da World Inc.** All rights reserved.
+**An original mod of the Event Horizon pack.** All rights reserved.
 
 Alien ships, their keeper Oru, and the Rift Forge, which fuses weapons with singularities.
 

@@ -1,4 +1,4 @@
-"""By Da World Inc. Settings for the next pack, the one without the ATM team's mods, where Stellar Ores is the only source of its metals and gems. Writes next-pack/.
+"""By Event Horizon. Settings for the next pack, the one without the ATM team's mods, where Stellar Ores is the only source of its metals and gems. Writes next-pack/.
 usage: python tools/next_pack.py <mods folder>   (from the repo root). Not for the server as it is now: there it would leave holes where AllTheOres' things are.
 A few recipes name their own ingot or dust in places the unifier does not look. "gradlew runServer -PdwPack=<pack folder>" in stellarores-mod finds them and writes leftovers.json there;
 python tools/next_pack.py <mods folder> <leftovers.json>   adds them to tools/next_pack_leftovers.json (kept), and from then on those recipes are rewritten to give and take ours."""

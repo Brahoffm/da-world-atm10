@@ -1,4 +1,4 @@
-// Da World Inc. - Voidrend, the Hollow Merchant's sword enchantment (server only: kubejs/server_scripts/dw_voidrend.js)
+// Event Horizon - Voidrend, the Hollow Merchant's sword enchantment (server only: kubejs/server_scripts/dw_voidrend.js)
 //
 // The enchantment (dwquests:voidrend, I-III) comes from datapacks/Voidrend.zip; this script gives it its power:
 //   - each melee hit on a mob charges it: 10% / 12.5% / 16.7% by level (10, 8 or 6 hits), at most one charge every half second

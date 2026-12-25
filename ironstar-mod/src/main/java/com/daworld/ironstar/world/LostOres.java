@@ -17,7 +17,7 @@ import java.util.Optional;
 
 /**
  * All the ore in one kind of island of the Shattered Belt, from a list. Ore of a mod that isn't there is left out, so one list fits every pack.
- * Original work by Da World Inc., written for our own mining world; not taken from another mod.
+ * Original work by Event Horizon, written for our own mining world; not taken from another mod.
  */
 public final class LostOres extends Feature<LostOres.Config> {
     /** one ore: about how many veins in a chunk of solid rock, and how big they are */

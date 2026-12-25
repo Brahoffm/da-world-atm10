@@ -77,7 +77,7 @@ gate = {
 
 zp = os.path.join(HERE, "HollowMerchant.zip")
 with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
-    z.writestr("pack.mcmeta", json.dumps({"pack": {"pack_format": 48, "description": "Da World Inc. - the Hollow Merchant's Hollow Gate"}}, indent=1))
+    z.writestr("pack.mcmeta", json.dumps({"pack": {"pack_format": 48, "description": "Event Horizon - the Hollow Merchant's Hollow Gate"}}, indent=1))
     z.writestr("data/dwquests/gateways/hollow_gate.json", json.dumps(gate, indent=1))
 print("HollowMerchant.zip", os.path.getsize(zp), "bytes")
 

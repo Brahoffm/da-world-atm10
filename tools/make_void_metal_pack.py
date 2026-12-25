@@ -86,7 +86,7 @@ recipe = {
     'result': {'id': 'dwquests:void_ingot', 'count': 1},
 }
 files = {
-    'pack.mcmeta': {'pack': {'pack_format': 48, 'description': 'Da World Inc. - the Void Metal for Silent Gear, and the Void Ingot recipe'}},
+    'pack.mcmeta': {'pack': {'pack_format': 48, 'description': 'Event Horizon - the Void Metal for Silent Gear, and the Void Ingot recipe'}},
     'data/dwquests/silentgear_materials/void_metal.json': material,
     'data/dwquests/recipe/void_ingot.json': recipe,
 }

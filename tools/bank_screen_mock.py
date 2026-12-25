@@ -177,7 +177,7 @@ def nyx():
 
 
 def orion():
-    im, th = base("orion", 14, "Your leader sets the rules. I just guard the airlock.", "Da World Inc."); text(im, GX + 1, Y + 24, "Shared Ores", th["accl"]); text(im, GX + 161 - tw("Full access"), Y + 24, "Full access", th["acc"])
+    im, th = base("orion", 14, "Your leader sets the rules. I just guard the airlock.", "Event Horizon"); text(im, GX + 1, Y + 24, "Shared Ores", th["accl"]); text(im, GX + 161 - tw("Full access"), Y + 24, "Full access", th["acc"])
     st = [(c, r, n, k) for c, r, n, k in [(0, 0, "netherite_ingot", 64), (1, 0, "netherite_ingot", 64), (2, 0, "netherite_ingot", 12), (0, 1, "diamond", 64), (1, 1, "diamond", 64), (2, 1, "diamond", 64), (3, 1, "diamond", 9), (0, 2, "gold_ingot", 64), (1, 2, "gold_ingot", 50), (0, 3, "iron_ingot", 64), (1, 3, "iron_ingot", 64), (2, 3, "iron_ingot", 64), (0, 4, "redstone", 64), (1, 4, "lapis_lazuli", 64), (2, 4, "coal", 64), (0, 13, "netherite_pickaxe", 1), (1, 13, "cooked_beef", 40), (0, 11, "emerald", 12)]]
     slots(im, th, 14, 5, st, (3, 1)); tabs(im, th, 14, 3, 0, ["Shared Ores", "Gear", "Officers"], ["Full", "Deposit", "View only", "160 Vibran.", "320 Unobt.", "5 ATM Stars"])
     button(im, th, X + 284, Y + 172, X + 325, Y + 188, "Log", True); button(im, th, X + 329, Y + 172, X + W - 10, Y + 188, "Rules"); d = ImageDraw.Draw(im)

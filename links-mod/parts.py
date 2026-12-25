@@ -1,4 +1,4 @@
-"""Star Links, an original mod by Da World Inc.: the parts many mods share (dusts, wires, a plate, silicon and two blocks), so that the pack has one of each and it is ours.
+"""Star Links, an original mod of the Event Horizon pack: the parts many mods share (dusts, wires, a plate, silicon and two blocks), so that the pack has one of each and it is ours.
 Draws every picture and writes every model, name and tag into src/main/resources, and our settings for Almost Unified into next-pack. Nothing is copied from another mod.
 usage: python links-mod/parts.py   (needs Pillow, numpy, and what gen.py needs). Run it before gen.py."""
 import json,os,re,math,shutil,sys

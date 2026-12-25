@@ -1,4 +1,4 @@
-"""The Star Touched chapters of the Da World Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py. In a text, *word* is shown in amber."""
+"""The Star Touched chapters of the Event Horizon Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py. In a text, *word* is shown in amber."""
 import json, os
 import texts
 ID = 'startouched'; S = ID + ':'; W = 'starwrought:'

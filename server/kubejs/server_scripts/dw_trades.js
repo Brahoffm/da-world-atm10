@@ -1,4 +1,4 @@
-// Da World Inc. - trades for the Engineer (Create), Network Tech (AE2) and Technician (Mekanism) villagers.
+// Event Horizon - trades for the Engineer (Create), Network Tech (AE2) and Technician (Mekanism) villagers.
 // Goes in kubejs/server_scripts/. Server only: players don't need this file.
 // Each level lists more trades than a villager gets; every villager picks 2 at random per level, like vanilla.
 // Format: [cost, cost2 or null, result]. 'N item' means N of that item.

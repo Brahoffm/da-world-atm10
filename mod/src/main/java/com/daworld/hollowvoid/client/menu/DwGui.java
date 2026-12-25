@@ -12,7 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-/** The Da World look shared by the menu and the Esc screen: night navy, ice blue and gold (tools/dw_menus_mock.py). */
+/** The Event Horizon look shared by the menu and the Esc screen: night navy, ice blue and gold (tools/dw_menus_mock.py). */
 public final class DwGui {
     public static final int NIGHT = 0xFF080C1C, NAVY = 0xFF0E162E, NAVY2 = 0xFF162244, NAVY3 = 0xFF243460,
             ICE = 0xFF96C4F5, ICEL = 0xFFDEEEFF, ICED = 0xFF466496,

@@ -4,7 +4,7 @@ our_quests.py writes them. A chapter is a list of parts. A part: 'left' or 'righ
 A quest hangs on the one it is made from (tools/quest_flow.py), else on the last !big one of its part, or on OTHER ('<^' is the part's first line). 'any a b #tag' takes one of several, and needs '@icon' and a title; {a,b}_x stands for a_x b_x. 'set a b @icon' wants all of them, 'kill who @icon xCOUNT' is a hunt, 'land|find|world <where> @icon' is a place to stand in (crafts_places.py), 'tip @icon' only a tick, 'bee <kind>' the comb of that bee; +item*COUNT is a gift of that one quest. An id is the item's own name, so never change one once it is live."""
 import re
 import crafts_places, quest_flow
-GROUP_NAME = '&eDa World: every craft'
+GROUP_NAME = '&eEvent Horizon: every craft'
 
 def lay(mod, start, parts):
     """a tab from plain lines: the first quest, then its parts; quest_flow says what hangs on what and where it stands"""
@@ -378,10 +378,10 @@ def every():
     import crafts_tech, crafts_magic, crafts_worlds, crafts_rest, crafts_lists, crafts_more, crafts_first
     tab = lambda every: [(f'craft_{m}', title, icon, lambda m=m, start=start, parts=parts: lay(m, start, crafts_more.grow(m, parts))) for m, title, icon, start, parts in every]
     return CHAPTERS + tab(crafts_tech.ALL + crafts_magic.ALL + crafts_worlds.ALL + crafts_rest.ALL + crafts_lists.ALL)
-PLACES = '&aDa World: every place'
+PLACES = '&aEvent Horizon: every place'
 def places(write, group):
     return [write(f'explore_{m}', title, icon, lay(m, start, parts), n, {f'chapter_group.{group}.title': f'"{PLACES}"'} if not n else None, group=group, base='starwrought') for n, (m, title, icon, start, parts) in enumerate(crafts_places.ALL)]
-FIRST = '&bDa World: first steps'
+FIRST = '&bEvent Horizon: first steps'
 def firsts(write, group):
     import crafts_first
     return [write(f'start_{m}', title, icon, lay(m, start, parts), n, {f'chapter_group.{group}.title': f'"{FIRST}"'} if not n else None, group=group, base='starwrought') for n, (m, title, icon, start, parts) in enumerate(crafts_first.ALL)]

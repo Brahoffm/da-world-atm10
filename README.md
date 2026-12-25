@@ -1,14 +1,14 @@
-# Da World Inc. – ATM10 server files
+# Event Horizon – ATM10 server files
 
-Everything you need to play on the Da World Inc. server: what to install, the mods we added on top of ATM10, and the custom files that run the server.
+Everything you need to play on the Event Horizon server: what to install, the mods we added on top of ATM10, and the custom files that run the server.
 
 <p align="center">
   <a href="https://github.com/Brahoffm/da-world-atm10/releases/latest/download/DaWorld-PlayerPack.zip">
-    <img src="https://img.shields.io/badge/Download-Da%20World%20Player%20Pack-2ea44f?style=for-the-badge&logo=windows" alt="Download Da World Player Pack">
+    <img src="https://img.shields.io/badge/Download-Event%20Horizon%20Player%20Pack-2ea44f?style=for-the-badge&logo=windows" alt="Download Event Horizon Player Pack">
   </a>
 </p>
 
-**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Da World Pack.bat`. It finds your ATM10 install, adds the villager files and the Da World menus, and downloads the required mods, including our own Hollow Void, Vault, Starwrought, IronStar Industries, Starhold and Star Touched mods (ours from this page's releases, Lucky Block from Modrinth, the rest from CurseForge). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
+**One-click setup (Windows):** download the pack above, extract it, and double-click `Install Event Horizon Pack.bat`. It finds your ATM10 install, adds the villager files and the Event Horizon menus, and downloads the required mods, including our own Hollow Void, Vault, Starwrought, IronStar Industries, Starhold and Star Touched mods (ours from this page's releases, Lucky Block from Modrinth, the rest from CurseForge). Every file is checked against the server's exact copy. Nothing is deleted; old versions of these mods go to a `mods_backup_daworld` folder.
 
 **Base pack:** All the Mods 10 (ATM10) version 8.8 · Minecraft 1.21.1 · NeoForge 21.1.268
 
@@ -23,12 +23,12 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2
    - [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
-   - **Da World: Hollow Void** 1.3.1: [`dwquests-1.3.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/dwquests-1.3.1.jar) (our own mod)
+   - **Hollow Void** 1.3.1: [`dwquests-1.3.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/dwquests-1.3.1.jar) (our own mod)
    - **Starwrought** 1.2.0: [`starwrought-1.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starwrought-1.2.0.jar) (our own mod)
    - **IronStar Industries** 0.5.1: [`ironstar-0.5.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12.1/ironstar-0.5.1.jar) (our own mod)
    - **Star Touched** 0.2.1: [`startouched-0.2.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12.1/startouched-0.2.1.jar) (our own mod)
    - **Starhold** 0.2.1: [`starhold-0.2.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starhold-0.2.1.jar) (our own mod)
-   - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
+   - **The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
    `kubejs/startup_scripts/dw_villagers.js`
    - Shortcut: you can instead drop [`player/dw_villagers.js`](player/dw_villagers.js) straight into `kubejs/startup_scripts/`. That alone stops the join error; the zip adds the villager outfits and names too.
@@ -72,11 +72,11 @@ Eight mods of our own. Seven run on this server; Stellar Ores is for our next pa
 </tr>
 </table>
 
-### The Da World Guide
+### The Event Horizon Guide
 
-One book explains them. Craft the **Da World Guide** from a book and an iron nugget. Bookmarks on its left edge open IronStar Industries, Starhold, Starwrought, Hollow Void and Star Touched: 127 chapters with pictures, machines you can turn, parts lists, recipes and a search box. Sneak and right-click one of our machines with it to read about that one. The older Starwrought and Hollow Void guides open the same book at their own part.
+One book explains them. Craft the **Event Horizon Guide** from a book and an iron nugget. Bookmarks on its left edge open IronStar Industries, Starhold, Starwrought, Hollow Void and Star Touched: 127 chapters with pictures, machines you can turn, parts lists, recipes and a search box. Sneak and right-click one of our machines with it to read about that one. The older Starwrought and Hollow Void guides open the same book at their own part.
 
-![The Da World Guide, one page from each mod](images/guide_book.png)
+![The Event Horizon Guide, one page from each mod](images/guide_book.png)
 
 ## What we added to ATM10
 
@@ -86,13 +86,13 @@ One book explains them. Craft the **Da World Guide** from a book and an iron nug
 | [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2 | Mod – skill trees | Yes | Required |
 | [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4 | Mod – skill trees | Yes | Required |
 | [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0 | Mod | Yes | Required |
-| **Da World: Hollow Void** 1.3.1 (`dwquests-1.3.1.jar`, our own mod, source in `mod/`) | Mod – the Da World Menu and Esc menu, update notices, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.11) |
-| **Da World: The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
+| **Hollow Void** 1.3.1 (`dwquests-1.3.1.jar`, our own mod, source in `mod/`) | Mod – the Event Horizon Menu and Esc menu, update notices, the Hollow Merchant and his shop, the Hollow Rift with three weekly bosses (the Unmade, the Devourer, the Echo), the Hollow dimension and its gate, the Void Ingot and Void Metal, the Hollow Mark, the Hollow Seal, Emptiness and the Hollow Void Guide | Yes | Required (player pack v2.11) |
+| **The Vault** 1.0.0 (`dwvault-1.0.0.jar`, our own mod, source in `vault-mod/`) | Mod – the Vault: Nyx and Orion, personal banks and faction vaults | Yes | Required (player pack v2.2) |
 | **Starwrought** 1.2.0 (`starwrought-1.2.0.jar`, our own mod, source in `machines-mod/`) | Mod – our own tech-and-magic machines, singularities and cosmic gear, with quests | Yes | Required (player pack v2.11) |
-| **IronStar Industries** 0.5.1 (`ironstar-0.5.1.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Da World Guide, the book about all our mods | Yes | Required (player pack v2.11) |
+| **IronStar Industries** 0.5.1 (`ironstar-0.5.1.jar`, our own mod, source in `ironstar-mod/`) | Mod – resource generation from the first scan to three giant machines, with its own metals, circuits, fuels, reactors and the Shattered Belt dimension. Also holds the Event Horizon Guide, the book about all our mods | Yes | Required (player pack v2.11) |
 | **Star Touched** 0.2.1 (`startouched-0.2.1.jar`, our own mod, source in `startouched-mod/`) | Mod – alien ships in the Shattered Belt and the End, their keeper Oru, and the Rift Forge, which fuses weapons with singularities | Yes | Required (player pack v2.11) |
 | **Starhold** 0.2.1 (`starhold-0.2.1.jar`, our own mod, source in `starhold-mod/`) | Mod – storage and transport: four self-building silos, drums, shuttle docks and conveyors in five speeds | Yes | Required (player pack v2.11) |
-| **Da World: Join Fix** 1.0.0 (`dwnetfix-1.0.0.jar`, our own mod, source in `netfix-mod/`) | Mod – splits join data that is over Minecraft's 2 MB limit, which dropped players with "Packet too large" | Yes | Not needed (server only) |
+| **Join Fix** 1.0.0 (`dwnetfix-1.0.0.jar`, our own mod, source in `netfix-mod/`) | Mod – splits join data that is over Minecraft's 2 MB limit, which dropped players with "Packet too large" | Yes | Not needed (server only) |
 | `dw_villagers.js` (version 6) | Script – Engineer, Network Tech, Technician and the Vault's two bankers as villager jobs (the items moved into the Hollow Void mod) | Yes | Required |
 | `dw_trades.js` | Script – trades for the three villagers | Yes | Not needed |
 | `skilltrees_perks.js` | Script – skill tree perk effects | Yes | Not needed |
@@ -159,7 +159,7 @@ A wandering merchant who visits one of the four spawn hubs every other day. Each
 
 ![The Hollow Merchant's window](images/hollow_window.png)
 
-The Da World Guide explains him, the Rift's bosses and the void gear, under the Hollow Void bookmark.
+The Event Horizon Guide explains him, the Rift's bosses and the void gear, under the Hollow Void bookmark.
 
 #### Voidrend
 
@@ -174,7 +174,7 @@ Design and previews: `tools/slash_fx.py` (the slash) and `tools/voidrend_ui_mock
 
 ### The Void Metal
 
-An end-game Silent Gear metal, the strongest in the pack. A **Void Ingot** is forged in Starwrought's Star Forge from 1 Hollow Seal, 2 Hollow Marks, 8 Void Alloy, 4 echo shards, 2 Rift Essence and 1 Star Core. JEI and the Da World Guide show the pattern. (If Hollow Void runs without Starwrought, the old crafting table recipe is used.)
+An end-game Silent Gear metal, the strongest in the pack. A **Void Ingot** is forged in Starwrought's Star Forge from 1 Hollow Seal, 2 Hollow Marks, 8 Void Alloy, 4 echo shards, 2 Rift Essence and 1 Star Core. JEI and the Event Horizon Guide show the pattern. (If Hollow Void runs without Starwrought, the old crafting table recipe is used.)
 
 | | Void Metal | Uru Metal | Unobtainium |
 | --- | --- | --- | --- |
@@ -188,22 +188,22 @@ Traits: Malleable V and Void Ward (saves you from falling into the void); the ro
 
 The Void Ingot comes from the Hollow Void mod. `tools/make_void_metal_pack.py` builds `VoidMetal.zip`; `tools/void_metal_mock.py` draws the ingot and the previews.
 
-### Da World menus
+### Event Horizon menus
 
-The player pack (v1.3 or later) replaces ATM10's title screen, loading screen and Esc menu with Da World ones.
+The player pack (v1.3 or later) replaces ATM10's title screen, loading screen and Esc menu with Event Horizon ones.
 
-- **Title screen:** the spawn floats gently above the clouds. Every minute the Hollow Merchant drops by in 3D: he winks, then warps into his void. Twenty seconds later Nyx and Orion dive in on their jetpacks, wave, spin together and blast off into the distance. **Join Da World** connects straight to the server, and the line under it shows whether the server is online, how many players are on and the ping.
-- **Loading screen:** the Da World logo and progress bar over the spawn island, with Nyx, Orion and the Hollow Merchant, a tip, and cards for the Vault, the Hollow Merchant and the Da World Menu.
-- **Esc menu:** your usual buttons, a gold **Da World Menu** button, and a "Right now" card: who's online, where the Hollow Merchant is, this week's Rift boss and your sigils.
+- **Title screen:** the spawn floats gently above the clouds. Every minute the Hollow Merchant drops by in 3D: he winks, then warps into his void. Twenty seconds later Nyx and Orion dive in on their jetpacks, wave, spin together and blast off into the distance. **Join the Server** connects straight to the server, and the line under it shows whether the server is online, how many players are on and the ping.
+- **Loading screen:** the Event Horizon logo and progress bar over the spawn island, with Nyx, Orion and the Hollow Merchant, a tip, and cards for the Vault, the Hollow Merchant and the Event Horizon Menu.
+- **Esc menu:** your usual buttons, a gold **Event Horizon Menu** button, and a "Right now" card: who's online, where the Hollow Merchant is, this week's Rift boss and your sigils.
 - **Update notices:** the title screen tells you when a newer player pack is out, and **What's new** shows the release notes.
 
 ![Title screen](images/title_screen.png)
 
 ![Loading screen](images/loading_screen.png)
 
-**The Da World Menu** opens with the **;** key, the gold button in the Esc menu, or `/dw` in chat. From it you can travel to spawn, any of the four hubs, your home or the wild (stand still for 3 seconds; 30-second cooldown), read the rules, the update log and the quest villager jobs, see where the Hollow Merchant is today and this week's Rift boss, and check your skill points and Hollow Sigils. Hover a dome on the map to read about it; click it to travel. Server owners edit the rules in `config/dwquests-menu.toml` on the server. You can change the key in Options › Controls › Key Binds, under "Da World Inc.".
+**The Event Horizon Menu** opens with the **;** key, the gold button in the Esc menu, or `/dw` in chat. From it you can travel to spawn, any of the four hubs, your home or the wild (stand still for 3 seconds; 30-second cooldown), read the rules, the update log and the quest villager jobs, see where the Hollow Merchant is today and this week's Rift boss, and check your skill points and Hollow Sigils. Hover a dome on the map to read about it; click it to travel. Server owners edit the rules in `config/dwquests-menu.toml` on the server. You can change the key in Options › Controls › Key Binds, under "Event Horizon".
 
-![Da World Menu](images/dw_menu.png)
+![Event Horizon Menu](images/dw_menu.png)
 
 ![Esc menu](images/pause_menu.png)
 
@@ -222,7 +222,7 @@ Our own resource mod, from the first scan to three giant machines. You need it t
 
 ![The lost islands of the Shattered Belt: Lost Meadow, Lost Depths, Lost Nether and Lost End](images/lost_islands.png)
 
-The Da World Guide has 60 illustrated chapters on it, from the first hour to the last giant, with every parts list. JEI shows every recipe, and the advancements lead you through in order.
+The Event Horizon Guide has 60 illustrated chapters on it, from the first hour to the last giant, with every parts list. JEI shows every recipe, and the advancements lead you through in order.
 
 ### Star Touched
 
@@ -233,7 +233,7 @@ Our own mod for the weapons you already have. You need it to join; the player pa
 - **The Rift Forge:** the black hole aboard fuses a sword, axe, bow or other weapon with a singularity. Each star adds damage and a power, up to five stars. Each of the five kinds of singularity offers four powers, such as Arc, Midas and Starfall. You pick one, and it's stronger the more often the singularity was stepped up. The power you picked most decides how the weapon glows.
 - **Awakening:** at five stars, Oru awakens the weapon with a Black Hole. An awakened weapon can open a black hole of its own.
 
-The later stars need metals from IronStar Industries, Void Ingots and a relic from a Rift boss. The Da World Guide has 13 chapters on it, and the quest book a chapter of its own.
+The later stars need metals from IronStar Industries, Void Ingots and a relic from a Rift boss. The Event Horizon Guide has 13 chapters on it, and the quest book a chapter of its own.
 
 ![Star Touched: a ship in the Shattered Belt, one in the End, the forge room with Oru, and talking to Oru](images/star_touched.png)
 
@@ -248,7 +248,7 @@ Many mods bring their own version of the same metal. This is our own fix: one se
 - **Fallen stars:** craters with a Star Heart in the middle. After dark a thin golden light rises from them.
 - **9 alloys**, from bronze and steel to enderium, with plates, gears, rods and dusts for every metal.
 - **The Star Hammer** makes parts by hand before you have a machine.
-- **With our own mods:** Starwrought's Star Sieve and Meteor Drill find these ores, its Alloy Fuser and Star Foundry make the alloys, and the Da World Guide has the chapters.
+- **With our own mods:** Starwrought's Star Sieve and Meteor Drill find these ores, its Alloy Fuser and Star Foundry make the alloys, and the Event Horizon Guide has the chapters.
 
 ![Stellar Ores: the ores by day and in the dark, a fallen star and its light at night](images/stellar_ores.png)
 
@@ -274,7 +274,7 @@ Our own machines mod, part tech and part magic. You need it to join; the player 
 - **Very late game:** the Void Collector, Singularity Press, Soul Lantern, Rift Extractor, Hollow Reactor and Star Forge, singularities up to the Cosmic Black Hole, and cosmic tools and armor. The Hollow Rift's three bosses drop relics for it.
 - **Built with IronStar parts:** from the Meteor Drill on, the bigger machines need drill heads, circuits, pistons and cells from IronStar Industries. In return, the controllers of its three giants need Starwrought alloys.
 
-The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Da World Guide explains everything in order, and JEI shows the whole machine on its recipe pages. The quest book has a section of its own for our mods, Da World Inc.: 52 quests for Starwrought, and chapters for IronStar Industries, Starhold, Hollow Void and Star Touched. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
+The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Event Horizon Guide explains everything in order, and JEI shows the whole machine on its recipe pages. The quest book has a section of its own for our mods, Event Horizon: 52 quests for Starwrought, and chapters for IronStar Industries, Starhold, Hollow Void and Star Touched. Recipes use vanilla items, our own, and items from mods that aren't made by the ATM team.
 
 The first machines: the Star Sieve, Solar Kiln, Meteor Drill and Biodome.
 

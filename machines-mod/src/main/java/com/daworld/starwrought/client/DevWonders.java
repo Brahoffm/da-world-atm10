@@ -277,7 +277,7 @@ final class DevWonders {
         at(5, () -> { mc.options.hideGui = false; mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(2); mc.resizeDisplay(); });
         at(5, safe("charts", () -> charts()));
         at(40, safe("plan", () -> {
-            var ids = new java.util.ArrayList<String>(); for (Object g : (List<?>) call(file(true), "getChapterGroups")) if (title(g).contains("Da World")) for (Object c : (List<?>) call(g, "getChapters")) ids.add(String.format("%016X", c.getClass().getField("id").getLong(c)));
+            var ids = new java.util.ArrayList<String>(); for (Object g : (List<?>) call(file(true), "getChapterGroups")) if (title(g).contains("Event Horizon")) for (Object c : (List<?>) call(g, "getChapters")) ids.add(String.format("%016X", c.getClass().getField("id").getLong(c)));
             ids.addAll(List.of(CHAPTERS)); log("{} chapters", ids.size()); var some = java.nio.file.Path.of("dw_tabs.txt"); var shown = java.nio.file.Files.exists(some) ? java.nio.file.Files.readAllLines(some) : ids;          // of which tabs to take a picture
             var left = new java.util.concurrent.atomic.AtomicInteger(ids.size());
             for (String c : ids) at(1, () -> server(p -> { try { Object team = call(file(false), "getOrCreateTeamData", p); int done = 0, gifts = 0, bad = 0, picks = 0; var all = new java.util.ArrayList<Object>(quests(c, false)); int before;

@@ -1,6 +1,6 @@
 # Starhold
 
-**An original mod by Da World Inc.** All rights reserved.
+**An original mod of the Event Horizon pack.** All rights reserved.
 
 Storage and transport for the big machines: drums, silos, docks, pipes and conveyors.
 

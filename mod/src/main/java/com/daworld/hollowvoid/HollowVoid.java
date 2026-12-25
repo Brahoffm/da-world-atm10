@@ -9,14 +9,15 @@ import net.neoforged.neoforge.common.NeoForge;
 import org.slf4j.Logger;
 
 /**
- * Hollow Void, an original mod by Da World Inc. All rights reserved.
+ * Hollow Void, an original mod of the Event Horizon pack. All rights reserved.
  * <p>
- * Da World: Hollow Void. Its ID is dwquests, the namespace the KubeJS scripts already use, so existing items carry over.
+ * Hollow Void. Its ID is dwquests, the namespace the KubeJS scripts already use, so existing items carry over.
  * <p>
  * The code, the pictures, the models and the recipes were made for this mod; none of it is taken from another mod. The animations run on GeckoLib, a separate library by its own makers.
  */
 @Mod(HollowVoid.MODID)
 public final class HollowVoid {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "dwquests";
     public static final Logger LOG = LogUtils.getLogger();
 

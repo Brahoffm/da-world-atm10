@@ -11,7 +11,7 @@ import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
 
 /**
- * IronStar Industries, an original mod by Da World Inc. All rights reserved.
+ * IronStar Industries, an original mod of the Event Horizon pack. All rights reserved.
  * <p>
  * Resource generation: find it, reach it, bring it up. Stage 1 is the prospector's kit.
  * <p>
@@ -23,6 +23,7 @@ import net.neoforged.neoforge.common.NeoForge;
  */
 @Mod(IronStar.MODID)
 public final class IronStar {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "ironstar";
     public static ResourceLocation rl(String p) { return ResourceLocation.fromNamespaceAndPath(MODID, p); }
 

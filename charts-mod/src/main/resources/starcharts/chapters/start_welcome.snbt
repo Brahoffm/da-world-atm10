@@ -426,15 +426,15 @@
 		{
 			dependencies: ["391649C86199D863"]
 			icon: { id: "minecraft:writable_book" }
-			id: "574067BE44AAAFC4"
+			id: "3C788D8273B48893"
 			rewards: [
-				{ count: 1, id: "7A647F5A3E3B5598", item: { count: 1, id: "ironstar:rig_hammer" }, type: "item" }
-				{ id: "57F696EEECF674BD", type: "xp", xp: 25 }
+				{ count: 1, id: "321E0BFD7B078B99", item: { count: 1, id: "ironstar:rig_hammer" }, type: "item" }
+				{ id: "12454270A1F400F4", type: "xp", xp: 25 }
 			]
 			shape: "hexagon"
 			size: 1.3d
 			tasks: [
-				{ id: "5889BCAFA714779B", type: "checkmark" }
+				{ id: "1D15D6BF806C6E55", type: "checkmark" }
 			]
 			x: -6.7d
 			y: 5.2d

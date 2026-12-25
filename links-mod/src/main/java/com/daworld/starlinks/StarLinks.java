@@ -18,6 +18,7 @@ import org.slf4j.Logger;
  */
 @Mod(StarLinks.MODID)
 public final class StarLinks {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "starlinks";
     private static final String OLD = "allthetweaks";       // while this one is there, so are the old scripts
     private static final Logger LOG = LogUtils.getLogger();

@@ -9,7 +9,7 @@ import json, zipfile, os
 
 OUT = os.path.join('server', 'datapacks', 'Voidrend.zip')
 files = {
-    'pack.mcmeta': {'pack': {'pack_format': 48, 'description': 'Da World Inc. - Voidrend, the Hollow Merchant\'s sword enchantment'}},
+    'pack.mcmeta': {'pack': {'pack_format': 48, 'description': 'Event Horizon - Voidrend, the Hollow Merchant\'s sword enchantment'}},
     'data/dwquests/tags/item/voidrend_able.json': {'values': ['#minecraft:enchantable/sword', {'id': 'dwquests:emptiness', 'required': False}]},
     'data/dwquests/enchantment/voidrend.json': {
         'description': {'translate': 'enchantment.dwquests.voidrend', 'fallback': 'Voidrend', 'color': 'light_purple'},

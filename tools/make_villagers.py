@@ -1,4 +1,4 @@
-"""Builds the Da World Inc. modded villagers:
+"""Builds the Event Horizon modded villagers:
   DWVillagers.zip        - server datapack: 3 workshop huts added to all 5 vanilla village types
   DWVillagers_Player.zip - for players: unzip into the ATM10 instance (kubejs/ startup script + outfits)
   previews/*.png         - images of the huts and outfits for review
@@ -403,7 +403,7 @@ def build():
     # Unemployed villagers only look for workstations listed in this tag (AE2 adds its own the same way)
     dp["data/minecraft/tags/point_of_interest_type/acquirable_job_site.json"] = json.dumps(
         {"replace": False, "values": ["%s:%s" % (NS, j) for j in JOBS]}, indent=1)
-    dp["pack.mcmeta"] = json.dumps({"pack": {"pack_format": 48, "description": "Da World Inc. modded villager workshops"}}, indent=1)
+    dp["pack.mcmeta"] = json.dumps({"pack": {"pack_format": 48, "description": "Event Horizon modded villager workshops"}}, indent=1)
     for biome in BIOMES:
         pool = json.loads(vz.read("data/minecraft/worldgen/template_pool/village/%s/houses.json" % biome))
         for job in JOBS:
@@ -431,7 +431,7 @@ def build():
             "entity.minecraft.villager.dwquests.engineer": "Engineer",
             "entity.minecraft.villager.dwquests.network_tech": "Network Tech",
             "entity.minecraft.villager.dwquests.technician": "Technician"}, indent=1))
-        z.writestr("README.txt", "Da World Inc. villagers\n\nUnzip this INTO your ATM10 instance folder (the one that has the mods\n"
+        z.writestr("README.txt", "Event Horizon villagers\n\nUnzip this INTO your ATM10 instance folder (the one that has the mods\n"
                    "and kubejs folders), let it merge the kubejs folder, then restart Minecraft.\n")
     for f in ("DWVillagers.zip", "DWVillagers_Player.zip"):
         print(f, os.path.getsize(os.path.join(HERE, f)), "bytes")

@@ -16,7 +16,7 @@ import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
 /**
- * Star Touched, an original mod by Da World Inc. All rights reserved.
+ * Star Touched, an original mod of the Event Horizon pack. All rights reserved.
  * <p>
  * Alien ships, their keeper Oru, and the Rift Forge, which fuses weapons with singularities.
  * <p>
@@ -24,6 +24,7 @@ import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
  */
 @Mod(StarTouched.MODID)
 public final class StarTouched {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "startouched"; public static final int STARS = 5;
     public static ResourceLocation rl(String p) { return ResourceLocation.fromNamespaceAndPath(MODID, p); }
     public static MutableComponent tr(String k, Object... a) { return Component.translatable(MODID + "." + k, a); }

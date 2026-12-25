@@ -1,4 +1,4 @@
-// Da World Inc. - the look of a Voidrend sword in your inventory (player pack: kubejs/client_scripts/dw_voidrend_client.js)
+// Event Horizon - the look of a Voidrend sword in your inventory (player pack: kubejs/client_scripts/dw_voidrend_client.js)
 //
 // For any item enchanted with dwquests:voidrend (the Hollow Merchant's sword enchant):
 //   - in inventory and chest windows and on the hotbar: a pulsing void aura with a black-hole core behind the item, and violet sparks over it

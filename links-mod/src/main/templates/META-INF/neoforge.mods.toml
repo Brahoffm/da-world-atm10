@@ -42,10 +42,10 @@ displayName="${mod_name}" #mandatory
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-authors="Da World Inc."
+authors="Event Horizon"
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''The recipes that let all mods of Da World live in one pack: no crafting grid makes two different things, and things that two mods both bring can be swapped one for one.'''
+description='''The recipes that let all mods of Event Horizon live in one pack: no crafting grid makes two different things, and things that two mods both bring can be swapped one for one.'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]

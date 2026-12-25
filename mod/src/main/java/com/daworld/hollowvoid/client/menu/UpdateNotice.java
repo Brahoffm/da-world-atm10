@@ -32,7 +32,7 @@ public final class UpdateNotice {
         PackUpdates.start();
         NeoForge.EVENT_BUS.addListener((ScreenEvent.Render.Post e) -> { if (e.getScreen() instanceof TitleScreen) draw(e.getScreen(), e.getGuiGraphics(), e.getMouseX(), e.getMouseY()); });
         NeoForge.EVENT_BUS.addListener((ScreenEvent.MouseButtonPressed.Pre e) -> {
-            if (e.getScreen() instanceof TitleScreen && e.getButton() == 0 && buttons.click(e.getMouseX(), e.getMouseY())) e.setCanceled(true);
+            if (PackUpdates.ON && e.getScreen() instanceof TitleScreen && e.getButton() == 0 && buttons.click(e.getMouseX(), e.getMouseY())) e.setCanceled(true);
         });
         NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingIn e) -> {
             if (!PackUpdates.outdated() || toldInChat) return;
@@ -40,13 +40,14 @@ public final class UpdateNotice {
             var link = Component.literal("[Download]").withStyle(Style.EMPTY.withColor(ChatFormatting.AQUA).withUnderlined(true)
                     .withClickEvent(new ClickEvent(ClickEvent.Action.OPEN_URL, PackUpdates.downloadUrl()))
                     .withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, Component.literal("Open the player pack releases"))));
-            e.getPlayer().displayClientMessage(Component.literal("[Da World] ").withStyle(ChatFormatting.GOLD)
+            e.getPlayer().displayClientMessage(Component.literal("[Event Horizon] ").withStyle(ChatFormatting.GOLD)
                     .append(Component.literal("Your player pack is out of date (v" + PackUpdates.installed() + ", newest v" + PackUpdates.latest() + "). ").withStyle(ChatFormatting.YELLOW))
                     .append(link), false);
         });
     }
 
     static void draw(Screen s, GuiGraphics g, int mx, int my) {
+        if (!PackUpdates.ON) return;
         float t = (Util.getMillis() - born) / 50f;
         buttons.clear();
         g.pose().pushPose();

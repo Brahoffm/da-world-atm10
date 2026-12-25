@@ -1,4 +1,4 @@
-"""Original art by Da World Inc.: the ores of Stellar Ores, drawn by hand at the game's own pixel size. Every ore has its own way of growing: a few pieces of it, and the places where they sit in the rock.
+"""Original art by Event Horizon: the ores of Stellar Ores, drawn by hand at the game's own pixel size. Every ore has its own way of growing: a few pieces of it, and the places where they sit in the rock.
 In a drawing 1 is the darkest shade and 5 the lightest, a letter is one of the ore's extra colours and a dot is bare rock. The light comes from the top left, as on the game's own ores;
 instead of an outline the rock itself is darkened where a piece sinks into it. ore(name) gives (picture, frames of light); used by gen.py."""
 import math

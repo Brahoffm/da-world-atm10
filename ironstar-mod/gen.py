@@ -513,7 +513,7 @@ q = book & ((X == 2) | (X == 13) | (Y == 1) | (Y == 14)); a[q, :3] = ramp('ferro
 for y, row in enumerate(['...X...', '...X...', '.XXXXX.', '..XXX..', '.XX.XX.', '.X...X.']):
     for x, c in enumerate(row):
         if c == 'X': a[4 + y, 5 + x, :3] = ramp('amber', .95 - y * .07)
-itex('guide', a); imodel('guide', {'parent': 'minecraft:item/generated', 'textures': {'layer0': rl('guide', 'item')}}); NAME['guide'] = 'Da World Guide'; shapeless('guide', [I('minecraft:book'), Tg('c:nuggets/iron')], 'guide')
+itex('guide', a); imodel('guide', {'parent': 'minecraft:item/generated', 'textures': {'layer0': rl('guide', 'item')}}); NAME['guide'] = 'Event Horizon Guide'; shapeless('guide', [I('minecraft:book'), Tg('c:nuggets/iron')], 'guide')
 
 # ================================================================ names and texts
 for n, t in NAME.items(): L[('block' if n in BLOCKS else 'item') + f'.{ID}.{n}'] = t

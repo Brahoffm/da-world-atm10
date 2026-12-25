@@ -1,8 +1,8 @@
-"""Da World loading screen: the background scene and the characters on the feature cards.
+"""Event Horizon loading screen: the background scene and the characters on the feature cards.
 
 sky_loading.png  1920x1080: dusk sky, the spawn island, Nyx and Orion hovering on their jets, the Hollow Merchant
                  stepping out of his void, a soft dark centre for the logo and bar
-cards.png        the Vault / Hollow Merchant / Da World Menu cards (GUI 600x84): only the faces are redrawn here,
+cards.png        the Vault / Hollow Merchant / Event Horizon Menu cards (GUI 600x84): only the faces are redrawn here,
                  the frames and words are kept
 """
 import math, os, random, sys
@@ -10,7 +10,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw, ImageFilter
 import r3d, cast3d, anim3d as A
 
-OUT = A.OUT
+NEXT = os.environ.get("DW_LOOK") == "next"      # for the pack without the server: our black hole in deep space, from make_brand.py
+OUT = os.path.join("next-pack", "config", "fancymenu", "assets", "eventhorizon") if NEXT else A.OUT
 W, H = 1920, 1080
 
 # ---------- sky ----------
@@ -34,8 +35,10 @@ for _ in range(60):
     x, y, r = random.gauss(560, 260), random.gauss(240, 90), random.randrange(40, 130)
     nd.ellipse([x - r, y - r * 0.6, x + r, y + r * 0.6], fill=(120, 70, 190, 10))
 bg.alpha_composite(neb.filter(ImageFilter.GaussianBlur(30)))
+if NEXT: bg = Image.open(OUT + "/space.png").convert("RGBA")
 
 def clouds(img, n, ylo, yhi, alpha):
+    if NEXT: return
     d = ImageDraw.Draw(img, "RGBA")
     for _ in range(n):
         cy = random.randrange(ylo, yhi); cx, cw, ch = random.randrange(-200, W), random.randrange(10, 34) * 12, 24

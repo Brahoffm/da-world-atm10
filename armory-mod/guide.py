@@ -1,4 +1,4 @@
-"""The Star Armory chapters of the Da World Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py. In a text, *word* is shown in amber."""
+"""The Star Armory chapters of the Event Horizon Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py. In a text, *word* is shown in amber."""
 import json
 ID = 'stararmory'; S = ID + ':'; W = 'starwrought:'; I = 'ironstar:'
 TABS = [('The three sets', 'tide_helmet'), ('Spell gear', 'belt_book'), ('The black hole', 'omni_helmet')]

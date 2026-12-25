@@ -24,6 +24,7 @@ import org.slf4j.Logger;
 /** Our quests, kept in this mod. The quest book (FTB Quests) reads files from its config folder once the server has started, so they are put there just before. */
 @Mod(StarCharts.MODID)
 public final class StarCharts {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "starcharts";
     private static final String TABLE = "reward_tables/";     // how a table is told from a tab in starcharts.txt
     private static final Logger LOG = LogUtils.getLogger();

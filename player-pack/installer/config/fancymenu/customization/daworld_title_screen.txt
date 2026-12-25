@@ -210,7 +210,7 @@ element {
   nine_slice_custom_background = true
   nine_slice_border_x = 2
   nine_slice_border_y = 2
-  label = Join Da World
+  label = Join the Server
   navigatable = true
   widget_active_state_requirement_container_identifier = b097e7f8-20c6-4e50-99ce-94c6d8039924-1766200000000
   [loading_requirement_container_meta:b097e7f8-20c6-4e50-99ce-94c6d8039924-1766200000000] = [groups:][instances:]

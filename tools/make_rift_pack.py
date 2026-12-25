@@ -138,7 +138,7 @@ def main():
     os.makedirs("da-world-atm10/server/datapacks", exist_ok=True)
     out = "da-world-atm10/server/datapacks/HollowRift.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-        z.writestr("pack.mcmeta", json.dumps({"pack": {"pack_format": 48, "description": "Da World Inc. - The Hollow Rift: a void boss arena in its own dimension"}}, indent=2))
+        z.writestr("pack.mcmeta", json.dumps({"pack": {"pack_format": 48, "description": "Event Horizon - The Hollow Rift: a void boss arena in its own dimension"}}, indent=2))
         z.writestr("data/dwquests/dimension_type/the_hollow.json", json.dumps(dim_type, indent=2))
         z.writestr("data/dwquests/dimension/the_hollow.json", json.dumps(dim, indent=2))
         for n, lines in F.items():

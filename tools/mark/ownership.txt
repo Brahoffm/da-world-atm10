@@ -1,0 +1,19 @@
+EVENT HORIZON
+Copyright (c) 2026 Event Horizon (Brahoffm on GitHub). All rights reserved.
+
+Our own mods, code, art, sounds, models, builds, quests, guide and texts are exclusive to Event Horizon.
+
+You may:
+- download them from our own pages and play with them, alone or with friends
+- make videos, streams and screenshots with them
+
+Without our written permission you may not:
+- upload them again anywhere, changed or unchanged
+- put them in another modpack, mod or resource pack
+- copy, reuse or sell any part of them, the code and the art included
+- present them as your own work
+
+Being able to read the source is not a permission to use it.
+
+This covers only what we made. Minecraft, NeoForge, the build template (TEMPLATE_LICENSE.txt) and every mod by
+someone else belong to their own makers and keep their own licenses.

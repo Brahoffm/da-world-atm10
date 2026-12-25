@@ -42,10 +42,10 @@ logoFile="starcharts.png"
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-authors="Da World Inc."
+authors="Event Horizon"
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''Every quest of Da World in one mod: the main road from first light to the Cosmic Black Hole, and a tab for each mod along the way. It puts them into the quest book when a world starts, and leaves all other tabs alone.'''
+description='''Every quest of Event Horizon in one mod: the main road from first light to the Cosmic Black Hole, and a tab for each mod along the way. It puts them into the quest book when a world starts, and leaves all other tabs alone.'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]

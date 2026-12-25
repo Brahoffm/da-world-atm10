@@ -26,7 +26,7 @@ import java.util.*;
 import java.util.function.BiConsumer;
 
 /**
- * The Da World Guide, one book for all our mods: a bookmark for each mod on its left edge, a tab for each part, chapters on the left and their pages on the right.
+ * The Event Horizon Guide, one book for all our mods: a bookmark for each mod on its left edge, a tab for each part, chapters on the left and their pages on the right.
  * What it says comes from the files in BOOKS, which guide.py writes, and the language files. A mod that isn't there has no bookmark.
  * Parts lists and recipes are read from the game itself, so they are always what the server really asks for.
  */

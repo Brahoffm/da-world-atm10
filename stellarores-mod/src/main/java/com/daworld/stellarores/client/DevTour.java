@@ -26,6 +26,7 @@ import java.util.function.Consumer;
 /** Development only, -PdwShowcase=tour: makes a normal world, counts the ores in it, takes pictures and quits. */
 @Mod(value = StellarOres.MODID, dist = Dist.CLIENT)
 public final class DevTour {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     private static final org.slf4j.Logger LOG = com.mojang.logging.LogUtils.getLogger();
     private record Step(int after, Runnable job) { }
     private static final Deque<Step> STEPS = new ArrayDeque<>(); private static int wait, since; private static boolean made, planned; private static volatile boolean busy; private static volatile BlockPos o = BlockPos.ZERO, star;

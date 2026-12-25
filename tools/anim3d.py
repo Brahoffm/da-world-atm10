@@ -1,4 +1,4 @@
-"""The 3D visitors on the Da World title screen: the Hollow Merchant's visit and Nyx and Orion's jetpack flyby.
+"""The 3D visitors on the Event Horizon title screen: the Hollow Merchant's visit and Nyx and Orion's jetpack flyby.
 
 Writes player-pack/installer/config/fancymenu/assets/daworld/visitors.apng: 480x270, shown at 960x540 GUI, a 60 s
 cycle with the Merchant at 4 s and the bankers at 24 s. The models are the ones in the game (cast3d.py).

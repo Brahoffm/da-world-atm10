@@ -17,6 +17,7 @@ import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 
 @Mod(value = StarTouched.MODID, dist = Dist.CLIENT)
 public final class ClientSetup {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public ClientSetup(IEventBus bus) {
         DevTour.init(); Talk.show = s -> Minecraft.getInstance().setScreen(new TalkScreen(s));
         bus.addListener((RegisterMenuScreensEvent e) -> e.register(Reg.FORGE_MENU.get(), ForgeScreen::new));

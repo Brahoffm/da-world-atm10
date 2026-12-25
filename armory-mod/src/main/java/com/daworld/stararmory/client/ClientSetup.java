@@ -21,6 +21,7 @@ import net.neoforged.neoforge.common.NeoForge;
 
 @Mod(value = StarArmory.MODID, dist = Dist.CLIENT)
 public final class ClientSetup {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public ClientSetup(IEventBus bus) {
         DevGear.init();
         bus.addListener((RegisterClientReloadListenersEvent e) -> e.registerReloadListener((ResourceManagerReloadListener) m -> Gear3D.forget()));

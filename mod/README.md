@@ -1,8 +1,8 @@
 # Hollow Void
 
-**An original mod by Da World Inc.** All rights reserved.
+**An original mod of the Event Horizon pack.** All rights reserved.
 
-The Hollow Merchant, the Void Metal, the Hollow Rift bosses and the Da World menus.
+The Hollow Merchant, the Void Metal, the Hollow Rift bosses and the Event Horizon menu.
 
 The code, art, models and recipes were made for this mod. None of it is taken from another mod. It uses the GeckoLib library for animations, which is a separate mod by its own makers and has to be installed next to it.
 

@@ -1,4 +1,4 @@
-"""By Da World Inc. Which parts the merge settings of next-pack turn into one shared version, for our_quests.py: a quest that asks for one mod's steel then takes any steel.
+"""By Event Horizon. Which parts the merge settings of next-pack turn into one shared version, for our_quests.py: a quest that asks for one mod's steel then takes any steel.
 usage: python tools/merged_items.py <dump.json of a pack that ran, written by PackCheck of stellarores-mod> <its mods folder>   (from the repo root). Writes tools/merged_items.json: item -> [tag, name]"""
 import glob, json, re, sys, zipfile
 G = json.load(open(sys.argv[1], encoding='utf-8'))['tags']; C = 'next-pack/config/almostunified/'; A = json.load(open(C + 'unification/materials.json', encoding='utf-8')); mats = json.load(open(C + 'placeholders.json', encoding='utf-8'))['material']

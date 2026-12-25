@@ -26,7 +26,7 @@ import net.minecraft.world.item.ItemStack;
 import static com.daworld.hollowvoid.client.menu.DwGui.*;
 
 /**
- * The Esc menu (replaces the FancyMenu layout): the logo, the usual buttons with the gold Da World Menu button, and a
+ * The Esc menu (replaces the FancyMenu layout): the logo, the usual buttons with the gold Event Horizon Menu button, and a
  * "Right now" card the server fills (who's online, where the Merchant is, this week's Rift boss, your sigils).
  */
 public class DwPauseScreen extends Screen {
@@ -59,18 +59,20 @@ public class DwPauseScreen extends Screen {
         boolean local = mc.hasSingleplayerServer() && mc.getSingleplayerServer() != null && !mc.getSingleplayerServer().isPublished();
         buttons.clear();
         buttons.add(bx, by, BW, 20, "Back to Game", null, Kind.NAVY, () -> mc.setScreen(null));
-        buttons.add(bx, by + 24, BW, 22, "Da World Menu   [ " + DwKeys.MENU.getTranslatedKeyMessage().getString() + " ]", null, Kind.GOLD, () -> DwMenuScreen.send("open", ""));
+        buttons.add(bx, by + 24, BW, 22, "Event Horizon Menu   [ " + DwKeys.MENU.getTranslatedKeyMessage().getString() + " ]", null, Kind.GOLD, () -> DwMenuScreen.send("open", ""));
         buttons.add(bx, by + 50, 83, 20, "Advancements", null, Kind.NAVY, () -> mc.setScreen(new AdvancementsScreen(mc.player.connection.getAdvancements(), this)));
         buttons.add(bx + 87, by + 50, 83, 20, "Statistics", null, Kind.NAVY, () -> mc.setScreen(new StatsScreen(this, mc.player.getStats())));
         buttons.add(bx, by + 74, 83, 20, "Options...", null, Kind.NAVY, () -> mc.setScreen(new OptionsScreen(this, mc.options)));
         if (local) buttons.add(bx + 87, by + 74, 83, 20, "Open to LAN", null, Kind.NAVY, () -> mc.setScreen(new ShareToLanScreen(this)));
         else buttons.add(bx + 87, by + 74, 83, 20, "Reporting", null, Kind.NAVY, () -> mc.setScreen(new SocialInteractionsScreen(this)));
-        buttons.add(bx, by + 98, 83, 20, PackUpdates.outdated() ? "Update!" : "Updates", null, PackUpdates.outdated() ? Kind.GOLD : Kind.NAVY, () -> mc.setScreen(new UpdatesScreen(this)));
-        buttons.add(bx + 87, by + 98, 83, 20, "Guide", null, Kind.NAVY, () -> link("guideUrl", "https://github.com/Brahoffm/da-world-atm10#readme"));
+        if (PackUpdates.ON) {
+            buttons.add(bx, by + 98, 83, 20, PackUpdates.outdated() ? "Update!" : "Updates", null, PackUpdates.outdated() ? Kind.GOLD : Kind.NAVY, () -> mc.setScreen(new UpdatesScreen(this)));
+            buttons.add(bx + 87, by + 98, 83, 20, "Guide", null, Kind.NAVY, () -> link("guideUrl", "https://github.com/Brahoffm/da-world-atm10#readme"));
+        } else buttons.add(bx, by + 98, BW, 20, "Mods", null, Kind.NAVY, () -> mc.setScreen(new net.neoforged.neoforge.client.gui.ModListScreen(this)));
         buttons.add(bx, by + 126, BW, 20, mc.isLocalServer() ? "Save and Quit to Title" : "Disconnect", null, Kind.RED, this::disconnect);
         buttons.render(g, mx, my);
         card(g, bx + BW + 12, by, t);
-        flat(g, "Da World Inc.  -  pack v" + PackUpdates.installed() + (PackUpdates.outdated() ? "  (v" + PackUpdates.latest() + " is out)" : ""), 4, height - 10, PackUpdates.outdated() ? GOLD_L : DIM);
+        flat(g, !PackUpdates.ON ? "Event Horizon" : "Event Horizon  -  pack v" + PackUpdates.installed() + (PackUpdates.outdated() ? "  (v" + PackUpdates.latest() + " is out)" : ""), 4, height - 10, PackUpdates.outdated() ? GOLD_L : DIM);
     }
 
     void card(GuiGraphics g, int x, int y, float t) {

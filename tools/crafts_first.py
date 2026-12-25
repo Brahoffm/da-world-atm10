@@ -31,13 +31,13 @@ WEL = ('welcome', '&bWelcome', 'minecraft:compass', 'tip @minecraft:compass =&bW
         tip @minecraft:bricks <^ =I like to build | Building tips has a tab of its own. So do furniture and color.
         tip @minecraft:rail <^ =I like to look around | The exploring tabs list the lands, ruins and worlds that are really out there."""),
     ('right', None, 25, [('ironstar:rig_hammer', 1)], """
-        tip @ironstar:rig_hammer !big =&bOur own mods | Made for Da World, and found nowhere else. They stand right below this section, in the list on the left.
+        tip @ironstar:rig_hammer !big =&bOur own mods | Made for Event Horizon, and found nowhere else. They stand right below this section, in the list on the left.
         tip @ironstar:abyssal_heart =IronStar Industries | Star-forged industry: scan for ore, burn strange fuels, build three giants.
         tip @starwrought:star_sieve <^ =Starwrought | Pressed matter and starlight, up to the black hole.
         tip @starhold:silo_controller <^ =Starhold | Silos as tall as houses, and shuttles that carry between them.
         tip @dwquests:void_ingot <^ =Hollow Void | A Rift, three weekly bosses, and a Merchant who winks.
         tip @startouched:rift_forge <^ =Star Touched | A wreck that is not from here, and a forge that takes the weapon you already have.
-        tip @minecraft:writable_book <tip_our_own_mods !big =The Da World Guide | One book for all of them. A book and an iron nugget make it."""),
+        tip @minecraft:writable_book <tip_our_own_mods !big =The Event Horizon Guide | One book for all of them. A book and an iron nugget make it."""),
 ])
 
 TIP = ('tips', '&eTips and tricks', 'minecraft:lantern', 'tip @minecraft:lantern =&eTips and tricks | Small things nobody tells you. Read, try, tick.', [

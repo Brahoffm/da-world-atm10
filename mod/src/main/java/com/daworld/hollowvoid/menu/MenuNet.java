@@ -10,7 +10,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
-/** The Da World Menu's messages: the server sends what to show (to the menu or the Esc card); the client sends a click. */
+/** The Event Horizon Menu's messages: the server sends what to show (to the menu or the Esc card); the client sends a click. */
 public final class MenuNet {
     /** server to client: DwMenu.state; "for" is "menu" (open or refresh the menu) or "pause" (fill the Esc card) */
     public record Show(CompoundTag state) implements CustomPacketPayload {

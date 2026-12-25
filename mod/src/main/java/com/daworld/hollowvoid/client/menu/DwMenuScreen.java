@@ -24,7 +24,7 @@ import java.util.Random;
 import static com.daworld.hollowvoid.client.menu.DwGui.*;
 
 /**
- * The Da World Menu (; or /dw). Left: a map of the spawn island; hover a dome to read about it, click to travel there
+ * The Event Horizon Menu (; or /dw). Left: a map of the spawn island; hover a dome to read about it, click to travel there
  * (the server runs the warm-up). Right: today (the Hollow Merchant, this week's Rift boss), you, and the server pages.
  * The server sends the state (DwMenu.state) and does the travelling; this only draws it and sends the clicks.
  */
@@ -56,7 +56,7 @@ public class DwMenuScreen extends Screen {
     final float[] edge = new float[48];
 
     public DwMenuScreen(CompoundTag state) {
-        super(Component.literal("Da World Menu"));
+        super(Component.literal("Event Horizon Menu"));
         st = state;
         Random r = new Random(2);
         for (float[] s : speck) { s[0] = r.nextFloat() * Mth.TWO_PI; s[1] = (float) Math.sqrt(r.nextFloat()) * 50; s[2] = r.nextFloat(); }
@@ -112,8 +112,8 @@ public class DwMenuScreen extends Screen {
         for (int i = 0; i < 7; i++) { int w = (int) Math.round(Math.sqrt(49 - (6 - i) * (6 - i))); g.fill(x + 15 - w, y + 7 + i, x + 15 + w, y + 8 + i, ICE); }
         for (int i = 10; i < 21; i += 3) g.fill(x + i, y + 8, x + i + 1, y + 13, ICED);
         g.fill(x + 7, y + 13, x + 24, y + 15, ICEL);
-        text(g, "Da World Menu", x + 28, y + 9, ICEL);
-        if (PackUpdates.outdated()) { int bx = x + 32 + tw("Da World Menu"); g.fill(bx, y + 7, bx + tw("Pack out of date") + 6, y + 18, 0xFF6A1A1A); outline(g, bx, y + 7, bx + tw("Pack out of date") + 5, y + 17, RED); flat(g, "Pack out of date", bx + 3, y + 9, 0xFFFFD0C8); }
+        text(g, "Event Horizon Menu", x + 28, y + 9, ICEL);
+        if (PackUpdates.outdated()) { int bx = x + 32 + tw("Event Horizon Menu"); g.fill(bx, y + 7, bx + tw("Pack out of date") + 6, y + 18, 0xFF6A1A1A); outline(g, bx, y + 7, bx + tw("Pack out of date") + 5, y + 17, RED); flat(g, "Pack out of date", bx + 3, y + 9, 0xFFFFD0C8); }
         int rx = x + W - 8;
         String pts = String.valueOf(st.getInt("points")), sig = String.valueOf(st.getInt("sigils")), name = st.getString("name");
         rx -= tw(pts); text(g, pts, rx, y + 9, GREEN); rx -= 18; g.renderItem(new ItemStack(Items.EXPERIENCE_BOTTLE), rx, y + 5);
@@ -292,8 +292,8 @@ public class DwMenuScreen extends Screen {
         int x = x0, y = y0;
         if (page.equals("home")) header(g, x + RX0, y + 152, RX1 - RX0, "SERVER", GOLD);
         buttons.add(x + RX0, y + 164, 54, 20, "Rules", new ItemStack(Items.WRITABLE_BOOK), Kind.NAVY, page.equals("rules"), () -> page = "rules");
-        buttons.add(x + RX0 + 57, y + 164, 66, 20, PackUpdates.outdated() ? "Update!" : "Updates", new ItemStack(Items.PAPER), PackUpdates.outdated() ? Kind.GOLD : Kind.NAVY, () -> minecraft.setScreen(new UpdatesScreen(this)));
-        buttons.add(x + RX0 + 126, y + 164, RX1 - RX0 - 126, 20, "Jobs", new ItemStack(Items.EMERALD), Kind.NAVY, page.equals("jobs"), () -> page = "jobs");
+        if (PackUpdates.ON) buttons.add(x + RX0 + 57, y + 164, 66, 20, PackUpdates.outdated() ? "Update!" : "Updates", new ItemStack(Items.PAPER), PackUpdates.outdated() ? Kind.GOLD : Kind.NAVY, () -> minecraft.setScreen(new UpdatesScreen(this)));
+        buttons.add(x + RX0 + (PackUpdates.ON ? 126 : 57), y + 164, RX1 - RX0 - (PackUpdates.ON ? 126 : 57), 20, "Jobs", new ItemStack(Items.EMERALD), Kind.NAVY, page.equals("jobs"), () -> page = "jobs");
     }
 
     void pageHead(GuiGraphics g, String title) {
@@ -326,8 +326,8 @@ public class DwMenuScreen extends Screen {
     void footer(GuiGraphics g) {
         int x = x0, y = y0;
         g.fill(x + 4, y + H - 30, x + W - 4, y + H - 29, GOLD_D);
-        buttons.add(x + 8, y + H - 24, 92, 18, "Player Pack", new ItemStack(Items.FILLED_MAP), Kind.NAVY, () -> link(st.getString("packUrl")));
-        buttons.add(x + 104, y + H - 24, 70, 18, "Guide", new ItemStack(Items.KNOWLEDGE_BOOK), Kind.NAVY, () -> link(st.getString("guideUrl")));
+        if (!st.getString("packUrl").isEmpty()) buttons.add(x + 8, y + H - 24, 92, 18, "Player Pack", new ItemStack(Items.FILLED_MAP), Kind.NAVY, () -> link(st.getString("packUrl")));
+        if (!st.getString("guideUrl").isEmpty()) buttons.add(x + 104, y + H - 24, 70, 18, "Guide", new ItemStack(Items.KNOWLEDGE_BOOK), Kind.NAVY, () -> link(st.getString("guideUrl")));
         text(g, "Press ; to open, Esc to close", x + 184, y + H - 19, DIM);
         buttons.add(x + W - 66, y + H - 24, 58, 18, "Close", null, Kind.RED, this::onClose);
     }

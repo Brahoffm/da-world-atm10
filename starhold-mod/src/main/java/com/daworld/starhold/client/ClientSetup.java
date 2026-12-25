@@ -11,6 +11,7 @@ import net.neoforged.neoforge.client.event.*;
 
 @Mod(value = Starhold.MODID, dist = Dist.CLIENT)
 public final class ClientSetup {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     /** a head's colour says which way it is set */
     static final int[] MODE = {0xF2A33A, 0x4FC3F7, 0x7CE08A, 0x59656E};
     public ClientSetup(IEventBus bus) {

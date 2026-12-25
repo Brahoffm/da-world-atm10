@@ -22,7 +22,7 @@ final class DevTourQuests {
     private static void left(Minecraft mc) {
         at(40, () -> { try {
             Object file = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "getInstance"); List<Object> ours = new ArrayList<>();
-            for (Object g : (List<?>) call(file, "getChapterGroups")) { List<?> cs = (List<?>) call(g, "getChapters"); String t = String.valueOf(((net.minecraft.network.chat.Component) call(g, "getTitle")).getString()); log("QUESTS section '{}' with {} chapters", t, cs.size()); if (t.contains("Da World")) ours.addAll(cs); }
+            for (Object g : (List<?>) call(file, "getChapterGroups")) { List<?> cs = (List<?>) call(g, "getChapters"); String t = String.valueOf(((net.minecraft.network.chat.Component) call(g, "getTitle")).getString()); log("QUESTS section '{}' with {} chapters", t, cs.size()); if (t.contains("Event Horizon")) ours.addAll(cs); }
             for (Object c : ours) log("QUESTS chapter '{}' {} quests", ((net.minecraft.network.chat.Component) call(c, "getTitle")).getString(), ((List<?>) call(c, "getQuests")).size());
 int n = 0; for (Object c : ours) { int k = n++; at(5, () -> gui = call(cls(), "openGui")); at(10, () -> call(gui, "selectChapter", c)); at(10, () -> { mouse(4, 200); list(true); }); at(10, () -> { list(true); shot("q_" + k); }); at(3, () -> { mouse(790, 440); list(false); for (int z = 0; z < 2; z++) call(gui, "addZoom", -1d); }); at(10, () -> shot("q_" + k + "_far")); }
             at(5, () -> { mc.setScreen(null); }); buckets(mc);

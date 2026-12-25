@@ -11,14 +11,15 @@ import net.neoforged.neoforge.common.NeoForge;
 import org.slf4j.Logger;
 
 /**
- * The Vault, an original mod by Da World Inc. All rights reserved.
+ * The Vault, an original mod of the Event Horizon pack. All rights reserved.
  * <p>
- * Da World: The Vault. Nyx, Orion and the bank. It stands alone: it doesn't need the Hollow Void mod.
+ * The Vault. Nyx, Orion and the bank. It stands alone: it doesn't need the Hollow Void mod.
  * <p>
  * The code, the pictures, the models and the recipes were made for this mod; none of it is taken from another mod. The animations run on GeckoLib, a separate library by its own makers.
  */
 @Mod(DaVault.MODID)
 public final class DaVault {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "dwvault";
     public static final Logger LOG = LogUtils.getLogger();
     public static ResourceLocation rl(String path) { return ResourceLocation.fromNamespaceAndPath(MODID, path); }

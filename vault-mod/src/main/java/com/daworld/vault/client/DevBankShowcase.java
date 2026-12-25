@@ -128,7 +128,7 @@ public final class DevBankShowcase {
             case 304 -> shot("bank_11_nyx_holding");
             case 370 -> { release(mc); shot("bank_12_nyx_unlocked"); }
             case 374 -> server(p -> {
-                Factions.testLookup = q -> new Factions.Faction(TEAM, "Da World Crew", q.getUUID(), true, true);
+                Factions.testLookup = q -> new Factions.Faction(TEAM, "Event Horizon Crew", q.getUUID(), true, true);
                 var n = Banks.node(p.server, false, TEAM);
                 n.putInt("tabs", 3); n.putInt("a1", 3); n.putString("name0", "Shared");
                 var l = new net.minecraft.nbt.ListTag();
