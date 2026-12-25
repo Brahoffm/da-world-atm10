@@ -17,7 +17,7 @@ final class Gear3D {
     static final int BODY = 0, HEAD = 1, ARM_L = 2, ARM_R = 3, LEG_L = 4, LEG_R = 5, CAPE = 6, HALO = 7, ORBIT = 8, FRAMES = 32;
     private static final int LIT = 1, RAIN = 2, HOLE = 4;
     /** one quad: four corners, how it faces, its place in the picture, and where around the middle each corner is, for the running rainbow */
-    static final class Quad { final float[] p = new float[12], hue = new float[4]; float nx, ny, nz, u0, v0, u1, v1; int bone, slot, flags; }
+    static final class Quad { final float[] p = new float[12], hue = new float[4]; float nx, ny, nz, u0, v0, u1, v1; int bone, slot, flags; boolean both; }
     /** the quads of one model, and how much room it takes */
     static final class Mesh { final List<Quad> quads = new ArrayList<>(); float x0 = 99, y0 = 99, z0 = 99, x1 = -99, y1 = -99, z1 = -99;
         void grow(Quad q) { for (int k = 0; k < 12; k += 3) { x0 = Math.min(x0, q.p[k]); x1 = Math.max(x1, q.p[k]); y0 = Math.min(y0, q.p[k + 1]); y1 = Math.max(y1, q.p[k + 1]); z0 = Math.min(z0, q.p[k + 2]); z1 = Math.max(z1, q.p[k + 2]); } }
@@ -40,7 +40,7 @@ final class Gear3D {
                 String name = new String(in.readNBytes(in.readByte()), java.nio.charset.StandardCharsets.US_ASCII); Mesh m = new Mesh(); boolean worn = name.equals("armor") || name.equals("robe");
                 for (int c = s16(in); c > 0; c--) {
                     Quad q = new Quad(); for (int k = 0; k < 12; k++) q.p[k] = s16(in) / 256f; q.nx = in.readByte() / 127f; q.ny = in.readByte() / 127f; q.nz = in.readByte() / 127f;
-                    q.u0 = s16(in) / w; q.v0 = s16(in) / h; q.u1 = s16(in) / w; q.v1 = s16(in) / h; q.bone = in.readByte(); q.slot = in.readByte(); q.flags = in.readByte(); m.quads.add(q); m.grow(q);
+                    q.u0 = s16(in) / w; q.v0 = s16(in) / h; q.u1 = s16(in) / w; q.v1 = s16(in) / h; q.bone = in.readByte(); q.slot = in.readByte(); q.flags = in.readByte(); q.both = q.bone == HALO || name.equals("hole"); m.quads.add(q); m.grow(q);
                     for (int k = 0; k < 4; k++) q.hue[k] = (float) (Math.atan2(q.p[k * 3 + 1] - (worn ? 20 : 0), q.p[k * 3]) / (Math.PI * 2)) + .19f;
                 }
                 out.put(name, m);
@@ -62,8 +62,9 @@ final class Gear3D {
             if (bone >= 0 && q.bone != bone || lit && (q.flags & LIT) == 0) continue;
             float u0 = q.u0, v0 = q.v0, u1 = q.u1, v1 = q.v1; if ((q.flags & HOLE) != 0) { float du = Math.abs(u1 - u0) * (f % 8), dv = (v1 - v0) * (f / 8); u0 += du; u1 += du; v0 += dv; v1 += dv; }
             boolean rain = lit && (q.flags & RAIN) != 0;
-            for (int k = 0; k < 4; k++) v.addVertex(e, (q.p[k * 3] - x) / 16, (q.p[k * 3 + 1] - y) / 16, (q.p[k * 3 + 2] - z) / 16).setColor(rain ? HUES[(int) ((q.hue[k] + run) * 256) & 255] : 0xFFFFFFFF)
-                    .setUv(k < 2 ? u0 : u1, k == 0 || k == 3 ? v0 : v1).setOverlay(overlay).setLight(lit ? LightTexture.FULL_BRIGHT : light).setNormal(e, q.nx, q.ny, q.nz);
+            // the game draws light from one side only; what turns freely gets it on the other side too
+            for (int n = 0; n < (lit && q.both ? 8 : 4); n++) { int k = n < 4 ? n : 7 - n; v.addVertex(e, (q.p[k * 3] - x) / 16, (q.p[k * 3 + 1] - y) / 16, (q.p[k * 3 + 2] - z) / 16).setColor(rain ? HUES[(int) ((q.hue[k] + run) * 256) & 255] : 0xFFFFFFFF)
+                    .setUv(k < 2 ? u0 : u1, k == 0 || k == 3 ? v0 : v1).setOverlay(overlay).setLight(lit ? LightTexture.FULL_BRIGHT : light).setNormal(e, q.nx, q.ny, q.nz); }
         }
     }
     private Gear3D() { }

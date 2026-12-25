@@ -27,7 +27,6 @@
 		}
 		{
 			dependencies: ["528433D1E0A70968"]
-			hide_dependency_lines: true
 			id: "1D75EEFA5A76ED7E"
 			rewards: [
 				{ count: 2, id: "1949F2FC9FA699BE", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
@@ -183,8 +182,8 @@
 			tasks: [
 				{ id: "13E5096EFB5B0680", item: { count: 1, id: "stararmory:tide_book" }, type: "item" }
 			]
-			x: 0.75d
-			y: -3.25d
+			x: 3.75d
+			y: -2.9d
 		}
 		{
 			dependencies: ["528433D1E0A70968"]
@@ -343,12 +342,11 @@
 			tasks: [
 				{ id: "1A3A369FA035B987", item: { count: 1, id: "stararmory:belt_book" }, type: "item" }
 			]
-			x: 0.75d
-			y: 2.75d
+			x: 3.75d
+			y: 3.1d
 		}
 		{
 			dependencies: ["528433D1E0A70968"]
-			hide_dependency_lines: true
 			id: "57BEC4CCDCC68848"
 			rewards: [
 				{ count: 2, id: "3A2E9ED5B40438A6", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
@@ -504,12 +502,11 @@
 			tasks: [
 				{ id: "56705DEB135AD03D", item: { count: 1, id: "stararmory:fault_book" }, type: "item" }
 			]
-			x: 0.75d
-			y: 8.75d
+			x: 3.75d
+			y: 9.1d
 		}
 		{
 			dependencies: ["34915AC91E40A755" "5108256389798079" "157275A6DB38D4A8"]
-			hide_dependency_lines: true
 			id: "1D5AADFE1CDD0C2B"
 			rewards: [
 				{ id: "38FCCD93260B27DD", type: "xp", xp: 5000 }
@@ -667,8 +664,7 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["1D5AADFE1CDD0C2B" "55D688D9D83EFC01"]
-			hide_dependency_lines: true
+			dependencies: ["1D5AADFE1CDD0C2B"]
 			icon: { id: "stararmory:omni_hood" }
 			id: "352BF0404FB4CFE9"
 			rewards: [

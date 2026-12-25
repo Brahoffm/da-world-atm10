@@ -131,7 +131,7 @@ dependencies {
     if (project.hasProperty('dwShowcase')) localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"   // pictures of the JEI pages
     // Starwrought, and the two spell mods the robes work with (both optional in the game). Point dwPack at a mods folder that has their jars: -PdwPack=C:/path/to/mods
     def pack = project.hasProperty('dwPack') ? project.dwPack : 'libs'
-    compileOnly fileTree(dir: pack, includes: ['starwrought-*.jar', 'irons_spellbooks-*.jar', 'ars_nouveau-*.jar', 'curios-neoforge-*.jar'])
+    compileOnly fileTree(dir: pack, includes: ['starwrought-*.jar', 'ironstar-*.jar', 'irons_spellbooks-*.jar', 'ars_nouveau-*.jar', 'curios-neoforge-*.jar'])
     compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
     // Example mod dependency using a mod jar from ./libs with a flat dir repository

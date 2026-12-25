@@ -62,7 +62,7 @@ At least 500 items of other mods are only made with ATM's items. 366 are coloure
 - [ ] Modern Industrialization's runic machines and Auto Forge, which are ATM's own additions
 - [ ] Every other mod's creative items: our Chapter 4 replaces them, so better none
 
-- [x] Gear between netherite and cosmic, for fighters and for casters: Star Armory (`armory-mod/`, built 2026-12-24, not yet seen in the game)
+- [x] Gear between netherite and cosmic, for fighters and for casters: Star Armory (`armory-mod/`, built and tried in the whole pack 2026-12-24)
 
 ## 5. Our own mods still use ATM
 

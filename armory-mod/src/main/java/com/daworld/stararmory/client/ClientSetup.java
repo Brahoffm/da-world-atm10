@@ -22,6 +22,7 @@ import net.neoforged.neoforge.common.NeoForge;
 @Mod(value = StarArmory.MODID, dist = Dist.CLIENT)
 public final class ClientSetup {
     public ClientSetup(IEventBus bus) {
+        DevGear.init();
         bus.addListener((RegisterClientReloadListenersEvent e) -> e.registerReloadListener((ResourceManagerReloadListener) m -> Gear3D.forget()));
         bus.addListener((EntityRenderersEvent.RegisterRenderers e) -> e.registerEntityRenderer(Reg.HOLE.get(), HoleRenderer::new));
         bus.addListener((EntityRenderersEvent.AddLayers e) -> {

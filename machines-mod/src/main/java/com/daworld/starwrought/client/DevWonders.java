@@ -48,6 +48,7 @@ final class DevWonders {
     }
     private static void plan(Minecraft mc) {
         if ("places".equals(System.getProperty("starwrought.showcaseMode"))) { places(mc); return; }
+        if ("gear".equals(System.getProperty("starwrought.showcaseMode"))) { at(5, () -> server(p -> p.setGameMode(GameType.CREATIVE))); crafts(mc); return; }
         at(20, () -> { mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(3); mc.options.fov().set(60); mc.options.hideGui = true; mc.resizeDisplay(); });
         at(40, () -> server(p -> {
             o = p.blockPosition().atY(200); ServerLevel l = p.serverLevel(); l.setDayTime(5000); l.getGameRules().getRule(GameRules.RULE_DAYLIGHT).set(false, l.getServer()); l.getGameRules().getRule(GameRules.RULE_DOMOBSPAWNING).set(false, l.getServer()); p.setGameMode(GameType.CREATIVE);
@@ -199,6 +200,16 @@ final class DevWonders {
         long before = (long) call(team, "getProgress", t); prey.moveTo(p.getX(), p.getY(), p.getZ());
         call(t, "kill", team, prey); long now = (long) call(team, "getProgress", t); if (now <= before) log("FAILED a kill of {} does not count, in {}", who, title(q));
     }
+    /** the pictures only once the server is through with every tab */
+    private static void wait(java.util.concurrent.atomic.AtomicInteger left, Runnable then) { at(10, () -> { if (left.get() > 0) wait(left, then); else then.run(); }); }
+    private static final Set<Object> TABLES = Collections.newSetFromMap(new IdentityHashMap<>());
+    /** a reward by chance or by choice: its table must be there, with only real items in it. True when something is wrong */
+    private static boolean table(Object r, String quest) throws ReflectiveOperationException {
+        if (!List.of("RandomReward", "LootReward", "ChoiceReward").contains(r.getClass().getSimpleName())) return false;
+        Object t = call(r, "getTable"); if (t == null) { log("FAILED no table in {}", quest); return true; } if (!TABLES.add(t)) return false; boolean bad = false; int n = 0;
+        for (Object w : (java.util.Collection<?>) call(t, "getWeightedRewards")) { Object x = call(w, "getReward"); n++; if (x.getClass().getSimpleName().equals("ItemReward")) { ItemStack i = (ItemStack) call(x, "getItem"); if (i.isEmpty() || BuiltInRegistries.ITEM.getKey(i.getItem()).toString().contains("missing")) { bad = true; log("FAILED no item in table {} of {}", title(t), quest); } } }
+        if (n == 0) { bad = true; log("FAILED empty table {} of {}", title(t), quest); } return bad;
+    }
     /** Star Charts on a folder of its own: a new book, an owner's change, a newer tab, lost texts, a tab we no longer have */
     private static void charts() throws Exception {
         var root = java.nio.file.Files.createTempDirectory("charts"); var q = root.resolve("quests"); var put = Class.forName("com.daworld.starcharts.StarCharts").getMethod("install", java.nio.file.Path.class); var note = root.resolve("starcharts.txt"); var tab = q.resolve("chapters/craft_create.snbt"); var lang = q.resolve("lang/en_us.snbt");
@@ -266,18 +277,20 @@ final class DevWonders {
         at(5, () -> { mc.options.hideGui = false; mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(2); mc.resizeDisplay(); });
         at(5, safe("charts", () -> charts()));
         at(40, safe("plan", () -> {
-            var ids = new java.util.ArrayList<String>(); for (Object g : (List<?>) call(file(true), "getChapterGroups")) if (title(g).contains("every craft") || title(g).contains("every place")) for (Object c : (List<?>) call(g, "getChapters")) ids.add(String.format("%016X", c.getClass().getField("id").getLong(c)));
-            log("{} chapters", ids.size());
-            for (String c : ids) at(4, () -> server(p -> { try { Object team = call(file(false), "getOrCreateTeamData", p); int done = 0, gifts = 0, bad = 0; var all = new java.util.ArrayList<Object>(quests(c, false)); int before;
-                do { before = all.size(); for (Object q : List.copyOf(all)) if ((boolean) call(team, "canStartTasks", q)) { all.remove(q);
+            var ids = new java.util.ArrayList<String>(); for (Object g : (List<?>) call(file(true), "getChapterGroups")) if (title(g).contains("Da World")) for (Object c : (List<?>) call(g, "getChapters")) ids.add(String.format("%016X", c.getClass().getField("id").getLong(c)));
+            ids.addAll(List.of(CHAPTERS)); log("{} chapters", ids.size()); var some = java.nio.file.Path.of("dw_tabs.txt"); var shown = java.nio.file.Files.exists(some) ? java.nio.file.Files.readAllLines(some) : ids;          // of which tabs to take a picture
+            var left = new java.util.concurrent.atomic.AtomicInteger(ids.size());
+            for (String c : ids) at(1, () -> server(p -> { try { Object team = call(file(false), "getOrCreateTeamData", p); int done = 0, gifts = 0, bad = 0, picks = 0; var all = new java.util.ArrayList<Object>(quests(c, false)); int before;
+                do { before = all.size(); for (Object q : List.copyOf(all)) if ((boolean) call(team, "areDependenciesComplete", q)) { all.remove(q);
                     for (Object t : (java.util.Collection<?>) call(q, "getTasks")) { if (t.getClass().getSimpleName().equals("ItemTask")) { ItemStack i = one((ItemStack) call(t, "getItemStack"), title(q)); if (i.isEmpty() || BuiltInRegistries.ITEM.getKey(i.getItem()).toString().contains("missing")) { bad++; log("FAILED no item in {}", title(q)); } else if (!(boolean) t.getClass().getMethod("test", ItemStack.class).invoke(t, i)) { bad++; log("FAILED {} is not taken by {}", i, title(q)); } } hunt(p, team, t, q); call(team, "setProgress", t, (long) call(t, "getMaxProgress")); }
                     if ((boolean) call(team, "isCompleted", q)) done++; else log("FAILED not done: {}", title(q));
-                    for (Object r : (java.util.Collection<?>) call(q, "getRewards")) { p.getInventory().clearContent(); int xp = p.totalExperience; call(team, "claimReward", p, r, false); gifts++; if (p.getInventory().isEmpty() && p.totalExperience == xp) { bad++; log("FAILED empty reward in {}", title(q)); } } } } while (all.size() < before);
+                    for (Object r : (java.util.Collection<?>) call(q, "getRewards")) { p.getInventory().clearContent(); int xp = p.totalExperience; gifts++; if (table(r, title(q))) { bad++; continue; } if (r.getClass().getSimpleName().equals("ChoiceReward")) { picks++; continue; } call(team, "claimReward", p, r, false); if (p.getInventory().isEmpty() && p.totalExperience == xp) { bad++; log("FAILED empty reward in {}", title(q)); } } } } while (all.size() < before);
                 for (Object q : all) log("FAILED never opens: {}", title(q));
-                ok(all.isEmpty() && bad == 0 && done == quests(c, false).size(), "chapter " + title(call(file(false), "getChapter", Long.parseLong(c, 16))) + ": " + done + " of " + quests(c, false).size() + " done, " + gifts + " rewards"); p.getInventory().clearContent(); } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED chapter {}", c, e); } }));
-            for (String c : ids) { at(10, safe("open", () -> gui = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "openGui"))); at(10, safe("chapter", () -> call(gui, "selectChapter", call(file(true), "getChapter", Long.parseLong(c, 16)))));
-                at(5, safe("middle", () -> call(gui.getClass().getField("questPanel").get(gui), "scrollTo", 0d, 0d))); at(20, () -> shot("craft_" + ids.indexOf(c))); }
-            at(10, () -> { log("DONE"); mc.stop(); });
+                ok(all.isEmpty() && bad == 0 && done == quests(c, false).size(), "chapter " + title(call(file(false), "getChapter", Long.parseLong(c, 16))) + ": " + done + " of " + quests(c, false).size() + " done, " + gifts + " rewards, " + picks + " of them to choose"); p.getInventory().clearContent(); } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED chapter {}", c, e); } left.decrementAndGet(); }));
+            wait(left, () -> {
+            for (String c : ids) if (shown.contains(c)) { at(6, safe("open", () -> gui = call(Class.forName("dev.ftb.mods.ftbquests.client.ClientQuestFile"), "openGui"))); at(10, safe("chapter", () -> call(gui, "selectChapter", call(file(true), "getChapter", Long.parseLong(c, 16)))));
+                at(5, safe("middle", () -> call(gui.getClass().getField("questPanel").get(gui), "scrollTo", 0d, 0d))); at(10, () -> shot("craft_" + c)); }
+            at(10, () -> { log("DONE"); mc.stop(); }); });
         }));
     }
 }

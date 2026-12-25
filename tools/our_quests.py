@@ -145,7 +145,7 @@ ARMORY = {
  'tide_mace': (7, -4.75, ['tide_weapon'], ['tide_mace'], 250, [('minecraft:wind_charge', 16)], None, 'The farther you fall, the harder it hits.', ''),
  'tide_tool': (5, -3.75, ['tide_metal'], ['tide_tool'], 250, [('minecraft:experience_bottle', 16)], None, 'Pickaxe, axe, shovel and hoe in one.', ''),
  'tide_robe': (2.5, -3.75, ['tide_metal'], ['tide_hood', 'tide_robe', 'tide_skirt', 'tide_shoes'], 1000, [('ironstar:sealed_cloth', 8)], '&bTidecaller robes', 'They feed your spells, and carry the same powers as the armor. They work with both spell mods at once.', 'big', 'tide_hood'),
- 'tide_book': (0.75, -3.25, ['tide_robe'], ['tide_book'], 500, [('minecraft:lapis_block', 4)], None, 'Worn on your belt it adds half as much again as the robes.', ''),
+ 'tide_book': (3.75, -2.9, ['tide_robe'], ['tide_book'], 500, [('minecraft:lapis_block', 4)], None, 'Worn on your belt it adds half as much again as the robes.', ''),
  'belt_metal': (2.5, 0, ['start'], [('ironstar:beltium_ingot', 24)], 500, [('minecraft:netherite_scrap', 2)], None, 'The metal of the Worldeater. A whole set of armor takes 24.', 'big'),
  'belt_chest': (5, -1, ['belt_metal'], ['belt_chestplate'], 1000, [('ironstar:core_processor', 1)], None, 'The piece with the rare part in it, so start here.', ''),
  'belt_armor': (7.5, -1.5, ['belt_chest'], ['belt_helmet', 'belt_chestplate', 'belt_leggings', 'belt_boots'], 2000, [('minecraft:diamond_block', 2)], '&6Worldeater armor', 'No fire and no knockback. What hurts you heats the core until it bursts.', 'big', 'belt_helmet'),
@@ -155,7 +155,7 @@ ARMORY = {
  'belt_mace': (7, 1.25, ['belt_weapon'], ['belt_mace'], 500, [('minecraft:wind_charge', 16)], None, 'The farther you fall, the harder it hits.', ''),
  'belt_tool': (5, 2.25, ['belt_metal'], ['belt_tool'], 500, [('minecraft:experience_bottle', 16)], None, 'Pickaxe, axe, shovel and hoe in one.', ''),
  'belt_robe': (2.5, 2.25, ['belt_metal'], ['belt_hood', 'belt_robe', 'belt_skirt', 'belt_shoes'], 2000, [('ironstar:sealed_cloth', 8)], '&6Starweaver robes', 'They feed your spells, and carry the same powers as the armor. They work with both spell mods at once.', 'big', 'belt_hood'),
- 'belt_book': (0.75, 2.75, ['belt_robe'], ['belt_book'], 1000, [('minecraft:lapis_block', 4)], None, 'Worn on your belt it adds half as much again as the robes.', ''),
+ 'belt_book': (3.75, 3.1, ['belt_robe'], ['belt_book'], 1000, [('minecraft:lapis_block', 4)], None, 'Worn on your belt it adds half as much again as the robes.', ''),
  'fault_metal': (2.5, 6, ['start'], [('ironstar:faultsteel_ingot', 24)], 750, [('minecraft:netherite_scrap', 2)], None, 'The metal of the Faultbreaker. A whole set of armor takes 24.', 'big'),
  'fault_chest': (5, 5, ['fault_metal'], ['fault_chestplate'], 1500, [('ironstar:fault_processor', 1)], None, 'The piece with the rare part in it, so start here.', ''),
  'fault_armor': (7.5, 4.5, ['fault_chest'], ['fault_helmet', 'fault_chestplate', 'fault_leggings', 'fault_boots'], 3000, [('minecraft:diamond_block', 2)], '&aFaultbreaker armor', 'Landing cracks the ground instead of hurting you, and every fifth hit strikes twice.', 'big', 'fault_helmet'),
@@ -165,7 +165,7 @@ ARMORY = {
  'fault_mace': (7, 7.25, ['fault_weapon'], ['fault_mace'], 750, [('minecraft:wind_charge', 16)], None, 'The farther you fall, the harder it hits.', ''),
  'fault_tool': (5, 8.25, ['fault_metal'], ['fault_tool'], 750, [('minecraft:experience_bottle', 16)], None, 'Pickaxe, axe, shovel and hoe in one.', ''),
  'fault_robe': (2.5, 8.25, ['fault_metal'], ['fault_hood', 'fault_robe', 'fault_skirt', 'fault_shoes'], 3000, [('ironstar:sealed_cloth', 8)], '&aFaultseer robes', 'They feed your spells, and carry the same powers as the armor. They work with both spell mods at once.', 'big', 'fault_hood'),
- 'fault_book': (0.75, 8.75, ['fault_robe'], ['fault_book'], 1500, [('minecraft:lapis_block', 4)], None, 'Worn on your belt it adds half as much again as the robes.', ''),
+ 'fault_book': (3.75, 9.1, ['fault_robe'], ['fault_book'], 1500, [('minecraft:lapis_block', 4)], None, 'Worn on your belt it adds half as much again as the robes.', ''),
  'hole': (12, 0, ['tide_armor', 'belt_armor', 'fault_armor'], ['starwrought:cosmic_black_hole'], 5000, [], '&5One to a piece', "Each piece of the last set melts the same piece of all three sets around a &5Cosmic Black Hole&r. The Voidwalker's Crown and The Unmaker already have theirs inside.", 'gear'),
  'omni_chest': (14.5, -1, ['hole'], ['omni_chestplate'], 10000, [('minecraft:nether_star', 2)], None, 'Six loops of light turn behind whoever wears it.', 'big'),
  'omni_helmet': (15.5, -3, ['omni_chest'], ['omni_helmet'], 10000, [('minecraft:nether_star', 2)], None, "The Voidwalker's Crown goes into this one.", ''),
@@ -177,7 +177,7 @@ ARMORY = {
  'omni_shield': (17.5, 2.5, ['omni_weapon'], ['omni_shield'], 5000, [], None, 'Pushes back, burns, and gives double the damage back.', ''),
  'omni_mace': (16.25, 3.25, ['omni_weapon'], ['omni_mace'], 5000, [], None, 'The farther you fall, the harder it hits. You can fly now, so fall far.', ''),
  'omni_tool': (12.5, 3, ['hole'], ['omni_tool'], 10000, [], None, 'The Unmaker goes into it. It breaks anything, up to 7 by 7.', ''),
- 'omni_robe': (14.5, 5, ['hole', 'fault_book'], ['omni_hood', 'omni_robe', 'omni_skirt', 'omni_shoes'], 50000, [('starwrought:star_core', 8)], '&dSpells without end', 'With all four robes your spells cost no mana at all.', 'big', 'omni_hood'),
+ 'omni_robe': (14.5, 5, ['hole'], ['omni_hood', 'omni_robe', 'omni_skirt', 'omni_shoes'], 50000, [('starwrought:star_core', 8)], '&dSpells without end', 'With all four robes your spells cost no mana at all.', 'big', 'omni_hood'),
  'omni_book': (17, 5, ['omni_robe'], ['omni_book'], 10000, [], None, 'A black hole you can read.', ''),
 }
 
@@ -245,7 +245,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         x, y, needs, want, xp, gifts, name, text = q[:8]; look = q[8] if len(q) > 8 else ''; icon = q[9] if len(q) > 9 else None; assert all(n in Q for n in needs), k; assert (x, y) not in spots, ('two in one place', k); spots.add((x, y))
         u = new(k); c.append('\t\t{')
         if needs: c.append('\t\t\tdependencies: [' + ' '.join(f'"{uid(P + n)}"' for n in needs) + ']')
-        if not mod.startswith(('craft_', 'explore_', 'start_')) and any(abs(Q[n][1] - y) > 5 or abs(Q[n][0] - x) > 9 for n in needs): c.append('\t\t\thide_dependency_lines: true')
+        if not mod.startswith(('craft_', 'explore_', 'start_', 'stararmory')) and any(abs(Q[n][1] - y) > 5 or abs(Q[n][0] - x) > 9 for n in needs): c.append('\t\t\thide_dependency_lines: true')
         if icon: c.append(f'\t\t\ticon: {stack(icon) if icon.startswith("comb ") else chr(123) + " id: " + chr(34) + item(icon) + chr(34) + " " + chr(125)}')
         c.append(f'\t\t\tid: "{u}"'); c.append('\t\t\trewards: [')
         for n, (i, count) in enumerate(gifts): c.append(f'\t\t\t\t{{ count: {count}, id: "{new(k + "/gift" + str(n))}", item: {stack(i)}, type: "item" }}')
