@@ -22,7 +22,7 @@ public final class Starhold {
     public static final String MODID = "starhold";
     public static ResourceLocation rl(String p) { return ResourceLocation.fromNamespaceAndPath(MODID, p); }
     public static net.minecraft.network.chat.MutableComponent tr(String k, Object... a) { return net.minecraft.network.chat.Component.translatable(MODID + "." + k, a); }
-    public Starhold(IEventBus bus) { com.daworld.starhold.test.ServerCheck.init();
+    public Starhold(IEventBus bus) {
         Reg.init(bus); bus.addListener(Starhold::caps);
         bus.addListener((RegisterPayloadHandlersEvent e) -> e.registrar("1").playToClient(Glide.TYPE, Glide.CODEC, (m, c) -> c.enqueueWork(() -> Glide.show.accept(m))));
     }

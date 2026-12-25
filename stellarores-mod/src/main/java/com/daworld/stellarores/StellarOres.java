@@ -19,5 +19,5 @@ public final class StellarOres {
     @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "stellarores";
     public static ResourceLocation rl(String p) { return ResourceLocation.fromNamespaceAndPath(MODID, p); }
-    public StellarOres(IEventBus bus) { Reg.init(bus); com.daworld.stellarores.test.PackCheck.init(); }
+    public StellarOres(IEventBus bus) { Reg.init(bus); }
 }

@@ -44,6 +44,5 @@ public final class ClientSetup {
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, (ScreenEvent.Init.Post e) -> {
             if (e.getScreen() instanceof MachineScreen) List.copyOf(e.getListenersList()).stream().filter(l -> l.getClass().getName().startsWith("invtweaks.")).forEach(e::removeListener);
         });
-        DevShowcase.init();
     }
 }

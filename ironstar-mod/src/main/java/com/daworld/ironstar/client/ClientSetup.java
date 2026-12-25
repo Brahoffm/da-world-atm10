@@ -29,7 +29,7 @@ import java.util.List;
 
 public final class ClientSetup {
     public static void init(IEventBus bus) {
-        DevTour.init(); com.daworld.ironstar.compat.JeiOrder.mend();
+        com.daworld.ironstar.compat.JeiOrder.mend();
         bus.addListener((net.neoforged.neoforge.client.event.RegisterDimensionSpecialEffectsEvent e) -> e.register(IronStar.rl("shattered_belt"), new BeltSky()));
         bus.addListener((RegisterMenuScreensEvent e) -> { e.register(Reg.HEAT_MENU.get(), HeatScreen::new); e.register(Reg.BENCH_MENU.get(), BenchScreen::new); e.register(Reg.RIG_MENU.get(), RigScreen::new); e.register(Reg3.WORKS_MENU.get(), WorksScreen::new); e.register(Reg3.DEPOT_MENU.get(), DepotScreen::new); e.register(Reg3.ROOM_MENU.get(), RoomScreen::new); e.register(Reg3.PLAN_MENU.get(), PlanScreen::new); e.register(com.daworld.ironstar.Reg4.REACTOR_MENU.get(), ReactorScreen::new); e.register(com.daworld.ironstar.Reg5.PLATFORM_MENU.get(), PlatformScreen::new); e.register(com.daworld.ironstar.Reg6.EATER_MENU.get(), EaterScreen::new); e.register(com.daworld.ironstar.Reg7.FAULT_MENU.get(), FaultScreen::new); });
         bus.addListener((EntityRenderersEvent.RegisterRenderers e) -> { e.registerBlockEntityRenderer(Reg.CRUSHER_BE.get(), c -> new Renderers.Crusher()); e.registerBlockEntityRenderer(Reg.CRUCIBLE_BE.get(), c -> new Renderers.Crucible()); e.registerBlockEntityRenderer(Reg.TANK_BE.get(), c -> new Renderers.Tank()); e.registerBlockEntityRenderer(Reg.RIG_BE.get(), c -> new RigArt());

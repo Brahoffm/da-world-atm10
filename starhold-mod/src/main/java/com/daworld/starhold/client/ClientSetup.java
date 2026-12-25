@@ -15,7 +15,7 @@ public final class ClientSetup {
     /** a head's colour says which way it is set */
     static final int[] MODE = {0xF2A33A, 0x4FC3F7, 0x7CE08A, 0x59656E};
     public ClientSetup(IEventBus bus) {
-        DevTour.init(); Glides.init();
+        Glides.init();
         bus.addListener((RegisterMenuScreensEvent e) -> { e.register(Reg.HEAD_MENU.get(), HeadScreen::new); e.register(Reg.SILO_MENU.get(), SiloScreen::new); e.register(Reg.SORTER_MENU.get(), SorterScreen::new); });
         bus.addListener((EntityRenderersEvent.RegisterRenderers e) -> { e.registerBlockEntityRenderer(Reg.SILO_BE.get(), c -> new SiloArt()); e.registerBlockEntityRenderer(Reg.DRUM_BE.get(), c -> new Renderers.Drum()); e.registerBlockEntityRenderer(Reg.RACK_BE.get(), c -> new Renderers.Rack()); e.registerBlockEntityRenderer(Reg.STAND_BE.get(), c -> new Renderers.Stand()); e.registerBlockEntityRenderer(Reg.BELT_BE.get(), c -> new Renderers.Belt()); });
         bus.addListener((ModelEvent.RegisterAdditional e) -> e.register(Glides.SHIP));

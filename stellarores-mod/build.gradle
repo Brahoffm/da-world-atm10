@@ -201,3 +201,9 @@ idea {
 
 // goes into every jar
 tasks.withType(Jar).configureEach { from('../tools/mark/ownership.txt') { into 'META-INF' } }
+
+// our own checks and tours stay out of the jar; -PdwDev keeps them in, for trying things in a copy of the whole pack
+if (!project.hasProperty('dwDev')) tasks.named('jar') {
+    exclude 'com/daworld/*/test/**', 'com/daworld/*/client/Dev*.class', 'com/daworld/*/client/Tour*.class', 'com/daworld/*/client/JoinTour*.class', 'com/daworld/*/client/PackCheck*.class'
+    exclude 'data/*/structure/arena.nbt', 'data/*/structure/tall.nbt'
+}
