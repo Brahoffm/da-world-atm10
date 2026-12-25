@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "integrateddynamics"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgems"
+  }
+ ],
+ "type": "integrateddynamics:mechanical_squeezer",
+ "input_item": {
+  "tag": "c:ores/black_diamond"
+ },
+ "output_items": [
+  {
+   "item": {
+    "id": "silentgems:black_diamond",
+    "count": 3
+   }
+  }
+ ],
+ "duration": 40
+}

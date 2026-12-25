@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgems"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/kyanite"
+  }
+ ],
+ "results": [
+  {
+   "id": "silentgems:kyanite",
+   "count": 3
+  }
+ ],
+ "time": 100
+}

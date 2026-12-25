@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:oak_sapling"
+  },
+  {
+   "item": "mysticalagriculture:wood_essence"
+  },
+  {
+   "item": "mysticalagriculture:wood_essence"
+  }
+ ],
+ "result": {
+  "id": "minecraft:oak_log",
+  "count": 8
+ }
+}

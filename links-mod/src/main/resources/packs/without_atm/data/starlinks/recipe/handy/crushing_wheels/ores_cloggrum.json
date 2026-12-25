@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "undergarden"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/cloggrum"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "undergarden:raw_cloggrum",
+   "count": 2
+  }
+ ]
+}

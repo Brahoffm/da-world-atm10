@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "undergarden"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/froststeel"
+  }
+ ],
+ "results": [
+  {
+   "id": "undergarden:raw_froststeel",
+   "count": 2
+  }
+ ],
+ "time": 100
+}

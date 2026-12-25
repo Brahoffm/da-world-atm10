@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "evilcraft"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ores/dark_gem"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "evilcraft:dark_gem",
+    "count": 3
+   }
+  }
+ ]
+}

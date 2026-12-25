@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ad_astra"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "input": {
+  "tag": "c:ores/desh"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "ad_astra:raw_desh",
+    "count": 2
+   }
+  }
+ ],
+ "energy": 2400
+}

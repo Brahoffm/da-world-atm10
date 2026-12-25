@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  }
+ ],
+ "type": "occultism:crushing",
+ "ingredient": {
+  "tag": "c:ores/black_quartz"
+ },
+ "result": {
+  "type": "occultism:item",
+  "id": "actuallyadditions:black_quartz",
+  "count": 3
+ }
+}

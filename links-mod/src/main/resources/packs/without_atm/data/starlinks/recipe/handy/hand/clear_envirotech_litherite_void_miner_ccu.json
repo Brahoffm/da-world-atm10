@@ -1,0 +1,19 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "envirotech"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "envirotech:litherite_void_miner_ccu"
+  }
+ ],
+ "result": {
+  "id": "envirotech:litherite_void_miner_ccu",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "powah"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "powah:energizing_rod_starter"
+  }
+ ],
+ "result": {
+  "id": "powah:energizing_rod_starter",
+  "count": 1
+ }
+}

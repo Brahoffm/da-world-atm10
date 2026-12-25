@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "input": {
+  "tag": "c:ores/inferium"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "mysticalagriculture:inferium_gemstone",
+    "count": 3
+   }
+  }
+ ],
+ "energy": 2400
+}

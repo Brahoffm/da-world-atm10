@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "integrateddynamics"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "stellarores"
+  }
+ ],
+ "type": "integrateddynamics:mechanical_squeezer",
+ "input_item": {
+  "tag": "c:ores/iridium"
+ },
+ "output_items": [
+  {
+   "item": {
+    "id": "stellarores:raw_iridium",
+    "count": 2
+   }
+  }
+ ],
+ "duration": 40
+}

@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "undergarden"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/utherium"
+  }
+ ],
+ "results": [
+  {
+   "id": "undergarden:utherium_crystal",
+   "count": 3
+  }
+ ],
+ "time": 100
+}

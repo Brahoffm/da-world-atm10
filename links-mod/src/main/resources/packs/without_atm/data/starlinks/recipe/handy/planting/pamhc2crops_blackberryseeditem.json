@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekmm"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "pamhc2crops"
+  }
+ ],
+ "type": "mekmm:planting",
+ "item_input": {
+  "item": "pamhc2crops:blackberryseeditem",
+  "count": 1
+ },
+ "chemical_input": {
+  "chemical": "mekmm:nutrient_solution",
+  "amount": 1
+ },
+ "main_output": {
+  "id": "pamhc2crops:blackberryitem",
+  "count": 3
+ },
+ "secondary_output": {
+  "id": "pamhc2crops:blackberryseeditem",
+  "count": 1
+ },
+ "secondary_chance": 1.0,
+ "per_tick_usage": true
+}

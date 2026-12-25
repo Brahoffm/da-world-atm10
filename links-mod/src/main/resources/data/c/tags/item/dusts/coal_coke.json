@@ -1,0 +1,9 @@
+{
+ "values": [
+  "starlinks:coke_dust",
+  {
+   "id": "modern_industrialization:coke_dust",
+   "required": false
+  }
+ ]
+}

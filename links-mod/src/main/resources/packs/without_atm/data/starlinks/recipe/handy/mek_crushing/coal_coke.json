@@ -1,0 +1,17 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  }
+ ],
+ "type": "mekanism:crushing",
+ "input": {
+  "tag": "c:coal_coke",
+  "count": 1
+ },
+ "output": {
+  "id": "starlinks:coke_dust",
+  "count": 1
+ }
+}

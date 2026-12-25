@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "evilcraft"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_spellbooks"
+  }
+ ],
+ "type": "irons_spellbooks:alchemist_cauldron_empty",
+ "input": {
+  "item": "minecraft:glass_bottle"
+ },
+ "fluid": {
+  "id": "evilcraft:blood",
+  "amount": 250
+ },
+ "result": {
+  "id": "irons_spellbooks:blood_vial",
+  "count": 1
+ }
+}

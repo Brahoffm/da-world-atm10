@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ingots/shadesteel"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "ironstar:shadesteel_dust",
+   "count": 1
+  }
+ ]
+}

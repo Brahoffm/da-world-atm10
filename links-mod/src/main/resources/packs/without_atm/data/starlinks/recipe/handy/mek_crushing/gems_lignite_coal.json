@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "mekanism:crushing",
+ "input": {
+  "tag": "c:gems/lignite_coal",
+  "count": 1
+ },
+ "output": {
+  "id": "modern_industrialization:lignite_coal_dust",
+  "count": 1
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "neovitae"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  }
+ ],
+ "type": "occultism:crushing",
+ "ingredient": {
+  "tag": "c:ores/hellforged"
+ },
+ "result": {
+  "type": "occultism:item",
+  "id": "neovitae:raw_demonite",
+  "count": 2
+ }
+}

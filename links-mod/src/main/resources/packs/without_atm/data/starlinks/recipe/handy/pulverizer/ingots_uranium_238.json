@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ingots/uranium_238"
+  }
+ ],
+ "results": [
+  {
+   "id": "modern_industrialization:uranium_238_dust",
+   "count": 1
+  }
+ ],
+ "time": 100
+}

@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "silentgear:salvaging",
+ "ingredient": {
+  "item": "create:copper_diving_helmet"
+ },
+ "results": [
+  {
+   "id": "minecraft:copper_ingot",
+   "count": 5
+  }
+ ]
+}

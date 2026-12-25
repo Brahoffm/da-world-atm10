@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "eternal_starlight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/starlit_diamond"
+  }
+ ],
+ "results": [
+  {
+   "id": "eternal_starlight:starlit_diamond",
+   "count": 3
+  }
+ ],
+ "time": 100
+}

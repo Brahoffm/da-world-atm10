@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "evilcraft"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "silentgear:salvaging",
+ "ingredient": {
+  "item": "evilcraft:vengeance_pickaxe"
+ },
+ "results": [
+  {
+   "id": "minecraft:diamond",
+   "count": 3
+  }
+ ]
+}

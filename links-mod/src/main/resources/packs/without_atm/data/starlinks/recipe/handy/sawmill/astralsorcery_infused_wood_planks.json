@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "astralsorcery"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "productivetrees"
+  }
+ ],
+ "type": "productivetrees:sawmill",
+ "input": {
+  "item": "astralsorcery:infused_wood"
+ },
+ "output": {
+  "id": "astralsorcery:infused_wood_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "starlinks:sawdust",
+  "count": 2
+ },
+ "tertiary": {}
+}

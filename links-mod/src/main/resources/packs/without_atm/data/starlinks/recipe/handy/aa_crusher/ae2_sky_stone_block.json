@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "item": "ae2:sky_stone_block"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "ae2:sky_dust",
+    "count": 1
+   }
+  }
+ ]
+}

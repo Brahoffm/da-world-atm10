@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "powah"
+  }
+ ],
+ "type": "powah:energizing",
+ "energy": 6000,
+ "ingredients": [
+  {
+   "item": "powah:uraninite_raw"
+  },
+  {
+   "item": "powah:uraninite_raw"
+  },
+  {
+   "item": "powah:uraninite_raw"
+  }
+ ],
+ "result": {
+  "id": "powah:uraninite",
+  "count": 6
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "pamhc2crops"
+  }
+ ],
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "pamhc2crops:coffeebeanseeditem"
+ },
+ "soil": {
+  "item": "minecraft:dirt"
+ },
+ "time": 800,
+ "render": {
+  "type": "immersiveengineering:crop",
+  "block": "pamhc2crops:pamcoffeebeancrop"
+ },
+ "results": [
+  {
+   "id": "pamhc2crops:coffeebeanitem",
+   "count": 2
+  },
+  {
+   "output": {
+    "id": "pamhc2crops:coffeebeanseeditem"
+   },
+   "chance": 0.25
+  }
+ ]
+}

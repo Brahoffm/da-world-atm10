@@ -11,7 +11,8 @@ ATM10 is All Rights Reserved for two folders, by its own LICENSE and readme file
 - [x] Tabs across all mods: armor (131 quests), tools (110), weapons (127), bounties (160), building tips (93) (`tools/crafts_lists.py`)
 - [x] All of it in a mod of its own, Star Charts (`charts-mod`), which puts the quests into the quest book by itself
 - [x] Crafting clashes, the main job of their scripts: without them about 1,800 pairs of recipes would want the same grid. Star Links (`links-mod/`) settles all of them with 263 small files of our own, and stays off until All the Tweaks is gone. Checked against every mod's files, not yet in the game
-- [ ] The rest of their 248 script files: about 1,700 extra recipes between mods (other ways to make things that still have a recipe), and shared tags. Pick what we miss once the test pack runs
+- [x] Their about 1,700 extra recipes: none is needed. About 690 are for ATM's own things. For the handy ones Star Links has about 2,400 of our own, made by rules. Not yet in the game
+- [x] One shared version of dusts, wires, silicon and the obsidian plate, ours, and merge settings of our own in `links-mod/pack-config` (they build on those of Stellar Ores in `next-pack`). Not yet in the game
 - [ ] Extra files in `kubejs/data` (loot, ore placement, tags) and the pictures in `kubejs/assets/atm`
 - [ ] Title screen, loading screen and backgrounds (`config/fancymenu`, `config/drippyloadingscreen`)
 - [ ] Settings of the 500 mods: start from each mod's defaults and set what we want ourselves

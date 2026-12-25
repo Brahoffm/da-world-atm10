@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "stellarores"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ingots/gold"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "stellarores:gold_dust",
+    "count": 1
+   }
+  }
+ ]
+}

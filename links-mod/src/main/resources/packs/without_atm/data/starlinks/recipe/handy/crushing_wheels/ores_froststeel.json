@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "undergarden"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/froststeel"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "undergarden:raw_froststeel",
+   "count": 2
+  }
+ ]
+}

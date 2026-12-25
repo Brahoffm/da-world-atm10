@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "immersiveengineering:crusher",
+ "input": {
+  "tag": "c:ores/soulium"
+ },
+ "result": {
+  "id": "mysticalagriculture:soulium_gemstone",
+  "count": 3
+ },
+ "secondaries": [],
+ "energy": 3200
+}

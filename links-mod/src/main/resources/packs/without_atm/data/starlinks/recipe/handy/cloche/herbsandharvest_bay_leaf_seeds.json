@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "herbsandharvest"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  }
+ ],
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "herbsandharvest:bay_leaf_seeds"
+ },
+ "soil": {
+  "item": "minecraft:dirt"
+ },
+ "time": 800,
+ "render": {
+  "type": "immersiveengineering:crop",
+  "block": "herbsandharvest:bay_leaf_crop"
+ },
+ "results": [
+  {
+   "id": "herbsandharvest:fresh_bay_leaf",
+   "count": 2
+  },
+  {
+   "output": {
+    "id": "herbsandharvest:bay_leaf_seeds"
+   },
+   "chance": 0.25
+  }
+ ]
+}

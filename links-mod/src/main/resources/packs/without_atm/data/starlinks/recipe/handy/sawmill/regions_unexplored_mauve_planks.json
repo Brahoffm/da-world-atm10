@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "productivetrees"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "regions_unexplored"
+  }
+ ],
+ "type": "productivetrees:sawmill",
+ "input": {
+  "tag": "regions_unexplored:mauve_logs"
+ },
+ "output": {
+  "id": "regions_unexplored:mauve_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "starlinks:sawdust",
+  "count": 2
+ },
+ "tertiary": {}
+}

@@ -1,0 +1,23 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "appflux"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "powah"
+  }
+ ],
+ "type": "powah:energizing",
+ "energy": 8000,
+ "ingredients": [
+  {
+   "item": "minecraft:redstone"
+  }
+ ],
+ "result": {
+  "id": "appflux:charged_redstone",
+  "count": 1
+ }
+}

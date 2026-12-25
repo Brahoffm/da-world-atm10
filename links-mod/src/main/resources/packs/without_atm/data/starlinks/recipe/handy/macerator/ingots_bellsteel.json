@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "modern_industrialization:macerator",
+ "eu": 2,
+ "duration": 200,
+ "item_inputs": [
+  {
+   "tag": "c:ingots/bellsteel",
+   "amount": 1
+  }
+ ],
+ "item_outputs": [
+  {
+   "item": "ironstar:bellsteel_dust",
+   "amount": 1
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "astralsorcery"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/starmetal"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "astralsorcery:raw_starmetal",
+   "count": 2
+  }
+ ]
+}

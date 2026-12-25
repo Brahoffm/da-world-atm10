@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ingots/tyrian_steel"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "silentgear:tyrian_steel_dust",
+   "count": 1
+  }
+ ]
+}

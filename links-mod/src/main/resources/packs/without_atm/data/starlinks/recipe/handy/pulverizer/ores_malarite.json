@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "eternal_starlight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/malarite"
+  }
+ ],
+ "results": [
+  {
+   "id": "eternal_starlight:malarite",
+   "count": 3
+  }
+ ],
+ "time": 100
+}

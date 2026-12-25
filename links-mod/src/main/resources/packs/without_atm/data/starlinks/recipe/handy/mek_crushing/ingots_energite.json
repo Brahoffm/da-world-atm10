@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "mekanism:crushing",
+ "input": {
+  "tag": "c:ingots/energite",
+  "count": 1
+ },
+ "output": {
+  "id": "oritech:energite_dust",
+  "count": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "productivetrees"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "securitycraft"
+  }
+ ],
+ "type": "productivetrees:sawmill",
+ "input": {
+  "tag": "securitycraft:reinforced/warped_stems"
+ },
+ "output": {
+  "id": "securitycraft:reinforced_warped_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "starlinks:sawdust",
+  "count": 2
+ },
+ "tertiary": {}
+}

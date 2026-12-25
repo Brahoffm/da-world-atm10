@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ingots/le_mox"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "modern_industrialization:le_mox_dust",
+   "count": 1
+  }
+ ]
+}

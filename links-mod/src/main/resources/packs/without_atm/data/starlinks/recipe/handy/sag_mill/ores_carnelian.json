@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgems"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "input": {
+  "tag": "c:ores/carnelian"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "silentgems:carnelian",
+    "count": 3
+   }
+  }
+ ],
+ "energy": 2400
+}

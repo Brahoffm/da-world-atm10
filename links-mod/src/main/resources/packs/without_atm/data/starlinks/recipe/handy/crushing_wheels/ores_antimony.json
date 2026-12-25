@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/antimony"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "modern_industrialization:raw_antimony",
+   "count": 2
+  }
+ ]
+}

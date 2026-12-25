@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "undergarden"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ores/utherium"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "undergarden:utherium_crystal",
+    "count": 3
+   }
+  }
+ ]
+}

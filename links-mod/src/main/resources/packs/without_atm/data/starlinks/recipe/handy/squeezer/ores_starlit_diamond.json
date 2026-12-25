@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "eternal_starlight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "integrateddynamics"
+  }
+ ],
+ "type": "integrateddynamics:mechanical_squeezer",
+ "input_item": {
+  "tag": "c:ores/starlit_diamond"
+ },
+ "output_items": [
+  {
+   "item": {
+    "id": "eternal_starlight:starlit_diamond",
+    "count": 3
+   }
+  }
+ ],
+ "duration": 40
+}

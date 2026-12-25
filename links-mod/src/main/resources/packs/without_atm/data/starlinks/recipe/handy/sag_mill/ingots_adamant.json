@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "input": {
+  "tag": "c:ingots/adamant"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "oritech:adamant_dust",
+    "count": 1
+   }
+  }
+ ],
+ "energy": 2400,
+ "bonus": "none"
+}

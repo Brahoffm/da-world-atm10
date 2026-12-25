@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ingots/pressteel"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "ironstar:pressteel_dust",
+    "count": 1
+   }
+  }
+ ]
+}

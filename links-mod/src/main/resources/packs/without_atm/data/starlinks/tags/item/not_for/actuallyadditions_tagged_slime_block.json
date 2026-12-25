@@ -5,6 +5,10 @@
    "required": false
   },
   {
+   "id": "twilightforest:maze_slime_ball",
+   "required": false
+  },
+  {
    "id": "undergarden:goo_ball",
    "required": false
   },

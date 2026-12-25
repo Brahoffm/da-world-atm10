@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/beltium"
+  }
+ ],
+ "results": [
+  {
+   "id": "ironstar:raw_beltium",
+   "count": 2
+  }
+ ],
+ "time": 100
+}

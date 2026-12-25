@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "neovitae"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ores/hellforged"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "neovitae:raw_demonite",
+    "count": 2
+   }
+  }
+ ]
+}

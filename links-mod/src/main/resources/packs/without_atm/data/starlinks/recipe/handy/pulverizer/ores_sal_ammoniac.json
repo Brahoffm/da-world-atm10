@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "theurgy"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/sal_ammoniac"
+  }
+ ],
+ "results": [
+  {
+   "id": "theurgy:sal_ammoniac_crystal",
+   "count": 3
+  }
+ ],
+ "time": 100
+}

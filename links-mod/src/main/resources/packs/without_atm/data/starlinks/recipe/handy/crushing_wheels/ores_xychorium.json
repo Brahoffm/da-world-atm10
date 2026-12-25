@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "xycraft_world"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/xychorium"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "xycraft_world:xychorium_gem_blue",
+   "count": 3
+  }
+ ]
+}

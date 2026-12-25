@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "xycraft_world"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/xychorium"
+  }
+ ],
+ "results": [
+  {
+   "id": "xycraft_world:xychorium_gem_blue",
+   "count": 3
+  }
+ ],
+ "time": 100
+}

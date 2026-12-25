@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "integrateddynamics"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_jewelry"
+  }
+ ],
+ "type": "integrateddynamics:mechanical_squeezer",
+ "input_item": {
+  "tag": "c:ores/topaz"
+ },
+ "output_items": [
+  {
+   "item": {
+    "id": "irons_jewelry:topaz",
+    "count": 3
+   }
+  }
+ ],
+ "duration": 40
+}

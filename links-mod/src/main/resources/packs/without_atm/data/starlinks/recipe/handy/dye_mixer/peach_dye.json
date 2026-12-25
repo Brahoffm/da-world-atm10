@@ -1,0 +1,34 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "dyenamics"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "modern_industrialization:mixer",
+ "eu": 2,
+ "duration": 200,
+ "fluid_inputs": [
+  {
+   "fluid": "modern_industrialization:synthetic_oil",
+   "amount": 100
+  }
+ ],
+ "item_inputs": [
+  {
+   "item": "dyenamics:peach_dye",
+   "amount": 1,
+   "probability": 0.0
+  }
+ ],
+ "item_outputs": [
+  {
+   "item": "dyenamics:peach_dye",
+   "amount": 1
+  }
+ ]
+}

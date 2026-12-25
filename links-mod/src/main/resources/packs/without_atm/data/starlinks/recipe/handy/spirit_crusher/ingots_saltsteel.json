@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  }
+ ],
+ "type": "occultism:crushing",
+ "ingredient": {
+  "tag": "c:ingots/saltsteel"
+ },
+ "result": {
+  "type": "occultism:item",
+  "id": "ironstar:saltsteel_dust",
+  "count": 1
+ },
+ "ignore_crushing_multiplier": true
+}

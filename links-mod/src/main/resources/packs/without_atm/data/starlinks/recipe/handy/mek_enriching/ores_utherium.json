@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "undergarden"
+  }
+ ],
+ "type": "mekanism:enriching",
+ "input": {
+  "tag": "c:ores/utherium",
+  "count": 1
+ },
+ "output": {
+  "id": "undergarden:utherium_crystal",
+  "count": 3
+ }
+}

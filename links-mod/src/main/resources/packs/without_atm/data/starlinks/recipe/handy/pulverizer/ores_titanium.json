@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/titanium"
+  }
+ ],
+ "results": [
+  {
+   "id": "modern_industrialization:raw_titanium",
+   "count": 2
+  }
+ ],
+ "time": 100
+}

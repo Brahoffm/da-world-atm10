@@ -1,0 +1,9 @@
+{
+ "values": [
+  "starlinks:aluminum_wire",
+  {
+   "id": "modern_industrialization:aluminum_wire",
+   "required": false
+  }
+ ]
+}

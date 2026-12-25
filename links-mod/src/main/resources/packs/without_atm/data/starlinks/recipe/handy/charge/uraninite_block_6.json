@@ -1,0 +1,34 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "powah"
+  }
+ ],
+ "type": "powah:energizing",
+ "energy": 3240000,
+ "ingredients": [
+  {
+   "tag": "c:storage_blocks/uranium"
+  },
+  {
+   "tag": "c:storage_blocks/uranium"
+  },
+  {
+   "tag": "c:storage_blocks/uranium"
+  },
+  {
+   "tag": "c:storage_blocks/uranium"
+  },
+  {
+   "tag": "c:storage_blocks/uranium"
+  },
+  {
+   "tag": "c:storage_blocks/uranium"
+  }
+ ],
+ "result": {
+  "id": "powah:uraninite_block",
+  "count": 6
+ }
+}

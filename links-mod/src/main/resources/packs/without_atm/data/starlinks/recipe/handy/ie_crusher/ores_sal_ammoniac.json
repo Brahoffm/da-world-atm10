@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "theurgy"
+  }
+ ],
+ "type": "immersiveengineering:crusher",
+ "input": {
+  "tag": "c:ores/sal_ammoniac"
+ },
+ "result": {
+  "id": "theurgy:sal_ammoniac_crystal",
+  "count": 3
+ },
+ "secondaries": [],
+ "energy": 3200
+}

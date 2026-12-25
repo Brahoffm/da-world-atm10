@@ -1,0 +1,11 @@
+{
+ "values": [
+  "#c:wires/copper",
+  "#c:wires/electrum",
+  "#c:wires/aluminum",
+  "#c:wires/gold",
+  "#c:wires/iron",
+  "#c:wires/lead",
+  "#c:wires/steel"
+ ]
+}

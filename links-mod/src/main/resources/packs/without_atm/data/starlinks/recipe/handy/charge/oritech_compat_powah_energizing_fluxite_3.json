@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "powah"
+  }
+ ],
+ "type": "powah:energizing",
+ "energy": 36000,
+ "ingredients": [
+  {
+   "tag": "c:gems/amethyst"
+  },
+  {
+   "tag": "c:gems/amethyst"
+  },
+  {
+   "tag": "c:gems/amethyst"
+  }
+ ],
+ "result": {
+  "id": "oritech:fluxite",
+  "count": 3
+ }
+}

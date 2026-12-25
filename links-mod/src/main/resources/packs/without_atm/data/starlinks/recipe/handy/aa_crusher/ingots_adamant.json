@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ingots/adamant"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "oritech:adamant_dust",
+    "count": 1
+   }
+  }
+ ]
+}

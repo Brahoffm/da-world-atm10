@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ad_astra"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  }
+ ],
+ "type": "immersiveengineering:crusher",
+ "input": {
+  "tag": "c:ores/calorite"
+ },
+ "result": {
+  "id": "ad_astra:raw_calorite",
+  "count": 2
+ },
+ "secondaries": [],
+ "energy": 3200
+}

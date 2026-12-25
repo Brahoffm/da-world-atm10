@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "stellarores"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/sapphire"
+  }
+ ],
+ "results": [
+  {
+   "id": "stellarores:sapphire",
+   "count": 3
+  }
+ ],
+ "time": 100
+}

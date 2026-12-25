@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "stellarores"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ingots/enderium"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "stellarores:enderium_dust",
+    "count": 1
+   }
+  }
+ ]
+}

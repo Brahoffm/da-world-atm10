@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ores/bort"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "silentgear:bort",
+    "count": 3
+   }
+  }
+ ]
+}

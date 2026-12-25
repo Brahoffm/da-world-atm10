@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "productivetrees"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "productivetrees:slimy_delight_sapling"
+  },
+  {
+   "item": "mysticalagriculture:wood_essence"
+  },
+  {
+   "item": "mysticalagriculture:wood_essence"
+  }
+ ],
+ "result": {
+  "id": "productivetrees:slimy_delight_log",
+  "count": 8
+ }
+}

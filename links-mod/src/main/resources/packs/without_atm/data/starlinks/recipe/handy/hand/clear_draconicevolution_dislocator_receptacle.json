@@ -1,0 +1,19 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "draconicevolution"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "draconicevolution:dislocator_receptacle"
+  }
+ ],
+ "result": {
+  "id": "draconicevolution:dislocator_receptacle",
+  "count": 1
+ }
+}

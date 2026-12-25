@@ -1,0 +1,13 @@
+{
+ "values": [
+  "starlinks:copper_wire",
+  {
+   "id": "modern_industrialization:copper_wire",
+   "required": false
+  },
+  {
+   "id": "theurgy:copper_wire",
+   "required": false
+  }
+ ]
+}

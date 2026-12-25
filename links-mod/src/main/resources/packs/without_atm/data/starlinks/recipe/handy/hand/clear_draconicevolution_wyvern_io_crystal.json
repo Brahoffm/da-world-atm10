@@ -1,0 +1,19 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "draconicevolution"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "draconicevolution:wyvern_io_crystal"
+  }
+ ],
+ "result": {
+  "id": "draconicevolution:wyvern_io_crystal",
+  "count": 1
+ }
+}

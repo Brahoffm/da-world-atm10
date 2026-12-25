@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "eternal_starlight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  }
+ ],
+ "type": "mekanism:sawing",
+ "input": {
+  "tag": "eternal_starlight:scarlet_logs",
+  "count": 1
+ },
+ "main_output": {
+  "id": "eternal_starlight:scarlet_planks",
+  "count": 6
+ },
+ "secondary_output": {
+  "id": "starlinks:sawdust",
+  "count": 1
+ },
+ "secondary_chance": 0.25
+}

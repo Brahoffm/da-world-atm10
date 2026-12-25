@@ -4,6 +4,7 @@ Run `python tools/recipe_audit.py scan` first. Needs NEXT_PACK (the next-pack fo
 import sys,os,json,re,shutil,collections
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+'/../tools')
 from recipe_audit import *
+sys.path.insert(0,H); from handy import handy
 OUTD=H+'/src/main/resources/packs/without_atm/data/'
 def I(x):
     if isinstance(x,(list,dict)): return x
@@ -100,17 +101,16 @@ def hand(R):
 LESS={'pamhc2foodcore:vinegaritem_x1_vinegar_ingredients','pamhc2foodcore:cookingoilitem_x2_vegetables','pamhc2foodcore:flour_x1_flour_plants','pamhc2foodextended:mixedsaladitem','pamhc2foodcore:p8juiceitem'}   # these take almost anything, so they give way
 
 def unify(w,cfg):
-    A=json.load(open(cfg,encoding='utf-8')); ig=set(A['ignored_items']); U={}; pats=[re.compile('^'+re.sub(r'\\\{\w+\\\}','[a-z0-9_]+',re.escape(t))+'$') for t in A['tags'] if '/ores/' not in t and 'c:ores' not in t]
-    for t in list(w.T):
-        if any(p.match(t) for p in pats):
-            its=[i for i in w.tag(t) if i not in ig]
-            best=next((i for m in A['mod_priorities'] for i in sorted(its) if i.split(':')[0]==m),None)
-            if best and len(its)>1: U.update({i:best for i in its})
+    """which version of a part Almost Unified makes every recipe give, by our own settings (parts.py)"""
+    A=json.load(open(cfg+'unification/materials.json',encoding='utf-8')); ms=json.load(open(cfg+'placeholders.json',encoding='utf-8'))['material']; ig=set(A['ignored_items']); U={}
+    for t in {t.replace('{material}',m) for t in A['tags'] for m in ms if '/ores/' not in t and 'c:ores' not in t}:
+        its=[i for i in w.tag(t) if i not in ig]; best=next((i for m in A['mod_priorities'] for i in sorted(its) if i.split(':')[0]==m),None)
+        if best and len(its)>1: U.update({i:best for i in its})
     return U
 MAY=re.compile('utilitarian:utility/redying/|pamhc2foodextended:sprinklescupcakeitem')   # a pane that already has the colour needs no dye
 def main():
-    w=World([os.environ['STELLAR']]); R=w.after; U=unify(w,os.environ['NEXT_PACK']+'/config/almostunified/unification/materials.json')
-    G={k:r for k,r in R.items() if grid(w,r)}; F=hand(R); short={}
+    w=World([os.environ['STELLAR'],H+'/src/main/resources/data']); R=w.after; U=unify(w,H+'/pack-config/almostunified/')
+    G={k:r for k,r in R.items() if grid(w,r)}; F=hand(R); more=handy(w,U,G); HAND={k for k in more if grid(w,more[k])}; F.update({k:more[k] for k in HAND}); short={}
     unknown=[k for k in F if not k.startswith('starlinks:') and k not in w.jar]; print('overrides of recipes no mod has:',unknown)
     tags={}
     def world():
@@ -127,10 +127,12 @@ def main():
         return bool(new)
     def wide(a,b):  # what a takes and b doesn't have to leave to a
         A=[x for x in grid(w,X[a])[1] if x]; B=[x for x in grid(w,X[b])[1] if x]; return A,B
-    less('pamhc2foodextended:mixedsaladitem',w.tag('c:crops/lettuce')); C=None
+    less('pamhc2foodextended:mixedsaladitem',w.tag('c:crops/lettuce')); C=None; gone=[]
     for turn in range(6):
         X=world(); C=clashes(w,X) if C is None else clashes(w,X,{k for p in C for k in p}); left=[]; did=0
-        for a,b in sorted(C):
+        for x in sorted({x for p in C for x in p if x in HAND and x in F}):   # a handy one never gets in the way of a real recipe
+            if any(x in p and not(p[0] in HAND and p[1] in HAND and x==p[0]) for p in C): F.pop(x); more.pop(x); gone.append((x[18:],next(z for p in C if x in p for z in p if z!=x))); did+=1
+        for a,b in sorted(p for p in C if all(x in F or x in G for x in p)):
             best=None
             for k,z in((a,b),(b,a)):
                 A,B=wide(k,z); narrow=set().union(*(y for y in B if any(x>y for x in A)))-set().union(*(y for y in B if any(x==y for x in A)))
@@ -146,13 +148,14 @@ def main():
         if not did: break
     left=sorted(clashes(w,world())); print('whole pack once more:',len(left),'clashes')
     for a,b in left[:60]: print('  LEFT',a,'|',b)
+    print(len(gone),'handy ones left out, their grid was taken:',sorted(gone)[:60]); F.update(more)
     # ---- write
     shutil.rmtree(os.path.dirname(OUTD.rstrip('/')),ignore_errors=True)
     def save(p,o): os.makedirs(os.path.dirname(OUTD+p),exist_ok=True); open(OUTD+p,'w',encoding='utf-8',newline='\n').write(json.dumps(o,indent=1)+'\n')
     for k,r in sorted(F.items()):
         n,p=k.split(':'); r=json.loads(json.dumps(r))
         if r!=OFF:
-            m=sorted({x.split(':')[0] for x in re.findall(r'"(?:id|item)": "([^"]+)"',json.dumps(r))}-{'minecraft','c','starlinks'}); r.pop('neoforge:conditions',None)
+            m=sorted(({x.split(':')[0] for x in re.findall(r'"(?:id|item)": "([^"]+)"',json.dumps(r))}|{x.split(':')[0] for x in [r.get('type','')]+re.findall(r'"(?:fluid|chemical|items|block)": "([^"]+)"',json.dumps(r)) if ':' in x}|{x for x in re.findall(r'"tag": "([^":]+):',json.dumps(r))})-{'minecraft','c','starlinks','neoforge','crafting_shaped'}); r.pop('neoforge:conditions',None)
             if m: r={'neoforge:conditions':[{'type':'neoforge:mod_loaded','modid':x} for x in m],**r}
         else: r={'neoforge:conditions':[{'type':'neoforge:false'}],**{a:b for a,b in r.items() if a!='neoforge:conditions'}}
         save(f'{n}/recipe/{p}.json',r)

@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "pamhc2crops"
+  }
+ ],
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "pamhc2crops:okraseeditem"
+ },
+ "soil": {
+  "item": "minecraft:dirt"
+ },
+ "time": 800,
+ "render": {
+  "type": "immersiveengineering:crop",
+  "block": "pamhc2crops:pamokracrop"
+ },
+ "results": [
+  {
+   "id": "pamhc2crops:okraitem",
+   "count": 2
+  },
+  {
+   "output": {
+    "id": "pamhc2crops:okraseeditem"
+   },
+   "chance": 0.25
+  }
+ ]
+}

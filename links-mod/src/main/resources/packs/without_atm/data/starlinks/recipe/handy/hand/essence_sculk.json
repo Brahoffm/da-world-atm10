@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "mysticalagriculture:sculk_essence"
+  },
+  {
+   "item": "minecraft:echo_shard"
+  }
+ ],
+ "result": {
+  "id": "minecraft:sculk",
+  "count": 4
+ }
+}

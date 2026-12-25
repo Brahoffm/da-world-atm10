@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ingots/duratium"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "oritech:duratium_dust",
+   "count": 1
+  }
+ ]
+}

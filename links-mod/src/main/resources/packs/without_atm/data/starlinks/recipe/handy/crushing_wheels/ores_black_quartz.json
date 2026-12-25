@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/black_quartz"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "actuallyadditions:black_quartz",
+   "count": 3
+  }
+ ]
+}

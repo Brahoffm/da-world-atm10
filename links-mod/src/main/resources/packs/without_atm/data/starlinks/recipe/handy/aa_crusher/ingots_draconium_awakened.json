@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "draconicevolution"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ingots/draconium_awakened"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "draconicevolution:awakened_draconium_dust",
+    "count": 1
+   }
+  }
+ ]
+}

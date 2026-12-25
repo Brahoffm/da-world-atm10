@@ -1,0 +1,19 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "envirocore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "envirocore:laser_lens_holder"
+  }
+ ],
+ "result": {
+  "id": "envirocore:laser_lens_holder",
+  "count": 1
+ }
+}

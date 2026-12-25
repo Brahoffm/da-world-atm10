@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "iceandfire"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "silentgear:salvaging",
+ "ingredient": {
+  "item": "iceandfire:copper_axe"
+ },
+ "results": [
+  {
+   "id": "minecraft:copper_ingot",
+   "count": 3
+  },
+  {
+   "id": "minecraft:stick",
+   "count": 2
+  }
+ ]
+}

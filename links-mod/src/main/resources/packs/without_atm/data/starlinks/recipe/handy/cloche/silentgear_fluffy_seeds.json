@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "silentgear:fluffy_seeds"
+ },
+ "soil": {
+  "item": "minecraft:dirt"
+ },
+ "time": 800,
+ "render": {
+  "type": "immersiveengineering:crop",
+  "block": "silentgear:fluffy_plant"
+ },
+ "results": [
+  {
+   "id": "silentgear:fluffy_puff",
+   "count": 2
+  },
+  {
+   "output": {
+    "id": "silentgear:fluffy_seeds"
+   },
+   "chance": 0.25
+  }
+ ]
+}

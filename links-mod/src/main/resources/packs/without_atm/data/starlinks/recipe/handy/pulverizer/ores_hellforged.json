@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "neovitae"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/hellforged"
+  }
+ ],
+ "results": [
+  {
+   "id": "neovitae:raw_demonite",
+   "count": 2
+  }
+ ],
+ "time": 100
+}

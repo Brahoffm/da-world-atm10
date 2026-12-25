@@ -22,7 +22,7 @@ public final class StarLinks {
     private static final String OLD = "allthetweaks";       // while this one is there, so are the old scripts
     private static final Logger LOG = LogUtils.getLogger();
 
-    public StarLinks(IEventBus bus) { bus.addListener(StarLinks::packs); }
+    public StarLinks(IEventBus bus) { Parts.init(bus); bus.addListener(StarLinks::packs); }
 
     private static void packs(AddPackFindersEvent e) {
         if (e.getPackType() != PackType.SERVER_DATA) return;

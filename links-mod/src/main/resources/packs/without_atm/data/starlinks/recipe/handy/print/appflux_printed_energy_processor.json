@@ -1,0 +1,32 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "appflux"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "modern_industrialization:packer",
+ "eu": 8,
+ "duration": 200,
+ "item_inputs": [
+  {
+   "item": "appflux:charged_redstone",
+   "amount": 1
+  },
+  {
+   "item": "appflux:energy_processor_press",
+   "amount": 1,
+   "probability": 0.0
+  }
+ ],
+ "item_outputs": [
+  {
+   "item": "appflux:printed_energy_processor",
+   "amount": 1
+  }
+ ]
+}

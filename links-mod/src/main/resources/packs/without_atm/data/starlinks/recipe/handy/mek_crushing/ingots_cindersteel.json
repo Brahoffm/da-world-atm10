@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  }
+ ],
+ "type": "mekanism:crushing",
+ "input": {
+  "tag": "c:ingots/cindersteel",
+  "count": 1
+ },
+ "output": {
+  "id": "ironstar:cindersteel_dust",
+  "count": 1
+ }
+}

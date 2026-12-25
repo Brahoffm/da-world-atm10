@@ -1,0 +1,18 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "farmingforblockheads"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "herbsandharvest"
+  }
+ ],
+ "type": "farmingforblockheads:market",
+ "category": "farmingforblockheads:seeds",
+ "preset": "minecraft:seeds",
+ "result": {
+  "item": "herbsandharvest:blueberry_seeds"
+ }
+}

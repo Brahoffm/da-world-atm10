@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "neovitae"
+  }
+ ],
+ "type": "immersiveengineering:crusher",
+ "input": {
+  "tag": "c:ores/hellforged"
+ },
+ "result": {
+  "id": "neovitae:raw_demonite",
+  "count": 2
+ },
+ "secondaries": [],
+ "energy": 3200
+}

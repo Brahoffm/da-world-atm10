@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "aquaculture"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "silentgear:salvaging",
+ "ingredient": {
+  "item": "aquaculture:neptunium_fillet_knife"
+ },
+ "results": [
+  {
+   "id": "aquaculture:neptunium_ingot",
+   "count": 2
+  },
+  {
+   "id": "minecraft:stick",
+   "count": 1
+  }
+ ]
+}

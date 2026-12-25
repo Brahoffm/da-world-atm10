@@ -82,7 +82,7 @@ class World:
                 o=json.load(open(p,encoding='utf-8'))
                 if m[2]=='recipe': w.jar[f'{m[1]}:{m[3]}']=o; w.mods.add(m[1])
                 else: w.T[f'{m[1]}:{m[3]}']+=[v if isinstance(v,str) else v['id'] for v in o['values']]
-        w.mods|={'minecraft','neoforge','c'}; w._t={}
+        w.mods|={'minecraft','neoforge','c','starlinks'}; w._t={}
         w.after={k:v for k,v in w.jar.items() if k.split(':')[0] not in ATM and w.on(k,v)}
         w.made=0
         for d in D:   # written by the mods while the game starts, so not in any jar

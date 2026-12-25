@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "powah"
+  }
+ ],
+ "type": "modern_industrialization:macerator",
+ "eu": 2,
+ "duration": 200,
+ "item_inputs": [
+  {
+   "tag": "c:ores/uraninite",
+   "amount": 1
+  }
+ ],
+ "item_outputs": [
+  {
+   "item": "powah:uraninite_raw",
+   "amount": 2
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "eternal_starlight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  }
+ ],
+ "type": "occultism:crushing",
+ "ingredient": {
+  "tag": "c:ores/deepsilver"
+ },
+ "result": {
+  "type": "occultism:item",
+  "id": "eternal_starlight:raw_deepsilver",
+  "count": 2
+ }
+}

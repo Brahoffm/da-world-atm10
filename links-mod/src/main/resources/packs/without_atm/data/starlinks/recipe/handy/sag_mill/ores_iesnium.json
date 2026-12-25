@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "input": {
+  "tag": "c:ores/iesnium"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "occultism:raw_iesnium",
+    "count": 2
+   }
+  }
+ ],
+ "energy": 2400
+}

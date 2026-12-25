@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgems"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ores/opal"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "silentgems:opal",
+    "count": 3
+   }
+  }
+ ]
+}

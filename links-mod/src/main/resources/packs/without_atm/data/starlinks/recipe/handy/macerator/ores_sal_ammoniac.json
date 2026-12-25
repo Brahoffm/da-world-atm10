@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "theurgy"
+  }
+ ],
+ "type": "modern_industrialization:macerator",
+ "eu": 2,
+ "duration": 200,
+ "item_inputs": [
+  {
+   "tag": "c:ores/sal_ammoniac",
+   "amount": 1
+  }
+ ],
+ "item_outputs": [
+  {
+   "item": "theurgy:sal_ammoniac_crystal",
+   "amount": 3
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "mysticalagriculture:glowstone_essence"
+  },
+  {
+   "item": "mysticalagriculture:slime_essence"
+  },
+  {
+   "item": "minecraft:green_dye"
+  }
+ ],
+ "result": {
+  "id": "minecraft:verdant_froglight",
+  "count": 4
+ }
+}

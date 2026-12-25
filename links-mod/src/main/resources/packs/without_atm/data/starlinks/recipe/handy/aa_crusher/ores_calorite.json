@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ad_astra"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ores/calorite"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "ad_astra:raw_calorite",
+    "count": 2
+   }
+  }
+ ]
+}

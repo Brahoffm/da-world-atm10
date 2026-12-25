@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "mekanism:crushing",
+ "input": {
+  "tag": "c:ingots/azure_silver",
+  "count": 1
+ },
+ "output": {
+  "id": "silentgear:azure_silver_dust",
+  "count": 1
+ }
+}

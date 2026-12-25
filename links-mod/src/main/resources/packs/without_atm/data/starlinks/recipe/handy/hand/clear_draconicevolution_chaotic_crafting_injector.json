@@ -1,0 +1,19 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "draconicevolution"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "draconicevolution:chaotic_crafting_injector"
+  }
+ ],
+ "result": {
+  "id": "draconicevolution:chaotic_crafting_injector",
+  "count": 1
+ }
+}

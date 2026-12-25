@@ -1,0 +1,23 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extradisks"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "extrastorage"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "extrastorage:storagepart_1024k"
+  }
+ ],
+ "result": {
+  "id": "extradisks:1024k_item_storage_part",
+  "count": 1
+ }
+}

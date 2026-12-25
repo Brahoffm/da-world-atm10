@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "evilcraft"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  }
+ ],
+ "type": "mekanism:crushing",
+ "input": {
+  "tag": "c:gems/dark_gem",
+  "count": 1
+ },
+ "output": {
+  "id": "evilcraft:dark_gem_crushed",
+  "count": 1
+ }
+}

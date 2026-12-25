@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:gems/amethyst"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "occultism:amethyst_dust",
+    "count": 1
+   }
+  }
+ ]
+}

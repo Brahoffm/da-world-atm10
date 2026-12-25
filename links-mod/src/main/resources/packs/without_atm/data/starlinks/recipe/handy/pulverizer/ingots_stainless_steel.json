@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ingots/stainless_steel"
+  }
+ ],
+ "results": [
+  {
+   "id": "modern_industrialization:stainless_steel_dust",
+   "count": 1
+  }
+ ],
+ "time": 100
+}

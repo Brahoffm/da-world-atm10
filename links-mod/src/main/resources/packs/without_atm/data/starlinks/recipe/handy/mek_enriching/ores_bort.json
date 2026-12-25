@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "mekanism:enriching",
+ "input": {
+  "tag": "c:ores/bort",
+  "count": 1
+ },
+ "output": {
+  "id": "silentgear:bort",
+  "count": 3
+ }
+}

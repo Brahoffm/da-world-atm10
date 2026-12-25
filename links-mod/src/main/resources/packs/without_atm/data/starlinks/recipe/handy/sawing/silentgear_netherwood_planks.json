@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "mekanism:sawing",
+ "input": {
+  "tag": "silentgear:netherwood_logs",
+  "count": 1
+ },
+ "main_output": {
+  "id": "silentgear:netherwood_planks",
+  "count": 6
+ },
+ "secondary_output": {
+  "id": "starlinks:sawdust",
+  "count": 1
+ },
+ "secondary_chance": 0.25
+}

@@ -1,0 +1,39 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ae2"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "megacells"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "modern_industrialization:assembler",
+ "eu": 8,
+ "duration": 200,
+ "item_inputs": [
+  {
+   "item": "megacells:printed_accumulation_processor",
+   "amount": 1
+  },
+  {
+   "tag": "c:dusts/fluix",
+   "amount": 1
+  },
+  {
+   "item": "ae2:printed_silicon",
+   "amount": 1
+  }
+ ],
+ "item_outputs": [
+  {
+   "item": "megacells:accumulation_processor",
+   "amount": 1
+  }
+ ]
+}

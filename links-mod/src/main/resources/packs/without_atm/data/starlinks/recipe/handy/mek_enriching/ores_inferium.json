@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "mekanism:enriching",
+ "input": {
+  "tag": "c:ores/inferium",
+  "count": 1
+ },
+ "output": {
+  "id": "mysticalagriculture:inferium_gemstone",
+  "count": 3
+ }
+}

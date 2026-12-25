@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "undergarden"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "input": {
+  "tag": "c:ores/cloggrum"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "undergarden:raw_cloggrum",
+    "count": 2
+   }
+  }
+ ],
+ "energy": 2400
+}

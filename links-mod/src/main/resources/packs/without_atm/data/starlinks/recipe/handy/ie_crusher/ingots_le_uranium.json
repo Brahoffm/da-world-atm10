@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "immersiveengineering:crusher",
+ "input": {
+  "tag": "c:ingots/le_uranium"
+ },
+ "result": {
+  "id": "modern_industrialization:le_uranium_dust",
+  "count": 1
+ },
+ "secondaries": [],
+ "energy": 3200
+}

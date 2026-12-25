@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "forbidden_arcanus"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:gems/arcane_crystal"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "forbidden_arcanus:arcane_crystal_dust",
+   "count": 1
+  }
+ ]
+}

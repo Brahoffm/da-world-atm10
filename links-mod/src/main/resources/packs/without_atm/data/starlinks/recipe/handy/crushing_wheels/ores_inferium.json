@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/inferium"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "mysticalagriculture:inferium_gemstone",
+   "count": 3
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "biomeswevegone"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "productivetrees"
+  }
+ ],
+ "type": "productivetrees:sawmill",
+ "input": {
+  "tag": "biomeswevegone:maple_logs"
+ },
+ "output": {
+  "id": "biomeswevegone:maple_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "starlinks:sawdust",
+  "count": 2
+ },
+ "tertiary": {}
+}

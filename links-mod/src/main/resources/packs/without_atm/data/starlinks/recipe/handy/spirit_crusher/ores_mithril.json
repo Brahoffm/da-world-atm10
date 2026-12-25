@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_spellbooks"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  }
+ ],
+ "type": "occultism:crushing",
+ "ingredient": {
+  "tag": "c:ores/mithril"
+ },
+ "result": {
+  "type": "occultism:item",
+  "id": "irons_spellbooks:raw_mithril",
+  "count": 2
+ }
+}

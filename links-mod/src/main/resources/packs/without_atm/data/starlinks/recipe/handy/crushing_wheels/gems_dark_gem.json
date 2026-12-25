@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "evilcraft"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:gems/dark_gem"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "evilcraft:dark_gem_crushed",
+   "count": 1
+  }
+ ]
+}

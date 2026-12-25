@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "eternal_starlight"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/starcore"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "eternal_starlight:starcore",
+   "count": 3
+  }
+ ]
+}

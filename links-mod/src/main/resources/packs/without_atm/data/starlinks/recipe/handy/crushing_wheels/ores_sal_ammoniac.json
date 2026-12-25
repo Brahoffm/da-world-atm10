@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "theurgy"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/sal_ammoniac"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "theurgy:sal_ammoniac_crystal",
+   "count": 3
+  }
+ ]
+}

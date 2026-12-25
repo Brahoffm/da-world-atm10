@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "mysticalagriculture:nature_essence"
+  },
+  {
+   "item": "mysticalagriculture:nether_essence"
+  },
+  {
+   "item": "minecraft:warped_fungus"
+  }
+ ],
+ "result": {
+  "id": "minecraft:twisting_vines",
+  "count": 8
+ }
+}

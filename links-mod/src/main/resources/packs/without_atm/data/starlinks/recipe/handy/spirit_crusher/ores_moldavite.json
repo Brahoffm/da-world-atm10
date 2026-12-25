@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgems"
+  }
+ ],
+ "type": "occultism:crushing",
+ "ingredient": {
+  "tag": "c:ores/moldavite"
+ },
+ "result": {
+  "type": "occultism:item",
+  "id": "silentgems:moldavite",
+  "count": 3
+ }
+}

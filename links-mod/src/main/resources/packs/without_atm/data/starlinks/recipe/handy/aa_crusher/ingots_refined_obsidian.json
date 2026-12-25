@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ingots/refined_obsidian"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "mekanism:dust_refined_obsidian",
+    "count": 1
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "ppp",
+  "pwp",
+  "ppp"
+ ],
+ "key": {
+  "p": {
+   "item": "minecraft:light_gray_concrete_powder"
+  },
+  "w": {
+   "item": "minecraft:water_bucket"
+  }
+ },
+ "result": {
+  "id": "minecraft:light_gray_concrete",
+  "count": 8
+ }
+}

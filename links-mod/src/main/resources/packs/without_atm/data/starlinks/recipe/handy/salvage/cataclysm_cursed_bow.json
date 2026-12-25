@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "cataclysm"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "silentgear:salvaging",
+ "ingredient": {
+  "item": "cataclysm:cursed_bow"
+ },
+ "results": [
+  {
+   "id": "minecraft:string",
+   "count": 3
+  },
+  {
+   "id": "cataclysm:cursium_ingot",
+   "count": 2
+  },
+  {
+   "id": "cataclysm:black_steel_ingot",
+   "count": 1
+  }
+ ]
+}

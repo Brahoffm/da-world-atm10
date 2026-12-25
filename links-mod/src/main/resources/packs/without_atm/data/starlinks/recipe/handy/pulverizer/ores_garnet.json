@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "irons_jewelry"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/garnet"
+  }
+ ],
+ "results": [
+  {
+   "id": "irons_jewelry:garnet",
+   "count": 3
+  }
+ ],
+ "time": 100
+}

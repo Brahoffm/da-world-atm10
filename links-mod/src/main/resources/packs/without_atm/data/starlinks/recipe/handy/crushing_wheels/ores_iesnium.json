@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/iesnium"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "occultism:raw_iesnium",
+   "count": 2
+  }
+ ]
+}

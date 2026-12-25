@@ -1,0 +1,9 @@
+{
+ "values": [
+  "starlinks:electrum_wire",
+  {
+   "id": "modern_industrialization:electrum_wire",
+   "required": false
+  }
+ ]
+}

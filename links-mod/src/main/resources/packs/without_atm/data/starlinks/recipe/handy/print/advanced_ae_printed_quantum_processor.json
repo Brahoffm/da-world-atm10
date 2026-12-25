@@ -1,0 +1,32 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "advanced_ae"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "modern_industrialization:packer",
+ "eu": 8,
+ "duration": 200,
+ "item_inputs": [
+  {
+   "item": "advanced_ae:quantum_alloy",
+   "amount": 1
+  },
+  {
+   "item": "advanced_ae:quantum_processor_press",
+   "amount": 1,
+   "probability": 0.0
+  }
+ ],
+ "item_outputs": [
+  {
+   "item": "advanced_ae:printed_quantum_processor",
+   "amount": 1
+  }
+ ]
+}

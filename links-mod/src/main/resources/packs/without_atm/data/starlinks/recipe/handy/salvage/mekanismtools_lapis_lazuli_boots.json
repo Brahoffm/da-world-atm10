@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanismtools"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "silentgear:salvaging",
+ "ingredient": {
+  "item": "mekanismtools:lapis_lazuli_boots"
+ },
+ "results": [
+  {
+   "id": "minecraft:lapis_lazuli",
+   "count": 4
+  }
+ ]
+}

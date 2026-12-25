@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ad_astra"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ores/calorite"
+  }
+ ],
+ "results": [
+  {
+   "id": "ad_astra:raw_calorite",
+   "count": 2
+  }
+ ],
+ "time": 100
+}

@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:gems/redstone"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "minecraft:redstone",
+   "count": 1
+  }
+ ]
+}

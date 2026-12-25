@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "input": {
+  "tag": "c:ingots/blaze_gold"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "silentgear:blaze_gold_dust",
+    "count": 1
+   }
+  }
+ ],
+ "energy": 2400,
+ "bonus": "none"
+}

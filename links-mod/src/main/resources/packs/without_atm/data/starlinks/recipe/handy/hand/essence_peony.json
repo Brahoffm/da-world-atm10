@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "mysticalagriculture:nature_essence"
+  },
+  {
+   "item": "mysticalagriculture:dye_essence"
+  },
+  {
+   "item": "minecraft:pink_tulip"
+  }
+ ],
+ "result": {
+  "id": "minecraft:peony",
+  "count": 2
+ }
+}

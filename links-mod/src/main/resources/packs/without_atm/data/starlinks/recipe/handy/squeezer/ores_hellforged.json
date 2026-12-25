@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "integrateddynamics"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "neovitae"
+  }
+ ],
+ "type": "integrateddynamics:mechanical_squeezer",
+ "input_item": {
+  "tag": "c:ores/hellforged"
+ },
+ "output_items": [
+  {
+   "item": {
+    "id": "neovitae:raw_demonite",
+    "count": 2
+   }
+  }
+ ],
+ "duration": 40
+}

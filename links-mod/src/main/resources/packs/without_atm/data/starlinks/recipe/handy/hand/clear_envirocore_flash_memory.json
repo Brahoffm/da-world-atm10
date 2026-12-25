@@ -1,0 +1,19 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "envirocore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "envirocore:flash_memory"
+  }
+ ],
+ "result": {
+  "id": "envirocore:flash_memory",
+  "count": 1
+ }
+}

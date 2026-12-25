@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "pamhc2crops"
+  }
+ ],
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "pamhc2crops:guaranaseeditem"
+ },
+ "soil": {
+  "item": "minecraft:dirt"
+ },
+ "time": 800,
+ "render": {
+  "type": "immersiveengineering:crop",
+  "block": "pamhc2crops:pamguaranacrop"
+ },
+ "results": [
+  {
+   "id": "pamhc2crops:guaranaitem",
+   "count": 2
+  },
+  {
+   "output": {
+    "id": "pamhc2crops:guaranaseeditem"
+   },
+   "chance": 0.25
+  }
+ ]
+}

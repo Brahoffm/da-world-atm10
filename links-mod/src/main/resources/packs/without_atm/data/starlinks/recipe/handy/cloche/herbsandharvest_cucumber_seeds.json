@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "herbsandharvest"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  }
+ ],
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "herbsandharvest:cucumber_seeds"
+ },
+ "soil": {
+  "item": "minecraft:dirt"
+ },
+ "time": 800,
+ "render": {
+  "type": "immersiveengineering:crop",
+  "block": "herbsandharvest:cucumber_crop"
+ },
+ "results": [
+  {
+   "id": "herbsandharvest:cucumber",
+   "count": 2
+  },
+  {
+   "output": {
+    "id": "herbsandharvest:cucumber_seeds"
+   },
+   "chance": 0.25
+  }
+ ]
+}

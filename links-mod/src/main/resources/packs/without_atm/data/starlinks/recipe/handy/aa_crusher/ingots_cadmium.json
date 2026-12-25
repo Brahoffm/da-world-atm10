@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ingots/cadmium"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "modern_industrialization:cadmium_dust",
+    "count": 1
+   }
+  }
+ ]
+}

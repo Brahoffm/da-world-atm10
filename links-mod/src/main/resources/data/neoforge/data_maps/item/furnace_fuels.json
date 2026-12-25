@@ -1,0 +1,19 @@
+{
+ "values": {
+  "starlinks:coal_dust": {
+   "burn_time": 1600
+  },
+  "starlinks:charcoal_dust": {
+   "burn_time": 1600
+  },
+  "starlinks:coke_dust": {
+   "burn_time": 3200
+  },
+  "starlinks:sawdust": {
+   "burn_time": 100
+  },
+  "starlinks:charcoal_block": {
+   "burn_time": 16000
+  }
+ }
+}

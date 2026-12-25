@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:gems/abyssite"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "ironstar:abyssite_dust",
+   "count": 1
+  }
+ ]
+}

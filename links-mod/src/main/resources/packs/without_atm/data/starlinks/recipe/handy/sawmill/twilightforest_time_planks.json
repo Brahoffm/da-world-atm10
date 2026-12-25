@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "productivetrees"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "twilightforest"
+  }
+ ],
+ "type": "productivetrees:sawmill",
+ "input": {
+  "tag": "twilightforest:timewood_logs"
+ },
+ "output": {
+  "id": "twilightforest:time_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "starlinks:sawdust",
+  "count": 2
+ },
+ "tertiary": {}
+}

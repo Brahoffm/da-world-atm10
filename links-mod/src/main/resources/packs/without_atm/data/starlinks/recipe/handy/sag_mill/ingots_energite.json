@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "input": {
+  "tag": "c:ingots/energite"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "oritech:energite_dust",
+    "count": 1
+   }
+  }
+ ],
+ "energy": 2400,
+ "bonus": "none"
+}

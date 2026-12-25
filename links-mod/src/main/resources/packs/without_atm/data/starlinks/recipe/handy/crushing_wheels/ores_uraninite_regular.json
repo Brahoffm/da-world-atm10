@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "powah"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ores/uraninite_regular"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "powah:uraninite_raw",
+   "count": 4
+  }
+ ]
+}

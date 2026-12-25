@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mysticalagriculture"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:acacia_sapling"
+  },
+  {
+   "item": "mysticalagriculture:wood_essence"
+  },
+  {
+   "item": "mysticalagriculture:wood_essence"
+  }
+ ],
+ "result": {
+  "id": "minecraft:acacia_log",
+  "count": 8
+ }
+}

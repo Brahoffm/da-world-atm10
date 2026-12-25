@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:pulverizer",
+ "ingredients": [
+  {
+   "tag": "c:ingots/rigsteel"
+  }
+ ],
+ "results": [
+  {
+   "id": "ironstar:rigsteel_dust",
+   "count": 1
+  }
+ ],
+ "time": 100
+}

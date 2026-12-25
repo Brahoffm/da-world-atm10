@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "input": {
+  "tag": "c:ores/beltium"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "ironstar:raw_beltium",
+    "count": 2
+   }
+  }
+ ],
+ "energy": 2400
+}

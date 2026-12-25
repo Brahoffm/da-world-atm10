@@ -1,0 +1,36 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "herbsandharvest"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "immersiveengineering"
+  }
+ ],
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "herbsandharvest:zucchini_seeds"
+ },
+ "soil": {
+  "item": "minecraft:dirt"
+ },
+ "time": 800,
+ "render": {
+  "type": "immersiveengineering:crop",
+  "block": "herbsandharvest:zucchini_crop"
+ },
+ "results": [
+  {
+   "id": "herbsandharvest:zucchini",
+   "count": 2
+  },
+  {
+   "output": {
+    "id": "herbsandharvest:zucchini_seeds"
+   },
+   "chance": 0.25
+  }
+ ]
+}

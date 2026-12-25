@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  }
+ ],
+ "type": "actuallyadditions:crushing",
+ "ingredient": {
+  "tag": "c:ingots/seepcopper"
+ },
+ "result": [
+  {
+   "result": {
+    "id": "ironstar:seepcopper_dust",
+    "count": 1
+   }
+  }
+ ]
+}

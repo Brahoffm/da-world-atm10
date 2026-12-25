@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "cataclysm"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "silentgear"
+  }
+ ],
+ "type": "silentgear:salvaging",
+ "ingredient": {
+  "item": "cataclysm:ancient_spear"
+ },
+ "results": [
+  {
+   "id": "cataclysm:ancient_metal_ingot",
+   "count": 4
+  }
+ ]
+}

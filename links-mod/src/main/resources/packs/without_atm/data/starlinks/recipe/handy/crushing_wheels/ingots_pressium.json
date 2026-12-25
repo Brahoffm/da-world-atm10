@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ironstar"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:ingots/pressium"
+  }
+ ],
+ "processing_time": 250,
+ "results": [
+  {
+   "id": "ironstar:pressium_dust",
+   "count": 1
+  }
+ ]
+}

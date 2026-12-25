@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "xxx",
+  "xxx",
+  "xxx"
+ ],
+ "key": {
+  "x": {
+   "tag": "c:silicon"
+  }
+ },
+ "result": {
+  "id": "starlinks:silicon_block",
+  "count": 1
+ }
+}

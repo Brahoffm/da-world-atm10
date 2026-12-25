@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "undergarden"
+  }
+ ],
+ "type": "occultism:crushing",
+ "ingredient": {
+  "tag": "c:ores/regalium"
+ },
+ "result": {
+  "type": "occultism:item",
+  "id": "undergarden:regalium_crystal",
+  "count": 3
+ }
+}

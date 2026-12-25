@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "starlinks:silicon_block"
+  }
+ ],
+ "result": {
+  "id": "starlinks:silicon",
+  "count": 9
+ }
+}
