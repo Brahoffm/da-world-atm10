@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "twilightforest:hollow_tree",
+   "required": false
+  },
+  {
+   "id": "twilightforest:swamp_hollow_tree",
+   "required": false
+  }
+ ]
+}

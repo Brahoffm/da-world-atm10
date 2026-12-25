@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "formationsnether:quartz_spikes",
+   "required": false
+  },
+  {
+   "id": "formationsnether:ore_shard",
+   "required": false
+  }
+ ]
+}

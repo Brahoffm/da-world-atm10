@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "undergarden:frostfields",
+   "required": false
+  },
+  {
+   "id": "undergarden:icy_sea",
+   "required": false
+  }
+ ]
+}

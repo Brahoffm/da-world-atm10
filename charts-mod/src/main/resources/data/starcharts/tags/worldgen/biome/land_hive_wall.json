@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "the_bumblezone:hive_wall",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:hive_pillar",
+   "required": false
+  }
+ ]
+}

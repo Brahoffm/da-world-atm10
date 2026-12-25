@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "regions_unexplored:poppy_fields",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rose_fields",
+   "required": false
+  }
+ ]
+}

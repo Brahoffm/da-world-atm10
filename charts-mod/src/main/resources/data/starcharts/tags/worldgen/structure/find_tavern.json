@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "explorify:tavern",
+   "required": false
+  },
+  {
+   "id": "mostructures:tavern",
+   "required": false
+  }
+ ]
+}

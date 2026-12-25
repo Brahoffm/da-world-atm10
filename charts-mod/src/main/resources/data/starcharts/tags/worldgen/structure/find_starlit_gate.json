@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "eternal_starlight:portal_ruins_cold",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:portal_ruins_common",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:portal_ruins_desert",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:portal_ruins_forest",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:portal_ruins_jungle",
+   "required": false
+  }
+ ]
+}

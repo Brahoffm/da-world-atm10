@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "twilightforest:small_hollow_hill",
+   "required": false
+  },
+  {
+   "id": "twilightforest:medium_hollow_hill",
+   "required": false
+  },
+  {
+   "id": "twilightforest:large_hollow_hill",
+   "required": false
+  }
+ ]
+}

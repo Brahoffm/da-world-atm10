@@ -1,0 +1,1056 @@
+{
+	progression_mode: "flexible"
+	autofocus_id: "3D6A4BA1AFA17D92"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "explore_worlds"
+	group: "1D4B5A6E983D3482"
+	icon: { id: "minecraft:ender_eye" }
+	id: "51D6C6C2101FE6C9"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "minecraft:ender_eye" }
+			id: "3D6A4BA1AFA17D92"
+			rewards: [
+				{ id: "3F6F52D59CB77EB0", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "366C365431020D75", type: "checkmark" }
+			]
+			x: 2.25d
+			y: -1.03d
+		}
+		{
+			dependencies: ["3D6A4BA1AFA17D92"]
+			icon: { id: "twilightforest:twilight_portal_miniature_structure" }
+			id: "3375DAA6C485152B"
+			rewards: [
+				{ id: "50DCB2CED966D9A5", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ dimension: "twilightforest:twilight_forest", id: "122420CD97063467", type: "dimension" }
+			]
+			x: -0.75d
+			y: -2.53d
+		}
+		{
+			dependencies: ["3375DAA6C485152B"]
+			icon: { id: "twilightforest:twilight_oak_sapling" }
+			id: "1B57B86E554100F8"
+			rewards: [
+				{ id: "7100F5169F64B715", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_under_the_evening_sky", id: "3BBE79613647F2C8", type: "biome" }
+			]
+			x: -8.25d
+			y: -4.12d
+		}
+		{
+			dependencies: ["3375DAA6C485152B"]
+			icon: { id: "twilightforest:firefly" }
+			id: "5ABB938B0A4D6783"
+			rewards: [
+				{ id: "367ACFFF8DEC2448", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "twilightforest:firefly_forest", id: "5111355601D9F539", type: "biome" }
+			]
+			x: -6.75d
+			y: -4.12d
+		}
+		{
+			dependencies: ["3375DAA6C485152B"]
+			icon: { id: "minecraft:brown_mushroom_block" }
+			id: "306C119D2A0DC52C"
+			rewards: [
+				{ id: "5EC2152C02B40373", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_mushroom_forest", id: "1DDD47F30330E22C", type: "biome" }
+			]
+			x: -5.25d
+			y: -4.12d
+		}
+		{
+			dependencies: ["3375DAA6C485152B"]
+			icon: { id: "twilightforest:rainbow_oak_sapling" }
+			id: "10A4B8B53AAE7941"
+			rewards: [
+				{ id: "13BD63634993CB1A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "twilightforest:enchanted_forest", id: "1E9AA8EB32FF5363", type: "biome" }
+			]
+			x: -7.5d
+			y: -5.43d
+		}
+		{
+			dependencies: ["3375DAA6C485152B"]
+			icon: { id: "minecraft:jack_o_lantern" }
+			id: "34B62FF8F83FCDB3"
+			rewards: [
+				{ id: "3D2505FC7A14FC35", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "twilightforest:spooky_forest", id: "757C84F887965C3C", type: "biome" }
+			]
+			x: -6.0d
+			y: -5.43d
+		}
+		{
+			dependencies: ["3375DAA6C485152B"]
+			icon: { id: "minecraft:glowstone_dust" }
+			id: "34B3C11814361E72"
+			rewards: [
+				{ id: "5D5C644CBAA019E8", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_hollow_hill", id: "38DB0AC05D1D301F", type: "structure" }
+			]
+			x: 1.5d
+			y: -4.12d
+		}
+		{
+			dependencies: ["34B3C11814361E72"]
+			icon: { id: "twilightforest:hollow_oak_sapling" }
+			id: "3B79A394415DA550"
+			rewards: [
+				{ id: "3A1D8540D4393F6C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_hollow_tree", id: "1FE89D9C43758500", type: "structure" }
+			]
+			x: -3.75d
+			y: -5.73d
+		}
+		{
+			dependencies: ["34B3C11814361E72"]
+			icon: { id: "twilightforest:hedge" }
+			id: "350619FEF0476FE5"
+			rewards: [
+				{ id: "3E76F405A38CE4DF", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:hedge_maze", id: "3CF9AA14FCD3B56F", type: "structure" }
+			]
+			x: -2.25d
+			y: -5.73d
+		}
+		{
+			dependencies: ["34B3C11814361E72"]
+			icon: { id: "twilightforest:quest_ram_trophy" }
+			id: "5B416B7C6918D923"
+			rewards: [
+				{ id: "360A201C3DBCDC34", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:quest_grove", id: "1FFACAC63220BDCD", type: "structure" }
+			]
+			x: -0.75d
+			y: -5.73d
+		}
+		{
+			dependencies: ["34B3C11814361E72"]
+			icon: { id: "twilightforest:naga_trophy" }
+			id: "3DB50323B5D3C321"
+			rewards: [
+				{ id: "569FCC3F420E2E9B", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "twilightforest:naga_courtyard", id: "7D57E76818327A19", type: "structure" }
+			]
+			x: 3.75d
+			y: -5.73d
+		}
+		{
+			dependencies: ["3DB50323B5D3C321"]
+			icon: { id: "twilightforest:lich_trophy" }
+			id: "1C2A69A066CD2617"
+			rewards: [
+				{ id: "11C407892259C0A8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:lich_tower", id: "3CEF6332E84AB655", type: "structure" }
+			]
+			x: 1.5d
+			y: -7.33d
+		}
+		{
+			dependencies: ["3DB50323B5D3C321"]
+			icon: { id: "twilightforest:minoshroom_trophy" }
+			id: "10BF84243A369A1F"
+			rewards: [
+				{ id: "3F4E3EC03BD89813", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:labyrinth", id: "5777CC8CBF5721C7", type: "structure" }
+			]
+			x: 3.0d
+			y: -7.33d
+		}
+		{
+			dependencies: ["3DB50323B5D3C321"]
+			icon: { id: "twilightforest:hydra_trophy" }
+			id: "1545F4DCE9F37635"
+			rewards: [
+				{ id: "10DC98F85BDE66F9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:hydra_lair", id: "303DFA698860AEA9", type: "structure" }
+			]
+			x: 4.5d
+			y: -7.33d
+		}
+		{
+			dependencies: ["3DB50323B5D3C321"]
+			icon: { id: "twilightforest:knight_phantom_trophy" }
+			id: "5F37E4BAD28A7A4E"
+			rewards: [
+				{ id: "1DAF9BF5FA6817C7", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:knight_stronghold", id: "769385347F90283E", type: "structure" }
+			]
+			x: 6.0d
+			y: -7.33d
+		}
+		{
+			dependencies: ["3DB50323B5D3C321"]
+			icon: { id: "twilightforest:ur_ghast_trophy" }
+			id: "32E00A7D4FF7B39B"
+			rewards: [
+				{ id: "376D129BF838B8C7", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:dark_tower", id: "3CB626A9AA0F13E9", type: "structure" }
+			]
+			x: 0.75d
+			y: -8.62d
+		}
+		{
+			dependencies: ["3DB50323B5D3C321"]
+			icon: { id: "twilightforest:alpha_yeti_trophy" }
+			id: "31133484F5B9A9BB"
+			rewards: [
+				{ id: "75A3A8DA5DCD0C90", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:yeti_cave", id: "33F78B417E5AAF5D", type: "structure" }
+			]
+			x: 2.25d
+			y: -8.62d
+		}
+		{
+			dependencies: ["3DB50323B5D3C321"]
+			icon: { id: "twilightforest:snow_queen_trophy" }
+			id: "542659FF5E1BD9D9"
+			rewards: [
+				{ id: "3A42F806ADADD6CA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:aurora_palace", id: "536CD5EFC2F8F3F1", type: "structure" }
+			]
+			x: 3.75d
+			y: -8.62d
+		}
+		{
+			dependencies: ["3DB50323B5D3C321"]
+			icon: { id: "twilightforest:uberous_soil" }
+			id: "7D1E5D0C451CC6EF"
+			rewards: [
+				{ id: "32C4722F4698FF50", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "twilightforest:troll_cave", id: "5E6215DCA248F443", type: "structure" }
+			]
+			x: 5.25d
+			y: -8.62d
+		}
+		{
+			dependencies: ["3DB50323B5D3C321"]
+			icon: { id: "twilightforest:castle_brick" }
+			id: "36473F1EDB86B536"
+			rewards: [
+				{ count: 16, id: "124C229AE10A4448", item: { count: 1, id: "minecraft:glow_berries" }, type: "item" }
+				{ id: "3BC127903308AB4B", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "twilightforest:final_castle", id: "51B53081C9B28298", type: "structure" }
+			]
+			x: 6.75d
+			y: -8.62d
+		}
+		{
+			dependencies: ["3D6A4BA1AFA17D92"]
+			icon: { id: "minecraft:glowstone" }
+			id: "1F10F08079FB52EA"
+			rewards: [
+				{ id: "3101E786D3D9E208", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ dimension: "aether:the_aether", id: "7ABB67141F5429B8", type: "dimension" }
+			]
+			x: 5.25d
+			y: -2.53d
+		}
+		{
+			dependencies: ["1F10F08079FB52EA"]
+			icon: { id: "aether:aether_grass_block" }
+			id: "17C4C875AEC07DF7"
+			rewards: [
+				{ id: "15767B2AD691E8B8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "aether:skyroot_meadow", id: "32CDC42C8C26233E", type: "biome" }
+			]
+			x: 6.85d
+			y: -5.53d
+		}
+		{
+			dependencies: ["1F10F08079FB52EA"]
+			icon: { id: "aether:skyroot_sapling" }
+			id: "1802F7B6E5C1E7BC"
+			rewards: [
+				{ id: "3338D425C3CDEA20", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_skyroot_woods", id: "58E909324FCCAC78", type: "biome" }
+			]
+			x: 6.85d
+			y: -4.03d
+		}
+		{
+			dependencies: ["1F10F08079FB52EA"]
+			icon: { id: "aether:cold_aercloud" }
+			id: "17C332C29CA259C5"
+			rewards: [
+				{ id: "38486F6BF462DEF7", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "aether:large_aercloud", id: "3EBB419DFE4C7414", type: "structure" }
+			]
+			x: 6.85d
+			y: -2.53d
+		}
+		{
+			dependencies: ["1F10F08079FB52EA"]
+			icon: { id: "aether:bronze_dungeon_key" }
+			id: "586A7A99769AB3DE"
+			rewards: [
+				{ id: "74BDC0F9D427FCE8", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "aether:bronze_dungeon", id: "3A9D01BD0ADA13F5", type: "structure" }
+			]
+			x: 6.85d
+			y: -0.28d
+		}
+		{
+			dependencies: ["586A7A99769AB3DE"]
+			icon: { id: "aether:silver_dungeon_key" }
+			id: "106C19BCAFD2D2B2"
+			rewards: [
+				{ id: "7407E2354181ECDA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "aether:silver_dungeon", id: "1D269AD154F706B9", type: "structure" }
+			]
+			x: 8.45d
+			y: -1.03d
+		}
+		{
+			dependencies: ["586A7A99769AB3DE"]
+			icon: { id: "aether:gold_dungeon_key" }
+			id: "5D529970D599BB03"
+			rewards: [
+				{ count: 16, id: "755AE4ED58E53DE8", item: { count: 1, id: "aether:ambrosium_shard" }, type: "item" }
+				{ id: "781501D50BAB413A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "aether:gold_dungeon", id: "573CF9C4BBEFB1DC", type: "structure" }
+			]
+			x: 8.45d
+			y: 0.47d
+		}
+		{
+			dependencies: ["3D6A4BA1AFA17D92"]
+			icon: { id: "undergarden:catalyst" }
+			id: "7D5B0E88334ECC69"
+			rewards: [
+				{ id: "51A4A517A432AD05", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ dimension: "undergarden:undergarden", id: "1F71BA3C8DBA3CF5", type: "dimension" }
+			]
+			x: -0.75d
+			y: 0.47d
+		}
+		{
+			dependencies: ["7D5B0E88334ECC69"]
+			icon: { id: "undergarden:smogstem_sapling" }
+			id: "32DC29E89A71919E"
+			rewards: [
+				{ id: "31AB7F0D9BBB8FD5", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_smogstem_forest", id: "30828F6193A19700", type: "biome" }
+			]
+			x: -6.0d
+			y: 2.07d
+		}
+		{
+			dependencies: ["7D5B0E88334ECC69"]
+			icon: { id: "undergarden:wigglewood_sapling" }
+			id: "185EA0AC38636255"
+			rewards: [
+				{ id: "541B586708B85875", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "undergarden:wigglewood_forest", id: "11FDAC0F913C07DE", type: "biome" }
+			]
+			x: -4.5d
+			y: 2.07d
+		}
+		{
+			dependencies: ["7D5B0E88334ECC69"]
+			icon: { id: "undergarden:grongle_sapling" }
+			id: "51FB0FA1602D55F1"
+			rewards: [
+				{ id: "3102D1712FF169AF", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_gronglegrowth", id: "3247412FFA6237EF", type: "biome" }
+			]
+			x: -3.0d
+			y: 2.07d
+		}
+		{
+			dependencies: ["7D5B0E88334ECC69"]
+			icon: { id: "undergarden:rogdorium" }
+			id: "501B31F843A741EC"
+			rewards: [
+				{ id: "5351466BC6F01863", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "undergarden:rogdorium_grove", id: "7B5C0B737EEEDED9", type: "biome" }
+			]
+			x: -4.5d
+			y: 3.38d
+		}
+		{
+			dependencies: ["7D5B0E88334ECC69"]
+			icon: { id: "undergarden:indigo_mushroom" }
+			id: "72DFB69100D8A4F6"
+			rewards: [
+				{ id: "1D4B633E7AABC87E", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_mushroom_bogs", id: "55300E31857BB6FF", type: "biome" }
+			]
+			x: 1.5d
+			y: 2.07d
+		}
+		{
+			dependencies: ["72DFB69100D8A4F6"]
+			icon: { id: "undergarden:frozen_deepturf_block" }
+			id: "73AF0A8C6447F097"
+			rewards: [
+				{ id: "73E1100A414DC11E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_frostfields", id: "19063AF82B1A1576", type: "biome" }
+			]
+			x: -1.5d
+			y: 3.67d
+		}
+		{
+			dependencies: ["72DFB69100D8A4F6"]
+			icon: { id: "undergarden:glitterkelp" }
+			id: "3DBA8B30764E9A0D"
+			rewards: [
+				{ id: "59DBA88BC6DB61AF", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_ancient_sea", id: "19A24DE5757978B1", type: "biome" }
+			]
+			x: 0.0d
+			y: 3.67d
+		}
+		{
+			dependencies: ["72DFB69100D8A4F6"]
+			icon: { id: "undergarden:smog_vent" }
+			id: "71E5C57F68F5659D"
+			rewards: [
+				{ id: "3C71F6A65A58A56C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_smog_spires", id: "5C308C09161F5D2D", type: "biome" }
+			]
+			x: 1.5d
+			y: 3.67d
+		}
+		{
+			dependencies: ["72DFB69100D8A4F6"]
+			icon: { id: "undergarden:denizen_totem" }
+			id: "3E6C1DF96738318F"
+			rewards: [
+				{ id: "308320E2509354AF", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "undergarden:denizen_camp", id: "7D196BDFEC49EFF6", type: "structure" }
+			]
+			x: 3.75d
+			y: 3.67d
+		}
+		{
+			dependencies: ["3E6C1DF96738318F"]
+			icon: { id: "undergarden:depthrock_bricks" }
+			id: "75B03CD716EDBA62"
+			rewards: [
+				{ id: "7BA4BD1775DBF4DD", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_what_they_left", id: "550E53F758979E0E", type: "structure" }
+			]
+			x: 3.0d
+			y: 5.28d
+		}
+		{
+			dependencies: ["3E6C1DF96738318F"]
+			icon: { id: "undergarden:forgotten_nugget" }
+			id: "1894015299769852"
+			rewards: [
+				{ count: 8, id: "58AB4488379E6996", item: { count: 1, id: "undergarden:underbeans" }, type: "item" }
+				{ id: "7EB037AF6B18A3E9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "undergarden:catacombs", id: "7D31E16D26EC4EE1", type: "structure" }
+			]
+			x: 4.5d
+			y: 5.28d
+		}
+		{
+			dependencies: ["3D6A4BA1AFA17D92"]
+			icon: { id: "minecraft:honeycomb_block" }
+			id: "370DA18971AC2B65"
+			rewards: [
+				{ id: "1B3EAFA58469B90E", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ dimension: "the_bumblezone:the_bumblezone", id: "745F1FAE1180E31A", type: "dimension" }
+			]
+			x: -9.0d
+			y: -1.03d
+		}
+		{
+			dependencies: ["370DA18971AC2B65"]
+			icon: { id: "the_bumblezone:filled_porous_honeycomb_block" }
+			id: "14B97257CEBF71B9"
+			rewards: [
+				{ id: "71EFA3F56E43CF79", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_hive_wall", id: "5670C3B01889FAB5", type: "biome" }
+			]
+			x: -10.6d
+			y: -7.03d
+		}
+		{
+			dependencies: ["370DA18971AC2B65"]
+			icon: { id: "the_bumblezone:sugar_water_bucket" }
+			id: "3AF05042EAD6C0D0"
+			rewards: [
+				{ id: "5E818CE61671F259", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "the_bumblezone:sugar_water_floor", id: "50EBE7CA3330CE99", type: "biome" }
+			]
+			x: -10.6d
+			y: -5.53d
+		}
+		{
+			dependencies: ["370DA18971AC2B65"]
+			icon: { id: "the_bumblezone:pile_of_pollen" }
+			id: "1E7147B608D8B176"
+			rewards: [
+				{ id: "583271927DEFD444", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_pollinated_fields", id: "15F5B5C3DBDFC4A5", type: "biome" }
+			]
+			x: -10.6d
+			y: -4.03d
+		}
+		{
+			dependencies: ["370DA18971AC2B65"]
+			icon: { id: "minecraft:sunflower" }
+			id: "183FF8FE5BBE40D3"
+			rewards: [
+				{ id: "7F65617A9ED8E0EB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "the_bumblezone:floral_meadow", id: "5EDC2AF9FFC07D18", type: "biome" }
+			]
+			x: -11.9d
+			y: -7.03d
+		}
+		{
+			dependencies: ["370DA18971AC2B65"]
+			icon: { id: "the_bumblezone:honey_crystal" }
+			id: "5CA9EDD6A2BC3AB7"
+			rewards: [
+				{ id: "1F99881DB2937AD0", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "the_bumblezone:crystal_canyon", id: "7CC2E31CD64A97BC", type: "biome" }
+			]
+			x: -11.9d
+			y: -5.53d
+		}
+		{
+			dependencies: ["370DA18971AC2B65"]
+			icon: { id: "the_bumblezone:ancient_wax_bricks" }
+			id: "3B3D90D51DFD8E9F"
+			rewards: [
+				{ id: "35519A43FCCE0F13", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "the_bumblezone:howling_constructs", id: "7EEC55781AD26072", type: "biome" }
+			]
+			x: -11.9d
+			y: -4.03d
+		}
+		{
+			dependencies: ["370DA18971AC2B65"]
+			icon: { id: "minecraft:honey_block" }
+			id: "76B564929CF0D18C"
+			rewards: [
+				{ id: "7C66A9984DEC3A9E", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_honey_running", id: "3C75A26770102999", type: "structure" }
+			]
+			x: -10.6d
+			y: 1.22d
+		}
+		{
+			dependencies: ["76B564929CF0D18C"]
+			icon: { id: "the_bumblezone:bee_bread" }
+			id: "387389115ADAAA9F"
+			rewards: [
+				{ id: "59A0111327002500", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_guests", id: "1D8A1B7004A65071", type: "structure" }
+			]
+			x: -12.2d
+			y: -1.78d
+		}
+		{
+			dependencies: ["76B564929CF0D18C"]
+			icon: { id: "the_bumblezone:honey_cocoon" }
+			id: "74C87DB796DD1CD8"
+			rewards: [
+				{ id: "3483212D86DE65A8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_shrines_of_the_hive", id: "366B1F73C064CADE", type: "structure" }
+			]
+			x: -12.2d
+			y: -0.28d
+		}
+		{
+			dependencies: ["76B564929CF0D18C"]
+			icon: { id: "the_bumblezone:stinger_spear" }
+			id: "7F7F9638E7849011"
+			rewards: [
+				{ id: "576C943B5A230514", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "the_bumblezone:pirate_ship", id: "33164A29AF0214FB", type: "structure" }
+			]
+			x: -12.2d
+			y: 1.22d
+		}
+		{
+			dependencies: ["76B564929CF0D18C"]
+			icon: { id: "the_bumblezone:honeycomb_brood_block" }
+			id: "5BFDC51D7A423E3F"
+			rewards: [
+				{ id: "1D845BEE47613F6A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "the_bumblezone:cell_maze", id: "155D505180ADBB9B", type: "structure" }
+			]
+			x: -13.5d
+			y: -2.53d
+		}
+		{
+			dependencies: ["76B564929CF0D18C"]
+			icon: { id: "minecraft:minecart" }
+			id: "55626753F64307DA"
+			rewards: [
+				{ id: "7C7DF31A95ABC427", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "the_bumblezone:subway", id: "14E946FC7C004E2F", type: "structure" }
+			]
+			x: -13.5d
+			y: -1.03d
+		}
+		{
+			dependencies: ["76B564929CF0D18C"]
+			icon: { id: "minecraft:jukebox" }
+			id: "3BC53E8E1CA2FCC5"
+			rewards: [
+				{ id: "774E699B305D70D6", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "the_bumblezone:dance_floor", id: "180AA73EE016FA96", type: "structure" }
+			]
+			x: -13.5d
+			y: 0.47d
+		}
+		{
+			dependencies: ["76B564929CF0D18C"]
+			icon: { id: "the_bumblezone:crystal_cannon" }
+			id: "1D112F8BF5CBDF7D"
+			rewards: [
+				{ id: "112E83BD63260975", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_games", id: "14EA5E984A046CEF", type: "structure" }
+			]
+			x: -13.5d
+			y: 1.97d
+		}
+		{
+			dependencies: ["76B564929CF0D18C"]
+			icon: { id: "minecraft:spore_blossom" }
+			id: "5077835328E78760"
+			rewards: [
+				{ id: "53867C675B84ACAE", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_high_places", id: "328C809C5D7ED2E1", type: "structure" }
+			]
+			x: -12.2d
+			y: 4.22d
+		}
+		{
+			dependencies: ["5077835328E78760"]
+			icon: { id: "the_bumblezone:royal_jelly_bottle" }
+			id: "5245DC0010220D01"
+			rewards: [
+				{ id: "1D56FBEB4CFBC075", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "the_bumblezone:throne_pillar", id: "727C866E278FAD02", type: "structure" }
+			]
+			x: -13.8d
+			y: 3.47d
+		}
+		{
+			dependencies: ["5077835328E78760"]
+			icon: { id: "the_bumblezone:essence_of_the_bees" }
+			id: "19295680F1C09EA2"
+			rewards: [
+				{ count: 16, id: "7ED9A1F77F403FDD", item: { count: 1, id: "minecraft:honey_bottle" }, type: "item" }
+				{ id: "3CBF4BC8D80D3050", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_sempiternal_sanctum", id: "3E1D3F771ED74347", type: "structure" }
+			]
+			x: -13.8d
+			y: 4.97d
+		}
+		{
+			dependencies: ["3D6A4BA1AFA17D92"]
+			icon: { id: "eternal_starlight:orb_of_prophecy" }
+			id: "39117DFC81A57A16"
+			rewards: [
+				{ id: "10AA63FCC6A8F524", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ dimension: "eternal_starlight:starlight", id: "36965E107158817F", type: "dimension" }
+			]
+			x: 9.0d
+			y: 2.72d
+		}
+		{
+			dependencies: ["39117DFC81A57A16"]
+			icon: { id: "eternal_starlight:lunar_sapling" }
+			id: "35AF55EB5CC33681"
+			rewards: [
+				{ id: "74329269D4B8D2A0", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_starlight_forest", id: "5148330CF70CBEAA", type: "biome" }
+			]
+			x: 10.6d
+			y: -2.53d
+		}
+		{
+			dependencies: ["39117DFC81A57A16"]
+			icon: { id: "eternal_starlight:northland_sapling" }
+			id: "37B02740B753D522"
+			rewards: [
+				{ id: "56FAA408FC0F6874", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_permafrost", id: "1392626FB24DF095", type: "biome" }
+			]
+			x: 10.6d
+			y: -1.03d
+		}
+		{
+			dependencies: ["39117DFC81A57A16"]
+			icon: { id: "eternal_starlight:cradlewood_sapling" }
+			id: "1AACE3C26C2AE1B7"
+			rewards: [
+				{ id: "54F33827407EE30E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "eternal_starlight:dark_swamp", id: "70143C433905E52A", type: "biome" }
+			]
+			x: 10.6d
+			y: 0.47d
+		}
+		{
+			dependencies: ["39117DFC81A57A16"]
+			icon: { id: "eternal_starlight:scarlet_sapling" }
+			id: "7A17BC3F4CE6EC24"
+			rewards: [
+				{ id: "57AE83FCFADF7432", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "eternal_starlight:scarlet_forest", id: "3C25A209600395CD", type: "biome" }
+			]
+			x: 11.9d
+			y: -1.78d
+		}
+		{
+			dependencies: ["39117DFC81A57A16"]
+			icon: { id: "eternal_starlight:torreya_sapling" }
+			id: "74A6FD0011637CB1"
+			rewards: [
+				{ id: "5CC3722EE80B3C5F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "eternal_starlight:torreya_forest", id: "35E1A2D864A4ABB0", type: "biome" }
+			]
+			x: 11.9d
+			y: -0.28d
+		}
+		{
+			dependencies: ["39117DFC81A57A16"]
+			icon: { id: "eternal_starlight:crystallized_sand" }
+			id: "55E154B5567311A8"
+			rewards: [
+				{ id: "1843FA43888AB7E2", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "eternal_starlight:crystallized_desert", id: "5CD57223A94166E9", type: "biome" }
+			]
+			x: 10.6d
+			y: 4.97d
+		}
+		{
+			dependencies: ["55E154B5567311A8"]
+			icon: { id: "eternal_starlight:starlight_flower" }
+			id: "55B9DAD18FF891CE"
+			rewards: [
+				{ id: "32CA74296EB5DEF3", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_umbral_plains", id: "5A252BEE5C7F9531", type: "biome" }
+			]
+			x: 12.2d
+			y: 1.97d
+		}
+		{
+			dependencies: ["55E154B5567311A8"]
+			icon: { id: "eternal_starlight:jinglestem_sapling" }
+			id: "14AD7DD5B85CE2B0"
+			rewards: [
+				{ id: "7EC7728A82193AFE", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_starlit_sea", id: "5D29C9283A33D2C2", type: "biome" }
+			]
+			x: 12.2d
+			y: 3.47d
+		}
+		{
+			dependencies: ["55E154B5567311A8"]
+			icon: { id: "eternal_starlight:abyssal_fruit" }
+			id: "79DF794BA6E06105"
+			rewards: [
+				{ id: "3A2D5E26AEBEC919", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_the_abyss", id: "572AF02DF45A8341", type: "biome" }
+			]
+			x: 12.2d
+			y: 4.97d
+		}
+		{
+			dependencies: ["55E154B5567311A8"]
+			icon: { id: "eternal_starlight:aureate_flower" }
+			id: "7AEEA4AC6679A37C"
+			rewards: [
+				{ id: "7FDAA209BA37E806", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_isles", id: "5636DC584FB54E15", type: "biome" }
+			]
+			x: 13.5d
+			y: 3.47d
+		}
+		{
+			dependencies: ["55E154B5567311A8"]
+			icon: { id: "eternal_starlight:golem_steel_ingot" }
+			id: "398C50FB0B711926"
+			rewards: [
+				{ id: "3C4F4DDF83C5A5F4", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "eternal_starlight:golem_forge", id: "5F2F602D773687E9", type: "structure" }
+			]
+			x: 12.2d
+			y: 7.22d
+		}
+		{
+			dependencies: ["398C50FB0B711926"]
+			icon: { id: "eternal_starlight:lunar_berries" }
+			id: "5AFFB3084ED0CDEB"
+			rewards: [
+				{ id: "11CE4EA191B6E2FA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "eternal_starlight:cursed_garden", id: "1E5408DF4ADE2CEF", type: "structure" }
+			]
+			x: 13.8d
+			y: 6.47d
+		}
+		{
+			dependencies: ["398C50FB0B711926"]
+			icon: { id: "eternal_starlight:chain_of_souls" }
+			id: "7AA6C093917D9601"
+			rewards: [
+				{ count: 8, id: "307A8E11AEB60CA3", item: { count: 1, id: "eternal_starlight:lunar_berries" }, type: "item" }
+				{ id: "78EAFA8861E36261", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "eternal_starlight:stranghoul_den", id: "71428DBB17EF5088", type: "structure" }
+			]
+			x: 13.8d
+			y: 7.97d
+		}
+		{
+			dependencies: ["3D6A4BA1AFA17D92"]
+			icon: { id: "deeperdarker:heart_of_the_deep" }
+			id: "3C0243066293EBF0"
+			rewards: [
+				{ id: "7909ACFC1A48483C", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ dimension: "deeperdarker:otherside", id: "34E52C549EAD747D", type: "dimension" }
+			]
+			x: 6.75d
+			y: 5.72d
+		}
+		{
+			dependencies: ["3C0243066293EBF0"]
+			icon: { id: "deeperdarker:echo_sapling" }
+			id: "73A5EE84C2876307"
+			rewards: [
+				{ id: "770DE04B05F7C294", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ biome: "deeperdarker:echoing_forest", id: "302495F891253509", type: "biome" }
+			]
+			x: 5.25d
+			y: 7.32d
+		}
+		{
+			dependencies: ["3C0243066293EBF0"]
+			icon: { id: "deeperdarker:glowing_flowers" }
+			id: "75DF117CC81C4C9F"
+			rewards: [
+				{ id: "557D03091F3CFFCE", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ biome: "deeperdarker:blooming_caverns", id: "3013373D47A5CE4D", type: "biome" }
+			]
+			x: 6.75d
+			y: 7.32d
+		}
+		{
+			dependencies: ["3C0243066293EBF0"]
+			icon: { id: "deeperdarker:sculk_stone" }
+			id: "5EFE922E3E7B68CB"
+			rewards: [
+				{ id: "1CEC155619131A7F", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_deeplands", id: "70B7863BCC585FBA", type: "biome" }
+			]
+			x: 8.25d
+			y: 7.32d
+		}
+		{
+			dependencies: ["3C0243066293EBF0"]
+			icon: { id: "deeperdarker:soul_elytra" }
+			id: "1C60CB883FDD3F77"
+			rewards: [
+				{ count: 4, id: "7F3AEA223671FA51", item: { count: 1, id: "minecraft:echo_shard" }, type: "item" }
+				{ id: "1A96A2AB8FCF09EB", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "deeperdarker:ancient_temple", id: "74BEFC32B59C9D51", type: "structure" }
+			]
+			x: 6.75d
+			y: 8.62d
+		}
+	]
+}

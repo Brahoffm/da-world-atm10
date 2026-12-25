@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "structory:firetower",
+   "required": false
+  },
+  {
+   "id": "structory_towers:small_firetower",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "minecraft:flower_forest",
+   "required": false
+  },
+  {
+   "id": "regions_unexplored:flower_fields",
+   "required": false
+  }
+ ]
+}

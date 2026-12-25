@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "regions_unexplored:pumpkin_fields",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:pumpkin_valley",
+   "required": false
+  }
+ ]
+}

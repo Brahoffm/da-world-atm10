@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "mns:crimson_manor",
+   "required": false
+  },
+  {
+   "id": "mns:crimson_forge",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:aspen_manor_1",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:aspen_manor_2",
+   "required": false
+  }
+ ]
+}

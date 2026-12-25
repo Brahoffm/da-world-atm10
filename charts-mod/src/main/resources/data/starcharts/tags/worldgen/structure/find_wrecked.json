@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "explorify:end_shipwreck",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:shipwreck_end",
+   "required": false
+  }
+ ]
+}

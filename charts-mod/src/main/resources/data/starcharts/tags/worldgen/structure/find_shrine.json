@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "mns:soul_fire",
+   "required": false
+  },
+  {
+   "id": "mns:smoking_shrine",
+   "required": false
+  },
+  {
+   "id": "mns:shrine",
+   "required": false
+  }
+ ]
+}

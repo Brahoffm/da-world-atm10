@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "repurposed_structures:temple_taiga",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:temple_ocean",
+   "required": false
+  }
+ ]
+}

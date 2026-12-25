@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "minecolonies:barbarian_camp",
+   "required": false
+  },
+  {
+   "id": "minecolonies:amazon_camp",
+   "required": false
+  },
+  {
+   "id": "minecolonies:desert_camp",
+   "required": false
+  }
+ ]
+}

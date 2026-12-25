@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "undergarden:smogstem_forest",
+   "required": false
+  },
+  {
+   "id": "undergarden:frosty_smogstem_forest",
+   "required": false
+  }
+ ]
+}

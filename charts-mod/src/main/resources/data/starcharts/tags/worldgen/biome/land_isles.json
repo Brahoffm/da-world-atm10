@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "eternal_starlight:solaris_isles",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:lucent_mycelium_isle",
+   "required": false
+  }
+ ]
+}

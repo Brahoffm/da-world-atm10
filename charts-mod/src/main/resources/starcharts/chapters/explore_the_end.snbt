@@ -1,0 +1,397 @@
+{
+	progression_mode: "flexible"
+	autofocus_id: "522F3A275FAEA673"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "explore_the_end"
+	group: "1D4B5A6E983D3482"
+	icon: { id: "minecraft:end_stone" }
+	id: "1700E4F3620B4D94"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "minecraft:ender_eye" }
+			id: "522F3A275FAEA673"
+			rewards: [
+				{ id: "3C6B7460F3193C0D", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ dimension: "minecraft:the_end", id: "189C63F8966B2A4C", type: "dimension" }
+			]
+			x: 0.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["522F3A275FAEA673"]
+			icon: { id: "minecraft:chorus_flower" }
+			id: "37438CEF030B258D"
+			rewards: [
+				{ id: "1B78CD86B3E38AB8", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "minecraft:end_highlands", id: "339B2273E9564498", type: "biome" }
+			]
+			x: 3.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37438CEF030B258D"]
+			icon: { id: "minecraft:end_stone" }
+			id: "72B2E67F33588988"
+			rewards: [
+				{ id: "3F469B2F62F4C137", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "minecraft:small_end_islands", id: "7DE82DD95DBC9891", type: "biome" }
+			]
+			x: 5.4d
+			y: -1.5d
+		}
+		{
+			dependencies: ["37438CEF030B258D"]
+			icon: { id: "minecraft:amethyst_block" }
+			id: "700FBE7A377FF88F"
+			rewards: [
+				{ id: "57B59402BCB29C16", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "nullscape:crystal_peaks", id: "356F8CABE50416E6", type: "biome" }
+			]
+			x: 5.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37438CEF030B258D"]
+			icon: { id: "minecraft:black_concrete" }
+			id: "58A54059A93924ED"
+			rewards: [
+				{ id: "31C17FB42F785C4A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "nullscape:shadowlands", id: "1CD9645E6E6C27FA", type: "biome" }
+			]
+			x: 5.4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["37438CEF030B258D"]
+			icon: { id: "minecraft:bedrock" }
+			id: "7FBA3B1AB7355E54"
+			rewards: [
+				{ count: 16, id: "379B021EBCC83C2B", item: { count: 1, id: "minecraft:chorus_fruit" }, type: "item" }
+				{ id: "7562F4CF507D9435", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "nullscape:void_barrens", id: "352C1FDA754EE6D4", type: "biome" }
+			]
+			x: 6.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["522F3A275FAEA673"]
+			icon: { id: "minecraft:purpur_block" }
+			id: "7635A19596E6775B"
+			rewards: [
+				{ id: "11CD8117A532CFA2", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "minecraft:end_city", id: "3A45A6182F95A388", type: "structure" }
+			]
+			x: -2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7635A19596E6775B"]
+			icon: { id: "minecraft:purpur_stairs" }
+			id: "7B03C1FFCD75B5F4"
+			rewards: [
+				{ id: "1628ED3D1C267BE7", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_wrecked", id: "3D112329DF79EECB", type: "structure" }
+			]
+			x: -3.8d
+			y: -2.25d
+		}
+		{
+			dependencies: ["7635A19596E6775B"]
+			icon: { id: "minecraft:purpur_pillar" }
+			id: "3857E2606ABCDE3D"
+			rewards: [
+				{ id: "3FED7F01E5E3022D", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_mega_ship", id: "1C354F0E646E0033", type: "structure" }
+			]
+			x: -3.8d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3857E2606ABCDE3D"]
+			icon: { id: "minecraft:end_rod" }
+			id: "5A4A27F442575237"
+			rewards: [
+				{ id: "342526D59C2EF0B0", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "mes:starlight_voyager", id: "7B0C732E6021DF3E", type: "structure" }
+			]
+			x: -5.4d
+			y: -0.75d
+		}
+		{
+			dependencies: ["3857E2606ABCDE3D"]
+			icon: { id: "minecraft:phantom_membrane" }
+			id: "580F6FF293CB40E4"
+			rewards: [
+				{ id: "3EEFFD221B22A243", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "mes:phantom_citadel", id: "5FC9572A84372F03", type: "structure" }
+			]
+			x: -5.4d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3857E2606ABCDE3D"]
+			icon: { id: "minecraft:ender_pearl" }
+			id: "51CDA1FA7738E39F"
+			rewards: [
+				{ id: "7B2C5DA131EE62F6", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_enderkeep", id: "5C9B34891A398111", type: "structure" }
+			]
+			x: -5.4d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3857E2606ABCDE3D"]
+			icon: { id: "minecraft:shulker_box" }
+			id: "583F4DA7560352E6"
+			rewards: [
+				{ id: "53DA1763C76362D2", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "structory_towers:end/end_tower", id: "5077CAA9479A564F", type: "structure" }
+			]
+			x: -6.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3857E2606ABCDE3D"]
+			icon: { id: "minecraft:sculk_shrieker" }
+			id: "55F194E36908A8F7"
+			rewards: [
+				{ count: 4, id: "5DB917F88AE20E9E", item: { count: 1, id: "minecraft:shulker_shell" }, type: "item" }
+				{ id: "533C32B81ECA3C56", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "repurposed_structures:ancient_city_end", id: "372821DBA7B92E51", type: "structure" }
+			]
+			x: -6.7d
+			y: 1.5d
+		}
+		{
+			dependencies: ["522F3A275FAEA673"]
+			icon: { id: "minecraft:chorus_plant" }
+			id: "7F2ACD49CC462D43"
+			rewards: [
+				{ id: "7AD34B66E7C2FD46", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_gardens", id: "7061CACC155B3E95", type: "structure" }
+			]
+			x: 0.8d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7F2ACD49CC462D43"]
+			icon: { id: "minecraft:obsidian" }
+			id: "32049FB7F87E7610"
+			rewards: [
+				{ id: "316AE77FD60AC832", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "mes:monolith", id: "3B61FC4A29E53044", type: "structure" }
+			]
+			x: -2.2d
+			y: -4.6d
+		}
+		{
+			dependencies: ["7F2ACD49CC462D43"]
+			icon: { id: "minecraft:end_stone_brick_wall" }
+			id: "30AA8C230902AF15"
+			rewards: [
+				{ id: "37F08E1C3E5D0461", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "mes:mystical_archway", id: "7EC9618E86795A79", type: "structure" }
+			]
+			x: -0.7d
+			y: -4.6d
+		}
+		{
+			dependencies: ["7F2ACD49CC462D43"]
+			icon: { id: "minecraft:crying_obsidian" }
+			id: "38DED78800B3E0DD"
+			rewards: [
+				{ id: "3E784C1C104663C7", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_astral_finds", id: "154E1C49854ADCFA", type: "structure" }
+			]
+			x: 0.8d
+			y: -4.6d
+		}
+		{
+			dependencies: ["7F2ACD49CC462D43"]
+			icon: { id: "minecraft:writable_book" }
+			id: "51FFFA4AF63721AB"
+			rewards: [
+				{ id: "765E7D395BB9A710", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "mes:manuscript_shrine", id: "33A1A976987FDE21", type: "structure" }
+			]
+			x: -0.7d
+			y: -5.9d
+		}
+		{
+			dependencies: ["7F2ACD49CC462D43"]
+			icon: { id: "minecraft:end_stone_bricks" }
+			id: "1F763B01F72F671B"
+			rewards: [
+				{ id: "5D0F590DD20306B1", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_leftovers", id: "781A0FA090AF5657", type: "structure" }
+			]
+			x: 3.05d
+			y: -4.6d
+		}
+		{
+			dependencies: ["1F763B01F72F671B"]
+			icon: { id: "minecraft:dragon_head" }
+			id: "11BFDF9A75AD6A16"
+			rewards: [
+				{ id: "7291CE6B51671005", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "nullscape:dragon_skeleton", id: "7B6E875FB23C9834", type: "structure" }
+			]
+			x: 2.3d
+			y: -6.2d
+		}
+		{
+			dependencies: ["1F763B01F72F671B"]
+			icon: { id: "minecraft:ender_chest" }
+			id: "508DABA0AFB8D7E5"
+			rewards: [
+				{ count: 16, id: "7A06980A07C8B291", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
+				{ id: "1C768EC9AD20B034", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "nullscape:rift", id: "72DF6EBDD3982571", type: "structure" }
+			]
+			x: 3.8d
+			y: -6.2d
+		}
+		{
+			dependencies: ["522F3A275FAEA673"]
+			icon: { id: "minecraft:end_stone_brick_stairs" }
+			id: "5DDD8EBD83AEAD44"
+			rewards: [
+				{ id: "5B48E1CDE8AFA48A", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "repurposed_structures:pyramid_end", id: "1755964CD9560D3E", type: "structure" }
+			]
+			x: 0.8d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5DDD8EBD83AEAD44"]
+			icon: { id: "minecraft:end_portal_frame" }
+			id: "504615682B4085D9"
+			rewards: [
+				{ id: "71ACF3C1BDD18D58", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "repurposed_structures:stronghold_end", id: "180DFEB19BBFC907", type: "structure" }
+			]
+			x: -1.45d
+			y: 4.6d
+		}
+		{
+			dependencies: ["5DDD8EBD83AEAD44"]
+			icon: { id: "minecraft:crossbow" }
+			id: "3852BFBF36DF86CF"
+			rewards: [
+				{ id: "7C1134C943B22503", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "repurposed_structures:outpost_end", id: "7E9E2C59B46A9E12", type: "structure" }
+			]
+			x: 0.05d
+			y: 4.6d
+		}
+		{
+			dependencies: ["5DDD8EBD83AEAD44"]
+			icon: { id: "minecraft:rail" }
+			id: "1DC22CA9EEF38707"
+			rewards: [
+				{ id: "7D500CD38B36FAA0", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "repurposed_structures:mineshaft_end", id: "14A4F56C346EBD89", type: "structure" }
+			]
+			x: 1.55d
+			y: 4.6d
+		}
+		{
+			dependencies: ["5DDD8EBD83AEAD44"]
+			icon: { id: "cataclysm:void_eye" }
+			id: "538E03EE900FD646"
+			rewards: [
+				{ id: "7D5FFFF838207501", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "cataclysm:ruined_citadel", id: "53723F4F102F0EB2", type: "structure" }
+			]
+			x: 3.05d
+			y: 4.6d
+		}
+		{
+			dependencies: ["538E03EE900FD646"]
+			icon: { id: "startouched:rift_forge" }
+			id: "5E7BDF1557B141A6"
+			rewards: [
+				{ count: 2, id: "5567206F7EF6CF9D", item: { count: 1, id: "minecraft:end_crystal" }, type: "item" }
+				{ id: "5481CE2E5FF1BEDE", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "startouched:ship_end", id: "5669A99DB17AC6A9", type: "structure" }
+			]
+			x: 3.05d
+			y: 6.2d
+		}
+	]
+}

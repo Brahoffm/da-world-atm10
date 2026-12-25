@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "minecraft:ruined_portal_nether",
+   "required": false
+  },
+  {
+   "id": "mns:ruined_portal",
+   "required": false
+  }
+ ]
+}

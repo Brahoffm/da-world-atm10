@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "structory:abandoned_chapel",
+   "required": false
+  },
+  {
+   "id": "mostructures:desert_abandoned_church",
+   "required": false
+  },
+  {
+   "id": "mostructures:plains_abandoned_church",
+   "required": false
+  },
+  {
+   "id": "mostructures:savanna_abandoned_church",
+   "required": false
+  },
+  {
+   "id": "mostructures:snowy_abandoned_church",
+   "required": false
+  },
+  {
+   "id": "mostructures:taiga_abandoned_church",
+   "required": false
+  }
+ ]
+}

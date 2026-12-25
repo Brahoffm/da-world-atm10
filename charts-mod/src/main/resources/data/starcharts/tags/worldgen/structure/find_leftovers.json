@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "mes:ruined_pillar",
+   "required": false
+  },
+  {
+   "id": "mes:endscraps",
+   "required": false
+  }
+ ]
+}

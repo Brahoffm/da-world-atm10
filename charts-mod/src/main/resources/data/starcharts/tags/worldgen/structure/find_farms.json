@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:prairie_house",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:abandoned_prairie_house",
+   "required": false
+  },
+  {
+   "id": "explorify:farmstead",
+   "required": false
+  },
+  {
+   "id": "mostructures:barn_house",
+   "required": false
+  },
+  {
+   "id": "mvs:barn",
+   "required": false
+  }
+ ]
+}

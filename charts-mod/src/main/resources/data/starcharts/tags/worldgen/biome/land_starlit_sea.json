@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "eternal_starlight:starlit_sea",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:warm_shore",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:lush_shallow_sea",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:icy_sea",
+   "required": false
+  }
+ ]
+}

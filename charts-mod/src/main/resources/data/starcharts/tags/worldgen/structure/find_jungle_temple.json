@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "minecraft:jungle_pyramid",
+   "required": false
+  },
+  {
+   "id": "betterjungletemples:jungle_temple",
+   "required": false
+  },
+  {
+   "id": "mostructures:jungle_pyramid",
+   "required": false
+  }
+ ]
+}

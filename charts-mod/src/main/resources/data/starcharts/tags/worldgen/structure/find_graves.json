@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "structory:graveyard",
+   "required": false
+  },
+  {
+   "id": "formationsoverworld:graveyard",
+   "required": false
+  },
+  {
+   "id": "explorify:mausoleum",
+   "required": false
+  }
+ ]
+}

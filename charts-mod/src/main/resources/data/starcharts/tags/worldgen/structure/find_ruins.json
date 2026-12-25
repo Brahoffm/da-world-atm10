@@ -1,0 +1,60 @@
+{
+ "values": [
+  {
+   "id": "structory:ruin_grassy",
+   "required": false
+  },
+  {
+   "id": "structory:northern_ruin",
+   "required": false
+  },
+  {
+   "id": "structory:taiga_ruin_surface",
+   "required": false
+  },
+  {
+   "id": "structory:taiga_ruin_underground",
+   "required": false
+  },
+  {
+   "id": "structory:dense_forest_ruin",
+   "required": false
+  },
+  {
+   "id": "structory:jungle_ruin",
+   "required": false
+  },
+  {
+   "id": "structory:swamp_ruin",
+   "required": false
+  },
+  {
+   "id": "explorify:ruins",
+   "required": false
+  },
+  {
+   "id": "minecraft:trail_ruins",
+   "required": false
+  },
+  {
+   "id": "mvs:castle_ruins",
+   "required": false
+  },
+  {
+   "id": "mvs:log_ruin",
+   "required": false
+  },
+  {
+   "id": "mvs:ruined_beacon",
+   "required": false
+  },
+  {
+   "id": "mvs:small_ruin",
+   "required": false
+  },
+  {
+   "id": "mvs:statue_ruins",
+   "required": false
+  }
+ ]
+}

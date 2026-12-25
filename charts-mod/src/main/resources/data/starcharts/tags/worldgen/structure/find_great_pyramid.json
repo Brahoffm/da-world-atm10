@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "mostructures:big_pyramid",
+   "required": false
+  },
+  {
+   "id": "explorify:badlands_pyramid",
+   "required": false
+  }
+ ]
+}

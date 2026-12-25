@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "mes:astral_hideaway",
+   "required": false
+  },
+  {
+   "id": "mes:astral_meteorite",
+   "required": false
+  }
+ ]
+}

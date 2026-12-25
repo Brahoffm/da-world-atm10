@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "undergarden:ancient_sea",
+   "required": false
+  },
+  {
+   "id": "undergarden:dead_sea",
+   "required": false
+  }
+ ]
+}

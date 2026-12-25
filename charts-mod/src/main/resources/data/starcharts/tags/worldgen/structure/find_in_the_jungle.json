@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "ctov:large/village_jungle",
+   "required": false
+  },
+  {
+   "id": "ctov:large/village_jungle_tree",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_jungle",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_jungle_tree",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_jungle",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_jungle_tree",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_jungle",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_sparse_jungle",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:village_jungle",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:village_bamboo",
+   "required": false
+  }
+ ]
+}

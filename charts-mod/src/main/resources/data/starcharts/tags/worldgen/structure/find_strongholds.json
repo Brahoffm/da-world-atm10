@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "minecraft:fortress",
+   "required": false
+  },
+  {
+   "id": "betterfortresses:fortress",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:fortress_jungle",
+   "required": false
+  }
+ ]
+}

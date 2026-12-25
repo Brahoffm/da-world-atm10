@@ -1,0 +1,40 @@
+{
+ "values": [
+  {
+   "id": "ctov:large/village_mountain",
+   "required": false
+  },
+  {
+   "id": "ctov:large/village_mountain_alpine",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_mountain",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_mountain_alpine",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_mountain",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_mountain_alpine",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:village_mountains",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_grove",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_meadow",
+   "required": false
+  }
+ ]
+}

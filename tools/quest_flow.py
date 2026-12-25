@@ -5,7 +5,7 @@ DATA = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '
 
 def items(q):
     if q[3] == 'check': return []
-    out = [i for w in q[3] if not (w[0] if isinstance(w, tuple) else w).startswith('kill ') for i in (w[0] if isinstance(w, tuple) else w).replace('any ', '').split() if i[0] != '#']
+    out = [i for w in q[3] if not (w[0] if isinstance(w, tuple) else w).startswith(('kill ', 'place ')) for i in (w[0] if isinstance(w, tuple) else w).replace('any ', '').split() if i[0] != '#']
     return out
 
 def q_kill(q): return q[3][0][0] if q[3] != 'check' and isinstance(q[3][0], tuple) and q[3][0][0].startswith('kill ') else None

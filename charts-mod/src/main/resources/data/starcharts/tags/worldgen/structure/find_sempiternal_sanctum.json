@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_blue",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_green",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_purple",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_red",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_white",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:sempiternal_sanctum_yellow",
+   "required": false
+  }
+ ]
+}

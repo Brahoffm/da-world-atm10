@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "repurposed_structures:shipwreck_crimson",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:shipwreck_end",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:shipwreck_nether_bricks",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:shipwreck_warped",
+   "required": false
+  }
+ ]
+}

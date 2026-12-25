@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "formationsoverworld:mesoamerican_temple",
+   "required": false
+  },
+  {
+   "id": "formationsoverworld:large_temple",
+   "required": false
+  },
+  {
+   "id": "formationsoverworld:small_temple",
+   "required": false
+  }
+ ]
+}

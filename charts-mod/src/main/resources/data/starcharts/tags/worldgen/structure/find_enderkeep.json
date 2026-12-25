@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "mes:enderkeep_courtyard",
+   "required": false
+  },
+  {
+   "id": "mes:enderwatch_tower",
+   "required": false
+  }
+ ]
+}

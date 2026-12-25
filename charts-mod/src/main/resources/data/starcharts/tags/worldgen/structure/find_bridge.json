@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "mns:bridge_1",
+   "required": false
+  },
+  {
+   "id": "mns:bridge_2",
+   "required": false
+  },
+  {
+   "id": "mns:bridge_3",
+   "required": false
+  },
+  {
+   "id": "mns:bridge_4",
+   "required": false
+  },
+  {
+   "id": "mns:bridge_5",
+   "required": false
+  },
+  {
+   "id": "mns:bridge_6",
+   "required": false
+  }
+ ]
+}

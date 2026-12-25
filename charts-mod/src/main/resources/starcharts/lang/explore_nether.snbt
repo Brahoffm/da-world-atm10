@@ -1,0 +1,95 @@
+{
+	chapter.3CF68ECBABE4DD4E.title: "&cThe Nether"
+	quest.10252D7A0B3072A1.quest_desc: ["Ignis waits in the middle."]
+	quest.10252D7A0B3072A1.title: "Burning Arena"
+	quest.10A3019ACC7E3B63.quest_desc: ["Small temples, each made of the land it stands in."]
+	quest.10A3019ACC7E3B63.title: "&cOld powers"
+	quest.119A6B7D2694EDA7.quest_desc: ["Blue wood and quiet neighbours."]
+	quest.119A6B7D2694EDA7.title: "Warped halls"
+	quest.120981C345B1B29C.quest_desc: ["They have a base here too."]
+	quest.120981C345B1B29C.title: "Outpost"
+	quest.131771BA9508CAC0.quest_desc: ["All that redstone, and lava below it."]
+	quest.131771BA9508CAC0.title: "Redstone Abyss"
+	quest.139A5F35ABC91679.quest_desc: ["Common, as castles go."]
+	quest.139A5F35ABC91679.title: "Blackstone Castle"
+	quest.13E92EA38BC7FF7A.quest_desc: ["Same halls, more fire."]
+	quest.13E92EA38BC7FF7A.title: "Stronghold, misplaced"
+	quest.165ACE625B6F849D.quest_desc: ["Somebody prays to the fire."]
+	quest.165ACE625B6F849D.title: "Shrine"
+	quest.1788BE3661795302.quest_desc: ["Every ruined gate has two ends."]
+	quest.1788BE3661795302.title: "The other side"
+	quest.179B7AB1E012B847.quest_desc: ["Ten blocks of obsidian and a spark. One step here is eight above. Do not try to sleep."]
+	quest.179B7AB1E012B847.title: "&cThe Nether"
+	quest.17F50DB5F54C3F3B.quest_desc: ["Like the ones above, but it burns."]
+	quest.17F50DB5F54C3F3B.title: "Small Nether Dungeon"
+	quest.1876C2D1BA5CF143.quest_desc: ["Do not breathe too deeply."]
+	quest.1876C2D1BA5CF143.title: "Mycotoxic Undergrowth"
+	quest.191DFA34B94EBEB2.quest_desc: ["Something to climb when the floor is lava."]
+	quest.191DFA34B94EBEB2.title: "Nether towers"
+	quest.1B4091A86DF8DA22.quest_desc: ["From nowhere to nowhere, over lava."]
+	quest.1B4091A86DF8DA22.title: "Bridge"
+	quest.1BBFD758802FCEEF.quest_desc: ["You can walk through where its heart was."]
+	quest.1BBFD758802FCEEF.title: "Giant Ribcage"
+	quest.1DF8B9AA8FC7C2B0.quest_desc: ["How large was that?"]
+	quest.1DF8B9AA8FC7C2B0.title: "&cBones and stones"
+	quest.34E8B479F192BFB5.quest_desc: ["Take it home, but do not use it there."]
+	quest.34E8B479F192BFB5.title: "Anchor altar"
+	quest.36FBD970D251A60B.quest_desc: ["Hoglins. Good meat, bad temper."]
+	quest.36FBD970D251A60B.title: "Crimson Forest"
+	quest.38B8C600794668B8.quest_desc: ["A battle ended here, and nobody cleaned up."]
+	quest.38B8C600794668B8.title: "&cDanger"
+	quest.39AAFF46F22C8C72.quest_desc: ["Everything a wizard could want, and those who keep it."]
+	quest.39AAFF46F22C8C72.title: "Citadel"
+	quest.3AB42CBB4868E714.quest_desc: ["Your move."]
+	quest.3AB42CBB4868E714.title: "Checkerboard Temple"
+	quest.3C230F71234CBA57.quest_desc: ["They tried."]
+	quest.3C230F71234CBA57.title: "Ruins"
+	quest.3C75DCD55E75816B.quest_desc: ["Follow it in. Then find your way out."]
+	quest.3C75DCD55E75816B.title: "Black Spiral"
+	quest.3D94AC4D73ECB07F.quest_desc: ["Piglins of taste."]
+	quest.3D94AC4D73ECB07F.title: "Crimson halls"
+	quest.3F20A2B770535BB7.quest_desc: ["Who reads down here?"]
+	quest.3F20A2B770535BB7.title: "Crimson Library"
+	quest.52327EDE4B3F6E44.quest_desc: ["A fortress with a fortress on top."]
+	quest.52327EDE4B3F6E44.title: "Mega Fortress"
+	quest.52E21B8EE9F0A394.quest_desc: ["On a sea of lava. How?"]
+	quest.52E21B8EE9F0A394.title: "Shipwreck"
+	quest.53B3376FCEA75478.quest_desc: ["Red rock, red fog, and ghasts that cry."]
+	quest.53B3376FCEA75478.title: "&cLands of fire"
+	quest.5506F38371809EA6.quest_desc: ["Buried in the Nether. Think about that."]
+	quest.5506F38371809EA6.title: "Graveyard"
+	quest.55E24EA790587977.quest_desc: ["A forge that burns blue."]
+	quest.55E24EA790587977.title: "The Soul Smithy"
+	quest.561539EA144EF107.quest_desc: ["Ore that grew out of the floor."]
+	quest.561539EA144EF107.title: "Spikes"
+	quest.598E77997E3C6667.quest_desc: ["Left where it fell."]
+	quest.598E77997E3C6667.title: "The great sword"
+	quest.5A82FD0A0D2D3F08.quest_desc: ["Dark, flat and wide."]
+	quest.5A82FD0A0D2D3F08.title: "Blackstone Basin"
+	quest.5B8C60FBC92BF418.quest_desc: ["Bones of something enormous, and slow going."]
+	quest.5B8C60FBC92BF418.title: "Soul Sand Valley"
+	quest.5C414376D3CE77AF.quest_desc: ["Blazes for rods, wither skeletons for skulls. You need both."]
+	quest.5C414376D3CE77AF.title: "&cStrongholds"
+	quest.7127F8C0490370A7.quest_desc: ["Mind the gap."]
+	quest.7127F8C0490370A7.title: "Train"
+	quest.71C8C3E2A42F4C31.quest_desc: ["A forest that is always about to burn."]
+	quest.71C8C3E2A42F4C31.title: "Infernal Holt"
+	quest.738065071F5FCDEC.quest_desc: ["The worst ground there is. Magma cubes love it."]
+	quest.738065071F5FCDEC.title: "Basalt Deltas"
+	quest.740CB64C5F69B788.quest_desc: ["Trial Chambers, made for people who found the others easy."]
+	quest.740CB64C5F69B788.title: "Trials below"
+	quest.751B9397AD306D1E.quest_desc: ["Wear gold, and do not touch the chests while they look."]
+	quest.751B9397AD306D1E.title: "Bastion Remnant"
+	quest.777AC97B5571D9EF.quest_desc: ["A whole city, and nobody friendly in it."]
+	quest.777AC97B5571D9EF.title: "City of the Nether"
+	quest.7875C6E3388EA960.quest_desc: ["Only Endermen live here. The safest place down here."]
+	quest.7875C6E3388EA960.title: "Warped Forest"
+	quest.78D169E59AE16554.quest_desc: ["It looks back."]
+	quest.78D169E59AE16554.title: "Giant Skull"
+	quest.7AC3903FDB4425B2.quest_desc: ["The trap is hotter here."]
+	quest.7AC3903FDB4425B2.title: "Pyramid of the Nether"
+	quest.7DE6C487F8A59D01.quest_desc: ["Market prices, paid in gold."]
+	quest.7DE6C487F8A59D01.title: "Piglins at home"
+	quest.7F89AD719C437F4B.quest_desc: ["A meadow that shines."]
+	quest.7F89AD719C437F4B.title: "Glistering Meadow"
+}

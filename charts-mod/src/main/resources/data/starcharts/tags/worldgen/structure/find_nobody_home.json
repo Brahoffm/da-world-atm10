@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "cataclysm:abandoned_village",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_occupied_village",
+   "required": false
+  }
+ ]
+}

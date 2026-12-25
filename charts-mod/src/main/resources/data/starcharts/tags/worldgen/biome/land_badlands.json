@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "minecraft:badlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooded_badlands",
+   "required": false
+  }
+ ]
+}

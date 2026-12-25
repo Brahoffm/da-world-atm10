@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "undergarden:gronglegrowth",
+   "required": false
+  },
+  {
+   "id": "undergarden:dense_forest",
+   "required": false
+  }
+ ]
+}

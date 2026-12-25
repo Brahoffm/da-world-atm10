@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "astralsorcery:column",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:dig_site",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:focal_point",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:moon_dial",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:obliteration",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:rotunda_1",
+   "required": false
+  },
+  {
+   "id": "astralsorcery:rotunda_2",
+   "required": false
+  }
+ ]
+}

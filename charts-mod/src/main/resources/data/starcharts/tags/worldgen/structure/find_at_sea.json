@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "minecraft:shipwreck",
+   "required": false
+  },
+  {
+   "id": "minecraft:shipwreck_beached",
+   "required": false
+  }
+ ]
+}

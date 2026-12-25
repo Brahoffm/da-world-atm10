@@ -1,0 +1,227 @@
+{
+	chapter.37AE80A35296416E.title: "&eFinds"
+	quest.10E7EC761ED45E92.quest_desc: ["It joins places that are far apart."]
+	quest.10E7EC761ED45E92.title: "Nexus Tower"
+	quest.116B202E8A2BDB1C.quest_desc: ["Stand clear."]
+	quest.116B202E8A2BDB1C.title: "Geyser"
+	quest.127397D14ECC8975.quest_desc: ["A village on top of itself."]
+	quest.127397D14ECC8975.title: "Villager Tower"
+	quest.13298F92A0AE6372.quest_desc: ["It leads ships home."]
+	quest.13298F92A0AE6372.title: "Lighthouse"
+	quest.13907F272C202FA5.quest_desc: ["Old mines. Follow the rails, cut the webs."]
+	quest.13907F272C202FA5.title: "&eBelow"
+	quest.139F219BDF6BF330.quest_desc: ["Half beast, half spell. They hunt in packs."]
+	quest.139F219BDF6BF330.title: "Wilden den"
+	quest.14570EA3A7BE3E3F.quest_desc: ["Maps on every wall. Take one."]
+	quest.14570EA3A7BE3E3F.title: "Cartographer's Tower"
+	quest.147AA1A3151C312D.quest_desc: ["They see you before you see them. Free the golem, he will help."]
+	quest.147AA1A3151C312D.title: "&eRaiders"
+	quest.165CBD71B3133943.quest_desc: ["Do not wake the crab."]
+	quest.165CBD71B3133943.title: "Amethyst Nest"
+	quest.17644F12145A3C56.quest_desc: ["Large webs. Larger owner."]
+	quest.17644F12145A3C56.title: "Ice Spider Den"
+	quest.1773F26561F16725.quest_desc: ["You will smell it first."]
+	quest.1773F26561F16725.title: "Pyromancer Tower"
+	quest.1844DEAB4330D282.quest_desc: ["So that is where the axes come from."]
+	quest.1844DEAB4330D282.title: "Pillager Factory"
+	quest.1897CB9BE69F3304.quest_desc: ["It fell long ago. The press inside starts a whole mod."]
+	quest.1897CB9BE69F3304.title: "Meteorite"
+	quest.18CEB2C0CB45EBB7.quest_desc: ["A ruined ring. The orb wakes it."]
+	quest.18CEB2C0CB45EBB7.title: "Starlit gate"
+	quest.18E4D9310CD8415A.quest_desc: ["A storm stands over it, always."]
+	quest.18E4D9310CD8415A.title: "Acropolis"
+	quest.18E4E238ADB09607.quest_desc: ["One person, one stool, a hundred miles of forest."]
+	quest.18E4E238ADB09607.title: "Fire Tower"
+	quest.18E5CDED8D09F8A4.quest_desc: ["Somebody has to dig for them."]
+	quest.18E5CDED8D09F8A4.title: "Pillager Mines"
+	quest.1991DFB7E36929CD.quest_desc: ["Small rooms with bad company."]
+	quest.1991DFB7E36929CD.title: "Dungeons"
+	quest.19AA322F618E6FF5.quest_desc: ["Whose was it? How tall were they?"]
+	quest.19AA322F618E6FF5.title: "The sword in the hill"
+	quest.1B50C8E83745A358.quest_desc: ["The ice won."]
+	quest.1B50C8E83745A358.title: "Impaled Icebreaker"
+	quest.1B9D85D698D5E137.quest_desc: ["Whatever was sacred, the box is still there."]
+	quest.1B9D85D698D5E137.title: "Relic Temple"
+	quest.1BA4D9B16A59797D.quest_desc: ["Slippery stairs."]
+	quest.1BA4D9B16A59797D.title: "Ice Tower"
+	quest.1CECDA65B3374A17.quest_desc: ["A tower that grew."]
+	quest.1CECDA65B3374A17.title: "Great Toadstool"
+	quest.1DDE8C8370CBD129.quest_desc: ["The one with somebody still inside."]
+	quest.1DDE8C8370CBD129.title: "Cursed Pyramid"
+	quest.1E76F6297C6F84C5.quest_desc: ["They came by sea."]
+	quest.1E76F6297C6F84C5.title: "Raiders' ship"
+	quest.1EF62170BE80F3D3.quest_desc: ["Fish for dinner. Again."]
+	quest.1EF62170BE80F3D3.title: "By the sea"
+	quest.1F61F52495D9CBBB.quest_desc: ["Mind the cannons."]
+	quest.1F61F52495D9CBBB.title: "Galleon"
+	quest.1F7CD664956862A0.quest_desc: ["Nearly all of it is buried. Bring a brush, not a shovel."]
+	quest.1F7CD664956862A0.title: "Trail Ruins"
+	quest.1FFD1D39A624B913.quest_desc: ["Walls without a roof. Look under the rubble."]
+	quest.1FFD1D39A624B913.title: "&eRuins"
+	quest.303DBFCCB6F6841E.quest_desc: ["One chest holds a map. Read it."]
+	quest.303DBFCCB6F6841E.title: "&eAt sea"
+	quest.305B37A4B764F21A.quest_desc: ["An Ancient City with the sea on top. Rare."]
+	quest.305B37A4B764F21A.title: "Drowned city"
+	quest.30C9F00C3DE65651.quest_desc: ["The ashes are still warm."]
+	quest.30C9F00C3DE65651.title: "Camp"
+	quest.315713415416AB65.quest_desc: ["A light in the sand."]
+	quest.315713415416AB65.title: "Desert Shrine"
+	quest.3206054797E1725D.quest_desc: ["A village where something else moved in."]
+	quest.3206054797E1725D.title: "Nobody home"
+	quest.3234D2A549994C32.quest_desc: ["It has gone on working all this time."]
+	quest.3234D2A549994C32.title: "Ancient Factory"
+	quest.32D848945C69DB7C.quest_desc: ["Someone had a large house here."]
+	quest.32D848945C69DB7C.title: "Old foundations"
+	quest.33FFA4E4874AA82C.quest_desc: ["Things others built, and left. Stand inside one and the quest is done. Many are guarded, all of them hold something. Any of a kind will do, whoever built it."]
+	quest.33FFA4E4874AA82C.title: "&eFinds"
+	quest.34703E8D6F61A9E5.quest_desc: ["Do not step on the plate in the middle."]
+	quest.34703E8D6F61A9E5.title: "&eTemples"
+	quest.351E6C1C212FF1F9.quest_desc: ["Beds, food, and people to trade with. Ring the bell if you dare."]
+	quest.351E6C1C212FF1F9.title: "&eVillages"
+	quest.35A4053899840199.quest_desc: ["A grave with stairs."]
+	quest.35A4053899840199.title: "Zombie Dungeon"
+	quest.36BD3FDBAC48C81D.quest_desc: ["Three levers and a lot of arrows."]
+	quest.36BD3FDBAC48C81D.title: "Jungle Temple"
+	quest.36E0A2E5DB475CB3.quest_desc: ["Stalls, and a crowd."]
+	quest.36E0A2E5DB475CB3.title: "Market day"
+	quest.36EEF3BFFD0349FD.quest_desc: ["Someone lost their ground, not their castle."]
+	quest.36EEF3BFFD0349FD.title: "Castle in the sky"
+	quest.3796199C8C0395F1.quest_desc: ["Dead wizards, and what they knew."]
+	quest.3796199C8C0395F1.title: "Catacombs"
+	quest.3883013D97EDBB0D.quest_desc: ["Dust, books, and a noise upstairs."]
+	quest.3883013D97EDBB0D.title: "Old Manor"
+	quest.3887FE3E0B30BDB5.quest_desc: ["The safest village there is."]
+	quest.3887FE3E0B30BDB5.title: "Among mushrooms"
+	quest.3943BAC0D048F4F9.quest_desc: ["Nobody watches any more."]
+	quest.3943BAC0D048F4F9.title: "Watchtower"
+	quest.3B6897904AA83507.quest_desc: ["It hangs in the sky and does not mean well."]
+	quest.3B6897904AA83507.title: "Warship"
+	quest.3BC11F1D25D9D6A0.quest_desc: ["They lock their doors, and they are right."]
+	quest.3BC11F1D25D9D6A0.title: "In the dark forest"
+	quest.3C99BEC68F191789.quest_desc: ["One tower, one bored guard."]
+	quest.3C99BEC68F191789.title: "Lookout"
+	quest.3CA191A49AD69F75.quest_desc: ["A fine house among shivering trees."]
+	quest.3CA191A49AD69F75.title: "Aspen Manor"
+	quest.3CCF1C458E32F616.quest_desc: ["Hidden well, and still in order."]
+	quest.3CCF1C458E32F616.title: "Arcane Library"
+	quest.3DCCE663B3B49BDE.quest_desc: ["Built out of the hills they stand on."]
+	quest.3DCCE663B3B49BDE.title: "In the badlands"
+	quest.3F8BD91C25D3CFBE.quest_desc: ["A hollow stone, full of crystals."]
+	quest.3F8BD91C25D3CFBE.title: "Geode"
+	quest.3FC0123730F0DF55.quest_desc: ["Whatever it was, it is over."]
+	quest.3FC0123730F0DF55.title: "Obliteration"
+	quest.50BB8F5C8D91CBF6.quest_desc: ["They dug down, and stayed."]
+	quest.50BB8F5C8D91CBF6.title: "Under the ground"
+	quest.512D367E49FD2D44.quest_desc: ["Places left by whoever fought them last. Read what is written."]
+	quest.512D367E49FD2D44.title: "&eWhere the great ones sleep"
+	quest.51724A4B14B3C261.quest_desc: ["So this is where they go."]
+	quest.51724A4B14B3C261.title: "Traders' camp"
+	quest.519B26C9FFA641CD.quest_desc: ["Copper halls that test you. More friends, more monsters, more loot."]
+	quest.519B26C9FFA641CD.title: "Trial Chambers"
+	quest.51EAAAA0D4E6BB4A.quest_desc: ["The ones who visit your colony live here. Visit back."]
+	quest.51EAAAA0D4E6BB4A.title: "Raider camp"
+	quest.53934595DFDF619F.quest_desc: ["A house, a field and a lot of hay."]
+	quest.53934595DFDF619F.title: "Farms"
+	quest.5572716877DB9EB6.quest_desc: ["One kind keeps its lights up all year."]
+	quest.5572716877DB9EB6.title: "In the snow"
+	quest.56112733087B6550.quest_desc: ["The king has left."]
+	quest.56112733087B6550.title: "Castle ruins"
+	quest.5778461ED3173AE8.quest_desc: ["They built it for themselves. It is adorable."]
+	quest.5778461ED3173AE8.title: "Starbuncle Shrine"
+	quest.5798E43833FDD82A.quest_desc: ["Still afloat. Knock first."]
+	quest.5798E43833FDD82A.title: "Pirate Ship"
+	quest.57B564643E7284CF.quest_desc: ["The beer is long gone. Check the cellar."]
+	quest.57B564643E7284CF.title: "Tavern"
+	quest.583A726CD5BDD023.quest_desc: ["Each floor is worse than the one below. The chest is on top."]
+	quest.583A726CD5BDD023.title: "Tower of something"
+	quest.59BE314D46050B3A.quest_desc: ["Pale stone, set up to catch starlight."]
+	quest.59BE314D46050B3A.title: "Marble in the wild"
+	quest.5B471297D8FD67A6.quest_desc: ["Gold in the chest, and half the work for a gate of your own."]
+	quest.5B471297D8FD67A6.title: "Ruined gate"
+	quest.5BC867482821DCA3.quest_desc: ["It is only a rabbit. Is it not?"]
+	quest.5BC867482821DCA3.title: "Rabbit Castle"
+	quest.5BF6D743E40B753F.quest_desc: ["Some of them live up in the trees."]
+	quest.5BF6D743E40B753F.title: "In the jungle"
+	quest.5CE08DD801533CD9.quest_desc: ["She likes the view."]
+	quest.5CE08DD801533CD9.title: "Witch Tower"
+	quest.5D612977BD634DAD.quest_desc: ["Follow the map to the cross, then dig."]
+	quest.5D612977BD634DAD.title: "X marks the spot"
+	quest.5DD997F0DD96D20F.quest_desc: ["Throw an Eye of Ender and follow it. The library alone is worth it."]
+	quest.5DD997F0DD96D20F.title: "Stronghold"
+	quest.5E6577D9396BB10E.quest_desc: ["A hole, a nest, and then a bigger nest."]
+	quest.5E6577D9396BB10E.title: "Spider Dungeon"
+	quest.5EA290D7DBFDB462.quest_desc: ["He was onto something."]
+	quest.5EA290D7DBFDB462.title: "Engineer's Tower"
+	quest.5EF65311F4A58F90.quest_desc: ["Let them sleep."]
+	quest.5EF65311F4A58F90.title: "Graves"
+	quest.7000D072D265C4F0.quest_desc: ["Three Elder Guardians, eight blocks of gold, and no air."]
+	quest.7000D072D265C4F0.title: "Ocean Monument"
+	quest.7073C61EE43C9582.quest_desc: ["Where nobody thought to look for one."]
+	quest.7073C61EE43C9582.title: "Lost temples"
+	quest.70BCA4965D8206D2.quest_desc: ["Wizards live as far up as they can."]
+	quest.70BCA4965D8206D2.title: "Mountain Tower"
+	quest.713022F13DCA8087.quest_desc: ["It asks nothing. Dig between the paws."]
+	quest.713022F13DCA8087.title: "Sphinx"
+	quest.713569AFF0F0DB94.quest_desc: ["A church without a village."]
+	quest.713569AFF0F0DB94.title: "Empty pews"
+	quest.71AE4E014AFA3900.quest_desc: ["In the snow, in the sea, among flowers."]
+	quest.71AE4E014AFA3900.title: "Pyramids elsewhere"
+	quest.71C086957FCC705D.quest_desc: ["Something to hold on to."]
+	quest.71C086957FCC705D.title: "Pillar in the sea"
+	quest.71CAF7B2B19A5884.quest_desc: ["They thought big."]
+	quest.71CAF7B2B19A5884.title: "Great Pyramid"
+	quest.71FCB447ABDD4F21.quest_desc: ["Villages built from strange woods."]
+	quest.71FCB447ABDD4F21.title: "Out of the way"
+	quest.72018BA9580BA363.quest_desc: ["One green, one red, one white. Any will do."]
+	quest.72018BA9580BA363.title: "Three towers"
+	quest.7248801544CD51E3.quest_desc: ["The line goes nowhere. The rails are free."]
+	quest.7248801544CD51E3.title: "Railway"
+	quest.724DD668236ABD89.quest_desc: ["Whoever built them had lost the sea."]
+	quest.724DD668236ABD89.title: "Monuments on land"
+	quest.7254E52603EA943C.quest_desc: ["One villager who had enough of the others."]
+	quest.7254E52603EA943C.title: "Outcast"
+	quest.73721E24D1D5C441.quest_desc: ["A small one. Still hot."]
+	quest.73721E24D1D5C441.title: "Fallen star"
+	quest.73874F73682D6A67.quest_desc: ["Someone always wanted to see further."]
+	quest.73874F73682D6A67.title: "&eTowers"
+	quest.748DEF10FF4D003C.quest_desc: ["It tells the time to those who wait for night."]
+	quest.748DEF10FF4D003C.title: "Moon Dial"
+	quest.74C864F87419F48C.quest_desc: ["Far down, and it is lived in."]
+	quest.74C864F87419F48C.title: "Sunken City"
+	quest.751B833A7FAD4ADE.quest_desc: ["On stilts, wisely."]
+	quest.751B833A7FAD4ADE.title: "In the swamp"
+	quest.754F2CA6285B13B3.quest_desc: ["Floor after floor, and each is meaner."]
+	quest.754F2CA6285B13B3.title: "The long way down"
+	quest.7572A711950B21FA.quest_desc: ["Arrows from every side."]
+	quest.7572A711950B21FA.title: "Skeleton Dungeon"
+	quest.75C4163E43D4D44D.quest_desc: ["Drowned live here, and archaeologists should visit."]
+	quest.75C4163E43D4D44D.title: "Sunken ruins"
+	quest.75E3F6E08AEB800B.quest_desc: ["Cool houses around a well."]
+	quest.75E3F6E08AEB800B.title: "In the sand"
+	quest.760253342BBD998B.quest_desc: ["Piglins, on the wrong side of the gate."]
+	quest.760253342BBD998B.title: "Sunken Bastion"
+	quest.78426305461B69BB.quest_desc: ["Good spells, bad hosts."]
+	quest.78426305461B69BB.title: "Evoker Fort"
+	quest.7860AE834F99612E.quest_desc: ["Far away and very large. Two Totems at least."]
+	quest.7860AE834F99612E.title: "Woodland Mansion"
+	quest.78AC8E5DFCC4B89D.quest_desc: ["No running. No jumping. No talking."]
+	quest.78AC8E5DFCC4B89D.title: "Ancient City"
+	quest.790CFEE14894CFC8.quest_desc: ["Look up now and then."]
+	quest.790CFEE14894CFC8.title: "&eIn the air"
+	quest.7B446A82F3EFC1C0.quest_desc: ["The goats are not theirs."]
+	quest.7B446A82F3EFC1C0.title: "In the mountains"
+	quest.7BBE552A294D9BE0.quest_desc: ["It still turns."]
+	quest.7BBE552A294D9BE0.title: "Windmill"
+	quest.7CE751D484131E43.quest_desc: ["They look out to sea."]
+	quest.7CE751D484131E43.title: "Moai"
+	quest.7D87E4D23877A4EE.quest_desc: ["A small stone roof in the woods. Blood was spilled here."]
+	quest.7D87E4D23877A4EE.title: "Dark Temple"
+	quest.7D8BA841F008D187.quest_desc: ["Whoever is in there was put there for a reason."]
+	quest.7D8BA841F008D187.title: "Frosted Prison"
+	quest.7DEB566F1881752B.quest_desc: ["Count the stairs."]
+	quest.7DEB566F1881752B.title: "Stepped temples"
+	quest.7E56B8F6F2353D9C.quest_desc: ["How did they get the stones up there?"]
+	quest.7E56B8F6F2353D9C.title: "Cathedral"
+	quest.7FA82D8401296386.quest_desc: ["A garden with a long way down."]
+	quest.7FA82D8401296386.title: "Floating islands"
+}

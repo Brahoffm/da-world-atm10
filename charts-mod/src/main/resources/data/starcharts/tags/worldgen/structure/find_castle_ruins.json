@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "mvs:castle_ruins",
+   "required": false
+  },
+  {
+   "id": "mss:castle_ruin",
+   "required": false
+  }
+ ]
+}

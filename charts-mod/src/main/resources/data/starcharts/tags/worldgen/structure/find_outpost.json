@@ -1,0 +1,76 @@
+{
+ "values": [
+  {
+   "id": "repurposed_structures:outpost_badlands",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_basalt",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_birch",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_crimson",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_desert",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_end",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_giant_tree_taiga",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_icy",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_jungle",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_mangrove",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_nether_brick",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_oak",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_ocean",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_savanna",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_snowy",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_soul",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_taiga",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:outpost_warped",
+   "required": false
+  }
+ ]
+}

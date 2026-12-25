@@ -75,6 +75,12 @@ craft_waystones a8e81865388a
 craft_weapons 152950b18dda
 craft_xycraft_machines af0a197331c3
 dwquests 0069eec19b23
+explore_finds bd1930212adb
+explore_lands 0fdb5e555373
+explore_nether c16a285b6ccf
+explore_space 93ce4c58fed0
+explore_the_end cdd93067f32a
+explore_worlds d9124cafa648
 first_light 46aaa6951d6a
 ironstar 0927a7fdd189
 road_to_the_stars b270a8194a86

@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "eternal_starlight:umbral_plains",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:glimmer_scrubland",
+   "required": false
+  }
+ ]
+}

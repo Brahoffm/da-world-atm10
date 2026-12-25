@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "ctov:large/village_mushroom",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_mushroom",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_mushroom",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_mushroom_fields",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:village_mushroom",
+   "required": false
+  }
+ ]
+}

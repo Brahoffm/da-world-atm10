@@ -1,0 +1,157 @@
+{
+	chapter.51D6C6C2101FE6C9.title: "&3Other worlds"
+	quest.106C19BCAFD2D2B2.quest_desc: ["A palace in the clouds, and its queen."]
+	quest.106C19BCAFD2D2B2.title: "Silver Dungeon"
+	quest.10A4B8B53AAE7941.quest_desc: ["Every leaf in another colour."]
+	quest.10A4B8B53AAE7941.title: "Enchanted Forest"
+	quest.10BF84243A369A1F.quest_desc: ["Under the swamp. Half bull, half mushroom."]
+	quest.10BF84243A369A1F.title: "Labyrinth"
+	quest.14AD7DD5B85CE2B0.quest_desc: ["You can not tell where the sky ends."]
+	quest.14AD7DD5B85CE2B0.title: "Starlit Sea"
+	quest.14B97257CEBF71B9.quest_desc: ["Wax from floor to ceiling."]
+	quest.14B97257CEBF71B9.title: "Hive Wall"
+	quest.1545F4DCE9F37635.quest_desc: ["Aim for open mouths."]
+	quest.1545F4DCE9F37635.title: "Hydra Lair"
+	quest.17C332C29CA259C5.quest_desc: ["Soft. The blue ones bounce."]
+	quest.17C332C29CA259C5.title: "A cloud to stand on"
+	quest.17C4C875AEC07DF7.quest_desc: ["Cows with wings. You will get used to it."]
+	quest.17C4C875AEC07DF7.title: "Skyroot Meadow"
+	quest.1802F7B6E5C1E7BC.quest_desc: ["The trees up here have gold in them."]
+	quest.1802F7B6E5C1E7BC.title: "Skyroot woods"
+	quest.183FF8FE5BBE40D3.quest_desc: ["What they dream of all winter."]
+	quest.183FF8FE5BBE40D3.title: "Floral Meadow"
+	quest.185EA0AC38636255.quest_desc: ["No straight tree in it."]
+	quest.185EA0AC38636255.title: "Wigglewood Forest"
+	quest.1894015299769852.quest_desc: ["The Forgotten Guardian has not forgotten."]
+	quest.1894015299769852.title: "Catacombs"
+	quest.19295680F1C09EA2.quest_desc: ["Six colours, six trials. One is enough for this quest."]
+	quest.19295680F1C09EA2.title: "Sempiternal Sanctum"
+	quest.1AACE3C26C2AE1B7.quest_desc: ["Something lives in the roots."]
+	quest.1AACE3C26C2AE1B7.title: "Dark Swamp"
+	quest.1B57B86E554100F8.quest_desc: ["It never gets darker, and never lighter."]
+	quest.1B57B86E554100F8.title: "Under the evening sky"
+	quest.1C2A69A066CD2617.quest_desc: ["Throw his own spells back at him."]
+	quest.1C2A69A066CD2617.title: "Lich Tower"
+	quest.1C60CB883FDD3F77.quest_desc: ["The Stalker keeps what is left of them."]
+	quest.1C60CB883FDD3F77.title: "Ancient Temple"
+	quest.1D112F8BF5CBDF7D.quest_desc: ["Aim, jump, or fight."]
+	quest.1D112F8BF5CBDF7D.title: "Games"
+	quest.1E7147B608D8B176.quest_desc: ["You will sneeze."]
+	quest.1E7147B608D8B176.title: "Pollinated Fields"
+	quest.1F10F08079FB52EA.quest_desc: ["Water in a glowstone gate. Step carefully: it is a long way down."]
+	quest.1F10F08079FB52EA.title: "&bThe Aether"
+	quest.306C119D2A0DC52C.quest_desc: ["Taller than the trees."]
+	quest.306C119D2A0DC52C.title: "Mushroom Forest"
+	quest.31133484F5B9A9BB.quest_desc: ["He throws ice, and then he throws you."]
+	quest.31133484F5B9A9BB.title: "Yeti Cave"
+	quest.32DC29E89A71919E.quest_desc: ["Trees that smoke."]
+	quest.32DC29E89A71919E.title: "Smogstem Forest"
+	quest.32E00A7D4FF7B39B.quest_desc: ["Something floats at the very top."]
+	quest.32E00A7D4FF7B39B.title: "Dark Tower"
+	quest.3375DAA6C485152B.quest_desc: ["Flowers around a pool, and a diamond."]
+	quest.3375DAA6C485152B.title: "&2The Twilight Forest"
+	quest.34B3C11814361E72.quest_desc: ["The hill is full of ore, and of those who dug it out."]
+	quest.34B3C11814361E72.title: "Hollow Hill"
+	quest.34B62FF8F83FCDB3.quest_desc: ["Webs and lanterns, all year round."]
+	quest.34B62FF8F83FCDB3.title: "Spooky Forest"
+	quest.350619FEF0476FE5.quest_desc: ["Always keep a hand on the left wall."]
+	quest.350619FEF0476FE5.title: "Hedge Maze"
+	quest.35AF55EB5CC33681.quest_desc: ["Blue leaves, and the stars never move."]
+	quest.35AF55EB5CC33681.title: "Starlight Forest"
+	quest.36473F1EDB86B536.quest_desc: ["At the end of everything here."]
+	quest.36473F1EDB86B536.title: "Final Castle"
+	quest.370DA18971AC2B65.quest_desc: ["A pearl, thrown at a hive."]
+	quest.370DA18971AC2B65.title: "&6The Bumblezone"
+	quest.37B02740B753D522.quest_desc: ["Cold light."]
+	quest.37B02740B753D522.title: "Permafrost"
+	quest.387389115ADAAA9F.quest_desc: ["Yes, there is a hotel."]
+	quest.387389115ADAAA9F.title: "Guests"
+	quest.39117DFC81A57A16.quest_desc: ["Through the ring the orb woke up."]
+	quest.39117DFC81A57A16.title: "&9Eternal Starlight"
+	quest.398C50FB0B711926.quest_desc: ["It made one golem too many."]
+	quest.398C50FB0B711926.title: "Golem Forge"
+	quest.3AF05042EAD6C0D0.quest_desc: ["Sweet, and it heals your bees."]
+	quest.3AF05042EAD6C0D0.title: "Sugar Water Floor"
+	quest.3B3D90D51DFD8E9F.quest_desc: ["Older than the bees."]
+	quest.3B3D90D51DFD8E9F.title: "Howling Constructs"
+	quest.3B79A394415DA550.quest_desc: ["Climb it from the inside."]
+	quest.3B79A394415DA550.title: "Hollow Tree"
+	quest.3BC53E8E1CA2FCC5.quest_desc: ["It is how they tell each other the way."]
+	quest.3BC53E8E1CA2FCC5.title: "Dance floor"
+	quest.3C0243066293EBF0.quest_desc: ["Behind the frame in the Ancient City. Everything here listens."]
+	quest.3C0243066293EBF0.title: "&3The Otherside"
+	quest.3D6A4BA1AFA17D92.quest_desc: ["Six more worlds lie behind gates, hives and frames. Each has a tab of its own for its treasures. This one is for walking through them."]
+	quest.3D6A4BA1AFA17D92.title: "&3Other worlds"
+	quest.3DB50323B5D3C321.quest_desc: ["The first fight. Let it run into the walls."]
+	quest.3DB50323B5D3C321.title: "Naga Courtyard"
+	quest.3DBA8B30764E9A0D.quest_desc: ["Still water, and lights below."]
+	quest.3DBA8B30764E9A0D.title: "Ancient Sea"
+	quest.3E6C1DF96738318F.quest_desc: ["The locals do not like you."]
+	quest.3E6C1DF96738318F.title: "Denizen Camp"
+	quest.501B31F843A741EC.quest_desc: ["Crystals between the trees."]
+	quest.501B31F843A741EC.title: "Rogdorium Grove"
+	quest.5077835328E78760.quest_desc: ["Things that hang where nothing should."]
+	quest.5077835328E78760.title: "High places"
+	quest.51FB0FA1602D55F1.quest_desc: ["Thick, green, and hard to say."]
+	quest.51FB0FA1602D55F1.title: "Gronglegrowth"
+	quest.5245DC0010220D01.quest_desc: ["Her Majesty will see you. Bring gifts."]
+	quest.5245DC0010220D01.title: "The throne"
+	quest.542659FF5E1BD9D9.quest_desc: ["The coldest welcome there is."]
+	quest.542659FF5E1BD9D9.title: "Aurora Palace"
+	quest.55626753F64307DA.quest_desc: ["Wings, and still they take the train."]
+	quest.55626753F64307DA.title: "Bee subway"
+	quest.55B9DAD18FF891CE.quest_desc: ["Wide, dark, and full of small lights."]
+	quest.55B9DAD18FF891CE.title: "Umbral Plains"
+	quest.55E154B5567311A8.quest_desc: ["The sand cuts."]
+	quest.55E154B5567311A8.title: "Crystallized Desert"
+	quest.586A7A99769AB3DE.quest_desc: ["The Slider hates pickaxes. Use one."]
+	quest.586A7A99769AB3DE.title: "Bronze Dungeon"
+	quest.5ABB938B0A4D6783.quest_desc: ["Thousands of small lights."]
+	quest.5ABB938B0A4D6783.title: "Firefly Forest"
+	quest.5AFFB3084ED0CDEB.quest_desc: ["The gardener is still at work."]
+	quest.5AFFB3084ED0CDEB.title: "Cursed Garden"
+	quest.5B416B7C6918D923.quest_desc: ["A ram who lost his colours. Bring him all sixteen."]
+	quest.5B416B7C6918D923.title: "Quest Grove"
+	quest.5BFDC51D7A423E3F.quest_desc: ["Every room has six sides."]
+	quest.5BFDC51D7A423E3F.title: "Cell Maze"
+	quest.5CA9EDD6A2BC3AB7.quest_desc: ["Honey, gone hard over a thousand years."]
+	quest.5CA9EDD6A2BC3AB7.title: "Crystal Canyon"
+	quest.5D529970D599BB03.quest_desc: ["A ball of fire in a round room. Bring ice."]
+	quest.5D529970D599BB03.title: "Gold Dungeon"
+	quest.5EFE922E3E7B68CB.quest_desc: ["Keep your feet quiet."]
+	quest.5EFE922E3E7B68CB.title: "Deeplands"
+	quest.5F37E4BAD28A7A4E.quest_desc: ["They fought well. They still do."]
+	quest.5F37E4BAD28A7A4E.title: "Knights' Stronghold"
+	quest.71E5C57F68F5659D.quest_desc: ["Hold your breath."]
+	quest.71E5C57F68F5659D.title: "Smog Spires"
+	quest.72DFB69100D8A4F6.quest_desc: ["Red, blue, black, white or puffy. Choose one."]
+	quest.72DFB69100D8A4F6.title: "Mushroom bogs"
+	quest.73A5EE84C2876307.quest_desc: ["Trees that answer."]
+	quest.73A5EE84C2876307.title: "Echoing Forest"
+	quest.73AF0A8C6447F097.quest_desc: ["Cold, for a place without a sky."]
+	quest.73AF0A8C6447F097.title: "Frostfields"
+	quest.74A6FD0011637CB1.quest_desc: ["Old trees with a gold shine."]
+	quest.74A6FD0011637CB1.title: "Torreya Forest"
+	quest.74C87DB796DD1CD8.quest_desc: ["They believe in something large and striped."]
+	quest.74C87DB796DD1CD8.title: "Shrines of the hive"
+	quest.75B03CD716EDBA62.quest_desc: ["Mines run dry, and rooms run empty."]
+	quest.75B03CD716EDBA62.title: "What they left"
+	quest.75DF117CC81C4C9F.quest_desc: ["Pretty. It bites."]
+	quest.75DF117CC81C4C9F.title: "Blooming Caverns"
+	quest.76B564929CF0D18C.quest_desc: ["Bring bottles. Do not get caught."]
+	quest.76B564929CF0D18C.title: "Honey, running"
+	quest.79DF794BA6E06105.quest_desc: ["Down, and further down."]
+	quest.79DF794BA6E06105.title: "The Abyss"
+	quest.7A17BC3F4CE6EC24.quest_desc: ["Red leaves on the ground, all year."]
+	quest.7A17BC3F4CE6EC24.title: "Scarlet Forest"
+	quest.7AA6C093917D9601.quest_desc: ["Whatever you hear, do not follow it."]
+	quest.7AA6C093917D9601.title: "Stranghoul Den"
+	quest.7AEEA4AC6679A37C.quest_desc: ["Worth the swim."]
+	quest.7AEEA4AC6679A37C.title: "Isles"
+	quest.7D1E5D0C451CC6EF.quest_desc: ["Large, slow, and fond of throwing blocks."]
+	quest.7D1E5D0C451CC6EF.title: "Troll Caves"
+	quest.7D5B0E88334ECC69.quest_desc: ["Below the bottom of the world, something grows."]
+	quest.7D5B0E88334ECC69.title: "&2The Undergarden"
+	quest.7F7F9638E7849011.quest_desc: ["Arr. Buzz."]
+	quest.7F7F9638E7849011.title: "Pirate bees"
+}

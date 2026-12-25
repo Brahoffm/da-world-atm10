@@ -1,0 +1,36 @@
+{
+ "values": [
+  {
+   "id": "mes:mega_ship",
+   "required": false
+  },
+  {
+   "id": "mes:mega_ship_basic",
+   "required": false
+  },
+  {
+   "id": "mes:mega_ship_crashed",
+   "required": false
+  },
+  {
+   "id": "mes:mega_ship_crashed_2",
+   "required": false
+  },
+  {
+   "id": "mes:mega_ship_crashed_deepslate",
+   "required": false
+  },
+  {
+   "id": "mes:mega_ship_deepslate",
+   "required": false
+  },
+  {
+   "id": "mes:mega_ship_deepslate_2",
+   "required": false
+  },
+  {
+   "id": "mes:mega_ship_deepslate_3",
+   "required": false
+  }
+ ]
+}

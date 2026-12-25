@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "regions_unexplored:highland_fields",
+   "required": false
+  },
+  {
+   "id": "regions_unexplored:mauve_hills",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "mns:giant_skull",
+   "required": false
+  },
+  {
+   "id": "mns:sandy_skull",
+   "required": false
+  }
+ ]
+}

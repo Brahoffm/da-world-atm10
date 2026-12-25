@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "mvs:floating_islands",
+   "required": false
+  },
+  {
+   "id": "mvs:large_floating_island",
+   "required": false
+  }
+ ]
+}

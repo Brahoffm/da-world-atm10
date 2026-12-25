@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "mvs:jungle_tower",
+   "required": false
+  },
+  {
+   "id": "mvs:red_tower",
+   "required": false
+  },
+  {
+   "id": "mvs:diorite_tower",
+   "required": false
+  }
+ ]
+}

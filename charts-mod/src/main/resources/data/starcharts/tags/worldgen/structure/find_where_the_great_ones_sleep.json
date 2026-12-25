@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "cataclysm:abandoned_temple",
+   "required": false
+  },
+  {
+   "id": "cataclysm:abandoned_spire",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_temple",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_site",
+   "required": false
+  }
+ ]
+}

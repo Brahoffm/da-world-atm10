@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:bayou",
+   "required": false
+  },
+  {
+   "id": "regions_unexplored:bayou",
+   "required": false
+  },
+  {
+   "id": "regions_unexplored:old_growth_bayou",
+   "required": false
+  }
+ ]
+}

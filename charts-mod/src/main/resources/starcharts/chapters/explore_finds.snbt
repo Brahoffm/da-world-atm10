@@ -1,0 +1,1527 @@
+{
+	progression_mode: "flexible"
+	autofocus_id: "33FFA4E4874AA82C"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "explore_finds"
+	group: "1D4B5A6E983D3482"
+	icon: { id: "explorerscompass:explorerscompass" }
+	id: "37AE80A35296416E"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "33FFA4E4874AA82C"
+			rewards: [
+				{ id: "7ACD397315A30D7B", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "59C5AACCB6993A5D", item: { count: 1, id: "explorerscompass:explorerscompass" }, type: "item" }
+			]
+			x: 0.53d
+			y: -0.75d
+		}
+		{
+			dependencies: ["33FFA4E4874AA82C"]
+			icon: { id: "minecraft:bell" }
+			id: "351E6C1C212FF1F9"
+			rewards: [
+				{ id: "5FC254778E549E54", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_villages", id: "3FB7A494D9BD1569", type: "structure" }
+			]
+			x: -2.47d
+			y: -2.25d
+		}
+		{
+			dependencies: ["351E6C1C212FF1F9"]
+			icon: { id: "minecraft:sandstone_stairs" }
+			id: "75E3F6E08AEB800B"
+			rewards: [
+				{ id: "37CB6A176A1ED094", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_in_the_sand", id: "16EAB0A67FC41CF1", type: "structure" }
+			]
+			x: -8.47d
+			y: -3.85d
+		}
+		{
+			dependencies: ["351E6C1C212FF1F9"]
+			icon: { id: "minecraft:snow_block" }
+			id: "5572716877DB9EB6"
+			rewards: [
+				{ id: "525AAAD0B1F680D3", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_in_the_snow", id: "7624C4E5F21F5229", type: "structure" }
+			]
+			x: -6.97d
+			y: -3.85d
+		}
+		{
+			dependencies: ["351E6C1C212FF1F9"]
+			icon: { id: "minecraft:jungle_planks" }
+			id: "5BF6D743E40B753F"
+			rewards: [
+				{ id: "3338745E5C743B3D", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_in_the_jungle", id: "7CC92A9DFB1FBBF0", type: "structure" }
+			]
+			x: -5.47d
+			y: -3.85d
+		}
+		{
+			dependencies: ["351E6C1C212FF1F9"]
+			icon: { id: "minecraft:terracotta" }
+			id: "3DCCE663B3B49BDE"
+			rewards: [
+				{ id: "5A83FB7BA827661A", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_in_the_badlands", id: "710468CB09EF8B76", type: "structure" }
+			]
+			x: -7.72d
+			y: -5.15d
+		}
+		{
+			dependencies: ["351E6C1C212FF1F9"]
+			icon: { id: "minecraft:cobblestone_stairs" }
+			id: "7B446A82F3EFC1C0"
+			rewards: [
+				{ id: "362E18AE0DD803CE", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_in_the_mountains", id: "18401E7B59431229", type: "structure" }
+			]
+			x: -6.22d
+			y: -5.15d
+		}
+		{
+			dependencies: ["351E6C1C212FF1F9"]
+			icon: { id: "minecraft:mangrove_planks" }
+			id: "751B833A7FAD4ADE"
+			rewards: [
+				{ id: "566E1DBF545E6906", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_in_the_swamp", id: "39077FC797CBC4F1", type: "structure" }
+			]
+			x: -0.22d
+			y: -3.85d
+		}
+		{
+			dependencies: ["751B833A7FAD4ADE"]
+			icon: { id: "minecraft:oak_boat" }
+			id: "1EF62170BE80F3D3"
+			rewards: [
+				{ id: "3B635A95FCEBD543", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_by_the_sea", id: "11856425EAC94EAB", type: "structure" }
+			]
+			x: -3.97d
+			y: -5.45d
+		}
+		{
+			dependencies: ["751B833A7FAD4ADE"]
+			icon: { id: "minecraft:red_mushroom" }
+			id: "3887FE3E0B30BDB5"
+			rewards: [
+				{ id: "13CB7BFF6512626F", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_among_mushrooms", id: "1450C1AEAECB7A83", type: "structure" }
+			]
+			x: -2.47d
+			y: -5.45d
+		}
+		{
+			dependencies: ["751B833A7FAD4ADE"]
+			icon: { id: "minecraft:dark_oak_planks" }
+			id: "3BC11F1D25D9D6A0"
+			rewards: [
+				{ id: "5AEA5F248B66BCF0", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_in_the_dark_forest", id: "3AC8B3BF69591267", type: "structure" }
+			]
+			x: -0.97d
+			y: -5.45d
+		}
+		{
+			dependencies: ["751B833A7FAD4ADE"]
+			icon: { id: "minecraft:lantern" }
+			id: "50BB8F5C8D91CBF6"
+			rewards: [
+				{ id: "7B96B5EE8C552487", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "underground_villages:underground_village", id: "57841BB2232DBAA2", type: "structure" }
+			]
+			x: -2.47d
+			y: -6.75d
+		}
+		{
+			dependencies: ["751B833A7FAD4ADE"]
+			icon: { id: "minecraft:lead" }
+			id: "51724A4B14B3C261"
+			rewards: [
+				{ id: "57BFE07058570CCF", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "towns_and_towers:exclusives/village_wandering_trader_camp", id: "37D498D4F2359522", type: "structure" }
+			]
+			x: 2.03d
+			y: -5.45d
+		}
+		{
+			dependencies: ["51724A4B14B3C261"]
+			icon: { id: "minecraft:barrel" }
+			id: "36E0A2E5DB475CB3"
+			rewards: [
+				{ id: "5E003DEA642178DB", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "mostructures:villager_market", id: "1D70638EB247DDEB", type: "structure" }
+			]
+			x: 0.53d
+			y: -7.05d
+		}
+		{
+			dependencies: ["51724A4B14B3C261"]
+			icon: { id: "minecraft:bricks" }
+			id: "127397D14ECC8975"
+			rewards: [
+				{ id: "79D4CCE92303239A", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "mostructures:villager_tower", id: "58B00438BD2D7E4D", type: "structure" }
+			]
+			x: 2.03d
+			y: -7.05d
+		}
+		{
+			dependencies: ["51724A4B14B3C261"]
+			icon: { id: "biomeswevegone:skyris_sapling" }
+			id: "71FCB447ABDD4F21"
+			rewards: [
+				{ count: 4, id: "58F90454770D0DB9", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
+				{ id: "723CB909EFB73B41", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_out_of_the_way", id: "3044674FD91B745E", type: "structure" }
+			]
+			x: 3.53d
+			y: -7.05d
+		}
+		{
+			dependencies: ["33FFA4E4874AA82C"]
+			icon: { id: "minecraft:mossy_stone_bricks" }
+			id: "1FFD1D39A624B913"
+			rewards: [
+				{ id: "5AB406A46170B97A", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_ruins", id: "183566F1188EADE7", type: "structure" }
+			]
+			x: -2.47d
+			y: 0.75d
+		}
+		{
+			dependencies: ["1FFD1D39A624B913"]
+			icon: { id: "minecraft:brush" }
+			id: "1F7CD664956862A0"
+			rewards: [
+				{ id: "18921FE73BA26D32", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "minecraft:trail_ruins", id: "107773DF7F3C5D67", type: "structure" }
+			]
+			x: -8.47d
+			y: 2.35d
+		}
+		{
+			dependencies: ["1FFD1D39A624B913"]
+			icon: { id: "minecraft:crying_obsidian" }
+			id: "5B471297D8FD67A6"
+			rewards: [
+				{ id: "1E0A74E7F0346DE1", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_ruined_gate", id: "7780916BC419562F", type: "structure" }
+			]
+			x: -6.97d
+			y: 2.35d
+		}
+		{
+			dependencies: ["1FFD1D39A624B913"]
+			icon: { id: "minecraft:cracked_stone_bricks" }
+			id: "32D848945C69DB7C"
+			rewards: [
+				{ id: "509D23E0E82BA415", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_old_foundations", id: "51E439BD833B96B2", type: "structure" }
+			]
+			x: -5.47d
+			y: 2.35d
+		}
+		{
+			dependencies: ["1FFD1D39A624B913"]
+			icon: { id: "minecraft:skeleton_skull" }
+			id: "5EF65311F4A58F90"
+			rewards: [
+				{ id: "58CAC0730E54E64A", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_graves", id: "1708058DA528EC33", type: "structure" }
+			]
+			x: -0.22d
+			y: 2.35d
+		}
+		{
+			dependencies: ["5EF65311F4A58F90"]
+			icon: { id: "minecraft:bookshelf" }
+			id: "3883013D97EDBB0D"
+			rewards: [
+				{ id: "730D3C6EEB76AA1D", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "structory:old_manor", id: "5DF077ED35B9CFD0", type: "structure" }
+			]
+			x: -3.97d
+			y: 3.95d
+		}
+		{
+			dependencies: ["5EF65311F4A58F90"]
+			icon: { id: "minecraft:white_stained_glass" }
+			id: "713569AFF0F0DB94"
+			rewards: [
+				{ id: "75EB6BBC25678DAE", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_empty_pews", id: "5B2B13E94F938FF4", type: "structure" }
+			]
+			x: -2.47d
+			y: 3.95d
+		}
+		{
+			dependencies: ["5EF65311F4A58F90"]
+			icon: { id: "minecraft:red_stained_glass" }
+			id: "7E56B8F6F2353D9C"
+			rewards: [
+				{ id: "5ED40851C7D37F17", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "mvs:cathedral", id: "58C355441CDE79A0", type: "structure" }
+			]
+			x: -0.97d
+			y: 3.95d
+		}
+		{
+			dependencies: ["5EF65311F4A58F90"]
+			icon: { id: "minecraft:stone_bricks" }
+			id: "56112733087B6550"
+			rewards: [
+				{ id: "304D3BD73AD9A241", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_castle_ruins", id: "59B96B9E4583FD89", type: "structure" }
+			]
+			x: -3.97d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5EF65311F4A58F90"]
+			icon: { id: "minecraft:campfire" }
+			id: "30C9F00C3DE65651"
+			rewards: [
+				{ id: "57367201E3C93607", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_camp", id: "3C33FE42B7856EBA", type: "structure" }
+			]
+			x: -2.47d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5EF65311F4A58F90"]
+			icon: { id: "minecraft:cauldron" }
+			id: "7254E52603EA943C"
+			rewards: [
+				{ id: "1A9DB5FAC6DE4CCD", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_outcast", id: "5B342BF29802ABBD", type: "structure" }
+			]
+			x: -0.97d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5EF65311F4A58F90"]
+			icon: { id: "minecraft:hay_block" }
+			id: "53934595DFDF619F"
+			rewards: [
+				{ id: "7B739FEEA9895D5E", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_farms", id: "7147A397287147DC", type: "structure" }
+			]
+			x: 2.03d
+			y: 3.95d
+		}
+		{
+			dependencies: ["53934595DFDF619F"]
+			icon: { id: "minecraft:barrel" }
+			id: "57B564643E7284CF"
+			rewards: [
+				{ id: "5ECFDBFB2BCD8AD5", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_tavern", id: "32DEEDF4AA4079D3", type: "structure" }
+			]
+			x: 0.53d
+			y: 5.55d
+		}
+		{
+			dependencies: ["53934595DFDF619F"]
+			icon: { id: "biomeswevegone:aspen_sapling" }
+			id: "3CA191A49AD69F75"
+			rewards: [
+				{ id: "34594D6B91930D3F", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_aspen_manor", id: "334E4615C833CA6F", type: "structure" }
+			]
+			x: 2.03d
+			y: 5.55d
+		}
+		{
+			dependencies: ["53934595DFDF619F"]
+			icon: { id: "minecraft:white_wool" }
+			id: "7BBE552A294D9BE0"
+			rewards: [
+				{ id: "3ECFFC61BAB346AF", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "mvs:windmill", id: "554ABA6E96EA27D8", type: "structure" }
+			]
+			x: 3.53d
+			y: 5.55d
+		}
+		{
+			dependencies: ["53934595DFDF619F"]
+			icon: { id: "minecraft:rail" }
+			id: "7248801544CD51E3"
+			rewards: [
+				{ count: 32, id: "72E8850D9F5061FF", item: { count: 1, id: "minecraft:torch" }, type: "item" }
+				{ id: "57A34C0C423A609D", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ structure: "mvs:railway", id: "1CD5CDF308C55F0E", type: "structure" }
+			]
+			x: 2.03d
+			y: 6.85d
+		}
+		{
+			dependencies: ["33FFA4E4874AA82C"]
+			icon: { id: "minecraft:ladder" }
+			id: "73874F73682D6A67"
+			rewards: [
+				{ id: "33062BB952662C71", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_towers", id: "55A4E39DB6311C88", type: "structure" }
+			]
+			x: 3.53d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73874F73682D6A67"]
+			icon: { id: "minecraft:sea_lantern" }
+			id: "13298F92A0AE6372"
+			rewards: [
+				{ id: "38F58679597AFD9B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_lighthouse", id: "338D9E7BAB00D8A7", type: "structure" }
+			]
+			x: 5.12d
+			y: -5.25d
+		}
+		{
+			dependencies: ["73874F73682D6A67"]
+			icon: { id: "minecraft:smoker" }
+			id: "18E4E238ADB09607"
+			rewards: [
+				{ id: "7BD54FC50BF13D06", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_fire_tower", id: "53AED894B6F60157", type: "structure" }
+			]
+			x: 5.12d
+			y: -3.75d
+		}
+		{
+			dependencies: ["73874F73682D6A67"]
+			icon: { id: "minecraft:piston" }
+			id: "5EA290D7DBFDB462"
+			rewards: [
+				{ id: "7956847D0AA35746", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "structory_towers:engineer_tower", id: "33592E6B07E51F17", type: "structure" }
+			]
+			x: 5.12d
+			y: -2.25d
+		}
+		{
+			dependencies: ["73874F73682D6A67"]
+			icon: { id: "minecraft:red_mushroom_block" }
+			id: "1CECDA65B3374A17"
+			rewards: [
+				{ id: "1A9A17C750A550C0", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_great_toadstool", id: "78C49C78556FC628", type: "structure" }
+			]
+			x: 6.43d
+			y: -3.75d
+		}
+		{
+			dependencies: ["73874F73682D6A67"]
+			icon: { id: "minecraft:stone_brick_wall" }
+			id: "3943BAC0D048F4F9"
+			rewards: [
+				{ id: "1282AB992E5AED8F", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_watchtower", id: "3CA9188AF130A393", type: "structure" }
+			]
+			x: 5.12d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3943BAC0D048F4F9"]
+			icon: { id: "minecraft:packed_ice" }
+			id: "1BA4D9B16A59797D"
+			rewards: [
+				{ id: "5673B5344CA8477D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "mostructures:ice_tower", id: "3F9BD51F7B164615", type: "structure" }
+			]
+			x: 6.73d
+			y: -0.75d
+		}
+		{
+			dependencies: ["3943BAC0D048F4F9"]
+			icon: { id: "minecraft:cartography_table" }
+			id: "14570EA3A7BE3E3F"
+			rewards: [
+				{ id: "3B0574D6C9522338", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "mvs:cartographer_tower", id: "16560DF510433C13", type: "structure" }
+			]
+			x: 6.73d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3943BAC0D048F4F9"]
+			icon: { id: "minecraft:polished_diorite" }
+			id: "72018BA9580BA363"
+			rewards: [
+				{ id: "3DA72429E7BD3469", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_three_towers", id: "7311FF7BEEBD3BD9", type: "structure" }
+			]
+			x: 6.73d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3943BAC0D048F4F9"]
+			icon: { id: "minecraft:purple_stained_glass" }
+			id: "5CE08DD801533CD9"
+			rewards: [
+				{ id: "7E236160F0C90A25", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "formationsoverworld:witch_tower", id: "78C792CF267D79C7", type: "structure" }
+			]
+			x: 8.03d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3943BAC0D048F4F9"]
+			icon: { id: "irons_spellbooks:arcane_essence" }
+			id: "70BCA4965D8206D2"
+			rewards: [
+				{ id: "7D99BE1F72FE2E2E", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "irons_spellbooks:mountain_tower", id: "382830C2CEF8B642", type: "structure" }
+			]
+			x: 6.73d
+			y: 4.5d
+		}
+		{
+			dependencies: ["70BCA4965D8206D2"]
+			icon: { id: "minecraft:blaze_powder" }
+			id: "1773F26561F16725"
+			rewards: [
+				{ id: "31827B132B78E23D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "irons_spellbooks:pyromancer_tower", id: "5CE8A03F529B4202", type: "structure" }
+			]
+			x: 8.33d
+			y: 3.75d
+		}
+		{
+			dependencies: ["70BCA4965D8206D2"]
+			icon: { id: "minecraft:spawner" }
+			id: "583A726CD5BDD023"
+			rewards: [
+				{ count: 1, id: "78857909AF019E3E", item: { count: 1, id: "minecraft:spyglass" }, type: "item" }
+				{ id: "5ADAE603EA3A1327", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_tower_of_something", id: "12EF05BF8A419420", type: "structure" }
+			]
+			x: 8.33d
+			y: 5.25d
+		}
+		{
+			dependencies: ["33FFA4E4874AA82C"]
+			icon: { id: "minecraft:rail" }
+			id: "13907F272C202FA5"
+			rewards: [
+				{ id: "33C7A408A8BF1D15", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_below", id: "5BE2A1241676B6E8", type: "structure" }
+			]
+			x: -9.22d
+			y: -0.75d
+		}
+		{
+			dependencies: ["13907F272C202FA5"]
+			icon: { id: "minecraft:spawner" }
+			id: "1991DFB7E36929CD"
+			rewards: [
+				{ id: "3A6675C56CB42E15", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_dungeons", id: "76B28F3EDFFE54B5", type: "structure" }
+			]
+			x: -10.82d
+			y: -6.0d
+		}
+		{
+			dependencies: ["13907F272C202FA5"]
+			icon: { id: "minecraft:rotten_flesh" }
+			id: "35A4053899840199"
+			rewards: [
+				{ id: "13E237AC43E5998E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "betterdungeons:zombie_dungeon", id: "32727ED6985DA3D2", type: "structure" }
+			]
+			x: -10.82d
+			y: -4.5d
+		}
+		{
+			dependencies: ["13907F272C202FA5"]
+			icon: { id: "minecraft:bone" }
+			id: "7572A711950B21FA"
+			rewards: [
+				{ id: "516FD5FB28B13CDC", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "betterdungeons:skeleton_dungeon", id: "318F7FBAAAD66707", type: "structure" }
+			]
+			x: -10.82d
+			y: -3.0d
+		}
+		{
+			dependencies: ["13907F272C202FA5"]
+			icon: { id: "minecraft:cobweb" }
+			id: "5E6577D9396BB10E"
+			rewards: [
+				{ id: "3BC3BB160093BF1D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "betterdungeons:spider_dungeon", id: "594D322EE6A4500B", type: "structure" }
+			]
+			x: -12.12d
+			y: -4.5d
+		}
+		{
+			dependencies: ["13907F272C202FA5"]
+			icon: { id: "minecraft:mossy_cobblestone" }
+			id: "754F2CA6285B13B3"
+			rewards: [
+				{ id: "36D96EF71DC103E6", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "dungeoncrawl:dungeon", id: "7CEA2926AE5EEEB7", type: "structure" }
+			]
+			x: -10.82d
+			y: 1.5d
+		}
+		{
+			dependencies: ["754F2CA6285B13B3"]
+			icon: { id: "minecraft:end_portal_frame" }
+			id: "5DD997F0DD96D20F"
+			rewards: [
+				{ id: "3CBC589B39B86F1F", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_stronghold", id: "5E99CFA7384D86F4", type: "structure" }
+			]
+			x: -12.42d
+			y: -1.5d
+		}
+		{
+			dependencies: ["754F2CA6285B13B3"]
+			icon: { id: "minecraft:trial_key" }
+			id: "519B26C9FFA641CD"
+			rewards: [
+				{ id: "1656FC8C03837799", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "minecraft:trial_chambers", id: "583D3EC86DFD91D5", type: "structure" }
+			]
+			x: -12.42d
+			y: 0.0d
+		}
+		{
+			dependencies: ["754F2CA6285B13B3"]
+			icon: { id: "irons_spellbooks:scroll" }
+			id: "3796199C8C0395F1"
+			rewards: [
+				{ id: "7AB6AE6071DE44DC", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "irons_spellbooks:catacombs", id: "7FD34CD44624365F", type: "structure" }
+			]
+			x: -12.42d
+			y: 1.5d
+		}
+		{
+			dependencies: ["754F2CA6285B13B3"]
+			icon: { id: "minecraft:bookshelf" }
+			id: "3CCF1C458E32F616"
+			rewards: [
+				{ id: "5604D52A0F6C02FA", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "ars_additions:arcane_library", id: "15CFFE9966858971", type: "structure" }
+			]
+			x: -13.72d
+			y: -1.5d
+		}
+		{
+			dependencies: ["754F2CA6285B13B3"]
+			icon: { id: "ars_nouveau:source_gem" }
+			id: "10E7EC761ED45E92"
+			rewards: [
+				{ id: "7ABDC55ECC49FC49", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "ars_additions:nexus_tower", id: "3E675C72F751F198", type: "structure" }
+			]
+			x: -13.72d
+			y: 0.0d
+		}
+		{
+			dependencies: ["754F2CA6285B13B3"]
+			icon: { id: "ars_nouveau:wilden_horn" }
+			id: "139F219BDF6BF330"
+			rewards: [
+				{ id: "7D17301352D4AF06", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_wilden_den", id: "15E588DE76421A5F", type: "structure" }
+			]
+			x: -13.72d
+			y: 1.5d
+		}
+		{
+			dependencies: ["754F2CA6285B13B3"]
+			icon: { id: "minecraft:reinforced_deepslate" }
+			id: "78AC8E5DFCC4B89D"
+			rewards: [
+				{ id: "70694636E6443625", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "minecraft:ancient_city", id: "11BCDFE98666BBF1", type: "structure" }
+			]
+			x: -12.42d
+			y: 3.75d
+		}
+		{
+			dependencies: ["78AC8E5DFCC4B89D"]
+			icon: { id: "minecraft:gilded_blackstone" }
+			id: "760253342BBD998B"
+			rewards: [
+				{ id: "347D71460165AA57", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "repurposed_structures:bastion_underground", id: "1D0D8147B30AA31A", type: "structure" }
+			]
+			x: -14.03d
+			y: 3.0d
+		}
+		{
+			dependencies: ["78AC8E5DFCC4B89D"]
+			icon: { id: "minecraft:amethyst_shard" }
+			id: "3F8BD91C25D3CFBE"
+			rewards: [
+				{ count: 16, id: "10E4FAD848D10473", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }
+				{ id: "3BF7379E4A08A03F", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "railcraft:geode", id: "5EBDFBA23C17535C", type: "structure" }
+			]
+			x: -14.03d
+			y: 4.5d
+		}
+		{
+			dependencies: ["33FFA4E4874AA82C"]
+			icon: { id: "minecraft:chiseled_sandstone" }
+			id: "34703E8D6F61A9E5"
+			rewards: [
+				{ id: "5966FA221B5E0096", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_temples", id: "1AAB929E15CF0444", type: "structure" }
+			]
+			x: 5.78d
+			y: -7.5d
+		}
+		{
+			dependencies: ["34703E8D6F61A9E5"]
+			icon: { id: "minecraft:tripwire_hook" }
+			id: "36BD3FDBAC48C81D"
+			rewards: [
+				{ id: "3D5F0951CA19394A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_jungle_temple", id: "7F2B36335CC2C545", type: "structure" }
+			]
+			x: 1.28d
+			y: -9.1d
+		}
+		{
+			dependencies: ["34703E8D6F61A9E5"]
+			icon: { id: "minecraft:cut_sandstone" }
+			id: "71AE4E014AFA3900"
+			rewards: [
+				{ id: "5699C7270347A0ED", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_pyramids_elsewhere", id: "58997B979A5447CD", type: "structure" }
+			]
+			x: 2.78d
+			y: -9.1d
+		}
+		{
+			dependencies: ["34703E8D6F61A9E5"]
+			icon: { id: "minecraft:gold_block" }
+			id: "71CAF7B2B19A5884"
+			rewards: [
+				{ id: "309F4314CE6B6243", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_great_pyramid", id: "17CD30AD15F55D76", type: "structure" }
+			]
+			x: 4.28d
+			y: -9.1d
+		}
+		{
+			dependencies: ["34703E8D6F61A9E5"]
+			icon: { id: "minecraft:smooth_sandstone" }
+			id: "713022F13DCA8087"
+			rewards: [
+				{ id: "71CDEA6A1D5D1DB3", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "mostructures:sphinx", id: "14723BCF46316F6E", type: "structure" }
+			]
+			x: 2.03d
+			y: -10.4d
+		}
+		{
+			dependencies: ["34703E8D6F61A9E5"]
+			icon: { id: "minecraft:andesite" }
+			id: "7CE751D484131E43"
+			rewards: [
+				{ id: "3937F0870671E9E5", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "mostructures:moai", id: "31CF6CF5F4C4AA14", type: "structure" }
+			]
+			x: 3.53d
+			y: -10.4d
+		}
+		{
+			dependencies: ["34703E8D6F61A9E5"]
+			icon: { id: "minecraft:prismarine" }
+			id: "7073C61EE43C9582"
+			rewards: [
+				{ id: "5CDCD55E6C9B5E34", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_lost_temples", id: "1E3A384A3E0FA704", type: "structure" }
+			]
+			x: 8.03d
+			y: -9.1d
+		}
+		{
+			dependencies: ["7073C61EE43C9582"]
+			icon: { id: "minecraft:decorated_pot" }
+			id: "1B9D85D698D5E137"
+			rewards: [
+				{ id: "1B075FDC27CED36F", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_relic_temple", id: "1B3F0642DEE2A4C0", type: "structure" }
+			]
+			x: 5.78d
+			y: -10.7d
+		}
+		{
+			dependencies: ["7073C61EE43C9582"]
+			icon: { id: "minecraft:mossy_stone_brick_stairs" }
+			id: "7DEB566F1881752B"
+			rewards: [
+				{ id: "1EEADC146F9163A0", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_stepped_temples", id: "1B1BCA64AAA4584D", type: "structure" }
+			]
+			x: 7.28d
+			y: -10.7d
+		}
+		{
+			dependencies: ["7073C61EE43C9582"]
+			icon: { id: "minecraft:candle" }
+			id: "315713415416AB65"
+			rewards: [
+				{ id: "549A81BAEB1350B1", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "explorify:desert_shrine", id: "520C021502602556", type: "structure" }
+			]
+			x: 8.78d
+			y: -10.7d
+		}
+		{
+			dependencies: ["7073C61EE43C9582"]
+			icon: { id: "cataclysm:desert_eye" }
+			id: "1DDE8C8370CBD129"
+			rewards: [
+				{ id: "19B20924E9657526", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "cataclysm:cursed_pyramid", id: "76644E9DA0E72BAA", type: "structure" }
+			]
+			x: 10.28d
+			y: -10.7d
+		}
+		{
+			dependencies: ["1DDE8C8370CBD129"]
+			icon: { id: "evilcraft:dark_gem" }
+			id: "7D87E4D23877A4EE"
+			rewards: [
+				{ count: 8, id: "1CD768C3A4067D83", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }
+				{ id: "3D52710CA0121364", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "evilcraft:dark_temple", id: "184AB6C81AF4503B", type: "structure" }
+			]
+			x: 10.28d
+			y: -12.3d
+		}
+		{
+			dependencies: ["33FFA4E4874AA82C"]
+			icon: { id: "minecraft:oak_boat" }
+			id: "303DBFCCB6F6841E"
+			rewards: [
+				{ id: "7B36AB5E37F3231C", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_at_sea", id: "53921060E64E7D84", type: "structure" }
+			]
+			x: 5.78d
+			y: 7.5d
+		}
+		{
+			dependencies: ["303DBFCCB6F6841E"]
+			icon: { id: "minecraft:heart_of_the_sea" }
+			id: "5D612977BD634DAD"
+			rewards: [
+				{ id: "31D7752098AED5B9", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "minecraft:buried_treasure", id: "3DDDB53195E4E884", type: "structure" }
+			]
+			x: 2.03d
+			y: 9.1d
+		}
+		{
+			dependencies: ["303DBFCCB6F6841E"]
+			icon: { id: "minecraft:nautilus_shell" }
+			id: "75C4163E43D4D44D"
+			rewards: [
+				{ id: "5D9BF5B8A8458E3A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_sunken_ruins", id: "121917547BE71A4B", type: "structure" }
+			]
+			x: 3.53d
+			y: 9.1d
+		}
+		{
+			dependencies: ["303DBFCCB6F6841E"]
+			icon: { id: "minecraft:prismarine_bricks" }
+			id: "7000D072D265C4F0"
+			rewards: [
+				{ id: "3BBAF2BDBB493D59", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "#starcharts:find_ocean_monument", id: "56CB144FE413C53A", type: "structure" }
+			]
+			x: 7.28d
+			y: 9.1d
+		}
+		{
+			dependencies: ["7000D072D265C4F0"]
+			icon: { id: "minecraft:dark_prismarine" }
+			id: "724DD668236ABD89"
+			rewards: [
+				{ id: "3F6595ECE16DB7B6", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_monuments_on_land", id: "7E1E4CF90BFAB51C", type: "structure" }
+			]
+			x: 5.03d
+			y: 10.7d
+		}
+		{
+			dependencies: ["7000D072D265C4F0"]
+			icon: { id: "minecraft:black_banner" }
+			id: "5798E43833FDD82A"
+			rewards: [
+				{ id: "1486E18FC9E48D8E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "mostructures:pirate_ship", id: "5CBFB47949AE9FF7", type: "structure" }
+			]
+			x: 6.53d
+			y: 10.7d
+		}
+		{
+			dependencies: ["7000D072D265C4F0"]
+			icon: { id: "supplementaries:cannon" }
+			id: "1F61F52495D9CBBB"
+			rewards: [
+				{ id: "1B9AAC1E4C6EA589", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "supplementaries:galleon", id: "7DED785F987A1854", type: "structure" }
+			]
+			x: 8.03d
+			y: 10.7d
+		}
+		{
+			dependencies: ["7000D072D265C4F0"]
+			icon: { id: "minecraft:shield" }
+			id: "1E76F6297C6F84C5"
+			rewards: [
+				{ id: "19D28F8518D06A2F", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "minecolonies:ship", id: "34B3028AEC18BCF5", type: "structure" }
+			]
+			x: 5.03d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7000D072D265C4F0"]
+			icon: { id: "irons_spellbooks:frozen_bone" }
+			id: "1B50C8E83745A358"
+			rewards: [
+				{ id: "1CA3DA78645843BB", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "irons_spellbooks:impaled_icebreaker", id: "13EC650CE9969A2C", type: "structure" }
+			]
+			x: 6.53d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7000D072D265C4F0"]
+			icon: { id: "minecraft:prismarine_wall" }
+			id: "71C086957FCC705D"
+			rewards: [
+				{ id: "32BEC06952E344BC", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_pillar_in_the_sea", id: "36E86D778C5FC20B", type: "structure" }
+			]
+			x: 8.03d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7000D072D265C4F0"]
+			icon: { id: "minecraft:sculk" }
+			id: "305B37A4B764F21A"
+			rewards: [
+				{ id: "11B885424CF737C2", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "repurposed_structures:ancient_city_ocean", id: "7A6C8F2FDDE6ED32", type: "structure" }
+			]
+			x: 9.53d
+			y: 10.7d
+		}
+		{
+			dependencies: ["305B37A4B764F21A"]
+			icon: { id: "cataclysm:abyss_eye" }
+			id: "74C864F87419F48C"
+			rewards: [
+				{ count: 1, id: "3CF2AC2D6067BA8E", item: { count: 1, id: "minecraft:heart_of_the_sea" }, type: "item" }
+				{ id: "772EC2E2E1DD07FD", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ structure: "cataclysm:sunken_city", id: "5B1804878B3CE5D9", type: "structure" }
+			]
+			x: 9.53d
+			y: 12.3d
+		}
+		{
+			dependencies: ["33FFA4E4874AA82C"]
+			icon: { id: "minecraft:crossbow" }
+			id: "147AA1A3151C312D"
+			rewards: [
+				{ id: "7272D7673ACF6010", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_raiders", id: "511EB64B2C8627EC", type: "structure" }
+			]
+			x: -6.22d
+			y: -7.5d
+		}
+		{
+			dependencies: ["147AA1A3151C312D"]
+			icon: { id: "minecraft:spruce_fence" }
+			id: "3C99BEC68F191789"
+			rewards: [
+				{ id: "33E997152F871B8E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_lookout", id: "366EDFBD63F872F5", type: "structure" }
+			]
+			x: -9.97d
+			y: -9.1d
+		}
+		{
+			dependencies: ["147AA1A3151C312D"]
+			icon: { id: "minecraft:iron_pickaxe" }
+			id: "18E5CDED8D09F8A4"
+			rewards: [
+				{ id: "70D3E1D05E6CD542", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "mostructures:pillager_mines", id: "527D9680273623FB", type: "structure" }
+			]
+			x: -8.47d
+			y: -9.1d
+		}
+		{
+			dependencies: ["147AA1A3151C312D"]
+			icon: { id: "minecraft:blast_furnace" }
+			id: "1844DEAB4330D282"
+			rewards: [
+				{ id: "742BE31100BF617B", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "mostructures:pillager_factory", id: "336F8CEF67320AB5", type: "structure" }
+			]
+			x: -6.97d
+			y: -9.1d
+		}
+		{
+			dependencies: ["147AA1A3151C312D"]
+			icon: { id: "minecraft:tnt" }
+			id: "3B6897904AA83507"
+			rewards: [
+				{ id: "3D4B7235A9C39D23", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "illagerwarship:warship", id: "1F4B9C6C924FF110", type: "structure" }
+			]
+			x: -8.47d
+			y: -10.4d
+		}
+		{
+			dependencies: ["147AA1A3151C312D"]
+			icon: { id: "minecraft:totem_of_undying" }
+			id: "78426305461B69BB"
+			rewards: [
+				{ id: "7D81C836F752CC3A", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "irons_spellbooks:evoker_fort", id: "719A4C3E3D729B16", type: "structure" }
+			]
+			x: -3.97d
+			y: -9.1d
+		}
+		{
+			dependencies: ["78426305461B69BB"]
+			icon: { id: "minecraft:dark_oak_door" }
+			id: "7860AE834F99612E"
+			rewards: [
+				{ id: "75DBB4ADCACD8A51", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_woodland_mansion", id: "18EC14A9E204B29C", type: "structure" }
+			]
+			x: -5.47d
+			y: -10.7d
+		}
+		{
+			dependencies: ["78426305461B69BB"]
+			icon: { id: "minecolonies:chiefsword" }
+			id: "51EAAAA0D4E6BB4A"
+			rewards: [
+				{ id: "71BA08FDF90035D0", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_raider_camp", id: "1EF315B12FC508C4", type: "structure" }
+			]
+			x: -3.97d
+			y: -10.7d
+		}
+		{
+			dependencies: ["78426305461B69BB"]
+			icon: { id: "minecraft:chiseled_stone_bricks" }
+			id: "3206054797E1725D"
+			rewards: [
+				{ count: 16, id: "56FEA17DFA8B8281", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
+				{ id: "3DD67FBE05BDB765", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_nobody_home", id: "53ED9B1C28ABCFB6", type: "structure" }
+			]
+			x: -2.47d
+			y: -10.7d
+		}
+		{
+			dependencies: ["33FFA4E4874AA82C"]
+			icon: { id: "minecraft:feather" }
+			id: "790CFEE14894CFC8"
+			rewards: [
+				{ id: "14B0B28D77CA4FC9", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_in_the_air", id: "5731C5729C1105A9", type: "structure" }
+			]
+			x: -6.22d
+			y: 6.0d
+		}
+		{
+			dependencies: ["790CFEE14894CFC8"]
+			icon: { id: "minecraft:quartz_block" }
+			id: "36EEF3BFFD0349FD"
+			rewards: [
+				{ id: "3D78FB11A81B2212", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "mostructures:the_castle_in_the_sky", id: "76C1C4398A12DDAD", type: "structure" }
+			]
+			x: -9.97d
+			y: 7.6d
+		}
+		{
+			dependencies: ["790CFEE14894CFC8"]
+			icon: { id: "minecraft:grass_block" }
+			id: "7FA82D8401296386"
+			rewards: [
+				{ id: "30775C3A4D6D1EF1", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_floating_islands", id: "7D22F5283BF48218", type: "structure" }
+			]
+			x: -8.47d
+			y: 7.6d
+		}
+		{
+			dependencies: ["790CFEE14894CFC8"]
+			icon: { id: "ae2:sky_stone_block" }
+			id: "1897CB9BE69F3304"
+			rewards: [
+				{ id: "10DEAE3B33801578", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "ae2:meteorite", id: "17FAFBEE6CE03BCF", type: "structure" }
+			]
+			x: -4.72d
+			y: 7.6d
+		}
+		{
+			dependencies: ["1897CB9BE69F3304"]
+			icon: { id: "minecraft:magma_block" }
+			id: "73721E24D1D5C441"
+			rewards: [
+				{ id: "7DD73CB752D1E205", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "formationsoverworld:meteor", id: "72A5F48FC33E6236", type: "structure" }
+			]
+			x: -6.22d
+			y: 9.2d
+		}
+		{
+			dependencies: ["1897CB9BE69F3304"]
+			icon: { id: "astralsorcery:marble_raw" }
+			id: "59BE314D46050B3A"
+			rewards: [
+				{ id: "3D1B1675F2C0CC91", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_marble_in_the_wild", id: "13541E1DF3C1F3CD", type: "structure" }
+			]
+			x: -4.72d
+			y: 9.2d
+		}
+		{
+			dependencies: ["1897CB9BE69F3304"]
+			icon: { id: "astralsorcery:sooty_marble_raw" }
+			id: "3FC0123730F0DF55"
+			rewards: [
+				{ id: "52261EBD625D0634", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "astralsorcery:obliteration", id: "5B853A9CA47F2F43", type: "structure" }
+			]
+			x: -3.22d
+			y: 9.2d
+		}
+		{
+			dependencies: ["1897CB9BE69F3304"]
+			icon: { id: "minecraft:clock" }
+			id: "748DEF10FF4D003C"
+			rewards: [
+				{ id: "1086BAF4FF93E344", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "astralsorcery:moon_dial", id: "1CD7C6D29975AAC8", type: "structure" }
+			]
+			x: -6.97d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1897CB9BE69F3304"]
+			icon: { id: "ars_nouveau:starbuncle_charm" }
+			id: "5778461ED3173AE8"
+			rewards: [
+				{ id: "571BD47C4E2E939C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "ars_elemental:starbuncle_shrine", id: "33BF782A65B1724D", type: "structure" }
+			]
+			x: -5.47d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1897CB9BE69F3304"]
+			icon: { id: "eternal_starlight:orb_of_prophecy" }
+			id: "18CEB2C0CB45EBB7"
+			rewards: [
+				{ id: "3E86B18881EFAD3E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_starlit_gate", id: "796AE20EBA5E2E78", type: "structure" }
+			]
+			x: -3.97d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1897CB9BE69F3304"]
+			icon: { id: "xycraft_world:xychorium_gem_blue" }
+			id: "116B202E8A2BDB1C"
+			rewards: [
+				{ count: 8, id: "138C64E5DE6F7009", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
+				{ id: "7329A5A3151C33F8", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_geyser", id: "5D5272860036B54A", type: "structure" }
+			]
+			x: -2.47d
+			y: 10.5d
+		}
+		{
+			dependencies: ["33FFA4E4874AA82C"]
+			icon: { id: "cataclysm:ancient_metal_ingot" }
+			id: "512D367E49FD2D44"
+			rewards: [
+				{ id: "5D8744709508A1EC", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ structure: "#starcharts:find_where_the_great_ones_sleep", id: "5EA24705C2D9BE26", type: "structure" }
+			]
+			x: 9.53d
+			y: 7.5d
+		}
+		{
+			dependencies: ["512D367E49FD2D44"]
+			icon: { id: "cataclysm:mech_eye" }
+			id: "3234D2A549994C32"
+			rewards: [
+				{ id: "761F08A67C8CD075", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "cataclysm:ancient_factory", id: "7B1A6A39BA8F9F4B", type: "structure" }
+			]
+			x: 11.12d
+			y: 5.25d
+		}
+		{
+			dependencies: ["512D367E49FD2D44"]
+			icon: { id: "cataclysm:monstrous_eye" }
+			id: "7D8BA841F008D187"
+			rewards: [
+				{ id: "50D0B544AE2F8054", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "cataclysm:frosted_prison", id: "5530EF2F88A5C0FF", type: "structure" }
+			]
+			x: 11.12d
+			y: 8.25d
+		}
+		{
+			dependencies: ["7D8BA841F008D187"]
+			icon: { id: "cataclysm:storm_eye" }
+			id: "18E4D9310CD8415A"
+			rewards: [
+				{ id: "1D772995402A1A23", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "cataclysm:acropolis", id: "3719F61AC68F7597", type: "structure" }
+			]
+			x: 12.72d
+			y: 6.75d
+		}
+		{
+			dependencies: ["7D8BA841F008D187"]
+			icon: { id: "minecraft:amethyst_cluster" }
+			id: "165CBD71B3133943"
+			rewards: [
+				{ id: "744090C9D6A0A388", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "cataclysm:amethyst_nest", id: "12159C7D551FABCA", type: "structure" }
+			]
+			x: 12.72d
+			y: 8.25d
+		}
+		{
+			dependencies: ["7D8BA841F008D187"]
+			icon: { id: "irons_spellbooks:frozen_bone" }
+			id: "17644F12145A3C56"
+			rewards: [
+				{ id: "3644E1491FB1BCB3", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "irons_spellbooks:ice_spider_den", id: "3C397A498F9B5BE7", type: "structure" }
+			]
+			x: 12.72d
+			y: 9.75d
+		}
+		{
+			dependencies: ["7D8BA841F008D187"]
+			icon: { id: "minecraft:netherite_sword" }
+			id: "19AA322F618E6FF5"
+			rewards: [
+				{ id: "7678AB8C6F8B87A8", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "structory_towers:warped_greatsword", id: "70A0C4CB491B6734", type: "structure" }
+			]
+			x: 14.03d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7D8BA841F008D187"]
+			icon: { id: "minecraft:carrot" }
+			id: "5BC867482821DCA3"
+			rewards: [
+				{ count: 4, id: "1A7648C7A917646E", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "151A17E652BAE582", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "mostructures:killer_bunny_castle", id: "79FC9A8F2FF269E7", type: "structure" }
+			]
+			x: 14.03d
+			y: 9.0d
+		}
+	]
+}

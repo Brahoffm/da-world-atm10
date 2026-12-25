@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:orchard",
+   "required": false
+  },
+  {
+   "id": "regions_unexplored:orchard",
+   "required": false
+  }
+ ]
+}

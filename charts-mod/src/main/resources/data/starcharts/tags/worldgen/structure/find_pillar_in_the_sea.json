@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "structory_towers:ocean_pillar",
+   "required": false
+  },
+  {
+   "id": "mvs:ocean_tower",
+   "required": false
+  }
+ ]
+}

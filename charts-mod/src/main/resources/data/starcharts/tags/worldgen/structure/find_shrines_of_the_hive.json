@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "the_bumblezone:hive_temple",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:ancient_shrine",
+   "required": false
+  }
+ ]
+}

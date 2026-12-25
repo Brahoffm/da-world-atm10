@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "repurposed_structures:monument_desert",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:monument_icy",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:monument_jungle",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:monument_nether",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "ctov:large/village_mesa",
+   "required": false
+  },
+  {
+   "id": "ctov:large/village_mesa_fortified",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_mesa",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_mesa_fortified",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_mesa",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_mesa_fortified",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_badlands",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_wooded_badlands",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:village_badlands",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/red_rock",
+   "required": false
+  }
+ ]
+}

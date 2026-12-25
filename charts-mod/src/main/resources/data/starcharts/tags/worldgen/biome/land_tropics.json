@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "regions_unexplored:tropics",
+   "required": false
+  },
+  {
+   "id": "regions_unexplored:tropical_river",
+   "required": false
+  }
+ ]
+}

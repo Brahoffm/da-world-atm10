@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "minecraft:nether_fossil",
+   "required": false
+  },
+  {
+   "id": "formationsnether:rib_cage",
+   "required": false
+  }
+ ]
+}

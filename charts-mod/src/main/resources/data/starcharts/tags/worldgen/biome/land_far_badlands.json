@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:rugged_badlands",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:sierra_badlands",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:mojave_desert",
+   "required": false
+  },
+  {
+   "id": "regions_unexplored:joshua_desert",
+   "required": false
+  }
+ ]
+}

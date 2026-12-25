@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:cypress_swamplands",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:cypress_wetlands",
+   "required": false
+  }
+ ]
+}

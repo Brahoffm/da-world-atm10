@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "the_bumblezone:pollinated_fields",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:pollinated_pillar",
+   "required": false
+  }
+ ]
+}

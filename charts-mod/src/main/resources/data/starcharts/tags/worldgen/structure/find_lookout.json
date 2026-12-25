@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "structory_towers:pillager_lookout",
+   "required": false
+  },
+  {
+   "id": "mvs:small_pillager_tower",
+   "required": false
+  }
+ ]
+}

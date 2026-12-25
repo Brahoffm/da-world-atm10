@@ -1,0 +1,36 @@
+{
+ "values": [
+  {
+   "id": "ctov:large/village_snowy_igloo",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_snowy_igloo",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_snowy_igloo",
+   "required": false
+  },
+  {
+   "id": "ctov:large/village_christmas",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_christmas",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_christmas",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_snowy_slopes",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_snowy_taiga",
+   "required": false
+  }
+ ]
+}

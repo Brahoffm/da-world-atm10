@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "structory:abandoned_camp",
+   "required": false
+  },
+  {
+   "id": "explorify:campsite",
+   "required": false
+  },
+  {
+   "id": "formationsoverworld:campsite",
+   "required": false
+  },
+  {
+   "id": "mvs:campsite",
+   "required": false
+  },
+  {
+   "id": "mvs:fire_camp",
+   "required": false
+  },
+  {
+   "id": "mvs:horse_campsite",
+   "required": false
+  }
+ ]
+}

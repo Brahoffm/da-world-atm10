@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:village/skyris",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/salem",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/pumpkin_patch",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/forgotten",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "explorify:watchtower/plains",
+   "required": false
+  },
+  {
+   "id": "explorify:watchtower/savanna",
+   "required": false
+  },
+  {
+   "id": "explorify:watchtower/taiga",
+   "required": false
+  }
+ ]
+}

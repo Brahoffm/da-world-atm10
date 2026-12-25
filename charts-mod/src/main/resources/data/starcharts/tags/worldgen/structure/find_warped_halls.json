@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "mns:warped_tower",
+   "required": false
+  },
+  {
+   "id": "mns:warped_dome",
+   "required": false
+  },
+  {
+   "id": "mns:warped_house",
+   "required": false
+  }
+ ]
+}

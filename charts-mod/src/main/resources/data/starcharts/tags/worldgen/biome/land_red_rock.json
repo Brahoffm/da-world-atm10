@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:red_rock_valley",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:red_rock_peaks",
+   "required": false
+  }
+ ]
+}

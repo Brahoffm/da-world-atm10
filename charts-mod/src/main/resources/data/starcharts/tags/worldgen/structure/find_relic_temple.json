@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "structory_towers:sacred_relic_temple",
+   "required": false
+  },
+  {
+   "id": "structory_towers:ancient_temple",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "undergarden:smog_spires",
+   "required": false
+  },
+  {
+   "id": "undergarden:barren_abyss",
+   "required": false
+  },
+  {
+   "id": "undergarden:depths",
+   "required": false
+  },
+  {
+   "id": "undergarden:infected_depths",
+   "required": false
+  }
+ ]
+}

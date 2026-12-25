@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "the_bumblezone:cannon_range",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:candle_parkour",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:battle_cubes",
+   "required": false
+  }
+ ]
+}

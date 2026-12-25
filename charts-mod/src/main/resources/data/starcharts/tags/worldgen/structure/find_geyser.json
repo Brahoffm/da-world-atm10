@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "xycraft_world:surface_geyser",
+   "required": false
+  },
+  {
+   "id": "xycraft_world:underground_geyser",
+   "required": false
+  }
+ ]
+}

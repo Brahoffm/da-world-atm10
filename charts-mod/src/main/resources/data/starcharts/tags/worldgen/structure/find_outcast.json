@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "structory:outcast_villager_desert",
+   "required": false
+  },
+  {
+   "id": "structory:outcast_villager_grassy",
+   "required": false
+  },
+  {
+   "id": "villagesandpillages:village_witch",
+   "required": false
+  }
+ ]
+}

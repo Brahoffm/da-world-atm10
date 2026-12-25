@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "twilightforest:forest",
+   "required": false
+  },
+  {
+   "id": "twilightforest:dense_forest",
+   "required": false
+  },
+  {
+   "id": "twilightforest:clearing",
+   "required": false
+  }
+ ]
+}

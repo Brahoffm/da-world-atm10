@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "repurposed_structures:ruins_land_cold",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:ruins_land_hot",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:ruins_land_icy",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:ruins_land_warm",
+   "required": false
+  }
+ ]
+}

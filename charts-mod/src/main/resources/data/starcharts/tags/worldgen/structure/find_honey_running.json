@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "the_bumblezone:honey_cave_room",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:honey_fountain",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:goliath_honey_fountain",
+   "required": false
+  }
+ ]
+}

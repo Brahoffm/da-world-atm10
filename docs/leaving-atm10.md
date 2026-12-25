@@ -19,7 +19,7 @@ ATM10 is All Rights Reserved for two folders, by its own LICENSE and readme file
 
 Compared tab by tab on 2026-12-24: theirs 4,892 quests in 67 tabs, ours 4,821 in 84.
 
-- [ ] Exploring: they ask players to find about 80 structures, 53 biomes and 12 dimensions. Ours has almost none of that (Bumblezone, Cataclysm, Ice and Fire, Iron's Spells, Undergarden, Eternal Starlight, Aether, Deeper and Darker)
+- [x] Exploring: six tabs, 410 quests, in a section of their own (`tools/crafts_places.py`): lands, finds, the Nether, the End, other worlds, space. Only places this pack can really generate (`tools/places.json`). Never found in the test world: Small Nether Dungeon, Engineer's Tower, Arcane Library
 - [ ] Rewards by chance or choice: 61 reward tables, over 1,300 loot, random and choice rewards. Ours give experience and fixed items
 - [ ] Thin tabs: Productive Trees (15 quests, theirs 167), Productive Bees (38, 251), Eternal Starlight (34, 193), Mystical Agriculture (83 with Agradditions, 189), Bumblezone (28, 114), Just Dire Things (71, 154), Draconic Evolution (61, 140), Undergarden (29, 82), Artifacts (29, 50), Apothic Enchanting (inside Apotheosis, 59)
 - [ ] No tab of their own: Relics, backpacks and their upgrades, a first look at power and at pipes, Iron Furnaces, food and kitchens, tips and tricks, Pylons, a welcome page

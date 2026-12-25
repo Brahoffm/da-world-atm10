@@ -1,0 +1,357 @@
+{
+	progression_mode: "flexible"
+	autofocus_id: "3DB35D9DE9A94F52"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "explore_space"
+	group: "1D4B5A6E983D3482"
+	icon: { id: "ad_astra:tier_1_rocket" }
+	id: "7CC3B9C303D50CF5"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3DB35D9DE9A94F52"
+			rewards: [
+				{ id: "18B11E1BF43A8EED", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "76B48A9E66C1792B", item: { count: 1, id: "ad_astra:launch_pad" }, type: "item" }
+			]
+			x: 1.77d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DB35D9DE9A94F52"]
+			icon: { id: "ad_astra:tier_1_rocket" }
+			id: "3D5BE316778616C1"
+			rewards: [
+				{ id: "382E3532F4ED0B9F", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ dimension: "ad_astra:earth_orbit", id: "7F9CF498AD17E623", type: "dimension" }
+			]
+			x: -1.23d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3D5BE316778616C1"]
+			icon: { id: "ad_astra:moon_stone" }
+			id: "1AC61A4059CEA204"
+			rewards: [
+				{ id: "11977810B041151B", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ dimension: "ad_astra:moon", id: "7D5AC7BDB85A99BB", type: "dimension" }
+			]
+			x: -1.23d
+			y: 2.4d
+		}
+		{
+			dependencies: ["1AC61A4059CEA204"]
+			icon: { id: "ad_astra:moon_sand" }
+			id: "320948263A7CEF0A"
+			rewards: [
+				{ id: "31EECF2987CB1645", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ biome: "ad_astra:lunar_wastelands", id: "555BD8BFECBA055F", type: "biome" }
+			]
+			x: -7.97d
+			y: 0.8d
+		}
+		{
+			dependencies: ["1AC61A4059CEA204"]
+			icon: { id: "ad_astra:cheese" }
+			id: "50AF6DF7E37231C0"
+			rewards: [
+				{ id: "114463839E796627", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "ad_astra:lunarian_village", id: "594E53058205983A", type: "structure" }
+			]
+			x: -6.47d
+			y: 0.8d
+		}
+		{
+			dependencies: ["1AC61A4059CEA204"]
+			icon: { id: "ad_astra:moon_cobblestone" }
+			id: "390EC17DB77DA8DD"
+			rewards: [
+				{ id: "5C21A042D05AF5CB", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "ad_astra:lunar_tower", id: "383B075CF7575036", type: "structure" }
+			]
+			x: -4.97d
+			y: 0.8d
+		}
+		{
+			dependencies: ["1AC61A4059CEA204"]
+			icon: { id: "ad_astra:desh_ingot" }
+			id: "3BDD18C89B3DEDDA"
+			rewards: [
+				{ id: "3D99D10CB7546EA2", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "ad_astra:moon_dungeon", id: "733D83A272A9A13B", type: "structure" }
+			]
+			x: -6.47d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1AC61A4059CEA204"]
+			icon: { id: "ad_astra:mars_stone" }
+			id: "19FF2619DCFB1398"
+			rewards: [
+				{ id: "5D64F3C26DA08AB2", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ dimension: "ad_astra:mars", id: "3281F8435CB6E3E5", type: "dimension" }
+			]
+			x: 1.02d
+			y: 0.8d
+		}
+		{
+			dependencies: ["19FF2619DCFB1398"]
+			icon: { id: "ad_astra:mars_sand" }
+			id: "5D18567C34387DA5"
+			rewards: [
+				{ id: "556517EEF32BB294", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ biome: "ad_astra:martian_canyon_creek", id: "3FDF0A43A752A62B", type: "biome" }
+			]
+			x: -3.48d
+			y: -0.8d
+		}
+		{
+			dependencies: ["19FF2619DCFB1398"]
+			icon: { id: "ad_astra:ice_shard" }
+			id: "39DC651449C7BC0F"
+			rewards: [
+				{ id: "1EFFF29E4279C4EC", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ biome: "ad_astra:martian_polar_caps", id: "50EE97BAB73F33DE", type: "biome" }
+			]
+			x: -1.98d
+			y: -0.8d
+		}
+		{
+			dependencies: ["19FF2619DCFB1398"]
+			icon: { id: "ad_astra:ostrum_ingot" }
+			id: "343F94FB0FAD74CB"
+			rewards: [
+				{ id: "399547895631F641", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "ad_astra:mars_temple", id: "368B780CA83E1478", type: "structure" }
+			]
+			x: -0.48d
+			y: -0.8d
+		}
+		{
+			dependencies: ["19FF2619DCFB1398"]
+			icon: { id: "ad_astra:venus_stone" }
+			id: "53ECD8E37BF64623"
+			rewards: [
+				{ id: "16DB4990FAF26102", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ dimension: "ad_astra:venus", id: "31E5ACD0D6437F18", type: "dimension" }
+			]
+			x: 3.27d
+			y: -0.8d
+		}
+		{
+			dependencies: ["53ECD8E37BF64623"]
+			icon: { id: "ad_astra:venus_sand" }
+			id: "5F10FF027D988A4C"
+			rewards: [
+				{ id: "7869EA43A1145E1A", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ biome: "ad_astra:infernal_venus_barrens", id: "54763DFF569760D6", type: "biome" }
+			]
+			x: 1.02d
+			y: -2.4d
+		}
+		{
+			dependencies: ["53ECD8E37BF64623"]
+			icon: { id: "ad_astra:calorite_ingot" }
+			id: "754BED36FAEC505F"
+			rewards: [
+				{ id: "1DC85520DEA8CABC", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "ad_astra:pygro_village", id: "55C37744EFFD5D07", type: "structure" }
+			]
+			x: 2.52d
+			y: -2.4d
+		}
+		{
+			dependencies: ["53ECD8E37BF64623"]
+			icon: { id: "ad_astra:venus_cobblestone" }
+			id: "3A9F989453579AA5"
+			rewards: [
+				{ id: "5F2B0F6B4B250A70", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ structure: "#starcharts:find_things_on_venus", id: "123DE0D38224567A", type: "structure" }
+			]
+			x: 4.03d
+			y: -2.4d
+		}
+		{
+			dependencies: ["53ECD8E37BF64623"]
+			icon: { id: "ad_astra:mercury_stone" }
+			id: "392EC54F4914C4C9"
+			rewards: [
+				{ id: "5F4912A3E0BAC5B8", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ dimension: "ad_astra:mercury", id: "5380365479860FE7", type: "dimension" }
+			]
+			x: 2.52d
+			y: -3.7d
+		}
+		{
+			dependencies: ["53ECD8E37BF64623"]
+			icon: { id: "ad_astra:glacio_stone" }
+			id: "5F0D6580CBDDF780"
+			rewards: [
+				{ id: "53C586FAB06619B8", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ dimension: "ad_astra:glacio", id: "5070D1CBE7B3A49C", type: "dimension" }
+			]
+			x: 5.53d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5F0D6580CBDDF780"]
+			icon: { id: "ad_astra:permafrost" }
+			id: "352BFAA9A4E0910C"
+			rewards: [
+				{ count: 16, id: "751285924C818574", item: { count: 1, id: "ad_astra:cheese" }, type: "item" }
+				{ id: "551C47D2BFACDD73", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ biome: "ad_astra:glacio_ice_peaks", id: "518BF156681C0FA4", type: "biome" }
+			]
+			x: 5.53d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3DB35D9DE9A94F52"]
+			icon: { id: "ironstar:skysteel_ingot" }
+			id: "3DEB368785037885"
+			rewards: [
+				{ id: "542447669186A37F", type: "xp", xp: 500 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ dimension: "ironstar:shattered_belt", id: "1A7AC38614061A41", type: "dimension" }
+			]
+			x: 4.78d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3DEB368785037885"]
+			icon: { id: "ironstar:rig_hammer" }
+			id: "166A5A662F2E0965"
+			rewards: [
+				{ id: "3960EA8BC92E94FD", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ biome: "ironstar:lost_meadow", id: "757AA2B774B14964", type: "biome" }
+			]
+			x: 6.38d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3DEB368785037885"]
+			icon: { id: "minecraft:deepslate" }
+			id: "3461B8CC51AF8175"
+			rewards: [
+				{ id: "155E0895CAFED5AC", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ biome: "ironstar:lost_depths", id: "74D013E9C1F56FE9", type: "biome" }
+			]
+			x: 6.38d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3DEB368785037885"]
+			icon: { id: "minecraft:netherrack" }
+			id: "524395A4B5DEEEB6"
+			rewards: [
+				{ id: "5FD3935188DBA834", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ biome: "ironstar:lost_nether", id: "3AE3B269CC65D3D6", type: "biome" }
+			]
+			x: 6.38d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3DEB368785037885"]
+			icon: { id: "minecraft:end_stone" }
+			id: "77A2AA0D20D8EB5A"
+			rewards: [
+				{ id: "3CCC2FDBF0B845E0", type: "xp", xp: 500 }
+			]
+			tasks: [
+				{ biome: "ironstar:lost_end", id: "5CDD60698105E722", type: "biome" }
+			]
+			x: 7.68d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3DEB368785037885"]
+			icon: { id: "startouched:rift_forge" }
+			id: "187515647C44CF4E"
+			rewards: [
+				{ id: "190DEC545DF536A3", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ structure: "startouched:ship_belt", id: "5789B6D4F6BA984E", type: "structure" }
+			]
+			x: 6.38d
+			y: 4.0d
+		}
+		{
+			dependencies: ["187515647C44CF4E"]
+			icon: { id: "dwquests:void_ingot" }
+			id: "7DF04D70F10CCC82"
+			rewards: [
+				{ count: 4, id: "3D3CC570016B31A5", item: { count: 1, id: "ironstar:skysteel_ingot" }, type: "item" }
+				{ id: "349BC22E766C95B0", type: "xp", xp: 500 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ dimension: "dwquests:the_hollow", id: "3D2B8482AA59AF80", type: "dimension" }
+			]
+			x: 7.97d
+			y: 4.0d
+		}
+	]
+}

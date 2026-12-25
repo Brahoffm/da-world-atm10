@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "repurposed_structures:village_crimson",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:village_warped",
+   "required": false
+  }
+ ]
+}

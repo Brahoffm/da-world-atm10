@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "betterdungeons:skeleton_dungeon",
+   "required": false
+  },
+  {
+   "id": "betterdungeons:small_dungeon",
+   "required": false
+  },
+  {
+   "id": "betterdungeons:small_nether_dungeon",
+   "required": false
+  },
+  {
+   "id": "betterdungeons:spider_dungeon",
+   "required": false
+  },
+  {
+   "id": "betterdungeons:zombie_dungeon",
+   "required": false
+  },
+  {
+   "id": "dungeoncrawl:dungeon",
+   "required": false
+  }
+ ]
+}

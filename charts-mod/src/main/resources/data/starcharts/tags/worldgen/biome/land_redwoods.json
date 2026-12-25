@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "regions_unexplored:redwoods",
+   "required": false
+  },
+  {
+   "id": "regions_unexplored:sparse_redwoods",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:redwood_thicket",
+   "required": false
+  }
+ ]
+}

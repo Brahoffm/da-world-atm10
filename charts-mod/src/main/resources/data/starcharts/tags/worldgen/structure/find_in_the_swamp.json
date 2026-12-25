@@ -1,0 +1,40 @@
+{
+ "values": [
+  {
+   "id": "ctov:large/village_swamp",
+   "required": false
+  },
+  {
+   "id": "ctov:large/village_swamp_fortified",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_swamp",
+   "required": false
+  },
+  {
+   "id": "ctov:medium/village_swamp_fortified",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_swamp",
+   "required": false
+  },
+  {
+   "id": "ctov:small/village_swamp_fortified",
+   "required": false
+  },
+  {
+   "id": "towns_and_towers:village_swamp",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:village_swamp",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:village/swamp",
+   "required": false
+  }
+ ]
+}

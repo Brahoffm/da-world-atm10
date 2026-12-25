@@ -44,14 +44,14 @@ final class DevShowcase {
             if (mc.player == null || mc.level == null) { world(mc); return; }
             mc.options.pauseOnLostFocus = false; mc.getTutorial().setStep(net.minecraft.client.tutorial.TutorialSteps.NONE); mc.getToasts().clear();
             if (mc.screen instanceof PauseScreen) mc.setScreen(null);
-            if ("wonders".equals(System.getProperty("starwrought.showcaseMode")) || "rest".equals(System.getProperty("starwrought.showcaseMode")) || "crafts".equals(System.getProperty("starwrought.showcaseMode")) || "book".equals(System.getProperty("starwrought.showcaseMode"))) DevWonders.tick(mc); else if ("film".equals(System.getProperty("starwrought.showcaseMode"))) film(mc, ++time); else if ("sing".equals(System.getProperty("starwrought.showcaseMode"))) sing(mc, ++time); else if (QUESTS) quests(mc, ++time); else if (LATE) late(mc, ++time); else tick(mc, ++time);
+            if ("wonders".equals(System.getProperty("starwrought.showcaseMode")) || "places".equals(System.getProperty("starwrought.showcaseMode")) || "rest".equals(System.getProperty("starwrought.showcaseMode")) || "crafts".equals(System.getProperty("starwrought.showcaseMode")) || "book".equals(System.getProperty("starwrought.showcaseMode"))) DevWonders.tick(mc); else if ("film".equals(System.getProperty("starwrought.showcaseMode"))) film(mc, ++time); else if ("sing".equals(System.getProperty("starwrought.showcaseMode"))) sing(mc, ++time); else if (QUESTS) quests(mc, ++time); else if (LATE) late(mc, ++time); else tick(mc, ++time);
         });
     }
     static void world(Minecraft mc) {
         if (made || mc.getOverlay() != null || mc.screen == null || ++wait < 60) return;
         made = true; mc.options.onboardAccessibility = false;
         mc.createWorldOpenFlows().createFreshLevel("showcase", new LevelSettings("showcase", GameType.CREATIVE, false, Difficulty.PEACEFUL, true, new GameRules(), WorldDataConfiguration.DEFAULT),
-                new WorldOptions(1, false, false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(WorldPresets.FLAT).value().createWorldDimensions(), new TitleScreen());
+                new WorldOptions(1, "places".equals(System.getProperty("starwrought.showcaseMode")), false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow("places".equals(System.getProperty("starwrought.showcaseMode")) ? WorldPresets.NORMAL : WorldPresets.FLAT).value().createWorldDimensions(), new TitleScreen());
     }
     static void server(Consumer<ServerPlayer> job) {
         Minecraft mc = Minecraft.getInstance(); var srv = mc.getSingleplayerServer();

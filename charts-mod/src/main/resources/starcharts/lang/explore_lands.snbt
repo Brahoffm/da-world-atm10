@@ -1,0 +1,248 @@
+{
+	chapter.1EBF9DCDA4B914C4.title: "&aLands"
+	chapter_group.1D4B5A6E983D3482.title: "&aDa World: every place"
+	quest.10B5F74AD8A22FD4.quest_desc: ["Only the red ones. Warm."]
+	quest.10B5F74AD8A22FD4.title: "Blazing Forest"
+	quest.10E1540F397633D4.quest_desc: ["Grey water and salmon."]
+	quest.10E1540F397633D4.title: "Cold sea"
+	quest.10E494965C594FE7.quest_desc: ["One is brown, one is cold."]
+	quest.10E494965C594FE7.title: "Rivers"
+	quest.1149B17CA19DDD9C.quest_desc: ["Rare, and very sharp."]
+	quest.1149B17CA19DDD9C.title: "Ice Spikes"
+	quest.11913123626ACA24.quest_desc: ["Flat trees, and horses."]
+	quest.11913123626ACA24.title: "Savanna"
+	quest.1295B83330809FEB.quest_desc: ["It broke long ago, and is still falling."]
+	quest.1295B83330809FEB.title: "Shattered Glacier"
+	quest.12D54F3442892AEF.quest_desc: ["A forest as it should be."]
+	quest.12D54F3442892AEF.title: "Broad leaves"
+	quest.12F98E3F7562AC24.quest_desc: ["Needles underfoot, wolves, and berries that prick."]
+	quest.12F98E3F7562AC24.title: "&aNorth"
+	quest.1374E6A819518977.quest_desc: ["As high as the land goes. Goats push."]
+	quest.1374E6A819518977.title: "The roof of the world"
+	quest.137DBD2DE67F0F32.quest_desc: ["Green curtains to walk through."]
+	quest.137DBD2DE67F0F32.title: "Willow Forest"
+	quest.13C0BC0457B82C07.quest_desc: ["Red ground and tough little trees."]
+	quest.13C0BC0457B82C07.title: "Bush"
+	quest.13DBCBA49DA0D0FB.quest_desc: ["Trees like umbrellas."]
+	quest.13DBCBA49DA0D0FB.title: "Araucaria Savanna"
+	quest.140AF73E700492A6.quest_desc: ["Blue sap runs from these trees. Machines like it."]
+	quest.140AF73E700492A6.title: "Meneglin"
+	quest.1447575BF1602CA2.quest_desc: ["Every journey ends here, or needs a boat."]
+	quest.1447575BF1602CA2.title: "&aThe sea"
+	quest.146738D4607CC78B.quest_desc: ["Larches, just before they drop their needles."]
+	quest.146738D4607CC78B.title: "Golden Boreal Taiga"
+	quest.14DB38FDBCD1EB33.quest_desc: ["It smells of onions, a little."]
+	quest.14DB38FDBCD1EB33.title: "Allium Shrubland"
+	quest.14F3AF7D11A744B5.quest_desc: ["Coloured clay, and more gold than elsewhere."]
+	quest.14F3AF7D11A744B5.title: "Badlands"
+	quest.1527B35CE0ACE3D9.quest_desc: ["Bands of white, and no snow."]
+	quest.1527B35CE0ACE3D9.title: "Stony Peaks"
+	quest.15C25FA6A477BFF4.quest_desc: ["Every branch is white."]
+	quest.15C25FA6A477BFF4.title: "Frosted woods"
+	quest.15EE0E552A362B47.quest_desc: ["Do not light a fire."]
+	quest.15EE0E552A362B47.title: "Chaparral"
+	quest.1861984FAA1C1476.quest_desc: ["Only the green ones. You can hear them grow."]
+	quest.1861984FAA1C1476.title: "Flourishing Forest"
+	quest.1881DBC1FEF53DF6.quest_desc: ["Striped bark, and a smell like medicine."]
+	quest.1881DBC1FEF53DF6.title: "Eucalyptus Forest"
+	quest.199FFC7C3640E36E.quest_desc: ["The world as it looked at the very start."]
+	quest.199FFC7C3640E36E.title: "Alpha Grove"
+	quest.1A2E52FEDBB05617.quest_desc: ["Three layers of leaves between you and the sun."]
+	quest.1A2E52FEDBB05617.title: "Rainforest"
+	quest.1AC4E96725B203EB.quest_desc: ["Rock with a little grass on it."]
+	quest.1AC4E96725B203EB.title: "Mountains"
+	quest.1C2A7D7A1763BABA.quest_desc: ["Trunks two blocks wide."]
+	quest.1C2A7D7A1763BABA.title: "Old giants"
+	quest.1CF7BE8C5CB0BCBF.quest_desc: ["Where most stories start. Grass, a few flowers, and nowhere to hide."]
+	quest.1CF7BE8C5CB0BCBF.title: "&aOpen country"
+	quest.1D636190B7E40F4B.quest_desc: ["Dolphins like it here. Follow one."]
+	quest.1D636190B7E40F4B.title: "Lukewarm sea"
+	quest.1DE0E3675BEF7EA9.quest_desc: ["Purple hills under a wide sky."]
+	quest.1DE0E3675BEF7EA9.title: "Highlands"
+	quest.1E78496A566EC00E.quest_desc: ["Look where you fall."]
+	quest.1E78496A566EC00E.title: "Dripstone Caves"
+	quest.1F36F660765D2D89.quest_desc: ["Sand and husks. The old temples are worth the walk."]
+	quest.1F36F660765D2D89.title: "&aDry places"
+	quest.1F4E1E9CE65E38B6.quest_desc: ["Bring water, then bring more."]
+	quest.1F4E1E9CE65E38B6.title: "Arid Mountains"
+	quest.3006C9A52A79916F.quest_desc: ["Gardens nobody planted, on cliffs nobody climbs."]
+	quest.3006C9A52A79916F.title: "Crag Gardens"
+	quest.3040912639E493DB.quest_desc: ["Look for a clock that sings."]
+	quest.3040912639E493DB.title: "Black Forest"
+	quest.30AD780F8B648147.quest_desc: ["Crystals in every colour, deep down."]
+	quest.30AD780F8B648147.title: "Prismachasm"
+	quest.30CF50679BD18C8B.quest_desc: ["White, pink and blue."]
+	quest.30CF50679BD18C8B.title: "Magnolia Woodland"
+	quest.3162155A5F6A4A7F.quest_desc: ["Spruce, but gloomy."]
+	quest.3162155A5F6A4A7F.title: "Blackwood Taiga"
+	quest.333139081AED52B3.quest_desc: ["Bring a way to fly, or a lot of ladders."]
+	quest.333139081AED52B3.title: "Towers of stone"
+	quest.338CF31FA242B26D.quest_desc: ["The same, in white."]
+	quest.338CF31FA242B26D.title: "White Mangrove Marshes"
+	quest.349313CF5E557C0A.quest_desc: ["Every quest here is a place to stand in. Go there, and it is done. The compass finds any land by its name. Places count in any order, so just walk."]
+	quest.349313CF5E557C0A.title: "&aLands"
+	quest.34BABDE4A5095A82.quest_desc: ["Moss hangs into the water. Something swims below it."]
+	quest.34BABDE4A5095A82.title: "Bayou"
+	quest.34DFC9979187F7EF.quest_desc: ["The way up, or the quick way down."]
+	quest.34DFC9979187F7EF.title: "Snowy Slopes"
+	quest.3500A776F814FC9B.quest_desc: ["Nothing taller than your ankle."]
+	quest.3500A776F814FC9B.title: "Tundra"
+	quest.35804DFF6302D211.quest_desc: ["Somebody's, once."]
+	quest.35804DFF6302D211.title: "Orchard"
+	quest.35A13D0A9B83B3DD.quest_desc: ["The deep, and it glows."]
+	quest.35A13D0A9B83B3DD.title: "Hyacinth Deeps"
+	quest.35A30ADF70F2F73B.quest_desc: ["Nothing swims here twice."]
+	quest.35A30ADF70F2F73B.title: "Dead Sea"
+	quest.35E6E60059E874C0.quest_desc: ["Look for one with four leaves."]
+	quest.35E6E60059E874C0.title: "Clover Plains"
+	quest.36D2A3749DB69E33.quest_desc: ["Fir after fir after fir."]
+	quest.36D2A3749DB69E33.title: "Coniferous Forest"
+	quest.38B5425EF11D4D34.quest_desc: ["Petals fall all day."]
+	quest.38B5425EF11D4D34.title: "Pink rain"
+	quest.38C8ED17CA19486C.quest_desc: ["A river that could not decide."]
+	quest.38C8ED17CA19486C.title: "Ancient Delta"
+	quest.390FC3C45BA5021B.quest_desc: ["Twice as tall as the ones you know."]
+	quest.390FC3C45BA5021B.title: "Old birches"
+	quest.3944B8002F9EE9AA.quest_desc: ["Hard to walk through, and full of parrots."]
+	quest.3944B8002F9EE9AA.title: "&aHot and green"
+	quest.394F51C82789A342.quest_desc: ["Purple all the way."]
+	quest.394F51C82789A342.title: "Amaranth Grassland"
+	quest.399EE6A35AE6EF84.quest_desc: ["Poppies or roses. Red as far as you can see."]
+	quest.399EE6A35AE6EF84.title: "A red field"
+	quest.3A38B0E0FB45CA26.quest_desc: ["Not for swimming."]
+	quest.3A38B0E0FB45CA26.title: "Cold coasts"
+	quest.3AB9ACA81CD5BA52.quest_desc: ["Every inch has something growing on it."]
+	quest.3AB9ACA81CD5BA52.title: "Overgrowth Woodlands"
+	quest.3B0002F59402F03C.quest_desc: ["Mushrooms instead of reeds."]
+	quest.3B0002F59402F03C.title: "Fungal Fen"
+	quest.3B860A48B2D98979.quest_desc: ["The darkest wood there is."]
+	quest.3B860A48B2D98979.title: "Ebony Woods"
+	quest.3D81DD1C27F1BF88.quest_desc: ["Orange trees in the cold."]
+	quest.3D81DD1C27F1BF88.title: "Cika Woods"
+	quest.3E04B16F867D0D5F.quest_desc: ["Look up. Keep looking up."]
+	quest.3E04B16F867D0D5F.title: "Redwoods"
+	quest.3E1E63225C4438BF.quest_desc: ["Where the coast is made of columns."]
+	quest.3E1E63225C4438BF.title: "Dark shores"
+	quest.3FA441C6A3C5704E.quest_desc: ["Palms at last."]
+	quest.3FA441C6A3C5704E.title: "Tropics"
+	quest.50427A0D0D64B03E.quest_desc: ["Blue leaves, and a sweet fruit."]
+	quest.50427A0D0D64B03E.title: "Skyris Vale"
+	quest.50983EB9BFBC8D12.quest_desc: ["Sneak. If you hear a heartbeat, it is not yours."]
+	quest.50983EB9BFBC8D12.title: "Deep Dark"
+	quest.50AFE703E8AC65D6.quest_desc: ["Knees of wood stick out of the mud."]
+	quest.50AFE703E8AC65D6.title: "Cypress swamps"
+	quest.5183E62253A048E3.quest_desc: ["The only place where coral grows."]
+	quest.5183E62253A048E3.title: "Warm Ocean"
+	quest.51B550D72DEEC3ED.quest_desc: ["An island without a single monster. Bring a bowl for the cows."]
+	quest.51B550D72DEEC3ED.title: "Mushroom Fields"
+	quest.51D1A1BB39D20D7E.quest_desc: ["It is always autumn under the maples."]
+	quest.51D1A1BB39D20D7E.title: "Autumn"
+	quest.52E43DDCD9A4C1BF.quest_desc: ["A jungle in violet."]
+	quest.52E43DDCD9A4C1BF.title: "Jacaranda Jungle"
+	quest.53AD734EA447D34E.quest_desc: ["Needles of clay."]
+	quest.53AD734EA447D34E.title: "Eroded Badlands"
+	quest.53D6E8DC62A9A226.quest_desc: ["An azalea tree above shows the way down."]
+	quest.53D6E8DC62A9A226.title: "&aBelow"
+	quest.5455AEFAF1D9E660.quest_desc: ["The leaves never stop moving."]
+	quest.5455AEFAF1D9E660.title: "Aspen Boreal"
+	quest.54BF2E11E88043F6.quest_desc: ["Mushrooms that light your way."]
+	quest.54BF2E11E88043F6.title: "Bioshroom Caves"
+	quest.54E2930EE039AE45.quest_desc: ["It glows red when you touch the walls."]
+	quest.54E2930EE039AE45.title: "Redstone Caves"
+	quest.5527A31B42227DB7.quest_desc: ["Emeralds in the stone, llamas on top."]
+	quest.5527A31B42227DB7.title: "&aHigh ground"
+	quest.55BE1F41CE3C56D0.quest_desc: ["Bare old rock between the trees."]
+	quest.55BE1F41CE3C56D0.title: "Canadian Shield"
+	quest.574D287B34AF352D.quest_desc: ["There was a fire. The embers are still warm."]
+	quest.574D287B34AF352D.title: "Ashen Woodland"
+	quest.57D7D2B5452CA9E5.quest_desc: ["The dunes have moved since yesterday."]
+	quest.57D7D2B5452CA9E5.title: "Windswept Desert"
+	quest.57E0BCDE716F179A.quest_desc: ["Watch for a monument below."]
+	quest.57E0BCDE716F179A.title: "Open sea"
+	quest.5817A845355244C9.quest_desc: ["Reeds up to your chin."]
+	quest.5817A845355244C9.title: "Marsh and fen"
+	quest.590F017929DB4FBE.quest_desc: ["Icebergs and polar bears. Mothers bite."]
+	quest.590F017929DB4FBE.title: "Frozen sea"
+	quest.59375A13569A8962.quest_desc: ["Rough country, even for badlands."]
+	quest.59375A13569A8962.title: "Far badlands"
+	quest.59BC5629B2762BF3.quest_desc: ["Wind, grass, and more wind."]
+	quest.59BC5629B2762BF3.title: "Steppe"
+	quest.5A4FA72EE26A771F.quest_desc: ["White bark, yellow leaves."]
+	quest.5A4FA72EE26A771F.title: "Silver Birch Forest"
+	quest.5AD55DDBDDFE6725.quest_desc: ["Quiet, green, a little wet."]
+	quest.5AD55DDBDDFE6725.title: "Temperate Grove"
+	quest.5B6937887C05573B.quest_desc: ["White walls above the sea."]
+	quest.5B6937887C05573B.title: "Chalk Cliffs"
+	quest.5BEF63E22F3E1652.quest_desc: ["Only the blue ones. Damp."]
+	quest.5BEF63E22F3E1652.title: "Cascading Forest"
+	quest.5C85A255E942E640.quest_desc: ["Grey teeth along the sky."]
+	quest.5C85A255E942E640.title: "Dacite Ridges"
+	quest.5CA8F461B6CE219D.quest_desc: ["You could live inside one."]
+	quest.5CA8F461B6CE219D.title: "Under a baobab"
+	quest.5FE04F65DAF51E08.quest_desc: ["High up and full of bees."]
+	quest.5FE04F65DAF51E08.title: "Meadow"
+	quest.71D26BCB1586B373.quest_desc: ["Pandas, if you are quiet."]
+	quest.71D26BCB1586B373.title: "Bamboo"
+	quest.720536E94499DCA8.quest_desc: ["It hangs in pieces."]
+	quest.720536E94499DCA8.title: "Fragment Jungle"
+	quest.729D872C6F005790.quest_desc: ["Fill your bags. You will want the dye."]
+	quest.729D872C6F005790.title: "Too many flowers"
+	quest.734E7335520FB6BB.quest_desc: ["Cacti as tall as houses, arms and all."]
+	quest.734E7335520FB6BB.title: "Saguaro Desert"
+	quest.73526D90F75D1DC2.quest_desc: ["Red ground, white sky."]
+	quest.73526D90F75D1DC2.title: "Crimson Tundra"
+	quest.7356B728D3FF5795.quest_desc: ["Dark enough for monsters at noon."]
+	quest.7356B728D3FF5795.title: "Dark Forest"
+	quest.737233C94C6A1D90.quest_desc: ["Oak and birch. Bring an axe."]
+	quest.737233C94C6A1D90.title: "&aWoods"
+	quest.74A23E8C7B6D449F.quest_desc: ["Steep, and it smells good."]
+	quest.74A23E8C7B6D449F.title: "Pine Slopes"
+	quest.74EFC1938FFF59F2.quest_desc: ["Pillars, each with its own garden."]
+	quest.74EFC1938FFF59F2.title: "Lush Stacks"
+	quest.7514CFB89E544BA9.quest_desc: ["Trees in four colours, each full of magic."]
+	quest.7514CFB89E544BA9.title: "&aStrange woods"
+	quest.7528B3E3E75B078C.quest_desc: ["That is only the wind. Surely."]
+	quest.7528B3E3E75B078C.title: "Howling Peaks"
+	quest.75F61B4865E3E5AD.quest_desc: ["Brown and gold."]
+	quest.75F61B4865E3E5AD.title: "Zelkova Forest"
+	quest.768B48C4AAE68ACB.quest_desc: ["It was a wood before someone cast something."]
+	quest.768B48C4AAE68ACB.title: "Enchanted Tangle"
+	quest.77122DE7C1308058.quest_desc: ["The lava is nearer than you think."]
+	quest.77122DE7C1308058.title: "Scorching Caves"
+	quest.77237E13D993D395.quest_desc: ["Something here is sad, and has a broom."]
+	quest.77237E13D993D395.title: "Weeping Witch Forest"
+	quest.773EEBE79EC2F507.quest_desc: ["The snow here swallows you. Mind your step."]
+	quest.773EEBE79EC2F507.title: "Grove"
+	quest.783B7F0F52600FF2.quest_desc: ["The trees stand on their toes."]
+	quest.783B7F0F52600FF2.title: "Mangrove Swamp"
+	quest.78657DF5FA99FC86.quest_desc: ["You are the first in a long time."]
+	quest.78657DF5FA99FC86.title: "Forgotten Forest"
+	quest.78798F42571E3103.quest_desc: ["Rocks on thin legs of stone."]
+	quest.78798F42571E3103.title: "Ironwood Gour"
+	quest.7A2BFE124FA4845B.quest_desc: ["Lie down for a minute. You earned it."]
+	quest.7A2BFE124FA4845B.title: "Rainbow Beach"
+	quest.7B10B9CEDE3841D6.quest_desc: ["Good for a film with horses."]
+	quest.7B10B9CEDE3841D6.title: "Red rock"
+	quest.7C2D7D8D100A9572.quest_desc: ["All the colour has washed out."]
+	quest.7C2D7D8D100A9572.title: "Pale Bog"
+	quest.7C36E2E6F2C434B1.quest_desc: ["Half tree, half cactus."]
+	quest.7C36E2E6F2C434B1.title: "Joshua trees"
+	quest.7C617FECE4E6D10E.quest_desc: ["The last rain is a story here."]
+	quest.7C617FECE4E6D10E.title: "Atacama Outback"
+	quest.7CA29C40F53610E6.quest_desc: ["Only the purple ones. Your hair stands up."]
+	quest.7CA29C40F53610E6.title: "Flashing Forest"
+	quest.7CE8B19C473A76A2.quest_desc: ["Leather boots keep you from sinking."]
+	quest.7CE8B19C473A76A2.title: "Snow"
+	quest.7CEC1FD39D8F5FCB.quest_desc: ["Nobody sowed it."]
+	quest.7CEC1FD39D8F5FCB.title: "Barley Fields"
+	quest.7E6C131B1AB4C5F0.quest_desc: ["Sharp rocks full of life."]
+	quest.7E6C131B1AB4C5F0.title: "Rocky Reef"
+	quest.7E717630F9CEE03A.quest_desc: ["No need to plant your own."]
+	quest.7E717630F9CEE03A.title: "Pumpkins"
+	quest.7E8721F8387F532D.quest_desc: ["A dry meadow with a thousand colours."]
+	quest.7E8721F8387F532D.title: "Coconino Meadow"
+	quest.7FB1761477B7DC2E.quest_desc: ["Slimes when the moon is full, witches always."]
+	quest.7FB1761477B7DC2E.title: "&aWet feet"
+	quest.7FE778D15C7EEA4F.quest_desc: ["Tall yellow grass to the horizon."]
+	quest.7FE778D15C7EEA4F.title: "Prairie"
+}

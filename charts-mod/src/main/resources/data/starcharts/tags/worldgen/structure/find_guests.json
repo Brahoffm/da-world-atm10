@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "the_bumblezone:bee_house",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:honitel",
+   "required": false
+  }
+ ]
+}

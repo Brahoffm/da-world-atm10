@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "eternal_starlight:the_abyss",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:spiral_kelp_forest",
+   "required": false
+  }
+ ]
+}

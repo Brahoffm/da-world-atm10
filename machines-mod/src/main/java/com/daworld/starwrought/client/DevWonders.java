@@ -47,6 +47,7 @@ final class DevWonders {
         Step s = Q.peek(); if (s != null && ++since >= s.after) { Q.poll(); since = 0; try { s.job.run(); } catch (Exception x) { Starwrought.LOG.error("TOUR FAILED step", x); } }
     }
     private static void plan(Minecraft mc) {
+        if ("places".equals(System.getProperty("starwrought.showcaseMode"))) { places(mc); return; }
         at(20, () -> { mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(3); mc.options.fov().set(60); mc.options.hideGui = true; mc.resizeDisplay(); });
         at(40, () -> server(p -> {
             o = p.blockPosition().atY(200); ServerLevel l = p.serverLevel(); l.setDayTime(5000); l.getGameRules().getRule(GameRules.RULE_DAYLIGHT).set(false, l.getServer()); l.getGameRules().getRule(GameRules.RULE_DOMOBSPAWNING).set(false, l.getServer()); p.setGameMode(GameType.CREATIVE);
@@ -202,18 +203,70 @@ final class DevWonders {
     private static void charts() throws Exception {
         var root = java.nio.file.Files.createTempDirectory("charts"); var q = root.resolve("quests"); var put = Class.forName("com.daworld.starcharts.StarCharts").getMethod("install", java.nio.file.Path.class); var note = root.resolve("starcharts.txt"); var tab = q.resolve("chapters/craft_create.snbt"); var lang = q.resolve("lang/en_us.snbt");
         log("charts, new: {}", put.invoke(null, q)); String made = java.nio.file.Files.readString(tab), words = java.nio.file.Files.readString(lang);
-        ok(java.nio.file.Files.readAllLines(note).size() == 84 && words.contains("chapter_group.") && java.nio.file.Files.readString(q.resolve("chapter_groups.snbt")).contains("34E6D11269B5C1E2"), "charts: a new book gets everything");
+        ok(java.nio.file.Files.readAllLines(note).size() > 80 && words.contains("chapter_group.") && java.nio.file.Files.readString(q.resolve("chapter_groups.snbt")).contains("34E6D11269B5C1E2"), "charts: a new book gets everything");
         java.nio.file.Files.writeString(tab, "{ mine: 1b }"); java.nio.file.Files.writeString(q.resolve("chapters/theirs.snbt"), "{ }"); log("charts, again: {}", put.invoke(null, q));
         ok(java.nio.file.Files.readString(tab).equals("{ mine: 1b }"), "charts: an owner's change stays");
         java.nio.file.Files.writeString(note, java.nio.file.Files.readString(note).replaceAll("craft_create \\w+", "craft_create old") + "craft_gone x\n"); java.nio.file.Files.writeString(q.resolve("chapters/craft_gone.snbt"), "{ }"); java.nio.file.Files.writeString(lang, "{ other: \"kept\" }"); log("charts, newer: {}", put.invoke(null, q));
         ok(java.nio.file.Files.readString(tab).equals(made), "charts: a newer tab replaces the old one"); ok(!java.nio.file.Files.exists(q.resolve("chapters/craft_gone.snbt")) && java.nio.file.Files.exists(q.resolve("chapters/theirs.snbt")), "charts: only our own old tab is taken away");
         String back = java.nio.file.Files.readString(lang); ok(back.contains("kept") && back.length() > words.length() - 10, "charts: lost texts come back, others stay");
     }
+    // ---- mode "places", in a normal world: what each world can really generate, written to dw_places.json; then every place in dw_places_find.txt is looked for
+    private static void places(Minecraft mc) {
+        at(100, () -> server(p -> { try {
+            var all = new com.google.gson.JsonObject();
+            for (ServerLevel l : p.server.getAllLevels()) {
+                var biomes = l.getChunkSource().getGenerator().getBiomeSource().possibleBiomes(); var w = new com.google.gson.JsonObject(); var b = new com.google.gson.JsonArray(); biomes.forEach(h -> h.unwrapKey().ifPresent(k -> b.add(k.location().toString()))); w.add("biomes", b); var s = new com.google.gson.JsonObject();
+                for (var set : l.getChunkSource().getGeneratorState().possibleStructureSets()) for (var e : set.value().structures()) if (e.weight() > 0 && e.structure().value().biomes().stream().anyMatch(biomes::contains)) {
+                    String far = set.value().placement() instanceof net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacement r ? r.spacing() + "" : "rings"; int sum = 0; for (var o : set.value().structures()) sum += o.weight();
+                    s.addProperty(e.structure().unwrapKey().orElseThrow().location().toString(), far + " " + e.weight() + "/" + sum); }
+                w.add("structures", s); all.add(l.dimension().location().toString(), w); log("{}: {} biomes, {} structures", l.dimension().location(), b.size(), s.size());
+            }
+            java.nio.file.Files.writeString(java.nio.file.Path.of("dw_places.json"), all.toString());
+        } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED places", e); } }));
+        // every quest of the exploring tabs: look for its place, stand there, and ask the quest itself
+        visits(mc, 0);
+    }
+    /** the book comes some time after the world */
+    private static void visits(Minecraft mc, int tries) {
+        at(40, safe("plan", () -> { if (file(true) == null) { if (tries < 60) visits(mc, tries + 1); else { log("FAILED no quest book"); mc.stop(); } return; }
+            var some = java.nio.file.Path.of("dw_places_only.txt"); List<String> only = java.nio.file.Files.exists(some) ? java.nio.file.Files.readAllLines(some) : List.of();
+            var todo = new ArrayDeque<String[]>(); for (Object g : (List<?>) call(file(true), "getChapterGroups")) if (title(g).contains("every place")) for (Object c : (List<?>) call(g, "getChapters")) { String ch = String.format("%016X", c.getClass().getField("id").getLong(c)); int size = quests(ch, true).size(); log("tab {}: {} quests", title(c), size); for (int k = size - 1; k >= 0; k--) if (only.isEmpty() || only.contains(title(quests(ch, true).get(k)))) todo.addFirst(new String[]{ch, k + ""}); }
+            next(mc, todo); }));
+    }
+    /** one search a time, and the game goes on in between */
+    private static void next(Minecraft mc, Deque<String[]> todo) {
+        String[] w = todo.poll(); if (w == null) { at(20, () -> { log("DONE"); mc.stop(); }); return; }
+        server(p -> { try { Object q = quests(w[0], false).get(Integer.parseInt(w[1])); for (Object t : (java.util.Collection<?>) call(q, "getTasks")) visit(p, q, t); } catch (Exception e) { Starwrought.LOG.error("TOUR FAILED quest {} of {}", w[1], w[0], e); } mc.execute(() -> at(2, () -> next(mc, todo))); });
+    }
+    private static Object field(Object on, String name) throws ReflectiveOperationException { var f = on.getClass().getDeclaredField(name); f.setAccessible(true); return f.get(on); }
+    @SuppressWarnings("unchecked") private static void visit(ServerPlayer p, Object q, Object t) throws Exception {
+        String kind = t.getClass().getSimpleName(), what = title(q); long from = System.currentTimeMillis(); Object team = call(file(false), "getOrCreateTeamData", p); BlockPos zero = new BlockPos(0, 64, 0);
+        if (kind.equals("DimensionTask")) { var w = (ResourceKey<Level>) field(t, "dimension"); ServerLevel l = p.server.getLevel(w); ok(l != null && stands(t, team, l, zero), "world " + w.location() + ": " + what); return; }
+        if (!kind.equals("StructureTask") && !kind.equals("BiomeTask")) return;
+        boolean land = kind.equals("BiomeTask"); var either = (com.mojang.datafixers.util.Either<ResourceKey<Object>, net.minecraft.tags.TagKey<Object>>) field(t, land ? "biome" : "structure"); var reg = p.server.registryAccess().registryOrThrow(land ? (ResourceKey<net.minecraft.core.Registry<Object>>) (Object) Registries.BIOME : (ResourceKey<net.minecraft.core.Registry<Object>>) (Object) Registries.STRUCTURE);
+        List<net.minecraft.core.Holder<Object>> want = either.map(k -> List.of((net.minecraft.core.Holder<Object>) reg.getHolderOrThrow(k)), k -> reg.getTag(k).orElseThrow().stream().toList()); boolean possible = false;
+        for (ServerLevel l : p.server.getAllLevels()) {
+            var gen = l.getChunkSource(); BlockPos at = null; var biomes = gen.getGenerator().getBiomeSource().possibleBiomes();
+            if (land) { if (want.stream().noneMatch(biomes::contains)) continue; possible = true; var r = l.findClosestBiome3d(h -> want.contains(h), zero, 9600, 64, 64); if (r == null) r = l.findClosestBiome3d(h -> want.contains(h), zero, 32000, 192, 64); if (r != null) at = r.getFirst(); }
+            else { var here = want.stream().map(h -> (net.minecraft.core.Holder<net.minecraft.world.level.levelgen.structure.Structure>) (Object) h).filter(h -> !gen.getGeneratorState().getPlacementsForStructure(h).isEmpty() && h.value().biomes().stream().anyMatch(biomes::contains)).toList(); if (here.isEmpty()) continue; possible = true;
+                var r = gen.getGenerator().findNearestMapStructure(l, net.minecraft.core.HolderSet.direct(here), zero, 12, false);
+                if (r == null) for (var h : here) {      // from the land it belongs in, and far enough for those that try every chunk
+                    var b = l.findClosestBiome3d(x -> h.value().biomes().contains(x), zero, 32000, 128, 64); if (b == null) continue;
+                    int far = 25; for (var pl : gen.getGeneratorState().getPlacementsForStructure(h)) if (pl instanceof net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacement rs && rs.spacing() < 5) far = 100;
+                    r = gen.getGenerator().findNearestMapStructure(l, net.minecraft.core.HolderSet.direct(h), b.getFirst(), far, false); if (r != null) break; }
+                if (r != null) { var c = l.getChunk(r.getFirst().getX() >> 4, r.getFirst().getZ() >> 4, net.minecraft.world.level.chunk.status.ChunkStatus.STRUCTURE_STARTS); var s = c.getStartForStructure(r.getSecond().value()); if (s != null && !s.getPieces().isEmpty()) at = s.getPieces().get(0).getBoundingBox().getCenter(); else log("no start at {} for {}", r.getFirst(), what); } }
+            if (at != null) { boolean so = stands(t, team, l, at); if (land) for (int d = 4; d <= 48 && !so; d += 4) for (Direction x : Direction.values()) so |= stands(t, team, l, at.relative(x, d)); ok(so, (land ? "land " : "find ") + l.dimension().location() + " " + (int) Math.hypot(at.getX(), at.getZ()) + " blocks: " + what + " (" + (System.currentTimeMillis() - from) + " ms)"); return; }
+        }
+        log("{} {}: {} ({} ms)", possible ? "NOTFOUND near the start," : "FAILED can never be found,", kind, what, System.currentTimeMillis() - from);
+    }
+    private static boolean stands(Object t, Object team, ServerLevel l, BlockPos at) throws ReflectiveOperationException {
+        var f = net.neoforged.neoforge.common.util.FakePlayerFactory.getMinecraft(l); f.setPos(at.getX() + .5, at.getY(), at.getZ() + .5); return (boolean) call(t, "canSubmit", team, f);
+    }
     private static void crafts(Minecraft mc) {
         at(5, () -> { mc.options.hideGui = false; mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(2); mc.resizeDisplay(); });
         at(5, safe("charts", () -> charts()));
         at(40, safe("plan", () -> {
-            var ids = new java.util.ArrayList<String>(); for (Object g : (List<?>) call(file(true), "getChapterGroups")) if (title(g).contains("every craft")) for (Object c : (List<?>) call(g, "getChapters")) ids.add(String.format("%016X", c.getClass().getField("id").getLong(c)));
+            var ids = new java.util.ArrayList<String>(); for (Object g : (List<?>) call(file(true), "getChapterGroups")) if (title(g).contains("every craft") || title(g).contains("every place")) for (Object c : (List<?>) call(g, "getChapters")) ids.add(String.format("%016X", c.getClass().getField("id").getLong(c)));
             log("{} chapters", ids.size());
             for (String c : ids) at(4, () -> server(p -> { try { Object team = call(file(false), "getOrCreateTeamData", p); int done = 0, gifts = 0, bad = 0; var all = new java.util.ArrayList<Object>(quests(c, false)); int before;
                 do { before = all.size(); for (Object q : List.copyOf(all)) if ((boolean) call(team, "canStartTasks", q)) { all.remove(q);

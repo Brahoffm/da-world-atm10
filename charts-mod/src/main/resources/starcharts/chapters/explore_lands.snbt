@@ -1,0 +1,1664 @@
+{
+	progression_mode: "flexible"
+	autofocus_id: "349313CF5E557C0A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "explore_lands"
+	group: "1D4B5A6E983D3482"
+	icon: { id: "naturescompass:naturescompass" }
+	id: "1EBF9DCDA4B914C4"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "349313CF5E557C0A"
+			rewards: [
+				{ id: "74D038D6D26C4713", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "5FA999FA55EB3CE4", item: { count: 1, id: "naturescompass:naturescompass" }, type: "item" }
+			]
+			x: 0.8d
+			y: -1.28d
+		}
+		{
+			dependencies: ["349313CF5E557C0A"]
+			icon: { id: "minecraft:grass_block" }
+			id: "1CF7BE8C5CB0BCBF"
+			rewards: [
+				{ id: "3765EA2B55674476", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "#starcharts:land_open_country", id: "3E4207654B1D1AEF", type: "biome" }
+			]
+			x: -2.2d
+			y: -2.78d
+		}
+		{
+			dependencies: ["1CF7BE8C5CB0BCBF"]
+			icon: { id: "minecraft:cornflower" }
+			id: "5FE04F65DAF51E08"
+			rewards: [
+				{ id: "57ACCB1CCBDCF98E", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "minecraft:meadow", id: "79F029718B2FFC1C", type: "biome" }
+			]
+			x: -8.2d
+			y: -4.38d
+		}
+		{
+			dependencies: ["1CF7BE8C5CB0BCBF"]
+			icon: { id: "minecraft:allium" }
+			id: "729D872C6F005790"
+			rewards: [
+				{ id: "591D210F9557DFE5", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_too_many_flowers", id: "32C686C2B489D7ED", type: "biome" }
+			]
+			x: -6.7d
+			y: -4.38d
+		}
+		{
+			dependencies: ["1CF7BE8C5CB0BCBF"]
+			icon: { id: "regions_unexplored:barley" }
+			id: "7FE778D15C7EEA4F"
+			rewards: [
+				{ id: "38D6514B371D7D1A", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_prairie", id: "1C70709CAD05C6A4", type: "biome" }
+			]
+			x: -5.2d
+			y: -4.38d
+		}
+		{
+			dependencies: ["1CF7BE8C5CB0BCBF"]
+			icon: { id: "minecraft:wheat" }
+			id: "7CEC1FD39D8F5FCB"
+			rewards: [
+				{ id: "7EF5498D878042E9", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:barley_fields", id: "1D02D6D2E8474CAF", type: "biome" }
+			]
+			x: -6.7d
+			y: -5.68d
+		}
+		{
+			dependencies: ["1CF7BE8C5CB0BCBF"]
+			icon: { id: "minecraft:poppy" }
+			id: "399EE6A35AE6EF84"
+			rewards: [
+				{ id: "33299F5313D89075", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_a_red_field", id: "55685B7C3EF504D3", type: "biome" }
+			]
+			x: 0.05d
+			y: -4.38d
+		}
+		{
+			dependencies: ["399EE6A35AE6EF84"]
+			icon: { id: "biomeswevegone:pink_allium" }
+			id: "14DB38FDBCD1EB33"
+			rewards: [
+				{ id: "7C9252C089962CC8", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:allium_shrubland", id: "777618DD72825151", type: "biome" }
+			]
+			x: -3.7d
+			y: -5.98d
+		}
+		{
+			dependencies: ["399EE6A35AE6EF84"]
+			icon: { id: "biomeswevegone:magenta_tulip" }
+			id: "394F51C82789A342"
+			rewards: [
+				{ id: "354E4BDB22011C87", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:amaranth_grassland", id: "7728168F5505745A", type: "biome" }
+			]
+			x: -2.2d
+			y: -5.98d
+		}
+		{
+			dependencies: ["399EE6A35AE6EF84"]
+			icon: { id: "biomeswevegone:cyan_tulip" }
+			id: "7E8721F8387F532D"
+			rewards: [
+				{ id: "506DD61A9DA635EA", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:coconino_meadow", id: "7F59A1BD5E5DAA41", type: "biome" }
+			]
+			x: -0.7d
+			y: -5.98d
+		}
+		{
+			dependencies: ["399EE6A35AE6EF84"]
+			icon: { id: "minecraft:short_grass" }
+			id: "35E6E60059E874C0"
+			rewards: [
+				{ id: "57B65BB904D9D856", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:clover_plains", id: "3A927B6F3CA00272", type: "biome" }
+			]
+			x: -2.95d
+			y: -7.28d
+		}
+		{
+			dependencies: ["399EE6A35AE6EF84"]
+			icon: { id: "minecraft:pumpkin" }
+			id: "7E717630F9CEE03A"
+			rewards: [
+				{ id: "31739A9DBB9EC828", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_pumpkins", id: "3295F0E321915640", type: "biome" }
+			]
+			x: -1.45d
+			y: -7.28d
+		}
+		{
+			dependencies: ["399EE6A35AE6EF84"]
+			icon: { id: "minecraft:acacia_log" }
+			id: "11913123626ACA24"
+			rewards: [
+				{ id: "56553D7C8389BC13", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_savanna", id: "1FCF81B7AAF90A3A", type: "biome" }
+			]
+			x: 2.3d
+			y: -5.98d
+		}
+		{
+			dependencies: ["11913123626ACA24"]
+			icon: { id: "biomeswevegone:araucaria_sapling" }
+			id: "13DBCBA49DA0D0FB"
+			rewards: [
+				{ id: "70F7DC06D1E56BC3", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:araucaria_savanna", id: "17D15780B4D922F1", type: "biome" }
+			]
+			x: 0.8d
+			y: -7.58d
+		}
+		{
+			dependencies: ["11913123626ACA24"]
+			icon: { id: "biomeswevegone:baobab_sapling" }
+			id: "5CA8F461B6CE219D"
+			rewards: [
+				{ id: "128B6183F3D00C7E", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_under_a_baobab", id: "15F8FF7EE7DA89EB", type: "biome" }
+			]
+			x: 2.3d
+			y: -7.58d
+		}
+		{
+			dependencies: ["11913123626ACA24"]
+			icon: { id: "minecraft:dead_bush" }
+			id: "59BC5629B2762BF3"
+			rewards: [
+				{ count: 16, id: "1916DB67BD771834", item: { count: 1, id: "minecraft:bread" }, type: "item" }
+				{ id: "5C8AA21A15E760B1", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:steppe", id: "1BC0464F790558D8", type: "biome" }
+			]
+			x: 3.8d
+			y: -7.58d
+		}
+		{
+			dependencies: ["349313CF5E557C0A"]
+			icon: { id: "minecraft:oak_sapling" }
+			id: "737233C94C6A1D90"
+			rewards: [
+				{ id: "7392C33805DBAA48", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "#starcharts:land_woods", id: "3C1D1F0A1FCD0D53", type: "biome" }
+			]
+			x: -2.2d
+			y: 0.22d
+		}
+		{
+			dependencies: ["737233C94C6A1D90"]
+			icon: { id: "minecraft:birch_log" }
+			id: "390FC3C45BA5021B"
+			rewards: [
+				{ id: "1B0B24FB9A2C84FD", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "minecraft:old_growth_birch_forest", id: "78FE362777E9C4DA", type: "biome" }
+			]
+			x: -8.2d
+			y: 1.82d
+		}
+		{
+			dependencies: ["737233C94C6A1D90"]
+			icon: { id: "minecraft:dark_oak_sapling" }
+			id: "7356B728D3FF5795"
+			rewards: [
+				{ id: "3A8DBEE73C6CB660", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "minecraft:dark_forest", id: "57B87D8D5C97C455", type: "biome" }
+			]
+			x: -6.7d
+			y: 1.82d
+		}
+		{
+			dependencies: ["737233C94C6A1D90"]
+			icon: { id: "regions_unexplored:silver_birch_sapling" }
+			id: "5A4FA72EE26A771F"
+			rewards: [
+				{ id: "54436C24EC8AA9D0", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:silver_birch_forest", id: "7F8B75D64CA4791B", type: "biome" }
+			]
+			x: -5.2d
+			y: 1.82d
+		}
+		{
+			dependencies: ["737233C94C6A1D90"]
+			icon: { id: "minecraft:oak_leaves" }
+			id: "12D54F3442892AEF"
+			rewards: [
+				{ id: "3CEAF953773923B1", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_broad_leaves", id: "1F25D2AD6F20DEB8", type: "biome" }
+			]
+			x: -6.7d
+			y: 3.12d
+		}
+		{
+			dependencies: ["737233C94C6A1D90"]
+			icon: { id: "regions_unexplored:maple_sapling" }
+			id: "51D1A1BB39D20D7E"
+			rewards: [
+				{ id: "14413C4E3F4F64BB", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_autumn", id: "52697E11CB76273E", type: "biome" }
+			]
+			x: 0.05d
+			y: 1.82d
+		}
+		{
+			dependencies: ["51D1A1BB39D20D7E"]
+			icon: { id: "biomeswevegone:brown_zelkova_sapling" }
+			id: "75F61B4865E3E5AD"
+			rewards: [
+				{ id: "181566A0092CCE04", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:zelkova_forest", id: "3A8DD522B28B236B", type: "biome" }
+			]
+			x: -3.7d
+			y: 3.42d
+		}
+		{
+			dependencies: ["51D1A1BB39D20D7E"]
+			icon: { id: "regions_unexplored:golden_larch_sapling" }
+			id: "146738D4607CC78B"
+			rewards: [
+				{ id: "3EA269BF209A562D", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:golden_boreal_taiga", id: "7BC16465F9E6DE9B", type: "biome" }
+			]
+			x: -2.2d
+			y: 3.42d
+		}
+		{
+			dependencies: ["51D1A1BB39D20D7E"]
+			icon: { id: "minecraft:apple" }
+			id: "35804DFF6302D211"
+			rewards: [
+				{ id: "3D3D6F3DC6257AE0", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_orchard", id: "1BA9E52BA4452F1D", type: "biome" }
+			]
+			x: -0.7d
+			y: 3.42d
+		}
+		{
+			dependencies: ["51D1A1BB39D20D7E"]
+			icon: { id: "minecraft:moss_block" }
+			id: "5AD55DDBDDFE6725"
+			rewards: [
+				{ id: "540996E4E6461947", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_temperate_grove", id: "75B1F949A565125F", type: "biome" }
+			]
+			x: -2.95d
+			y: 4.72d
+		}
+		{
+			dependencies: ["51D1A1BB39D20D7E"]
+			icon: { id: "biomeswevegone:ebony_sapling" }
+			id: "3B860A48B2D98979"
+			rewards: [
+				{ id: "7F98A62A8CFACD89", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:ebony_woods", id: "7D41D7A3EAEBEF1E", type: "biome" }
+			]
+			x: -1.45d
+			y: 4.72d
+		}
+		{
+			dependencies: ["51D1A1BB39D20D7E"]
+			icon: { id: "minecraft:dark_oak_log" }
+			id: "3040912639E493DB"
+			rewards: [
+				{ id: "5A0AC1B341F29425", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "biomeswevegone:black_forest", id: "1A28B415ADA5FD86", type: "biome" }
+			]
+			x: 2.3d
+			y: 3.42d
+		}
+		{
+			dependencies: ["3040912639E493DB"]
+			icon: { id: "minecraft:vine" }
+			id: "78657DF5FA99FC86"
+			rewards: [
+				{ id: "72F6D6B49FE36ADA", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:forgotten_forest", id: "76C540DA9F60C689", type: "biome" }
+			]
+			x: 0.8d
+			y: 5.03d
+		}
+		{
+			dependencies: ["3040912639E493DB"]
+			icon: { id: "minecraft:azalea_leaves" }
+			id: "3AB9ACA81CD5BA52"
+			rewards: [
+				{ id: "3E941C6EA4E814C1", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:overgrowth_woodlands", id: "761750F1B528C9CC", type: "biome" }
+			]
+			x: 2.3d
+			y: 5.03d
+		}
+		{
+			dependencies: ["3040912639E493DB"]
+			icon: { id: "biomeswevegone:witch_hazel_sapling" }
+			id: "77237E13D993D395"
+			rewards: [
+				{ id: "7AF8D5E344D48EC4", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:weeping_witch_forest", id: "5CBE1A1EDC0C9602", type: "biome" }
+			]
+			x: 3.8d
+			y: 5.03d
+		}
+		{
+			dependencies: ["3040912639E493DB"]
+			icon: { id: "biomeswevegone:aspen_sapling" }
+			id: "5455AEFAF1D9E660"
+			rewards: [
+				{ count: 16, id: "3B76E322D9A5CBCB", item: { count: 1, id: "minecraft:apple" }, type: "item" }
+				{ id: "386EC73783633A04", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:aspen_boreal", id: "74F1CFF987DF3B62", type: "biome" }
+			]
+			x: 2.3d
+			y: 6.32d
+		}
+		{
+			dependencies: ["349313CF5E557C0A"]
+			icon: { id: "minecraft:spruce_sapling" }
+			id: "12F98E3F7562AC24"
+			rewards: [
+				{ id: "5C725E7E82BECAEA", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "#starcharts:land_north", id: "146E6742B982B911", type: "biome" }
+			]
+			x: 3.8d
+			y: -1.28d
+		}
+		{
+			dependencies: ["12F98E3F7562AC24"]
+			icon: { id: "minecraft:podzol" }
+			id: "1C2A7D7A1763BABA"
+			rewards: [
+				{ id: "3895B2115C55CF1F", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_old_giants", id: "740F4492106032FB", type: "biome" }
+			]
+			x: 5.4d
+			y: -5.78d
+		}
+		{
+			dependencies: ["12F98E3F7562AC24"]
+			icon: { id: "regions_unexplored:redwood_sapling" }
+			id: "3E04B16F867D0D5F"
+			rewards: [
+				{ id: "7AFACCFBA87A5BD8", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_redwoods", id: "10DCB5B1C363EC29", type: "biome" }
+			]
+			x: 5.4d
+			y: -0.53d
+		}
+		{
+			dependencies: ["3E04B16F867D0D5F"]
+			icon: { id: "regions_unexplored:blackwood_sapling" }
+			id: "3162155A5F6A4A7F"
+			rewards: [
+				{ id: "7E71C7B78771501D", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:blackwood_taiga", id: "519C6356480C2A3D", type: "biome" }
+			]
+			x: 7.0d
+			y: -4.28d
+		}
+		{
+			dependencies: ["3E04B16F867D0D5F"]
+			icon: { id: "biomeswevegone:fir_sapling" }
+			id: "36D2A3749DB69E33"
+			rewards: [
+				{ id: "7CB1D6EA2DDC0BAE", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:coniferous_forest", id: "1E099A943735E060", type: "biome" }
+			]
+			x: 7.0d
+			y: -2.78d
+		}
+		{
+			dependencies: ["3E04B16F867D0D5F"]
+			icon: { id: "minecraft:granite" }
+			id: "55BE1F41CE3C56D0"
+			rewards: [
+				{ id: "16272642074E6A64", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:canadian_shield", id: "70D5D17D6E2CE327", type: "biome" }
+			]
+			x: 7.0d
+			y: -1.28d
+		}
+		{
+			dependencies: ["3E04B16F867D0D5F"]
+			icon: { id: "biomeswevegone:cika_sapling" }
+			id: "3D81DD1C27F1BF88"
+			rewards: [
+				{ id: "3B8BE61F784B58F2", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:cika_woods", id: "7D3A06885C6E1C2C", type: "biome" }
+			]
+			x: 8.3d
+			y: -3.53d
+		}
+		{
+			dependencies: ["3E04B16F867D0D5F"]
+			icon: { id: "regions_unexplored:pine_sapling" }
+			id: "74A23E8C7B6D449F"
+			rewards: [
+				{ id: "1341DD72A98051A2", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:pine_slopes", id: "3DB18898733CEEFB", type: "biome" }
+			]
+			x: 8.3d
+			y: -2.03d
+		}
+		{
+			dependencies: ["3E04B16F867D0D5F"]
+			icon: { id: "minecraft:snow_block" }
+			id: "7CE8B19C473A76A2"
+			rewards: [
+				{ id: "3950D563A6448E70", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_snow", id: "178F15CABE976910", type: "biome" }
+			]
+			x: 7.0d
+			y: 1.72d
+		}
+		{
+			dependencies: ["7CE8B19C473A76A2"]
+			icon: { id: "minecraft:packed_ice" }
+			id: "1149B17CA19DDD9C"
+			rewards: [
+				{ id: "75CF36125A9B2581", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "minecraft:ice_spikes", id: "377BB3C4A9B4651A", type: "biome" }
+			]
+			x: 8.6d
+			y: 0.22d
+		}
+		{
+			dependencies: ["7CE8B19C473A76A2"]
+			icon: { id: "minecraft:powder_snow_bucket" }
+			id: "773EEBE79EC2F507"
+			rewards: [
+				{ id: "5B41FB4A7CE7CB05", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "minecraft:grove", id: "199D224EA51855CF", type: "biome" }
+			]
+			x: 8.6d
+			y: 1.72d
+		}
+		{
+			dependencies: ["7CE8B19C473A76A2"]
+			icon: { id: "minecraft:blue_ice" }
+			id: "3500A776F814FC9B"
+			rewards: [
+				{ id: "15DC2F6DDD37E615", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_tundra", id: "13C42915F5747F33", type: "biome" }
+			]
+			x: 8.6d
+			y: 3.22d
+		}
+		{
+			dependencies: ["7CE8B19C473A76A2"]
+			icon: { id: "minecraft:snowball" }
+			id: "15C25FA6A477BFF4"
+			rewards: [
+				{ id: "117BCD9399D876C0", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_frosted_woods", id: "163112498DE59B55", type: "biome" }
+			]
+			x: 9.9d
+			y: 0.22d
+		}
+		{
+			dependencies: ["7CE8B19C473A76A2"]
+			icon: { id: "biomeswevegone:red_oak_sapling" }
+			id: "73526D90F75D1DC2"
+			rewards: [
+				{ id: "7CD6331D07970FB0", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:crimson_tundra", id: "5C5211EC9AA1D8B3", type: "biome" }
+			]
+			x: 9.9d
+			y: 1.72d
+		}
+		{
+			dependencies: ["7CE8B19C473A76A2"]
+			icon: { id: "minecraft:ice" }
+			id: "1295B83330809FEB"
+			rewards: [
+				{ count: 32, id: "5E6714172D705904", item: { count: 1, id: "minecraft:spruce_log" }, type: "item" }
+				{ id: "39C087C189901B12", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:shattered_glacier", id: "7B81C77845DB5321", type: "biome" }
+			]
+			x: 9.9d
+			y: 3.22d
+		}
+		{
+			dependencies: ["349313CF5E557C0A"]
+			icon: { id: "minecraft:sand" }
+			id: "1F36F660765D2D89"
+			rewards: [
+				{ id: "530EB6A5271F8CEB", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "minecraft:desert", id: "5200DE8BB3FA63DF", type: "biome" }
+			]
+			x: -8.95d
+			y: -1.28d
+		}
+		{
+			dependencies: ["1F36F660765D2D89"]
+			icon: { id: "minecraft:orange_terracotta" }
+			id: "14F3AF7D11A744B5"
+			rewards: [
+				{ id: "175A996A20B2C710", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_badlands", id: "1725BBB0985470AD", type: "biome" }
+			]
+			x: -10.55d
+			y: -7.28d
+		}
+		{
+			dependencies: ["1F36F660765D2D89"]
+			icon: { id: "minecraft:red_sandstone" }
+			id: "53AD734EA447D34E"
+			rewards: [
+				{ id: "186A67FA8261E8EA", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "minecraft:eroded_badlands", id: "39FD4F4DA4861B08", type: "biome" }
+			]
+			x: -10.55d
+			y: -5.78d
+		}
+		{
+			dependencies: ["1F36F660765D2D89"]
+			icon: { id: "biomeswevegone:cracked_sand" }
+			id: "7C617FECE4E6D10E"
+			rewards: [
+				{ id: "50E0A0F88D3825F2", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:atacama_outback", id: "7661AB4B3F97BB9F", type: "biome" }
+			]
+			x: -10.55d
+			y: -4.28d
+		}
+		{
+			dependencies: ["1F36F660765D2D89"]
+			icon: { id: "regions_unexplored:joshua_sapling" }
+			id: "7C36E2E6F2C434B1"
+			rewards: [
+				{ id: "38AEE440C33A58CE", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_joshua_trees", id: "7DE7A9091BE3CFC4", type: "biome" }
+			]
+			x: -10.55d
+			y: 0.97d
+		}
+		{
+			dependencies: ["7C36E2E6F2C434B1"]
+			icon: { id: "minecraft:cactus" }
+			id: "734E7335520FB6BB"
+			rewards: [
+				{ id: "5DD199B90BD6F32F", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:saguaro_desert", id: "3253F2C380A4649F", type: "biome" }
+			]
+			x: -12.15d
+			y: -2.78d
+		}
+		{
+			dependencies: ["7C36E2E6F2C434B1"]
+			icon: { id: "biomeswevegone:windswept_sand" }
+			id: "57D7D2B5452CA9E5"
+			rewards: [
+				{ id: "7FAAF8A9C79BDF11", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:windswept_desert", id: "35FD39BA4CA0C679", type: "biome" }
+			]
+			x: -12.15d
+			y: -1.28d
+		}
+		{
+			dependencies: ["7C36E2E6F2C434B1"]
+			icon: { id: "minecraft:terracotta" }
+			id: "59375A13569A8962"
+			rewards: [
+				{ id: "1EFEDD14EE716716", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_far_badlands", id: "35FDBE470221765A", type: "biome" }
+			]
+			x: -12.15d
+			y: 0.22d
+		}
+		{
+			dependencies: ["7C36E2E6F2C434B1"]
+			icon: { id: "minecraft:red_sand" }
+			id: "7B10B9CEDE3841D6"
+			rewards: [
+				{ id: "316EF735DAD8EAD4", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_red_rock", id: "70D1D0D8AE348576", type: "biome" }
+			]
+			x: -12.15d
+			y: 3.22d
+		}
+		{
+			dependencies: ["7B10B9CEDE3841D6"]
+			icon: { id: "regions_unexplored:eucalyptus_sapling" }
+			id: "13C0BC0457B82C07"
+			rewards: [
+				{ id: "1732847F92478D75", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_bush", id: "550FD3A02BBC47EE", type: "biome" }
+			]
+			x: -13.75d
+			y: 1.72d
+		}
+		{
+			dependencies: ["7B10B9CEDE3841D6"]
+			icon: { id: "biomeswevegone:red_quicksand" }
+			id: "1F4E1E9CE65E38B6"
+			rewards: [
+				{ id: "3E3A01A83900DAA1", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:arid_mountains", id: "70C0D1E20B7F9216", type: "biome" }
+			]
+			x: -13.75d
+			y: 3.22d
+		}
+		{
+			dependencies: ["7B10B9CEDE3841D6"]
+			icon: { id: "biomeswevegone:ironwood_sapling" }
+			id: "78798F42571E3103"
+			rewards: [
+				{ id: "3F0F2C94A10732EB", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:ironwood_gour", id: "7C1D46944A2AFFEB", type: "biome" }
+			]
+			x: -13.75d
+			y: 4.72d
+		}
+		{
+			dependencies: ["7B10B9CEDE3841D6"]
+			icon: { id: "minecraft:dead_bush" }
+			id: "15EE0E552A362B47"
+			rewards: [
+				{ count: 8, id: "1AC34119A54FB18B", item: { count: 1, id: "minecraft:cactus" }, type: "item" }
+				{ id: "75BD26F2A4DF83B8", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_chaparral", id: "53A9355CE87895E6", type: "biome" }
+			]
+			x: -15.05d
+			y: 3.22d
+		}
+		{
+			dependencies: ["349313CF5E557C0A"]
+			icon: { id: "minecraft:jungle_sapling" }
+			id: "3944B8002F9EE9AA"
+			rewards: [
+				{ id: "11996DDC4C18D713", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "#starcharts:land_hot_and_green", id: "380B6EE603BDC8B0", type: "biome" }
+			]
+			x: 6.05d
+			y: -8.03d
+		}
+		{
+			dependencies: ["3944B8002F9EE9AA"]
+			icon: { id: "minecraft:bamboo" }
+			id: "71D26BCB1586B373"
+			rewards: [
+				{ id: "36B71FBD3D6FC236", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_bamboo", id: "31509888BF07E4C4", type: "biome" }
+			]
+			x: 2.3d
+			y: -9.62d
+		}
+		{
+			dependencies: ["3944B8002F9EE9AA"]
+			icon: { id: "regions_unexplored:kapok_sapling" }
+			id: "1A2E52FEDBB05617"
+			rewards: [
+				{ id: "7CA3F2F9FE1E1E72", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_rainforest", id: "3761787B3165C4FB", type: "biome" }
+			]
+			x: 3.8d
+			y: -9.62d
+		}
+		{
+			dependencies: ["3944B8002F9EE9AA"]
+			icon: { id: "biomeswevegone:jacaranda_sapling" }
+			id: "52E43DDCD9A4C1BF"
+			rewards: [
+				{ id: "1886391D63EF59C0", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:jacaranda_jungle", id: "5CDC8B9D33F6CABA", type: "biome" }
+			]
+			x: 5.3d
+			y: -9.62d
+		}
+		{
+			dependencies: ["3944B8002F9EE9AA"]
+			icon: { id: "minecraft:mossy_cobblestone" }
+			id: "720536E94499DCA8"
+			rewards: [
+				{ id: "3F276D7BD3724BF0", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:fragment_jungle", id: "1380D70959AF6126", type: "biome" }
+			]
+			x: 3.8d
+			y: -10.93d
+		}
+		{
+			dependencies: ["3944B8002F9EE9AA"]
+			icon: { id: "minecraft:flowering_azalea" }
+			id: "3006C9A52A79916F"
+			rewards: [
+				{ id: "7AFC405CE683902E", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "biomeswevegone:crag_gardens", id: "3488EA2072493630", type: "biome" }
+			]
+			x: 8.3d
+			y: -9.62d
+		}
+		{
+			dependencies: ["3006C9A52A79916F"]
+			icon: { id: "regions_unexplored:eucalyptus_sapling" }
+			id: "1881DBC1FEF53DF6"
+			rewards: [
+				{ id: "369677D3869B717D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:eucalyptus_forest", id: "796D88B88A29EDD8", type: "biome" }
+			]
+			x: 6.8d
+			y: -11.22d
+		}
+		{
+			dependencies: ["3006C9A52A79916F"]
+			icon: { id: "regions_unexplored:palm_sapling" }
+			id: "3FA441C6A3C5704E"
+			rewards: [
+				{ id: "5F6241E79BFE6839", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_tropics", id: "5431A20DE235A010", type: "biome" }
+			]
+			x: 8.3d
+			y: -11.22d
+		}
+		{
+			dependencies: ["3006C9A52A79916F"]
+			icon: { id: "biomeswevegone:pink_sand" }
+			id: "7A2BFE124FA4845B"
+			rewards: [
+				{ id: "7E23247EA5EDD8FD", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:rainbow_beach", id: "7614450E4AABD800", type: "biome" }
+			]
+			x: 9.8d
+			y: -11.22d
+		}
+		{
+			dependencies: ["3006C9A52A79916F"]
+			icon: { id: "minecraft:basalt" }
+			id: "3E1E63225C4438BF"
+			rewards: [
+				{ count: 32, id: "14C94AED50856246", item: { count: 1, id: "minecraft:melon_slice" }, type: "item" }
+				{ id: "37C3267F46029D62", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_dark_shores", id: "39AAE7A39204053D", type: "biome" }
+			]
+			x: 8.3d
+			y: -12.53d
+		}
+		{
+			dependencies: ["349313CF5E557C0A"]
+			icon: { id: "minecraft:lily_pad" }
+			id: "7FB1761477B7DC2E"
+			rewards: [
+				{ id: "76FEB7D9E0F3E9F7", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "minecraft:swamp", id: "50AC03510F7E4D22", type: "biome" }
+			]
+			x: 8.3d
+			y: 5.47d
+		}
+		{
+			dependencies: ["7FB1761477B7DC2E"]
+			icon: { id: "minecraft:mangrove_propagule" }
+			id: "783B7F0F52600FF2"
+			rewards: [
+				{ id: "174A35AED75D175D", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "minecraft:mangrove_swamp", id: "1BD2D12122D4D1AC", type: "biome" }
+			]
+			x: 4.55d
+			y: 7.07d
+		}
+		{
+			dependencies: ["7FB1761477B7DC2E"]
+			icon: { id: "biomeswevegone:white_mangrove_sapling" }
+			id: "338CF31FA242B26D"
+			rewards: [
+				{ id: "37954EEE3B4130B2", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:white_mangrove_marshes", id: "1BD4E9B4A47DAB42", type: "biome" }
+			]
+			x: 6.05d
+			y: 7.07d
+		}
+		{
+			dependencies: ["7FB1761477B7DC2E"]
+			icon: { id: "regions_unexplored:spanish_moss" }
+			id: "34BABDE4A5095A82"
+			rewards: [
+				{ id: "3D667D1A6F0040F4", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_bayou", id: "7A24FC94083E75BA", type: "biome" }
+			]
+			x: 9.8d
+			y: 7.07d
+		}
+		{
+			dependencies: ["34BABDE4A5095A82"]
+			icon: { id: "biomeswevegone:cypress_sapling" }
+			id: "50AFE703E8AC65D6"
+			rewards: [
+				{ id: "1E7C81D396F41328", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_cypress_swamps", id: "55138E146A2756BA", type: "biome" }
+			]
+			x: 8.3d
+			y: 8.67d
+		}
+		{
+			dependencies: ["34BABDE4A5095A82"]
+			icon: { id: "regions_unexplored:cattail" }
+			id: "5817A845355244C9"
+			rewards: [
+				{ id: "1390A6B20E6136E9", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_marsh_and_fen", id: "3DC04EB06573520D", type: "biome" }
+			]
+			x: 9.8d
+			y: 8.67d
+		}
+		{
+			dependencies: ["34BABDE4A5095A82"]
+			icon: { id: "minecraft:brown_mushroom" }
+			id: "3B0002F59402F03C"
+			rewards: [
+				{ id: "1DB5F728971F988F", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:fungal_fen", id: "5A24C84B98795839", type: "biome" }
+			]
+			x: 11.3d
+			y: 8.67d
+		}
+		{
+			dependencies: ["34BABDE4A5095A82"]
+			icon: { id: "biomeswevegone:pale_pumpkin" }
+			id: "7C2D7D8D100A9572"
+			rewards: [
+				{ id: "3EE2BC34712AF183", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:pale_bog", id: "340C34499A585535", type: "biome" }
+			]
+			x: 7.55d
+			y: 9.97d
+		}
+		{
+			dependencies: ["34BABDE4A5095A82"]
+			icon: { id: "minecraft:clay" }
+			id: "38C8ED17CA19486C"
+			rewards: [
+				{ id: "5E3E59022F86E375", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:ancient_delta", id: "781DE6D007318AB1", type: "biome" }
+			]
+			x: 9.05d
+			y: 9.97d
+		}
+		{
+			dependencies: ["34BABDE4A5095A82"]
+			icon: { id: "minecraft:mud" }
+			id: "10E494965C594FE7"
+			rewards: [
+				{ id: "3653E1847CE46F3E", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_rivers", id: "12C893ACFAA7D7C3", type: "biome" }
+			]
+			x: 10.55d
+			y: 9.97d
+		}
+		{
+			dependencies: ["34BABDE4A5095A82"]
+			icon: { id: "regions_unexplored:willow_sapling" }
+			id: "137DBD2DE67F0F32"
+			rewards: [
+				{ count: 8, id: "78E7A3E69DB5B37C", item: { count: 1, id: "minecraft:slime_ball" }, type: "item" }
+				{ id: "5B4FABE48BEF7C36", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:willow_forest", id: "5CCFD8DF488C5A7D", type: "biome" }
+			]
+			x: 12.05d
+			y: 9.97d
+		}
+		{
+			dependencies: ["349313CF5E557C0A"]
+			icon: { id: "minecraft:stone" }
+			id: "5527A31B42227DB7"
+			rewards: [
+				{ id: "51C3868D4EB31123", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "#starcharts:land_high_ground", id: "7C90B72E9F27818B", type: "biome" }
+			]
+			x: 10.55d
+			y: -8.03d
+		}
+		{
+			dependencies: ["5527A31B42227DB7"]
+			icon: { id: "minecraft:calcite" }
+			id: "1527B35CE0ACE3D9"
+			rewards: [
+				{ id: "5190A758C4594C2B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "minecraft:stony_peaks", id: "1A4D925B61C4E4BC", type: "biome" }
+			]
+			x: 12.15d
+			y: -11.03d
+		}
+		{
+			dependencies: ["5527A31B42227DB7"]
+			icon: { id: "minecraft:goat_horn" }
+			id: "1374E6A819518977"
+			rewards: [
+				{ id: "17DF4A488F7C74E1", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_the_roof_of_the_world", id: "5BF2641CED92252A", type: "biome" }
+			]
+			x: 12.15d
+			y: -7.28d
+		}
+		{
+			dependencies: ["1374E6A819518977"]
+			icon: { id: "minecraft:snow" }
+			id: "34DFC9979187F7EF"
+			rewards: [
+				{ id: "15F8742A251B334A", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "minecraft:snowy_slopes", id: "30A8283E8C65B565", type: "biome" }
+			]
+			x: 13.75d
+			y: -9.53d
+		}
+		{
+			dependencies: ["1374E6A819518977"]
+			icon: { id: "regions_unexplored:mauve_sapling" }
+			id: "1DE0E3675BEF7EA9"
+			rewards: [
+				{ id: "3F40DD6400711731", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_highlands", id: "5689E2E59B790A5D", type: "biome" }
+			]
+			x: 13.75d
+			y: -8.03d
+		}
+		{
+			dependencies: ["1374E6A819518977"]
+			icon: { id: "regions_unexplored:chalk" }
+			id: "5B6937887C05573B"
+			rewards: [
+				{ id: "1A4242F3BE666DB9", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:chalk_cliffs", id: "774DF678B590A20D", type: "biome" }
+			]
+			x: 13.75d
+			y: -6.53d
+		}
+		{
+			dependencies: ["1374E6A819518977"]
+			icon: { id: "minecraft:pointed_dripstone" }
+			id: "333139081AED52B3"
+			rewards: [
+				{ id: "50974BD73658CA01", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_towers_of_stone", id: "36010C31710146D3", type: "biome" }
+			]
+			x: 13.75d
+			y: -5.03d
+		}
+		{
+			dependencies: ["1374E6A819518977"]
+			icon: { id: "minecraft:andesite" }
+			id: "1AC4E96725B203EB"
+			rewards: [
+				{ id: "58E3D2B6719335E2", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_mountains", id: "51F519A26DD9115B", type: "biome" }
+			]
+			x: 15.05d
+			y: -9.53d
+		}
+		{
+			dependencies: ["1374E6A819518977"]
+			icon: { id: "minecraft:bone_block" }
+			id: "7528B3E3E75B078C"
+			rewards: [
+				{ id: "590490C2D7D02895", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:howling_peaks", id: "5AF4766E52E9D51E", type: "biome" }
+			]
+			x: 15.05d
+			y: -8.03d
+		}
+		{
+			dependencies: ["1374E6A819518977"]
+			icon: { id: "minecraft:tuff" }
+			id: "5C85A255E942E640"
+			rewards: [
+				{ id: "5D8AC52B17FB4B59", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:dacite_ridges", id: "11E954848086BBBD", type: "biome" }
+			]
+			x: 15.05d
+			y: -6.53d
+		}
+		{
+			dependencies: ["1374E6A819518977"]
+			icon: { id: "minecraft:moss_carpet" }
+			id: "74EFC1938FFF59F2"
+			rewards: [
+				{ count: 4, id: "1634EC19B2781BD7", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
+				{ id: "3A84469AC1123A68", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:lush_stacks", id: "78A78CFD57674181", type: "biome" }
+			]
+			x: 15.05d
+			y: -5.03d
+		}
+		{
+			dependencies: ["349313CF5E557C0A"]
+			icon: { id: "minecraft:sandstone" }
+			id: "1447575BF1602CA2"
+			rewards: [
+				{ id: "7126A762D6BC6783", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "#starcharts:land_the_sea", id: "5E882D04BC715B06", type: "biome" }
+			]
+			x: -5.95d
+			y: -8.03d
+		}
+		{
+			dependencies: ["1447575BF1602CA2"]
+			icon: { id: "minecraft:gravel" }
+			id: "3A38B0E0FB45CA26"
+			rewards: [
+				{ id: "383FF49FC8E8BF87", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_cold_coasts", id: "103DF87DF28D21C5", type: "biome" }
+			]
+			x: -9.7d
+			y: -9.62d
+		}
+		{
+			dependencies: ["1447575BF1602CA2"]
+			icon: { id: "minecraft:water_bucket" }
+			id: "57E0BCDE716F179A"
+			rewards: [
+				{ id: "762B88DE25F3CC77", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_open_sea", id: "10A2E55F7C452735", type: "biome" }
+			]
+			x: -8.2d
+			y: -9.62d
+		}
+		{
+			dependencies: ["1447575BF1602CA2"]
+			icon: { id: "minecraft:tube_coral" }
+			id: "5183E62253A048E3"
+			rewards: [
+				{ id: "7F08A56BFDB63807", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "minecraft:warm_ocean", id: "78253C20CCD7C569", type: "biome" }
+			]
+			x: -6.7d
+			y: -9.62d
+		}
+		{
+			dependencies: ["1447575BF1602CA2"]
+			icon: { id: "minecraft:tropical_fish" }
+			id: "1D636190B7E40F4B"
+			rewards: [
+				{ id: "14A8368592A570AF", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_lukewarm_sea", id: "7A5784FD9DD1548A", type: "biome" }
+			]
+			x: -8.95d
+			y: -10.93d
+		}
+		{
+			dependencies: ["1447575BF1602CA2"]
+			icon: { id: "minecraft:salmon" }
+			id: "10E1540F397633D4"
+			rewards: [
+				{ id: "39AB0B391714176A", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "#starcharts:land_cold_sea", id: "31A23CAD357692D3", type: "biome" }
+			]
+			x: -7.45d
+			y: -10.93d
+		}
+		{
+			dependencies: ["1447575BF1602CA2"]
+			icon: { id: "minecraft:blue_ice" }
+			id: "590F017929DB4FBE"
+			rewards: [
+				{ id: "74EB2578F111D640", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_frozen_sea", id: "78814FE5524A586F", type: "biome" }
+			]
+			x: -3.7d
+			y: -9.62d
+		}
+		{
+			dependencies: ["590F017929DB4FBE"]
+			icon: { id: "minecraft:fire_coral" }
+			id: "7E6C131B1AB4C5F0"
+			rewards: [
+				{ id: "3F5B45375451E6C8", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:rocky_reef", id: "1DA1E2DCB23AC7AE", type: "biome" }
+			]
+			x: -5.2d
+			y: -11.22d
+		}
+		{
+			dependencies: ["590F017929DB4FBE"]
+			icon: { id: "minecraft:sea_lantern" }
+			id: "35A13D0A9B83B3DD"
+			rewards: [
+				{ id: "33CC63359E5DA48E", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:hyacinth_deeps", id: "7B84DAF1B05E3382", type: "biome" }
+			]
+			x: -3.7d
+			y: -11.22d
+		}
+		{
+			dependencies: ["590F017929DB4FBE"]
+			icon: { id: "minecraft:bone" }
+			id: "35A30ADF70F2F73B"
+			rewards: [
+				{ id: "70BF5F80518CF4F3", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:dead_sea", id: "5C5160BFFB82533E", type: "biome" }
+			]
+			x: -2.2d
+			y: -11.22d
+		}
+		{
+			dependencies: ["590F017929DB4FBE"]
+			icon: { id: "minecraft:red_mushroom_block" }
+			id: "51B550D72DEEC3ED"
+			rewards: [
+				{ count: 16, id: "74A75EFFE5FFE61D", item: { count: 1, id: "minecraft:cooked_cod" }, type: "item" }
+				{ id: "162D76798B017205", type: "xp", xp: 25 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "minecraft:mushroom_fields", id: "560B2302CD17C76A", type: "biome" }
+			]
+			x: -3.7d
+			y: -12.53d
+		}
+		{
+			dependencies: ["1CF7BE8C5CB0BCBF"]
+			icon: { id: "minecraft:glow_berries" }
+			id: "53D6E8DC62A9A226"
+			rewards: [
+				{ id: "16AC45D5EE6EB5D9", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "minecraft:lush_caves", id: "11F51C89205DE2C4", type: "biome" }
+			]
+			x: -8.95d
+			y: 3.97d
+		}
+		{
+			dependencies: ["53D6E8DC62A9A226"]
+			icon: { id: "minecraft:dripstone_block" }
+			id: "1E78496A566EC00E"
+			rewards: [
+				{ id: "79FAEBC47818ED55", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "minecraft:dripstone_caves", id: "5AEF68E7A168353B", type: "biome" }
+			]
+			x: -11.95d
+			y: 5.57d
+		}
+		{
+			dependencies: ["53D6E8DC62A9A226"]
+			icon: { id: "minecraft:glow_lichen" }
+			id: "54BF2E11E88043F6"
+			rewards: [
+				{ id: "7B5E77A842274770", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:bioshroom_caves", id: "134ED62F3B675EFB", type: "biome" }
+			]
+			x: -10.45d
+			y: 5.57d
+		}
+		{
+			dependencies: ["53D6E8DC62A9A226"]
+			icon: { id: "regions_unexplored:prismoss" }
+			id: "30AD780F8B648147"
+			rewards: [
+				{ id: "3C69430F2492A988", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "regions_unexplored:prismachasm", id: "3523AD7F75F43F7E", type: "biome" }
+			]
+			x: -7.45d
+			y: 5.57d
+		}
+		{
+			dependencies: ["30AD780F8B648147"]
+			icon: { id: "minecraft:redstone_ore" }
+			id: "54E2930EE039AE45"
+			rewards: [
+				{ id: "1D58584411C94746", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:redstone_caves", id: "3F74C69F97D8EA1A", type: "biome" }
+			]
+			x: -8.95d
+			y: 7.17d
+		}
+		{
+			dependencies: ["30AD780F8B648147"]
+			icon: { id: "minecraft:magma_block" }
+			id: "77122DE7C1308058"
+			rewards: [
+				{ id: "340999C3397648BD", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:scorching_caves", id: "542000250527A1D0", type: "biome" }
+			]
+			x: -7.45d
+			y: 7.17d
+		}
+		{
+			dependencies: ["30AD780F8B648147"]
+			icon: { id: "minecraft:sculk_sensor" }
+			id: "50983EB9BFBC8D12"
+			rewards: [
+				{ count: 64, id: "3EA01C6718C72767", item: { count: 1, id: "minecraft:torch" }, type: "item" }
+				{ id: "1CFA3C2836232FB6", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "minecraft:deep_dark", id: "5F838B33530076FF", type: "biome" }
+			]
+			x: -5.95d
+			y: 7.17d
+		}
+		{
+			dependencies: ["737233C94C6A1D90"]
+			icon: { id: "ars_nouveau:blue_archwood_sapling" }
+			id: "7514CFB89E544BA9"
+			rewards: [
+				{ id: "37A6540E94CC6E8B", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ biome: "ars_nouveau:archwood_forest", id: "51F52B962E42185C", type: "biome" }
+			]
+			x: -2.2d
+			y: 7.72d
+		}
+		{
+			dependencies: ["7514CFB89E544BA9"]
+			icon: { id: "ars_nouveau:red_archwood_sapling" }
+			id: "10B5F74AD8A22FD4"
+			rewards: [
+				{ id: "1CF23E45C39735EA", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "ars_elemental:blazing_forest", id: "71B8832E6E9B1685", type: "biome" }
+			]
+			x: -6.7d
+			y: 9.32d
+		}
+		{
+			dependencies: ["7514CFB89E544BA9"]
+			icon: { id: "ars_nouveau:blue_archwood_sapling" }
+			id: "5BEF63E22F3E1652"
+			rewards: [
+				{ id: "3D79A49B4C49CBE4", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "ars_elemental:cascading_forest", id: "1D041BACFA70353B", type: "biome" }
+			]
+			x: -5.2d
+			y: 9.32d
+		}
+		{
+			dependencies: ["7514CFB89E544BA9"]
+			icon: { id: "ars_nouveau:purple_archwood_sapling" }
+			id: "7CA29C40F53610E6"
+			rewards: [
+				{ id: "33AD874F4C7F848C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "ars_elemental:flashing_forest", id: "5077E1FDD1A4A485", type: "biome" }
+			]
+			x: -3.7d
+			y: 9.32d
+		}
+		{
+			dependencies: ["7514CFB89E544BA9"]
+			icon: { id: "ars_nouveau:green_archwood_sapling" }
+			id: "1861984FAA1C1476"
+			rewards: [
+				{ id: "7885DED8D5A86FC7", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "ars_elemental:flourishing_forest", id: "787792C2A0CFFD3E", type: "biome" }
+			]
+			x: -5.95d
+			y: 10.62d
+		}
+		{
+			dependencies: ["7514CFB89E544BA9"]
+			icon: { id: "integrateddynamics:menril_sapling" }
+			id: "140AF73E700492A6"
+			rewards: [
+				{ id: "71653093D8D94AD9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "integrateddynamics:meneglin", id: "1E721D39A16D1463", type: "biome" }
+			]
+			x: -4.45d
+			y: 10.62d
+		}
+		{
+			dependencies: ["7514CFB89E544BA9"]
+			icon: { id: "minecraft:cherry_sapling" }
+			id: "38B5425EF11D4D34"
+			rewards: [
+				{ id: "369D5546B269EAE8", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "#starcharts:land_pink_rain", id: "32C5A7661B3E24A5", type: "biome" }
+			]
+			x: 0.05d
+			y: 9.32d
+		}
+		{
+			dependencies: ["38B5425EF11D4D34"]
+			icon: { id: "biomeswevegone:skyris_sapling" }
+			id: "50427A0D0D64B03E"
+			rewards: [
+				{ id: "1AB8D976E04392B1", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:skyris_vale", id: "52B02D2C66B187BA", type: "biome" }
+			]
+			x: -2.2d
+			y: 10.92d
+		}
+		{
+			dependencies: ["38B5425EF11D4D34"]
+			icon: { id: "biomeswevegone:blue_enchanted_sapling" }
+			id: "768B48C4AAE68ACB"
+			rewards: [
+				{ id: "5F3AAC7825FABC54", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "biomeswevegone:enchanted_tangle", id: "39492B63306600AD", type: "biome" }
+			]
+			x: -0.7d
+			y: 10.92d
+		}
+		{
+			dependencies: ["38B5425EF11D4D34"]
+			icon: { id: "regions_unexplored:magnolia_sapling" }
+			id: "30CF50679BD18C8B"
+			rewards: [
+				{ id: "705D9234FDF3AFE3", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:magnolia_woodland", id: "3D0E56757A8861B3", type: "biome" }
+			]
+			x: 0.8d
+			y: 10.92d
+		}
+		{
+			dependencies: ["38B5425EF11D4D34"]
+			icon: { id: "regions_unexplored:alpha_sapling" }
+			id: "199FFC7C3640E36E"
+			rewards: [
+				{ id: "731704CD0E823F2E", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ biome: "regions_unexplored:alpha_grove", id: "5978EFCC85F66C98", type: "biome" }
+			]
+			x: 2.3d
+			y: 10.92d
+		}
+		{
+			dependencies: ["199FFC7C3640E36E"]
+			icon: { id: "regions_unexplored:ashen_sapling" }
+			id: "574D287B34AF352D"
+			rewards: [
+				{ count: 8, id: "5EE41E725E7E01DA", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
+				{ id: "32D47AB5DC1DC767", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ biome: "regions_unexplored:ashen_woodland", id: "75D40EE1FBA9A975", type: "biome" }
+			]
+			x: 2.3d
+			y: 12.53d
+		}
+	]
+}

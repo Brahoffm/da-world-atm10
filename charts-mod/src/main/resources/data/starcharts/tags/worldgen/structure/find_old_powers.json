@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "repurposed_structures:temple_nether_basalt",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:temple_nether_crimson",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:temple_nether_soul",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:temple_nether_warped",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:temple_nether_wasteland",
+   "required": false
+  }
+ ]
+}

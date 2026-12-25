@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "mes:mythic_garden",
+   "required": false
+  },
+  {
+   "id": "mes:enderbloom_grove",
+   "required": false
+  },
+  {
+   "id": "mes:placid_prairie",
+   "required": false
+  }
+ ]
+}

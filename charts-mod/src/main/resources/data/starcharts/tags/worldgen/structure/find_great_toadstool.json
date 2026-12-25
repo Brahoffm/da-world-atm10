@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "structory_towers:great_toadstool",
+   "required": false
+  },
+  {
+   "id": "mvs:large_mushroom",
+   "required": false
+  }
+ ]
+}

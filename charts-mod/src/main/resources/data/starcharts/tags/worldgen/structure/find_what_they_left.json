@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "undergarden:depleted_mine",
+   "required": false
+  },
+  {
+   "id": "undergarden:forgotten_vestige",
+   "required": false
+  }
+ ]
+}

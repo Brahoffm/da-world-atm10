@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "structory_towers:lighthouse",
+   "required": false
+  },
+  {
+   "id": "mostructures:lighthouse",
+   "required": false
+  }
+ ]
+}

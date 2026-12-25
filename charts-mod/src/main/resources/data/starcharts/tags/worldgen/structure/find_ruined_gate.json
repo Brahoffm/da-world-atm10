@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "minecraft:ruined_portal",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_desert",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_jungle",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_mountain",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_nether",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_ocean",
+   "required": false
+  },
+  {
+   "id": "minecraft:ruined_portal_swamp",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:ruined_portal_end",
+   "required": false
+  },
+  {
+   "id": "ars_additions:ruined_portal",
+   "required": false
+  },
+  {
+   "id": "ars_additions:ruined_portal_large",
+   "required": false
+  }
+ ]
+}

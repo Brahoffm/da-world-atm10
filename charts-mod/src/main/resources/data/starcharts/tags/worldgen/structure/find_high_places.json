@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "the_bumblezone:hanging_garden",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:phantasm_aviary",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:gazebuzz_cluster",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:dacite_shore",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:basalt_barrera",
+   "required": false
+  }
+ ]
+}

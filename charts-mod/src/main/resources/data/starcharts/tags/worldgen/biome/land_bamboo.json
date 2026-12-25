@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "minecraft:bamboo_jungle",
+   "required": false
+  },
+  {
+   "id": "regions_unexplored:bamboo_forest",
+   "required": false
+  }
+ ]
+}

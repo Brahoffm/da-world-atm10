@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "ad_astra:pygro_tower",
+   "required": false
+  },
+  {
+   "id": "ad_astra:venus_bullet",
+   "required": false
+  }
+ ]
+}
