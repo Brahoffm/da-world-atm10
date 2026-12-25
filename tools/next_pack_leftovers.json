@@ -1,0 +1,784 @@
+{
+ "swap": {
+  "immersiveengineering:storage_lead": "stellarores:lead_block",
+  "immersiveengineering:storage_uranium": "stellarores:uranium_block",
+  "ironstar:copper_dust": "stellarores:copper_dust",
+  "ironstar:gold_dust": "stellarores:gold_dust",
+  "ironstar:iron_dust": "stellarores:iron_dust",
+  "mekanism:block_lead": "stellarores:lead_block",
+  "mekanism:block_uranium": "stellarores:uranium_block",
+  "neovitae:aluminum_dust": "stellarores:aluminum_dust",
+  "neovitae:cinnabar_dust": "stellarores:cinnabar_dust",
+  "neovitae:copper_dust": "stellarores:copper_dust",
+  "neovitae:diamond_dust": "stellarores:diamond_dust",
+  "neovitae:fluorite_dust": "stellarores:fluorite_dust",
+  "neovitae:gold_dust": "stellarores:gold_dust",
+  "neovitae:iridium_dust": "stellarores:iridium_dust",
+  "neovitae:iron_dust": "stellarores:iron_dust",
+  "neovitae:lead_dust": "stellarores:lead_dust",
+  "neovitae:nickel_dust": "stellarores:nickel_dust",
+  "neovitae:osmium_dust": "stellarores:osmium_dust",
+  "neovitae:peridot_dust": "stellarores:peridot_dust",
+  "neovitae:platinum_dust": "stellarores:platinum_dust",
+  "neovitae:ruby_dust": "stellarores:ruby_dust",
+  "neovitae:sapphire_dust": "stellarores:sapphire_dust",
+  "neovitae:silver_dust": "stellarores:silver_dust",
+  "neovitae:sulfur": "stellarores:sulfur",
+  "neovitae:tin_dust": "stellarores:tin_dust",
+  "neovitae:uranium_dust": "stellarores:uranium_dust",
+  "neovitae:zinc_dust": "stellarores:zinc_dust",
+  "oritech:nickel_ingot": "stellarores:nickel_ingot",
+  "oritech:platinum_ingot": "stellarores:platinum_ingot",
+  "railcraft:sulfur_dust": "stellarores:sulfur",
+  "xycraft_world:aluminum_ingot": "stellarores:aluminum_ingot"
+ },
+ "recipes": {
+  "ironstar:duskium_separator/copper": "ironstar:gold_dust",
+  "ironstar:duskium_separator/gold": "ironstar:copper_dust",
+  "ironstar:duskium_separator/iron": "ironstar:gold_dust",
+  "ironstar:ore_washer/copper_in_bite": "ironstar:gold_dust",
+  "ironstar:ore_washer/copper_in_brine": "ironstar:gold_dust",
+  "ironstar:ore_washer/gold_in_bite": "ironstar:copper_dust",
+  "ironstar:ore_washer/gold_in_brine": "ironstar:copper_dust",
+  "ironstar:ore_washer/gravel": "ironstar:iron_dust",
+  "ironstar:ore_washer/iron_in_bite": "ironstar:gold_dust",
+  "ironstar:ore_washer/iron_in_brine": "ironstar:gold_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_aluminum": "neovitae:aluminum_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_cinnabar": "neovitae:cinnabar_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_copper": "neovitae:copper_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_diamond": "neovitae:diamond_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_fluorite": "neovitae:fluorite_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_gold": "neovitae:gold_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_iridium": "neovitae:iridium_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_iron": "neovitae:iron_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_lead": "neovitae:lead_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_nickel": "neovitae:nickel_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_osmium": "neovitae:osmium_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_peridot": "neovitae:peridot_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_platinum": "neovitae:platinum_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_ruby": "neovitae:ruby_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_sapphire": "neovitae:sapphire_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_silver": "neovitae:silver_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_tin": "neovitae:tin_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_uranium": "neovitae:uranium_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_zinc": "neovitae:zinc_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_aluminum": "neovitae:aluminum_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_cinnabar": "neovitae:cinnabar_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_copper": "neovitae:copper_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_diamond": "neovitae:diamond_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_fluorite": "neovitae:fluorite_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_gold": "neovitae:gold_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_iridium": "neovitae:iridium_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_iron": "neovitae:iron_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_lead": "neovitae:lead_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_nickel": "neovitae:nickel_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_osmium": "neovitae:osmium_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_peridot": "neovitae:peridot_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_platinum": "neovitae:platinum_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_ruby": "neovitae:ruby_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_sapphire": "neovitae:sapphire_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_silver": "neovitae:silver_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_tin": "neovitae:tin_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_uranium": "neovitae:uranium_dust",
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_zinc": "neovitae:zinc_dust",
+  "neovitae:athanor/cutting_fluids/netherrack_to_sulfur": "neovitae:sulfur",
+  "oritech:compat/immersiveengineering/alloying/nickelgem": "oritech:nickel_ingot",
+  "oritech:compat/immersiveengineering/alloying/platinumgem": "oritech:platinum_ingot",
+  "oritech:compat/immersiveengineering/arcalloying/nickelgem": "oritech:nickel_ingot",
+  "oritech:compat/immersiveengineering/arcalloying/platinumgem": "oritech:platinum_ingot",
+  "pneumaticcraft:block_heat_properties/immersiveengineering/uranium": "immersiveengineering:storage_lead immersiveengineering:storage_uranium",
+  "pneumaticcraft:block_heat_properties/mekanism/uranium": "mekanism:block_lead mekanism:block_uranium",
+  "railcraft:crusher/crushing_blaze_rod": "railcraft:sulfur_dust",
+  "railcraft:crusher/crushing_tags_ores_coal": "railcraft:sulfur_dust",
+  "railcraft:crusher/crushing_tags_ores_lapis": "railcraft:sulfur_dust",
+  "railcraft:crusher/crushing_tags_ores_quartz": "railcraft:sulfur_dust",
+  "railcraft:crusher/crushing_tags_ores_sulfur": "railcraft:sulfur_dust",
+  "xycraft:refinery/ore_slurry/aluminum": "xycraft_world:aluminum_ingot"
+ },
+ "texts": {
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_aluminum": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/aluminum"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:aluminum_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_cinnabar": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/cinnabar"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:cinnabar_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_copper": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/copper"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:copper_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_diamond": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/diamond"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:diamond_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_fluorite": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/fluorite"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:fluorite_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_gold": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/gold"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:gold_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_iridium": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/iridium"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:iridium_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_iron": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/iron"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:iron_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_lead": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/lead"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:lead_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_nickel": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/nickel"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:nickel_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_osmium": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/osmium"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:osmium_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_peridot": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/peridot"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:peridot_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_platinum": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/platinum"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:platinum_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_ruby": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/ruby"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:ruby_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_sapphire": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/sapphire"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:sapphire_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_silver": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/silver"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:silver_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_tin": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/tin"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:tin_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_uranium": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/uranium"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:uranium_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_gravel_zinc": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gravels/zinc"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:zinc_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_aluminum": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/aluminum"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:aluminum_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_cinnabar": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gems/cinnabar"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:cinnabar_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_copper": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/copper"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:copper_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_diamond": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gems/diamond"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:diamond_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_fluorite": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gems/fluorite"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:fluorite_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_gold": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/gold"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:gold_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_iridium": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/iridium"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:iridium_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_iron": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/iron"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:iron_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_lead": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/lead"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:lead_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_nickel": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/nickel"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:nickel_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_osmium": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/osmium"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:osmium_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_peridot": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gems/peridot"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:peridot_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_platinum": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/platinum"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:platinum_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_ruby": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gems/ruby"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:ruby_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_sapphire": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:gems/sapphire"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:sapphire_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_silver": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/silver"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:silver_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_tin": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/tin"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:tin_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_uranium": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/uranium"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:uranium_dust"
+    }
+   ],
+   "chance_outputs": []
+  },
+  "neovitae:athanor/cutting_fluids/dusts_from_ingot_zinc": {
+   "type": "neovitae:athanor",
+   "inputs": [
+    {
+     "tag": "c:ingots/zinc"
+    }
+   ],
+   "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+   },
+   "guaranteed_outputs": [
+    {
+     "count": 1,
+     "id": "neovitae:zinc_dust"
+    }
+   ],
+   "chance_outputs": []
+  }
+ }
+}

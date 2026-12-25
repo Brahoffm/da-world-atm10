@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:lumium_ingot"
+  }
+ ],
+ "result": {
+  "id": "stellarores:lumium_nugget",
+  "count": 9
+ }
+}

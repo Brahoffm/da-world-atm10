@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " # ",
+  "#o#",
+  " # "
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/netherite"
+  },
+  "o": {
+   "tag": "c:nuggets/iron"
+  }
+ },
+ "result": {
+  "id": "stellarores:netherite_gear",
+  "count": 1
+ }
+}

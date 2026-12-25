@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:salt"
+  }
+ },
+ "result": {
+  "id": "stellarores:salt_block",
+  "count": 1
+ }
+}

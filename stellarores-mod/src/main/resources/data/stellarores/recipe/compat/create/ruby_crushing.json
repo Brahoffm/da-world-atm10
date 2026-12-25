@@ -1,0 +1,38 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "stellarores:ruby_ore"
+   },
+   {
+    "item": "stellarores:deepslate_ruby_ore"
+   },
+   {
+    "item": "stellarores:nether_ruby_ore"
+   }
+  ]
+ ],
+ "processing_time": 350,
+ "results": [
+  {
+   "id": "stellarores:ruby",
+   "count": 1
+  },
+  {
+   "id": "stellarores:ruby",
+   "count": 1,
+   "chance": 0.75
+  },
+  {
+   "id": "create:experience_nugget",
+   "chance": 0.75
+  }
+ ]
+}

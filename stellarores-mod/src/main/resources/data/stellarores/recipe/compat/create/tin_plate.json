@@ -1,0 +1,20 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:pressing",
+ "ingredients": [
+  {
+   "tag": "c:ingots/tin"
+  }
+ ],
+ "results": [
+  {
+   "id": "stellarores:tin_plate",
+   "count": 1
+  }
+ ]
+}

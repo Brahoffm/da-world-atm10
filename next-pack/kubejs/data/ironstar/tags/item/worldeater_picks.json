@@ -1,0 +1,201 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:raw_iron",
+    "minecraft:raw_copper",
+    "minecraft:raw_gold",
+    "minecraft:coal",
+    "minecraft:redstone",
+    "minecraft:lapis_lazuli",
+    "minecraft:diamond",
+    "minecraft:emerald",
+    "minecraft:quartz",
+    "minecraft:ancient_debris",
+    "ironstar:raw_beltium",
+    "ironstar:star_shard",
+    "ironstar:pressium_ore",
+    "ironstar:singing_quartz",
+    {
+      "id": "stellarores:raw_osmium",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_tin",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_lead",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_uranium",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_zinc",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_aluminum",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_silver",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_nickel",
+      "required": false
+    },
+    "minecraft:glowstone_dust",
+    "minecraft:ender_pearl",
+    {
+      "id": "stellarores:raw_platinum",
+      "required": false
+    },
+    {
+      "id": "stellarores:raw_iridium",
+      "required": false
+    },
+    {
+      "id": "stellarores:salt",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:raw_antimony",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:inferium_essence",
+      "required": false
+    },
+    {
+      "id": "bigreactors:raw_yellorium",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:black_quartz",
+      "required": false
+    },
+    {
+      "id": "stellarores:peridot",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:raw_titanium",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:prosperity_shard",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:soulium_dust",
+      "required": false
+    },
+    {
+      "id": "theurgy:sal_ammoniac_crystal",
+      "required": false
+    },
+    {
+      "id": "evilcraft:dark_gem",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:raw_mithril",
+      "required": false
+    },
+    {
+      "id": "xycraft_world:xychorium_gem_blue",
+      "required": false
+    },
+    {
+      "id": "xycraft_world:xychorium_gem_red",
+      "required": false
+    },
+    {
+      "id": "xycraft_world:xychorium_gem_green",
+      "required": false
+    },
+    {
+      "id": "xycraft_world:xychorium_gem_dark",
+      "required": false
+    },
+    {
+      "id": "xycraft_world:xychorium_gem_light",
+      "required": false
+    },
+    {
+      "id": "stellarores:fluorite",
+      "required": false
+    },
+    {
+      "id": "stellarores:sulfur",
+      "required": false
+    },
+    {
+      "id": "stellarores:cinnabar",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:raw_tungsten",
+      "required": false
+    },
+    {
+      "id": "powah:uraninite_raw",
+      "required": false
+    },
+    {
+      "id": "stellarores:ruby",
+      "required": false
+    },
+    {
+      "id": "stellarores:sapphire",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:monazite_dust",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:arcane_crystal",
+      "required": false
+    },
+    {
+      "id": "silentgear:bort",
+      "required": false
+    },
+    {
+      "id": "ad_astra:raw_desh",
+      "required": false
+    },
+    {
+      "id": "ad_astra:raw_ostrum",
+      "required": false
+    },
+    {
+      "id": "ad_astra:raw_calorite",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:draconium_dust",
+      "required": false
+    },
+    {
+      "id": "silentgear:raw_crimson_iron",
+      "required": false
+    },
+    {
+      "id": "rftoolsbase:dimensionalshard",
+      "required": false
+    },
+    {
+      "id": "occultism:raw_iesnium",
+      "required": false
+    },
+    {
+      "id": "silentgear:raw_azure_silver",
+      "required": false
+    }
+  ]
+}

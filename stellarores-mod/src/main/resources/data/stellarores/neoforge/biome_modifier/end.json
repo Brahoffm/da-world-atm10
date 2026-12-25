@@ -1,0 +1,16 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#minecraft:is_end",
+ "features": [
+  "stellarores:end/aluminum",
+  "stellarores:end/zinc",
+  "stellarores:end/silver",
+  "stellarores:end/osmium",
+  "stellarores:end/platinum",
+  "stellarores:end/iridium",
+  "stellarores:end/fluorite",
+  "stellarores:end/peridot",
+  "stellarores:end/sapphire"
+ ],
+ "step": "underground_ores"
+}

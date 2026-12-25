@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " # ",
+  "#o#",
+  " # "
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/brass"
+  },
+  "o": {
+   "tag": "c:nuggets/iron"
+  }
+ },
+ "result": {
+  "id": "stellarores:brass_gear",
+  "count": 1
+ }
+}

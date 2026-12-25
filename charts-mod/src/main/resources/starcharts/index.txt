@@ -96,4 +96,5 @@ start_tombstone c40c1cabeac5
 start_welcome 584a8e9b6c46
 startouched 9596f7cfef20
 starwrought dde05a00ad3f
+stellarores 1790b52221e9
 without_end 70d71c98726d

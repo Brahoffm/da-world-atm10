@@ -8,7 +8,13 @@ import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
 import org.slf4j.Logger;
 
-/** Da World: Hollow Void. Its ID is dwquests, the namespace the KubeJS scripts already use, so existing items carry over. */
+/**
+ * Hollow Void, an original mod by Da World Inc. All rights reserved.
+ * <p>
+ * Da World: Hollow Void. Its ID is dwquests, the namespace the KubeJS scripts already use, so existing items carry over.
+ * <p>
+ * The code, the pictures, the models and the recipes were made for this mod; none of it is taken from another mod. The animations run on GeckoLib, a separate library by its own makers.
+ */
 @Mod(HollowVoid.MODID)
 public final class HollowVoid {
     public static final String MODID = "dwquests";

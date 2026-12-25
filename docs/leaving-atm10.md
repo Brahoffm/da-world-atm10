@@ -12,7 +12,7 @@ ATM10 is All Rights Reserved for two folders, by its own LICENSE and readme file
 - [x] All of it in a mod of its own, Star Charts (`charts-mod`), which puts the quests into the quest book by itself
 - [x] Crafting clashes, the main job of their scripts: without them about 1,800 pairs of recipes would want the same grid. Star Links (`links-mod/`) settles all of them with 263 small files of our own, and stays off until All the Tweaks is gone. Checked against every mod's files, not yet in the game
 - [x] Their about 1,700 extra recipes: none is needed. About 690 are for ATM's own things. For the handy ones Star Links has about 2,400 of our own, made by rules. Not yet in the game
-- [x] One shared version of dusts, wires, silicon and the obsidian plate, ours, and merge settings of our own in `links-mod/pack-config` (they build on those of Stellar Ores in `next-pack`). Not yet in the game
+- [x] One shared version of dusts, wires, silicon and the obsidian plate, ours, and merge settings of our own in `next-pack/config/almostunified`. Not yet in the game
 - [ ] Extra files in `kubejs/data` (loot, ore placement, tags) and the pictures in `kubejs/assets/atm`
 - [ ] Title screen, loading screen and backgrounds (`config/fancymenu`, `config/drippyloadingscreen`)
 - [ ] Settings of the 500 mods: start from each mod's defaults and set what we want ourselves
@@ -35,7 +35,7 @@ No other mod needs any of these to start.
 | Mod | What goes with it | What to do |
 | --- | --- | --- |
 | All the Modium | Three metals, the Mining Dimension, the Other, the Beyond, teleport pads | Covered: the Shattered Belt is our mining world, with lost islands that carry the ores of the Overworld, the deep, the Nether and the End, and other mods' ores too. Our late metals replace the three. No match for the Other and the Beyond |
-| All the Ores | Common ores, plates, gears, rods, hammers | Covered by our Stellar Ores (branch `stellar-ores`, not merged here yet): every ore and ingot of theirs, ruby, peridot and cinnabar included |
+| All the Ores | Common ores, plates, gears, rods, hammers | Covered by our Stellar Ores (`stellarores-mod/`): every ore and ingot of theirs, ruby, peridot and cinnabar included |
 | All the Compressed | Compressed blocks | Starwrought compresses cobblestone, iron, copper, gold and Stardust; others would go |
 | All the Tweaks | The ATM Star and its parts | Replaced by the Cosmic Black Hole |
 | Wizard Gear, Arcanist Gear | Armour for two magic mods | Goes, or we make our own |

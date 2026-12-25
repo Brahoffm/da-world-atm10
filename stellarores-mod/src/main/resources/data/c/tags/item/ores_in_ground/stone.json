@@ -1,0 +1,19 @@
+{
+ "values": [
+  "stellarores:aluminum_ore",
+  "stellarores:lead_ore",
+  "stellarores:nickel_ore",
+  "stellarores:osmium_ore",
+  "stellarores:silver_ore",
+  "stellarores:tin_ore",
+  "stellarores:uranium_ore",
+  "stellarores:zinc_ore",
+  "stellarores:cinnabar_ore",
+  "stellarores:fluorite_ore",
+  "stellarores:peridot_ore",
+  "stellarores:ruby_ore",
+  "stellarores:sapphire_ore",
+  "stellarores:salt_ore",
+  "stellarores:sulfur_ore"
+ ]
+}

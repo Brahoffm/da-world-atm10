@@ -1,0 +1,25 @@
+{
+  "type": "ironstar:duskium_separator",
+  "time": 160,
+  "in": [
+    {
+      "tag": "c:raw_materials/copper",
+      "count": 2
+    }
+  ],
+  "liquids": [
+    {
+      "fluid": "ironstar:bite_mud",
+      "amount": 250
+    }
+  ],
+  "result": {
+    "id": "stellarores:copper_dust",
+    "count": 8
+  },
+  "extra": {
+    "id": "stellarores:gold_dust",
+    "count": 1
+  },
+  "chance": 0.3
+}

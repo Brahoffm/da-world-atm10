@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:ingots/iridium"
+  },
+  {
+   "tag": "c:ingots/iridium"
+  }
+ ],
+ "result": {
+  "id": "stellarores:iridium_plate",
+  "count": 1
+ }
+}

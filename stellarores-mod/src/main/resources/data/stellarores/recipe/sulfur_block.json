@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:sulfur"
+  }
+ },
+ "result": {
+  "id": "stellarores:sulfur_block",
+  "count": 1
+ }
+}

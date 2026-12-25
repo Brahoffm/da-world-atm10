@@ -1,0 +1,18 @@
+{
+  "type": "neovitae:athanor",
+  "inputs": [
+    {
+      "tag": "c:gravels/diamond"
+    }
+  ],
+  "tool": {
+    "tag": "neovitae:athanor_tool/cutting_fluids"
+  },
+  "guaranteed_outputs": [
+    {
+      "count": 1,
+      "id": "stellarores:diamond_dust"
+    }
+  ],
+  "chance_outputs": []
+}

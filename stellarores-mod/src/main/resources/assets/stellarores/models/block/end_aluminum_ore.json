@@ -1,0 +1,10 @@
+{
+ "parent": "stellarores:block/ore",
+ "textures": {
+  "particle": "minecraft:block/end_stone",
+  "rock": "minecraft:block/end_stone",
+  "top": "minecraft:block/end_stone",
+  "vein": "stellarores:block/aluminum_in_end_stone",
+  "glint": "stellarores:block/aluminum_glint"
+ }
+}

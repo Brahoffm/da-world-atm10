@@ -12,7 +12,10 @@
       }
     }
   ],
-  "result": "immersiveengineering:ingot_constantan",
+  "result": [
+    "stellarores:constantan_ingot",
+    "immersiveengineering:ingot_constantan"
+  ],
   "count": 2,
   "time": 100,
   "power": 120

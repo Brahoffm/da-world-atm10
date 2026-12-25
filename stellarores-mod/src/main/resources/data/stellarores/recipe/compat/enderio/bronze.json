@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "energy": 2400,
+ "bonus": "none",
+ "input": {
+  "tag": "c:ingots/bronze"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "stellarores:bronze_dust",
+    "count": 1
+   }
+  }
+ ]
+}

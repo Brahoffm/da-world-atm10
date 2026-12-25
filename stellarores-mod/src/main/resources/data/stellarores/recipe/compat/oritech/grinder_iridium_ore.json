@@ -1,0 +1,20 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "oritech:grinder",
+ "ingredients": [
+  {
+   "tag": "c:ores/iridium"
+  }
+ ],
+ "results": [
+  {
+   "id": "stellarores:raw_iridium",
+   "count": 2
+  }
+ ]
+}

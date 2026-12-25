@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": [
+  {
+   "item": "stellarores:end_platinum_ore"
+  },
+  {
+   "item": "stellarores:belt_platinum_ore"
+  }
+ ],
+ "result": {
+  "id": "stellarores:platinum_ingot",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 200
+}

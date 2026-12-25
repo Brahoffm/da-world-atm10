@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:ingots/enderium"
+  },
+  {
+   "tag": "c:ingots/enderium"
+  }
+ ],
+ "result": {
+  "id": "stellarores:enderium_plate",
+  "count": 1
+ }
+}

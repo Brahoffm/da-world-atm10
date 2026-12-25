@@ -1,11 +1,11 @@
-"""Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void, Star Touched, Star Armory.
+"""Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void, Star Touched, Star Armory, Stellar Ores.
 Chapters 3 and 4 of the main questline are in main_quests.py.
 Run from the repo root. Writes them into the Star Charts mod (charts-mod).
 The mod adds them to the quest book when a world starts, and again whenever one of them has changed here; see StarCharts.java."""
 import glob, hashlib, json, os
 OUT = 'charts-mod/src/main/resources/starcharts/'      # the Star Charts mod puts them into the quest book
 def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
-KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'), ('stararmory', 'armory-mod'))}
+KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'), ('stararmory', 'armory-mod'), ('stellarores', 'stellarores-mod'))}
 def uid(s): return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
 GROUP = uid('daworld/group'); PACK_GROUPS = '2084F3F6FB861C5B 15E5B587D291A4AA 1AC60211DE7427FC 3D4E23B1100491AB 6614EE2378B8AFB9 2B51AC12041E3F89 6700DB960E16A321 49AECADBA9E79A3B 02FE661031A105D8 5A4775CCD6D26C80'.split()
 
@@ -277,10 +277,33 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         os.makedirs(os.path.dirname(OUT + p), exist_ok=True); open(OUT + p, 'w', encoding='utf-8', newline='\n').write('\n'.join(t) + '\n')
     print(title + ':', len(Q), 'quests,', len(ids), 'ids; chapter', uid(P + 'chapter')); return ids
 
+STELLAR = {
+ 'start': (0, 0, [], ['star_hammer'], 25, [('raw_tin', 8)], '&6Star Hammer', 'Three things from one tool: plates, dusts and rods, all by hand. It stays in the crafting grid and wears down slowly.', 'gear'),
+ 'tin': (2, -1.5, ['start'], [('raw_tin', 16)], 25, [('minecraft:raw_copper', 16)], None, 'Look for rounded lumps with rings in them, in hills and shallow caves.'),
+ 'zinc': (2, 0, ['start'], [('raw_zinc', 16)], 25, [('minecraft:raw_copper', 16)], None, 'Pale green splinters, standing on end.'),
+ 'aluminum': (2, 1.5, ['start'], [('raw_aluminum', 16)], 25, [('aluminum_plate', 4)], None, 'Thin pale leaves, stacked like torn foil. The higher you look, the more there is.'),
+ 'bronze': (4, -1.5, ['tin'], [('bronze_ingot', 16)], 50, [('bronze_gear', 2)], None, 'Three copper and one tin. Mix the dusts by hand, or let a machine melt the ingots.'),
+ 'brass': (4, 0, ['zinc'], [('brass_ingot', 16)], 50, [('brass_gear', 2)], None, 'Copper and zinc.'),
+ 'steel': (4, 1.5, ['start'], [('steel_ingot', 16)], 50, [('minecraft:coal_block', 4)], None, 'Iron and a lot of coal.'),
+ 'lead': (6, -3, ['start'], [('raw_lead', 16)], 50, [('lead_plate', 4)], None, 'Heavy dark cubes, deep down.'),
+ 'nickel': (6, -1.5, ['start'], [('raw_nickel', 16)], 50, [('invar_ingot', 6)], None, 'Sprays of fine golden needles.'),
+ 'silver': (6, 0, ['start'], [('raw_silver', 16)], 50, [('electrum_ingot', 6)], None, 'Smooth veins that branch through the rock like lightning.'),
+ 'osmium': (6, 1.5, ['start'], [('raw_osmium', 16)], 50, [('osmium_plate', 4)], None, 'Flat blue plates with six sides, lying over each other like scales.'),
+ 'uranium': (6, 3, ['start'], [('raw_uranium', 8)], 75, [('lead_ingot', 8)], None, 'Black pitch, with seams that glow. You will see it before it sees you.'),
+ 'gems': (8, 3, ['osmium'], ['ruby', 'sapphire', 'peridot'], 75, [('fluorite', 4)], 'Three stones', 'Ruby breaks out in jagged clusters, sapphire in long columns, and peridot in round glassy grains.'),
+ 'star': (8, 0, ['silver'], ['star_heart'], 150, [('raw_iridium', 2)], '&eA fallen star', 'After dark, look for a thin golden light on the horizon. Bring a diamond pickaxe and &eSilk Touch&r: without it, the Star Heart breaks into what it is made of.', 'big'),
+ 'nether': (10, -1.5, ['nickel'], [('nether_nickel_ore', 1)], 75, [('minecraft:gold_ingot', 8)], '&cBelow', 'The Nether has fewer ores, in bigger veins. Take one block along whole, with Silk Touch.'),
+ 'platinum': (10, 0, ['star'], [('raw_platinum', 16)], 150, [('platinum_plate', 4)], None, 'Drops of bright metal that ran together. It grows in the End and in the Shattered Belt.'),
+ 'iridium': (12, 0, ['platinum'], [('raw_iridium', 16)], 250, [('iridium_gear', 1)], '&dIridium', 'Square terraces that step inwards, each in another colour. Rare in the End, common in the Shattered Belt.', 'big'),
+ 'lumium': (12, -1.5, ['silver'], [('lumium_ingot', 8)], 100, [('minecraft:glowstone', 8)], None, 'Tin, silver and glowstone.'),
+ 'signalum': (12, -3, ['silver'], [('signalum_ingot', 8)], 100, [('minecraft:redstone_block', 4)], None, 'Copper, silver and redstone.'),
+ 'enderium': (14, 0, ['platinum'], [('enderium_ingot', 8)], 200, [('minecraft:ender_pearl', 8)], '&3Enderium', 'Lead, platinum and ender pearls. The hardest of the alloys.', 'gear'),
+}
+
 def main():
     import main_quests, mod_quests
     crafts = uid('daworld/group/crafts'); places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
-    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), write('stellarores', 'Stellar Ores', 'end_iridium_ore', STELLAR, 6), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
     assert len(set().union(*all)) == sum(map(len, all)); write_tables()
     # which tabs there are, with a stamp that changes when a tab does, and our groups with their places
     import hashlib

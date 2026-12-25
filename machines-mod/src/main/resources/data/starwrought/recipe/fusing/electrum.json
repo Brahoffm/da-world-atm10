@@ -12,7 +12,10 @@
       }
     }
   ],
-  "result": "immersiveengineering:ingot_electrum",
+  "result": [
+    "stellarores:electrum_ingot",
+    "immersiveengineering:ingot_electrum"
+  ],
   "count": 2,
   "time": 100,
   "power": 120

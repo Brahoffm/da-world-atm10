@@ -1,0 +1,12 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#stellarores:belt",
+ "features": [
+  "stellarores:belt/nickel",
+  "stellarores:belt/osmium",
+  "stellarores:belt/uranium",
+  "stellarores:belt/platinum",
+  "stellarores:belt/iridium"
+ ],
+ "step": "underground_ores"
+}

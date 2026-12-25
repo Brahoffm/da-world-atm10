@@ -53,7 +53,7 @@ public record MakeRecipe(Kind kind, List<Part> in, Optional<ResourceLocation> re
         private final StreamCodec<RegistryFriendlyByteBuf, MakeRecipe> stream;
         public Serializer(Kind k) {
             codec = RecordCodecBuilder.mapCodec(i -> i.group(
-                    Part.CODEC.listOf(1, 16).fieldOf("in").forGetter(MakeRecipe::in), ResourceLocation.CODEC.optionalFieldOf("result").forGetter(MakeRecipe::result),
+                    Part.CODEC.listOf(1, 16).fieldOf("in").forGetter(MakeRecipe::in), RollRecipe.FIRST.optionalFieldOf("result").forGetter(MakeRecipe::result),
                     Codec.intRange(1, 64).optionalFieldOf("count", 1).forGetter(MakeRecipe::count), Codec.intRange(1, 100_000_000).optionalFieldOf("amount", 1).forGetter(MakeRecipe::amount),
                     Codec.intRange(1, 1_000_000).optionalFieldOf("time", 100).forGetter(MakeRecipe::time), Codec.intRange(0, 1_000_000_000).optionalFieldOf("power", 100).forGetter(MakeRecipe::power)).apply(i, (a, b, c, d, e, f) -> new MakeRecipe(k, a, b, c, d, e, f)));
             stream = StreamCodec.composite(Part.STREAM.apply(ByteBufCodecs.list()), MakeRecipe::in, ByteBufCodecs.optional(ResourceLocation.STREAM_CODEC), MakeRecipe::result, ByteBufCodecs.VAR_INT, MakeRecipe::count,

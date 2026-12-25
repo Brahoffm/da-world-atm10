@@ -1,0 +1,9 @@
+{
+ "values": [
+  "stellarores:star_hammer",
+  {
+   "id": "#c:tools/hammer",
+   "required": false
+  }
+ ]
+}

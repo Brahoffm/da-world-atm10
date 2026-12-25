@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#stellarores:lost_depths",
+ "features": [
+  "stellarores:lost_depths/lead",
+  "stellarores:lost_depths/nickel",
+  "stellarores:lost_depths/silver",
+  "stellarores:lost_depths/osmium",
+  "stellarores:lost_depths/uranium",
+  "stellarores:lost_depths/cinnabar",
+  "stellarores:lost_depths/fluorite",
+  "stellarores:lost_depths/ruby",
+  "stellarores:lost_depths/sapphire",
+  "stellarores:lost_depths/sulfur"
+ ],
+ "step": "underground_ores"
+}

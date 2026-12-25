@@ -1,11 +1,11 @@
 """Star Links, an original mod by Da World Inc.: the parts many mods share (dusts, wires, a plate, silicon and two blocks), so that the pack has one of each and it is ours.
-Draws every picture and writes every model, name and tag into src/main/resources, and our settings for Almost Unified into pack-config. Nothing is copied from another mod.
+Draws every picture and writes every model, name and tag into src/main/resources, and our settings for Almost Unified into next-pack. Nothing is copied from another mod.
 usage: python links-mod/parts.py   (needs Pillow, numpy, and what gen.py needs). Run it before gen.py."""
 import json,os,re,math,shutil,sys
 import numpy as np
 from PIL import Image
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+'/../tools')
-ID='starlinks'; RES=H+'/src/main/resources/'; A=RES+f'assets/{ID}/'; D=RES+'data/'; CFG=H+'/pack-config/almostunified/'
+ID='starlinks'; RES=H+'/src/main/resources/'; A=RES+f'assets/{ID}/'; D=RES+'data/'; CFG=H+'/../next-pack/config/almostunified/'
 def js(p,o): os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8',newline='\n').write(json.dumps(o,indent=1,ensure_ascii=False)+'\n')
 # name: (English, colour, tags, fuel in ticks)
 DUST=dict(coal_dust=('Coal Dust',(66,66,80),'coal',1600),charcoal_dust=('Charcoal Dust',(104,88,78),'charcoal',1600),coke_dust=('Coke Dust',(118,122,138),'coal_coke coke',3200),obsidian_dust=('Obsidian Dust',(84,58,132),'obsidian',0),
@@ -88,7 +88,7 @@ def items():
     for m,c in WIRE.items(): I[m+'_wire']=(wire(c),m.title()+' Wire',[f'wires/{m}'])
     return I
 def main():
-    for d in(RES+'assets/',D,CFG): shutil.rmtree(d,ignore_errors=True)
+    for d in(RES+'assets/',D): shutil.rmtree(d,ignore_errors=True)
     T={}; L={f'itemGroup.{ID}':'Star Links'}; tag=lambda k,t,*v:[T.setdefault((k,t),[]).append(x) for x in v]
     for n,(a,e,tags) in items().items():
         tex('item/'+n,a); js(A+f'models/item/{n}.json',{'parent':'minecraft:item/generated','textures':{'layer0':f'{ID}:item/{n}'}}); L[f'item.{ID}.{n}']=e
@@ -107,8 +107,8 @@ def main():
     js(D+'neoforge/data_maps/item/furnace_fuels.json',{'values':{f'{ID}:{n}':{'burn_time':v[3]} for n,v in {**DUST,**BLOCK}.items() if v[3]}}); js(A+'lang/en_us.json',L)
     # ---- Almost Unified: which version of a part every recipe gives
     import recipe_audit as ra
-    w=ra.World([os.environ['STELLAR'],D]); base=json.load(open(os.environ['NEXT_PACK']+'/config/almostunified/unification/materials.json',encoding='utf-8'))
-    pr=base['mod_priorities']; pr.insert(pr.index('stellarores')+1,ID); base['tags']=[*base['tags'],'c:coal_coke']; base['ignored_items']=sorted({*base['ignored_items'],*KEEP})
+    w=ra.World([H+'/../stellarores-mod/src/main/resources/data',D]); base=json.load(open(CFG+'unification/materials.json',encoding='utf-8'))   # tools/next_pack.py writes it first
+    pr=base['mod_priorities']=[m for m in base['mod_priorities'] if m!=ID]; pr.insert(pr.index('stellarores')+1,ID); base['tags']=[*(t for t in base['tags'] if t!='c:coal_coke'),'c:coal_coke']; base['ignored_items']=sorted({*base['ignored_items'],*KEEP})
     mats=set()
     for t in base['tags']:
         if '{material}' not in t: continue

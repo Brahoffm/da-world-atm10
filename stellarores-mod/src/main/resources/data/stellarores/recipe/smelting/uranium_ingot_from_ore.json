@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": [
+  {
+   "item": "stellarores:uranium_ore"
+  },
+  {
+   "item": "stellarores:deepslate_uranium_ore"
+  },
+  {
+   "item": "stellarores:nether_uranium_ore"
+  },
+  {
+   "item": "stellarores:belt_uranium_ore"
+  }
+ ],
+ "result": {
+  "id": "stellarores:uranium_ingot",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 200
+}

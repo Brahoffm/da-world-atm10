@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:raw_iridium_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:raw_iridium",
+  "count": 9
+ }
+}

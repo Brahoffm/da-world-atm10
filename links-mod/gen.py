@@ -1,6 +1,6 @@
 """Star Links: writes our own recipes for a pack without the ATM team's mods and scripts.
 Two jobs: no crafting grid may make two different things, and nothing may be left without a recipe.
-Run `python tools/recipe_audit.py scan` first. Needs NEXT_PACK (the next-pack folder) and STELLAR (the data folder of Stellar Ores)."""
+Run `python tools/recipe_audit.py scan` first. Run tools/next_pack.py and parts.py before it when they have changed."""
 import sys,os,json,re,shutil,collections
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+'/../tools')
 from recipe_audit import *
@@ -109,7 +109,7 @@ def unify(w,cfg):
     return U
 MAY=re.compile('utilitarian:utility/redying/|pamhc2foodextended:sprinklescupcakeitem')   # a pane that already has the colour needs no dye
 def main():
-    w=World([os.environ['STELLAR'],H+'/src/main/resources/data']); R=w.after; U=unify(w,H+'/pack-config/almostunified/')
+    w=World([H+'/../stellarores-mod/src/main/resources/data',H+'/src/main/resources/data']); R=w.after; U=unify(w,H+'/../next-pack/config/almostunified/')
     G={k:r for k,r in R.items() if grid(w,r)}; F=hand(R); more=handy(w,U,G); HAND={k for k in more if grid(w,more[k])}; F.update({k:more[k] for k in HAND}); short={}
     unknown=[k for k in F if not k.startswith('starlinks:') and k not in w.jar]; print('overrides of recipes no mod has:',unknown)
     tags={}

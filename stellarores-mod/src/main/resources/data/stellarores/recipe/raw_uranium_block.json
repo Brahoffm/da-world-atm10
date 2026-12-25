@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:raw_uranium"
+  }
+ },
+ "result": {
+  "id": "stellarores:raw_uranium_block",
+  "count": 1
+ }
+}

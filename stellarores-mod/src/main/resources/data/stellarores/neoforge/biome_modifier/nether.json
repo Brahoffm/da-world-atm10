@@ -1,0 +1,14 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#minecraft:is_nether",
+ "features": [
+  "stellarores:nether/tin",
+  "stellarores:nether/lead",
+  "stellarores:nether/nickel",
+  "stellarores:nether/uranium",
+  "stellarores:nether/cinnabar",
+  "stellarores:nether/ruby",
+  "stellarores:nether/sulfur"
+ ],
+ "step": "underground_ores"
+}

@@ -34,6 +34,45 @@
     {
       "item": "minecraft:ancient_debris",
       "chance": 0.3
+    },
+    {
+      "item": "stellarores:raw_tin",
+      "chance": 8,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:raw_lead",
+      "chance": 6,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:raw_nickel",
+      "chance": 6,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:raw_uranium",
+      "chance": 2,
+      "max": 2
+    },
+    {
+      "item": "stellarores:sulfur",
+      "chance": 9,
+      "min": 2,
+      "max": 5
+    },
+    {
+      "item": "stellarores:cinnabar",
+      "chance": 4,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:ruby",
+      "chance": 2
     }
   ]
 }

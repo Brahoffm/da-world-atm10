@@ -1,0 +1,16 @@
+{
+  "type": "xycraft_machines:refinery",
+  "ingredient_a": {
+    "amount": 100,
+    "fluid": "xycraft_machines:ore_slurry"
+  },
+  "ingredient_b": {
+    "amount": 100,
+    "tag": "c:nitrogens"
+  },
+  "output_a": {
+    "count": 1,
+    "id": "stellarores:aluminum_ingot"
+  },
+  "ticks": 100
+}

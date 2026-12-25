@@ -13,7 +13,10 @@
       }
     }
   ],
-  "result": "mekanism:ingot_bronze",
+  "result": [
+    "stellarores:bronze_ingot",
+    "mekanism:ingot_bronze"
+  ],
   "count": 4,
   "time": 100,
   "power": 120

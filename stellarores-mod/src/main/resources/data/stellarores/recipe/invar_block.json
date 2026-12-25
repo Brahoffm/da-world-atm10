@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:invar_ingot"
+  }
+ },
+ "result": {
+  "id": "stellarores:invar_block",
+  "count": 1
+ }
+}

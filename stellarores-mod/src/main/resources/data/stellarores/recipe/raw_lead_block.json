@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:raw_lead"
+  }
+ },
+ "result": {
+  "id": "stellarores:raw_lead_block",
+  "count": 1
+ }
+}

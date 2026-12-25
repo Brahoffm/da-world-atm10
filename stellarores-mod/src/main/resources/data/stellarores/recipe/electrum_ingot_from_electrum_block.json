@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:electrum_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:electrum_ingot",
+  "count": 9
+ }
+}

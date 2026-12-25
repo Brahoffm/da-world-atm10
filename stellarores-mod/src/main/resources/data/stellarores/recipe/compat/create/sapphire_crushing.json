@@ -1,0 +1,38 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "stellarores:sapphire_ore"
+   },
+   {
+    "item": "stellarores:deepslate_sapphire_ore"
+   },
+   {
+    "item": "stellarores:end_sapphire_ore"
+   }
+  ]
+ ],
+ "processing_time": 350,
+ "results": [
+  {
+   "id": "stellarores:sapphire",
+   "count": 1
+  },
+  {
+   "id": "stellarores:sapphire",
+   "count": 1,
+   "chance": 0.75
+  },
+  {
+   "id": "create:experience_nugget",
+   "chance": 0.75
+  }
+ ]
+}

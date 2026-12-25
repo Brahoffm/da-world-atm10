@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:ruby"
+  }
+ },
+ "result": {
+  "id": "stellarores:ruby_block",
+  "count": 1
+ }
+}

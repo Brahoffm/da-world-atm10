@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " # ",
+  "#o#",
+  " # "
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/constantan"
+  },
+  "o": {
+   "tag": "c:nuggets/iron"
+  }
+ },
+ "result": {
+  "id": "stellarores:constantan_gear",
+  "count": 1
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": [
+  {
+   "item": "stellarores:tin_ore"
+  },
+  {
+   "item": "stellarores:deepslate_tin_ore"
+  },
+  {
+   "item": "stellarores:nether_tin_ore"
+  }
+ ],
+ "result": {
+  "id": "stellarores:tin_ingot",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 200
+}

@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:salt_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:salt",
+  "count": 9
+ }
+}

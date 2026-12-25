@@ -23,6 +23,53 @@
     {
       "item": "minecraft:ender_pearl",
       "chance": 3
+    },
+    {
+      "item": "stellarores:raw_aluminum",
+      "chance": 7,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:raw_zinc",
+      "chance": 7,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:raw_silver",
+      "chance": 5,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:raw_osmium",
+      "chance": 5,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:raw_platinum",
+      "chance": 1.5,
+      "max": 2
+    },
+    {
+      "item": "stellarores:raw_iridium",
+      "chance": 0.5
+    },
+    {
+      "item": "stellarores:fluorite",
+      "chance": 4,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:sapphire",
+      "chance": 1.5
+    },
+    {
+      "item": "stellarores:peridot",
+      "chance": 1.5
     }
   ]
 }

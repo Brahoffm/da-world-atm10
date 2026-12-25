@@ -119,7 +119,7 @@ public final class LateTests {
             if (out(m) == 0 && m.status() == MachineBE.Status.WORKING && h.getTick() < 600) { firstDrop(h, m, dim, 10); return; }
             check(h, out(m) > 0 && m.status() == MachineBE.Status.WORKING, "after 230 ticks of the game: " + m.status() + ", holds " + out(m));
             java.util.Map<String, Integer> times = new java.util.TreeMap<>(); java.util.Set<String> want = new java.util.TreeSet<>();
-            var r = m.ground().orElseThrow(); eq(h, dim.location(), r.dimension().orElse(null), "list used"); for (var d : r.drops()) { check(h, d.get().isPresent(), "unknown item " + d.item()); want.add(d.item().toString()); }
+            var r = m.ground().orElseThrow(); eq(h, dim.location(), r.dimension().orElse(null), "list used"); for (var d : r.drops()) { check(h, d.get().isPresent() || !net.neoforged.fml.ModList.get().isLoaded(d.item().getNamespace()), "unknown item " + d.item()); if (d.get().isPresent()) want.add(d.item().toString()); }
             for (int i = 0; i < 3000; i++) {
                 for (int k = m.ins; k < m.ins + m.outs; k++) m.items.setStackInSlot(k, ItemStack.EMPTY);
                 full(m); run(m, m.ground().get().time());

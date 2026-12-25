@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:ingots/signalum"
+  },
+  {
+   "tag": "c:ingots/signalum"
+  }
+ ],
+ "result": {
+  "id": "stellarores:signalum_plate",
+  "count": 1
+ }
+}

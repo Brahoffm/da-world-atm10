@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:bronze_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:bronze_ingot",
+  "count": 9
+ }
+}

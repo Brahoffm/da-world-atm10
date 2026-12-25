@@ -1,0 +1,29 @@
+{
+	chapter.37F8C3B8987EE590.title: "Stellar Ores"
+	quest.188224009623B117.quest_desc: ["Flat blue plates with six sides, lying over each other like scales."]
+	quest.18DC52472D0727B9.quest_desc: ["Copper, silver and redstone."]
+	quest.1A7DB7C1F4AC4B9D.quest_desc: ["Look for rounded lumps with rings in them, in hills and shallow caves."]
+	quest.1D30243BB28E8282.quest_desc: ["Tin, silver and glowstone."]
+	quest.1D5EF0BF6938A02E.quest_desc: ["Sprays of fine golden needles."]
+	quest.32BA31020AEF8B48.quest_desc: ["Ruby breaks out in jagged clusters, sapphire in long columns, and peridot in round glassy grains."]
+	quest.32BA31020AEF8B48.title: "Three stones"
+	quest.34782BA9CF19105E.quest_desc: ["Heavy dark cubes, deep down."]
+	quest.3667F237CE931D19.quest_desc: ["Black pitch, with seams that glow. You will see it before it sees you."]
+	quest.520D0F9F2AD0222B.quest_desc: ["Smooth veins that branch through the rock like lightning."]
+	quest.523DBF609F9CBA1D.quest_desc: ["Three copper and one tin. Mix the dusts by hand, or let a machine melt the ingots."]
+	quest.524531EFE05D5DD6.quest_desc: ["Square terraces that step inwards, each in another colour. Rare in the End, common in the Shattered Belt."]
+	quest.524531EFE05D5DD6.title: "&dIridium"
+	quest.54B7D5CFAABC4C16.quest_desc: ["The Nether has fewer ores, in bigger veins. Take one block along whole, with Silk Touch."]
+	quest.54B7D5CFAABC4C16.title: "&cBelow"
+	quest.57BCCCA9845B3F58.quest_desc: ["Thin pale leaves, stacked like torn foil. The higher you look, the more there is."]
+	quest.5AB2B1A5ACE93B23.quest_desc: ["Pale green splinters, standing on end."]
+	quest.5D3F98AF009F9C18.quest_desc: ["Lead, platinum and ender pearls. The hardest of the alloys."]
+	quest.5D3F98AF009F9C18.title: "&3Enderium"
+	quest.5E6A50B9317E5245.quest_desc: ["Copper and zinc."]
+	quest.784673C6B1197B70.quest_desc: ["After dark, look for a thin golden light on the horizon. Bring a diamond pickaxe and &eSilk Touch&r: without it, the Star Heart breaks into what it is made of."]
+	quest.784673C6B1197B70.title: "&eA fallen star"
+	quest.7BB5E5802846D2DF.quest_desc: ["Three things from one tool: plates, dusts and rods, all by hand. It stays in the crafting grid and wears down slowly."]
+	quest.7BB5E5802846D2DF.title: "&6Star Hammer"
+	quest.7C9631CE383B3194.quest_desc: ["Drops of bright metal that ran together. It grows in the End and in the Shattered Belt."]
+	quest.7D8E190F2E46C056.quest_desc: ["Iron and a lot of coal."]
+}

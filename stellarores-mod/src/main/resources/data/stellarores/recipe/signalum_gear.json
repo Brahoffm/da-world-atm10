@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " # ",
+  "#o#",
+  " # "
+ ],
+ "key": {
+  "#": {
+   "tag": "c:ingots/signalum"
+  },
+  "o": {
+   "tag": "c:nuggets/iron"
+  }
+ },
+ "result": {
+  "id": "stellarores:signalum_gear",
+  "count": 1
+ }
+}

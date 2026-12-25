@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": {
+  "item": "stellarores:raw_silver"
+ },
+ "result": {
+  "id": "stellarores:silver_ingot",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 100
+}

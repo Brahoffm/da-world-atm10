@@ -1,0 +1,16 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#stellarores:lost_end",
+ "features": [
+  "stellarores:lost_end/aluminum",
+  "stellarores:lost_end/zinc",
+  "stellarores:lost_end/silver",
+  "stellarores:lost_end/osmium",
+  "stellarores:lost_end/platinum",
+  "stellarores:lost_end/iridium",
+  "stellarores:lost_end/fluorite",
+  "stellarores:lost_end/peridot",
+  "stellarores:lost_end/sapphire"
+ ],
+ "step": "underground_ores"
+}

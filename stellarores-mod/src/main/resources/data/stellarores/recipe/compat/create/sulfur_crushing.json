@@ -1,0 +1,38 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  [
+   {
+    "item": "stellarores:sulfur_ore"
+   },
+   {
+    "item": "stellarores:deepslate_sulfur_ore"
+   },
+   {
+    "item": "stellarores:nether_sulfur_ore"
+   }
+  ]
+ ],
+ "processing_time": 350,
+ "results": [
+  {
+   "id": "stellarores:sulfur",
+   "count": 4
+  },
+  {
+   "id": "stellarores:sulfur",
+   "count": 1,
+   "chance": 0.75
+  },
+  {
+   "id": "create:experience_nugget",
+   "chance": 0.75
+  }
+ ]
+}

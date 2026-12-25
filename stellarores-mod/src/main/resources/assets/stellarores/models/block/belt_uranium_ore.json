@@ -1,0 +1,10 @@
+{
+ "parent": "stellarores:block/ore",
+ "textures": {
+  "particle": "stellarores:block/beltrock",
+  "rock": "stellarores:block/beltrock",
+  "top": "stellarores:block/beltrock",
+  "vein": "stellarores:block/uranium_in_beltrock",
+  "glint": "stellarores:block/uranium_glint"
+ }
+}

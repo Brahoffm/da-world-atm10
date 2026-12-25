@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:gems/cinnabar"
+  }
+ ],
+ "result": {
+  "id": "stellarores:cinnabar_dust",
+  "count": 1
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mekanism"
+  }
+ ],
+ "type": "mekanism:crushing",
+ "input": {
+  "count": 1,
+  "tag": "c:ingots/constantan"
+ },
+ "output": {
+  "id": "stellarores:constantan_dust",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:ingots/nickel"
+  },
+  {
+   "tag": "c:ingots/nickel"
+  }
+ ],
+ "result": {
+  "id": "stellarores:nickel_plate",
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "stellarores:hammers"
+  },
+  {
+   "tag": "c:ingots/tin"
+  },
+  {
+   "tag": "c:ingots/tin"
+  }
+ ],
+ "result": {
+  "id": "stellarores:tin_plate",
+  "count": 1
+ }
+}

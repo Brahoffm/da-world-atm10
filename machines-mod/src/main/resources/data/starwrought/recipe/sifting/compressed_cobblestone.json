@@ -23,27 +23,45 @@
       "chance": 0.1
     },
     {
-      "item": "mekanism:raw_tin",
+      "item": [
+        "stellarores:raw_tin",
+        "mekanism:raw_tin"
+      ],
       "chance": 0.06
     },
     {
-      "item": "mekanism:raw_lead",
+      "item": [
+        "stellarores:raw_lead",
+        "mekanism:raw_lead"
+      ],
       "chance": 0.04
     },
     {
-      "item": "create:raw_zinc",
+      "item": [
+        "stellarores:raw_zinc",
+        "create:raw_zinc"
+      ],
       "chance": 0.06
     },
     {
-      "item": "immersiveengineering:raw_aluminum",
+      "item": [
+        "stellarores:raw_aluminum",
+        "immersiveengineering:raw_aluminum"
+      ],
       "chance": 0.05
     },
     {
-      "item": "immersiveengineering:raw_nickel",
+      "item": [
+        "stellarores:raw_nickel",
+        "immersiveengineering:raw_nickel"
+      ],
       "chance": 0.03
     },
     {
-      "item": "immersiveengineering:raw_silver",
+      "item": [
+        "stellarores:raw_silver",
+        "immersiveengineering:raw_silver"
+      ],
       "chance": 0.03
     }
   ]

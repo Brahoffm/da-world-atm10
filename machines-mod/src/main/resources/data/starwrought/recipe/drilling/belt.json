@@ -1,0 +1,50 @@
+{
+  "type": "starwrought:drilling",
+  "dimension": "ironstar:shattered_belt",
+  "time": 100,
+  "drops": [
+    {
+      "item": "ironstar:beltrock",
+      "chance": 34,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "starwrought:stardust",
+      "chance": 14,
+      "max": 3
+    },
+    {
+      "item": "ironstar:raw_beltium",
+      "chance": 8,
+      "max": 2
+    },
+    {
+      "item": "stellarores:raw_nickel",
+      "chance": 10,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:raw_osmium",
+      "chance": 10,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "stellarores:raw_uranium",
+      "chance": 5,
+      "max": 3
+    },
+    {
+      "item": "stellarores:raw_platinum",
+      "chance": 6,
+      "max": 3
+    },
+    {
+      "item": "stellarores:raw_iridium",
+      "chance": 3,
+      "max": 2
+    }
+  ]
+}

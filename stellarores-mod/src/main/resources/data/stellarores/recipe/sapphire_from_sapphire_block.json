@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:sapphire_block"
+  }
+ ],
+ "result": {
+  "id": "stellarores:sapphire",
+  "count": 9
+ }
+}

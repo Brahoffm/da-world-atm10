@@ -1,0 +1,26 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/copper"
+      },
+      "n": 3
+    },
+    {
+      "item": {
+        "tag": "c:ingots/silver"
+      }
+    },
+    {
+      "item": {
+        "item": "minecraft:redstone"
+      },
+      "n": 4
+    }
+  ],
+  "result": "stellarores:signalum_ingot",
+  "count": 4,
+  "time": 160,
+  "power": 160
+}

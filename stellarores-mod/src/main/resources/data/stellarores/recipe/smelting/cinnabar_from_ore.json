@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": [
+  {
+   "item": "stellarores:cinnabar_ore"
+  },
+  {
+   "item": "stellarores:deepslate_cinnabar_ore"
+  },
+  {
+   "item": "stellarores:nether_cinnabar_ore"
+  }
+ ],
+ "result": {
+  "id": "stellarores:cinnabar",
+  "count": 1
+ },
+ "experience": 0.7,
+ "cookingtime": 200
+}

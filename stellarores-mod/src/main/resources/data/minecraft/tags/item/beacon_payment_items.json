@@ -1,0 +1,23 @@
+{
+ "values": [
+  "stellarores:aluminum_ingot",
+  "stellarores:iridium_ingot",
+  "stellarores:lead_ingot",
+  "stellarores:nickel_ingot",
+  "stellarores:osmium_ingot",
+  "stellarores:platinum_ingot",
+  "stellarores:silver_ingot",
+  "stellarores:tin_ingot",
+  "stellarores:uranium_ingot",
+  "stellarores:zinc_ingot",
+  "stellarores:brass_ingot",
+  "stellarores:bronze_ingot",
+  "stellarores:constantan_ingot",
+  "stellarores:electrum_ingot",
+  "stellarores:enderium_ingot",
+  "stellarores:invar_ingot",
+  "stellarores:lumium_ingot",
+  "stellarores:signalum_ingot",
+  "stellarores:steel_ingot"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "enderio"
+  }
+ ],
+ "type": "enderio:sag_milling",
+ "energy": 2400,
+ "bonus": "none",
+ "input": {
+  "tag": "c:ingots/lumium"
+ },
+ "outputs": [
+  {
+   "item": {
+    "id": "stellarores:lumium_dust",
+    "count": 1
+   }
+  }
+ ]
+}

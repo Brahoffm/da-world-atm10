@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:brass_ingot"
+  }
+ },
+ "result": {
+  "id": "stellarores:brass_block",
+  "count": 1
+ }
+}

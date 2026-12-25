@@ -1,0 +1,26 @@
+{
+  "type": "starwrought:fusing",
+  "in": [
+    {
+      "item": {
+        "tag": "c:ingots/lead"
+      },
+      "n": 3
+    },
+    {
+      "item": {
+        "tag": "c:ingots/platinum"
+      }
+    },
+    {
+      "item": {
+        "item": "minecraft:ender_pearl"
+      },
+      "n": 4
+    }
+  ],
+  "result": "stellarores:enderium_ingot",
+  "count": 4,
+  "time": 240,
+  "power": 240
+}

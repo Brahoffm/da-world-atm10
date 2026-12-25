@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "stellarores:bronze_ingot"
+  }
+ ],
+ "result": {
+  "id": "stellarores:bronze_nugget",
+  "count": 9
+ }
+}
