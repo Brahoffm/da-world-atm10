@@ -51,7 +51,7 @@ public final class Arms {
         @Override public void appendHoverText(ItemStack s, TooltipContext c, List<Component> out, TooltipFlag f) { Kinded.tips(this, out); }
     }
 
-    /** the all-in-one tools, and the wheel hammer, which digs wider and hits harder but only mines. Sneak and right-click the air to pick how wide. */
+    /** the universal tools, and the wheel hammer, which digs wider and hits harder but only mines. Sneak and right-click the air to pick how wide. */
     public static final class Digger extends DiggerItem implements Kinded {
         private final Line line; private final boolean wheel; private static boolean busy;
         public Digger(Line l, boolean wheel, Properties p) { super(l, wheel ? net.minecraft.tags.BlockTags.MINEABLE_WITH_PICKAXE : MINES, fit(l, p).component(Reg.WIDE.get(), 1).attributes(wheel ? hits(24, .9) : hits(at(l, 10, 12, 14, 40), 1.2))); line = l; this.wheel = wheel; }

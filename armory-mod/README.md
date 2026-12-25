@@ -2,7 +2,7 @@
 
 **An original mod by Da World Inc.** All rights reserved.
 
-Four sets of late gear. The first three are made from the metals of the three giants, the last one melts all three around a Cosmic Black Hole. Each set has armor, robes, a main weapon, a bow, a shield, a mace, an all-in-one tool and a spell book: 56 items.
+Four sets of late gear. The first three are made from the metals of the three giants, the last one melts all three around a Cosmic Black Hole. Each set has armor, robes, a main weapon, a bow, a shield, a mace, a universal tool and a spell book: 56 items.
 
 The code, art, models and recipes were made for this mod. None of it is taken from another mod.
 

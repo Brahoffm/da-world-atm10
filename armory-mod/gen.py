@@ -7,7 +7,7 @@ L = {f'{ID}.tab': 'Star Armory', f'{ID}.wide': 'Digs %s by %s', f'{ID}.asleep': 
 SETS = dict(tide='Leviathan', belt='Worldeater', fault='Faultbreaker', omni='Black Hole'); ROBES = dict(tide='Tidecaller', belt='Starweaver', fault='Faultseer', omni='Black Hole')
 PLATE = dict(helmet='Helmet', chestplate='Chestplate', leggings='Leggings', boots='Boots'); CLOTH = dict(hood='Hood', robe='Robe', skirt='Skirt', shoes='Shoes'); ARMS = 'weapon bow shield mace tool book'.split()
 NAMED = {('tide', 'weapon'): 'Leviathan Trident', ('belt', 'weapon'): 'Worldeater Wheel Hammer', ('fault', 'weapon'): 'Faultbreaker Split Blade', ('omni', 'weapon'): 'Black Hole Blade'}
-TOOL = dict(bow='Bow', shield='Shield', mace='Mace', tool='All-Tool', book='Spell Book')
+TOOL = dict(bow='Bow', shield='Shield', mace='Mace', tool='Universal Tool', book='Spell Book')
 for s, n in SETS.items():
     for k, v in PLATE.items(): L[f'item.{ID}.{s}_{k}'] = f'{n} {v}'
     for k, v in CLOTH.items(): L[f'item.{ID}.{s}_{k}'] = f'{ROBES[s]} {v}'
