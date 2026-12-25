@@ -198,8 +198,20 @@ final class DevWonders {
         long before = (long) call(team, "getProgress", t); prey.moveTo(p.getX(), p.getY(), p.getZ());
         call(t, "kill", team, prey); long now = (long) call(team, "getProgress", t); if (now <= before) log("FAILED a kill of {} does not count, in {}", who, title(q));
     }
+    /** Star Charts on a folder of its own: a new book, an owner's change, a newer tab, lost texts, a tab we no longer have */
+    private static void charts() throws Exception {
+        var root = java.nio.file.Files.createTempDirectory("charts"); var q = root.resolve("quests"); var put = Class.forName("com.daworld.starcharts.StarCharts").getMethod("install", java.nio.file.Path.class); var note = root.resolve("starcharts.txt"); var tab = q.resolve("chapters/craft_create.snbt"); var lang = q.resolve("lang/en_us.snbt");
+        log("charts, new: {}", put.invoke(null, q)); String made = java.nio.file.Files.readString(tab), words = java.nio.file.Files.readString(lang);
+        ok(java.nio.file.Files.readAllLines(note).size() == 84 && words.contains("chapter_group.") && java.nio.file.Files.readString(q.resolve("chapter_groups.snbt")).contains("34E6D11269B5C1E2"), "charts: a new book gets everything");
+        java.nio.file.Files.writeString(tab, "{ mine: 1b }"); java.nio.file.Files.writeString(q.resolve("chapters/theirs.snbt"), "{ }"); log("charts, again: {}", put.invoke(null, q));
+        ok(java.nio.file.Files.readString(tab).equals("{ mine: 1b }"), "charts: an owner's change stays");
+        java.nio.file.Files.writeString(note, java.nio.file.Files.readString(note).replaceAll("craft_create \\w+", "craft_create old") + "craft_gone x\n"); java.nio.file.Files.writeString(q.resolve("chapters/craft_gone.snbt"), "{ }"); java.nio.file.Files.writeString(lang, "{ other: \"kept\" }"); log("charts, newer: {}", put.invoke(null, q));
+        ok(java.nio.file.Files.readString(tab).equals(made), "charts: a newer tab replaces the old one"); ok(!java.nio.file.Files.exists(q.resolve("chapters/craft_gone.snbt")) && java.nio.file.Files.exists(q.resolve("chapters/theirs.snbt")), "charts: only our own old tab is taken away");
+        String back = java.nio.file.Files.readString(lang); ok(back.contains("kept") && back.length() > words.length() - 10, "charts: lost texts come back, others stay");
+    }
     private static void crafts(Minecraft mc) {
         at(5, () -> { mc.options.hideGui = false; mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(2); mc.resizeDisplay(); });
+        at(5, safe("charts", () -> charts()));
         at(40, safe("plan", () -> {
             var ids = new java.util.ArrayList<String>(); for (Object g : (List<?>) call(file(true), "getChapterGroups")) if (title(g).contains("every craft")) for (Object c : (List<?>) call(g, "getChapters")) ids.add(String.format("%016X", c.getClass().getField("id").getLong(c)));
             log("{} chapters", ids.size());

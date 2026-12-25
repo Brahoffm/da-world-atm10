@@ -1,11 +1,9 @@
 """Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void, Star Touched.
 Chapters 3 and 4 of the main questline are in main_quests.py.
-Our own files, next to the pack's chapters, never one of theirs; only chapter_groups.snbt is the pack's list of sections, with ours put first.
-Run from the repo root. Writes server/config/ftbquests/quests/chapters/<mod>.snbt and .../lang/en_us/chapters/<mod>.snbt.
-The pack's FTB Quests Lang Splitter merges the second one into the names by itself when the server starts.
-Once a chapter is live, its texts sit in the server's merged lang file: a changed sentence has to be changed there."""
+Run from the repo root. Writes them into the Star Charts mod (charts-mod).
+The mod adds them to the quest book when a world starts, and again whenever one of them has changed here; see StarCharts.java."""
 import glob, hashlib, json, os
-OUT = 'server/config/ftbquests/quests/'
+OUT = 'charts-mod/src/main/resources/starcharts/'      # the Star Charts mod puts them into the quest book
 def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
 KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'))}
 def uid(s): return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
@@ -204,7 +202,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         L[f'quest.{u}.quest_desc'] = '[' + ' '.join('"' + t.replace("\\'", "'").replace('"', '\\"') + '"' for t in text.split('\\n')) + ']'
         if name: L[f'quest.{u}.title'] = '"' + name.replace('"', '\\"') + '"'
     c += ['\t]', '}']
-    for p, t in {f'chapters/{mod}.snbt': c, f'lang/en_us/chapters/{mod}.snbt': ['{'] + [f'\t{k}: {v}' for k, v in sorted(L.items())] + ['}']}.items():
+    for p, t in {f'chapters/{mod}.snbt': c, f'lang/{mod}.snbt': ['{'] + [f'\t{k}: {v}' for k, v in sorted(L.items())] + ['}']}.items():
         os.makedirs(os.path.dirname(OUT + p), exist_ok=True); open(OUT + p, 'w', encoding='utf-8', newline='\n').write('\n'.join(t) + '\n')
     print(title + ':', len(Q), 'quests,', len(ids), 'ids; chapter', uid(P + 'chapter')); return ids
 
@@ -213,5 +211,10 @@ def main():
     crafts = uid('daworld/group/crafts')
     all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), *main_quests.chapters(write), *mod_quests.chapters(write, crafts)]
     assert len(set().union(*all)) == sum(map(len, all))
-    open(OUT + 'chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [\n' + ''.join(f'\t\t{{ id: "{g}" }}\n' for g in [GROUP, PACK_GROUPS[0], crafts] + PACK_GROUPS[1:]) + '\t]\n}\n')
+    # which tabs there are, with a stamp that changes when a tab does, and our groups with their places
+    import hashlib
+    names = sorted(f[:-5] for f in os.listdir(OUT + 'chapters')); assert len(names) == len(all), 'an old tab lies about'
+    stamp = lambda n: hashlib.sha1(b''.join(open(f'{OUT}{d}/{n}.snbt', 'rb').read() for d in ('chapters', 'lang'))).hexdigest()[:12]
+    open(OUT + 'index.txt', 'w', encoding='utf-8', newline='\n').write(''.join(f'{n} {stamp(n)}\n' for n in names))
+    open(OUT + 'groups.txt', 'w', encoding='utf-8', newline='\n').write(f'{GROUP} 0 &bDa World Inc.\n{PACK_GROUPS[0]} 1 Main Questline\n{crafts} 2 {mod_quests.GROUP_NAME}\n')
 if __name__ == '__main__': main()
