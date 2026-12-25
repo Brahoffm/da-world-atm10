@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "c:dyes/magenta"
+  },
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "minecraft:candles"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/utilitarian_utility_redying_magenta_candle"
+   }
+  }
+ ],
+ "result": {
+  "count": 1,
+  "id": "minecraft:magenta_candle"
+ }
+}

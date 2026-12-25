@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "envirocore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "envirocore:ionite_blocks"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/envirocore_blocks_crystals_ionite_ct_uncraft_ionite_blocks"
+   }
+  }
+ ],
+ "result": {
+  "id": "envirocore:ionite",
+  "count": 1
+ }
+}

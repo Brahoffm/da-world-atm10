@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "envirocore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "envirocore:litherite_blocks"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/envirocore_blocks_crystals_litherite_ct_uncraft_litherite_blocks"
+   }
+  }
+ ],
+ "result": {
+  "id": "envirocore:litherite",
+  "count": 1
+ }
+}

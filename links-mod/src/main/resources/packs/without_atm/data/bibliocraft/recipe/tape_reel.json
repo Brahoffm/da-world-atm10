@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "bibliocraft"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "sss",
+  "sbs",
+  "sss"
+ ],
+ "key": {
+  "s": {
+   "tag": "c:strings"
+  },
+  "b": {
+   "item": "minecraft:slime_ball"
+  }
+ },
+ "result": {
+  "id": "bibliocraft:tape_reel",
+  "count": 1
+ }
+}

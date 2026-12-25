@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:raw_materials/uranium"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/oritech_raw_uranium_blockblock"
+   }
+  }
+ },
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "oritech:raw_uranium_block"
+ }
+}

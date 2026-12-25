@@ -1,0 +1,23 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "actuallyadditions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "utilitarian"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "utilitarian:tiny_charcoal"
+  }
+ ],
+ "result": {
+  "id": "actuallyadditions:tiny_charcoal",
+  "count": 1
+ }
+}

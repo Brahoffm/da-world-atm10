@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:glass_blocks/cheap"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/utilitarian_utility_redying_brown_stained_glass"
+   }
+  },
+  "D": {
+   "tag": "c:dyes/brown"
+  }
+ },
+ "pattern": [
+  "###",
+  "#D#",
+  "###"
+ ],
+ "result": {
+  "count": 8,
+  "id": "minecraft:brown_stained_glass"
+ }
+}

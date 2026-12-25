@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "handcrafted"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "/ /",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "minecraft:warped_planks"
+  },
+  "/": {
+   "tag": "handcrafted:chests"
+  }
+ },
+ "result": {
+  "id": "handcrafted:warped_cupboard",
+  "count": 4
+ }
+}

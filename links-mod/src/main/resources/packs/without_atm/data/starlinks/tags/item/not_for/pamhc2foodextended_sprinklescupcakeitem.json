@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "minecraft:red_dye",
+   "required": false
+  },
+  {
+   "id": "productivetrees:dracaena_sap",
+   "required": false
+  },
+  {
+   "id": "productivetrees:haematoxylin",
+   "required": false
+  }
+ ]
+}

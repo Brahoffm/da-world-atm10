@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "envirocore"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "o o",
+  "   ",
+  "o o"
+ ],
+ "key": {
+  "o": {
+   "tag": "c:obsidians"
+  }
+ },
+ "result": {
+  "id": "envirocore:obsidian_plate",
+  "count": 8
+ }
+}

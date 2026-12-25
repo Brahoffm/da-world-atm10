@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "pamhc2foodcore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "c:tool_grinder"
+  },
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:flour_plants"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/pamhc2foodcore_flour_x1_flour_plants"
+   }
+  }
+ ],
+ "result": {
+  "id": "pamhc2foodcore:flouritem",
+  "count": 1
+ }
+}

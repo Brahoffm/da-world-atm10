@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "handcrafted"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "sbs"
+ ],
+ "key": {
+  "s": {
+   "tag": "minecraft:wooden_slabs"
+  },
+  "b": {
+   "item": "minecraft:bowl"
+  }
+ },
+ "result": {
+  "id": "handcrafted:wood_plate",
+  "count": 3
+ }
+}

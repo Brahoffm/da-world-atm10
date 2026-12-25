@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:glass_blocks/cheap"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/utilitarian_utility_redying_orange_stained_glass"
+   }
+  },
+  "D": {
+   "tag": "c:dyes/orange"
+  }
+ },
+ "pattern": [
+  "###",
+  "#D#",
+  "###"
+ ],
+ "result": {
+  "count": 8,
+  "id": "minecraft:orange_stained_glass"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ars_additions"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "ars_nouveau"
+  }
+ ],
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ars_nouveau:smooth_sourcestone"
+ },
+ "result": {
+  "id": "ars_additions:polished_sourcestone_button",
+  "count": 1
+ }
+}

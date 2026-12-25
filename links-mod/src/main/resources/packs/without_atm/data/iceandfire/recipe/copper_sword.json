@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "iceandfire"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "m",
+  "m",
+  "h"
+ ],
+ "key": {
+  "m": {
+   "item": "minecraft:copper_ingot"
+  },
+  "h": {
+   "item": "minecraft:bone"
+  }
+ },
+ "result": {
+  "id": "iceandfire:copper_sword",
+  "count": 1
+ }
+}

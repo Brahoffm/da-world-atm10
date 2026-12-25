@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "c:dyes/white"
+  },
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "minecraft:candles"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/utilitarian_utility_redying_white_candle"
+   }
+  }
+ ],
+ "result": {
+  "count": 1,
+  "id": "minecraft:white_candle"
+ }
+}

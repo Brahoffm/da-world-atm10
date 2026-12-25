@@ -1,0 +1,756 @@
+{
+ "values": [
+  {
+   "id": "biomeswevegone:aspen_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:baobab_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:blue_enchanted_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:cika_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:cypress_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:ebony_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:fir_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:florus_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:green_enchanted_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:holly_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:ironwood_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:jacaranda_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:mahogany_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:maple_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:palm_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:pine_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:rainbow_eucalyptus_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:redwood_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:sakura_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:skyris_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:spirit_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:white_mangrove_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:willow_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:witch_hazel_planks",
+   "required": false
+  },
+  {
+   "id": "biomeswevegone:zelkova_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:alder_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:allspice_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:almond_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:apricot_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:aquilaria_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:asai_palm_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:ash_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:aspen_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:avocado_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:balsa_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:balsam_fir_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:banana_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:bay_leaf_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:beech_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:beliy_naliv_apple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:black_cherry_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:black_ember_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:black_locust_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:blackthorn_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:blue_mahoe_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:blue_yonder_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:boxwood_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:brazil_nut_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:brazilwood_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:breadfruit_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:brown_amber_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:buddhas_hand_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:bull_pine_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:butternut_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cacao_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:candlenut_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:carob_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cashew_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cave_dweller_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cedar_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cempedak_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:ceylon_ebony_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cherry_plum_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cinnamon_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:citron_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:clove_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cocobolo_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:coconut_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:coffea_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:copoazu_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:copper_beech_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cork_oak_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:cultivated_pear_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:date_palm_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:dogwood_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:douglas_fir_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:elderberry_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:elm_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:european_larch_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:finger_lime_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:firecracker_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:flickering_sun_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:flowering_crabapple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:foggy_blast_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:ginkgo_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:golden_delicious_apple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:grandidiers_baobab_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:granny_smith_apple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:grapefruit_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:great_sallow_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:greenheart_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:hawthorn_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:hazel_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:holly_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:hornbeam_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:ipe_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:iroko_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:jackfruit_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:juniper_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:kapok_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:key_lime_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:kumquat_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:lawson_cypress_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:lemon_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:lime_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:loblolly_pine_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:logwood_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:mahogany_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:mandarin_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:mango_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:monkey_puzzle_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:moonlight_magic_crepe_myrtle_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:myrtle_ebony_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:nectarine_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:night_fuchsia_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:nutmeg_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:old_fustic_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:olive_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:orange_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:osage_orange_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:padauk_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:pandanus_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:papaya_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:peach_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:pecan_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:persimmon_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:pink_ipe_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:pink_ivory_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:pistachio_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:plantain_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:plum_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:pomegranate_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:pomelo_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:prairie_crabapple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:purple_blackthorn_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:purple_crepe_myrtle_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:purple_ipe_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:purple_spiral_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:purpleheart_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:rainbow_gum_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:red_banana_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:red_crepe_myrtle_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:red_delicious_apple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:red_maple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:rippling_willow_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:rose_gum_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:rosewood_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:rowan_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:rubber_tree_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:salak_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sand_pear_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sandalwood_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:satsuma_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sequoia_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:silver_fir_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:silver_lime_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:slimy_delight_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:socotra_dragon_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:soul_tree_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sour_cherry_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:soursop_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sparkle_cherry_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:star_anise_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:star_fruit_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sugar_apple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sugar_maple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:swamp_gum_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sweet_chestnut_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sweet_crabapple_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sweetgum_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:sycamore_fig_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:tangerine_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:teak_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:thunder_bolt_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:time_traveller_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:tuscarora_crepe_myrtle_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:walnut_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:water_wonder_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:wenge_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:western_hemlock_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:white_ipe_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:white_poplar_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:white_willow_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:whitebeam_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:wild_cherry_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:yellow_meranti_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:yew_planks",
+   "required": false
+  },
+  {
+   "id": "productivetrees:zebrano_planks",
+   "required": false
+  }
+ ]
+}

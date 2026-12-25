@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "envirocore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "envirocore:erodium_blocks"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/envirocore_blocks_crystals_erodium_ct_uncraft_erodium_blocks"
+   }
+  }
+ ],
+ "result": {
+  "id": "envirocore:erodium",
+  "count": 1
+ }
+}

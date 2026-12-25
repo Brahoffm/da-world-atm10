@@ -10,7 +10,8 @@ ATM10 is All Rights Reserved for two folders, by its own LICENSE and readme file
 - [x] A tab for each content mod: 70 of them, about 3,600 quests, each hanging on what it is really made from (`tools/mod_quests.py`, `tools/crafts_*.py`, `tools/quest_flow.py`)
 - [x] Tabs across all mods: armor (131 quests), tools (110), weapons (127), bounties (160), building tips (93) (`tools/crafts_lists.py`)
 - [x] All of it in a mod of its own, Star Charts (`charts-mod`), which puts the quests into the quest book by itself
-- [ ] Scripts: 248 files, about 20,000 lines. They remove and change recipes in many mods, and add about 670 of their own
+- [x] Crafting clashes, the main job of their scripts: without them about 1,800 pairs of recipes would want the same grid. Star Links (`links-mod/`) settles all of them with 263 small files of our own, and stays off until All the Tweaks is gone. Checked against every mod's files, not yet in the game
+- [ ] The rest of their 248 script files: about 1,700 extra recipes between mods (other ways to make things that still have a recipe), and shared tags. Pick what we miss once the test pack runs
 - [ ] Extra files in `kubejs/data` (loot, ore placement, tags) and the pictures in `kubejs/assets/atm`
 - [ ] Title screen, loading screen and backgrounds (`config/fancymenu`, `config/drippyloadingscreen`)
 - [ ] Settings of the 500 mods: start from each mod's defaults and set what we want ourselves
@@ -54,13 +55,13 @@ Other mods in the pack also have tin, lead, nickel, silver, osmium, uranium, zin
 
 ## 4. Things that would have no recipe
 
-At least 500 items of other mods are only made with ATM's items. 366 are coloured BiblioCraft furniture in ATM woods, which would simply go. These need a recipe of ours, mostly by giving back the mod's own:
+Worked out again on 2026-12-24 with `tools/recipe_audit.py`, which reads all 511 jars and the recipes the pack loads now. The old number (500 items) was too high: once the scripts are gone, the other mods' own recipes come back, the MekaSuit, Digital Miner, Building Gadget and RFTools Builder included.
 
-- [ ] Mekanism: MekaSuit pieces and several modules, Atomic Disassembler, Digital Miner
-- [ ] About 25 Mystical Agriculture seeds
-- [ ] Building Gadget, the RFTools Builder, Infinity Card
-- [ ] Modern Industrialization's runic machines and Auto Forge, which are ATM's own additions
-- [ ] Every other mod's creative items: our Chapter 4 replaces them, so better none
+Left without a recipe, and fine that way:
+- 75 pieces of BiblioCraft furniture in ATM's woods, 6 Iron Furnaces items made of ATM's metals, 3 Theurgy sulfurs of them
+- plants, crops and corals, which grow
+- 13 creative items of other mods: our Chapter 4 replaces them
+- Dry rubber, Withering Soul and Enderman Head: their own mods still give them (machine, wither, sword), and so do nine Forbidden Arcanus items (its forge rituals)
 
 - [x] Gear between netherite and cosmic, for fighters and for casters: Star Armory (`armory-mod/`, built and tried in the whole pack 2026-12-24)
 

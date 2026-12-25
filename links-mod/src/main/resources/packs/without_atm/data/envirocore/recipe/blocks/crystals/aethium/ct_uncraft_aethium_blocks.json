@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "envirocore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "envirocore:aethium_blocks"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/envirocore_blocks_crystals_aethium_ct_uncraft_aethium_blocks"
+   }
+  }
+ ],
+ "result": {
+  "id": "envirocore:aethium",
+  "count": 1
+ }
+}

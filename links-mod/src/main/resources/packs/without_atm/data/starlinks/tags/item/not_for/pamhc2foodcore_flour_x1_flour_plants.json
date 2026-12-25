@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "pamhc2crops:cornitem",
+   "required": false
+  },
+  {
+   "id": "pamhc2crops:peanutitem",
+   "required": false
+  },
+  {
+   "id": "pamhc2foodcore:sunflowerseedsitem",
+   "required": false
+  },
+  {
+   "id": "pamhc2trees:almonditem",
+   "required": false
+  },
+  {
+   "id": "pamhc2trees:cashewitem",
+   "required": false
+  },
+  {
+   "id": "pamhc2trees:chestnutitem",
+   "required": false
+  },
+  {
+   "id": "pamhc2trees:hazelnutitem",
+   "required": false
+  },
+  {
+   "id": "pamhc2trees:pecanitem",
+   "required": false
+  },
+  {
+   "id": "pamhc2trees:pistachioitem",
+   "required": false
+  },
+  {
+   "id": "pamhc2trees:walnutitem",
+   "required": false
+  }
+ ]
+}

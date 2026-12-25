@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "domum_ornamentum"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "sws",
+  "sbs",
+  "sws"
+ ],
+ "key": {
+  "s": {
+   "item": "minecraft:stick"
+  },
+  "w": {
+   "tag": "minecraft:planks"
+  },
+  "b": {
+   "item": "minecraft:barrel"
+  }
+ },
+ "result": {
+  "id": "domum_ornamentum:blockbarreldeco_standing",
+  "count": 1
+ }
+}

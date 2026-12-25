@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:glass_panes"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/utilitarian_utility_redying_red_stained_glass_pane"
+   }
+  },
+  "D": {
+   "tag": "c:dyes/red"
+  }
+ },
+ "pattern": [
+  "###",
+  "#D#",
+  "###"
+ ],
+ "result": {
+  "count": 8,
+  "id": "minecraft:red_stained_glass_pane"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "pamhc2foodcore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "c:tool_pot"
+  },
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:vinegar_ingredients"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/pamhc2foodcore_vinegaritem_x1_vinegar_ingredients"
+   }
+  }
+ ],
+ "result": {
+  "id": "pamhc2foodcore:vinegaritem",
+  "count": 1
+ }
+}

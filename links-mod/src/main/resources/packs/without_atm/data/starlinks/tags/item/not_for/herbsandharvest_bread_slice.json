@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "herbsandharvest:barley_loaf",
+   "required": false
+  },
+  {
+   "id": "herbsandharvest:garlic_bread",
+   "required": false
+  },
+  {
+   "id": "herbsandharvest:pumpernickel_loaf",
+   "required": false
+  },
+  {
+   "id": "herbsandharvest:rye_loaf",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "glassential"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:blue_stained_glass"
+  },
+  {
+   "item": "minecraft:blue_stained_glass"
+  },
+  {
+   "item": "minecraft:blue_stained_glass"
+  },
+  {
+   "item": "minecraft:blue_stained_glass"
+  },
+  {
+   "item": "minecraft:stick"
+  }
+ ],
+ "result": {
+  "id": "glassential:blue_glass_trapdoor",
+  "count": 2
+ }
+}

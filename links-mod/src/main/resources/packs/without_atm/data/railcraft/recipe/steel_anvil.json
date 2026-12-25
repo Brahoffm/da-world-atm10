@@ -1,0 +1,39 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "railcraft"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "a": {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:storage_blocks/steel"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/railcraft_steel_anvil"
+   }
+  },
+  "b": {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:ingots/steel"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/railcraft_steel_anvil"
+   }
+  }
+ },
+ "pattern": [
+  "aaa",
+  " b ",
+  "bbb"
+ ],
+ "result": {
+  "count": 1,
+  "id": "railcraft:steel_anvil"
+ }
+}

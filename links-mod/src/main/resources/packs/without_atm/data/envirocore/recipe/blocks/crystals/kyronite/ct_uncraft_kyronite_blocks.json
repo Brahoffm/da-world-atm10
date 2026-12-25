@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "envirocore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "envirocore:kyronite_blocks"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/envirocore_blocks_crystals_kyronite_ct_uncraft_kyronite_blocks"
+   }
+  }
+ ],
+ "result": {
+  "id": "envirocore:kyronite",
+  "count": 1
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "structurize"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "  i",
+  " s ",
+  "n  "
+ ],
+ "key": {
+  "i": {
+   "item": "minecraft:iron_ingot"
+  },
+  "s": {
+   "tag": "c:rods/wooden"
+  },
+  "n": {
+   "item": "minecraft:iron_nugget"
+  }
+ },
+ "result": {
+  "id": "structurize:sceptersteel",
+  "count": 1
+ }
+}

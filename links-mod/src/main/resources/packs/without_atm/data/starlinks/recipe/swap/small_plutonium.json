@@ -1,0 +1,23 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "modern_industrialization"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "modern_industrialization:plutonium_tiny_dust"
+  }
+ ],
+ "result": {
+  "id": "oritech:small_plutonium_dust",
+  "count": 1
+ }
+}

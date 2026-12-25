@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "industrialforegoing:pink_slime",
+   "required": false
+  },
+  {
+   "id": "undergarden:goo_ball",
+   "required": false
+  },
+  {
+   "id": "xycraft_machines:resin_ball",
+   "required": false
+  }
+ ]
+}

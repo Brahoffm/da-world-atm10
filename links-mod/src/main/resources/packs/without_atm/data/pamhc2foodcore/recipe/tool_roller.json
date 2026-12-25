@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "pamhc2foodcore"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "s",
+  "l",
+  "s"
+ ],
+ "key": {
+  "s": {
+   "tag": "c:rods/wooden"
+  },
+  "l": {
+   "tag": "minecraft:logs"
+  }
+ },
+ "result": {
+  "id": "pamhc2foodcore:rolleritem",
+  "count": 1
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "pamhc2foodextended"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "c:tool_bakeware"
+  },
+  {
+   "tag": "c:batter"
+  },
+  {
+   "tag": "c:sugar"
+  },
+  {
+   "tag": "c:cream"
+  },
+  {
+   "tag": "c:butter"
+  },
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:dyes"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/pamhc2foodextended_sprinklescupcakeitem"
+   }
+  }
+ ],
+ "result": {
+  "id": "pamhc2foodextended:sprinklescupcakeitem",
+  "count": 1
+ }
+}

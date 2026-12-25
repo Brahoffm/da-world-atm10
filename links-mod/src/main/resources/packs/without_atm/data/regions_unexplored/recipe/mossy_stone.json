@@ -1,0 +1,22 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "regions_unexplored"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:stone"
+  },
+  {
+   "item": "minecraft:moss_carpet"
+  }
+ ],
+ "result": {
+  "id": "regions_unexplored:mossy_stone",
+  "count": 1
+ }
+}

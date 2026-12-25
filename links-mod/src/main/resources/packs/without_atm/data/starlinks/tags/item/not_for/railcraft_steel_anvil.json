@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "modern_industrialization:steel_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:steel_ingot",
+   "required": false
+  }
+ ]
+}

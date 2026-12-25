@@ -1,0 +1,31 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "glassential"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:cyan_stained_glass"
+  },
+  {
+   "item": "minecraft:cyan_stained_glass"
+  },
+  {
+   "item": "minecraft:cyan_stained_glass"
+  },
+  {
+   "item": "minecraft:cyan_stained_glass"
+  },
+  {
+   "item": "minecraft:stick"
+  }
+ ],
+ "result": {
+  "id": "glassential:cyan_glass_trapdoor",
+  "count": 2
+ }
+}

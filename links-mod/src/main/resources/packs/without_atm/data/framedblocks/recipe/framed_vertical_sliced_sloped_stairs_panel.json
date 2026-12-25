@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "framedblocks"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "p",
+  "h"
+ ],
+ "key": {
+  "p": {
+   "item": "framedblocks:framed_panel"
+  },
+  "h": {
+   "item": "framedblocks:framed_half_slope"
+  }
+ },
+ "result": {
+  "id": "framedblocks:framed_vertical_sliced_sloped_stairs_panel",
+  "count": 1
+ }
+}

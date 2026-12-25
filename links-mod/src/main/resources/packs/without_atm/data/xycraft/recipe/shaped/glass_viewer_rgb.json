@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "xycraft_world"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " g ",
+  "gdg",
+  " g "
+ ],
+ "key": {
+  "g": {
+   "tag": "c:glass_blocks/cheap"
+  },
+  "d": {
+   "item": "minecraft:glowstone_dust"
+  }
+ },
+ "result": {
+  "id": "xycraft_world:glass_viewer_rgb_white",
+  "count": 4
+ }
+}

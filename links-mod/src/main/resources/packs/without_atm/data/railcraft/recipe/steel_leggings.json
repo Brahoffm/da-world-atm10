@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "railcraft"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "mmm",
+  "mxm",
+  "m m"
+ ],
+ "key": {
+  "m": {
+   "tag": "c:ingots/steel"
+  },
+  "x": {
+   "tag": "c:coal_coke"
+  }
+ },
+ "result": {
+  "id": "railcraft:steel_leggings",
+  "count": 1
+ }
+}

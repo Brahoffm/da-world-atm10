@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "glassential"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ngn",
+  "g g",
+  "ngn"
+ ],
+ "key": {
+  "n": {
+   "item": "minecraft:iron_nugget"
+  },
+  "g": {
+   "item": "minecraft:glass"
+  }
+ },
+ "result": {
+  "id": "glassential:iron_glass",
+  "count": 4
+ }
+}

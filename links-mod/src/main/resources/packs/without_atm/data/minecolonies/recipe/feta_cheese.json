@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "minecolonies"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecolonies:large_milk_bottle"
+  },
+  {
+   "item": "minecolonies:large_milk_bottle"
+  },
+  {
+   "tag": "c:salt"
+  }
+ ],
+ "result": {
+  "id": "minecolonies:feta_cheese",
+  "count": 1
+ }
+}

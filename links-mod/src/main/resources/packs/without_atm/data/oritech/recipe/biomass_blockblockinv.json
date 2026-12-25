@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "oritech"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:storage_blocks/biomass"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/oritech_biomass_blockblockinv"
+   }
+  }
+ ],
+ "result": {
+  "count": 9,
+  "id": "oritech:biomass"
+ }
+}

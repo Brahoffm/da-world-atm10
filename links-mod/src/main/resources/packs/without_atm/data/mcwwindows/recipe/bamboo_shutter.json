@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mcwwindows"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "b b",
+  "b b",
+  "b b"
+ ],
+ "key": {
+  "b": {
+   "item": "minecraft:bamboo"
+  }
+ },
+ "result": {
+  "id": "mcwwindows:bamboo_shutter",
+  "count": 2
+ }
+}

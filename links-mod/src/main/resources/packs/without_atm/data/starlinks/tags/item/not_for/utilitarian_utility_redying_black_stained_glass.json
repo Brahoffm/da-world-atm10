@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "connectedglass:borderless_glass",
+   "required": false
+  },
+  {
+   "id": "connectedglass:clear_glass",
+   "required": false
+  },
+  {
+   "id": "connectedglass:scratched_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_stained_glass",
+   "required": false
+  }
+ ]
+}

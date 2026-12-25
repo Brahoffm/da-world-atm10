@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "railcraft"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "p p",
+  "   ",
+  "p p"
+ ],
+ "key": {
+  "p": {
+   "tag": "c:plates/steel"
+  }
+ },
+ "result": {
+  "id": "railcraft:white_steel_tank_wall",
+  "count": 8
+ }
+}

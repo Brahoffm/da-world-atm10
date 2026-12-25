@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "herbsandharvest"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " q ",
+  "qbq",
+  " q "
+ ],
+ "key": {
+  "q": {
+   "item": "minecraft:quartz"
+  },
+  "b": {
+   "item": "minecraft:bowl"
+  }
+ },
+ "result": {
+  "id": "herbsandharvest:dinner_plate",
+  "count": 4
+ }
+}

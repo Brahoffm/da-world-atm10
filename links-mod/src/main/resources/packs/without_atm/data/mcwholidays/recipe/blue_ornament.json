@@ -1,0 +1,30 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mcwholidays"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " n ",
+  "ada",
+  " a "
+ ],
+ "key": {
+  "n": {
+   "item": "minecraft:gold_nugget"
+  },
+  "a": {
+   "item": "minecraft:glass"
+  },
+  "d": {
+   "item": "minecraft:blue_dye"
+  }
+ },
+ "result": {
+  "id": "mcwholidays:blue_ornament",
+  "count": 4
+ }
+}

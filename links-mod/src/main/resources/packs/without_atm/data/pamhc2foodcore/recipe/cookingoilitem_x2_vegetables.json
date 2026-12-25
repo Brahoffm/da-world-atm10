@@ -1,0 +1,27 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "pamhc2foodcore"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "c:tool_roller"
+  },
+  {
+   "type": "neoforge:difference",
+   "base": {
+    "tag": "c:vegetables"
+   },
+   "subtracted": {
+    "tag": "starlinks:not_for/pamhc2foodcore_cookingoilitem_x2_vegetables"
+   }
+  }
+ ],
+ "result": {
+  "id": "pamhc2foodcore:cookingoilitem",
+  "count": 2
+ }
+}

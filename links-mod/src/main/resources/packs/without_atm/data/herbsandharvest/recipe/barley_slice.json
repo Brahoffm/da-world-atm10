@@ -1,0 +1,19 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "herbsandharvest"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "herbsandharvest:barley_loaf"
+  }
+ ],
+ "result": {
+  "id": "herbsandharvest:barley_slice",
+  "count": 8
+ }
+}
