@@ -6,7 +6,7 @@
 	quest.138EE27B0ECCB7F0.quest_desc: ["It needs no arrows."]
 	quest.14E9785127300326.quest_desc: ["A hammer that is also a pickaxe, up to 7 by 7. Sneak and right-click the air to change how wide."]
 	quest.157275A6DB38D4A8.quest_desc: ["Landing cracks the ground instead of hurting you, and every fifth hit strikes twice."]
-	quest.157275A6DB38D4A8.title: "&aFaultbreaker armor"
+	quest.157275A6DB38D4A8.title: "&aFaultsteel armor"
 	quest.16E896990E5A150F.quest_desc: ["Blocking pushes monsters back."]
 	quest.18171C378BAEA129.quest_desc: ["The farther you fall, the harder it hits. You can fly now, so fall far."]
 	quest.192335CF7E6E1876.quest_desc: ["Its arrows strike a second time."]
@@ -19,7 +19,7 @@
 	quest.1E6EAC69EE103625.quest_desc: ["Its arrows push a wave where they hit."]
 	quest.1EA7D75E206290B7.quest_desc: ["A black hole you can read."]
 	quest.34915AC91E40A755.quest_desc: ["Breathe, see and swim fast under water. Every hit pushes a wave through the monsters around."]
-	quest.34915AC91E40A755.title: "&bLeviathan armor"
+	quest.34915AC91E40A755.title: "&bTidesteel armor"
 	quest.352BF0404FB4CFE9.quest_desc: ["With all four robes your spells cost no mana at all."]
 	quest.352BF0404FB4CFE9.title: "&dSpells without end"
 	quest.35BA6312B7CBAB11.quest_desc: ["Right-click sends a crack along the ground."]
@@ -28,7 +28,7 @@
 	quest.5107D3FECDC4D5E9.quest_desc: ["Nothing can hurt you. You fly, you never go hungry, and you have the powers of all three sets. Only in the Hollow Rift its protection sleeps."]
 	quest.5107D3FECDC4D5E9.title: "&dWearing a black hole"
 	quest.5108256389798079.quest_desc: ["No fire and no knockback. What hurts you heats the core until it bursts."]
-	quest.5108256389798079.title: "&6Worldeater armor"
+	quest.5108256389798079.title: "&6Beltium armor"
 	quest.528433D1E0A70968.quest_desc: ["Each giant brings up a metal that nothing else does. The &6Parts Bench&r turns it into armor, weapons and spell gear. The &6Da World Guide&r says what every piece can do."]
 	quest.528433D1E0A70968.title: "&bStar Armory"
 	quest.536C1C2CD0591BA4.quest_desc: ["Pickaxe, axe, shovel and hoe in one."]

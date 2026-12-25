@@ -104,7 +104,7 @@ public final class Powers {
         p.stopRiding(); p.setDeltaMovement(Vec3.ZERO); p.teleportTo(l, to.x, to.y + .1, to.z, p.getYRot(), p.getXRot()); p.fallDistance = 0; l.sendParticles(ParticleTypes.REVERSE_PORTAL, to.x, to.y + 1, to.z, 80, .3, .6, .3, .2); sound(l, to, SoundEvents.PLAYER_TELEPORT, 1, .6f);
     }
 
-    /** a hit with whatever is in the hand: the wave of the Leviathan set, and every fifth hit twice with the Faultbreaker set */
+    /** a hit with whatever is in the hand: the wave of the Tidesteel set, and every fifth hit twice with the Faultsteel set */
     private static void struck(ServerPlayer p, LivingEntity e, float much) {
         Line l = Piece.whole(p); if (l == null) return; Mind m = mind(p); ServerLevel w = p.serverLevel(); long now = w.getGameTime(); Vec3 at = e.position().add(0, e.getBbHeight() / 2, 0);
         if (tide(l) && now >= m.wave) { m.wave = now + 20; wave(p, at, 4.5, 1.1); }
@@ -115,7 +115,7 @@ public final class Powers {
         for (int k = 0; k < 40; k++) { double a = k * Math.PI / 20; w.sendParticles(ParticleTypes.SPLASH, at.x + Math.cos(a) * r * .6, at.y, at.z + Math.sin(a) * r * .6, 3, .2, .1, .2, .1); w.sendParticles(ParticleTypes.BUBBLE_POP, at.x + Math.cos(a) * r * .8, at.y + .2, at.z + Math.sin(a) * r * .8, 1, .1, .1, .1, .02); }
         sound(w, at, SoundEvents.PLAYER_SPLASH_HIGH_SPEED, .7f, 1.2f);
     }
-    /** what the Worldeater set takes warms its core; at 40 it bursts */
+    /** what the Beltium set takes warms its core; at 40 it bursts */
     private static void heat(Player p, Line l, float much) {
         if (!(p instanceof ServerPlayer s)) return; Mind m = mind(p); long now = p.level().getGameTime(); if (now < m.burst || !Float.isFinite(much)) return; m.heat += much;
         if (m.heat < 40) { s.serverLevel().sendParticles(ParticleTypes.SMALL_FLAME, p.getX(), p.getY() + 1.2, p.getZ(), 2 + (int) (m.heat / 5), .3, .3, .3, .01); return; }
@@ -125,7 +125,7 @@ public final class Powers {
         ServerLevel w = p.serverLevel(); for (LivingEntity e : monsters(w, at, r, e -> true)) { hurt(e, p.damageSources().playerAttack(p), much); e.igniteForSeconds(5); if (!heavy(e)) e.knockback(.9, at.x - e.getX(), at.z - e.getZ()); }
         w.sendParticles(ParticleTypes.EXPLOSION, at.x, at.y, at.z, 4, r / 5, .3, r / 5, 0); w.sendParticles(ParticleTypes.LAVA, at.x, at.y, at.z, 24, r / 4, .3, r / 4, 0); w.sendParticles(ParticleTypes.FLAME, at.x, at.y, at.z, 90, .3, .3, .3, r * .04); sound(w, at, SoundEvents.GENERIC_EXPLODE.value(), .8f, 1.3f);
     }
-    /** landing cracks the ground under whoever wears the Faultbreaker set */
+    /** landing cracks the ground under whoever wears the Faultsteel set */
     private static void land(ServerPlayer p, float far) {
         if (far < 3.5f || p.isSpectator()) return; ServerLevel w = p.serverLevel(); double r = Math.min(8, 3 + far / 5); Vec3 at = p.position(); BlockPos under = p.getOnPos(); BlockState b = w.getBlockState(under); if (b.isAir()) return;
         for (LivingEntity e : monsters(w, at, r, e -> true)) { hurt(e, p.damageSources().playerAttack(p), Math.min(60, 6 + far * 1.5f)); if (!heavy(e)) e.push(0, .45, 0); }

@@ -10,19 +10,19 @@ def cloth(s): return ' '.join(f'{s}_{k}' for k in ('hood', 'robe', 'skirt', 'sho
 ch(0, 'welcome', 'Star Armory', 'fault_helmet',
  ('Each of the three giants brings up a metal that nothing else does. Here it becomes *armor, weapons, tools* and *spell gear*.\n\nEverything is made at the *Parts Bench*, and mended with its own metal on an anvil.', 'tide_helmet belt_helmet fault_helmet'),
  ('*1.* Leviathan: Tidesteel\n*2.* Worldeater: Beltium\n*3.* Faultbreaker: Faultsteel\n\nEach is stronger than the one before. You can skip one, but the *black hole set* wants all three.\n\nWear *all four pieces* for what a set can do. The powers strike monsters only: never players, pets or villagers.', ''))
-ch(0, 'tide', 'Leviathan armor', 'tide_chestplate',
+ch(0, 'tide', 'Tidesteel armor', 'tide_chestplate',
  ('Out of Tidesteel and Abyssite, with an *Abyssal Heart* in the chest.\n\nThe whole set: *breathe, see and swim fast* under water. Once a second your hit pushes a *wave* through the monsters around.', plate('tide')), make=plate('tide'))
-ch(0, 'tide_arms', 'Leviathan weapons', 'tide_weapon',
+ch(0, 'tide_arms', 'Tidesteel weapons', 'tide_weapon',
  ('*Trident:* right-click pulls the monster you look at to you, from up to 24 blocks away.\n\n*Bow:* arrows push a wave.\n*Shield:* blocking pushes monsters back.\n*Mace:* the farther you fall, the harder it hits.', 'tide_weapon tide_bow tide_shield tide_mace'),
  ('*Universal Tool:* pickaxe, axe, shovel and hoe in one. Sneak and right-click the air: it digs one block or *3 by 3*.\n\nHold sneak while digging to take a single block.', 'tide_tool'), make=arms('tide'))
-ch(0, 'belt', 'Worldeater armor', 'belt_chestplate',
+ch(0, 'belt', 'Beltium armor', 'belt_chestplate',
  ('Out of Beltium and Coreglass.\n\nThe whole set: *no fire and no knockback*. What hurts you *heats the core*. At 40 damage it bursts, burns every monster within 6 blocks, and starts over.', plate('belt')), make=plate('belt'))
-ch(0, 'belt_arms', 'Worldeater weapons', 'belt_weapon',
+ch(0, 'belt_arms', 'Beltium weapons', 'belt_weapon',
  ('*Wheel Hammer:* slow and heavy, and a pickaxe that digs up to *7 by 7*. Sneak and right-click the air to change how wide.\n\n*Bow:* arrows burst into flames.\n*Shield:* blocking burns the monster.', 'belt_weapon belt_bow belt_shield'),
  ('*Mace:* the farther you fall, the harder it hits.\n\n*Universal Tool:* digs up to *5 by 5*.', 'belt_mace belt_tool'), make=arms('belt'))
-ch(0, 'fault', 'Faultbreaker armor', 'fault_chestplate',
+ch(0, 'fault', 'Faultsteel armor', 'fault_chestplate',
  ('Out of Faultsteel and Fault Shards. The strongest of the three.\n\nThe whole set: a fall never hurts you. Landing *cracks the ground* and throws monsters up. *Every fifth hit strikes twice.*', plate('fault')), make=plate('fault'))
-ch(0, 'fault_arms', 'Faultbreaker weapons', 'fault_weapon',
+ch(0, 'fault_arms', 'Faultsteel weapons', 'fault_weapon',
  ('*Split Blade:* right-click sends a crack *16 blocks* along the ground. It follows steps up and down.\n\n*Bow:* arrows strike a second time.\n*Shield:* blocking gives part of the damage back.', 'fault_weapon fault_bow fault_shield'),
  ('*Mace:* the farther you fall, the harder it hits.\n\n*Universal Tool:* digs up to *5 by 5*.', 'fault_mace fault_tool'), make=arms('fault'))
 ch(1, 'robes', 'Robes and spell books', 'tide_robe',
