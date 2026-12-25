@@ -4,7 +4,7 @@ ID = 'stararmory'; here = os.path.dirname(os.path.abspath(__file__)); R = here +
 for d in (A + 'models', A + 'lang', D): shutil.rmtree(d, ignore_errors=True)
 def put(p, o): os.makedirs(os.path.dirname(p), exist_ok=True); json.dump(o, open(p, 'w', encoding='utf-8', newline='\n'), indent=1, ensure_ascii=False)
 L = {f'{ID}.tab': 'Star Armory', f'{ID}.wide': 'Digs %s by %s', f'{ID}.asleep': 'The black hole sleeps in the Hollow Rift', f'{ID}.book.alone': 'It needs a mod with spells to read it', f'entity.{ID}.black_hole': 'Black Hole'}
-SETS = dict(tide='Tidesteel', belt='Beltium', fault='Faultsteel', omni='Black Hole'); ROBES = dict(tide='Tidecaller', belt='Starweaver', fault='Faultseer', omni='Black Hole')
+SETS = dict(tide='Tidesteel', belt='Beltium', fault='Faultsteel', omni='Black Hole'); ROBES = dict(tide='Tideweave', belt='Beltweave', fault='Faultweave', omni='Black Hole')
 PLATE = dict(helmet='Helmet', chestplate='Chestplate', leggings='Leggings', boots='Boots'); CLOTH = dict(hood='Hood', robe='Robe', skirt='Skirt', shoes='Shoes'); ARMS = 'weapon bow shield mace tool book'.split()
 NAMED = {('tide', 'weapon'): 'Tidesteel Trident', ('belt', 'weapon'): 'Beltium Wheel Hammer', ('fault', 'weapon'): 'Faultsteel Split Blade', ('omni', 'weapon'): 'Black Hole Blade'}
 TOOL = dict(bow='Bow', shield='Shield', mace='Mace', tool='Universal Tool', book='Spell Book')

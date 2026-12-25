@@ -1,7 +1,7 @@
 {
 	chapter.3C447891975251C7.title: "Star Armory"
 	quest.1074C83B15FEC76F.quest_desc: ["They feed your spells, and carry the same powers as the armor. They work with both spell mods at once."]
-	quest.1074C83B15FEC76F.title: "&bTidecaller robes"
+	quest.1074C83B15FEC76F.title: "&bTideweave robes"
 	quest.110D806E01229846.quest_desc: ["Its arrows burst into flames."]
 	quest.138EE27B0ECCB7F0.quest_desc: ["It needs no arrows."]
 	quest.14E9785127300326.quest_desc: ["A hammer that is also a pickaxe, up to 7 by 7. Sneak and right-click the air to change how wide."]
@@ -40,9 +40,9 @@
 	quest.58CD7B836DA2915F.quest_desc: ["Worn on your belt it adds half as much again as the robes."]
 	quest.5B522B6062086656.quest_desc: ["The farther you fall, the harder it hits."]
 	quest.5BF1C950F7D272C0.quest_desc: ["They feed your spells, and carry the same powers as the armor. They work with both spell mods at once."]
-	quest.5BF1C950F7D272C0.title: "&6Starweaver robes"
+	quest.5BF1C950F7D272C0.title: "&6Beltweave robes"
 	quest.5C5FC2253AF42C42.quest_desc: ["They feed your spells, and carry the same powers as the armor. They work with both spell mods at once."]
-	quest.5C5FC2253AF42C42.title: "&aFaultseer robes"
+	quest.5C5FC2253AF42C42.title: "&aFaultweave robes"
 	quest.5E2664884F430784.quest_desc: ["The farther you fall, the harder it hits."]
 	quest.5EE4677FC9CFE0E1.quest_desc: ["Right-click opens a black hole where you look. It drags monsters in and crushes them."]
 	quest.726A8240741D27E8.quest_desc: ["The metal of the Worldeater. A whole set of armor takes 24."]
