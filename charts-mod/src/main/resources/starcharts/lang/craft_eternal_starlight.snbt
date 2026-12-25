@@ -1,52 +1,127 @@
 {
 	chapter.17151066D85C5C10.title: "&9Eternal Starlight"
+	quest.101BE303662CD7F2.quest_desc: ["Eats away their armour."]
 	quest.110B348B59690985.quest_desc: ["Poison on the tip."]
 	quest.110B348B59690985.title: "Malarite"
+	quest.1140C3A5ABF31120.quest_desc: ["Pulls them, or you."]
 	quest.124FEA97C6F0F652.quest_desc: ["A diamond that saw the stars."]
+	quest.14AE3352E80163C3.quest_desc: ["A floor of moons."]
 	quest.1524C0F633E5B831.quest_desc: ["Hardly there at all."]
+	quest.1656FD49F532D392.quest_desc: ["A Stranghoul works a day for it."]
 	quest.1666BEFF8E7EF97B.quest_desc: ["It shines on its own."]
 	quest.1890BF89CDEE69D5.quest_desc: ["Round and sharp."]
 	quest.1890BF89CDEE69D5.title: "Arms of the moon"
+	quest.18A9675F0E8A6C0A.quest_desc: ["Light as nothing."]
+	quest.18A9675F0E8A6C0A.title: "Unrealium arms"
 	quest.1A832BEA02B86294.quest_desc: ["Leads you to those who guard this land."]
+	quest.1AADEB483B448EBB.quest_desc: ["It lies under the sea of Ether."]
+	quest.1BAE68A840AE64B8.quest_desc: ["It watches, then it goes off."]
+	quest.1C47EEF7877D15D9.quest_desc: ["Throw it."]
 	quest.1D557AB9C038D91E.quest_desc: ["The Starlight Golem stands in its forge."]
 	quest.1D557AB9C038D91E.title: "&9Those who guard"
+	quest.1D73C9D2C79B5482.quest_desc: ["Set it on fire."]
+	quest.1D73C9D2C79B5482.title: "The Lunar Monstrosity, beaten"
+	quest.1DFA7C06739BE87D.quest_desc: ["It crunches."]
+	quest.1E82D81C7275CCDC.quest_desc: ["Blue ones and red ones, in the Crystallized Desert."]
+	quest.1E82D81C7275CCDC.title: "Starlight crystals"
+	quest.1F520F75FA529D90.quest_desc: ["Calls down a shower of meteors."]
 	quest.1F5D9F13215E741B.quest_desc: ["From below."]
+	quest.1FAF8313559A2358.quest_desc: ["One for each mood."]
+	quest.1FAF8313559A2358.title: "Eight kinds of arrow"
 	quest.1FFDD6DB5FACD60C.quest_desc: ["Cold instead."]
+	quest.307BF1F1583FAA3F.quest_desc: ["The deer gave its horns as well."]
 	quest.309F4DBE8E0B56E8.quest_desc: ["They hum."]
 	quest.309F4DBE8E0B56E8.title: "Arms of the forge"
+	quest.30DA4C24AA89ACCA.quest_desc: ["They ride down on the meteors."]
+	quest.30DA4C24AA89ACCA.title: "Creteors"
+	quest.3143C82E5BC20191.quest_desc: ["The deeper you are, the faster it digs."]
+	quest.316F7111FD120440.quest_desc: ["Room for many arrows."]
 	quest.32971F537C3B407E.quest_desc: ["A flower with a mouth, in a garden under a dome."]
 	quest.32971F537C3B407E.title: "The Lunar Monstrosity"
+	quest.3367E3CBE404F556.quest_desc: ["A little sticky."]
+	quest.3367E3CBE404F556.title: "Amaramber tools"
 	quest.37C9345B979F76B3.quest_desc: ["Stars come down where it hits."]
 	quest.37C9345B979F76B3.title: "Starfall"
 	quest.37EE756A1257CB61.quest_desc: ["They grew there."]
 	quest.37EE756A1257CB61.title: "Arms of the garden"
+	quest.382A774B10ACDFD0.quest_desc: ["Slow food."]
+	quest.3841564FAB0AF171.quest_desc: ["Put out the energy blocks around it first. A Frozen Tube helps."]
+	quest.3841564FAB0AF171.title: "The Starlight Golem"
+	quest.3896A539CA864E33.quest_desc: ["For the sea of the night."]
+	quest.3896A539CA864E33.title: "&9Clothes for the dark"
+	quest.3A044CF9D05D8F58.quest_desc: ["Sends power to the golems' machines."]
+	quest.3AA06027425811D8.quest_desc: ["It gathers what is in the air."]
+	quest.3AA06027425811D8.title: "&9Handy things of the night"
 	quest.3AF01E34F68DBBB2.quest_desc: ["Stone, up high."]
+	quest.3E0575FD64300477.quest_desc: ["For weapons of Thermal Springstone."]
+	quest.3E0575FD64300477.title: "&9Better metals"
+	quest.3F04361461005746.quest_desc: ["For the axe or spear of Malarite."]
+	quest.3F3314C2EDDA2122.quest_desc: ["Throw Starfire at sand."]
 	quest.3FF9590BEBF2A6C6.quest_desc: ["Good all round."]
 	quest.3FF9590BEBF2A6C6.title: "Starlit diamond"
 	quest.5099C906CFFDAD18.quest_desc: ["Burns whom it hits."]
 	quest.5099C906CFFDAD18.title: "Springstone"
+	quest.50CEDA429944CD61.quest_desc: ["Takes you up to the surface."]
+	quest.510BC8B41BF112E4.quest_desc: ["Breakfast, in a land without mornings."]
+	quest.510BC8B41BF112E4.title: "&9Supper by starlight"
+	quest.51B97F24D780D3B4.quest_desc: ["It rings."]
 	quest.51D6D90045CED9FE.quest_desc: ["It leads you to a ruined gate. Beyond it is a land where the night never ends, and every light is alive."]
 	quest.51D6D90045CED9FE.title: "&9Eternal Starlight"
+	quest.535A0AC0CADB783B.quest_desc: ["Every further blow hits harder."]
+	quest.535A0AC0CADB783B.title: "Flowglaze arms"
 	quest.54475CB010B2DCB7.quest_desc: ["Mind the spikes."]
 	quest.551437D88BDE53D7.quest_desc: ["Light and sharp."]
 	quest.551437D88BDE53D7.title: "Deepsilver"
 	quest.555916671BB9EF04.quest_desc: ["Its furnace still works."]
+	quest.559EAC7D90E123B5.quest_desc: ["For the road."]
+	quest.569CA76365779ED3.quest_desc: ["Eight eyes, no sleep."]
+	quest.569CA76365779ED3.title: "Nightfall Spiders"
 	quest.56D7E1126A42B272.quest_desc: ["It drew its power from these."]
+	quest.57F44E84FB94F7B3.quest_desc: ["Shoots crystals."]
+	quest.57F837C5917A7F05.quest_desc: ["Cry, all of you."]
+	quest.59C46A5F0AF7B726.quest_desc: ["Light from a drop of amber."]
+	quest.5A648DFFEEFF0147.quest_desc: ["Do not breathe in."]
+	quest.5A648DFFEEFF0147.title: "The alchemist"
 	quest.5AC55E3C391500A4.quest_desc: ["Stone, further down."]
+	quest.5BBD658A5E27761A.quest_desc: ["Three on a stick."]
 	quest.5C810515CE605ECB.quest_desc: ["It tells their story."]
 	quest.5C810515CE605ECB.title: "Tablet"
+	quest.5D08ABBAB0FD7738.quest_desc: ["It smells of the forest."]
+	quest.5D3F2B4084443570.quest_desc: ["For arms and tools of Glacite."]
+	quest.5DF3B9BA410908A3.quest_desc: ["Runs on crystals and a signal."]
+	quest.5F4A02658920EC83.quest_desc: ["A window to where you were."]
+	quest.5F4A02658920EC83.title: "For the wall"
+	quest.5F5B12CA7436E79F.quest_desc: ["Climb up any wall for a while."]
 	quest.7021319621A06BCA.quest_desc: ["The heart of a star."]
 	quest.70B8B286D5F9786A.quest_desc: ["They hang in caves."]
+	quest.710475475887C6D4.quest_desc: ["It never melts."]
+	quest.71D7D5745F448237.quest_desc: ["Light from a crystal."]
+	quest.71D7D5745F448237.title: "Crystal lanterns"
+	quest.720942DCCDFCDE30.quest_desc: ["Feed it. It bites the harder for it."]
+	quest.720942DCCDFCDE30.title: "&9Strange weapons"
 	quest.72C67C6288018977.quest_desc: ["Every wood has its own colour."]
 	quest.72C67C6288018977.title: "&9A land of night"
 	quest.730C7AFD5C1E76EE.quest_desc: ["Grain that likes the moon."]
 	quest.73258E39F43CF0DA.quest_desc: ["It fell from the sky. Watch for a meteor."]
+	quest.75137F636C34E979.quest_desc: ["Help the Starfire Birds to breed, and they leave you Starfire. What you hit spreads its pain to those beside it."]
+	quest.75137F636C34E979.title: "Starfire arms"
+	quest.75B83544C4EB6C7A.quest_desc: ["Loud."]
 	quest.75F8D770F4F8364E.quest_desc: ["Freezes whom it hits."]
 	quest.75F8D770F4F8364E.title: "Glacite"
 	quest.76130DAFB41FAC21.quest_desc: ["Amber that hardened."]
 	quest.765667D9E06F08A4.quest_desc: ["Warm to the touch."]
 	quest.765667D9E06F08A4.title: "&9Metals of the night"
 	quest.765CCF8D5D5D556A.quest_desc: ["A flower that eats night."]
+	quest.7A789194F708C48F.quest_desc: ["A cold thing, in a cold forest."]
+	quest.7A789194F708C48F.title: "The Permafrost"
+	quest.7B9EC49D5B109EFC.quest_desc: ["They shoot straight."]
+	quest.7B9EC49D5B109EFC.title: "Lonestar Skeletons"
+	quest.7C269BA91A97939D.quest_desc: ["More slow food."]
 	quest.7C2FFECA1A1946F7.quest_desc: ["Green, and not healthy."]
 	quest.7C5CCB43B95AEC87.quest_desc: ["For light."]
+	quest.7DE195E4F4BCEDE8.quest_desc: ["You feel nothing. For now."]
+	quest.7E833FEED7225F0A.quest_desc: ["They cry."]
+	quest.7E833FEED7225F0A.title: "Pungent arms"
+	quest.7F9BBD0344AEA6F1.quest_desc: ["He stands at the gate and tests you. No hard feelings. Tick this once he lets you pass."]
+	quest.7F9BBD0344AEA6F1.title: "&9The Gatekeeper"
 }

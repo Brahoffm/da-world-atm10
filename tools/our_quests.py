@@ -171,7 +171,9 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
     base = base or mod; ids = set(); P = mod + '/'
     def item(i):
         i = i if ':' in i else f'{base}:{i}'; m, n = i.split(':'); assert m not in KNOWN or f'{m}.{n}' in KNOWN[m], i; return i
-    def stack(i): return f'{{ count: 1, id: "{item(i)}" }}'
+    def stack(i):
+        if i.startswith('comb '): return f'{{ components: {{ "productivebees:bee_type": "{i[5:]}" }}, count: 1, id: "productivebees:configurable_honeycomb" }}'
+        return f'{{ count: 1, id: "{item(i)}" }}'
     def new(s): u = uid(P + s); assert u not in ids, s; ids.add(u); return u
     c = ['{', *(['\tprogression_mode: "flexible"'] if mod.startswith('explore_') else []), f'\tautofocus_id: "{uid(P + next(iter(Q)))}"', '\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: "{mod}"', f'\tgroup: "{group}"', f'\ticon: {{ id: "{item(icon)}" }}', f'\tid: "{new("chapter")}"', *pictures(images, new), f'\torder_index: {order}', '\tquest_links: [ ]', '\tquests: [']
     L = {f'chapter.{uid(P + "chapter")}.title': f'"{title}"', **(extra or {})}; spots = set()
@@ -180,7 +182,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         u = new(k); c.append('\t\t{')
         if needs: c.append('\t\t\tdependencies: [' + ' '.join(f'"{uid(P + n)}"' for n in needs) + ']')
         if not mod.startswith(('craft_', 'explore_')) and any(abs(Q[n][1] - y) > 5 or abs(Q[n][0] - x) > 9 for n in needs): c.append('\t\t\thide_dependency_lines: true')
-        if icon: c.append(f'\t\t\ticon: {{ id: "{item(icon)}" }}')
+        if icon: c.append(f'\t\t\ticon: {stack(icon) if icon.startswith("comb ") else chr(123) + " id: " + chr(34) + item(icon) + chr(34) + " " + chr(125)}')
         c.append(f'\t\t\tid: "{u}"'); c.append('\t\t\trewards: [')
         for n, (i, count) in enumerate(gifts): c.append(f'\t\t\t\t{{ count: {count}, id: "{new(k + "/gift" + str(n))}", item: {stack(i)}, type: "item" }}')
         if xp: c.append(f'\t\t\t\t{{ id: "{new(k + "/xp")}", type: "xp", xp: {xp} }}')
@@ -199,7 +201,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
                 if i.startswith('any '):      # one of several: "any <item> <item> #<tag>"
                     each = [f'item_tag({a[1:]})' if a[0] == '#' else f'item({item(a)})' for a in i.split()[1:]]; f = each[0] if len(each) == 1 else 'or(' + ''.join(each) + ')'; assert name and icon, k
                     c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {{ components: {{ "ftbfiltersystem:filter": "{f}" }}, count: 1, id: "ftbfiltersystem:smart_filter" }}, type: "item" }}'); continue
-                c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {stack(i)}, type: "item" }}')
+                c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {stack(i)}, {"match_components: " + chr(34) + "fuzzy" + chr(34) + ", " if i.startswith("comb ") else ""}type: "item" }}')
         c.append('\t\t\t]'); c.append(f'\t\t\tx: {float(x)}d'); c.append(f'\t\t\ty: {float(y)}d'); c.append('\t\t}')
         L[f'quest.{u}.quest_desc'] = '[' + ' '.join('"' + t.replace("\\'", "'").replace('"', '\\"') + '"' for t in text.split('\\n')) + ']'
         if name: L[f'quest.{u}.title'] = '"' + name.replace('"', '\\"') + '"'

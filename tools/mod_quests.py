@@ -1,14 +1,14 @@
 """Chapters about the other mods in the pack, one mod each, with every working part in it. Our own words throughout.
 our_quests.py writes them. A chapter is a list of parts. A part: 'left' or 'right' (no longer used), the quest it hangs on (None: by its recipe), xp each, gifts at its end, and its lines:
     item [xCOUNT] [!gear|!big] [<OTHER] [=Title] | text
-A quest hangs on the one it is made from (tools/quest_flow.py), else on the last !big one of its part, or on OTHER ('<^' is the part's first line). 'any a b #tag' takes one of several, and needs '@icon' and a title; {a,b}_x stands for a_x b_x. 'set a b @icon' wants all of them, 'kill who @icon xCOUNT' is a hunt, 'land|find|world <where> @icon' is a place to stand in (crafts_places.py), 'tip @icon' only a tick; +item*COUNT is a gift of that one quest. An id is the item's own name, so never change one once it is live."""
+A quest hangs on the one it is made from (tools/quest_flow.py), else on the last !big one of its part, or on OTHER ('<^' is the part's first line). 'any a b #tag' takes one of several, and needs '@icon' and a title; {a,b}_x stands for a_x b_x. 'set a b @icon' wants all of them, 'kill who @icon xCOUNT' is a hunt, 'land|find|world <where> @icon' is a place to stand in (crafts_places.py), 'tip @icon' only a tick, 'bee <kind>' the comb of that bee; +item*COUNT is a gift of that one quest. An id is the item's own name, so never change one once it is live."""
 import re
 import crafts_places, quest_flow
 GROUP_NAME = '&eDa World: every craft'
 
 def lay(mod, start, parts):
     """a tab from plain lines: the first quest, then its parts; quest_flow says what hangs on what and where it stands"""
-    Q = {}; own = {}; line = re.compile(r'^((?:any|set|kill|tip|land|find|world) .*?@\S+|\S+)((?: x\d+| ![a-z]+| <\S+| \+\S+)*)(?: =(.+?))? \| (.+)$')
+    Q = {}; own = {}; line = re.compile(r'^((?:any|set|kill|tip|land|find|world) .*?@\S+|bee \S+|\S+)((?: x\d+| ![a-z]+| <\S+| \+\S+)*)(?: =(.+?))? \| (.+)$')
     def spread(w): m = re.match(r'(.*)\{(.+?)\}(.*)', w); return [x for part in m[2].split(',') for x in spread(m[1] + part + m[3])] if m else [w]
     def add(text, xp, gifts, look=''):
         m = line.match(text.strip()); assert m, text; what, marks, title, words = m.groups(); count = re.search(r' x(\d+)', marks); look = (re.search(r' !(\w+)', marks) or [0, look])[1]
@@ -18,6 +18,7 @@ def lay(mod, start, parts):
         elif what.startswith('set '): *each, icon = what.split()[1:]; icon = full(icon[1:]); text = [full(x) for w in each for x in spread(w)]; key = icon.replace(mod + ':', '').replace(':', '_') + '_set'
         elif what.startswith('kill '): _, who, icon = what.split(); icon = full(icon[1:]); item = 'kill ' + full(who); key = 'kill_' + full(who).replace(':', '_') + '_' + count[1]
         elif what.split()[0] in ('land', 'find', 'world'): kind, where, icon = what.split(); icon = crafts_places.full(icon[1:]); key = kind + '_' + re.sub('[^a-z0-9]+', '_', re.sub('&.', '', title).lower()).strip('_'); item = 'place ' + crafts_places.goal(kind, where, key)
+        elif what.startswith('bee '): b = what.split()[1]; icon = item = 'comb productivebees:' + b; key = 'bee_' + b       # the comb of that bee
         elif what.startswith('tip '): icon = full(what.split('@')[1]); text = 'check'; key = 'tip_' + re.sub('[^a-z0-9]+', '_', re.sub('&.', '', title).lower()).strip('_')
         else:
             item = full(what); key = item.replace(mod + ':', '')
@@ -374,8 +375,8 @@ def ae2():
 
 CHAPTERS = [('craft_create', '&6Create', 'create:cogwheel', create), ('craft_ae2', '&bApplied Energistics', 'ae2:controller', ae2)]
 def every():
-    import crafts_tech, crafts_magic, crafts_worlds, crafts_rest, crafts_lists
-    return CHAPTERS + [(f'craft_{m}', title, icon, lambda m=m, start=start, parts=parts: lay(m, start, parts)) for m, title, icon, start, parts in crafts_tech.ALL + crafts_magic.ALL + crafts_worlds.ALL + crafts_rest.ALL + crafts_lists.ALL]
+    import crafts_tech, crafts_magic, crafts_worlds, crafts_rest, crafts_lists, crafts_more
+    return CHAPTERS + [(f'craft_{m}', title, icon, lambda m=m, start=start, parts=parts: lay(m, start, crafts_more.grow(m, parts))) for m, title, icon, start, parts in crafts_tech.ALL + crafts_magic.ALL + crafts_worlds.ALL + crafts_rest.ALL + crafts_lists.ALL]
 PLACES = '&aDa World: every place'
 def places(write, group):
     return [write(f'explore_{m}', title, icon, lay(m, start, parts), n, {f'chapter_group.{group}.title': f'"{PLACES}"'} if not n else None, group=group, base='starwrought') for n, (m, title, icon, start, parts) in enumerate(crafts_places.ALL)]

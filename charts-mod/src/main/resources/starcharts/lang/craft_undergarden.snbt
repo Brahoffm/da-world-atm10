@@ -3,16 +3,37 @@
 	quest.119A87DD50F781D8.quest_desc: ["Its stone."]
 	quest.119A87DD50F781D8.title: "&2What grows below"
 	quest.11E8924A1BCF8149.quest_desc: ["Shoots pebbles, blisterbombs and more."]
+	quest.12948CCF7B290C99.quest_desc: ["It sticks, and it stings."]
+	quest.12A409315946686E.quest_desc: ["It heals them. Who would do that?"]
 	quest.12B29CC451F192C2.quest_desc: ["You need it to work the metal."]
+	quest.136FA054374E4852.quest_desc: ["It bursts. Aim far away."]
 	quest.1377BABD35BCD814.quest_desc: ["The best of this world, on things from it."]
 	quest.1377BABD35BCD814.title: "Forgotten tools"
 	quest.14D3A014160E276A.quest_desc: ["For bits and pieces."]
+	quest.160EBB26A79FA702.quest_desc: ["A snack for the way."]
+	quest.17BF6068EAC289F2.quest_desc: ["Hold your nose."]
+	quest.17BF6068EAC289F2.title: "Gloompers"
 	quest.18417ED07A8AE8A2.quest_desc: ["For torches."]
+	quest.186160F437F802CE.quest_desc: ["A Dweller goes a long way."]
+	quest.1B116B287C85D783.quest_desc: ["Leave them alone, and they leave you alone."]
+	quest.1B116B287C85D783.title: "Brutes"
+	quest.1BFFB7D14C303ED7.quest_desc: ["A small fish with a large mouth."]
 	quest.1CC6D619617CFC63.quest_desc: ["Firm on your feet."]
 	quest.1CC6D619617CFC63.title: "Froststeel armour"
 	quest.1CD8FCEAD53CF05D.quest_desc: ["It glows."]
 	quest.1DB62B6414DDC0BC.quest_desc: ["The red one. It hates the rot."]
+	quest.1F10AD84F4399065.quest_desc: ["Keep your distance."]
+	quest.1F10AD84F4399065.title: "Rotbelchers"
+	quest.30814BCBEF17AD0C.quest_desc: ["Throw it, fetch it, throw it."]
+	quest.31B043E31420E4E9.quest_desc: ["They eat rock, and you are softer."]
+	quest.31B043E31420E4E9.title: "Munchers"
 	quest.32B2D87A2CCDBCAC.quest_desc: ["Runs on shards of Utherium and Rogdorium. It changes things."]
+	quest.32B959DE459A5411.quest_desc: ["One of them hurts the rot."]
+	quest.32B959DE459A5411.title: "Lanterns"
+	quest.336695D040C7E3D4.quest_desc: ["The Denizens dance around it."]
+	quest.34A2794BF6AB781F.quest_desc: ["The small ones come in crowds."]
+	quest.34A2794BF6AB781F.title: "&2Against the rot"
+	quest.34B6D112E3E5399E.quest_desc: ["Sand is something else here, and so is the glass."]
 	quest.35E1CA2D51CB9D26.quest_desc: ["Blue. It heals."]
 	quest.35F4E56A46749321.quest_desc: ["The battle axe throws them back."]
 	quest.35F4E56A46749321.title: "Cloggrum tools"
@@ -22,26 +43,61 @@
 	quest.3AB6A10BF5B838E7.title: "Mushrooms"
 	quest.3BD94A5C84049E9E.quest_desc: ["Use it on a gate of stone bricks. Below everything lies a garden, and it is dark and damp."]
 	quest.3BD94A5C84049E9E.title: "&2The Undergarden"
+	quest.3D7F43C27ED63FA0.quest_desc: ["It crumbled, but it might still work."]
+	quest.3EBA95AEA83924FE.quest_desc: ["A Scintling was here."]
 	quest.50BC9B77960B43EC.quest_desc: ["So it is worn against them."]
 	quest.50BC9B77960B43EC.title: "Utherium armour"
 	quest.513D9E315D2BFDF9.quest_desc: ["The folk down there trade for it."]
+	quest.5184FA9BA84740DD.quest_desc: ["One from each mushroom. Three of them are a bad idea."]
+	quest.5184FA9BA84740DD.title: "Four stews"
 	quest.51BB2678AF8F2380.quest_desc: ["The Forgotten Guardian sleeps in the catacombs. He leaves this."]
 	quest.51BB2678AF8F2380.title: "&2The Forgotten"
+	quest.51F55B77C7F29209.quest_desc: ["You can sleep down there, on stone."]
 	quest.5388E822DD8F8FD6.quest_desc: ["A Mog has it on its back."]
+	quest.55CA9BE3F75D6623.quest_desc: ["Plain, and good."]
+	quest.55CA9BE3F75D6623.title: "&2For the slingshot"
 	quest.562BA5D6642BF5EA.quest_desc: ["Slow and strong."]
 	quest.562BA5D6642BF5EA.title: "&2Metals"
+	quest.56CD3E4A87FA0566.quest_desc: ["A whole block of the blue."]
+	quest.590E98C55F554949.quest_desc: ["It glows under water."]
+	quest.5B983A52E4AAD4FB.quest_desc: ["The usual kind."]
+	quest.5B983A52E4AAD4FB.title: "Rotwalkers"
+	quest.5C04C8C483A42CED.quest_desc: ["Soft, green and a little alive."]
+	quest.5C04C8C483A42CED.title: "Mogmoss rug"
 	quest.5E07BFAA10AB7051.quest_desc: ["They wore it."]
 	quest.5E07BFAA10AB7051.title: "From the old folk"
+	quest.5E888838123A2AB9.quest_desc: ["It is what it looks like."]
 	quest.706FFC7423C1F2A9.quest_desc: ["Not the red ones."]
 	quest.706FFC7423C1F2A9.title: "Things to eat"
+	quest.71B094F75CF6EA2C.quest_desc: ["It infects them."]
 	quest.71FF01E95DB698C9.quest_desc: ["Boom."]
+	quest.7221D0CB644CB326.quest_desc: ["A holiday, underground."]
+	quest.7286D6D4E8B0613B.quest_desc: ["Five discs. One is for sale, one is a secret."]
+	quest.7286D6D4E8B0613B.title: "&2Songs of the garden"
 	quest.7394A8E5F90E9D20.quest_desc: ["Hurts the rot around it."]
+	quest.73FAEFC4349CC99F.quest_desc: ["Set it on a Forgotten Block, and you have a helper."]
+	quest.74DB664376AE6C06.quest_desc: ["Plant it in the dark."]
+	quest.74DB664376AE6C06.title: "&2A garden down there"
+	quest.757AEFB0DE90934F.quest_desc: ["Both want a furnace."]
+	quest.757AEFB0DE90934F.title: "&2From the rock"
 	quest.759BB88EB595D79B.quest_desc: ["Three kinds of tree."]
 	quest.759BB88EB595D79B.title: "Wood"
+	quest.76480A1511ABD1E3.quest_desc: ["He runs you down. Step aside at the last moment."]
+	quest.76480A1511ABD1E3.title: "The Forgotten Guardian"
+	quest.78192C4E81F34BAF.quest_desc: ["Pay with it, or show off."]
 	quest.78A7AAE62F131785.quest_desc: ["It tastes better than it looks."]
+	quest.79BFAB089AD7F863.quest_desc: ["They looked like stone."]
+	quest.79BFAB089AD7F863.title: "Nargoyles"
+	quest.7A0ABF9C7DE0D566.quest_desc: ["Steers a Dweller. Slowly."]
 	quest.7AED87A427BAF063.quest_desc: ["From the cold part."]
+	quest.7C199F4C398F9E8B.quest_desc: ["The large kind."]
+	quest.7C199F4C398F9E8B.title: "Rotbeasts"
+	quest.7CC78372F00BBB8A.quest_desc: ["Not for the slingshot. Light it and go."]
 	quest.7E6F927C91E82823.quest_desc: ["They slow whom you hit."]
 	quest.7E6F927C91E82823.title: "Froststeel tools"
 	quest.7EB6DA26BC1E5123.quest_desc: ["You do not sink in the goo."]
 	quest.7EB6DA26BC1E5123.title: "Cloggrum armour"
+	quest.7F3E5AC2565B6001.quest_desc: ["A whole block of the red."]
+	quest.7FB3CD3434E4CC18.quest_desc: ["They guard the catacombs, and drop their axes."]
+	quest.7FB3CD3434E4CC18.title: "The Forgotten ones"
 }

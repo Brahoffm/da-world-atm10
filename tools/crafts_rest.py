@@ -966,7 +966,7 @@ TRI = ('artifacts', '&dTrinkets', 'artifacts:crystal_heart', 'minecraft:gold_nug
         bhc:canister | Something to put them in.
         any bhc:red_heart_canister bhc:yellow_heart_canister bhc:green_heart_canister bhc:blue_heart_canister @bhc:red_heart_canister =Heart canisters | Up to ten of each colour.
         bhc:heart_amulet !big | Wear them."""),
-    ('right', 'cloud_in_a_bottle_any', 100, [('irons_jewelry:ruby', 1)], """
+    ('right', 'cloud_in_a_bottle', 100, [('irons_jewelry:ruby', 1)], """
         irons_jewelry:jewelcrafting_station !big =&dJewellery | Rings and chains of your own.
         any irons_jewelry:ruby irons_jewelry:sapphire irons_jewelry:topaz irons_jewelry:moonstone irons_jewelry:peridot irons_jewelry:onyx irons_jewelry:garnet @irons_jewelry:ruby =Stones | Each stands for something.
         irons_jewelry:recipe | A pattern. Learn it.

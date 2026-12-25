@@ -19,8 +19,8 @@
 			tasks: [
 				{ count: 4L, id: "720A11D2AE528F44", item: { count: 1, id: "productivebees:bee_cage" }, type: "item" }
 			]
-			x: -2.35d
-			y: 6.38d
+			x: -8.62d
+			y: -1.1d
 		}
 		{
 			dependencies: ["54737456D9BDC3E7"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ count: 4L, id: "50A2922931C41A6F", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 			]
-			x: -5.35d
-			y: 4.88d
+			x: -11.62d
+			y: -2.6d
 		}
 		{
 			dependencies: ["51ECE6885E79B867"]
@@ -45,8 +45,8 @@
 			tasks: [
 				{ id: "5F0CC141120D72D1", item: { count: 1, id: "productivebees:sturdy_bee_cage" }, type: "item" }
 			]
-			x: -9.1d
-			y: 3.27d
+			x: -14.62d
+			y: -4.2d
 		}
 		{
 			dependencies: ["51ECE6885E79B867"]
@@ -57,34 +57,8 @@
 			tasks: [
 				{ id: "10E8DC413AAD8291", item: { count: 1, id: "productivebees:nest_locator" }, type: "item" }
 			]
-			x: -7.6d
-			y: 3.27d
-		}
-		{
-			dependencies: ["51ECE6885E79B867"]
-			icon: { id: "productivebees:stone_nest" }
-			id: "7AD86E8C9760E28A"
-			rewards: [
-				{ id: "33E108E5C5904D90", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "156E1D9C8F2D5827", item: { components: { "ftbfiltersystem:filter": "or(item(productivebees:stone_nest)item(productivebees:sand_nest)item(productivebees:snow_nest)item(productivebees:gravel_nest)item(productivebees:coarse_dirt_nest)item(productivebees:sugar_cane_nest)item(productivebees:slimy_nest))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
-			]
-			x: -6.1d
-			y: 3.27d
-		}
-		{
-			dependencies: ["51ECE6885E79B867"]
-			icon: { id: "productivebees:glowstone_nest" }
-			id: "1ED87513AFB4D14D"
-			rewards: [
-				{ id: "139544BB87D38BE4", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "18CBBF15C5DD965A", item: { components: { "ftbfiltersystem:filter": "or(item(productivebees:nether_quartz_nest)item(productivebees:nether_gold_nest)item(productivebees:glowstone_nest)item(productivebees:soul_sand_nest)item(productivebees:nether_brick_nest)item(productivebees:end_stone_nest)item(productivebees:obsidian_nest))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
-			]
-			x: -7.6d
-			y: 1.97d
+			x: -13.12d
+			y: -4.2d
 		}
 		{
 			dependencies: ["51ECE6885E79B867"]
@@ -98,8 +72,8 @@
 			tasks: [
 				{ id: "596C7774D7CC05E4", item: { components: { "ftbfiltersystem:filter": "or(item(productivebees:advanced_oak_beehive)item(productivebees:advanced_birch_beehive)item(productivebees:advanced_spruce_beehive))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.1d
-			y: 3.27d
+			x: -10.12d
+			y: -4.2d
 		}
 		{
 			dependencies: ["5FE28A12B6F77041"]
@@ -111,8 +85,8 @@
 			tasks: [
 				{ id: "797A811F4243BB65", item: { components: { "ftbfiltersystem:filter": "or(item(productivebees:expansion_box_oak)item(productivebees:expansion_box_birch)item(productivebees:expansion_box_spruce))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -4.6d
-			y: 1.67d
+			x: -11.62d
+			y: -5.8d
 		}
 		{
 			dependencies: ["5FE28A12B6F77041"]
@@ -123,8 +97,8 @@
 			tasks: [
 				{ id: "3287955BF252477F", item: { count: 1, id: "productivebees:feeder" }, type: "item" }
 			]
-			x: -3.1d
-			y: 1.67d
+			x: -10.12d
+			y: -5.8d
 		}
 		{
 			dependencies: ["5FE28A12B6F77041"]
@@ -138,8 +112,8 @@
 			tasks: [
 				{ id: "78C14D75A30299CB", item: { count: 1, id: "productivebees:breeding_chamber" }, type: "item" }
 			]
-			x: -1.6d
-			y: 1.67d
+			x: -8.62d
+			y: -5.8d
 		}
 		{
 			dependencies: ["54737456D9BDC3E7"]
@@ -152,8 +126,8 @@
 			tasks: [
 				{ id: "17926AC839B1B471", item: { count: 1, id: "productivebees:centrifuge" }, type: "item" }
 			]
-			x: -0.85d
-			y: 3.38d
+			x: -7.12d
+			y: -4.1d
 		}
 		{
 			dependencies: ["51C5547291BD9EBE"]
@@ -164,8 +138,8 @@
 			tasks: [
 				{ count: 4L, id: "727204A811CC7A61", item: { count: 1, id: "productivebees:configurable_honeycomb" }, type: "item" }
 			]
-			x: 0.75d
-			y: 4.12d
+			x: -5.53d
+			y: -7.1d
 		}
 		{
 			dependencies: ["51C5547291BD9EBE"]
@@ -176,8 +150,8 @@
 			tasks: [
 				{ count: 4L, id: "519DBAAA5B10EEFC", item: { count: 1, id: "productivebees:wax" }, type: "item" }
 			]
-			x: 0.75d
-			y: 5.62d
+			x: -5.53d
+			y: -5.6d
 		}
 		{
 			dependencies: ["51C5547291BD9EBE"]
@@ -190,8 +164,8 @@
 			tasks: [
 				{ id: "5CFCFD29BEC63AD0", item: { count: 1, id: "productivebees:powered_centrifuge" }, type: "item" }
 			]
-			x: 0.75d
-			y: 1.12d
+			x: -5.53d
+			y: -2.6d
 		}
 		{
 			dependencies: ["5E604CBACF68730B"]
@@ -204,8 +178,8 @@
 			tasks: [
 				{ id: "11D99660EF8DBD56", item: { count: 1, id: "productivebees:heated_centrifuge" }, type: "item" }
 			]
-			x: 2.35d
-			y: 1.12d
+			x: -3.92d
+			y: -2.6d
 		}
 		{
 			dependencies: ["1E786303B8E81417"]
@@ -216,8 +190,8 @@
 			tasks: [
 				{ id: "30E30ECDB924DBD2", item: { count: 1, id: "productivebees:bottler" }, type: "item" }
 			]
-			x: 3.95d
-			y: -0.38d
+			x: -2.32d
+			y: -4.1d
 		}
 		{
 			dependencies: ["1E786303B8E81417"]
@@ -228,49 +202,21 @@
 			tasks: [
 				{ id: "768E5A35E380BBAB", item: { count: 1, id: "productivebees:honey_generator" }, type: "item" }
 			]
-			x: 3.95d
-			y: 1.12d
+			x: -2.32d
+			y: -2.6d
 		}
 		{
 			dependencies: ["1E786303B8E81417"]
 			id: "3553C1EFE9C91C93"
 			rewards: [
+				{ count: 8, id: "107B60655A7040AA", item: { count: 1, id: "productivebees:wax" }, type: "item" }
 				{ id: "56139CA44FDD40CF", type: "xp", xp: 100 }
 			]
 			tasks: [
 				{ id: "3B49B9130AC89B20", item: { count: 1, id: "productivebees:catcher" }, type: "item" }
 			]
-			x: 3.95d
-			y: 2.62d
-		}
-		{
-			dependencies: ["51C5547291BD9EBE"]
-			icon: { id: "productivelib:upgrade_productivity" }
-			id: "780D0531C67668C1"
-			rewards: [
-				{ id: "7D8EFE4B294BD6B8", type: "xp", xp: 100 }
-			]
-			tasks: [
-				{ id: "11AC198EB726EE99", item: { components: { "ftbfiltersystem:filter": "or(item(productivelib:upgrade_productivity)item(productivelib:upgrade_productivity_2)item(productivelib:upgrade_productivity_3)item(productivelib:upgrade_productivity_4))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
-			]
-			x: 0.75d
-			y: 7.12d
-		}
-		{
-			dependencies: ["780D0531C67668C1"]
-			icon: { id: "productivelib:upgrade_simulator" }
-			id: "38D9C0570C116FD7"
-			rewards: [
-				{ count: 8, id: "7A36AC876BB23940", item: { count: 1, id: "productivebees:wax" }, type: "item" }
-				{ id: "543830548A63F082", type: "xp", xp: 100 }
-			]
-			shape: "hexagon"
-			size: 1.3d
-			tasks: [
-				{ id: "19B0A72BFC20018A", item: { components: { "ftbfiltersystem:filter": "or(item(productivelib:upgrade_time)item(productivelib:upgrade_block)item(productivelib:upgrade_simulator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
-			]
-			x: 2.35d
-			y: 7.12d
+			x: -2.32d
+			y: -1.1d
 		}
 		{
 			dependencies: ["55A2503D4C79CF8A"]
@@ -283,8 +229,8 @@
 			tasks: [
 				{ id: "7B2BB4F9B05BBA84", item: { count: 1, id: "productivebees:gene_bottle" }, type: "item" }
 			]
-			x: -1.6d
-			y: -0.58d
+			x: -10.12d
+			y: -8.8d
 		}
 		{
 			dependencies: ["7BFA02A2A85B3F45"]
@@ -295,8 +241,8 @@
 			tasks: [
 				{ count: 2L, id: "3258F92ED098FC9C", item: { count: 1, id: "productivebees:gene" }, type: "item" }
 			]
-			x: -3.85d
-			y: -2.18d
+			x: -11.72d
+			y: -11.05d
 		}
 		{
 			dependencies: ["7BFA02A2A85B3F45"]
@@ -309,8 +255,8 @@
 			tasks: [
 				{ id: "73407EAEBE608BDA", item: { count: 1, id: "productivebees:gene_indexer" }, type: "item" }
 			]
-			x: -0.85d
-			y: -2.18d
+			x: -11.72d
+			y: -8.05d
 		}
 		{
 			dependencies: ["34539ECE680970D9"]
@@ -321,8 +267,8 @@
 			tasks: [
 				{ id: "790C818B68710270", item: { count: 1, id: "productivebees:incubator" }, type: "item" }
 			]
-			x: -2.35d
-			y: -3.78d
+			x: -13.32d
+			y: -9.55d
 		}
 		{
 			dependencies: ["34539ECE680970D9"]
@@ -333,8 +279,8 @@
 			tasks: [
 				{ id: "7DF30714FE9FB994", item: { count: 1, id: "productivebees:treat_on_a_stick" }, type: "item" }
 			]
-			x: -0.85d
-			y: -3.78d
+			x: -13.32d
+			y: -8.05d
 		}
 		{
 			dependencies: ["34539ECE680970D9"]
@@ -345,8 +291,8 @@
 			tasks: [
 				{ id: "5C7A28D4B59BD91A", item: { count: 1, id: "productivebees:bee_bomb" }, type: "item" }
 			]
-			x: 0.65d
-			y: -3.78d
+			x: -13.32d
+			y: -6.55d
 		}
 		{
 			dependencies: ["34539ECE680970D9"]
@@ -357,8 +303,8 @@
 			tasks: [
 				{ id: "3BF55189A2706702", item: { count: 1, id: "productivebees:inactive_dragon_egg" }, type: "item" }
 			]
-			x: -1.6d
-			y: -5.07d
+			x: -14.62d
+			y: -8.8d
 		}
 		{
 			dependencies: ["34539ECE680970D9"]
@@ -372,8 +318,8 @@
 			tasks: [
 				{ id: "73B796DA49A8179C", item: { count: 1, id: "productivebees:dragon_egg_hive" }, type: "item" }
 			]
-			x: -0.1d
-			y: -5.07d
+			x: -14.62d
+			y: -7.3d
 		}
 		{
 			dependencies: ["1E786303B8E81417"]
@@ -386,8 +332,8 @@
 			tasks: [
 				{ id: "5BDC0C87381A125D", item: { count: 1, id: "modularbees:modular_beehive_core" }, type: "item" }
 			]
-			x: 4.6d
-			y: -3.38d
+			x: -1.67d
+			y: -7.1d
 		}
 		{
 			dependencies: ["7FB3E3F605783336"]
@@ -398,8 +344,8 @@
 			tasks: [
 				{ count: 8L, id: "118BC8CB93968C9E", item: { count: 1, id: "modularbees:modular_beehive_part" }, type: "item" }
 			]
-			x: 6.2d
-			y: -5.62d
+			x: -0.07d
+			y: -9.35d
 		}
 		{
 			dependencies: ["711F8E1791DDB306"]
@@ -410,8 +356,8 @@
 			tasks: [
 				{ id: "144DB5581947AC31", item: { count: 1, id: "modularbees:modular_beehive_alveary" }, type: "item" }
 			]
-			x: 7.8d
-			y: -7.12d
+			x: 1.53d
+			y: -10.85d
 		}
 		{
 			dependencies: ["711F8E1791DDB306"]
@@ -422,8 +368,8 @@
 			tasks: [
 				{ id: "1C9BD2B91588DA07", item: { count: 1, id: "modularbees:modular_beehive_overclocker" }, type: "item" }
 			]
-			x: 7.8d
-			y: -5.62d
+			x: 1.53d
+			y: -9.35d
 		}
 		{
 			dependencies: ["711F8E1791DDB306"]
@@ -434,8 +380,8 @@
 			tasks: [
 				{ id: "7CA83BFE97219FA2", item: { count: 1, id: "modularbees:modular_treater" }, type: "item" }
 			]
-			x: 7.8d
-			y: -4.12d
+			x: 1.53d
+			y: -7.85d
 		}
 		{
 			dependencies: ["711F8E1791DDB306"]
@@ -446,8 +392,8 @@
 			tasks: [
 				{ id: "56A93CE110AF175A", item: { count: 1, id: "modularbees:modular_export" }, type: "item" }
 			]
-			x: 9.1d
-			y: -5.62d
+			x: 2.82d
+			y: -9.35d
 		}
 		{
 			dependencies: ["7FB3E3F605783336"]
@@ -459,8 +405,8 @@
 			tasks: [
 				{ id: "3F76B8DBDB3DB99F", item: { components: { "ftbfiltersystem:filter": "or(item(modularbees:royal_treat)item(modularbees:ender_treat)item(modularbees:soul_treat))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.2d
-			y: -2.62d
+			x: -0.07d
+			y: -6.35d
 		}
 		{
 			dependencies: ["7FB3E3F605783336"]
@@ -473,8 +419,8 @@
 			tasks: [
 				{ id: "3F449F0B8516FD50", item: { count: 1, id: "modularbees:modular_centrifuge_core" }, type: "item" }
 			]
-			x: 6.2d
-			y: -0.38d
+			x: -0.07d
+			y: -4.1d
 		}
 		{
 			dependencies: ["5E6F45EEEBE9D444"]
@@ -485,8 +431,8 @@
 			tasks: [
 				{ count: 8L, id: "76D9A94F919FF94F", item: { count: 1, id: "modularbees:modular_centrifuge_part" }, type: "item" }
 			]
-			x: 7.8d
-			y: -1.12d
+			x: 1.53d
+			y: -4.85d
 		}
 		{
 			dependencies: ["5E6F45EEEBE9D444"]
@@ -499,8 +445,2403 @@
 			tasks: [
 				{ id: "586CC93C8E067F38", item: { components: { "ftbfiltersystem:filter": "or(item(modularbees:electrode_copper)item(modularbees:electrode_iron)item(modularbees:electrode_gold)item(modularbees:electrode_netherite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.8d
-			y: 0.38d
+			x: 1.53d
+			y: -3.35d
+		}
+		{
+			dependencies: ["54737456D9BDC3E7"]
+			id: "1CD0BFC25947A32D"
+			rewards: [
+				{ id: "5B669A279148E31C", type: "xp", xp: 100 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5F1D7D1F3B54741E", item: { count: 1, id: "productivebees:stone_nest" }, type: "item" }
+			]
+			x: -5.62d
+			y: 0.4d
+		}
+		{
+			dependencies: ["1CD0BFC25947A32D"]
+			id: "59A4E22AB29BC473"
+			rewards: [
+				{ id: "760DA56C8B04103A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5C8A0244A6706E82", item: { count: 1, id: "productivebees:sand_nest" }, type: "item" }
+			]
+			x: -8.62d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1CD0BFC25947A32D"]
+			id: "56788FA7EAD353EB"
+			rewards: [
+				{ id: "76FA479DA2985354", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1685171CA28FB666", item: { count: 1, id: "productivebees:gravel_nest" }, type: "item" }
+			]
+			x: -7.12d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1CD0BFC25947A32D"]
+			id: "52312E8EF07ED8ED"
+			rewards: [
+				{ id: "1F448EA8230E9BED", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "55205DE61430E38E", item: { count: 1, id: "productivebees:coarse_dirt_nest" }, type: "item" }
+			]
+			x: -5.62d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1CD0BFC25947A32D"]
+			id: "1EDEC35D31E220C3"
+			rewards: [
+				{ id: "5A6DB4D82531816E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "171A0AEF6CE5D50F", item: { count: 1, id: "productivebees:sugar_cane_nest" }, type: "item" }
+			]
+			x: -9.38d
+			y: 3.3d
+		}
+		{
+			dependencies: ["1CD0BFC25947A32D"]
+			id: "5A7A3000B9363ED4"
+			rewards: [
+				{ id: "39B0F758F147942C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "55CE4CD3FEAB1D51", item: { count: 1, id: "productivebees:snow_nest" }, type: "item" }
+			]
+			x: -7.88d
+			y: 3.3d
+		}
+		{
+			dependencies: ["1CD0BFC25947A32D"]
+			id: "11AA6405A490991F"
+			rewards: [
+				{ id: "7725A89B114B567F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "52C078A9919F7688", item: { count: 1, id: "productivebees:slimy_nest" }, type: "item" }
+			]
+			x: -6.38d
+			y: 3.3d
+		}
+		{
+			dependencies: ["1CD0BFC25947A32D"]
+			icon: { id: "productivebees:oak_wood_nest" }
+			id: "7CD192ECFD6938EB"
+			rewards: [
+				{ id: "5C36C3FBBC4AEA78", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "58443F95679EF17E", item: { components: { "ftbfiltersystem:filter": "or(item(productivebees:oak_wood_nest)item(productivebees:birch_wood_nest)item(productivebees:spruce_wood_nest)item(productivebees:jungle_wood_nest)item(productivebees:dark_oak_wood_nest)item(productivebees:acacia_wood_nest)item(productivebees:cherry_wood_nest)item(productivebees:mangrove_wood_nest))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.88d
+			y: 3.3d
+		}
+		{
+			dependencies: ["1CD0BFC25947A32D"]
+			icon: { id: "productivebees:nether_quartz_nest" }
+			id: "19E9A05ADE2BE1D8"
+			rewards: [
+				{ id: "748ED056F677EC25", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3C00039EDB55B6A9", item: { components: { "ftbfiltersystem:filter": "or(item(productivebees:nether_quartz_nest)item(productivebees:nether_gold_nest)item(productivebees:glowstone_nest)item(productivebees:soul_sand_nest)item(productivebees:nether_brick_nest)item(productivebees:end_stone_nest)item(productivebees:obsidian_nest))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -2.62d
+			y: 2.0d
+		}
+		{
+			dependencies: ["19E9A05ADE2BE1D8"]
+			id: "1788BC82833C862C"
+			rewards: [
+				{ id: "1B089D03F5F09B31", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7AAB9089D4FF1DCF", item: { count: 1, id: "productivebees:honeycomb_ghostly" }, type: "item" }
+			]
+			x: -3.38d
+			y: 3.6d
+		}
+		{
+			dependencies: ["19E9A05ADE2BE1D8"]
+			id: "3C46283AA07B5438"
+			rewards: [
+				{ count: 8, id: "35D9C4697B2BF171", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "3679CC64A4655A13", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "3E6D6234F97DB88B", item: { count: 1, id: "productivebees:honeycomb_powdery" }, type: "item" }
+			]
+			x: -1.88d
+			y: 3.6d
+		}
+		{
+			dependencies: ["5FE28A12B6F77041"]
+			id: "573B6504C8C46260"
+			rewards: [
+				{ id: "183100B3E6C6BD93", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "34F6093C4C426035", item: { count: 1, id: "productivelib:upgrade_productivity" }, type: "item" }
+			]
+			x: -11.62d
+			y: 1.8d
+		}
+		{
+			dependencies: ["573B6504C8C46260"]
+			id: "1F80E3A2A574D279"
+			rewards: [
+				{ id: "1E847908C19F92A9", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7ACE71DD016599DC", item: { count: 1, id: "productivelib:upgrade_productivity_2" }, type: "item" }
+			]
+			x: -13.22d
+			y: 4.05d
+		}
+		{
+			dependencies: ["1F80E3A2A574D279"]
+			id: "574673BDB9FE9966"
+			rewards: [
+				{ id: "191A20120DF66701", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "39F85AB0826BB2B6", item: { count: 1, id: "productivelib:upgrade_productivity_3" }, type: "item" }
+			]
+			x: -14.82d
+			y: 4.05d
+		}
+		{
+			dependencies: ["574673BDB9FE9966"]
+			id: "5AF1B0EA47898DB6"
+			rewards: [
+				{ id: "732CA8E2111B16C9", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "756D73952DD0BA32", item: { count: 1, id: "productivelib:upgrade_productivity_4" }, type: "item" }
+			]
+			x: -16.43d
+			y: 4.05d
+		}
+		{
+			dependencies: ["573B6504C8C46260"]
+			id: "38289FC691977115"
+			rewards: [
+				{ id: "396192BC5EFB4C54", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7A7D689DF844EFEC", item: { count: 1, id: "productivelib:upgrade_time" }, type: "item" }
+			]
+			x: -13.22d
+			y: -0.45d
+		}
+		{
+			dependencies: ["573B6504C8C46260"]
+			id: "711D7D7BDD43AC0D"
+			rewards: [
+				{ id: "551B7E495F38670F", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5894568A07717E02", item: { count: 1, id: "productivelib:upgrade_block" }, type: "item" }
+			]
+			x: -13.22d
+			y: 1.05d
+		}
+		{
+			dependencies: ["573B6504C8C46260"]
+			id: "1B39EB31032E9969"
+			rewards: [
+				{ id: "144010F84A9C36CF", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "72EA392963F6EAD4", item: { count: 1, id: "productivelib:upgrade_simulator" }, type: "item" }
+			]
+			x: -13.22d
+			y: 2.55d
+		}
+		{
+			dependencies: ["573B6504C8C46260"]
+			id: "3FD83C992B4612B8"
+			rewards: [
+				{ count: 8, id: "3C141C1E3F0BB21A", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "57810ED1561F8E9C", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5021B21C75FB1E82", item: { count: 1, id: "productivelib:upgrade_entity_filter" }, type: "item" }
+			]
+			x: -14.53d
+			y: 1.05d
+		}
+		{
+			dependencies: ["19E9A05ADE2BE1D8"]
+			icon: { components: { "productivebees:bee_type": "productivebees:crystalline" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "57873C7BA65A7A1B"
+			rewards: [
+				{ id: "58DDA61EC1047D61", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5567D6D23EB24C22", item: { components: { "productivebees:bee_type": "productivebees:crystalline" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 1.88d
+			y: -1.0d
+		}
+		{
+			dependencies: ["57873C7BA65A7A1B"]
+			icon: { components: { "productivebees:bee_type": "productivebees:copper" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "70DFB338B27DC387"
+			rewards: [
+				{ id: "7FEA6DAA694F794F", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3D715496D091CB95", item: { components: { "productivebees:bee_type": "productivebees:copper" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.47d
+			y: -5.5d
+		}
+		{
+			dependencies: ["70DFB338B27DC387"]
+			icon: { components: { "productivebees:bee_type": "productivebees:bronze" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "10F464CF56A583F4"
+			rewards: [
+				{ id: "1BA5531AE1450D58", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5290C5026E82F8C1", item: { components: { "productivebees:bee_type": "productivebees:bronze" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 5.07d
+			y: -7.0d
+		}
+		{
+			dependencies: ["70DFB338B27DC387"]
+			icon: { components: { "productivebees:bee_type": "productivebees:brass" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7EB5DA815F7E9353"
+			rewards: [
+				{ id: "1AC4660E7ADB3D05", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "57D5678E1148248C", item: { components: { "productivebees:bee_type": "productivebees:brass" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 5.07d
+			y: -5.5d
+		}
+		{
+			dependencies: ["70DFB338B27DC387"]
+			icon: { components: { "productivebees:bee_type": "productivebees:constantan" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "56495AC4286B2856"
+			rewards: [
+				{ id: "31BFC34B07607EB3", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "13C028D4AEE79220", item: { components: { "productivebees:bee_type": "productivebees:constantan" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 5.07d
+			y: -4.0d
+		}
+		{
+			dependencies: ["70DFB338B27DC387"]
+			icon: { components: { "productivebees:bee_type": "productivebees:signalum" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5CB64121E6282B17"
+			rewards: [
+				{ id: "79FD39E9EEFFEACE", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1AD3ADBFD8293654", item: { components: { "productivebees:bee_type": "productivebees:signalum" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 6.38d
+			y: -6.25d
+		}
+		{
+			dependencies: ["70DFB338B27DC387"]
+			icon: { components: { "productivebees:bee_type": "productivebees:sky_bronze" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7370BFDD080F13C4"
+			rewards: [
+				{ id: "37B9EAC524DC4ECE", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3F523350495D8499", item: { components: { "productivebees:bee_type": "productivebees:sky_bronze" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 6.38d
+			y: -4.75d
+		}
+		{
+			dependencies: ["57873C7BA65A7A1B"]
+			icon: { components: { "productivebees:bee_type": "productivebees:tin" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "11A3683CE665D297"
+			rewards: [
+				{ id: "7A39FF7D3D7B831C", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7536A4C271E751EE", item: { components: { "productivebees:bee_type": "productivebees:tin" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.47d
+			y: 2.0d
+		}
+		{
+			dependencies: ["11A3683CE665D297"]
+			icon: { components: { "productivebees:bee_type": "productivebees:lumium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "558CA6A9A1DD9F29"
+			rewards: [
+				{ id: "7FCF76AA861572EF", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3E8D23C04BCB3135", item: { components: { "productivebees:bee_type": "productivebees:lumium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 5.07d
+			y: 2.0d
+		}
+		{
+			dependencies: ["57873C7BA65A7A1B"]
+			icon: { components: { "productivebees:bee_type": "productivebees:aluminum" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1C373D42602E3528"
+			rewards: [
+				{ id: "136296104B477578", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5894286C10BCDAE7", item: { components: { "productivebees:bee_type": "productivebees:aluminum" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.47d
+			y: -2.5d
+		}
+		{
+			dependencies: ["57873C7BA65A7A1B"]
+			icon: { components: { "productivebees:bee_type": "productivebees:iridium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "568070BAF09C8D36"
+			rewards: [
+				{ id: "5A1B0E7BF2604C06", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5FA66669AB4FDECD", item: { components: { "productivebees:bee_type": "productivebees:iridium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.47d
+			y: -1.0d
+		}
+		{
+			dependencies: ["57873C7BA65A7A1B"]
+			icon: { components: { "productivebees:bee_type": "productivebees:menril" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3DF04A84B3205CCB"
+			rewards: [
+				{ id: "1BD41D4A6824D44B", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "527DE6FF9301DAE0", item: { components: { "productivebees:bee_type": "productivebees:menril" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.47d
+			y: 0.5d
+		}
+		{
+			dependencies: ["57873C7BA65A7A1B"]
+			icon: { components: { "productivebees:bee_type": "productivebees:prosperity" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3B3628E242BABD88"
+			rewards: [
+				{ id: "599FA8DDD6A057B5", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3C862B7C95BFEECE", item: { components: { "productivebees:bee_type": "productivebees:prosperity" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.47d
+			y: 4.25d
+		}
+		{
+			dependencies: ["3B3628E242BABD88"]
+			icon: { components: { "productivebees:bee_type": "productivebees:inferium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3583CE9F6AC1F8A7"
+			rewards: [
+				{ id: "7688C6CF6DEC866B", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "36E914018A2CEA11", item: { components: { "productivebees:bee_type": "productivebees:inferium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 5.07d
+			y: 4.25d
+		}
+		{
+			dependencies: ["3583CE9F6AC1F8A7"]
+			icon: { components: { "productivebees:bee_type": "productivebees:prudentium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "35AC374AC92BF10B"
+			rewards: [
+				{ id: "39B6BEA68A5FC5C0", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1F0F6BB2687CA3A3", item: { components: { "productivebees:bee_type": "productivebees:prudentium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 6.68d
+			y: 4.25d
+		}
+		{
+			dependencies: ["35AC374AC92BF10B"]
+			icon: { components: { "productivebees:bee_type": "productivebees:tertium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3A11E27999E353A5"
+			rewards: [
+				{ id: "5F8390E6DC4B62B0", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "125831DC4909B09E", item: { components: { "productivebees:bee_type": "productivebees:tertium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 8.27d
+			y: 4.25d
+		}
+		{
+			dependencies: ["3A11E27999E353A5"]
+			icon: { components: { "productivebees:bee_type": "productivebees:imperium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "71847B171B3059D1"
+			rewards: [
+				{ id: "1E153A17BEF8F5D7", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "151771C69136593D", item: { components: { "productivebees:bee_type": "productivebees:imperium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 9.88d
+			y: 4.25d
+		}
+		{
+			dependencies: ["71847B171B3059D1"]
+			icon: { components: { "productivebees:bee_type": "productivebees:supremium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1C812AA81B293351"
+			rewards: [
+				{ id: "354D81EDCA7777D2", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7B50D3AB958FA665", item: { components: { "productivebees:bee_type": "productivebees:supremium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 11.48d
+			y: 4.25d
+		}
+		{
+			dependencies: ["1C812AA81B293351"]
+			icon: { components: { "productivebees:bee_type": "productivebees:insanium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1DA69ACBC80CBA76"
+			rewards: [
+				{ id: "30600EF5895D22DC", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "133A5CBFD8101A75", item: { components: { "productivebees:bee_type": "productivebees:insanium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.07d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1C812AA81B293351"]
+			icon: { components: { "productivebees:bee_type": "productivebees:awakened_supremium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "352877BA052117F4"
+			rewards: [
+				{ id: "189107B42A21A5EE", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3C0A72FCC182235E", item: { components: { "productivebees:bee_type": "productivebees:awakened_supremium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.07d
+			y: 5.0d
+		}
+		{
+			dependencies: ["57873C7BA65A7A1B"]
+			icon: { components: { "productivebees:bee_type": "productivebees:black_quartz" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7551801F03E9CEC5"
+			rewards: [
+				{ count: 4, id: "5778F9ED58FA2735", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "364EEA883373369E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "17E6F5B83194C90F", item: { components: { "productivebees:bee_type": "productivebees:black_quartz" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 4.78d
+			y: -1.0d
+		}
+		{
+			dependencies: ["19E9A05ADE2BE1D8"]
+			icon: { components: { "productivebees:bee_type": "productivebees:gold" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5092B823D53D1D89"
+			rewards: [
+				{ id: "1ACD0F90F1FCD457", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "7EDB7BF5FDDC382C", item: { components: { "productivebees:bee_type": "productivebees:gold" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -2.62d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5092B823D53D1D89"]
+			icon: { components: { "productivebees:bee_type": "productivebees:blazegold" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1EB57E5C4A7207CD"
+			rewards: [
+				{ id: "753F5F7D2827668D", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "56FB260423254245", item: { components: { "productivebees:bee_type": "productivebees:blazegold" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -4.12d
+			y: 7.35d
+		}
+		{
+			dependencies: ["5092B823D53D1D89"]
+			icon: { components: { "productivebees:bee_type": "productivebees:regalium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5F6A39A04119BB2A"
+			rewards: [
+				{ id: "5D7098EDE9266181", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "17768A83B25D5BDC", item: { components: { "productivebees:bee_type": "productivebees:regalium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -2.62d
+			y: 7.35d
+		}
+		{
+			dependencies: ["5092B823D53D1D89"]
+			icon: { components: { "productivebees:bee_type": "productivebees:tainted_gold" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "380BDF9D2AA51B06"
+			rewards: [
+				{ count: 4, id: "1FA405C1D5AE62D8", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "52D00E6FD2ED3970", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5EA42B31F4D5813E", item: { components: { "productivebees:bee_type": "productivebees:tainted_gold" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -1.12d
+			y: 7.35d
+		}
+		{
+			dependencies: ["19E9A05ADE2BE1D8"]
+			icon: { components: { "productivebees:bee_type": "productivebees:glowing" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "18369F10C543FCD7"
+			rewards: [
+				{ id: "15B149BFFEF2C9BE", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "7DC3D55D5985666C", item: { components: { "productivebees:bee_type": "productivebees:glowing" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.38d
+			y: 6.5d
+		}
+		{
+			dependencies: ["18369F10C543FCD7"]
+			icon: { components: { "productivebees:bee_type": "productivebees:redstone" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "74B6B6B04441F021"
+			rewards: [
+				{ id: "1DE7DD5DB4D7DD7C", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3B38EE54A9D5E497", item: { components: { "productivebees:bee_type": "productivebees:redstone" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.38d
+			y: 8.1d
+		}
+		{
+			dependencies: ["74B6B6B04441F021"]
+			icon: { components: { "productivebees:bee_type": "productivebees:lapis" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1C439E828D987DB3"
+			rewards: [
+				{ id: "769177610CE92074", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "71B3E357BBC54429", item: { components: { "productivebees:bee_type": "productivebees:lapis" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 1.12d
+			y: 9.7d
+		}
+		{
+			dependencies: ["74B6B6B04441F021"]
+			icon: { components: { "productivebees:bee_type": "productivebees:cinnabar" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "33BD0C288926B99B"
+			rewards: [
+				{ id: "54895AB3577E0AF2", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1522DABEB9BCB677", item: { components: { "productivebees:bee_type": "productivebees:cinnabar" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 2.62d
+			y: 9.7d
+		}
+		{
+			dependencies: ["74B6B6B04441F021"]
+			icon: { components: { "productivebees:bee_type": "productivebees:redstone_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "573B51C7B4625F8B"
+			rewards: [
+				{ id: "36B00CC46337AF1D", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "13E37AFA67F31BCD", item: { components: { "productivebees:bee_type": "productivebees:redstone_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 4.12d
+			y: 9.7d
+		}
+		{
+			dependencies: ["74B6B6B04441F021"]
+			icon: { components: { "productivebees:bee_type": "productivebees:redstone_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "532EEBAB37F2BF33"
+			rewards: [
+				{ id: "3E3629D0523B30B5", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1BFE13F4BD27C81A", item: { components: { "productivebees:bee_type": "productivebees:redstone_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 2.62d
+			y: 11.0d
+		}
+		{
+			dependencies: ["74B6B6B04441F021"]
+			icon: { components: { "productivebees:bee_type": "productivebees:energetic_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3BCFFB773259B092"
+			rewards: [
+				{ id: "13D32CA3166E229A", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1F181C3EA5DBBF44", item: { components: { "productivebees:bee_type": "productivebees:energetic_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 5.62d
+			y: 9.7d
+		}
+		{
+			dependencies: ["3BCFFB773259B092"]
+			icon: { components: { "productivebees:bee_type": "productivebees:vibrant_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "194144EAFFADB299"
+			rewards: [
+				{ count: 4, id: "5B3C11F79CB8FC28", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "785DCB4603A77230", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3CC61F9B520ACF44", item: { components: { "productivebees:bee_type": "productivebees:vibrant_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 5.62d
+			y: 11.3d
+		}
+		{
+			dependencies: ["19E9A05ADE2BE1D8"]
+			icon: { components: { "productivebees:bee_type": "productivebees:magmatic" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "57FAE59A902EFC34"
+			rewards: [
+				{ id: "309FD2BF184E1A44", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "7AB45F6FAB60DE48", item: { components: { "productivebees:bee_type": "productivebees:magmatic" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -2.62d
+			y: 10.25d
+		}
+		{
+			dependencies: ["57FAE59A902EFC34"]
+			icon: { components: { "productivebees:bee_type": "productivebees:coal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1F615A9DF0A88215"
+			rewards: [
+				{ id: "7784A45135AC250E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3D9EF62804FF1F9D", item: { components: { "productivebees:bee_type": "productivebees:coal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -10.88d
+			y: 11.85d
+		}
+		{
+			dependencies: ["1F615A9DF0A88215"]
+			icon: { components: { "productivebees:bee_type": "productivebees:sulfur" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3C51334E116EA03C"
+			rewards: [
+				{ id: "39BF3DBD4C848D1F", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "37B56ADDB373BF2D", item: { components: { "productivebees:bee_type": "productivebees:sulfur" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -14.62d
+			y: 13.45d
+		}
+		{
+			dependencies: ["3C51334E116EA03C"]
+			icon: { components: { "productivebees:bee_type": "productivebees:monazite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "37E352D1FFD7D524"
+			rewards: [
+				{ id: "1D1A58111F1E0569", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7FE5E01048972E25", item: { components: { "productivebees:bee_type": "productivebees:monazite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -14.62d
+			y: 15.05d
+		}
+		{
+			dependencies: ["1F615A9DF0A88215"]
+			icon: { components: { "productivebees:bee_type": "productivebees:niter" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7B5444E9526A3301"
+			rewards: [
+				{ id: "7AA82D430C4998B6", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7B1A51BC1D1A3CE6", item: { components: { "productivebees:bee_type": "productivebees:niter" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -13.12d
+			y: 13.45d
+		}
+		{
+			dependencies: ["1F615A9DF0A88215"]
+			icon: { components: { "productivebees:bee_type": "productivebees:tungsten" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "12AA5613321FA5B3"
+			rewards: [
+				{ id: "186552D97118DA56", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1762FADBEAA38D59", item: { components: { "productivebees:bee_type": "productivebees:tungsten" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -11.62d
+			y: 13.45d
+		}
+		{
+			dependencies: ["1F615A9DF0A88215"]
+			icon: { components: { "productivebees:bee_type": "productivebees:graphite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "74FB0BA5BA0BD761"
+			rewards: [
+				{ id: "5C2F807098286A77", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3FB2223D68D21FA1", item: { components: { "productivebees:bee_type": "productivebees:graphite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -10.12d
+			y: 13.45d
+		}
+		{
+			dependencies: ["1F615A9DF0A88215"]
+			icon: { components: { "productivebees:bee_type": "productivebees:hop_graphite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "358CB7C9FDF05784"
+			rewards: [
+				{ id: "50B9290A90D8DC5D", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "76C7EECE0CEC8EDC", item: { components: { "productivebees:bee_type": "productivebees:hop_graphite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -11.62d
+			y: 14.75d
+		}
+		{
+			dependencies: ["1F615A9DF0A88215"]
+			icon: { components: { "productivebees:bee_type": "productivebees:amaramber" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3CCD95CD704D4A86"
+			rewards: [
+				{ id: "72784D0041E4D116", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "70F6DE3E010FFD0F", item: { components: { "productivebees:bee_type": "productivebees:amaramber" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -7.88d
+			y: 13.45d
+		}
+		{
+			dependencies: ["3CCD95CD704D4A86"]
+			icon: { components: { "productivebees:bee_type": "productivebees:thermal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "30037A5D10C47847"
+			rewards: [
+				{ id: "552567D14261A2D5", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "76EC8F5158F52489", item: { components: { "productivebees:bee_type": "productivebees:thermal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -8.62d
+			y: 15.05d
+		}
+		{
+			dependencies: ["3CCD95CD704D4A86"]
+			icon: { components: { "productivebees:bee_type": "productivebees:deepsilver" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "12D0366404D812A8"
+			rewards: [
+				{ id: "12362CC0757E08BC", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1030B669461A0DFA", item: { components: { "productivebees:bee_type": "productivebees:deepsilver" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -7.12d
+			y: 15.05d
+		}
+		{
+			dependencies: ["57FAE59A902EFC34"]
+			icon: { components: { "productivebees:bee_type": "productivebees:lava" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1AA7F232479A0402"
+			rewards: [
+				{ id: "7B7A1273271CB093", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "112BE2877996499B", item: { components: { "productivebees:bee_type": "productivebees:lava" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 0.38d
+			y: 11.85d
+		}
+		{
+			dependencies: ["1AA7F232479A0402"]
+			icon: { components: { "productivebees:bee_type": "productivebees:obsidian" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5163DF333D9739F9"
+			rewards: [
+				{ id: "5435F80D7F8E4A95", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7437FE751FA6F9CC", item: { components: { "productivebees:bee_type": "productivebees:obsidian" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -2.62d
+			y: 13.45d
+		}
+		{
+			dependencies: ["5163DF333D9739F9"]
+			icon: { components: { "productivebees:bee_type": "productivebees:malarite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7DA4C11DE903E946"
+			rewards: [
+				{ id: "12B9BA6E5279475E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "306DB31AFEA189F8", item: { components: { "productivebees:bee_type": "productivebees:malarite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -4.12d
+			y: 15.05d
+		}
+		{
+			dependencies: ["5163DF333D9739F9"]
+			icon: { components: { "productivebees:bee_type": "productivebees:dark_steel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5520AE802241EFE5"
+			rewards: [
+				{ id: "51C43846C68FB34F", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "548CB85D4C10F06A", item: { components: { "productivebees:bee_type": "productivebees:dark_steel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -1.12d
+			y: 15.05d
+		}
+		{
+			dependencies: ["5520AE802241EFE5"]
+			icon: { components: { "productivebees:bee_type": "productivebees:end_steel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "18EB98821BFB5D74"
+			rewards: [
+				{ id: "3D21C480EDBC175E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "57ACA44FE1F8D037", item: { components: { "productivebees:bee_type": "productivebees:end_steel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -1.12d
+			y: 16.65d
+		}
+		{
+			dependencies: ["5163DF333D9739F9"]
+			icon: { components: { "productivebees:bee_type": "productivebees:flux" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7F8C3294764AA8FA"
+			rewards: [
+				{ id: "533B93CDBC535AD2", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "19068F113F8A9CD4", item: { components: { "productivebees:bee_type": "productivebees:flux" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -2.62d
+			y: 15.05d
+		}
+		{
+			dependencies: ["1AA7F232479A0402"]
+			icon: { components: { "productivebees:bee_type": "productivebees:starcore" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3B5A82738DE7C786"
+			rewards: [
+				{ id: "74A2FA863100BED1", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "502A3DDE1E305DF8", item: { components: { "productivebees:bee_type": "productivebees:starcore" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 0.38d
+			y: 13.45d
+		}
+		{
+			dependencies: ["1AA7F232479A0402"]
+			icon: { components: { "productivebees:bee_type": "productivebees:strange_matter" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5B4BD968DAEF5DBA"
+			rewards: [
+				{ id: "10437C15C149521D", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "70175FF6E2285464", item: { components: { "productivebees:bee_type": "productivebees:strange_matter" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 4.88d
+			y: 13.45d
+		}
+		{
+			dependencies: ["5B4BD968DAEF5DBA"]
+			icon: { components: { "productivebees:bee_type": "productivebees:prometheum" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "52C9A5FFFCAFCE51"
+			rewards: [
+				{ id: "11EF3A18BC117031", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7067F08D4826BC15", item: { components: { "productivebees:bee_type": "productivebees:prometheum" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 4.88d
+			y: 15.05d
+		}
+		{
+			dependencies: ["1AA7F232479A0402"]
+			icon: { components: { "productivebees:bee_type": "productivebees:sheol_fire" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7F5B43FB5574487A"
+			rewards: [
+				{ id: "71833181DFF84BCB", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5ABB63BE954FF851", item: { components: { "productivebees:bee_type": "productivebees:sheol_fire" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 1.88d
+			y: 13.45d
+		}
+		{
+			dependencies: ["1AA7F232479A0402"]
+			icon: { components: { "productivebees:bee_type": "productivebees:sulfuric_acid" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "716FF8343D11F838"
+			rewards: [
+				{ id: "7882CF5CE0CAC496", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "784D4D3CE1CCEB0B", item: { components: { "productivebees:bee_type": "productivebees:sulfuric_acid" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.38d
+			y: 13.45d
+		}
+		{
+			dependencies: ["57FAE59A902EFC34"]
+			icon: { components: { "productivebees:bee_type": "productivebees:blazing" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "512CF10386BCFF62"
+			rewards: [
+				{ id: "540344A296672DC2", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "77A9D1C25A40DF9B", item: { components: { "productivebees:bee_type": "productivebees:blazing" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 7.88d
+			y: 11.85d
+		}
+		{
+			dependencies: ["512CF10386BCFF62"]
+			icon: { components: { "productivebees:bee_type": "productivebees:infinity" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "709518869EB9AB70"
+			rewards: [
+				{ id: "53522AFC6ABE32CF", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "30F71FB140065CCD", item: { components: { "productivebees:bee_type": "productivebees:infinity" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 6.38d
+			y: 13.45d
+		}
+		{
+			dependencies: ["512CF10386BCFF62"]
+			icon: { components: { "productivebees:bee_type": "productivebees:crimson_iron" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3A392CAF6C8BDBBF"
+			rewards: [
+				{ id: "733E32579D6B1EA7", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "599A78C57597DD56", item: { components: { "productivebees:bee_type": "productivebees:crimson_iron" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 9.38d
+			y: 13.45d
+		}
+		{
+			dependencies: ["3A392CAF6C8BDBBF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:azure_silver" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1821BDBB3C8108BE"
+			rewards: [
+				{ id: "173675605A1FE5C1", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "113083A6D976DEBC", item: { components: { "productivebees:bee_type": "productivebees:azure_silver" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 9.38d
+			y: 15.05d
+		}
+		{
+			dependencies: ["512CF10386BCFF62"]
+			icon: { components: { "productivebees:bee_type": "productivebees:benitoite_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "72128D7FA776F4FD"
+			rewards: [
+				{ id: "3B83F57BC58C51F8", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "381C9428CA07D01A", item: { components: { "productivebees:bee_type": "productivebees:benitoite_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 7.88d
+			y: 13.45d
+		}
+		{
+			dependencies: ["57FAE59A902EFC34"]
+			icon: { components: { "productivebees:bee_type": "productivebees:breeze" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "314EAB1B4617F961"
+			rewards: [
+				{ count: 4, id: "71C4D1909058211E", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "7FF0D38E56ED669F", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5402474437B3CE8C", item: { components: { "productivebees:bee_type": "productivebees:breeze" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -5.62d
+			y: 11.85d
+		}
+		{
+			dependencies: ["19E9A05ADE2BE1D8"]
+			icon: { components: { "productivebees:bee_type": "productivebees:slimy" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "346B38EBFCDC2262"
+			rewards: [
+				{ id: "10719E48B3D3B90E", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "521DA52B20486CDC", item: { components: { "productivebees:bee_type": "productivebees:slimy" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -10.12d
+			y: 6.5d
+		}
+		{
+			dependencies: ["346B38EBFCDC2262"]
+			icon: { components: { "productivebees:bee_type": "productivebees:pink_slimy" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "758F23D5D4DD69CC"
+			rewards: [
+				{ id: "7AC00893110C659B", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1CF1BE345EB189E5", item: { components: { "productivebees:bee_type": "productivebees:pink_slimy" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -14.62d
+			y: 8.1d
+		}
+		{
+			dependencies: ["758F23D5D4DD69CC"]
+			icon: { components: { "productivebees:bee_type": "productivebees:ether_gas" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3AE8FA9F8CF157AD"
+			rewards: [
+				{ id: "3FC837A0BE6A2212", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1C1B364236540BCE", item: { components: { "productivebees:bee_type": "productivebees:ether_gas" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -14.62d
+			y: 9.7d
+		}
+		{
+			dependencies: ["346B38EBFCDC2262"]
+			icon: { components: { "productivebees:bee_type": "productivebees:salty" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "34888770E160CF52"
+			rewards: [
+				{ id: "373D64717B03C50C", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1EE3E19716357707", item: { components: { "productivebees:bee_type": "productivebees:salty" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -12.38d
+			y: 8.1d
+		}
+		{
+			dependencies: ["346B38EBFCDC2262"]
+			icon: { components: { "productivebees:bee_type": "productivebees:frosty" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7E63910988EC0C2C"
+			rewards: [
+				{ id: "3CD9B259F8A02AFA", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1070E38682EBB5F0", item: { components: { "productivebees:bee_type": "productivebees:frosty" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -6.38d
+			y: 8.1d
+		}
+		{
+			dependencies: ["7E63910988EC0C2C"]
+			icon: { components: { "productivebees:bee_type": "productivebees:froststeel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1661943AC4DD327D"
+			rewards: [
+				{ id: "7142967847D75E19", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1CAB7BBB54B6C9B9", item: { components: { "productivebees:bee_type": "productivebees:froststeel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -7.12d
+			y: 9.7d
+		}
+		{
+			dependencies: ["7E63910988EC0C2C"]
+			icon: { components: { "productivebees:bee_type": "productivebees:glacite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1C79CFC75EA55685"
+			rewards: [
+				{ id: "794848CB52CF1B5D", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "337229FC046F321E", item: { components: { "productivebees:bee_type": "productivebees:glacite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -5.62d
+			y: 9.7d
+		}
+		{
+			dependencies: ["346B38EBFCDC2262"]
+			icon: { components: { "productivebees:bee_type": "productivebees:tea" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "130CA7398B007CC1"
+			rewards: [
+				{ id: "5B873925A278A4F7", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "178BC118156B833E", item: { components: { "productivebees:bee_type": "productivebees:tea" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -10.88d
+			y: 8.1d
+		}
+		{
+			dependencies: ["346B38EBFCDC2262"]
+			icon: { components: { "productivebees:bee_type": "productivebees:sculk" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "330FE9AC7D30D4AF"
+			rewards: [
+				{ id: "11C3C576514E9AC0", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "39D079367217F26E", item: { components: { "productivebees:bee_type": "productivebees:sculk" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -9.38d
+			y: 8.1d
+		}
+		{
+			dependencies: ["346B38EBFCDC2262"]
+			icon: { components: { "productivebees:bee_type": "productivebees:prismarine" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1076CF7B273CEBB2"
+			rewards: [
+				{ id: "5CA9104E1326EE5B", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3C42C1DAD6A6FA73", item: { components: { "productivebees:bee_type": "productivebees:prismarine" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -13.12d
+			y: 9.4d
+		}
+		{
+			dependencies: ["346B38EBFCDC2262"]
+			icon: { components: { "productivebees:bee_type": "productivebees:plastic" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "13F602C258D184DD"
+			rewards: [
+				{ id: "733F60AAC4A6F22A", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "355BE886F1672D06", item: { components: { "productivebees:bee_type": "productivebees:plastic" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -11.62d
+			y: 9.4d
+		}
+		{
+			dependencies: ["346B38EBFCDC2262"]
+			icon: { components: { "productivebees:bee_type": "productivebees:silky" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "793CE8561AD35B3C"
+			rewards: [
+				{ id: "112392C8D420EEAD", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "51E99B96637F1166", item: { components: { "productivebees:bee_type": "productivebees:silky" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -10.12d
+			y: 9.4d
+		}
+		{
+			dependencies: ["346B38EBFCDC2262"]
+			icon: { components: { "productivebees:bee_type": "productivebees:silicon" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3646CFBE1F7B2DFE"
+			rewards: [
+				{ count: 4, id: "5813BBE545FB122F", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "755657AB3BBDC08B", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5BAB341ADBC7827F", item: { components: { "productivebees:bee_type": "productivebees:silicon" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -8.62d
+			y: 9.4d
+		}
+		{
+			dependencies: ["19E9A05ADE2BE1D8"]
+			icon: { components: { "productivebees:bee_type": "productivebees:ender" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3FF32988F07095F2"
+			rewards: [
+				{ id: "54755A026247D4E8", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "36A73CFF618123F5", item: { components: { "productivebees:bee_type": "productivebees:ender" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 11.62d
+			y: 10.25d
+		}
+		{
+			dependencies: ["3FF32988F07095F2"]
+			icon: { components: { "productivebees:bee_type": "productivebees:spacial" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7336A82E59F95928"
+			rewards: [
+				{ id: "38FE05787A242182", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5ECB367B9139021C", item: { components: { "productivebees:bee_type": "productivebees:spacial" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.23d
+			y: 7.25d
+		}
+		{
+			dependencies: ["7336A82E59F95928"]
+			icon: { components: { "productivebees:bee_type": "productivebees:sky_steel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1CE97A342AA31267"
+			rewards: [
+				{ id: "52E295872F8EA61E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5912F75EE9214D9C", item: { components: { "productivebees:bee_type": "productivebees:sky_steel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 14.82d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7336A82E59F95928"]
+			icon: { components: { "productivebees:bee_type": "productivebees:fluix" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "54169F19EE09629C"
+			rewards: [
+				{ id: "112DFC89B509A21B", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "501A2F39D818BADE", item: { components: { "productivebees:bee_type": "productivebees:fluix" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 14.82d
+			y: 8.0d
+		}
+		{
+			dependencies: ["54169F19EE09629C"]
+			icon: { components: { "productivebees:bee_type": "productivebees:entro" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3A379D2A2FEB7B22"
+			rewards: [
+				{ id: "7EA2D2A7CB4C14F1", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "320A6268CC02F38F", item: { components: { "productivebees:bee_type": "productivebees:entro" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 16.43d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3FF32988F07095F2"]
+			icon: { components: { "productivebees:bee_type": "productivebees:platinum" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5785F662BB6DD6CC"
+			rewards: [
+				{ id: "57C95E7E2880A90D", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "110DB8761107370B", item: { components: { "productivebees:bee_type": "productivebees:platinum" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.23d
+			y: 12.5d
+		}
+		{
+			dependencies: ["5785F662BB6DD6CC"]
+			icon: { components: { "productivebees:bee_type": "productivebees:enderium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "323CFF8D9D262B3B"
+			rewards: [
+				{ id: "3B0B86D6DFAB647B", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "16D5E56A635A36BA", item: { components: { "productivebees:bee_type": "productivebees:enderium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 14.82d
+			y: 11.0d
+		}
+		{
+			dependencies: ["5785F662BB6DD6CC"]
+			icon: { components: { "productivebees:bee_type": "productivebees:fluxite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "53289FD3E1D7402E"
+			rewards: [
+				{ id: "3D4539AE627ECA27", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7B228AA61F82D5C4", item: { components: { "productivebees:bee_type": "productivebees:fluxite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 14.82d
+			y: 14.0d
+		}
+		{
+			dependencies: ["53289FD3E1D7402E"]
+			icon: { components: { "productivebees:bee_type": "productivebees:energite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7A1F14752AFD42CA"
+			rewards: [
+				{ id: "1CFE5FAF3CF3625D", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "70D38D14145E792A", item: { components: { "productivebees:bee_type": "productivebees:energite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 16.43d
+			y: 14.0d
+		}
+		{
+			dependencies: ["5785F662BB6DD6CC"]
+			icon: { components: { "productivebees:bee_type": "productivebees:duratium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5D070F8B7AB99F8D"
+			rewards: [
+				{ id: "336D5A6C8CE9DBC1", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1027A3225064C1C9", item: { components: { "productivebees:bee_type": "productivebees:duratium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 14.82d
+			y: 12.5d
+		}
+		{
+			dependencies: ["3FF32988F07095F2"]
+			icon: { components: { "productivebees:bee_type": "productivebees:pulsating_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7CF50EA41E72E4AE"
+			rewards: [
+				{ count: 4, id: "1CE1FD346626B052", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "3833A19845841800", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5A9570AAA1A0E106", item: { components: { "productivebees:bee_type": "productivebees:pulsating_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.23d
+			y: 9.5d
+		}
+		{
+			dependencies: ["19E9A05ADE2BE1D8"]
+			icon: { components: { "productivebees:bee_type": "productivebees:draconic" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3AAED9E963865BB0"
+			rewards: [
+				{ id: "323E4E4B189EFFD0", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "789A274F490EB619", item: { components: { "productivebees:bee_type": "productivebees:draconic" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 9.38d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3AAED9E963865BB0"]
+			icon: { components: { "productivebees:bee_type": "productivebees:draconium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "38BF19A421353C6A"
+			rewards: [
+				{ id: "7788A0FD809798AA", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1BD908DFD49B7ECB", item: { components: { "productivebees:bee_type": "productivebees:draconium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 11.62d
+			y: -1.1d
+		}
+		{
+			dependencies: ["38BF19A421353C6A"]
+			icon: { components: { "productivebees:bee_type": "productivebees:awakened" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3DEC2A3ADA55B34C"
+			rewards: [
+				{ id: "54A8831C1944BB01", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7F44F50D955EB4C6", item: { components: { "productivebees:bee_type": "productivebees:awakened" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 11.62d
+			y: -2.7d
+		}
+		{
+			dependencies: ["3DEC2A3ADA55B34C"]
+			icon: { components: { "productivebees:bee_type": "productivebees:chaos" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "138FEED8A789247D"
+			rewards: [
+				{ id: "35CFFB512041970E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "77682BF169D96FB0", item: { components: { "productivebees:bee_type": "productivebees:chaos" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 11.62d
+			y: -4.3d
+		}
+		{
+			dependencies: ["3AAED9E963865BB0"]
+			icon: { components: { "productivebees:bee_type": "productivebees:fire_dragonsteel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "373F7D74CDD00BC2"
+			rewards: [
+				{ id: "13FA42ADA89D8293", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1F40D6D9CA00CBFB", item: { components: { "productivebees:bee_type": "productivebees:fire_dragonsteel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 7.12d
+			y: -1.1d
+		}
+		{
+			dependencies: ["3AAED9E963865BB0"]
+			icon: { components: { "productivebees:bee_type": "productivebees:ice_dragonsteel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "12DB98196E4567FE"
+			rewards: [
+				{ id: "1E420A56015B1F1E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7DC6608CED780245", item: { components: { "productivebees:bee_type": "productivebees:ice_dragonsteel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 8.62d
+			y: -1.1d
+		}
+		{
+			dependencies: ["3AAED9E963865BB0"]
+			icon: { components: { "productivebees:bee_type": "productivebees:lightning_dragonsteel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7D0082EF7F90DF1C"
+			rewards: [
+				{ id: "33A1F401AC88709E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1D77DE1C5BA8375B", item: { components: { "productivebees:bee_type": "productivebees:lightning_dragonsteel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 10.12d
+			y: -1.1d
+		}
+		{
+			dependencies: ["3AAED9E963865BB0"]
+			icon: { components: { "productivebees:bee_type": "productivebees:anglesite_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7D16C70921E1A1F5"
+			rewards: [
+				{ count: 4, id: "787EC6514FF60CDF", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "596DABA5908E99DD", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1FB33E0BFFD60183", item: { components: { "productivebees:bee_type": "productivebees:anglesite_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 8.62d
+			y: -2.4d
+		}
+		{
+			dependencies: ["57873C7BA65A7A1B"]
+			icon: { components: { "productivebees:bee_type": "productivebees:iron" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3EE8F4AB343CEE54"
+			rewards: [
+				{ id: "76025EC37017D1D2", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "1ADABC366ECB8E76", item: { components: { "productivebees:bee_type": "productivebees:iron" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 4.12d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:lead" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "73657E96BC83F5E9"
+			rewards: [
+				{ id: "3CC27B0CC3B9EB3F", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7852ED26B33D5BEA", item: { components: { "productivebees:bee_type": "productivebees:lead" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -7.12d
+			y: -13.1d
+		}
+		{
+			dependencies: ["73657E96BC83F5E9"]
+			icon: { components: { "productivebees:bee_type": "productivebees:antimony" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7D01A113C65D276B"
+			rewards: [
+				{ id: "3815D0DC5D1ABA58", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1CDC71B375C8907A", item: { components: { "productivebees:bee_type": "productivebees:antimony" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -7.12d
+			y: -14.7d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:silver" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "38350CDAD9D8A7CD"
+			rewards: [
+				{ id: "5A49A3382137CFE5", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "58C7BE4A2AD1A31C", item: { components: { "productivebees:bee_type": "productivebees:silver" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -4.88d
+			y: -13.1d
+		}
+		{
+			dependencies: ["38350CDAD9D8A7CD"]
+			icon: { components: { "productivebees:bee_type": "productivebees:electrum" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "10951B497F44A9F3"
+			rewards: [
+				{ id: "1347DFA94DDCEAB2", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3C25C439B621F42D", item: { components: { "productivebees:bee_type": "productivebees:electrum" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -5.62d
+			y: -14.7d
+		}
+		{
+			dependencies: ["38350CDAD9D8A7CD"]
+			icon: { components: { "productivebees:bee_type": "productivebees:iesnium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "58F3BBEE83EE6BD2"
+			rewards: [
+				{ id: "5560756EE8A23256", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7B20B5DA96B6F11D", item: { components: { "productivebees:bee_type": "productivebees:iesnium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -4.12d
+			y: -14.7d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:nickel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3011331D1121B1CA"
+			rewards: [
+				{ id: "7219EE665B7AFC92", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "772E5756E63B863E", item: { components: { "productivebees:bee_type": "productivebees:nickel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -1.88d
+			y: -13.1d
+		}
+		{
+			dependencies: ["3011331D1121B1CA"]
+			icon: { components: { "productivebees:bee_type": "productivebees:invar" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5B893D9953D80D6A"
+			rewards: [
+				{ id: "3A69FE14F626021C", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "551BA243B99783BE", item: { components: { "productivebees:bee_type": "productivebees:invar" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -2.62d
+			y: -14.7d
+		}
+		{
+			dependencies: ["3011331D1121B1CA"]
+			icon: { components: { "productivebees:bee_type": "productivebees:adamant" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "583C07DDC24398AE"
+			rewards: [
+				{ id: "7714F9EC5205D0E6", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7BC3C67A108BBA8E", item: { components: { "productivebees:bee_type": "productivebees:adamant" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -1.12d
+			y: -14.7d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:zinc" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "779D805127A19511"
+			rewards: [
+				{ id: "56837D76D112A9A9", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7F3AABEB1209FCEB", item: { components: { "productivebees:bee_type": "productivebees:zinc" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 0.38d
+			y: -13.1d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:osmium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "765BCF10547D66BE"
+			rewards: [
+				{ id: "592740062781635B", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5018B2EF8F8764F4", item: { components: { "productivebees:bee_type": "productivebees:osmium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 7.88d
+			y: -13.1d
+		}
+		{
+			dependencies: ["765BCF10547D66BE"]
+			icon: { components: { "productivebees:bee_type": "productivebees:refined_glowstone" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "32FADB3542E11C45"
+			rewards: [
+				{ id: "78B5B2707F609336", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3679B39F828B78C8", item: { components: { "productivebees:bee_type": "productivebees:refined_glowstone" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 6.38d
+			y: -14.7d
+		}
+		{
+			dependencies: ["765BCF10547D66BE"]
+			icon: { components: { "productivebees:bee_type": "productivebees:refined_obsidian" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "35CAE1A5BD77E3E2"
+			rewards: [
+				{ id: "726DFDED832FC1C8", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "52DB4800FA6009E4", item: { components: { "productivebees:bee_type": "productivebees:refined_obsidian" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 7.88d
+			y: -14.7d
+		}
+		{
+			dependencies: ["765BCF10547D66BE"]
+			icon: { components: { "productivebees:bee_type": "productivebees:sky_osmium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7E92AB53364791B4"
+			rewards: [
+				{ id: "12EE623F03702AA7", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "12BB12DBB12FBCBF", item: { components: { "productivebees:bee_type": "productivebees:sky_osmium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 9.38d
+			y: -14.7d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:uraninite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1A5DC78C60900CD6"
+			rewards: [
+				{ id: "7D957C9169EA9EE2", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "589EFD5690E6AFB0", item: { components: { "productivebees:bee_type": "productivebees:uraninite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 1.88d
+			y: -13.1d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:radioactive" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7F819F3C7B9217B1"
+			rewards: [
+				{ id: "5ECAFBDCD79FB7DF", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "325B0F646DF95AFF", item: { components: { "productivebees:bee_type": "productivebees:radioactive" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 12.38d
+			y: -13.1d
+		}
+		{
+			dependencies: ["7F819F3C7B9217B1"]
+			icon: { components: { "productivebees:bee_type": "productivebees:uranite_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "53A5ECDD3CA6C47F"
+			rewards: [
+				{ id: "5DD40FB2DCE66C86", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3D370155A5EDC65A", item: { components: { "productivebees:bee_type": "productivebees:uranite_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 10.88d
+			y: -14.7d
+		}
+		{
+			dependencies: ["7F819F3C7B9217B1"]
+			icon: { components: { "productivebees:bee_type": "productivebees:cyanite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "10B433B5A4728710"
+			rewards: [
+				{ id: "7F157AD76F347D18", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "726C81B5D2694CF6", item: { components: { "productivebees:bee_type": "productivebees:cyanite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.12d
+			y: -14.7d
+		}
+		{
+			dependencies: ["10B433B5A4728710"]
+			icon: { components: { "productivebees:bee_type": "productivebees:blutonium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5582D17AC26BDBEF"
+			rewards: [
+				{ id: "1C4D8E807C8381F6", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "546841BA5348CEB6", item: { components: { "productivebees:bee_type": "productivebees:blutonium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.12d
+			y: -16.3d
+		}
+		{
+			dependencies: ["5582D17AC26BDBEF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:magentite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "16A9FA091508B6FC"
+			rewards: [
+				{ id: "72D5EB703490B27C", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3BBD3FEEB6FA4E17", item: { components: { "productivebees:bee_type": "productivebees:magentite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 12.38d
+			y: -17.9d
+		}
+		{
+			dependencies: ["5582D17AC26BDBEF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:ludicrite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5C82F05F4C08000E"
+			rewards: [
+				{ id: "36B08D0E30A17D46", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5BB29D23BF6D0253", item: { components: { "productivebees:bee_type": "productivebees:ludicrite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.88d
+			y: -17.9d
+		}
+		{
+			dependencies: ["5C82F05F4C08000E"]
+			icon: { components: { "productivebees:bee_type": "productivebees:ridiculite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "379422F7170421F4"
+			rewards: [
+				{ id: "5A2219D08DF0845C", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5526DE388230B27F", item: { components: { "productivebees:bee_type": "productivebees:ridiculite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.88d
+			y: -19.5d
+		}
+		{
+			dependencies: ["379422F7170421F4"]
+			icon: { components: { "productivebees:bee_type": "productivebees:inanite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "719731C37C0EDFE3"
+			rewards: [
+				{ id: "5D853C0F5A5720C1", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7DC09C870733BB20", item: { components: { "productivebees:bee_type": "productivebees:inanite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.88d
+			y: -21.1d
+		}
+		{
+			dependencies: ["719731C37C0EDFE3"]
+			icon: { components: { "productivebees:bee_type": "productivebees:insanite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3BCB9A45CBC82E81"
+			rewards: [
+				{ id: "3B8F4C1810E8BEBC", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "17DDDDC9E989E348", item: { components: { "productivebees:bee_type": "productivebees:insanite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 13.88d
+			y: -22.7d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:quartz_enriched_iron" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7EEED5B211A698D0"
+			rewards: [
+				{ id: "5EE9764315D1CC3E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3056521859D48653", item: { components: { "productivebees:bee_type": "productivebees:quartz_enriched_iron" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.38d
+			y: -13.1d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:steel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "124E088028633AE7"
+			rewards: [
+				{ id: "3F99ACD00D9DB6F8", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "38454ABB90462BD3", item: { components: { "productivebees:bee_type": "productivebees:steel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 4.88d
+			y: -13.1d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:cloggrum" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1A39F7FB135244C1"
+			rewards: [
+				{ id: "384B4700AC1DBDF6", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "33AD47E27244CB4A", item: { components: { "productivebees:bee_type": "productivebees:cloggrum" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 0.38d
+			y: -14.4d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:ferricore" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5C8173B142C0A992"
+			rewards: [
+				{ id: "7E9505A8E13509AD", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5BAD0F75F23186B2", item: { components: { "productivebees:bee_type": "productivebees:ferricore" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 1.88d
+			y: -14.4d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:infused_iron" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "15A8B34F1063E2CA"
+			rewards: [
+				{ id: "73872C9F58CE2257", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1BF4E6ED53E207BD", item: { components: { "productivebees:bee_type": "productivebees:infused_iron" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.38d
+			y: -14.4d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:compressed_iron" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7C9E849A12F13F97"
+			rewards: [
+				{ id: "18725BC64FF518CD", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7E1D5EB9E404BA55", item: { components: { "productivebees:bee_type": "productivebees:compressed_iron" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 4.88d
+			y: -14.4d
+		}
+		{
+			dependencies: ["3EE8F4AB343CEE54"]
+			icon: { components: { "productivebees:bee_type": "productivebees:energized_steel" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "388DA45C48501056"
+			rewards: [
+				{ id: "3E0B76F97AAD68F2", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7CF7C1F7F5609F95", item: { components: { "productivebees:bee_type": "productivebees:energized_steel" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 15.38d
+			y: -13.1d
+		}
+		{
+			dependencies: ["388DA45C48501056"]
+			icon: { components: { "productivebees:bee_type": "productivebees:blazing_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "50D8A056A8B5BB97"
+			rewards: [
+				{ id: "17D9EA390529D479", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7B81682340924489", item: { components: { "productivebees:bee_type": "productivebees:blazing_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 15.38d
+			y: -14.7d
+		}
+		{
+			dependencies: ["50D8A056A8B5BB97"]
+			icon: { components: { "productivebees:bee_type": "productivebees:niotic_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3A12511FBBF9F1DA"
+			rewards: [
+				{ id: "521C46D66E0FBD5A", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "79673CB9D54D653A", item: { components: { "productivebees:bee_type": "productivebees:niotic_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 15.38d
+			y: -16.3d
+		}
+		{
+			dependencies: ["3A12511FBBF9F1DA"]
+			icon: { components: { "productivebees:bee_type": "productivebees:spirited_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1AD4C8B3D29147F9"
+			rewards: [
+				{ id: "742212FBC68086AC", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5351BA3A334775B8", item: { components: { "productivebees:bee_type": "productivebees:spirited_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 15.38d
+			y: -17.9d
+		}
+		{
+			dependencies: ["1AD4C8B3D29147F9"]
+			icon: { components: { "productivebees:bee_type": "productivebees:nitro_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5A59CA2453586319"
+			rewards: [
+				{ count: 4, id: "1C64517884B3AF4A", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "5C572C6325379BF6", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "34102AA7D2F035D3", item: { components: { "productivebees:bee_type": "productivebees:nitro_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 15.38d
+			y: -19.5d
+		}
+		{
+			dependencies: ["1C439E828D987DB3"]
+			icon: { components: { "productivebees:bee_type": "productivebees:diamond" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7C1E2EF2BC752BCF"
+			rewards: [
+				{ id: "1F3CDD1102C3FF57", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "72F4E2D45CD2AFB0", item: { components: { "productivebees:bee_type": "productivebees:diamond" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 1.12d
+			y: 17.2d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:emerald" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5D1535B528993C67"
+			rewards: [
+				{ id: "1AB480229B5B0C81", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "519AF19F3993238B", item: { components: { "productivebees:bee_type": "productivebees:emerald" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -5.62d
+			y: 18.8d
+		}
+		{
+			dependencies: ["5D1535B528993C67"]
+			icon: { components: { "productivebees:bee_type": "productivebees:experience" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "307AFC81ABCC8EA1"
+			rewards: [
+				{ id: "32001C1F5E3DD6AC", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "51EEA316E991271D", item: { components: { "productivebees:bee_type": "productivebees:experience" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -5.62d
+			y: 20.4d
+		}
+		{
+			dependencies: ["307AFC81ABCC8EA1"]
+			icon: { components: { "productivebees:bee_type": "productivebees:super_experience" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "38223F01BFD1C4D0"
+			rewards: [
+				{ id: "72FDF056908AD8CB", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3FD607E2D95E36C7", item: { components: { "productivebees:bee_type": "productivebees:super_experience" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -5.62d
+			y: 22.0d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:titanium" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7823CF8D67FB82FF"
+			rewards: [
+				{ id: "1ECEF2BB9D7E847A", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "50FF7A3407C8C6CC", item: { components: { "productivebees:bee_type": "productivebees:titanium" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -3.38d
+			y: 18.8d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:netherite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "166A9536C60296BA"
+			rewards: [
+				{ id: "7AB3EB73CEE9069F", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5570A0296615EF87", item: { components: { "productivebees:bee_type": "productivebees:netherite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 5.62d
+			y: 18.8d
+		}
+		{
+			dependencies: ["166A9536C60296BA"]
+			icon: { components: { "productivebees:bee_type": "productivebees:uru_metal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "74FE3CF200A11BDC"
+			rewards: [
+				{ id: "593D9FAECEDDF4C8", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "76D19ADFD0E4FF83", item: { components: { "productivebees:bee_type": "productivebees:uru_metal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 4.88d
+			y: 20.4d
+		}
+		{
+			dependencies: ["166A9536C60296BA"]
+			icon: { components: { "productivebees:bee_type": "productivebees:eclipsealloy" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1BBD4EAE128EE67A"
+			rewards: [
+				{ id: "5163582D65F569B7", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "57FB5D4AD4F3D1B2", item: { components: { "productivebees:bee_type": "productivebees:eclipsealloy" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 6.38d
+			y: 20.4d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:arcane_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "125E3DEB7E3E0426"
+			rewards: [
+				{ id: "171FFF8CBA200F71", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "78B82B38E917B637", item: { components: { "productivebees:bee_type": "productivebees:arcane_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 7.88d
+			y: 18.8d
+		}
+		{
+			dependencies: ["125E3DEB7E3E0426"]
+			icon: { components: { "productivebees:bee_type": "productivebees:rune" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "778BC24044E889E8"
+			rewards: [
+				{ id: "13E8214A1ACEA272", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1931FE439B50E11D", item: { components: { "productivebees:bee_type": "productivebees:rune" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 7.88d
+			y: 20.4d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:dark_gem" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5C1307990966CAE9"
+			rewards: [
+				{ id: "72AAF3E0807F9637", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "39260BA0EE987E28", item: { components: { "productivebees:bee_type": "productivebees:dark_gem" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -1.88d
+			y: 18.8d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:starlit_diamond" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1771725C545FEF82"
+			rewards: [
+				{ id: "18D8E405DC71DCC2", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1BD7C90CC9A94666", item: { components: { "productivebees:bee_type": "productivebees:starlit_diamond" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -0.38d
+			y: 18.8d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:celestigem" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "39C0AE8E8A92FD05"
+			rewards: [
+				{ id: "766C8472E50D0148", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "52A8C93C5BE316A4", item: { components: { "productivebees:bee_type": "productivebees:celestigem" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 1.12d
+			y: 18.8d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:arcane_essence" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "3A94F6558DCFC69B"
+			rewards: [
+				{ id: "3684370EF4C1454D", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3E89A3BD5B0132A6", item: { components: { "productivebees:bee_type": "productivebees:arcane_essence" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 2.62d
+			y: 18.8d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:dimensional_shard" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "7DBD53AF4CF86CEE"
+			rewards: [
+				{ id: "3D4A34E335EC5A64", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3A0393FF16FD57E8", item: { components: { "productivebees:bee_type": "productivebees:dimensional_shard" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -4.12d
+			y: 20.1d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:amethyst" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "5985637746159C26"
+			rewards: [
+				{ id: "180DDA52F58473A7", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "307481D54ECD8850", item: { components: { "productivebees:bee_type": "productivebees:amethyst" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -2.62d
+			y: 20.1d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:ruby" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "37490CCFD12288F6"
+			rewards: [
+				{ id: "5A4C3954ECD33C97", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "36BC668B4EC239E2", item: { components: { "productivebees:bee_type": "productivebees:ruby" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -1.12d
+			y: 20.1d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:sapphire" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "124D7E0ADADFBCBE"
+			rewards: [
+				{ id: "156D83A981F6A695", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1FB24FB273734FEF", item: { components: { "productivebees:bee_type": "productivebees:sapphire" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 0.38d
+			y: 20.1d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:peridot" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1B19EEBFD4B0FA5E"
+			rewards: [
+				{ id: "515B651902E420BD", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1E31CC324E65351E", item: { components: { "productivebees:bee_type": "productivebees:peridot" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 1.88d
+			y: 20.1d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:topaz" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "1CD8378129C8AAB9"
+			rewards: [
+				{ id: "77843EA2F0F840D5", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7252217C921A5096", item: { components: { "productivebees:bee_type": "productivebees:topaz" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.38d
+			y: 20.1d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:aquamarine" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "70383E1D9D737DF3"
+			rewards: [
+				{ id: "578442D175A0CD85", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "59F0F7AC01998D6D", item: { components: { "productivebees:bee_type": "productivebees:aquamarine" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -3.38d
+			y: 21.4d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:moonstone" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "526D3D9F80E63F19"
+			rewards: [
+				{ id: "5682128FA0D6C30E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "52CEB66B0654713C", item: { components: { "productivebees:bee_type": "productivebees:moonstone" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -1.88d
+			y: 21.4d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:opal" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "35EB22A8181868FC"
+			rewards: [
+				{ id: "7C2ED6A34CF8C00D", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5ACF72E2CD4690D6", item: { components: { "productivebees:bee_type": "productivebees:opal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -0.38d
+			y: 21.4d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:onyx" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "55D8FB1D2FFED83D"
+			rewards: [
+				{ id: "72FA3F5F6ADF04A3", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1CAE37200F869911", item: { components: { "productivebees:bee_type": "productivebees:onyx" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 1.12d
+			y: 21.4d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:fluorite" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "786657091269ED08"
+			rewards: [
+				{ id: "54D33A6C26E6161A", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "171EC79F5217434F", item: { components: { "productivebees:bee_type": "productivebees:fluorite" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 2.62d
+			y: 21.4d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:citrine" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "18E8BD7412BE4528"
+			rewards: [
+				{ id: "3BF48B96AAE16DB3", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3D11E4E3425AD60D", item: { components: { "productivebees:bee_type": "productivebees:citrine" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: -1.12d
+			y: 22.7d
+		}
+		{
+			dependencies: ["7C1E2EF2BC752BCF"]
+			icon: { components: { "productivebees:bee_type": "productivebees:garnet" }, count: 1, id: "productivebees:configurable_honeycomb" }
+			id: "709BCDB35D1CAB31"
+			rewards: [
+				{ count: 4, id: "7366024C2F10D082", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
+				{ id: "36E6CB5B71BDE7C2", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "15745E38B4C9B0F0", item: { components: { "productivebees:bee_type": "productivebees:garnet" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 0.38d
+			y: 22.7d
+		}
+		{
+			dependencies: ["7FB3E3F605783336"]
+			id: "112B86E044592172"
+			rewards: [
+				{ id: "3E23534E869224D9", type: "xp", xp: 250 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "567D7EB9357F4858", item: { count: 1, id: "modularbees:modular_beehive_feeder" }, type: "item" }
+			]
+			x: -11.43d
+			y: -13.1d
+		}
+		{
+			dependencies: ["112B86E044592172"]
+			id: "14B3023A1CC5BC0C"
+			rewards: [
+				{ id: "15099778A27E0C3B", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7B3008958145FBDC", item: { count: 1, id: "modularbees:modular_beehive_stacker" }, type: "item" }
+			]
+			x: -13.68d
+			y: -14.7d
+		}
+		{
+			dependencies: ["112B86E044592172"]
+			id: "364C819FE11923B6"
+			rewards: [
+				{ id: "121EB9BD7D9A2AB7", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7177A91124B0EF0C", item: { count: 1, id: "modularbees:modular_dragon_hive" }, type: "item" }
+			]
+			x: -12.18d
+			y: -14.7d
+		}
+		{
+			dependencies: ["112B86E044592172"]
+			id: "1686E45302A98732"
+			rewards: [
+				{ id: "19019B7B1157E8FB", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "195FC74F110922B5", item: { count: 1, id: "modularbees:modular_centrifuge_import" }, type: "item" }
+			]
+			x: -10.68d
+			y: -14.7d
+		}
+		{
+			dependencies: ["112B86E044592172"]
+			id: "5A365F0EA7144846"
+			rewards: [
+				{ id: "71C0695D61B4572D", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "58A6A50B12A37EDC", item: { count: 1, id: "modularbees:modular_centrifuge_export" }, type: "item" }
+			]
+			x: -9.18d
+			y: -14.7d
+		}
+		{
+			dependencies: ["112B86E044592172"]
+			id: "5CD7435C54E38EC7"
+			rewards: [
+				{ id: "379CE4F42ED9470C", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "7AFBCFF33EF819BD", item: { count: 1, id: "modularbees:modular_centrifuge_heater" }, type: "item" }
+			]
+			x: -13.68d
+			y: -16.0d
+		}
+		{
+			dependencies: ["112B86E044592172"]
+			id: "3F2B04D4E1E3DBB6"
+			rewards: [
+				{ id: "116710E9D3AE55F0", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "50E9F5B003BA94C8", item: { count: 1, id: "modularbees:modular_centrifuge_gearbox" }, type: "item" }
+			]
+			x: -12.18d
+			y: -16.0d
+		}
+		{
+			dependencies: ["112B86E044592172"]
+			id: "30E44F198E997BBD"
+			rewards: [
+				{ id: "7F296C59EB20BDE8", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "315C2272C1AFDC92", item: { count: 1, id: "modularbees:modular_centrifuge_overclocker" }, type: "item" }
+			]
+			x: -10.68d
+			y: -16.0d
+		}
+		{
+			dependencies: ["112B86E044592172"]
+			id: "54E51F7354871E1E"
+			rewards: [
+				{ count: 16, id: "17102D95C7D67474", item: { count: 1, id: "productivebees:wax" }, type: "item" }
+				{ id: "50A9C658470FC8A7", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "170D5A7254C646B6", item: { count: 1, id: "modularbees:me_beehive_export" }, type: "item" }
+			]
+			x: -9.18d
+			y: -16.0d
 		}
 	]
 }

@@ -1,53 +1,114 @@
 {
 	chapter.54830FC670CE8DD3.title: "&dTrinkets"
-	quest.1657C3EABA620EEE.quest_desc: ["Chests in campsites, or a mimic, hold them. For your feet."]
-	quest.1657C3EABA620EEE.title: "&dArtifacts"
+	quest.10CD8B96E8F6E896.quest_desc: ["Get hurt, get going."]
+	quest.1225098F2ADEE119.quest_desc: ["Your horse runs faster."]
+	quest.1366AD41C167848B.quest_desc: ["Bite after bite."]
+	quest.13C78AFDDE8E2992.quest_desc: ["More from every monster."]
+	quest.13EE3F535C0A059F.quest_desc: ["Jump again in the air. Artifacts lie in the chests of campsites deep underground, and in mimics that look like one."]
+	quest.13EE3F535C0A059F.title: "&dFor your feet"
+	quest.144371EABF728034.quest_desc: ["A room among the stars, in a bag."]
+	quest.144371EABF728034.title: "&dRelics to use"
+	quest.15462D7C226B58F0.quest_desc: ["Raise it at the right moment, and nothing happens to you."]
+	quest.15F08D5AAEFBC71A.quest_desc: ["They heal you."]
+	quest.170FF0067741AAA8.quest_desc: ["Nothing pushes you."]
+	quest.18A6C751FF92041B.quest_desc: ["They burn."]
+	quest.18F18AE8E7949A9D.quest_desc: ["Sneak on lava."]
+	quest.19CD7A61CDFC90BC.quest_desc: ["Your horse lives in it, and heals there."]
+	quest.1A4658AC447D8944.quest_desc: ["They often miss you."]
 	quest.1A805E63E652E80E.quest_desc: ["One holds stacks without end."]
 	quest.1A805E63E652E80E.title: "Tears"
+	quest.1B378C718A282E67.quest_desc: ["Eat, and dig faster."]
+	quest.1B7E386860B0A6E3.quest_desc: ["Hit harder."]
+	quest.1B94BF1C7A365459.quest_desc: ["They drop meatballs."]
+	quest.1D1E6F1AFA2838A8.quest_desc: ["Swim through the air for a while."]
+	quest.1DF83FFF26A647E9.quest_desc: ["Better luck with the rod."]
+	quest.1E232E2AE05AAAD5.quest_desc: ["More hearts."]
+	quest.1E232E2AE05AAAD5.title: "&dAnd the rest"
+	quest.1E63DDB8F37CA7EF.quest_desc: ["Ore comes out smelted."]
 	quest.1E7B557F663A6D88.quest_desc: ["Sun and redstone become glowstone."]
-	quest.318DDD3E408AD59D.quest_desc: ["Quicker or harder."]
-	quest.318DDD3E408AD59D.title: "For your hands"
+	quest.1EF992F7DC6FCCD6.quest_desc: ["They fly."]
+	quest.1F206DF337BAB008.quest_desc: ["The same, cooked."]
+	quest.3006B8A896577874.quest_desc: ["Mind the step."]
+	quest.315F874942BB643E.quest_desc: ["Creepers keep away. You hiss."]
 	quest.31C0C173E2E28FE2.quest_desc: ["They look past you."]
 	quest.33138E17022D9E05.quest_desc: ["All of them do."]
+	quest.33377C1E8CE8D011.quest_desc: ["Hold jump to drift."]
 	quest.3397A3A5C5D3B56E.quest_desc: ["Light, pearls, fire, serpents, ice."]
 	quest.3397A3A5C5D3B56E.title: "Staffs"
 	quest.340504E22CFDE031.quest_desc: ["Mend, swim, fall softly, wake again."]
 	quest.340504E22CFDE031.title: "Charms"
+	quest.3410A80535839A5D.quest_desc: ["Seven gifts, and each has its price."]
+	quest.344FE11A7B6A3496.quest_desc: ["Drink faster."]
+	quest.345098CA48C2F1DA.quest_desc: ["Holds liquids, and walks on them."]
 	quest.34DF8D0306B9C168.quest_desc: ["From a skeleton in the Nether."]
 	quest.34DF8D0306B9C168.title: "Baubley Heart Canisters"
+	quest.3599060F9DF7CA49.quest_desc: ["Give a third of your health. Get twice that back."]
 	quest.35A406FF315BDE47.quest_desc: ["Rings and chains of your own."]
 	quest.35A406FF315BDE47.title: "&dJewellery"
-	quest.3626796E1841ED33.quest_desc: ["It never rains, it never ends."]
-	quest.3626796E1841ED33.title: "For your pocket"
 	quest.368A2FDAD5382CD5.quest_desc: ["Something to put them in."]
+	quest.36F3F30649BE3834.quest_desc: ["More hearts and quick healing, as long as you are wet."]
+	quest.3839CFBF2EC4A885.quest_desc: ["Instead of dying, you are somewhere else."]
+	quest.38F5ED32DD262A8F.quest_desc: ["Ender Pearls cost no pearl, only hunger."]
 	quest.39A53F8E6A2048D0.quest_desc: ["Wear them."]
+	quest.3A9E2C18B0C9C193.quest_desc: ["A little more air."]
+	quest.3BA07A37483FB01A.quest_desc: ["Hold it, and go back the way you came."]
 	quest.3C70644BFD28A0DD.quest_desc: ["Metal and stone decide what it does."]
 	quest.3C70644BFD28A0DD.title: "A piece of your own"
+	quest.3CC2B75B1BEE853A.quest_desc: ["Walk on the sea floor."]
+	quest.3D4D303E39041533.quest_desc: ["See in the dark."]
+	quest.3D4D303E39041533.title: "&dFor your head"
 	quest.3D84F6C146947B26.quest_desc: ["A coin that draws, a cup that never ends."]
 	quest.3D84F6C146947B26.title: "And more"
 	quest.3DB2D180E1A385AC.quest_desc: ["Six barrels of trouble."]
 	quest.3DCABD05A67DAD9B.quest_desc: ["Mix bits into potions."]
+	quest.3E0906F638802F0B.quest_desc: ["Dig faster, even with bare hands."]
+	quest.3E9FB9D1C2E430D3.quest_desc: ["When one relic learns, the others learn too."]
+	quest.3F7BF6FAF99783BD.quest_desc: ["Run over water."]
+	quest.504AB299F40CF01D.quest_desc: ["Bad effects pass quickly."]
+	quest.50887BE1EB687C0C.quest_desc: ["Run faster, and up steps."]
+	quest.50A5AA027491788C.quest_desc: ["Things come to you."]
 	quest.50F39FB7CCE856A3.quest_desc: ["From monsters and bosses."]
 	quest.50F39FB7CCE856A3.title: "Hearts"
-	quest.54773D5B355C0325.quest_desc: ["It strikes back."]
-	quest.54773D5B355C0325.title: "For your neck"
+	quest.5307B4A2418CB9B8.quest_desc: ["One step, and you are over there."]
+	quest.531550FEBCDA6557.quest_desc: ["You do not sink in."]
+	quest.55BC12BAB89D71D2.quest_desc: ["Never mind."]
+	quest.55F08B6F089688A4.quest_desc: ["The same, with a joke on it."]
+	quest.57EDB06D08A463DA.quest_desc: ["Swim faster."]
 	quest.5803BC15E5FDC142.quest_desc: ["A pattern. Learn it."]
 	quest.582078C64A0FA4CD.quest_desc: ["Up to ten of each colour."]
 	quest.582078C64A0FA4CD.title: "Heart canisters"
-	quest.5A19E7DDB0BD87FF.quest_desc: ["A hat is a hat."]
-	quest.5A19E7DDB0BD87FF.title: "For your head"
-	quest.5A8FB8D541D1B646.quest_desc: ["Each has something to choose."]
-	quest.5A8FB8D541D1B646.title: "More relics"
-	quest.5D39AEE8C774B4F2.quest_desc: ["More hearts, or a flamingo."]
-	quest.5D39AEE8C774B4F2.title: "For your belt"
+	quest.58A958CACD1C4E63.quest_desc: ["Bounce."]
+	quest.5952CA8527198660.quest_desc: ["Thorns for whoever hits you."]
+	quest.5B344D15E4AFBFA1.quest_desc: ["The longer you run, the faster you go. And you slide."]
+	quest.5B5EB44C7681D25F.quest_desc: ["What is left of a good friend."]
+	quest.5BD1EFE8005670E4.quest_desc: ["Strong at full moon, tough at new moon."]
+	quest.5BFAFFA084D0EDFE.quest_desc: ["Leaves a mist that chokes whoever follows."]
+	quest.5C8A4BD4C97E5832.quest_desc: ["Your pets hit harder. Room for more charms too."]
+	quest.5D1B916E059F892C.quest_desc: ["Keeps part of a blow, and sends it back when you strike. Relics gain levels as you use them: hold the key it shows to look inside."]
+	quest.5D1B916E059F892C.title: "&dRelics to wear"
+	quest.5D25E5114C0CFF7B.quest_desc: ["Walk through leaves, and heal there."]
 	quest.5EA4AD8BD68C9DCE.quest_desc: ["Bits of monsters."]
 	quest.5EA4AD8BD68C9DCE.title: "&dReliquary"
+	quest.5ED83612D28AC8B1.quest_desc: ["Nobody sees you."]
+	quest.714C2E499C702CC6.quest_desc: ["Hit faster."]
+	quest.714C2E499C702CC6.title: "&dFor your hands"
 	quest.7242529C50B95188.quest_desc: ["Things you wear, find, or should not have picked up. Open the slots beside your inventory."]
 	quest.7242529C50B95188.title: "&dTrinkets"
-	quest.7A0AE7E13D9A65B7.quest_desc: ["They level up with you."]
-	quest.7A0AE7E13D9A65B7.title: "&dRelics"
+	quest.72A6DC95A882F7B8.quest_desc: ["Piglins take you for a friend, and trade better."]
+	quest.72B5C531E3E3FF6E.quest_desc: ["A longer moment before the next hit."]
+	quest.72B5C531E3E3FF6E.title: "&dFor your neck"
+	quest.77A65658BC9E7CE0.quest_desc: ["Fire for whoever hits you."]
+	quest.77DAF909F9AF8179.quest_desc: ["Higher jumps, softer landings."]
+	quest.799CBD335A2AFF0F.quest_desc: ["More from every ore."]
+	quest.79B046B6B903706E.quest_desc: ["Falls slowly, and stops arrows."]
+	quest.79B602998249EBD8.quest_desc: ["Walk on grass, and you are never hungry."]
+	quest.7A062922DCA11BC8.quest_desc: ["They wither."]
+	quest.7AAA6B5569B120AF.quest_desc: ["Fire hurts once, then not for a time."]
+	quest.7B5CA6F2D3082B5B.quest_desc: ["Lightning for whoever hits you."]
 	quest.7BD95A47E6ECDF55.quest_desc: ["Each stands for something."]
 	quest.7BD95A47E6ECDF55.title: "Stones"
+	quest.7DF16F6CC6E8556B.quest_desc: ["They give more experience."]
+	quest.7E2FDCD930BCCEE3.quest_desc: ["Better prices."]
 	quest.7F06ED82685C1A30.quest_desc: ["One rides the wind."]
 	quest.7F06ED82685C1A30.title: "Arms and rods"
 }

@@ -1,34 +1,68 @@
 {
 	chapter.1EF9C7C914D940B3.title: "&6The Bumblezone"
+	quest.119FD8D5030C32CB.quest_desc: ["Old wax, from old halls."]
 	quest.12A9DFF6581170DA.quest_desc: ["Under the honey."]
 	quest.152564DB0E05F2B6.quest_desc: ["Put bees in, and let them out fast."]
 	quest.153904CF55DF7717.quest_desc: ["Different each time."]
 	quest.163915FDCA8D2616.quest_desc: ["Broken."]
 	quest.166E68E656D434EB.quest_desc: ["Feed it, and it teaches you enchantments."]
+	quest.17950DBAA18C1CBF.quest_desc: ["Brews a potion of luck."]
 	quest.18E94F46F1694220.quest_desc: ["Brews the air around it."]
 	quest.195AEAC726F82C93.quest_desc: ["Throw it at a hive, and you are inside. A world of honey, and of bees who do not like thieves."]
 	quest.195AEAC726F82C93.title: "&6The Bumblezone"
+	quest.1AD2303A06C81BEB.quest_desc: ["Any disc of theirs. The jokes are free."]
+	quest.1AD2303A06C81BEB.title: "&6Songs of the hive"
 	quest.1D1E4131C6D4EA61.quest_desc: ["Do all the queen asks. Then the bees take you for one of theirs."]
+	quest.1E6851524D2A88E9.quest_desc: ["Yellow: strong in the sun."]
 	quest.1E85801285F3B97F.quest_desc: ["It gets stronger as you wear it out."]
 	quest.1F7729BE7C822401.quest_desc: ["Bees heal by it."]
+	quest.313F298D1C263EA6.quest_desc: ["A candle as thick as an arm."]
+	quest.313F298D1C263EA6.title: "&6Building with wax"
+	quest.322CFB54B27C228D.quest_desc: ["Around the corner."]
+	quest.326402639DCC57F7.quest_desc: ["Red: beat them in the order it shows, and hit harder."]
+	quest.326402639DCC57F7.title: "&6All six"
+	quest.3271538F5CDA3C43.quest_desc: ["It shines, and carries essence."]
 	quest.3273B4FF7492B03A.quest_desc: ["Fourteen bees at the office."]
+	quest.34B1ABB70AEDB161.quest_desc: ["A flower that throws dirt."]
+	quest.34B1ABB70AEDB161.title: "Rootmins"
+	quest.3870DC20135BD588.quest_desc: ["Bees do not fly through it. Use string to make it longer."]
+	quest.3870DC20135BD588.title: "String curtain"
+	quest.3897981C1338AA82.quest_desc: ["Use shears on it: seven patterns."]
+	quest.395260053760E8E2.quest_desc: ["Brush it."]
+	quest.3A45BEF7690D8210.quest_desc: ["Fit for a queen."]
 	quest.3B9C80C2A65E3861.quest_desc: ["The walls. Leave the full ones alone, or bring something for them."]
 	quest.3B9C80C2A65E3861.title: "&6Inside the hive"
+	quest.3C006DBDBEB227C8.quest_desc: ["And one with a signal."]
 	quest.3C1BB4E127A1DA3E.quest_desc: ["One bee died for each."]
 	quest.3C1BB4E127A1DA3E.title: "&6Bee gear"
 	quest.3C68F292E9A8E949.quest_desc: ["In the sanctum, six trials of six colours. Each gives a power."]
 	quest.3C68F292E9A8E949.title: "The six rooms"
+	quest.503E636BC1FAD31B.quest_desc: ["Or use a bottle on one, and nobody gets hurt."]
+	quest.503E636BC1FAD31B.title: "Honey Slimes"
 	quest.51E0433F35F0BEAC.quest_desc: ["Flies a little."]
 	quest.51E0433F35F0BEAC.title: "Bumble chestplate"
 	quest.52F9A571249F2DF8.quest_desc: ["You sink in it."]
+	quest.556DA3B7F49A9FA5.quest_desc: ["Eight patterns with bees."]
+	quest.556DA3B7F49A9FA5.title: "On your banner"
 	quest.56AADDAE6BFD6340.quest_desc: ["The same with crystals."]
+	quest.578FC974B0BDC87A.quest_desc: ["Cool lava with sugar water."]
+	quest.578FC974B0BDC87A.title: "Sweet stone"
 	quest.5BFC49B5ACA2B0F2.quest_desc: ["They think you are a flower."]
+	quest.5CA836D224EF16BE.quest_desc: ["Green: you heal those near you, and plants grow."]
 	quest.5CB2A39636E621C3.quest_desc: ["Dig down with your feet."]
 	quest.5CB2A39636E621C3.title: "Carpenter boots"
+	quest.5CBE41EAB81B5CFD.quest_desc: ["White, and the last. Instead of dying, you wake at home."]
 	quest.5FFDF340E23495F4.quest_desc: ["A box that keeps things dry."]
+	quest.70261E7404499577.quest_desc: ["A net of honey."]
+	quest.7050AF4E90F82D8D.quest_desc: ["Purple: see through walls who is there."]
+	quest.70D7E2388B803BDA.quest_desc: ["A Rootmin throws them. Hit one back."]
 	quest.70E96DDE5C78F0A0.quest_desc: ["Throw it."]
+	quest.7243DE1C224E2A50.quest_desc: ["Honey, smelted down. Nobody walks past it quickly."]
+	quest.7243DE1C224E2A50.title: "&6Sticky things"
 	quest.7290C1D1D1D2B27A.quest_desc: ["Throw it at flowers or bees."]
+	quest.73BCED8F27F64858.quest_desc: ["Where they meet."]
 	quest.74659620651858F0.quest_desc: ["Its light does more than shine."]
+	quest.751EEBA9A255258A.quest_desc: ["Blue: nobody is angry with you."]
 	quest.77E6B7B6269326D6.quest_desc: ["Shows bees through walls, and one may sit on it."]
 	quest.77E6B7B6269326D6.title: "Stingless helmet"
 	quest.787BE17D2537FC78.quest_desc: ["Leads you to a maze, or to her throne."]
@@ -36,5 +70,6 @@
 	quest.7900E5875D315CA4.quest_desc: ["For a queen."]
 	quest.79B9EA3F0713A5E3.quest_desc: ["Collect pollen as you walk."]
 	quest.79B9EA3F0713A5E3.title: "Honey leggings"
+	quest.7E4FAA1194874F98.quest_desc: ["Gives a signal when someone sticks to it."]
 	quest.7EE459C5DA84BF56.quest_desc: ["Feed it to them, and they protect you."]
 }

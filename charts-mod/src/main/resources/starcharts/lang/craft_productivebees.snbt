@@ -1,54 +1,390 @@
 {
 	chapter.5746F374E54A16D6.title: "&6Productive Bees"
 	quest.101F9CEACD08FB6D.quest_desc: ["More bees."]
+	quest.1076CF7B273CEBB2.quest_desc: ["Not on land. Go fishing in a deep ocean."]
+	quest.1076CF7B273CEBB2.title: "&6Prismarine Bee"
+	quest.10951B497F44A9F3.quest_desc: ["Pour molten electrum over the spawn egg of a Silver or a Gold Bee."]
+	quest.10951B497F44A9F3.title: "Electrum Bee"
+	quest.10B433B5A4728710.quest_desc: ["Give a Radioactive Bee a Block of Cyanite."]
+	quest.10B433B5A4728710.title: "Cyanite Bee"
+	quest.10F464CF56A583F4.quest_desc: ["Pour molten bronze over the spawn egg of a Copper or a Tin Bee."]
+	quest.10F464CF56A583F4.title: "Bronze Bee"
+	quest.112B86E044592172.quest_desc: ["Flowers go in here."]
+	quest.112B86E044592172.title: "&6More for the large hive"
+	quest.11A3683CE665D297.quest_desc: ["Crystalline and Ashy Mining Bee."]
+	quest.11A3683CE665D297.title: "Tin Bee"
+	quest.11AA6405A490991F.quest_desc: ["Slimy Bees, in a swamp."]
+	quest.124D7E0ADADFBCBE.quest_desc: ["A Diamond Bee and a block of sapphire."]
+	quest.124D7E0ADADFBCBE.title: "Sapphire Bee"
+	quest.124E088028633AE7.quest_desc: ["Pour molten steel over the spawn egg of an Iron Bee, or of a Coal Bee, in the foundry."]
+	quest.124E088028633AE7.title: "Steel Bee"
+	quest.125E3DEB7E3E0426.quest_desc: ["Give a Diamond Bee a Block of Arcane Crystal."]
+	quest.125E3DEB7E3E0426.title: "Arcanus Bee"
+	quest.12AA5613321FA5B3.quest_desc: ["Cross a Coal Bee with an Ender Bee."]
+	quest.12AA5613321FA5B3.title: "Tungsten Bee"
+	quest.12D0366404D812A8.quest_desc: ["Cross an Amaramber Bee with an Iron Bee."]
+	quest.12D0366404D812A8.title: "Deepsilver Bee"
+	quest.12DB98196E4567FE.quest_desc: ["The same, with the blood of an ice dragon."]
+	quest.12DB98196E4567FE.title: "Ice Dragonsteel Bee"
+	quest.130CA7398B007CC1.quest_desc: ["A Leafcutter Bee and a bucket of water. What did you expect?"]
+	quest.130CA7398B007CC1.title: "&6Tea Bee"
+	quest.138FEED8A789247D.quest_desc: ["And again, with Chaotic Cores. This is the end of the line."]
+	quest.138FEED8A789247D.title: "Chaos Bee"
+	quest.13F602C258D184DD.quest_desc: ["Cross a Resin Bee with a Lumber Bee."]
+	quest.13F602C258D184DD.title: "&6Plastic Bee"
 	quest.1411BB8EFB2B8F4A.quest_desc: ["This one you can use again."]
+	quest.14B3023A1CC5BC0C.quest_desc: ["More combs at a time."]
 	quest.14B415051C43727D.quest_desc: ["It woke up."]
 	quest.150195F84C5EED63.quest_desc: ["Its walls."]
+	quest.15A8B34F1063E2CA.quest_desc: ["Lay its spawn egg on the Natural Altar of Nature's Aura."]
+	quest.15A8B34F1063E2CA.title: "Infused Iron Bee"
+	quest.1661943AC4DD327D.quest_desc: ["Cross a Frosty Bee with a Cloggrum Bee."]
+	quest.1661943AC4DD327D.title: "Froststeel Bee"
+	quest.166A9536C60296BA.quest_desc: ["Give a Diamond Bee a Block of Netherite. Worth it."]
+	quest.166A9536C60296BA.title: "Ancient Bee"
+	quest.1686E45302A98732.quest_desc: ["Combs go in."]
+	quest.16A9FA091508B6FC.quest_desc: ["Give a Blutonium Bee a Block of Magentite."]
+	quest.16A9FA091508B6FC.title: "Magentite Bee"
+	quest.1771725C545FEF82.quest_desc: ["Give a Diamond Bee a Starlit Diamond."]
+	quest.1771725C545FEF82.title: "Starlit Diamond Bee"
+	quest.1788BC82833C862C.quest_desc: ["Moves into a Soul Sand Nest in the Nether."]
+	quest.1788BC82833C862C.title: "Ghostly Bee"
+	quest.1821BDBB3C8108BE.quest_desc: ["Cross a Crimson Iron Bee with an Ender Bee."]
+	quest.1821BDBB3C8108BE.title: "Azure Silver Bee"
+	quest.18369F10C543FCD7.quest_desc: ["Moves into a Glowstone Nest in the Nether."]
+	quest.18369F10C543FCD7.title: "&6Glowing Bee"
+	quest.18E8BD7412BE4528.quest_desc: ["A Diamond Bee and a block of citrine."]
+	quest.18E8BD7412BE4528.title: "Citrine Bee"
+	quest.18EB98821BFB5D74.quest_desc: ["A Dark Steel and an Obsidian Bee with end stone, in the alloy smelter."]
+	quest.18EB98821BFB5D74.title: "End Steel Bee"
+	quest.194144EAFFADB299.quest_desc: ["An Energetic Alloy and an Ender Bee, in the alloy smelter."]
+	quest.194144EAFFADB299.title: "Vibrant Alloy Bee"
+	quest.19E9A05ADE2BE1D8.quest_desc: ["These only fill in the Nether or in the End. What moves in is the start of every tree of bees."]
+	quest.19E9A05ADE2BE1D8.title: "Nests far away"
+	quest.1A39F7FB135244C1.quest_desc: ["Give an Iron Bee a Block of Cloggrum from the Undergarden."]
+	quest.1A39F7FB135244C1.title: "Cloggrum Bee"
+	quest.1A5DC78C60900CD6.quest_desc: ["Cross an Iron Bee with a CreeBee. Stand back."]
+	quest.1A5DC78C60900CD6.title: "Uraninite Bee"
+	quest.1AA7F232479A0402.quest_desc: ["Give a Magmatic Bee a bucket of lava."]
+	quest.1AA7F232479A0402.title: "Lava Bee"
+	quest.1AD4C8B3D29147F9.quest_desc: ["Niotic Crystal and Emerald Bees, energized with Powah."]
+	quest.1AD4C8B3D29147F9.title: "Spirited Crystal Bee"
+	quest.1B19EEBFD4B0FA5E.quest_desc: ["A Diamond Bee and a block of peridot."]
+	quest.1B19EEBFD4B0FA5E.title: "Peridot Bee"
+	quest.1B39EB31032E9969.quest_desc: ["The bees stay in. Leave their flower in front of the hive."]
+	quest.1BBD4EAE128EE67A.quest_desc: ["Give an Ancient Bee a block of the fourth goo of Just Dire Things."]
+	quest.1BBD4EAE128EE67A.title: "Eclipse Alloy Bee"
+	quest.1C373D42602E3528.quest_desc: ["Crystalline and Ashy Mining Bee."]
+	quest.1C373D42602E3528.title: "Aluminium Bee"
+	quest.1C439E828D987DB3.quest_desc: ["Cross a Redstone Bee with a Blue Banded Bee."]
+	quest.1C439E828D987DB3.title: "Lapis Bee"
+	quest.1C79CFC75EA55685.quest_desc: ["Give a Frosty Bee Glacite from the Eternal Starlight."]
+	quest.1C79CFC75EA55685.title: "Glacite Bee"
+	quest.1C812AA81B293351.quest_desc: ["Infuse an Imperium Bee."]
+	quest.1C812AA81B293351.title: "Supremium Bee"
+	quest.1CD0BFC25947A32D.quest_desc: ["Put a nest down in the right place, wait, or use a treat on it. Mason and Digger Bees like stone."]
+	quest.1CD0BFC25947A32D.title: "&6A nest for each"
+	quest.1CD8378129C8AAB9.quest_desc: ["A Diamond Bee and a block of topaz."]
+	quest.1CD8378129C8AAB9.title: "Topaz Bee"
+	quest.1CE97A342AA31267.quest_desc: ["Drop its spawn egg into lava, with a block of Sky Steel."]
+	quest.1CE97A342AA31267.title: "Sky Steel Bee"
+	quest.1DA69ACBC80CBA76.quest_desc: ["Infuse a Supremium Bee."]
+	quest.1DA69ACBC80CBA76.title: "Insanium Bee"
 	quest.1E786303B8E81417.quest_desc: ["Faster still, and whole blocks of comb."]
-	quest.1ED87513AFB4D14D.quest_desc: ["From the Nether and the End."]
-	quest.1ED87513AFB4D14D.title: "Far nests"
+	quest.1EB57E5C4A7207CD.quest_desc: ["Give a Gold Bee a block of Blazebloom Goo, the second of Just Dire Things."]
+	quest.1EB57E5C4A7207CD.title: "Blazegold Bee"
+	quest.1EDEC35D31E220C3.quest_desc: ["Reed and Mason Bees."]
+	quest.1F615A9DF0A88215.quest_desc: ["Cross a Magmatic Bee with a Leafcutter Bee."]
+	quest.1F615A9DF0A88215.title: "Coal Bee"
+	quest.1F80E3A2A574D279.quest_desc: ["More."]
+	quest.30037A5D10C47847.quest_desc: ["Cross an Amaramber Bee with a Lava Bee."]
+	quest.30037A5D10C47847.title: "Thermal Bee"
+	quest.3011331D1121B1CA.quest_desc: ["Cross an Iron Bee with a Sweat Bee."]
+	quest.3011331D1121B1CA.title: "Nickel Bee"
+	quest.307AFC81ABCC8EA1.quest_desc: ["Cross an Emerald Bee with a Lapis Bee. Levels, for the picking."]
+	quest.307AFC81ABCC8EA1.title: "Experience Bee"
+	quest.30E44F198E997BBD.quest_desc: ["Faster."]
+	quest.314EAB1B4617F961.quest_desc: ["Cross a Magmatic Bee with a Water Bee, which you fish out of rivers."]
+	quest.314EAB1B4617F961.title: "BreezBee"
+	quest.323CFF8D9D262B3B.quest_desc: ["Pour molten enderium over the spawn egg of a Platinum, a Diamond or a Lead Bee."]
+	quest.323CFF8D9D262B3B.title: "Enderium Bee"
+	quest.32FADB3542E11C45.quest_desc: ["Cross an Osmium Bee with a Glowing Bee."]
+	quest.32FADB3542E11C45.title: "Refined Glowstone Bee"
+	quest.330FE9AC7D30D4AF.quest_desc: ["Give Sculk to a Digger Bee. It hears you."]
+	quest.330FE9AC7D30D4AF.title: "&6Sculk Bee"
+	quest.33BD0C288926B99B.quest_desc: ["Cross a Redstone Bee with a Sweat Bee."]
+	quest.33BD0C288926B99B.title: "Cinnabar Bee"
 	quest.34539ECE680970D9.quest_desc: ["Sorts them."]
+	quest.346B38EBFCDC2262.quest_desc: ["Moves into a Slimy Nest in a swamp. Slime, without the bouncing."]
+	quest.346B38EBFCDC2262.title: "&6Slimy Bee"
+	quest.34888770E160CF52.quest_desc: ["Give salt dust to a plain bee."]
+	quest.34888770E160CF52.title: "&6Salty Bee"
 	quest.35194F7982385622.quest_desc: ["They heat it."]
 	quest.35194F7982385622.title: "Electrodes"
+	quest.352877BA052117F4.quest_desc: ["Take a Supremium Bee to the Awakening Altar, with all four elements."]
+	quest.352877BA052117F4.title: "Awakened Supremium Bee"
 	quest.3553C1EFE9C91C93.quest_desc: ["Catches bees in cages."]
+	quest.3583CE9F6AC1F8A7.quest_desc: ["Infuse its spawn egg on the Infusion Altar. Mystical Agriculture, on wings."]
+	quest.3583CE9F6AC1F8A7.title: "Inferium Bee"
+	quest.358CB7C9FDF05784.quest_desc: ["Squeeze its spawn egg, in Immersive Engineering's squeezer."]
+	quest.358CB7C9FDF05784.title: "HOP Graphite Bee"
+	quest.35AC374AC92BF10B.quest_desc: ["Infuse an Inferium Bee."]
+	quest.35AC374AC92BF10B.title: "Prudentium Bee"
+	quest.35CAE1A5BD77E3E2.quest_desc: ["Cross an Osmium Bee with an Obsidian Bee."]
+	quest.35CAE1A5BD77E3E2.title: "Refined Obsidian Bee"
+	quest.35EB22A8181868FC.quest_desc: ["A Diamond Bee and a block of opal."]
+	quest.35EB22A8181868FC.title: "Opal Bee"
 	quest.363E154E1CFC9BB6.quest_desc: ["Never mind."]
+	quest.3646CFBE1F7B2DFE.quest_desc: ["Cross a Nomad Bee with a Reed Bee. Nomads sneak into the nests of Ashy Mining Bees."]
+	quest.3646CFBE1F7B2DFE.title: "&6Silicon Bee"
+	quest.364C819FE11923B6.quest_desc: ["Dragon breath, from Draconic Bees."]
+	quest.373F7D74CDD00BC2.quest_desc: ["A Draconic Bee in a dragon forge, with the blood of a fire dragon."]
+	quest.373F7D74CDD00BC2.title: "Fire Dragonsteel Bee"
+	quest.37490CCFD12288F6.quest_desc: ["A Diamond Bee and a block of ruby."]
+	quest.37490CCFD12288F6.title: "RuBee"
+	quest.379422F7170421F4.quest_desc: ["Feed the spawn egg of a Magentite Bee to a Ludicrite Bee."]
+	quest.379422F7170421F4.title: "Ridiculite Bee"
+	quest.37E352D1FFD7D524.quest_desc: ["Give a Sulfur Bee a Block of Monazite."]
+	quest.37E352D1FFD7D524.title: "Monazite Bee"
 	quest.37E5F3A3565C4160.quest_desc: ["Honey into bottles."]
-	quest.38D9C0570C116FD7.quest_desc: ["Sooner, or whole blocks, or bees that work without flying out."]
-	quest.38D9C0570C116FD7.title: "More upgrades"
+	quest.380BDF9D2AA51B06.quest_desc: ["Lay its spawn egg on the Natural Altar of Nature's Aura, with a catalyst for the Nether."]
+	quest.380BDF9D2AA51B06.title: "Tainted Gold Bee"
+	quest.38223F01BFD1C4D0.quest_desc: ["Give an Experience Bee a Super Enchanting Template."]
+	quest.38223F01BFD1C4D0.title: "Super Experience Bee"
+	quest.38289FC691977115.quest_desc: ["Bees spend less time inside."]
+	quest.38350CDAD9D8A7CD.quest_desc: ["Cross an Iron Bee with a Mason Bee."]
+	quest.38350CDAD9D8A7CD.title: "Silver Bee"
+	quest.388DA45C48501056.quest_desc: ["Two Iron and two Gold Bees, energized with Powah."]
+	quest.388DA45C48501056.title: "Energized Steel Bee"
+	quest.38BF19A421353C6A.quest_desc: ["Fusion crafting around its spawn egg, with Draconium Cores and dust."]
+	quest.38BF19A421353C6A.title: "Draconium Bee"
 	quest.393063E1FCCFC3F3.quest_desc: ["Finds nests."]
+	quest.39C0AE8E8A92FD05.quest_desc: ["Give a Diamond Bee a block of the third goo of Just Dire Things."]
+	quest.39C0AE8E8A92FD05.title: "Celestigem Bee"
+	quest.3A11E27999E353A5.quest_desc: ["Infuse a Prudentium Bee."]
+	quest.3A11E27999E353A5.title: "Tertium Bee"
+	quest.3A12511FBBF9F1DA.quest_desc: ["Blazing Crystal and Diamond Bees, energized with Powah."]
+	quest.3A12511FBBF9F1DA.title: "Niotic Crystal Bee"
+	quest.3A379D2A2FEB7B22.quest_desc: ["Drop its spawn egg into water, with fluix dust and Entro Dust."]
+	quest.3A379D2A2FEB7B22.title: "Entro Bee"
+	quest.3A392CAF6C8BDBBF.quest_desc: ["Cross a BlazBee with an Iron Bee."]
+	quest.3A392CAF6C8BDBBF.title: "Crimson Iron Bee"
+	quest.3A94F6558DCFC69B.quest_desc: ["A diamond and Arcane Essence around its spawn egg."]
+	quest.3A94F6558DCFC69B.title: "Arcane Essence Bee"
+	quest.3AAED9E963865BB0.quest_desc: ["Moves into an Obsidian Nest in the End. In the End it needs no flower at all."]
+	quest.3AAED9E963865BB0.title: "&6Draconic Bee"
+	quest.3AE8FA9F8CF157AD.quest_desc: ["Give a Pink Slimy Bee a bucket of Ether Gas."]
+	quest.3AE8FA9F8CF157AD.title: "Ether Gas Bee"
+	quest.3B3628E242BABD88.quest_desc: ["Give a Crystalline Bee a Block of Prosperity."]
+	quest.3B3628E242BABD88.title: "ProsperiBee"
+	quest.3B5A82738DE7C786.quest_desc: ["Give a Lava Bee a Starcore from the Eternal Starlight."]
+	quest.3B5A82738DE7C786.title: "Starcore Bee"
+	quest.3BCB9A45CBC82E81.quest_desc: ["Feed the spawn egg of a Ridiculite Bee to an Inanite Bee. You have gone too far."]
+	quest.3BCB9A45CBC82E81.title: "Insanite Bee"
+	quest.3BCFFB773259B092.quest_desc: ["A Redstone, a Gold and a Glowing Bee, in the alloy smelter."]
+	quest.3BCFFB773259B092.title: "Energetic Alloy Bee"
+	quest.3C46283AA07B5438.quest_desc: ["Give TNT to a plain bee. The CreeBee brings gunpowder, and a temper."]
+	quest.3C51334E116EA03C.quest_desc: ["Cross a Coal Bee with a Magmatic Bee."]
+	quest.3C51334E116EA03C.title: "Sulfur Bee"
+	quest.3CCD95CD704D4A86.quest_desc: ["Give a Coal Bee Raw Amaramber from the Eternal Starlight."]
+	quest.3CCD95CD704D4A86.title: "Amaramber Bee"
+	quest.3DEC2A3ADA55B34C.quest_desc: ["Fusion crafting again, with Awakened Cores."]
+	quest.3DEC2A3ADA55B34C.title: "Awakened Bee"
+	quest.3DF04A84B3205CCB.quest_desc: ["Crystalline and Neon Cuckoo Bee too."]
+	quest.3DF04A84B3205CCB.title: "Menril Bee"
+	quest.3EE8F4AB343CEE54.quest_desc: ["Cross a Crystalline Bee with an Ashy Mining Bee. The same pair can also give copper, tin and aluminium."]
+	quest.3EE8F4AB343CEE54.title: "Iron Bee"
+	quest.3F2B04D4E1E3DBB6.quest_desc: ["More at a time."]
+	quest.3FD83C992B4612B8.quest_desc: ["Only these bees."]
+	quest.3FF32988F07095F2.quest_desc: ["Moves into an End Stone Nest in the End. Pearls. It likes to teleport out of the hive."]
+	quest.3FF32988F07095F2.title: "&6Ender Bee"
+	quest.5092B823D53D1D89.quest_desc: ["Moves into a Nether Gold Nest in the Nether. Or cross a Crystalline Bee with a Mason Bee."]
+	quest.5092B823D53D1D89.title: "&6Gold Bee"
+	quest.50D8A056A8B5BB97.quest_desc: ["Energized Steel and BlazBees, energized with Powah."]
+	quest.50D8A056A8B5BB97.title: "Blazing Crystal Bee"
+	quest.512CF10386BCFF62.quest_desc: ["Cross a Magmatic Bee with a Nomad Bee. Blaze powder."]
+	quest.512CF10386BCFF62.title: "BlazBee"
+	quest.5163DF333D9739F9.quest_desc: ["Cross a Lava Bee with a Water Bee. It makes sense, if you think about it."]
+	quest.5163DF333D9739F9.title: "Obsidian Bee"
 	quest.51C5547291BD9EBE.quest_desc: ["Spins combs apart."]
 	quest.51C5547291BD9EBE.title: "&6Combs"
 	quest.51ECE6885E79B867.quest_desc: ["Makes them friends, tames nests, and breeds."]
 	quest.51ECE6885E79B867.title: "&6Keeping bees"
+	quest.52312E8EF07ED8ED.quest_desc: ["Leafcutter Bees, and mining bees."]
+	quest.526D3D9F80E63F19.quest_desc: ["A Diamond Bee and a block of moonstone."]
+	quest.526D3D9F80E63F19.title: "Moonstone Bee"
+	quest.52C9A5FFFCAFCE51.quest_desc: ["Its spawn egg and two Overcharged Crystals, in Oritech's atomic forge."]
+	quest.52C9A5FFFCAFCE51.title: "Prometheum Bee"
 	quest.52E1C0F5EC81CFD7.quest_desc: ["Something sleeps in it."]
+	quest.53289FD3E1D7402E.quest_desc: ["Grind its spawn egg in Oritech's grinder."]
+	quest.53289FD3E1D7402E.title: "Fluxite Bee"
+	quest.532EEBAB37F2BF33.quest_desc: ["Smelt it together with a Silicon Bee, in Ender IO's alloy smelter."]
+	quest.532EEBAB37F2BF33.title: "Redstone Alloy Bee"
+	quest.53A5ECDD3CA6C47F.quest_desc: ["Give a Radioactive Bee plutonium dust from Oritech."]
+	quest.53A5ECDD3CA6C47F.title: "Uranite Crystal Bee"
+	quest.54169F19EE09629C.quest_desc: ["Give a Spatial Bee a Fluix Pearl."]
+	quest.54169F19EE09629C.title: "Fluix Bee"
 	quest.54737456D9BDC3E7.quest_desc: ["Bees that make copper, diamonds, and stranger things. Catch one, and be kind."]
 	quest.54737456D9BDC3E7.title: "&6Productive Bees"
 	quest.54C4BBF986CDA572.quest_desc: ["Raises a bee from an egg."]
+	quest.54E51F7354871E1E.quest_desc: ["Straight into your AE2 network."]
+	quest.5520AE802241EFE5.quest_desc: ["An Obsidian and an Iron Bee with coal dust, in the alloy smelter."]
+	quest.5520AE802241EFE5.title: "Dark Steel Bee"
+	quest.5582D17AC26BDBEF.quest_desc: ["Feed the spawn egg of a Cyanite Bee to a Radioactive Bee."]
+	quest.5582D17AC26BDBEF.title: "Blutonium Bee"
+	quest.558CA6A9A1DD9F29.quest_desc: ["Pour molten lumium over the spawn egg of a Tin or a Silver Bee."]
+	quest.558CA6A9A1DD9F29.title: "Lumium Bee"
 	quest.55A2503D4C79CF8A.quest_desc: ["Two different bees may give a third."]
+	quest.55D8FB1D2FFED83D.quest_desc: ["A Diamond Bee and a block of onyx."]
+	quest.55D8FB1D2FFED83D.title: "Onyx Bee"
+	quest.56495AC4286B2856.quest_desc: ["Pour molten constantan over the spawn egg of a Copper or a Nickel Bee."]
+	quest.56495AC4286B2856.title: "Constantan Bee"
+	quest.56788FA7EAD353EB.quest_desc: ["The same two, by a river or on a beach. Digger Bees too."]
+	quest.568070BAF09C8D36.quest_desc: ["Crystalline and Neon Cuckoo Bee. Cuckoos sneak into the nests of Blue Banded Bees."]
+	quest.568070BAF09C8D36.title: "Iridium Bee"
 	quest.5684834CDAFCD1D5.quest_desc: ["Flowers and slabs for them. Some want a block of what they make."]
+	quest.573B51C7B4625F8B.quest_desc: ["Drop its spawn egg into water, with redstone, a Fluix Crystal and glowstone dust."]
+	quest.573B51C7B4625F8B.title: "Redstone Crystal Bee"
+	quest.573B6504C8C46260.quest_desc: ["More from every comb. Up to four in a hive."]
+	quest.573B6504C8C46260.title: "&6What a hive can do"
+	quest.574673BDB9FE9966.quest_desc: ["Much more, and the bees need not fly out."]
+	quest.5785F662BB6DD6CC.quest_desc: ["Cross an Ender Bee with a Gold Bee."]
+	quest.5785F662BB6DD6CC.title: "Platinum Bee"
+	quest.57873C7BA65A7A1B.quest_desc: ["Moves into a Nether Quartz Nest in the Nether. Quartz, and the mother of nearly every metal."]
+	quest.57873C7BA65A7A1B.title: "&6Crystalline Bee"
+	quest.57FAE59A902EFC34.quest_desc: ["Moves into a Nether Brick Nest in the Nether. Handle with care."]
+	quest.57FAE59A902EFC34.title: "&6Magmatic Bee"
 	quest.5838E6DC09F5536C.quest_desc: ["What it was made of."]
+	quest.583C07DDC24398AE.quest_desc: ["Fuse it with a Diamond Bee in Oritech's foundry."]
+	quest.583C07DDC24398AE.title: "Adamant Bee"
+	quest.58F3BBEE83EE6BD2.quest_desc: ["Throw its spawn egg into Occultism's spirit fire."]
+	quest.58F3BBEE83EE6BD2.title: "Iesnium Bee"
+	quest.5985637746159C26.quest_desc: ["Any gem turns a Diamond Bee into a bee of its own kind. Give it a block of amethyst."]
+	quest.5985637746159C26.title: "Amethyst Bee"
+	quest.59A4E22AB29BC473.quest_desc: ["Ashy and Chocolate Mining Bees, in the desert."]
 	quest.5A26C6E36AA88435.quest_desc: ["Room for two more bees."]
 	quest.5A26C6E36AA88435.title: "Expansion box"
+	quest.5A365F0EA7144846.quest_desc: ["What was in them comes out."]
 	quest.5A41F091491CB55B.quest_desc: ["Honey into power."]
+	quest.5A59CA2453586319.quest_desc: ["Spirited Crystal and Redstone Bees, energized with Powah. A great deal of power."]
+	quest.5A59CA2453586319.title: "Nitro Crystal Bee"
+	quest.5A7A3000B9363ED4.quest_desc: ["Sweat Bees. It has to be cold."]
+	quest.5AF1B0EA47898DB6.quest_desc: ["Everything: more, without flying, and whole blocks. The dearest of the four."]
+	quest.5B4BD968DAEF5DBA.quest_desc: ["Give a Lava Bee a bucket of Oritech's Strange Matter. Do not spill."]
+	quest.5B4BD968DAEF5DBA.title: "Strange Matter Bee"
+	quest.5B893D9953D80D6A.quest_desc: ["Pour molten invar over the spawn egg of a Nickel or an Iron Bee."]
+	quest.5B893D9953D80D6A.title: "Invar Bee"
+	quest.5C1307990966CAE9.quest_desc: ["Give a Diamond Bee a block of EvilCraft's dark gems."]
+	quest.5C1307990966CAE9.title: "Dark Gem Bee"
+	quest.5C8173B142C0A992.quest_desc: ["Give an Iron Bee a block of Primogel Goo, the first goo of Just Dire Things."]
+	quest.5C8173B142C0A992.title: "Ferricore Bee"
+	quest.5C82F05F4C08000E.quest_desc: ["Feed the spawn egg of a Blutonium Bee to a Cyanite Bee."]
+	quest.5C82F05F4C08000E.title: "Ludicrite Bee"
+	quest.5CB64121E6282B17.quest_desc: ["Pour molten signalum over the spawn egg of a Copper or a Silver Bee."]
+	quest.5CB64121E6282B17.title: "Signalum Bee"
+	quest.5CD7435C54E38EC7.quest_desc: ["Whole blocks of comb at once."]
+	quest.5D070F8B7AB99F8D.quest_desc: ["Fuse it with an Ancient Bee in Oritech's foundry."]
+	quest.5D070F8B7AB99F8D.title: "Duratium Bee"
+	quest.5D1535B528993C67.quest_desc: ["Cross a Diamond Bee with a Slimy Bee."]
+	quest.5D1535B528993C67.title: "Emerald Bee"
 	quest.5E604CBACF68730B.quest_desc: ["Faster, for power."]
 	quest.5E6F45EEEBE9D444.quest_desc: ["A centrifuge of that size."]
+	quest.5F6A39A04119BB2A.quest_desc: ["Give a Gold Bee the disc Gloomper Anthem. Stoneborn trade it, in the Undergarden."]
+	quest.5F6A39A04119BB2A.title: "Regalium Bee"
 	quest.5FE28A12B6F77041.quest_desc: ["Holds bees, combs and upgrades."]
 	quest.5FE28A12B6F77041.title: "Advanced beehive"
+	quest.70383E1D9D737DF3.quest_desc: ["A Diamond Bee and a block of aquamarine."]
+	quest.70383E1D9D737DF3.title: "Aquamarine Bee"
+	quest.709518869EB9AB70.quest_desc: ["Feed the spawn egg of an Obsidian Bee to a BlazBee."]
+	quest.709518869EB9AB70.title: "Bee of Infinity"
+	quest.709BCDB35D1CAB31.quest_desc: ["A Diamond Bee and a block of garnet."]
+	quest.709BCDB35D1CAB31.title: "Garnet Bee"
+	quest.70DFB338B27DC387.quest_desc: ["Crystalline and Ashy Mining Bee again. Which one you get is luck."]
+	quest.70DFB338B27DC387.title: "Copper Bee"
 	quest.70E4B968365A9935.quest_desc: ["Faster."]
+	quest.711D7D7BDD43AC0D.quest_desc: ["Whole blocks of comb."]
 	quest.711F8E1791DDB306.quest_desc: ["Its walls."]
+	quest.716FF8343D11F838.quest_desc: ["Give a Lava Bee a bucket of Oritech's sulfuric acid. It does not mind."]
+	quest.716FF8343D11F838.title: "Sulfuric Acid Bee"
+	quest.71847B171B3059D1.quest_desc: ["Infuse a Tertium Bee."]
+	quest.71847B171B3059D1.title: "Imperium Bee"
+	quest.719731C37C0EDFE3.quest_desc: ["Feed the spawn egg of a Ludicrite Bee to a Ridiculite Bee."]
+	quest.719731C37C0EDFE3.title: "Inanite Bee"
+	quest.72128D7FA776F4FD.quest_desc: ["Give a BlazBee Benitoite Ore."]
+	quest.72128D7FA776F4FD.title: "Benitoite Bee"
+	quest.7336A82E59F95928.quest_desc: ["Cross an Ender Bee with a Crystalline Bee. Its combs give Certus Quartz."]
+	quest.7336A82E59F95928.title: "Spatial Bee"
+	quest.73657E96BC83F5E9.quest_desc: ["Cross an Iron Bee with a Blue Banded Bee."]
+	quest.73657E96BC83F5E9.title: "Lead Bee"
+	quest.7370BFDD080F13C4.quest_desc: ["Drop its spawn egg into lava, with charged Certus Quartz and Sky Stone."]
+	quest.7370BFDD080F13C4.title: "Sky Bronze Bee"
+	quest.74B6B6B04441F021.quest_desc: ["Cross a Glowing Bee with a Chocolate Mining Bee. Watch it, it gets out."]
+	quest.74B6B6B04441F021.title: "Redstone Bee"
 	quest.74B906853C27D421.quest_desc: ["They follow you."]
-	quest.780D0531C67668C1.quest_desc: ["For the hive."]
-	quest.780D0531C67668C1.title: "More combs"
+	quest.74FB0BA5BA0BD761.quest_desc: ["Give a Coal Bee a block of graphite."]
+	quest.74FB0BA5BA0BD761.title: "Graphite Bee"
+	quest.74FE3CF200A11BDC.quest_desc: ["Pour molten Uru over the spawn egg of an Ancient Bee."]
+	quest.74FE3CF200A11BDC.title: "Uru Metal Bee"
+	quest.7551801F03E9CEC5.quest_desc: ["Give a Crystalline Bee a Block of Black Quartz."]
+	quest.7551801F03E9CEC5.title: "Black Quartz Bee"
+	quest.758F23D5D4DD69CC.quest_desc: ["Give a Slimy Bee pink slime from Industrial Foregoing."]
+	quest.758F23D5D4DD69CC.title: "Pink Slimy Bee"
+	quest.765BCF10547D66BE.quest_desc: ["Cross an Iron Bee with a Neon Cuckoo Bee."]
+	quest.765BCF10547D66BE.title: "Osmium Bee"
+	quest.778BC24044E889E8.quest_desc: ["Give an Arcanus Bee a block of runes."]
+	quest.778BC24044E889E8.title: "Rune Bee"
+	quest.779D805127A19511.quest_desc: ["Cross an Iron Bee with a Sweat Bee too."]
+	quest.779D805127A19511.title: "Zinc Bee"
+	quest.7823CF8D67FB82FF.quest_desc: ["Cross a Diamond Bee with an Iron Bee."]
+	quest.7823CF8D67FB82FF.title: "Titanium Bee"
+	quest.786657091269ED08.quest_desc: ["A Diamond Bee and a block of fluorite."]
+	quest.786657091269ED08.title: "Fluorite Bee"
+	quest.793CE8561AD35B3C.quest_desc: ["Cross a Reed Bee with a Resin Bee. String, by the hive."]
+	quest.793CE8561AD35B3C.title: "&6Silky Bee"
+	quest.7A1F14752AFD42CA.quest_desc: ["Fuse it with a Nickel Bee in Oritech's foundry."]
+	quest.7A1F14752AFD42CA.title: "Energite Bee"
 	quest.7AA27434922430B6.quest_desc: ["They notice."]
 	quest.7AA27434922430B6.title: "Better treats"
-	quest.7AD86E8C9760E28A.quest_desc: ["Put one down with a treat, and someone moves in."]
-	quest.7AD86E8C9760E28A.title: "Nests"
+	quest.7B5444E9526A3301.quest_desc: ["Cross a Coal Bee with a CreeBee."]
+	quest.7B5444E9526A3301.title: "Niter Bee"
 	quest.7BFA02A2A85B3F45.quest_desc: ["A bee in a bottle."]
 	quest.7BFA02A2A85B3F45.title: "&6Genes"
+	quest.7C1E2EF2BC752BCF.quest_desc: ["Cross a Lapis Bee with an Ender Bee. The one everybody wants."]
+	quest.7C1E2EF2BC752BCF.title: "Diamond Bee"
+	quest.7C9E849A12F13F97.quest_desc: ["Put its spawn egg under pressure, in PneumaticCraft's chamber."]
+	quest.7C9E849A12F13F97.title: "Compressed Iron Bee"
+	quest.7CD192ECFD6938EB.quest_desc: ["Carpenter Bees, Blue Banded Bees in acacia, cherry and dark oak, Resin Bees in spruce."]
+	quest.7CD192ECFD6938EB.title: "A hole in a tree"
+	quest.7CF50EA41E72E4AE.quest_desc: ["An Ender and an Iron Bee, in the alloy smelter."]
+	quest.7CF50EA41E72E4AE.title: "Pulsating Alloy Bee"
+	quest.7D0082EF7F90DF1C.quest_desc: ["The same, with the blood of a lightning dragon."]
+	quest.7D0082EF7F90DF1C.title: "Lightning Dragonsteel Bee"
+	quest.7D01A113C65D276B.quest_desc: ["Cross a Lead Bee with a Tin or a Silver Bee."]
+	quest.7D01A113C65D276B.title: "Antimony Bee"
+	quest.7D16C70921E1A1F5.quest_desc: ["Give a Draconic Bee Anglesite Ore."]
+	quest.7D16C70921E1A1F5.title: "Anglesite Bee"
 	quest.7D3D568CAB7EBE45.quest_desc: ["What stays behind."]
+	quest.7DA4C11DE903E946.quest_desc: ["Give an Obsidian Bee Malarite from the Eternal Starlight."]
+	quest.7DA4C11DE903E946.title: "Malarite Bee"
+	quest.7DBD53AF4CF86CEE.quest_desc: ["Give a Diamond Bee an Infused Diamond from RFTools."]
+	quest.7DBD53AF4CF86CEE.title: "Dimensional Bee"
+	quest.7E63910988EC0C2C.quest_desc: ["Give a Sweat Bee, from a Snow Nest, something frozen. Ice does it."]
+	quest.7E63910988EC0C2C.title: "&6Frosty Bee"
 	quest.7E680C731B4202EC.quest_desc: ["Feeds them treats."]
 	quest.7E8F36E61EB3E60D.quest_desc: ["Any comb of a metal or gem."]
+	quest.7E92AB53364791B4.quest_desc: ["Drop its spawn egg into lava, with charged Certus Quartz and Sky Stone."]
+	quest.7E92AB53364791B4.title: "Sky Osmium Bee"
 	quest.7EAA7F66BAAEBBF6.quest_desc: ["Combs go out here."]
+	quest.7EB5DA815F7E9353.quest_desc: ["Pour molten brass over the spawn egg of a Copper or a Zinc Bee."]
+	quest.7EB5DA815F7E9353.title: "Brass Bee"
+	quest.7EEED5B211A698D0.quest_desc: ["Cross an Iron Bee with a Crystalline Bee."]
+	quest.7EEED5B211A698D0.title: "Quartz Enriched Iron Bee"
+	quest.7F5B43FB5574487A.quest_desc: ["Give a Lava Bee a bucket of Oritech's Sheol Fire."]
+	quest.7F5B43FB5574487A.title: "Sheol Fire Bee"
+	quest.7F819F3C7B9217B1.quest_desc: ["Cross an Iron Bee with a CreeBee. Stand further back."]
+	quest.7F819F3C7B9217B1.title: "Radioactive Bee"
+	quest.7F8C3294764AA8FA.quest_desc: ["Feed the spawn egg of a Redstone Bee to an Obsidian Bee."]
+	quest.7F8C3294764AA8FA.title: "Flux Dust Bee"
 	quest.7FB3E3F605783336.quest_desc: ["One hive, many bees."]
 	quest.7FB3E3F605783336.title: "&6A hive as large as a house"
 }

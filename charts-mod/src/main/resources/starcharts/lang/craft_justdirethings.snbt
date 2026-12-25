@@ -1,8 +1,7 @@
 {
 	chapter.367E0F347CAAE84E.title: "&aJust Dire Things"
 	quest.1070D4738D448FB0.quest_desc: ["Up you go."]
-	quest.10F1C8179EBDBB60.quest_desc: ["They find their way."]
-	quest.10F1C8179EBDBB60.title: "For the bow"
+	quest.11A3735A3639D677.quest_desc: ["Pours over a whole area."]
 	quest.11C1CB8879901CDA.quest_desc: ["What it turns into."]
 	quest.11D642667856D23A.quest_desc: ["One creature into another."]
 	quest.1204F19EF3E8B487.quest_desc: ["Charges your tools as you go."]
@@ -10,13 +9,18 @@
 	quest.120B792258C3DD7C.quest_desc: ["For the machines of the mod."]
 	quest.120B792258C3DD7C.title: "&aMachines"
 	quest.121FBDB0DAFD3F03.quest_desc: ["Power out of coal, and the better kinds of it."]
+	quest.1258128DFA020CFC.quest_desc: ["Breathe down there."]
+	quest.127A9F4CFB69CDD5.quest_desc: ["Faster."]
 	quest.12D15524FA0368D2.quest_desc: ["Power out of refined goo fuel."]
 	quest.135EBC4670598E27.quest_desc: ["Two holes, one hallway."]
+	quest.1384EC520249C590.quest_desc: ["Drains a whole lake."]
 	quest.1436B0E1967B8031.quest_desc: ["Moves enchantments to the next metal."]
 	quest.1436B0E1967B8031.title: "&aUpgrades"
+	quest.145F1196DCB31AA7.quest_desc: ["Arrows find their way."]
+	quest.145F1196DCB31AA7.title: "&aFor the bow"
+	quest.152E5000E3FDB9AD.quest_desc: ["From Blazegold to Celestigem."]
 	quest.15405DB475369A69.quest_desc: ["Sees what is in a block."]
-	quest.16793C56D7873DB1.quest_desc: ["Ore through stone."]
-	quest.16793C56D7873DB1.title: "For seeing"
+	quest.1558964F67A9CFFA.quest_desc: ["Run faster."]
 	quest.16AFC16D520FD3EC.quest_desc: ["The best of the mod."]
 	quest.16AFC16D520FD3EC.title: "Armour"
 	quest.174E3B65BD85F978.quest_desc: ["It takes upgrades too."]
@@ -24,9 +28,13 @@
 	quest.17A415064457BC6B.quest_desc: ["Puts back what was there before."]
 	quest.185914E93B5DDCE8.quest_desc: ["It eats things of the End. Set diamond beside it."]
 	quest.185914E93B5DDCE8.title: "&aGoo, tier 3"
+	quest.19389101FE62A36D.quest_desc: ["Walk through a wall."]
+	quest.195674D8A7A10A9D.quest_desc: ["Swim in it."]
 	quest.195B857425C92AA3.quest_desc: ["Power to all around it."]
 	quest.1983FA822B4D2626.quest_desc: ["It eats Nether wart and magma cream. Set gold beside it."]
 	quest.1983FA822B4D2626.title: "&aGoo, tier 2"
+	quest.19A37085FE85690F.quest_desc: ["Sand and gravel come down all at once."]
+	quest.19F96922BFA890B2.quest_desc: ["And its leaves."]
 	quest.1A803704E963FBB2.quest_desc: ["Water for the day."]
 	quest.1AE130C7487B5F1F.quest_desc: ["Time runs faster where you point."]
 	quest.1B9E122D599EC2E8.quest_desc: ["What it turns into."]
@@ -34,27 +42,48 @@
 	quest.1CFA9AFC04997AFB.quest_desc: ["Lava is only warm."]
 	quest.1CFA9AFC04997AFB.title: "Armour"
 	quest.1D4E58114E1274DE.quest_desc: ["What it turns into."]
+	quest.1DBBEA63395A4AAE.quest_desc: ["Walk up blocks."]
+	quest.1E92A8184C560E59.quest_desc: ["Death will have to wait."]
 	quest.1EF91CFCFBD793BF.quest_desc: ["A pipe to your pockets."]
-	quest.1F7BC067F5E6477F.quest_desc: ["Faster, higher, or in the air."]
-	quest.1F7BC067F5E6477F.title: "For moving"
 	quest.1F8A6725064A77F2.quest_desc: ["The same again, over there."]
 	quest.1FDDC3B14B6DC53D.quest_desc: ["Your levels, in a block."]
 	quest.3062C2149D13F860.quest_desc: ["They smelt what they dig."]
 	quest.3062C2149D13F860.title: "Tools"
 	quest.319EED55CF1E8F39.quest_desc: ["Potions for the armour."]
+	quest.31C85B734EF14408.quest_desc: ["Arrows carry a potion, from a canister."]
+	quest.31F7523E2D1022BC.quest_desc: ["Pushes them all away."]
+	quest.31F7F49C5ABB3B5B.quest_desc: ["Drops things in front of it."]
+	quest.31F7F49C5ABB3B5B.title: "&aMore machines"
+	quest.32286533EC2FF32B.quest_desc: ["Ore comes out smelted."]
+	quest.32286533EC2FF32B.title: "&aWhat falls"
 	quest.3314D29FBBAA3DCE.quest_desc: ["Grows in the End. Bring the seed home."]
 	quest.33BB40A796876A99.quest_desc: ["For portals."]
+	quest.34D907B346356882.quest_desc: ["Tells you where ore is."]
+	quest.34D907B346356882.title: "&aFor seeing"
+	quest.35350C94B0B4583D.quest_desc: ["Clears the grass around you."]
+	quest.35880CF4F8771C50.quest_desc: ["Time will have to wait."]
 	quest.35ADD370917D9370.quest_desc: ["What it turns into."]
+	quest.368F6EEDA83FA4D1.quest_desc: ["Fall as far as you like."]
+	quest.36A82F5C7D65BB53.quest_desc: ["The whole tree."]
 	quest.38872A8F2A34C94C.quest_desc: ["Back to where it went wrong."]
 	quest.38A2123E7D1244A9.quest_desc: ["With a list of places."]
 	quest.39A39760ED1775C1.quest_desc: ["Remembers how your pockets were."]
+	quest.39C628D75892BDFF.quest_desc: ["It bursts where it lands."]
+	quest.3B91015C7AD82AAB.quest_desc: ["Turns one creature into another, and you choose which."]
+	quest.3BAE1EE7151044F6.quest_desc: ["And makes them glow."]
 	quest.3BBAEEDB71C52D64.quest_desc: ["Breaks."]
 	quest.3E4389ABB0797588.quest_desc: ["Burns longer than coal."]
+	quest.3E4B86B0CBFD2872.quest_desc: ["Wings in your chestplate."]
 	quest.3E769319F4751E7B.quest_desc: ["Nothing on it."]
 	quest.3EC1F9D34CB50D93.quest_desc: ["It eats what lives where the Warden does. Set netherite beside it."]
 	quest.3EC1F9D34CB50D93.title: "&aGoo, tier 4"
+	quest.3F19091F652F9F4A.quest_desc: ["Faster still, on power."]
 	quest.50839E7DDE11DACC.quest_desc: ["Swaps two halls. They may be worlds apart."]
+	quest.509569323F55ECE0.quest_desc: ["A bow of goo metal. Upgrades go in here too."]
 	quest.5271387044606264.quest_desc: ["Swaps two places."]
+	quest.53B8A0CD3294AEF6.quest_desc: ["One arrow for a whole crowd."]
+	quest.53E2BD1795592771.quest_desc: ["Slows everyone around you."]
+	quest.54287112543F96FD.quest_desc: ["Jump higher."]
 	quest.543CBE0A652A4DA1.quest_desc: ["Coal for a furnace, by the hundred."]
 	quest.549FDBBF4A80DBAD.quest_desc: ["So does this. You can fly in it."]
 	quest.549FDBBF4A80DBAD.title: "Armour"
@@ -65,32 +94,57 @@
 	quest.56252D9732FAF0BE.title: "Tools"
 	quest.5638C7446A684238.quest_desc: ["It eats sugar and rotten flesh. Set iron beside it."]
 	quest.5638C7446A684238.title: "&aGoo, tier 1"
+	quest.574BD3564FADBE6B.quest_desc: ["Gives a signal when a block is there."]
 	quest.579406A103C2B7F1.quest_desc: ["Pours."]
 	quest.57A650247A5975CB.quest_desc: ["Things grow faster on it."]
+	quest.57CBE146BCB033CA.quest_desc: ["See in the dark."]
+	quest.57CBE146BCB033CA.title: "&aFor staying alive"
 	quest.58595114A740C576.quest_desc: ["Gathers what lies around."]
+	quest.59242C8697E1A63A.quest_desc: ["Puts you out."]
+	quest.598D383F7F65D831.quest_desc: ["No wings needed."]
+	quest.5AE36192A93F96F5.quest_desc: ["Shows who is there."]
 	quest.5B8F0F397CD02653.quest_desc: ["Clicks for you."]
+	quest.5BD2F9879BC27962.quest_desc: ["Digs three by three, and more with better metal."]
+	quest.5BD2F9879BC27962.title: "&aFor digging"
+	quest.5C5075263F7000EE.quest_desc: ["They cannot see you from far away."]
+	quest.5DF2F9957F4AC769.quest_desc: ["The whole vein."]
 	quest.5FADE6713829E554.quest_desc: ["In a whole field, with a filter."]
 	quest.5FDAB2EC2D2A0B17.quest_desc: ["Things grow faster on it."]
 	quest.70C34803210617A5.quest_desc: ["Longer still."]
+	quest.713B1FFF7A41C3FE.quest_desc: ["From Ferricore to Blazegold, and nothing is lost."]
 	quest.714A40B322EC4996.quest_desc: ["Things grow faster on it."]
+	quest.717B85B068B064FE.quest_desc: ["It stays where it lands."]
 	quest.72964C275D323E60.quest_desc: ["These run on power."]
 	quest.72964C275D323E60.title: "Tools"
-	quest.72A3DC0D6F58EA7C.quest_desc: ["Death will have to wait."]
-	quest.72A3DC0D6F58EA7C.title: "For staying alive"
+	quest.72BD0AE11ACD117D.quest_desc: ["Shows it through the stone."]
+	quest.7398DA7D722A6A1A.quest_desc: ["Heals you, and it burns."]
+	quest.73AF8293CB349E1B.quest_desc: ["They forget what they were doing."]
+	quest.73AF8293CB349E1B.title: "&aFor the fight"
 	quest.73B0A486BAAE140C.quest_desc: ["Step forward through things."]
-	quest.746DF56083B552DB.quest_desc: ["Smelted, or straight into a chest."]
-	quest.746DF56083B552DB.title: "For what falls"
+	quest.73BE963656255A91.quest_desc: ["Swim faster."]
 	quest.746F31797F6EE44D.quest_desc: ["Makes a wall not be there for a moment."]
+	quest.74B007AC99E5418E.quest_desc: ["They stand still for good."]
+	quest.74B1C6EFCC7FB916.quest_desc: ["A block of time."]
 	quest.74D55528BA0B6E84.quest_desc: ["Places."]
 	quest.766BAC1BB4E9ED2E.quest_desc: ["They walk through walls, if you like."]
 	quest.766BAC1BB4E9ED2E.title: "Tools"
+	quest.76A66AD800C64850.quest_desc: ["All of it goes straight into a chest."]
 	quest.77AA1D16A80C360A.quest_desc: ["Catch, and let go."]
 	quest.78188524AF66BB0F.quest_desc: ["A whole field."]
+	quest.78A0052786821E6A.quest_desc: ["No waiting. It takes power."]
+	quest.792AF275FB20F422.quest_desc: ["The last."]
+	quest.7962064012FE2044.quest_desc: ["Meat comes out cooked."]
 	quest.7A2904178C3D58D9.quest_desc: ["A whole field."]
+	quest.7A422DFE2C874CB8.quest_desc: ["Nothing hurts, for a moment."]
+	quest.7A659A1DC152DDAA.quest_desc: ["Walk faster."]
+	quest.7A659A1DC152DDAA.title: "&aFor moving"
 	quest.7B104DA0FA3537FC.quest_desc: ["The longest."]
+	quest.7B80FD82E74A32F7.quest_desc: ["Takes off what ails you."]
 	quest.7BB7E29981B69714.quest_desc: ["Longer still."]
+	quest.7BFEF0F41DF923CF.quest_desc: ["They hit someone else."]
 	quest.7CD8DDC8DDE80730.quest_desc: ["And scoops."]
+	quest.7D614B0CD4F23FB5.quest_desc: ["And to the last."]
+	quest.7DA04CDD582695F3.quest_desc: ["Nine in one."]
+	quest.7DA04CDD582695F3.title: "&aBlocks and bows"
 	quest.7EED97B94E5D8747.quest_desc: ["Things grow faster on it."]
-	quest.7F2E535D20F042D4.quest_desc: ["Whole trees, veins or walls."]
-	quest.7F2E535D20F042D4.title: "For digging"
 }

@@ -1,51 +1,81 @@
 {
 	chapter.7983B3A81C97A1F9.title: "&dApotheosis"
+	quest.10577B2B2E89318F.quest_desc: ["Takes some enchantments off a thing. The thing is gone."]
 	quest.10AC356D5BB20513.quest_desc: ["Silk touch takes a spawner along. Runes change what it does."]
 	quest.10AC356D5BB20513.title: "&dSpawners"
+	quest.10DB22C5161A985A.quest_desc: ["It sleeps. Enchant it."]
 	quest.1138B8130CB0B03C.quest_desc: ["A potion that lasts."]
+	quest.1141F21946F3E377.quest_desc: ["For the bow."]
 	quest.14756481EDA726B0.quest_desc: ["Roll again."]
 	quest.14756481EDA726B0.title: "Reforging"
 	quest.153AB3516B7ADF3E.quest_desc: ["Use things on a spawner to change it."]
 	quest.153AB3516B7ADF3E.title: "Runes"
-	quest.15599C5E150D2FFA.quest_desc: ["Take enchantments off a thing."]
-	quest.15599C5E150D2FFA.title: "Tomes"
 	quest.17A6E73A917EDFCE.quest_desc: ["One more hole for a gem."]
 	quest.17A92F062E30DA49.quest_desc: ["Gem out, roll again, better, or cursed."]
 	quest.17A92F062E30DA49.title: "Sigils"
+	quest.1A0E3C686DAC771D.quest_desc: ["Takes a curse off, on an anvil."]
+	quest.1A0E3C686DAC771D.title: "&dFrom the enchanter's drawer"
+	quest.1A9088FE8CDE8059.quest_desc: ["Put a book in, and that one never comes up."]
+	quest.1B2C36B72A63037A.quest_desc: ["For whatever is left."]
+	quest.1BE1790D21E502D0.quest_desc: ["For the chest."]
 	quest.1C4B54D366A1F95D.quest_desc: ["Without you, in the light, or many at once."]
 	quest.1C4B54D366A1F95D.title: "What they do"
-	quest.1DFFC440DE6C512B.quest_desc: ["The last of them."]
-	quest.1DFFC440DE6C512B.title: "From the End"
+	quest.1CB27F626C3D8518.quest_desc: ["Shows one more of what you will get."]
+	quest.1D947C44D0F29D0C.quest_desc: ["Wants a tendril of the Warden."]
+	quest.1E1884A98A0989B0.quest_desc: ["More power, and more order."]
 	quest.1E6BB37313DA10E6.quest_desc: ["From mythic."]
-	quest.1E8F925E4DCA2C53.quest_desc: ["Only enchantments for that."]
-	quest.1E8F925E4DCA2C53.title: "Tomes for one kind"
+	quest.1EC4CEE953B002BC.quest_desc: ["Dragon breath, with more in it."]
+	quest.1FF6E4FA690C7FD1.quest_desc: ["You enchant a shelf to make it."]
+	quest.1FF6E4FA690C7FD1.title: "&dThe shelves, one by one"
 	quest.308B724DCF158B81.quest_desc: ["Shelves of the Nether. Three numbers count now: Eterna, Quanta and Arcana."]
 	quest.308B724DCF158B81.title: "&dEnchanting"
+	quest.31CCA8BD1A81753E.quest_desc: ["Takes them all."]
+	quest.3382B31998353ACA.quest_desc: ["Takes them all, and the thing is only worn."]
 	quest.33EC49F69079753A.quest_desc: ["Keep them tidy."]
 	quest.33EC49F69079753A.title: "Gem case"
+	quest.3433EFE2EC42C824.quest_desc: ["The same, by the sea."]
+	quest.34FE24B056485B04.quest_desc: ["More order."]
+	quest.356275CEEE93B217.quest_desc: ["Now the table gives treasure enchantments too."]
+	quest.35EE339CED7825B2.quest_desc: ["Holds nearly anyone."]
+	quest.360DF4B4F0C3FC3E.quest_desc: ["A book that takes only what fits a helmet. So nothing is wasted."]
+	quest.360DF4B4F0C3FC3E.title: "&dA book for each"
+	quest.370E143C28661EA0.quest_desc: ["It woke up."]
 	quest.37C55241BE64DEF4.quest_desc: ["From common loot."]
 	quest.37C55241BE64DEF4.title: "Common"
-	quest.3A982E18530172C4.quest_desc: ["For the next step."]
-	quest.3A982E18530172C4.title: "Better still"
+	quest.385B58D991AD9386.quest_desc: ["It keeps things steady."]
+	quest.399226B985932ED4.quest_desc: ["The heart of the sea, in a shelf."]
+	quest.39F2E60B5AA12D89.quest_desc: ["Prismarine in the wood."]
 	quest.3AEA697E7B6361D9.quest_desc: ["Take loot apart."]
 	quest.3AEA697E7B6361D9.title: "&dAffixes and gems"
 	quest.3BEE4E3758D07C68.quest_desc: ["Crushed gems."]
-	quest.3FAD55AB72EF8CE4.quest_desc: ["Not this one. Yes to treasure."]
-	quest.3FAD55AB72EF8CE4.title: "Choosy shelves"
+	quest.3C3BDC63A56BE993.quest_desc: ["And puts them into a spawner."]
+	quest.3F1BABE949EF204C.quest_desc: ["Less of everything."]
+	quest.5009C6EC4A5601A6.quest_desc: ["Shows two more."]
+	quest.5162B3CC547ED9E3.quest_desc: ["For the pickaxe."]
 	quest.53875760A389BA12.quest_desc: ["From rare."]
+	quest.53ADED3FC4525366.quest_desc: ["It hears you."]
 	quest.53E7C632062FA9CC.quest_desc: ["Shelves of the sea."]
 	quest.562DADD863A126F0.quest_desc: ["Put books in, take levels out."]
 	quest.563BB0846F5F260C.quest_desc: ["Change one line."]
 	quest.5796D6DB84D53AC9.quest_desc: ["Better enchanting, better loot, better monsters."]
 	quest.5796D6DB84D53AC9.title: "&dApotheosis"
 	quest.58B81D54E20F90AD.quest_desc: ["Three of a kind make a better one."]
-	quest.5F77A8AAAF749E0B.quest_desc: ["Sculk in the wood."]
-	quest.5F77A8AAAF749E0B.title: "From the deep"
+	quest.597EAB234E644F3C.quest_desc: ["For the rod."]
+	quest.5C3AF0EC49CC611C.quest_desc: ["Enchant it, and it wakes."]
+	quest.5C7E8371D6065CAB.quest_desc: ["A great deal of chaos, and no power at all."]
+	quest.5C7E8371D6065CAB.title: "&dOdd shelves"
+	quest.5CAE3CA93F3CDBCB.quest_desc: ["More power, and more chaos."]
+	quest.5DF001FA613246EE.quest_desc: ["Less power. That is useful too, when a recipe wants an exact number."]
+	quest.5E988DC78BB01EF3.quest_desc: ["Dragon breath in the wood."]
+	quest.5ED8C29DBA77154A.quest_desc: ["For the sword."]
+	quest.7038D86E0D7FF5EF.quest_desc: ["For the legs."]
+	quest.71102AF928144E90.quest_desc: ["For the feet."]
+	quest.7244BACED8E48BC8.quest_desc: ["So does this one."]
+	quest.72AB6FB1EF591923.quest_desc: ["The top. Nothing gives more Eterna."]
 	quest.73B3A20E49D68F25.quest_desc: ["Up to the very top."]
 	quest.73DEDCDA2CD68322.quest_desc: ["From epic."]
+	quest.774DEF4E3B8EAA6B.quest_desc: ["Pull it off the Warden."]
 	quest.77D7C25561BD1360.quest_desc: ["From uncommon."]
-	quest.7D0ACF4CBC2465F7.quest_desc: ["You enchant the shelf."]
-	quest.7D0ACF4CBC2465F7.title: "Infused"
-	quest.7F3E2C253D4954D3.quest_desc: ["See more of what you get, or less of a number."]
-	quest.7F3E2C253D4954D3.title: "Odd shelves"
+	quest.79F246CE9EF6FB03.quest_desc: ["You hear it twice."]
+	quest.7ED3795CB5DDE33E.quest_desc: ["Holds an animal. Once."]
 }
