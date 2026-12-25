@@ -103,6 +103,9 @@ def main():
     for t,v in MISSING.items():
         if t.startswith('storage'): tag('block','c:'+t,*({'id':x,'required':False} for x in v))
         tag('item','c:'+t,*({'id':x,'required':False} for x in v))
+    # older names that some mods still ask for: painted planks, prismaglass, metro windows and two bees had no recipe without these
+    for old,now in {**{f'{c}_dyes':f'dyes/{c}' for c in 'white orange magenta light_blue yellow lime pink gray light_gray cyan purple blue brown green red black'.split()},'glass':'glass_blocks','pollen':'pollens','dusts/niter':'dusts/saltpeter','storage_blocks/niter':'storage_blocks/saltpeter'}.items(): tag('item','c:'+old,{'id':'#c:'+now,'required':False})
+    tag('block','c:storage_blocks/niter',{'id':'#c:storage_blocks/saltpeter','required':False})
     for (k,t),v in T.items(): n,p=t.split(':'); js(D+f'{n}/tags/{k}/{p}.json',{'values':v})
     js(D+'neoforge/data_maps/item/furnace_fuels.json',{'values':{f'{ID}:{n}':{'burn_time':v[3]} for n,v in {**DUST,**BLOCK}.items() if v[3]}}); js(A+'lang/en_us.json',L)
     # ---- Almost Unified: which version of a part every recipe gives

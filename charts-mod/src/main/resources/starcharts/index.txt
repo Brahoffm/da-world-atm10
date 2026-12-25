@@ -7,7 +7,7 @@ craft_apotheosis c50cd610ceda
 craft_armor 1f58814c2b89
 craft_ars_elemental 33183f3f9e55
 craft_ars_nouveau 6e9874edaafb
-craft_artifacts 095d95b1d5d4
+craft_artifacts a5e239e806ff
 craft_astralsorcery 9f38783a282c
 craft_auroral 99700129d6fb
 craft_bigreactors efa4600b6440
@@ -17,10 +17,10 @@ craft_buildinggadgets2 def6e040d791
 craft_cataclysm 4dec3921a543
 craft_computercraft 36d6f9667fef
 craft_create b07f1ca8b61a
-craft_createaddition e780b0dd64ae
+craft_createaddition 63584b2f84a5
 craft_deeperdarker 6f6f80fa7142
 craft_draconicevolution f64de68f73a0
-craft_enderio f6e6b20f25bc
+craft_enderio 90324378ad31
 craft_envirocore ce410010ab6c
 craft_eternal_starlight 8b592c16d463
 craft_evilcraft 05ef31be02ab
@@ -32,7 +32,7 @@ craft_functionalstorage 8f327a6aa65c
 craft_handcrafted 5b8a5e9e9dbe
 craft_hostilenetworks db6c575d5d93
 craft_iceandfire 0de3a4e497c6
-craft_immersiveengineering 27b0bfe1b077
+craft_immersiveengineering d9a71a633b9e
 craft_industrialforegoing ee2fba013659
 craft_integrateddynamics 2efb9a42e943
 craft_irons_spellbooks a2a6c62ec4fe
@@ -56,7 +56,7 @@ craft_powah 53b0c41be785
 craft_productivebees a098159257d1
 craft_productivemetalworks 9c237e6b5421
 craft_productivetrees 98bedea9fe82
-craft_railcraft b023eb2ce672
+craft_railcraft 8f9730d00c59
 craft_redstonepen 8aea19f2b961
 craft_refinedstorage 2f0c31c3bdc6
 craft_rftoolsbase 16a8ef23fcd1
@@ -67,7 +67,7 @@ craft_sophisticatedstorage 015b21c7bb76
 craft_stevescarts 5839351b496d
 craft_supplementaries e8780a1de70f
 craft_the_bumblezone d91e1d2564e9
-craft_theurgy ec798cde9405
+craft_theurgy ddb342730bd4
 craft_toolbox 40a120a669bb
 craft_twilightforest 31c091e68436
 craft_undergarden e77eabedb173

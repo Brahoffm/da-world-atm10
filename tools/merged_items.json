@@ -1,0 +1,2610 @@
+{
+"ad_astra:iron_plate": [
+"c:plates/iron",
+"Iron Plate"
+],
+"ad_astra:iron_rod": [
+"c:rods/iron",
+"Iron Rod"
+],
+"ad_astra:steel_block": [
+"c:storage_blocks/steel",
+"Steel Block"
+],
+"ad_astra:steel_ingot": [
+"c:ingots/steel",
+"Steel Ingot"
+],
+"ad_astra:steel_nugget": [
+"c:nuggets/steel",
+"Steel Nugget"
+],
+"ad_astra:steel_plate": [
+"c:plates/steel",
+"Steel Plate"
+],
+"ad_astra:steel_rod": [
+"c:rods/steel",
+"Steel Rod"
+],
+"ae2:ender_dust": [
+"c:dusts/ender_pearl",
+"Ender Dust"
+],
+"ae2:silicon": [
+"c:silicon",
+"Silicon"
+],
+"appflux:diamond_dust": [
+"c:dusts/diamond",
+"Diamond Dust"
+],
+"appflux:emerald_dust": [
+"c:dusts/emerald",
+"Emerald Dust"
+],
+"create:brass_block": [
+"c:storage_blocks/brass",
+"Block of Brass"
+],
+"create:brass_ingot": [
+"c:ingots/brass",
+"Brass Ingot"
+],
+"create:brass_nugget": [
+"c:nuggets/brass",
+"Brass Nugget"
+],
+"create:brass_sheet": [
+"c:plates/brass",
+"Brass Sheet"
+],
+"create:copper_nugget": [
+"c:nuggets/copper",
+"Copper Nugget"
+],
+"create:copper_sheet": [
+"c:plates/copper",
+"Copper Sheet"
+],
+"create:golden_sheet": [
+"c:plates/gold",
+"Golden Sheet"
+],
+"create:iron_sheet": [
+"c:plates/iron",
+"Iron Sheet"
+],
+"create:powdered_obsidian": [
+"c:dusts/obsidian",
+"Powdered Obsidian"
+],
+"create:raw_zinc": [
+"c:raw_materials/zinc",
+"Raw Zinc"
+],
+"create:raw_zinc_block": [
+"c:storage_blocks/raw_zinc",
+"Block of Raw Zinc"
+],
+"create:zinc_block": [
+"c:storage_blocks/zinc",
+"Block of Zinc"
+],
+"create:zinc_ingot": [
+"c:ingots/zinc",
+"Zinc Ingot"
+],
+"create:zinc_nugget": [
+"c:nuggets/zinc",
+"Zinc Nugget"
+],
+"createaddition:brass_rod": [
+"c:rods/brass",
+"Brass Rod"
+],
+"createaddition:copper_rod": [
+"c:rods/copper",
+"Copper Rod"
+],
+"createaddition:copper_wire": [
+"c:wires/copper",
+"Copper Wire"
+],
+"createaddition:electrum_block": [
+"c:storage_blocks/electrum",
+"Electrum Block"
+],
+"createaddition:electrum_ingot": [
+"c:ingots/electrum",
+"Electrum Ingot"
+],
+"createaddition:electrum_nugget": [
+"c:nuggets/electrum",
+"Electrum Nugget"
+],
+"createaddition:electrum_rod": [
+"c:rods/electrum",
+"Electrum Rod"
+],
+"createaddition:electrum_sheet": [
+"c:plates/electrum",
+"Electrum Sheet"
+],
+"createaddition:electrum_wire": [
+"c:wires/electrum",
+"Electrum Wire"
+],
+"createaddition:gold_rod": [
+"c:rods/gold",
+"Gold Rod"
+],
+"createaddition:gold_wire": [
+"c:wires/gold",
+"Gold Wire"
+],
+"createaddition:iron_rod": [
+"c:rods/iron",
+"Iron Rod"
+],
+"createaddition:iron_wire": [
+"c:wires/iron",
+"Iron Wire"
+],
+"createaddition:zinc_sheet": [
+"c:plates/zinc",
+"Zinc Sheet"
+],
+"enderio:iron_gear": [
+"c:gears/iron",
+"Infinity Bimetal Gear"
+],
+"enderio:powdered_coal": [
+"c:dusts/coal",
+"Powdered Coal"
+],
+"enderio:powdered_copper": [
+"c:dusts/copper",
+"Powdered Copper"
+],
+"enderio:powdered_ender_pearl": [
+"c:dusts/ender_pearl",
+"Powdered Ender Pearl"
+],
+"enderio:powdered_gold": [
+"c:dusts/gold",
+"Powdered Gold"
+],
+"enderio:powdered_iron": [
+"c:dusts/iron",
+"Powdered Iron"
+],
+"enderio:powdered_lapis_lazuli": [
+"c:dusts/lapis",
+"Powdered Lapis Lazuli"
+],
+"enderio:powdered_obsidian": [
+"c:dusts/obsidian",
+"Powdered Obsidian"
+],
+"enderio:powdered_quartz": [
+"c:dusts/quartz",
+"Powdered Quartz"
+],
+"enderio:powdered_tin": [
+"c:dusts/tin",
+"Powdered Tin"
+],
+"enderio:silicon": [
+"c:silicon",
+"Silicon"
+],
+"envirocore:obsidian_plate": [
+"c:plates/obsidian",
+"Obsidian Plate"
+],
+"eternal_starlight:saltpeter_powder": [
+"c:dusts/saltpeter",
+"Saltpeter Powder"
+],
+"everythingcopper:copper_nugget": [
+"c:nuggets/copper",
+"Copper Nugget"
+],
+"extended_industrialization:netherite_dust": [
+"c:dusts/netherite",
+"Netherite Dust"
+],
+"extendedae:silicon_block": [
+"c:storage_blocks/silicon",
+"Block of Silicon"
+],
+"iceandfire:copper_nugget": [
+"c:nuggets/copper",
+"Copper Nugget"
+],
+"iceandfire:raw_silver": [
+"c:raw_materials/silver",
+"Raw Silver"
+],
+"iceandfire:raw_silver_block": [
+"c:storage_blocks/raw_silver",
+"Raw Silver Block"
+],
+"iceandfire:sapphire_gem": [
+"c:gems/sapphire",
+"Sapphire"
+],
+"iceandfire:silver_block": [
+"c:storage_blocks/silver",
+"Silver Block"
+],
+"iceandfire:silver_ingot": [
+"c:ingots/silver",
+"Silver Ingot"
+],
+"iceandfire:silver_nugget": [
+"c:nuggets/silver",
+"Silver Nugget"
+],
+"immersiveengineering:coal_coke": [
+"c:coal_coke",
+"Coal Coke"
+],
+"immersiveengineering:coke": [
+"c:storage_blocks/coal_coke",
+"Block of Coal Coke"
+],
+"immersiveengineering:dust_aluminum": [
+"c:dusts/aluminum",
+"Aluminium Grit"
+],
+"immersiveengineering:dust_coke": [
+"c:dusts/coal_coke",
+"Coke Dust"
+],
+"immersiveengineering:dust_constantan": [
+"c:dusts/constantan",
+"Constantan Grit"
+],
+"immersiveengineering:dust_copper": [
+"c:dusts/copper",
+"Copper Grit"
+],
+"immersiveengineering:dust_electrum": [
+"c:dusts/electrum",
+"Electrum Grit"
+],
+"immersiveengineering:dust_gold": [
+"c:dusts/gold",
+"Gold Grit"
+],
+"immersiveengineering:dust_iron": [
+"c:dusts/iron",
+"Iron Grit"
+],
+"immersiveengineering:dust_lead": [
+"c:dusts/lead",
+"Lead Grit"
+],
+"immersiveengineering:dust_nickel": [
+"c:dusts/nickel",
+"Nickel Grit"
+],
+"immersiveengineering:dust_saltpeter": [
+"c:dusts/saltpeter",
+"Nitrate Dust"
+],
+"immersiveengineering:dust_silver": [
+"c:dusts/silver",
+"Silver Grit"
+],
+"immersiveengineering:dust_steel": [
+"c:dusts/steel",
+"Steel Grit"
+],
+"immersiveengineering:dust_sulfur": [
+"c:dusts/sulfur",
+"Sulfur Dust"
+],
+"immersiveengineering:dust_uranium": [
+"c:dusts/uranium",
+"Uranium Grit"
+],
+"immersiveengineering:dust_wood": [
+"c:dusts/wood",
+"Sawdust"
+],
+"immersiveengineering:ingot_aluminum": [
+"c:ingots/aluminum",
+"Aluminium Ingot"
+],
+"immersiveengineering:ingot_constantan": [
+"c:ingots/constantan",
+"Constantan Ingot"
+],
+"immersiveengineering:ingot_electrum": [
+"c:ingots/electrum",
+"Electrum Ingot"
+],
+"immersiveengineering:ingot_lead": [
+"c:ingots/lead",
+"Lead Ingot"
+],
+"immersiveengineering:ingot_nickel": [
+"c:ingots/nickel",
+"Nickel Ingot"
+],
+"immersiveengineering:ingot_silver": [
+"c:ingots/silver",
+"Silver Ingot"
+],
+"immersiveengineering:ingot_steel": [
+"c:ingots/steel",
+"Steel Ingot"
+],
+"immersiveengineering:ingot_uranium": [
+"c:ingots/uranium",
+"Uranium Ingot"
+],
+"immersiveengineering:nugget_aluminum": [
+"c:nuggets/aluminum",
+"Aluminium Nugget"
+],
+"immersiveengineering:nugget_constantan": [
+"c:nuggets/constantan",
+"Constantan Nugget"
+],
+"immersiveengineering:nugget_copper": [
+"c:nuggets/copper",
+"Copper Nugget"
+],
+"immersiveengineering:nugget_electrum": [
+"c:nuggets/electrum",
+"Electrum Nugget"
+],
+"immersiveengineering:nugget_lead": [
+"c:nuggets/lead",
+"Lead Nugget"
+],
+"immersiveengineering:nugget_netherite": [
+"c:nuggets/netherite",
+"Netherite Nugget"
+],
+"immersiveengineering:nugget_nickel": [
+"c:nuggets/nickel",
+"Nickel Nugget"
+],
+"immersiveengineering:nugget_silver": [
+"c:nuggets/silver",
+"Silver Nugget"
+],
+"immersiveengineering:nugget_steel": [
+"c:nuggets/steel",
+"Steel Nugget"
+],
+"immersiveengineering:nugget_uranium": [
+"c:nuggets/uranium",
+"Uranium Nugget"
+],
+"immersiveengineering:plate_aluminum": [
+"c:plates/aluminum",
+"Aluminium Plate"
+],
+"immersiveengineering:plate_constantan": [
+"c:plates/constantan",
+"Constantan Plate"
+],
+"immersiveengineering:plate_copper": [
+"c:plates/copper",
+"Copper Plate"
+],
+"immersiveengineering:plate_electrum": [
+"c:plates/electrum",
+"Electrum Plate"
+],
+"immersiveengineering:plate_gold": [
+"c:plates/gold",
+"Gold Plate"
+],
+"immersiveengineering:plate_iron": [
+"c:plates/iron",
+"Iron Plate"
+],
+"immersiveengineering:plate_lead": [
+"c:plates/lead",
+"Lead Plate"
+],
+"immersiveengineering:plate_nickel": [
+"c:plates/nickel",
+"Nickel Plate"
+],
+"immersiveengineering:plate_silver": [
+"c:plates/silver",
+"Silver Plate"
+],
+"immersiveengineering:plate_steel": [
+"c:plates/steel",
+"Steel Plate"
+],
+"immersiveengineering:plate_uranium": [
+"c:plates/uranium",
+"Uranium Plate"
+],
+"immersiveengineering:raw_aluminum": [
+"c:raw_materials/aluminum",
+"Raw Bauxite"
+],
+"immersiveengineering:raw_block_aluminum": [
+"c:storage_blocks/raw_aluminum",
+"Block of Raw Bauxite"
+],
+"immersiveengineering:raw_block_lead": [
+"c:storage_blocks/raw_lead",
+"Block of Raw Lead"
+],
+"immersiveengineering:raw_block_nickel": [
+"c:storage_blocks/raw_nickel",
+"Block of Raw Nickel"
+],
+"immersiveengineering:raw_block_silver": [
+"c:storage_blocks/raw_silver",
+"Block of Raw Silver"
+],
+"immersiveengineering:raw_block_uranium": [
+"c:storage_blocks/raw_uranium",
+"Block of Raw Uranium"
+],
+"immersiveengineering:raw_lead": [
+"c:raw_materials/lead",
+"Raw Lead"
+],
+"immersiveengineering:raw_nickel": [
+"c:raw_materials/nickel",
+"Raw Nickel"
+],
+"immersiveengineering:raw_silver": [
+"c:raw_materials/silver",
+"Raw Silver"
+],
+"immersiveengineering:raw_uranium": [
+"c:raw_materials/uranium",
+"Raw Uranium"
+],
+"immersiveengineering:stick_aluminum": [
+"c:rods/aluminum",
+"Aluminium Rod"
+],
+"immersiveengineering:stick_iron": [
+"c:rods/iron",
+"Iron Rod"
+],
+"immersiveengineering:stick_netherite": [
+"c:rods/netherite",
+"Netherite Rod"
+],
+"immersiveengineering:stick_steel": [
+"c:rods/steel",
+"Steel Rod"
+],
+"immersiveengineering:storage_aluminum": [
+"c:storage_blocks/aluminum",
+"Block of Aluminium"
+],
+"immersiveengineering:storage_constantan": [
+"c:storage_blocks/constantan",
+"Block of Constantan"
+],
+"immersiveengineering:storage_electrum": [
+"c:storage_blocks/electrum",
+"Block of Electrum"
+],
+"immersiveengineering:storage_lead": [
+"c:storage_blocks/lead",
+"Block of Lead"
+],
+"immersiveengineering:storage_nickel": [
+"c:storage_blocks/nickel",
+"Block of Nickel"
+],
+"immersiveengineering:storage_silver": [
+"c:storage_blocks/silver",
+"Block of Silver"
+],
+"immersiveengineering:storage_steel": [
+"c:storage_blocks/steel",
+"Block of Steel"
+],
+"immersiveengineering:storage_uranium": [
+"c:storage_blocks/uranium",
+"Block of Uranium"
+],
+"immersiveengineering:wire_aluminum": [
+"c:wires/aluminum",
+"Aluminium Wire"
+],
+"immersiveengineering:wire_copper": [
+"c:wires/copper",
+"Copper Wire"
+],
+"immersiveengineering:wire_electrum": [
+"c:wires/electrum",
+"Electrum Wire"
+],
+"immersiveengineering:wire_lead": [
+"c:wires/lead",
+"Lead Wire"
+],
+"immersiveengineering:wire_steel": [
+"c:wires/steel",
+"Steel Wire"
+],
+"industrialforegoing:gold_gear": [
+"c:gears/gold",
+"Gold Gear"
+],
+"industrialforegoing:iron_gear": [
+"c:gears/iron",
+"Iron Gear"
+],
+"irons_jewelry:peridot": [
+"c:gems/peridot",
+"Peridot"
+],
+"irons_jewelry:ruby": [
+"c:gems/ruby",
+"Ruby"
+],
+"irons_jewelry:sapphire": [
+"c:gems/sapphire",
+"Sapphire"
+],
+"ironstar:coke": [
+"c:coal_coke",
+"Coke"
+],
+"ironstar:coke_block": [
+"c:storage_blocks/coal_coke",
+"Block of Coke"
+],
+"ironstar:copper_dust": [
+"c:dusts/copper",
+"Copper Dust"
+],
+"ironstar:gold_dust": [
+"c:dusts/gold",
+"Gold Dust"
+],
+"ironstar:iron_dust": [
+"c:dusts/iron",
+"Iron Dust"
+],
+"justdirethings:charcoal": [
+"c:storage_blocks/charcoal",
+"Charcoal Block"
+],
+"mekanism:block_bronze": [
+"c:storage_blocks/bronze",
+"Block of Bronze"
+],
+"mekanism:block_charcoal": [
+"c:storage_blocks/charcoal",
+"Block of Charcoal"
+],
+"mekanism:block_fluorite": [
+"c:storage_blocks/fluorite",
+"Block of Fluorite"
+],
+"mekanism:block_lead": [
+"c:storage_blocks/lead",
+"Block of Lead"
+],
+"mekanism:block_osmium": [
+"c:storage_blocks/osmium",
+"Block of Osmium"
+],
+"mekanism:block_raw_lead": [
+"c:storage_blocks/raw_lead",
+"Block of Raw Lead"
+],
+"mekanism:block_raw_osmium": [
+"c:storage_blocks/raw_osmium",
+"Block of Raw Osmium"
+],
+"mekanism:block_raw_tin": [
+"c:storage_blocks/raw_tin",
+"Block of Raw Tin"
+],
+"mekanism:block_raw_uranium": [
+"c:storage_blocks/raw_uranium",
+"Block of Raw Uranium"
+],
+"mekanism:block_steel": [
+"c:storage_blocks/steel",
+"Block of Steel"
+],
+"mekanism:block_tin": [
+"c:storage_blocks/tin",
+"Block of Tin"
+],
+"mekanism:block_uranium": [
+"c:storage_blocks/uranium",
+"Block of Uranium"
+],
+"mekanism:clump_copper": [
+"c:clumps/copper",
+"Copper Clump"
+],
+"mekanism:clump_gold": [
+"c:clumps/gold",
+"Gold Clump"
+],
+"mekanism:clump_iron": [
+"c:clumps/iron",
+"Iron Clump"
+],
+"mekanism:dust_bronze": [
+"c:dusts/bronze",
+"Bronze Dust"
+],
+"mekanism:dust_charcoal": [
+"c:dusts/charcoal",
+"Charcoal Dust"
+],
+"mekanism:dust_coal": [
+"c:dusts/coal",
+"Coal Dust"
+],
+"mekanism:dust_copper": [
+"c:dusts/copper",
+"Copper Dust"
+],
+"mekanism:dust_diamond": [
+"c:dusts/diamond",
+"Diamond Dust"
+],
+"mekanism:dust_emerald": [
+"c:dusts/emerald",
+"Emerald Dust"
+],
+"mekanism:dust_fluorite": [
+"c:dusts/fluorite",
+"Fluorite Dust"
+],
+"mekanism:dust_gold": [
+"c:dusts/gold",
+"Gold Dust"
+],
+"mekanism:dust_iron": [
+"c:dusts/iron",
+"Iron Dust"
+],
+"mekanism:dust_lapis_lazuli": [
+"c:dusts/lapis",
+"Lapis Lazuli Dust"
+],
+"mekanism:dust_lead": [
+"c:dusts/lead",
+"Lead Dust"
+],
+"mekanism:dust_netherite": [
+"c:dusts/netherite",
+"Netherite Dust"
+],
+"mekanism:dust_obsidian": [
+"c:dusts/obsidian",
+"Obsidian Dust"
+],
+"mekanism:dust_osmium": [
+"c:dusts/osmium",
+"Osmium Dust"
+],
+"mekanism:dust_quartz": [
+"c:dusts/quartz",
+"Quartz Dust"
+],
+"mekanism:dust_steel": [
+"c:dusts/steel",
+"Steel Dust"
+],
+"mekanism:dust_sulfur": [
+"c:dusts/sulfur",
+"Sulfur Dust"
+],
+"mekanism:dust_tin": [
+"c:dusts/tin",
+"Tin Dust"
+],
+"mekanism:dust_uranium": [
+"c:dusts/uranium",
+"Uranium Dust"
+],
+"mekanism:fluorite_gem": [
+"c:gems/fluorite",
+"Fluorite"
+],
+"mekanism:ingot_bronze": [
+"c:ingots/bronze",
+"Bronze Ingot"
+],
+"mekanism:ingot_lead": [
+"c:ingots/lead",
+"Lead Ingot"
+],
+"mekanism:ingot_osmium": [
+"c:ingots/osmium",
+"Osmium Ingot"
+],
+"mekanism:ingot_steel": [
+"c:ingots/steel",
+"Steel Ingot"
+],
+"mekanism:ingot_tin": [
+"c:ingots/tin",
+"Tin Ingot"
+],
+"mekanism:ingot_uranium": [
+"c:ingots/uranium",
+"Uranium Ingot"
+],
+"mekanism:nugget_bronze": [
+"c:nuggets/bronze",
+"Bronze Nugget"
+],
+"mekanism:nugget_lead": [
+"c:nuggets/lead",
+"Lead Nugget"
+],
+"mekanism:nugget_osmium": [
+"c:nuggets/osmium",
+"Osmium Nugget"
+],
+"mekanism:nugget_steel": [
+"c:nuggets/steel",
+"Steel Nugget"
+],
+"mekanism:nugget_tin": [
+"c:nuggets/tin",
+"Tin Nugget"
+],
+"mekanism:nugget_uranium": [
+"c:nuggets/uranium",
+"Uranium Nugget"
+],
+"mekanism:raw_lead": [
+"c:raw_materials/lead",
+"Raw Lead"
+],
+"mekanism:raw_osmium": [
+"c:raw_materials/osmium",
+"Raw Osmium"
+],
+"mekanism:raw_tin": [
+"c:raw_materials/tin",
+"Raw Tin"
+],
+"mekanism:raw_uranium": [
+"c:raw_materials/uranium",
+"Raw Uranium"
+],
+"mekanism:salt": [
+"c:dusts/salt",
+"Salt"
+],
+"mekanism:sawdust": [
+"c:dusts/wood",
+"Sawdust"
+],
+"mekmm:block_raw_silver": [
+"c:storage_blocks/raw_silver",
+"Block of Raw Silver"
+],
+"mekmm:block_silver": [
+"c:storage_blocks/silver",
+"Block of Silver"
+],
+"mekmm:dust_silver": [
+"c:dusts/silver",
+"Silver Dust"
+],
+"mekmm:ingot_silver": [
+"c:ingots/silver",
+"Silver Ingot"
+],
+"mekmm:nugget_silver": [
+"c:nuggets/silver",
+"Silver Nugget"
+],
+"mekmm:raw_silver": [
+"c:raw_materials/silver",
+"Raw Silver"
+],
+"mffs:steel_ingot": [
+"c:ingots/steel",
+"Steel Ingot"
+],
+"mifa:netherite_gear": [
+"c:gears/netherite",
+"Netherite Gear"
+],
+"modern_industrialization:aluminum_block": [
+"c:storage_blocks/aluminum",
+"Block of Aluminum"
+],
+"modern_industrialization:aluminum_dust": [
+"c:dusts/aluminum",
+"Aluminum Dust"
+],
+"modern_industrialization:aluminum_gear": [
+"c:gears/aluminum",
+"Aluminum Gear"
+],
+"modern_industrialization:aluminum_ingot": [
+"c:ingots/aluminum",
+"Aluminum Ingot"
+],
+"modern_industrialization:aluminum_nugget": [
+"c:nuggets/aluminum",
+"Aluminum Nugget"
+],
+"modern_industrialization:aluminum_plate": [
+"c:plates/aluminum",
+"Aluminum Plate"
+],
+"modern_industrialization:aluminum_rod": [
+"c:rods/aluminum",
+"Aluminum Rod"
+],
+"modern_industrialization:aluminum_wire": [
+"c:wires/aluminum",
+"Aluminum Wire"
+],
+"modern_industrialization:bronze_block": [
+"c:storage_blocks/bronze",
+"Block of Bronze"
+],
+"modern_industrialization:bronze_dust": [
+"c:dusts/bronze",
+"Bronze Dust"
+],
+"modern_industrialization:bronze_gear": [
+"c:gears/bronze",
+"Bronze Gear"
+],
+"modern_industrialization:bronze_ingot": [
+"c:ingots/bronze",
+"Bronze Ingot"
+],
+"modern_industrialization:bronze_nugget": [
+"c:nuggets/bronze",
+"Bronze Nugget"
+],
+"modern_industrialization:bronze_plate": [
+"c:plates/bronze",
+"Bronze Plate"
+],
+"modern_industrialization:bronze_rod": [
+"c:rods/bronze",
+"Bronze Rod"
+],
+"modern_industrialization:coal_dust": [
+"c:dusts/coal",
+"Coal Dust"
+],
+"modern_industrialization:coke": [
+"c:coal_coke",
+"Coke"
+],
+"modern_industrialization:coke_dust": [
+"c:dusts/coal_coke",
+"Coke Dust"
+],
+"modern_industrialization:copper_dust": [
+"c:dusts/copper",
+"Copper Dust"
+],
+"modern_industrialization:copper_gear": [
+"c:gears/copper",
+"Copper Gear"
+],
+"modern_industrialization:copper_nugget": [
+"c:nuggets/copper",
+"Copper Nugget"
+],
+"modern_industrialization:copper_plate": [
+"c:plates/copper",
+"Copper Plate"
+],
+"modern_industrialization:copper_rod": [
+"c:rods/copper",
+"Copper Rod"
+],
+"modern_industrialization:copper_wire": [
+"c:wires/copper",
+"Copper Wire"
+],
+"modern_industrialization:diamond_dust": [
+"c:dusts/diamond",
+"Diamond Dust"
+],
+"modern_industrialization:electrum_block": [
+"c:storage_blocks/electrum",
+"Block of Electrum"
+],
+"modern_industrialization:electrum_dust": [
+"c:dusts/electrum",
+"Electrum Dust"
+],
+"modern_industrialization:electrum_ingot": [
+"c:ingots/electrum",
+"Electrum Ingot"
+],
+"modern_industrialization:electrum_nugget": [
+"c:nuggets/electrum",
+"Electrum Nugget"
+],
+"modern_industrialization:electrum_plate": [
+"c:plates/electrum",
+"Electrum Plate"
+],
+"modern_industrialization:electrum_wire": [
+"c:wires/electrum",
+"Electrum Wire"
+],
+"modern_industrialization:emerald_dust": [
+"c:dusts/emerald",
+"Emerald Dust"
+],
+"modern_industrialization:gold_dust": [
+"c:dusts/gold",
+"Gold Dust"
+],
+"modern_industrialization:gold_gear": [
+"c:gears/gold",
+"Gold Gear"
+],
+"modern_industrialization:gold_plate": [
+"c:plates/gold",
+"Gold Plate"
+],
+"modern_industrialization:gold_rod": [
+"c:rods/gold",
+"Gold Rod"
+],
+"modern_industrialization:invar_block": [
+"c:storage_blocks/invar",
+"Block of Invar"
+],
+"modern_industrialization:invar_dust": [
+"c:dusts/invar",
+"Invar Dust"
+],
+"modern_industrialization:invar_gear": [
+"c:gears/invar",
+"Invar Gear"
+],
+"modern_industrialization:invar_ingot": [
+"c:ingots/invar",
+"Invar Ingot"
+],
+"modern_industrialization:invar_nugget": [
+"c:nuggets/invar",
+"Invar Nugget"
+],
+"modern_industrialization:invar_plate": [
+"c:plates/invar",
+"Invar Plate"
+],
+"modern_industrialization:invar_rod": [
+"c:rods/invar",
+"Invar Rod"
+],
+"modern_industrialization:iridium_block": [
+"c:storage_blocks/iridium",
+"Block of Iridium"
+],
+"modern_industrialization:iridium_dust": [
+"c:dusts/iridium",
+"Iridium Dust"
+],
+"modern_industrialization:iridium_ingot": [
+"c:ingots/iridium",
+"Iridium Ingot"
+],
+"modern_industrialization:iridium_nugget": [
+"c:nuggets/iridium",
+"Iridium Nugget"
+],
+"modern_industrialization:iridium_plate": [
+"c:plates/iridium",
+"Iridium Plate"
+],
+"modern_industrialization:iron_dust": [
+"c:dusts/iron",
+"Iron Dust"
+],
+"modern_industrialization:iron_gear": [
+"c:gears/iron",
+"Iron Gear"
+],
+"modern_industrialization:iron_plate": [
+"c:plates/iron",
+"Iron Plate"
+],
+"modern_industrialization:iron_rod": [
+"c:rods/iron",
+"Iron Rod"
+],
+"modern_industrialization:lapis_dust": [
+"c:dusts/lapis",
+"Lapis Lazuli Dust"
+],
+"modern_industrialization:lead_block": [
+"c:storage_blocks/lead",
+"Block of Lead"
+],
+"modern_industrialization:lead_dust": [
+"c:dusts/lead",
+"Lead Dust"
+],
+"modern_industrialization:lead_ingot": [
+"c:ingots/lead",
+"Lead Ingot"
+],
+"modern_industrialization:lead_nugget": [
+"c:nuggets/lead",
+"Lead Nugget"
+],
+"modern_industrialization:lead_plate": [
+"c:plates/lead",
+"Lead Plate"
+],
+"modern_industrialization:nickel_block": [
+"c:storage_blocks/nickel",
+"Block of Nickel"
+],
+"modern_industrialization:nickel_dust": [
+"c:dusts/nickel",
+"Nickel Dust"
+],
+"modern_industrialization:nickel_ingot": [
+"c:ingots/nickel",
+"Nickel Ingot"
+],
+"modern_industrialization:nickel_nugget": [
+"c:nuggets/nickel",
+"Nickel Nugget"
+],
+"modern_industrialization:nickel_plate": [
+"c:plates/nickel",
+"Nickel Plate"
+],
+"modern_industrialization:platinum_block": [
+"c:storage_blocks/platinum",
+"Block of Platinum"
+],
+"modern_industrialization:platinum_dust": [
+"c:dusts/platinum",
+"Platinum Dust"
+],
+"modern_industrialization:platinum_ingot": [
+"c:ingots/platinum",
+"Platinum Ingot"
+],
+"modern_industrialization:platinum_nugget": [
+"c:nuggets/platinum",
+"Platinum Nugget"
+],
+"modern_industrialization:platinum_plate": [
+"c:plates/platinum",
+"Platinum Plate"
+],
+"modern_industrialization:quartz_dust": [
+"c:dusts/quartz",
+"Quartz Dust"
+],
+"modern_industrialization:raw_iridium": [
+"c:raw_materials/iridium",
+"Raw Iridium"
+],
+"modern_industrialization:raw_iridium_block": [
+"c:storage_blocks/raw_iridium",
+"Block of Raw Iridium"
+],
+"modern_industrialization:raw_lead": [
+"c:raw_materials/lead",
+"Raw Lead"
+],
+"modern_industrialization:raw_lead_block": [
+"c:storage_blocks/raw_lead",
+"Block of Raw Lead"
+],
+"modern_industrialization:raw_nickel": [
+"c:raw_materials/nickel",
+"Raw Nickel"
+],
+"modern_industrialization:raw_nickel_block": [
+"c:storage_blocks/raw_nickel",
+"Block of Raw Nickel"
+],
+"modern_industrialization:raw_platinum": [
+"c:raw_materials/platinum",
+"Raw Platinum"
+],
+"modern_industrialization:raw_platinum_block": [
+"c:storage_blocks/raw_platinum",
+"Block of Raw Platinum"
+],
+"modern_industrialization:raw_silver": [
+"c:raw_materials/silver",
+"Raw Silver"
+],
+"modern_industrialization:raw_silver_block": [
+"c:storage_blocks/raw_silver",
+"Block of Raw Silver"
+],
+"modern_industrialization:raw_tin": [
+"c:raw_materials/tin",
+"Raw Tin"
+],
+"modern_industrialization:raw_tin_block": [
+"c:storage_blocks/raw_tin",
+"Block of Raw Tin"
+],
+"modern_industrialization:raw_uranium": [
+"c:raw_materials/uranium",
+"Raw Uranium"
+],
+"modern_industrialization:raw_uranium_block": [
+"c:storage_blocks/raw_uranium",
+"Block of Raw Uranium"
+],
+"modern_industrialization:ruby_dust": [
+"c:dusts/ruby",
+"Ruby Dust"
+],
+"modern_industrialization:salt_block": [
+"c:storage_blocks/salt",
+"Block of Salt"
+],
+"modern_industrialization:salt_dust": [
+"c:dusts/salt",
+"Salt Dust"
+],
+"modern_industrialization:silver_block": [
+"c:storage_blocks/silver",
+"Block of Silver"
+],
+"modern_industrialization:silver_dust": [
+"c:dusts/silver",
+"Silver Dust"
+],
+"modern_industrialization:silver_ingot": [
+"c:ingots/silver",
+"Silver Ingot"
+],
+"modern_industrialization:silver_nugget": [
+"c:nuggets/silver",
+"Silver Nugget"
+],
+"modern_industrialization:silver_plate": [
+"c:plates/silver",
+"Silver Plate"
+],
+"modern_industrialization:steel_block": [
+"c:storage_blocks/steel",
+"Block of Steel"
+],
+"modern_industrialization:steel_dust": [
+"c:dusts/steel",
+"Steel Dust"
+],
+"modern_industrialization:steel_gear": [
+"c:gears/steel",
+"Steel Gear"
+],
+"modern_industrialization:steel_ingot": [
+"c:ingots/steel",
+"Steel Ingot"
+],
+"modern_industrialization:steel_nugget": [
+"c:nuggets/steel",
+"Steel Nugget"
+],
+"modern_industrialization:steel_plate": [
+"c:plates/steel",
+"Steel Plate"
+],
+"modern_industrialization:steel_rod": [
+"c:rods/steel",
+"Steel Rod"
+],
+"modern_industrialization:sulfur_block": [
+"c:storage_blocks/sulfur",
+"Block of Sulfur"
+],
+"modern_industrialization:sulfur_dust": [
+"c:dusts/sulfur",
+"Sulfur Dust"
+],
+"modern_industrialization:tin_block": [
+"c:storage_blocks/tin",
+"Block of Tin"
+],
+"modern_industrialization:tin_dust": [
+"c:dusts/tin",
+"Tin Dust"
+],
+"modern_industrialization:tin_gear": [
+"c:gears/tin",
+"Tin Gear"
+],
+"modern_industrialization:tin_ingot": [
+"c:ingots/tin",
+"Tin Ingot"
+],
+"modern_industrialization:tin_nugget": [
+"c:nuggets/tin",
+"Tin Nugget"
+],
+"modern_industrialization:tin_plate": [
+"c:plates/tin",
+"Tin Plate"
+],
+"modern_industrialization:tin_rod": [
+"c:rods/tin",
+"Tin Rod"
+],
+"modern_industrialization:uranium_block": [
+"c:storage_blocks/uranium",
+"Block of Uranium"
+],
+"modern_industrialization:uranium_dust": [
+"c:dusts/uranium",
+"Uranium Dust"
+],
+"modern_industrialization:uranium_ingot": [
+"c:ingots/uranium",
+"Uranium Ingot"
+],
+"modern_industrialization:uranium_nugget": [
+"c:nuggets/uranium",
+"Uranium Nugget"
+],
+"modern_industrialization:uranium_rod": [
+"c:rods/uranium",
+"Uranium Rod"
+],
+"neovitae:aluminum_dust": [
+"c:dusts/aluminum",
+""
+],
+"neovitae:coal_dust": [
+"c:dusts/coal",
+"Coal Dust"
+],
+"neovitae:copper_dust": [
+"c:dusts/copper",
+"Copper Dust"
+],
+"neovitae:diamond_dust": [
+"c:dusts/diamond",
+""
+],
+"neovitae:emerald_dust": [
+"c:dusts/emerald",
+""
+],
+"neovitae:fluorite_dust": [
+"c:dusts/fluorite",
+""
+],
+"neovitae:gold_dust": [
+"c:dusts/gold",
+"Gold Dust"
+],
+"neovitae:iridium_dust": [
+"c:dusts/iridium",
+""
+],
+"neovitae:iron_dust": [
+"c:dusts/iron",
+"Iron Dust"
+],
+"neovitae:lapis_dust": [
+"c:dusts/lapis",
+""
+],
+"neovitae:lead_dust": [
+"c:dusts/lead",
+""
+],
+"neovitae:nickel_dust": [
+"c:dusts/nickel",
+""
+],
+"neovitae:osmium_dust": [
+"c:dusts/osmium",
+""
+],
+"neovitae:peridot_dust": [
+"c:dusts/peridot",
+""
+],
+"neovitae:platinum_dust": [
+"c:dusts/platinum",
+""
+],
+"neovitae:quartz_dust": [
+"c:dusts/quartz",
+""
+],
+"neovitae:ruby_dust": [
+"c:dusts/ruby",
+""
+],
+"neovitae:saltpeter": [
+"c:dusts/saltpeter",
+"Saltpeter"
+],
+"neovitae:sapphire_dust": [
+"c:dusts/sapphire",
+""
+],
+"neovitae:silver_dust": [
+"c:dusts/silver",
+""
+],
+"neovitae:sulfur": [
+"c:dusts/sulfur",
+"Sulfur"
+],
+"neovitae:tin_dust": [
+"c:dusts/tin",
+""
+],
+"neovitae:uranium_dust": [
+"c:dusts/uranium",
+""
+],
+"neovitae:zinc_dust": [
+"c:dusts/zinc",
+""
+],
+"occultism:copper_dust": [
+"c:dusts/copper",
+"Copper Dust"
+],
+"occultism:emerald_dust": [
+"c:dusts/emerald",
+"Emerald Dust"
+],
+"occultism:gold_dust": [
+"c:dusts/gold",
+"Gold Dust"
+],
+"occultism:iron_dust": [
+"c:dusts/iron",
+"Iron Dust"
+],
+"occultism:lapis_dust": [
+"c:dusts/lapis",
+"Lapis Dust"
+],
+"occultism:netherite_dust": [
+"c:dusts/netherite",
+"Netherite Dust"
+],
+"occultism:obsidian_dust": [
+"c:dusts/obsidian",
+"Obsidian Dust"
+],
+"occultism:raw_silver": [
+"c:raw_materials/silver",
+"Raw Silver"
+],
+"occultism:raw_silver_block": [
+"c:storage_blocks/raw_silver",
+"Block of Raw Silver"
+],
+"occultism:silver_block": [
+"c:storage_blocks/silver",
+"Block of Silver"
+],
+"occultism:silver_dust": [
+"c:dusts/silver",
+"Silver Dust"
+],
+"occultism:silver_ingot": [
+"c:ingots/silver",
+"Silver Ingot"
+],
+"occultism:silver_nugget": [
+"c:nuggets/silver",
+"Silver Nugget"
+],
+"oritech:coal_dust": [
+"c:dusts/coal",
+"Coal Dust"
+],
+"oritech:copper_clump": [
+"c:clumps/copper",
+"Copper Clump"
+],
+"oritech:copper_dust": [
+"c:dusts/copper",
+"Copper Dust"
+],
+"oritech:copper_nugget": [
+"c:nuggets/copper",
+"Copper Nugget"
+],
+"oritech:electrum_block": [
+"c:storage_blocks/electrum",
+"Block of Electrum"
+],
+"oritech:electrum_dust": [
+"c:dusts/electrum",
+"Electrum Dust"
+],
+"oritech:electrum_ingot": [
+"c:ingots/electrum",
+"Electrum Ingot"
+],
+"oritech:gold_clump": [
+"c:clumps/gold",
+"Gold Clump"
+],
+"oritech:gold_dust": [
+"c:dusts/gold",
+"Gold Dust"
+],
+"oritech:iron_clump": [
+"c:clumps/iron",
+"Iron Clump"
+],
+"oritech:iron_dust": [
+"c:dusts/iron",
+"Iron Dust"
+],
+"oritech:nickel_block": [
+"c:storage_blocks/nickel",
+"Block of Nickel"
+],
+"oritech:nickel_dust": [
+"c:dusts/nickel",
+"Nickel Dust"
+],
+"oritech:nickel_ingot": [
+"c:ingots/nickel",
+"Nickel Ingot"
+],
+"oritech:nickel_nugget": [
+"c:nuggets/nickel",
+"Nickel Nugget"
+],
+"oritech:platinum_block": [
+"c:storage_blocks/platinum",
+"Block of Platinum"
+],
+"oritech:platinum_dust": [
+"c:dusts/platinum",
+"Platinum Dust"
+],
+"oritech:platinum_ingot": [
+"c:ingots/platinum",
+"Platinum Ingot"
+],
+"oritech:platinum_nugget": [
+"c:nuggets/platinum",
+"Platinum Nugget"
+],
+"oritech:quartz_dust": [
+"c:dusts/quartz",
+"Quartz Dust"
+],
+"oritech:raw_nickel": [
+"c:raw_materials/nickel",
+"Raw Nickel"
+],
+"oritech:raw_nickel_block": [
+"c:storage_blocks/raw_nickel",
+"Block of Raw Nickel"
+],
+"oritech:raw_platinum": [
+"c:raw_materials/platinum",
+"Raw Platinum"
+],
+"oritech:raw_platinum_block": [
+"c:storage_blocks/raw_platinum",
+"Block of Raw Platinum"
+],
+"oritech:raw_uranium": [
+"c:raw_materials/uranium",
+"Raw Uranium"
+],
+"oritech:raw_uranium_block": [
+"c:storage_blocks/raw_uranium",
+"Block of Raw Uranium"
+],
+"oritech:silicon": [
+"c:silicon",
+"Silicon"
+],
+"oritech:silicon_block": [
+"c:storage_blocks/silicon",
+"Block of Silicon"
+],
+"oritech:steel_block": [
+"c:storage_blocks/steel",
+"Block of Steel"
+],
+"oritech:steel_dust": [
+"c:dusts/steel",
+"Steel Dust"
+],
+"oritech:steel_ingot": [
+"c:ingots/steel",
+"Steel Ingot"
+],
+"oritech:uranium_dust": [
+"c:dusts/uranium",
+"Uranium Dust"
+],
+"pneumaticcraft:copper_nugget": [
+"c:nuggets/copper",
+"Copper Nugget"
+],
+"productivetrees:sawdust": [
+"c:dusts/wood",
+"Sawdust"
+],
+"railcraft:brass_block": [
+"c:storage_blocks/brass",
+"Block of Brass"
+],
+"railcraft:brass_gear": [
+"c:gears/brass",
+"Brass Gear"
+],
+"railcraft:brass_ingot": [
+"c:ingots/brass",
+"Brass Ingot"
+],
+"railcraft:brass_nugget": [
+"c:nuggets/brass",
+"Brass Nugget"
+],
+"railcraft:brass_plate": [
+"c:plates/brass",
+"Brass Plate"
+],
+"railcraft:bronze_block": [
+"c:storage_blocks/bronze",
+"Block of Bronze"
+],
+"railcraft:bronze_gear": [
+"c:gears/bronze",
+"Bronze Gear"
+],
+"railcraft:bronze_ingot": [
+"c:ingots/bronze",
+"Bronze Ingot"
+],
+"railcraft:bronze_nugget": [
+"c:nuggets/bronze",
+"Bronze Nugget"
+],
+"railcraft:bronze_plate": [
+"c:plates/bronze",
+"Bronze Plate"
+],
+"railcraft:charcoal_dust": [
+"c:dusts/charcoal",
+"Charcoal Dust"
+],
+"railcraft:coal_coke": [
+"c:coal_coke",
+"Coal Coke"
+],
+"railcraft:coal_coke_block": [
+"c:storage_blocks/coal_coke",
+"Block of Coal Coke"
+],
+"railcraft:coal_dust": [
+"c:dusts/coal",
+"Coal Dust"
+],
+"railcraft:copper_gear": [
+"c:gears/copper",
+"Copper Gear"
+],
+"railcraft:copper_plate": [
+"c:plates/copper",
+"Copper Plate"
+],
+"railcraft:ender_dust": [
+"c:dusts/ender_pearl",
+"Ender Dust"
+],
+"railcraft:gold_gear": [
+"c:gears/gold",
+"Gold Gear"
+],
+"railcraft:gold_plate": [
+"c:plates/gold",
+"Gold Plate"
+],
+"railcraft:invar_block": [
+"c:storage_blocks/invar",
+"Block of Invar"
+],
+"railcraft:invar_gear": [
+"c:gears/invar",
+"Invar Gear"
+],
+"railcraft:invar_ingot": [
+"c:ingots/invar",
+"Invar Ingot"
+],
+"railcraft:invar_nugget": [
+"c:nuggets/invar",
+"Invar Nugget"
+],
+"railcraft:invar_plate": [
+"c:plates/invar",
+"Invar Plate"
+],
+"railcraft:iron_gear": [
+"c:gears/iron",
+"Iron Gear"
+],
+"railcraft:iron_plate": [
+"c:plates/iron",
+"Iron Plate"
+],
+"railcraft:lead_block": [
+"c:storage_blocks/lead",
+"Block of Lead"
+],
+"railcraft:lead_gear": [
+"c:gears/lead",
+"Lead Gear"
+],
+"railcraft:lead_ingot": [
+"c:ingots/lead",
+"Lead Ingot"
+],
+"railcraft:lead_nugget": [
+"c:nuggets/lead",
+"Lead Nugget"
+],
+"railcraft:lead_plate": [
+"c:plates/lead",
+"Lead Plate"
+],
+"railcraft:lead_raw": [
+"c:raw_materials/lead",
+"Raw Lead"
+],
+"railcraft:nickel_block": [
+"c:storage_blocks/nickel",
+"Block of Nickel"
+],
+"railcraft:nickel_gear": [
+"c:gears/nickel",
+"Nickel Gear"
+],
+"railcraft:nickel_ingot": [
+"c:ingots/nickel",
+"Nickel Ingot"
+],
+"railcraft:nickel_nugget": [
+"c:nuggets/nickel",
+"Nickel Nugget"
+],
+"railcraft:nickel_plate": [
+"c:plates/nickel",
+"Nickel Plate"
+],
+"railcraft:nickel_raw": [
+"c:raw_materials/nickel",
+"Raw Nickel"
+],
+"railcraft:obsidian_dust": [
+"c:dusts/obsidian",
+"Obsidian Dust"
+],
+"railcraft:saltpeter_dust": [
+"c:dusts/saltpeter",
+"Saltpeter Dust"
+],
+"railcraft:silver_block": [
+"c:storage_blocks/silver",
+"Block of Silver"
+],
+"railcraft:silver_gear": [
+"c:gears/silver",
+"Silver Gear"
+],
+"railcraft:silver_ingot": [
+"c:ingots/silver",
+"Silver Ingot"
+],
+"railcraft:silver_nugget": [
+"c:nuggets/silver",
+"Silver Nugget"
+],
+"railcraft:silver_plate": [
+"c:plates/silver",
+"Silver Plate"
+],
+"railcraft:silver_raw": [
+"c:raw_materials/silver",
+"Raw Silver"
+],
+"railcraft:steel_block": [
+"c:storage_blocks/steel",
+"Block of Steel"
+],
+"railcraft:steel_gear": [
+"c:gears/steel",
+"Steel Gear"
+],
+"railcraft:steel_ingot": [
+"c:ingots/steel",
+"Steel Ingot"
+],
+"railcraft:steel_nugget": [
+"c:nuggets/steel",
+"Steel Nugget"
+],
+"railcraft:steel_plate": [
+"c:plates/steel",
+"Steel Plate"
+],
+"railcraft:sulfur_dust": [
+"c:dusts/sulfur",
+"Sulfur Dust"
+],
+"railcraft:tin_block": [
+"c:storage_blocks/tin",
+"Block of Tin"
+],
+"railcraft:tin_gear": [
+"c:gears/tin",
+"Tin Gear"
+],
+"railcraft:tin_ingot": [
+"c:ingots/tin",
+"Tin Ingot"
+],
+"railcraft:tin_nugget": [
+"c:nuggets/tin",
+"Tin Nugget"
+],
+"railcraft:tin_plate": [
+"c:plates/tin",
+"Tin Plate"
+],
+"railcraft:tin_raw": [
+"c:raw_materials/tin",
+"Raw Tin"
+],
+"railcraft:zinc_block": [
+"c:storage_blocks/zinc",
+"Block of Zinc"
+],
+"railcraft:zinc_gear": [
+"c:gears/zinc",
+"Zinc Gear"
+],
+"railcraft:zinc_ingot": [
+"c:ingots/zinc",
+"Zinc Ingot"
+],
+"railcraft:zinc_nugget": [
+"c:nuggets/zinc",
+"Zinc Nugget"
+],
+"railcraft:zinc_plate": [
+"c:plates/zinc",
+"Zinc Plate"
+],
+"railcraft:zinc_raw": [
+"c:raw_materials/zinc",
+"Raw Zinc"
+],
+"refinedstorage:silicon": [
+"c:silicon",
+"Silicon"
+],
+"silentgear:bronze_ingot": [
+"c:ingots/bronze",
+"Bronze Ingot"
+],
+"silentgear:iron_rod": [
+"c:rods/iron",
+"Iron Rod"
+],
+"silentgems:peridot": [
+"c:gems/peridot",
+""
+],
+"silentgems:peridot_block": [
+"c:storage_blocks/peridot",
+""
+],
+"silentgems:ruby": [
+"c:gems/ruby",
+""
+],
+"silentgems:ruby_block": [
+"c:storage_blocks/ruby",
+""
+],
+"silentgems:sapphire": [
+"c:gems/sapphire",
+""
+],
+"silentgems:sapphire_block": [
+"c:storage_blocks/sapphire",
+""
+],
+"silentgems:silver_block": [
+"c:storage_blocks/silver",
+"Block of Silver"
+],
+"silentgems:silver_ingot": [
+"c:ingots/silver",
+"Silver Ingot"
+],
+"silentgems:silver_nugget": [
+"c:nuggets/silver",
+"Silver Nugget"
+],
+"silentgems:silver_rod": [
+"c:rods/silver",
+"Silver Rod"
+],
+"starlinks:aluminum_wire": [
+"c:wires/aluminum",
+"Aluminum Wire"
+],
+"starlinks:charcoal_block": [
+"c:storage_blocks/charcoal",
+"Block of Charcoal"
+],
+"starlinks:charcoal_dust": [
+"c:dusts/charcoal",
+"Charcoal Dust"
+],
+"starlinks:coal_dust": [
+"c:dusts/coal",
+"Coal Dust"
+],
+"starlinks:coke_dust": [
+"c:dusts/coal_coke",
+"Coke Dust"
+],
+"starlinks:copper_wire": [
+"c:wires/copper",
+"Copper Wire"
+],
+"starlinks:electrum_wire": [
+"c:wires/electrum",
+"Electrum Wire"
+],
+"starlinks:emerald_dust": [
+"c:dusts/emerald",
+"Emerald Dust"
+],
+"starlinks:ender_dust": [
+"c:dusts/ender_pearl",
+"Ender Dust"
+],
+"starlinks:gold_wire": [
+"c:wires/gold",
+"Gold Wire"
+],
+"starlinks:iron_wire": [
+"c:wires/iron",
+"Iron Wire"
+],
+"starlinks:lapis_dust": [
+"c:dusts/lapis",
+"Lapis Dust"
+],
+"starlinks:lead_wire": [
+"c:wires/lead",
+"Lead Wire"
+],
+"starlinks:obsidian_dust": [
+"c:dusts/obsidian",
+"Obsidian Dust"
+],
+"starlinks:obsidian_plate": [
+"c:plates/obsidian",
+"Obsidian Plate"
+],
+"starlinks:quartz_dust": [
+"c:dusts/quartz",
+"Quartz Dust"
+],
+"starlinks:saltpeter_dust": [
+"c:dusts/saltpeter",
+"Saltpeter Dust"
+],
+"starlinks:sawdust": [
+"c:dusts/wood",
+"Sawdust"
+],
+"starlinks:silicon": [
+"c:silicon",
+"Silicon"
+],
+"starlinks:silicon_block": [
+"c:storage_blocks/silicon",
+"Block of Silicon"
+],
+"starlinks:steel_wire": [
+"c:wires/steel",
+"Steel Wire"
+],
+"stellarores:aluminum_block": [
+"c:storage_blocks/aluminum",
+""
+],
+"stellarores:aluminum_dust": [
+"c:dusts/aluminum",
+""
+],
+"stellarores:aluminum_gear": [
+"c:gears/aluminum",
+""
+],
+"stellarores:aluminum_ingot": [
+"c:ingots/aluminum",
+""
+],
+"stellarores:aluminum_nugget": [
+"c:nuggets/aluminum",
+""
+],
+"stellarores:aluminum_plate": [
+"c:plates/aluminum",
+""
+],
+"stellarores:aluminum_rod": [
+"c:rods/aluminum",
+""
+],
+"stellarores:brass_block": [
+"c:storage_blocks/brass",
+""
+],
+"stellarores:brass_gear": [
+"c:gears/brass",
+""
+],
+"stellarores:brass_ingot": [
+"c:ingots/brass",
+""
+],
+"stellarores:brass_nugget": [
+"c:nuggets/brass",
+""
+],
+"stellarores:brass_plate": [
+"c:plates/brass",
+""
+],
+"stellarores:brass_rod": [
+"c:rods/brass",
+""
+],
+"stellarores:bronze_block": [
+"c:storage_blocks/bronze",
+""
+],
+"stellarores:bronze_dust": [
+"c:dusts/bronze",
+""
+],
+"stellarores:bronze_gear": [
+"c:gears/bronze",
+""
+],
+"stellarores:bronze_ingot": [
+"c:ingots/bronze",
+""
+],
+"stellarores:bronze_nugget": [
+"c:nuggets/bronze",
+""
+],
+"stellarores:bronze_plate": [
+"c:plates/bronze",
+""
+],
+"stellarores:bronze_rod": [
+"c:rods/bronze",
+""
+],
+"stellarores:constantan_block": [
+"c:storage_blocks/constantan",
+""
+],
+"stellarores:constantan_dust": [
+"c:dusts/constantan",
+""
+],
+"stellarores:constantan_ingot": [
+"c:ingots/constantan",
+""
+],
+"stellarores:constantan_nugget": [
+"c:nuggets/constantan",
+""
+],
+"stellarores:constantan_plate": [
+"c:plates/constantan",
+""
+],
+"stellarores:copper_dust": [
+"c:dusts/copper",
+""
+],
+"stellarores:copper_gear": [
+"c:gears/copper",
+""
+],
+"stellarores:copper_nugget": [
+"c:nuggets/copper",
+""
+],
+"stellarores:copper_plate": [
+"c:plates/copper",
+""
+],
+"stellarores:copper_rod": [
+"c:rods/copper",
+""
+],
+"stellarores:diamond_dust": [
+"c:dusts/diamond",
+""
+],
+"stellarores:electrum_block": [
+"c:storage_blocks/electrum",
+""
+],
+"stellarores:electrum_dust": [
+"c:dusts/electrum",
+""
+],
+"stellarores:electrum_ingot": [
+"c:ingots/electrum",
+""
+],
+"stellarores:electrum_nugget": [
+"c:nuggets/electrum",
+""
+],
+"stellarores:electrum_plate": [
+"c:plates/electrum",
+""
+],
+"stellarores:electrum_rod": [
+"c:rods/electrum",
+""
+],
+"stellarores:fluorite": [
+"c:gems/fluorite",
+""
+],
+"stellarores:fluorite_block": [
+"c:storage_blocks/fluorite",
+""
+],
+"stellarores:fluorite_dust": [
+"c:dusts/fluorite",
+""
+],
+"stellarores:gold_dust": [
+"c:dusts/gold",
+""
+],
+"stellarores:gold_gear": [
+"c:gears/gold",
+""
+],
+"stellarores:gold_plate": [
+"c:plates/gold",
+""
+],
+"stellarores:gold_rod": [
+"c:rods/gold",
+""
+],
+"stellarores:invar_block": [
+"c:storage_blocks/invar",
+""
+],
+"stellarores:invar_dust": [
+"c:dusts/invar",
+""
+],
+"stellarores:invar_gear": [
+"c:gears/invar",
+""
+],
+"stellarores:invar_ingot": [
+"c:ingots/invar",
+""
+],
+"stellarores:invar_nugget": [
+"c:nuggets/invar",
+""
+],
+"stellarores:invar_plate": [
+"c:plates/invar",
+""
+],
+"stellarores:invar_rod": [
+"c:rods/invar",
+""
+],
+"stellarores:iridium_block": [
+"c:storage_blocks/iridium",
+""
+],
+"stellarores:iridium_dust": [
+"c:dusts/iridium",
+""
+],
+"stellarores:iridium_ingot": [
+"c:ingots/iridium",
+""
+],
+"stellarores:iridium_nugget": [
+"c:nuggets/iridium",
+""
+],
+"stellarores:iridium_plate": [
+"c:plates/iridium",
+""
+],
+"stellarores:iron_dust": [
+"c:dusts/iron",
+""
+],
+"stellarores:iron_gear": [
+"c:gears/iron",
+""
+],
+"stellarores:iron_plate": [
+"c:plates/iron",
+""
+],
+"stellarores:iron_rod": [
+"c:rods/iron",
+""
+],
+"stellarores:lead_block": [
+"c:storage_blocks/lead",
+""
+],
+"stellarores:lead_dust": [
+"c:dusts/lead",
+""
+],
+"stellarores:lead_gear": [
+"c:gears/lead",
+""
+],
+"stellarores:lead_ingot": [
+"c:ingots/lead",
+""
+],
+"stellarores:lead_nugget": [
+"c:nuggets/lead",
+""
+],
+"stellarores:lead_plate": [
+"c:plates/lead",
+""
+],
+"stellarores:netherite_dust": [
+"c:dusts/netherite",
+""
+],
+"stellarores:netherite_gear": [
+"c:gears/netherite",
+""
+],
+"stellarores:netherite_nugget": [
+"c:nuggets/netherite",
+""
+],
+"stellarores:netherite_rod": [
+"c:rods/netherite",
+""
+],
+"stellarores:nickel_block": [
+"c:storage_blocks/nickel",
+""
+],
+"stellarores:nickel_dust": [
+"c:dusts/nickel",
+""
+],
+"stellarores:nickel_gear": [
+"c:gears/nickel",
+""
+],
+"stellarores:nickel_ingot": [
+"c:ingots/nickel",
+""
+],
+"stellarores:nickel_nugget": [
+"c:nuggets/nickel",
+""
+],
+"stellarores:nickel_plate": [
+"c:plates/nickel",
+""
+],
+"stellarores:osmium_block": [
+"c:storage_blocks/osmium",
+""
+],
+"stellarores:osmium_dust": [
+"c:dusts/osmium",
+""
+],
+"stellarores:osmium_ingot": [
+"c:ingots/osmium",
+""
+],
+"stellarores:osmium_nugget": [
+"c:nuggets/osmium",
+""
+],
+"stellarores:peridot": [
+"c:gems/peridot",
+""
+],
+"stellarores:peridot_block": [
+"c:storage_blocks/peridot",
+""
+],
+"stellarores:peridot_dust": [
+"c:dusts/peridot",
+""
+],
+"stellarores:platinum_block": [
+"c:storage_blocks/platinum",
+""
+],
+"stellarores:platinum_dust": [
+"c:dusts/platinum",
+""
+],
+"stellarores:platinum_ingot": [
+"c:ingots/platinum",
+""
+],
+"stellarores:platinum_nugget": [
+"c:nuggets/platinum",
+""
+],
+"stellarores:platinum_plate": [
+"c:plates/platinum",
+""
+],
+"stellarores:raw_aluminum": [
+"c:raw_materials/aluminum",
+""
+],
+"stellarores:raw_aluminum_block": [
+"c:storage_blocks/raw_aluminum",
+""
+],
+"stellarores:raw_iridium": [
+"c:raw_materials/iridium",
+""
+],
+"stellarores:raw_iridium_block": [
+"c:storage_blocks/raw_iridium",
+""
+],
+"stellarores:raw_lead": [
+"c:raw_materials/lead",
+""
+],
+"stellarores:raw_lead_block": [
+"c:storage_blocks/raw_lead",
+""
+],
+"stellarores:raw_nickel": [
+"c:raw_materials/nickel",
+""
+],
+"stellarores:raw_nickel_block": [
+"c:storage_blocks/raw_nickel",
+""
+],
+"stellarores:raw_osmium": [
+"c:raw_materials/osmium",
+""
+],
+"stellarores:raw_osmium_block": [
+"c:storage_blocks/raw_osmium",
+""
+],
+"stellarores:raw_platinum": [
+"c:raw_materials/platinum",
+""
+],
+"stellarores:raw_platinum_block": [
+"c:storage_blocks/raw_platinum",
+""
+],
+"stellarores:raw_silver": [
+"c:raw_materials/silver",
+""
+],
+"stellarores:raw_silver_block": [
+"c:storage_blocks/raw_silver",
+""
+],
+"stellarores:raw_tin": [
+"c:raw_materials/tin",
+""
+],
+"stellarores:raw_tin_block": [
+"c:storage_blocks/raw_tin",
+""
+],
+"stellarores:raw_uranium": [
+"c:raw_materials/uranium",
+""
+],
+"stellarores:raw_uranium_block": [
+"c:storage_blocks/raw_uranium",
+""
+],
+"stellarores:raw_zinc": [
+"c:raw_materials/zinc",
+""
+],
+"stellarores:raw_zinc_block": [
+"c:storage_blocks/raw_zinc",
+""
+],
+"stellarores:ruby": [
+"c:gems/ruby",
+""
+],
+"stellarores:ruby_block": [
+"c:storage_blocks/ruby",
+""
+],
+"stellarores:ruby_dust": [
+"c:dusts/ruby",
+""
+],
+"stellarores:salt": [
+"c:dusts/salt",
+""
+],
+"stellarores:salt_block": [
+"c:storage_blocks/salt",
+""
+],
+"stellarores:sapphire": [
+"c:gems/sapphire",
+""
+],
+"stellarores:sapphire_block": [
+"c:storage_blocks/sapphire",
+""
+],
+"stellarores:sapphire_dust": [
+"c:dusts/sapphire",
+""
+],
+"stellarores:silver_block": [
+"c:storage_blocks/silver",
+""
+],
+"stellarores:silver_dust": [
+"c:dusts/silver",
+""
+],
+"stellarores:silver_gear": [
+"c:gears/silver",
+""
+],
+"stellarores:silver_ingot": [
+"c:ingots/silver",
+""
+],
+"stellarores:silver_nugget": [
+"c:nuggets/silver",
+""
+],
+"stellarores:silver_plate": [
+"c:plates/silver",
+""
+],
+"stellarores:silver_rod": [
+"c:rods/silver",
+""
+],
+"stellarores:steel_block": [
+"c:storage_blocks/steel",
+""
+],
+"stellarores:steel_dust": [
+"c:dusts/steel",
+""
+],
+"stellarores:steel_gear": [
+"c:gears/steel",
+""
+],
+"stellarores:steel_ingot": [
+"c:ingots/steel",
+""
+],
+"stellarores:steel_nugget": [
+"c:nuggets/steel",
+""
+],
+"stellarores:steel_plate": [
+"c:plates/steel",
+""
+],
+"stellarores:steel_rod": [
+"c:rods/steel",
+""
+],
+"stellarores:sulfur": [
+"c:dusts/sulfur",
+""
+],
+"stellarores:sulfur_block": [
+"c:storage_blocks/sulfur",
+""
+],
+"stellarores:tin_block": [
+"c:storage_blocks/tin",
+""
+],
+"stellarores:tin_dust": [
+"c:dusts/tin",
+""
+],
+"stellarores:tin_gear": [
+"c:gears/tin",
+""
+],
+"stellarores:tin_ingot": [
+"c:ingots/tin",
+""
+],
+"stellarores:tin_nugget": [
+"c:nuggets/tin",
+""
+],
+"stellarores:tin_plate": [
+"c:plates/tin",
+""
+],
+"stellarores:tin_rod": [
+"c:rods/tin",
+""
+],
+"stellarores:uranium_block": [
+"c:storage_blocks/uranium",
+""
+],
+"stellarores:uranium_dust": [
+"c:dusts/uranium",
+""
+],
+"stellarores:uranium_ingot": [
+"c:ingots/uranium",
+""
+],
+"stellarores:uranium_nugget": [
+"c:nuggets/uranium",
+""
+],
+"stellarores:uranium_plate": [
+"c:plates/uranium",
+""
+],
+"stellarores:uranium_rod": [
+"c:rods/uranium",
+""
+],
+"stellarores:zinc_block": [
+"c:storage_blocks/zinc",
+""
+],
+"stellarores:zinc_dust": [
+"c:dusts/zinc",
+""
+],
+"stellarores:zinc_gear": [
+"c:gears/zinc",
+""
+],
+"stellarores:zinc_ingot": [
+"c:ingots/zinc",
+""
+],
+"stellarores:zinc_nugget": [
+"c:nuggets/zinc",
+""
+],
+"stellarores:zinc_plate": [
+"c:plates/zinc",
+""
+],
+"theurgy:copper_wire": [
+"c:wires/copper",
+"Mercurial Copper Wire"
+],
+"twilightforest:copper_nugget": [
+"c:nuggets/copper",
+"Copper Nugget"
+],
+"xycraft_machines:aluminum_dust": [
+"c:dusts/aluminum",
+"Aluminum Dust"
+],
+"xycraft_machines:aluminum_sheet": [
+"c:plates/aluminum",
+"Aluminum Sheet"
+],
+"xycraft_machines:copper_nugget": [
+"c:nuggets/copper",
+"Copper Nugget"
+],
+"xycraft_machines:copper_sheet": [
+"c:plates/copper",
+"Copper Sheet"
+],
+"xycraft_machines:gold_sheet": [
+"c:plates/gold",
+"Gold Sheet"
+],
+"xycraft_machines:iron_sheet": [
+"c:plates/iron",
+"Iron Sheet"
+],
+"xycraft_world:aluminum_ingot": [
+"c:ingots/aluminum",
+"Aluminum Ingot"
+],
+"xycraft_world:aluminum_nugget": [
+"c:nuggets/aluminum",
+"Aluminum Nugget"
+],
+"xycraft_world:aluminum_storage": [
+"c:storage_blocks/aluminum",
+"Aluminum Storage"
+],
+"xycraft_world:raw_aluminum": [
+"c:raw_materials/aluminum",
+"Raw Aluminum"
+],
+"xycraft_world:raw_aluminum_block": [
+"c:storage_blocks/raw_aluminum",
+"Block of Raw Aluminum"
+]
+}

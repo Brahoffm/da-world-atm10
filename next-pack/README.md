@@ -6,6 +6,8 @@ Put together by Da World Inc. for the coming pack in which [Stellar Ores](../ste
 - `kubejs/data/*/recipe`: recipes of other mods that insisted on their own version of a metal. They belong to those mods; we only changed which version they give or take.
 - `kubejs/data/ironstar`: IronStar's drills and the Worldeater bring up our metals. With IronStar 0.5.0 the Shattered Belt is the mining world, our own original work: its islands hold the ores of every world, those of other mods too.
 - `config/almostunified`: our rules for which version wins, Star Links' shared parts included.
+- `config/mysticalcustomization`: seeds of our own for things Mystical Agriculture has none for.
+- `config/ftbquests`: the quest book's own settings. The quests come from Star Charts.
 
 Written by `tools/next_pack.py`, then `links-mod/parts.py`; don't edit by hand. The quests for Stellar Ores are in Star Charts (`charts-mod`).
 

@@ -344,7 +344,7 @@
 				{ exclude_from_claim_all: true, id: "1133427F147744A3", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
-				{ id: "7E794654D823E6FF", item: { components: { "ftbfiltersystem:filter": "or(item(enderio:iron_gear)item(enderio:energized_gear)item(enderio:vibrant_gear)item(enderio:dark_bimetal_gear))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+				{ id: "7E794654D823E6FF", item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:gears/iron)item(enderio:energized_gear)item(enderio:vibrant_gear)item(enderio:dark_bimetal_gear))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: 5.15d
 			y: 1.45d

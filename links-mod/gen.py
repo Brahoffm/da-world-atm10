@@ -97,6 +97,10 @@ def hand(R):
     F['supplementaries:doormat_2']=shaped('fff','supplementaries:doormat',1,f='#c:crops/flax')
     # --- one tiny pile of dust, not two
     for m in('uranium','plutonium'): F[f'oritech:{m}_dustblockinv']=OFF; swap(f'modern_industrialization:{m}_tiny_dust',f'oritech:small_{m}_dust','small_'+m)
+    # --- seen when the whole pack ran without the old scripts: menril resin has its old spelling, and Create's own recipe for coke breaks once coke is shared
+    F['treetap:id_menril']={**{k:v for k,v in R['treetap:id_menril'].items() if 'condition' not in k},'result':{'id':'integrateddynamics:bucket_menril_resin','count':1},'display_fluid':{'id':'integrateddynamics:menril_resin','amount':1000}}
+    F['create:crushing/compat/immersiveengineering/coal_coke']={'type':'create:crushing','ingredients':[{'tag':'c:coal_coke'}],'processing_time':200,'results':[{'id':'starlinks:coke_dust'}]}
+    F['create:crushing/compat/immersiveengineering/coke_block']={'type':'create:crushing','ingredients':[{'tag':'c:storage_blocks/coal_coke'}],'processing_time':200,'results':[{'id':'starlinks:coke_dust','count':9}]}
     return F
 LESS={'pamhc2foodcore:vinegaritem_x1_vinegar_ingredients','pamhc2foodcore:cookingoilitem_x2_vegetables','pamhc2foodcore:flour_x1_flour_plants','pamhc2foodextended:mixedsaladitem','pamhc2foodcore:p8juiceitem'}   # these take almost anything, so they give way
 

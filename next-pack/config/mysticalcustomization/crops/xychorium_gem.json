@@ -1,0 +1,13 @@
+{
+  "name": "Xychorium",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:3",
+  "ingredient": {
+    "tag": "c:gems/xychorium"
+  },
+  "color": "#5FA8E8",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_quartz"
+  }
+}

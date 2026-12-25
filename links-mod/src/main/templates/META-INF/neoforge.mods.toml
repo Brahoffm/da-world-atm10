@@ -84,6 +84,14 @@ description='''The recipes that let all mods of Da World live in one pack: no cr
     ordering="NONE"
     side="BOTH"
 
+# loaded after it, so that its room pack stays switched on
+[[dependencies.${mod_id}]]
+    modId="compactmachines"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
 # Features are specific properties of the game environment, that you may want to declare you require. This example declares
 # that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't
 # stop your mod loading on the server for example.

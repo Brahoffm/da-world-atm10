@@ -114,7 +114,7 @@
 				{ id: "1CA4F2BC3EB85850", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ id: "7A3301644D11EA77", item: { components: { "ftbfiltersystem:filter": "or(item(irons_jewelry:ruby)item(irons_jewelry:sapphire)item(irons_jewelry:topaz)item(irons_jewelry:moonstone)item(irons_jewelry:peridot)item(irons_jewelry:onyx)item(irons_jewelry:garnet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+				{ id: "7A3301644D11EA77", item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:gems/ruby)item_tag(c:gems/sapphire)item(irons_jewelry:topaz)item(irons_jewelry:moonstone)item_tag(c:gems/peridot)item(irons_jewelry:onyx)item(irons_jewelry:garnet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: -3.92d
 			y: 4.45d

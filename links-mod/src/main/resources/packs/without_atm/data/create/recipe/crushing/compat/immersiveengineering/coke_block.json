@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "c:storage_blocks/coal_coke"
+  }
+ ],
+ "processing_time": 200,
+ "results": [
+  {
+   "id": "starlinks:coke_dust",
+   "count": 9
+  }
+ ]
+}

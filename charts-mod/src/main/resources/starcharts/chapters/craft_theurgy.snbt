@@ -408,12 +408,13 @@
 		}
 		{
 			dependencies: ["15CD353B39BD322E"]
+			icon: { id: "theurgy:copper_wire" }
 			id: "143A966645CDE13F"
 			rewards: [
 				{ id: "1AE713AFFB18113B", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ count: 8L, id: "13BC21D7B23A3B6F", item: { count: 1, id: "theurgy:copper_wire" }, type: "item" }
+				{ count: 8L, id: "13BC21D7B23A3B6F", item: { components: { "ftbfiltersystem:filter": "item_tag(c:wires/copper)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: -2.78d
 			y: -6.0d

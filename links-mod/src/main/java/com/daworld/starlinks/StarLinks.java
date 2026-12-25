@@ -29,5 +29,7 @@ public final class StarLinks {
         boolean on = !ModList.get().isLoaded(OLD);
         LOG.info("Star Links: recipes {}", on ? "on" : "off, this pack still brings its own");
         if (on) e.addPackFinders(ResourceLocation.fromNamespaceAndPath(MODID, "packs/without_atm"), PackType.SERVER_DATA, Component.literal("Star Links"), PackSource.BUILT_IN, true, Pack.Position.TOP);
+        // Compact Machines keeps its rooms in a pack of its own that is off unless someone picks it when the world is made; without it no room can be crafted
+        if (on && ModList.get().isLoaded("compactmachines")) e.addPackFinders(ResourceLocation.fromNamespaceAndPath("compactmachines", "data/compactmachines/datapacks/basic_templates"), PackType.SERVER_DATA, Component.literal("Compact Machines rooms"), PackSource.BUILT_IN, true, Pack.Position.BOTTOM);
     }
 }

@@ -2,6 +2,22 @@
 
 Counted in pack version 8.8 on 2026-12-24: 506 mods, about 104,000 recipes. Nothing here has been switched yet.
 
+## Tried for real, 2026-12-24
+
+A separate copy of the pack ran without the eleven mods of section 2 and without their scripts and quests: 500 mod files, ours included. The other mods' settings were still those of today's pack.
+
+- Server: starts, makes its worlds, stops. 99,156 recipes, none naming an ATM item. Metals in the ground come from Stellar Ores; yellorite and Oritech's uranium patches stay, as intended.
+- Game: all 100 quest tabs can be finished and their rewards work; 170 checks of gear, machines and creative items; 403 of places to explore in a natural world. None failed.
+- What it showed, and what we changed:
+  - [x] Compact Machines had no rooms: they lie in a pack inside that mod which is off by itself. Star Links switches it on
+  - [x] Bank tabs and the Hollow Merchant asked for ATM metals. Without those mods they ask for ours; with them nothing changes
+  - [x] Painted planks, prismaglass, metro windows, menril resin, crushed coke and the Niter Bee: old names and spellings, put right in Star Links
+  - [x] Seeds for Entro, Sky Steel and seven more were settings of theirs: now our own, in `next-pack/config/mysticalcustomization`
+  - [x] Quests that asked for one mod's version of a shared part take any (`tools/merged_items.py`)
+- Not tried: hours of play, several players at once, the current world carried over, and a day without All the Leaks
+
+To do it again: a copy of the pack without those mods, `next-pack/` laid over it, only our own `dw_*` scripts; then `gradlew runServer -PdwPack=<folder>` in `stellarores-mod` (leave out Stellar Ores itself and the mods that only draw), and the tours of Starwrought in the game.
+
 ## 1. Not ours to give away
 
 ATM10 is All Rights Reserved for two folders, by its own LICENSE and readme files: the quests (`config/ftbquests/quests`) and the scripts (`kubejs`). A pack of our own can't contain them, so each part needs a new version of our own or gets dropped.

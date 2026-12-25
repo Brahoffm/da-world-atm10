@@ -34,12 +34,26 @@ public final class Banks {
     static final int[] DEFAULT_ACCESS = {LIMITED, DEPOSIT, DEPOSIT, DEPOSIT, DEPOSIT, DEPOSIT};
 
     public record Cost(int count, String id, String name, String brief) {}
-    static final Cost[] PERSONAL_COST = {null, new Cost(8, "minecraft:netherite_block", "Netherite Block", "8 Netherite"), new Cost(16, "allthemodium:allthemodium_ingot", "Allthemodium Ingot", "16 ATM"),
-            new Cost(32, "allthemodium:vibranium_allthemodium_alloy_ingot", "Vibranium-Allthemodium Alloy", "32 Vibranium"),
-            new Cost(64, "allthemodium:unobtainium_vibranium_alloy_ingot", "Unobtainium-Vibranium Alloy", "64 Unobtain."), new Cost(1, "allthetweaks:atm_star", "ATM Star", "1 ATM Star")};
-    static final Cost[] FACTION_COST = {new Cost(5, "minecraft:diamond_block", "Diamond Block", "5 Diamond"), new Cost(40, "minecraft:netherite_block", "Netherite Block", "40 Netherite"),
-            new Cost(80, "allthemodium:allthemodium_ingot", "Allthemodium Ingot", "80 ATM"), new Cost(160, "allthemodium:vibranium_allthemodium_alloy_ingot", "Vibranium-Allthemodium Alloy", "160 Vibran."),
-            new Cost(320, "allthemodium:unobtainium_vibranium_alloy_ingot", "Unobtainium-Vibranium Alloy", "320 Unobt."), new Cost(5, "allthetweaks:atm_star", "ATM Star", "5 ATM Stars")};
+    /** what the later tabs cost, by what the pack has: its own rare metals and star, else IronStar's metals and the Cosmic Black Hole, else Nether Stars */
+    private static final boolean RARE = has("allthemodium") && has("allthetweaks"), OURS = has("ironstar") && has("starwrought");
+    private static boolean has(String mod) { return net.neoforged.fml.ModList.get().isLoaded(mod); }
+    private static Cost metal(int step, int count) {
+        if (RARE) return switch (step) {
+            case 1 -> new Cost(count, "allthemodium:allthemodium_ingot", "Allthemodium Ingot", count + " ATM");
+            case 2 -> new Cost(count, "allthemodium:vibranium_allthemodium_alloy_ingot", "Vibranium-Allthemodium Alloy", count + (count > 99 ? " Vibran." : " Vibranium"));
+            case 3 -> new Cost(count, "allthemodium:unobtainium_vibranium_alloy_ingot", "Unobtainium-Vibranium Alloy", count + (count > 99 ? " Unobt." : " Unobtain."));
+            default -> new Cost(count, "allthetweaks:atm_star", "ATM Star", count + (count > 1 ? " ATM Stars" : " ATM Star"));
+        };
+        if (OURS) return switch (step) {
+            case 1 -> new Cost(count, "ironstar:beltium_ingot", "Beltium Ingot", count + " Beltium");
+            case 2 -> new Cost(count, "ironstar:shadesteel_ingot", "Shadesteel Ingot", count + " Shadesteel");
+            case 3 -> new Cost(count, "ironstar:faultsteel_ingot", "Faultsteel Ingot", count + " Faultsteel");
+            default -> new Cost(count, "starwrought:cosmic_black_hole", "Cosmic Black Hole", count + " Black Hole" + (count > 1 ? "s" : ""));
+        };
+        int stars = step == 4 ? 32 * count : Math.max(1, count / 8); return new Cost(stars, "minecraft:nether_star", "Nether Star", stars + " Stars");
+    }
+    static final Cost[] PERSONAL_COST = {null, new Cost(8, "minecraft:netherite_block", "Netherite Block", "8 Netherite"), metal(1, 16), metal(2, 32), metal(3, 64), metal(4, 1)};
+    static final Cost[] FACTION_COST = {new Cost(5, "minecraft:diamond_block", "Diamond Block", "5 Diamond"), new Cost(40, "minecraft:netherite_block", "Netherite Block", "40 Netherite"), metal(1, 80), metal(2, 160), metal(3, 320), metal(4, 5)};
     public static Cost cost(boolean personal, int tab) { return (personal ? PERSONAL_COST : FACTION_COST)[tab]; }
 
     // ---------- saved data ----------

@@ -1,0 +1,13 @@
+{
+  "name": "Kivi",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:2",
+  "ingredient": {
+    "item": "xycraft_world:kivi"
+  },
+  "color": "#63605C",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_ingot",
+    "essence": "mysticalagriculture:item/essence_ingot"
+  }
+}

@@ -6,6 +6,7 @@ import glob, hashlib, json, os
 OUT = 'charts-mod/src/main/resources/starcharts/'      # the Star Charts mod puts them into the quest book
 def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
 KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'), ('stararmory', 'armory-mod'), ('stellarores', 'stellarores-mod'))}
+SHARED = json.load(open('tools/merged_items.json', encoding='utf-8')); SWAPPED = []      # see merged_items.py
 def uid(s): return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
 GROUP = uid('daworld/group'); PACK_GROUPS = '2084F3F6FB861C5B 15E5B587D291A4AA 1AC60211DE7427FC 3D4E23B1100491AB 6614EE2378B8AFB9 2B51AC12041E3F89 6700DB960E16A321 49AECADBA9E79A3B 02FE661031A105D8 5A4775CCD6D26C80'.split()
 
@@ -243,6 +244,17 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
     L = {f'chapter.{uid(P + "chapter")}.title': f'"{title}"', **(extra or {})}; spots = set()
     for k, q in Q.items():
         x, y, needs, want, xp, gifts, name, text = q[:8]; look = q[8] if len(q) > 8 else ''; icon = q[9] if len(q) > 9 else None; assert all(n in Q for n in needs), k; assert (x, y) not in spots, ('two in one place', k); spots.add((x, y))
+        # parts that several mods share: any of them will do, since every recipe gives the one shared version
+        if isinstance(want, list):
+            def shared(w):
+                i, count = w if isinstance(w, tuple) else (w, 1); whole = i if ':' in i else f'{base}:{i}'
+                if i.startswith('any '): return ('any ' + ' '.join('#' + SHARED[a][0] if a in SHARED and a.split(':')[0] not in KNOWN and '#' + SHARED[a][0] not in i.split() else a for a in i.split()[1:]), count)
+                return ('any #' + SHARED[whole][0], count) if whole in SHARED and whole.split(':')[0] not in KNOWN else w
+            was = want; want = [shared(w) for w in was]
+            for w, v in zip(was, want):
+                if w != v:
+                    i = w[0] if isinstance(w, tuple) else w
+                    if not i.startswith('any '): whole = i if ':' in i else f'{base}:{i}'; icon = icon or whole; name = name or SHARED[whole][1]; assert name, whole; SWAPPED.append((mod, k))
         u = new(k); c.append('\t\t{')
         if needs: c.append('\t\t\tdependencies: [' + ' '.join(f'"{uid(P + n)}"' for n in needs) + ']')
         if not mod.startswith(('craft_', 'explore_', 'start_', 'stararmory')) and any(abs(Q[n][1] - y) > 5 or abs(Q[n][0] - x) > 9 for n in needs): c.append('\t\t\thide_dependency_lines: true')
@@ -304,6 +316,7 @@ def main():
     import main_quests, mod_quests
     crafts = uid('daworld/group/crafts'); places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
     all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), write('stellarores', 'Stellar Ores', 'end_iridium_ore', STELLAR, 6), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
+    print('quests that take any version of a shared part:', len(SWAPPED))
     assert len(set().union(*all)) == sum(map(len, all)); write_tables()
     # which tabs there are, with a stamp that changes when a tab does, and our groups with their places
     import hashlib

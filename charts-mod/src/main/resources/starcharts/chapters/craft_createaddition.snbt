@@ -44,7 +44,7 @@
 				{ id: "3635C9C53D2BCE61", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ count: 4L, id: "7AF08F95E7CA7B0E", item: { components: { "ftbfiltersystem:filter": "or(item(createaddition:copper_wire)item(createaddition:iron_wire)item(createaddition:gold_wire)item(createaddition:electrum_wire))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+				{ count: 4L, id: "7AF08F95E7CA7B0E", item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:wires/copper)item_tag(c:wires/iron)item_tag(c:wires/gold)item_tag(c:wires/electrum))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: -4.6d
 			y: -3.1d

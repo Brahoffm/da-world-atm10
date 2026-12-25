@@ -1,0 +1,13 @@
+{
+  "name": "Unexplored Wood",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:2",
+  "ingredient": {
+    "tag": "regions_unexplored:logs"
+  },
+  "color": "#B08A3C",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_ingot",
+    "essence": "mysticalagriculture:item/essence_ingot"
+  }
+}

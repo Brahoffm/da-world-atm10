@@ -86,12 +86,13 @@
 		}
 		{
 			dependencies: ["1847977F5FA0BE3E"]
+			icon: { id: "immersiveengineering:coal_coke" }
 			id: "1C4B4F1CDF3C61C2"
 			rewards: [
 				{ id: "74C5DCC8B8E9FCED", type: "xp", xp: 25 }
 			]
 			tasks: [
-				{ count: 8L, id: "5AD88EB9CD4DAE27", item: { count: 1, id: "immersiveengineering:coal_coke" }, type: "item" }
+				{ count: 8L, id: "5AD88EB9CD4DAE27", item: { components: { "ftbfiltersystem:filter": "item_tag(c:coal_coke)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: 0.53d
 			y: -8.52d
@@ -1243,7 +1244,7 @@
 				{ id: "5C2688C9D3D01FFE", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ count: 16L, id: "1485A28A3FF485C8", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:storage_steel)item(immersiveengineering:sheetmetal_steel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+				{ count: 16L, id: "1485A28A3FF485C8", item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:storage_blocks/steel)item(immersiveengineering:sheetmetal_steel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: -11.47d
 			y: -9.47d

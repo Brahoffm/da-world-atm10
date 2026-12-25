@@ -3,7 +3,7 @@ usage: python tools/next_pack.py <mods folder>   (from the repo root). Not for t
 A few recipes name their own ingot or dust in places the unifier does not look. "gradlew runServer -PdwPack=<pack folder>" in stellarores-mod finds them and writes leftovers.json there;
 python tools/next_pack.py <mods folder> <leftovers.json>   adds them to tools/next_pack_leftovers.json (kept), and from then on those recipes are rewritten to give and take ours."""
 import collections, glob, json, os, re, shutil, sys, zipfile
-OUT = 'next-pack/'; OURS = ('stellarores', 'ironstar', 'starwrought', 'starhold', 'dwquests', 'startouched'); ATM = ('allthemodium', 'alltheores', 'allthetweaks', 'potionsmaster', 'atmcompat', 'allthecompressed')
+OUT = 'next-pack/'; OURS = ('stellarores', 'starlinks', 'starcharts', 'stararmory', 'ironstar', 'starwrought', 'starhold', 'dwquests', 'startouched'); ATM = ('allthemodium', 'alltheores', 'allthetweaks', 'potionsmaster', 'atmcompat', 'allthecompressed')
 METALS = 'aluminum iridium lead nickel osmium platinum silver tin uranium zinc cinnabar fluorite peridot ruby sapphire salt sulfur'.split()
 ORE = re.compile(r'^(?!.*(azure|block|glowrose|cluster))(?=.*(^|_)ore(_|$)).*(^|_)(' + '|'.join(METALS) + r')(_|$)')
 def js(p, o): os.makedirs(os.path.dirname(OUT + p), exist_ok=True); open(OUT + p, 'w', encoding='utf-8', newline='\n').write(json.dumps(o, indent=2) + '\n')
@@ -54,4 +54,9 @@ js('config/almostunified/unification/materials.json', {
  'stone_variants': ['stone', 'deepslate', 'nether', 'end', 'belt', 'andesite', 'diorite', 'granite', 'tuff'],
  'tags': [f'c:{f}/{{material}}' for f in 'ingots nuggets dusts plates gears rods gems raw_materials ores storage_blocks tiny_dusts wires clumps crystals dirty_dusts shards'.split()] + ['c:storage_blocks/raw_{material}', 'c:silicon'],
  'ignored_tags': [], 'ignored_items': ['pneumaticcraft:plastic', *OWN], 'ignored_recipe_types': ['cucumber:shaped_tag'], 'ignored_recipe_ids': [], 'recipe_viewer_hiding': True, 'loot_unification': True, 'ignored_loot_tables': []})
+# seeds of our own for things Mystical Agriculture has none for; the mod works out the recipe from what the seed is made of
+for n, (name, tier, of, colour) in {'azure_silver': ('Azure Silver', 3, '#c:ingots/azure_silver', 'B7C6F5'), 'black_quartz': ('Black Quartz', 3, '#c:gems/black_quartz', '26242B'), 'crimson_iron': ('Crimson Iron', 3, '#c:ingots/crimson_iron', 'E8597B'), 'darkstone': ('Darkstone', 3, 'forbidden_arcanus:darkstone', '2A2836'),
+        'entro': ('Entro', 5, '#c:gems/entro', '6FD3C9'), 'kivi': ('Kivi', 2, 'xycraft_world:kivi', '63605C'), 'sky_steel': ('Sky Steel', 5, '#c:ingots/sky_steel', '3A4048'), 'unexplored_wood': ('Unexplored Wood', 2, '#regions_unexplored:logs', 'B08A3C'), 'xychorium_gem': ('Xychorium', 3, '#c:gems/xychorium', '5FA8E8')}.items():
+    rock = 'gem' in n or 'quartz' in n; js(f'config/mysticalcustomization/crops/{n}.json', {'name': name, 'type': 'mysticalagriculture:resource', 'tier': f'mysticalagriculture:{tier}', 'ingredient': {'tag': of[1:]} if of[0] == '#' else {'item': of}, 'color': '#' + colour,
+        'textures': {'flower': 'mysticalagriculture:block/flower_' + ('rock' if rock else 'ingot'), 'essence': 'mysticalagriculture:item/essence_' + ('quartz' if rock else 'ingot')}})
 for m, l in off.items(): print(m, l)

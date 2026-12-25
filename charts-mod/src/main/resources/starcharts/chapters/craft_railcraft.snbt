@@ -219,12 +219,13 @@
 		}
 		{
 			dependencies: ["3B58A4ABB509D88B"]
+			icon: { id: "railcraft:coal_coke" }
 			id: "192FB35036738B2B"
 			rewards: [
 				{ id: "14F88561569DD35D", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ count: 4L, id: "560AA14D7FAB7915", item: { count: 1, id: "railcraft:coal_coke" }, type: "item" }
+				{ count: 4L, id: "560AA14D7FAB7915", item: { components: { "ftbfiltersystem:filter": "item_tag(c:coal_coke)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: 2.85d
 			y: -6.0d
