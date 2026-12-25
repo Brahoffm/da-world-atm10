@@ -1,5 +1,5 @@
 {
-	autofocus_id: "59B721504FFE03BC"
+	autofocus_id: "51DE5286B0EEE72E"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_fluxnetworks"
@@ -10,20 +10,20 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "59B721504FFE03BC"
+			id: "51DE5286B0EEE72E"
 			rewards: [
-				{ id: "3124ADAAE7B31AF8", type: "xp", xp: 25 }
+				{ id: "5921136EAEBF5211", type: "xp", xp: 25 }
 			]
 			shape: "gear"
 			size: 3.0d
 			tasks: [
-				{ id: "3534671023DDD27B", item: { count: 1, id: "minecraft:furnace" }, type: "item" }
+				{ id: "313C0971B472DD9E", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
 			]
-			x: 0.0d
-			y: 5.03d
+			x: -3.1d
+			y: 0.65d
 		}
 		{
-			dependencies: ["59B721504FFE03BC"]
+			dependencies: ["51DE5286B0EEE72E"]
 			id: "1FC5BD106567E838"
 			rewards: [
 				{ id: "335D55BF8F1B5445", type: "xp", xp: 50 }
@@ -33,8 +33,8 @@
 			tasks: [
 				{ id: "34D6EFFAA457872F", item: { count: 1, id: "generatorgalore:copper_generator" }, type: "item" }
 			]
-			x: 1.5d
-			y: 2.03d
+			x: -1.6d
+			y: -2.35d
 		}
 		{
 			dependencies: ["1FC5BD106567E838"]
@@ -45,8 +45,8 @@
 			tasks: [
 				{ id: "3A1DF973B86BC461", item: { count: 1, id: "generatorgalore:iron_generator" }, type: "item" }
 			]
-			x: 3.1d
-			y: 0.53d
+			x: -0.0d
+			y: -3.85d
 		}
 		{
 			dependencies: ["311272275658A348"]
@@ -57,8 +57,8 @@
 			tasks: [
 				{ id: "1DFE00BCB0155CDC", item: { count: 1, id: "generatorgalore:gold_generator" }, type: "item" }
 			]
-			x: 4.7d
-			y: 0.53d
+			x: 1.6d
+			y: -3.85d
 		}
 		{
 			dependencies: ["7AAEAA3509E79EF7"]
@@ -71,8 +71,8 @@
 			tasks: [
 				{ id: "5942D21009F9D3C3", item: { count: 1, id: "generatorgalore:diamond_generator" }, type: "item" }
 			]
-			x: 6.3d
-			y: 0.53d
+			x: 3.2d
+			y: -3.85d
 		}
 		{
 			dependencies: ["30FE00E2A4A35E95"]
@@ -83,8 +83,8 @@
 			tasks: [
 				{ id: "3B15F7A2AB9124F8", item: { count: 1, id: "generatorgalore:emerald_generator" }, type: "item" }
 			]
-			x: 7.9d
-			y: -2.47d
+			x: 4.8d
+			y: -6.85d
 		}
 		{
 			dependencies: ["30FE00E2A4A35E95"]
@@ -95,8 +95,8 @@
 			tasks: [
 				{ id: "7A79B245D38333AB", item: { count: 1, id: "generatorgalore:netherite_generator" }, type: "item" }
 			]
-			x: 7.9d
-			y: 2.03d
+			x: 4.8d
+			y: -2.35d
 		}
 		{
 			dependencies: ["70F56EF559F1A78F"]
@@ -109,8 +109,8 @@
 			tasks: [
 				{ id: "3B492A645A64BDBC", item: { count: 1, id: "generatorgalore:netherstar_generator" }, type: "item" }
 			]
-			x: 9.5d
-			y: 2.03d
+			x: 6.4d
+			y: -2.35d
 		}
 		{
 			dependencies: ["1FC5BD106567E838"]
@@ -121,8 +121,8 @@
 			tasks: [
 				{ id: "131249C0E6F958AF", item: { count: 1, id: "generatorgalore:culinary_generator" }, type: "item" }
 			]
-			x: 3.1d
-			y: 5.78d
+			x: -0.0d
+			y: 1.4d
 		}
 		{
 			dependencies: ["3B8F371CD7A50B04"]
@@ -133,8 +133,8 @@
 			tasks: [
 				{ id: "78FD74D72CF64D92", item: { count: 1, id: "generatorgalore:potion_generator" }, type: "item" }
 			]
-			x: 4.7d
-			y: 5.03d
+			x: 1.6d
+			y: 0.65d
 		}
 		{
 			dependencies: ["3B8F371CD7A50B04"]
@@ -145,8 +145,8 @@
 			tasks: [
 				{ id: "123C0A5F24A95392", item: { count: 1, id: "generatorgalore:honey_generator" }, type: "item" }
 			]
-			x: 4.7d
-			y: 6.53d
+			x: 1.6d
+			y: 2.15d
 		}
 		{
 			dependencies: ["3A2BCA1A871E5E5C"]
@@ -157,8 +157,8 @@
 			tasks: [
 				{ id: "749858B328F3EFD7", item: { count: 1, id: "generatorgalore:magmatic_generator" }, type: "item" }
 			]
-			x: 11.1d
-			y: 0.53d
+			x: 8.0d
+			y: -3.85d
 		}
 		{
 			dependencies: ["3A2BCA1A871E5E5C"]
@@ -169,8 +169,8 @@
 			tasks: [
 				{ id: "39ABAE0E16CA149B", item: { count: 1, id: "generatorgalore:ender_generator" }, type: "item" }
 			]
-			x: 11.1d
-			y: 3.53d
+			x: 8.0d
+			y: -0.85d
 		}
 		{
 			dependencies: ["3A2BCA1A871E5E5C"]
@@ -181,8 +181,8 @@
 			tasks: [
 				{ id: "57056B93C8485553", item: { count: 1, id: "generatorgalore:enchantment_generator" }, type: "item" }
 			]
-			x: 11.1d
-			y: 2.03d
+			x: 8.0d
+			y: -2.35d
 		}
 		{
 			dependencies: ["35D0EFD50060C0A0"]
@@ -195,8 +195,8 @@
 			tasks: [
 				{ id: "3782AB2B06086373", item: { count: 1, id: "generatorgalore:halitosis_generator" }, type: "item" }
 			]
-			x: 12.7d
-			y: 3.53d
+			x: 9.6d
+			y: -0.85d
 		}
 		{
 			dependencies: ["30FE00E2A4A35E95"]
@@ -209,202 +209,8 @@
 			tasks: [
 				{ id: "763E32ED8645FE3F", item: { components: { "ftbfiltersystem:filter": "or(item(generatorgalore:copper_generator_8x)item(generatorgalore:iron_generator_8x)item(generatorgalore:gold_generator_8x)item(generatorgalore:diamond_generator_8x))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.9d
-			y: -0.97d
-		}
-		{
-			dependencies: ["59B721504FFE03BC"]
-			id: "35BF506A6A48CDE8"
-			rewards: [
-				{ id: "77FEB7E7E7A1D5E6", type: "xp", xp: 50 }
-			]
-			shape: "gear"
-			size: 1.6d
-			tasks: [
-				{ id: "5FCC0C3061B43A90", item: { count: 1, id: "ironfurnaces:iron_furnace" }, type: "item" }
-			]
-			x: -1.5d
-			y: 2.03d
-		}
-		{
-			dependencies: ["35BF506A6A48CDE8"]
-			id: "7D7D8E276F9C4352"
-			rewards: [
-				{ id: "7B9ECE04934D7689", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "331C6FFC49310740", item: { count: 1, id: "ironfurnaces:gold_furnace" }, type: "item" }
-			]
-			x: -3.1d
-			y: 2.78d
-		}
-		{
-			dependencies: ["7D7D8E276F9C4352"]
-			id: "1A0DE66AE829EADB"
-			rewards: [
-				{ id: "138C98A47DF608D6", type: "xp", xp: 50 }
-			]
-			shape: "hexagon"
-			size: 1.3d
-			tasks: [
-				{ id: "181929AD13D15C7A", item: { count: 1, id: "ironfurnaces:diamond_furnace" }, type: "item" }
-			]
-			x: -4.7d
-			y: 2.78d
-		}
-		{
-			dependencies: ["1A0DE66AE829EADB"]
-			id: "32FCFD5D5A438DBD"
-			rewards: [
-				{ id: "1B76DBF5C9570FBE", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "371AE63C6AE704DB", item: { count: 1, id: "ironfurnaces:emerald_furnace" }, type: "item" }
-			]
-			x: -6.3d
-			y: 3.53d
-		}
-		{
-			dependencies: ["32FCFD5D5A438DBD"]
-			id: "59FD67FD28855293"
-			rewards: [
-				{ id: "32DBB0684B7F0D60", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "79ACC56463CCEAE0", item: { count: 1, id: "ironfurnaces:obsidian_furnace" }, type: "item" }
-			]
-			x: -7.9d
-			y: 3.53d
-		}
-		{
-			dependencies: ["1A0DE66AE829EADB"]
-			id: "3D117A5F4ADDDE4A"
-			rewards: [
-				{ id: "5EFF52599584960E", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "54232EB6E56775B9", item: { count: 1, id: "ironfurnaces:crystal_furnace" }, type: "item" }
-			]
-			x: -6.3d
-			y: -0.97d
-		}
-		{
-			dependencies: ["59FD67FD28855293"]
-			id: "3F6A03AD3A6AA766"
-			rewards: [
-				{ id: "390D663D4FBB50A3", type: "xp", xp: 50 }
-			]
-			shape: "hexagon"
-			size: 1.3d
-			tasks: [
-				{ id: "339B5BC121196ECD", item: { count: 1, id: "ironfurnaces:netherite_furnace" }, type: "item" }
-			]
-			x: -9.5d
-			y: 3.53d
-		}
-		{
-			dependencies: ["35BF506A6A48CDE8"]
-			icon: { id: "ironfurnaces:upgrade_iron" }
-			id: "153A640D3445C979"
-			rewards: [
-				{ id: "7CBC708AE3239E0F", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "172A0BBB0ECF8C23", item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:upgrade_iron)item(ironfurnaces:upgrade_gold)item(ironfurnaces:upgrade_diamond))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
-			]
-			x: -3.1d
-			y: -2.47d
-		}
-		{
-			dependencies: ["3F6A03AD3A6AA766"]
-			icon: { id: "ironfurnaces:augment_blasting" }
-			id: "1CA3A74D14994144"
-			rewards: [
-				{ id: "388116B18D0FF126", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "1ECDB1D263F6A72E", item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:augment_blasting)item(ironfurnaces:augment_smoking))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
-			]
-			x: -11.1d
-			y: 3.53d
-		}
-		{
-			dependencies: ["3F6A03AD3A6AA766"]
-			icon: { id: "ironfurnaces:augment_speed" }
-			id: "550F7931A53EDAF6"
-			rewards: [
-				{ id: "527A822E7921600E", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "5EC8365D15266561", item: { components: { "ftbfiltersystem:filter": "or(item(ironfurnaces:augment_speed)item(ironfurnaces:augment_fuel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
-			]
-			x: -11.1d
-			y: 5.03d
-		}
-		{
-			dependencies: ["3F6A03AD3A6AA766"]
-			id: "743EEA1FE786077F"
-			rewards: [
-				{ id: "5C264FF62D13E8FC", type: "xp", xp: 50 }
-			]
-			shape: "hexagon"
-			size: 1.3d
-			tasks: [
-				{ id: "7A2150685B400929", item: { count: 1, id: "ironfurnaces:augment_factory" }, type: "item" }
-			]
-			x: -11.1d
-			y: 1.28d
-		}
-		{
-			dependencies: ["743EEA1FE786077F"]
-			id: "3B8AD2F097CBA24E"
-			rewards: [
-				{ id: "32CA259420BCF958", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "37D697D19ABA7874", item: { count: 1, id: "ironfurnaces:augment_generator" }, type: "item" }
-			]
-			x: -12.7d
-			y: 0.53d
-		}
-		{
-			dependencies: ["743EEA1FE786077F"]
-			id: "5A30C87F7DC87983"
-			rewards: [
-				{ id: "79DBB5FA2CCC7C23", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "5AC55DCEB95C0BDF", item: { count: 1, id: "ironfurnaces:heater" }, type: "item" }
-			]
-			x: -12.7d
-			y: 2.03d
-		}
-		{
-			dependencies: ["3F6A03AD3A6AA766"]
-			id: "569B154FDE3E1566"
-			rewards: [
-				{ id: "5576372F78AD0B2E", type: "xp", xp: 50 }
-			]
-			tasks: [
-				{ id: "529EC632DA12A25D", item: { count: 1, id: "ironfurnaces:rainbow_core" }, type: "item" }
-			]
-			x: -11.1d
-			y: 6.53d
-		}
-		{
-			dependencies: ["569B154FDE3E1566"]
-			id: "1374C7E989FE9098"
-			rewards: [
-				{ count: 1, id: "739DC9C9FA147B6E", item: { count: 1, id: "ironfurnaces:upgrade_iron" }, type: "item" }
-				{ id: "325A762B5BBF1955", type: "xp", xp: 50 }
-			]
-			shape: "hexagon"
-			size: 1.3d
-			tasks: [
-				{ id: "11BC2B65B6056338", item: { count: 1, id: "ironfurnaces:million_furnace" }, type: "item" }
-			]
-			x: -12.7d
-			y: 6.53d
+			x: 4.8d
+			y: -5.35d
 		}
 		{
 			dependencies: ["311272275658A348"]
@@ -417,8 +223,8 @@
 			tasks: [
 				{ count: 8L, id: "3432F9D2C3C5AC1F", item: { count: 1, id: "fluxnetworks:flux_dust" }, type: "item" }
 			]
-			x: 3.1d
-			y: -1.72d
+			x: -2.25d
+			y: -4.6d
 		}
 		{
 			dependencies: ["37A7A032EAC7023B"]
@@ -429,8 +235,8 @@
 			tasks: [
 				{ count: 2L, id: "1E0F7DC6AD4EE79B", item: { count: 1, id: "fluxnetworks:flux_core" }, type: "item" }
 			]
-			x: 3.85d
-			y: -3.32d
+			x: -3.85d
+			y: -3.85d
 		}
 		{
 			dependencies: ["1743AF5F3635957B"]
@@ -441,8 +247,8 @@
 			tasks: [
 				{ id: "78024527D066167B", item: { count: 1, id: "fluxnetworks:flux_block" }, type: "item" }
 			]
-			x: 4.6d
-			y: -4.92d
+			x: -5.45d
+			y: -3.1d
 		}
 		{
 			dependencies: ["1B19BFBFABEE7A60"]
@@ -455,8 +261,8 @@
 			tasks: [
 				{ id: "373C2447413D5A4C", item: { count: 1, id: "fluxnetworks:flux_plug" }, type: "item" }
 			]
-			x: 3.1d
-			y: -6.53d
+			x: -7.05d
+			y: -4.6d
 		}
 		{
 			dependencies: ["1743AF5F3635957B"]
@@ -469,8 +275,8 @@
 			tasks: [
 				{ id: "71457A763C2198FA", item: { count: 1, id: "fluxnetworks:flux_point" }, type: "item" }
 			]
-			x: 1.6d
-			y: -4.92d
+			x: -5.45d
+			y: -6.1d
 		}
 		{
 			dependencies: ["1B19BFBFABEE7A60"]
@@ -481,8 +287,8 @@
 			tasks: [
 				{ id: "51ED4712BD0C55CB", item: { count: 1, id: "fluxnetworks:flux_controller" }, type: "item" }
 			]
-			x: 4.6d
-			y: -6.53d
+			x: -7.05d
+			y: -3.1d
 		}
 		{
 			dependencies: ["1B19BFBFABEE7A60"]
@@ -494,8 +300,8 @@
 			tasks: [
 				{ id: "7210BD67FE9E4DE6", item: { components: { "ftbfiltersystem:filter": "or(item(fluxnetworks:basic_flux_storage)item(fluxnetworks:herculean_flux_storage)item(fluxnetworks:gargantuan_flux_storage))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.1d
-			y: -6.53d
+			x: -7.05d
+			y: -1.6d
 		}
 		{
 			dependencies: ["37A7A032EAC7023B"]
@@ -507,8 +313,312 @@
 			tasks: [
 				{ id: "3B5CDC4BB4FC055A", item: { count: 1, id: "fluxnetworks:flux_configurator" }, type: "item" }
 			]
-			x: 0.1d
-			y: -3.32d
+			x: -3.85d
+			y: -7.6d
+		}
+		{
+			dependencies: ["51DE5286B0EEE72E"]
+			icon: { id: "minecraft:redstone_torch" }
+			id: "53F3E916005152D6"
+			rewards: [
+				{ id: "1898A9FFF15F287D", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7D05D6CF07725C6A", type: "checkmark" }
+			]
+			x: -6.1d
+			y: 2.15d
+		}
+		{
+			dependencies: ["53F3E916005152D6"]
+			icon: { id: "minecraft:clock" }
+			id: "17B3E794DA83B8FE"
+			rewards: [
+				{ id: "56793877076EB617", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "720FCE67E41B90FF", type: "checkmark" }
+			]
+			x: -7.7d
+			y: 0.65d
+		}
+		{
+			dependencies: ["53F3E916005152D6"]
+			icon: { id: "minecraft:copper_block" }
+			id: "7FCD676C3C7FDACC"
+			rewards: [
+				{ id: "1F1D8BF689C8D989", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5C697ED62D1D2BF3", type: "checkmark" }
+			]
+			x: -7.7d
+			y: 2.15d
+		}
+		{
+			dependencies: ["53F3E916005152D6"]
+			icon: { id: "minecraft:lightning_rod" }
+			id: "174A0BF74A1CBF8C"
+			rewards: [
+				{ id: "1B3F457080BFB5CC", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "56446601550A3DE0", type: "checkmark" }
+			]
+			x: -7.7d
+			y: 3.65d
+		}
+		{
+			dependencies: ["53F3E916005152D6"]
+			icon: { id: "minecraft:comparator" }
+			id: "35E40EFD9791DE95"
+			rewards: [
+				{ count: 32, id: "5256682A670D4A52", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
+				{ id: "1773A682C565DDCF", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "52172839DD3BB9BD", type: "checkmark" }
+			]
+			x: -9.0d
+			y: 2.15d
+		}
+		{
+			dependencies: ["53F3E916005152D6"]
+			icon: { id: "immersiveengineering:watermill" }
+			id: "5C163E041407BF74"
+			rewards: [
+				{ id: "142A44D1EB7FFD03", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1B8F6DC4DBBCB521", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:watermill)item(immersiveengineering:windmill)item(immersiveengineering:dynamo))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.35d
+			y: 4.4d
+		}
+		{
+			dependencies: ["5C163E041407BF74"]
+			icon: { id: "powah:furnator_starter" }
+			id: "70D415E329970E64"
+			rewards: [
+				{ id: "1738C35A2347D939", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1FD033EF6CB62926", item: { components: { "ftbfiltersystem:filter": "or(item(powah:furnator_starter)item(powah:furnator_basic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.6d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5C163E041407BF74"]
+			icon: { id: "mekanismgenerators:heat_generator" }
+			id: "534BA696B069BF47"
+			rewards: [
+				{ id: "5111704D96D1276A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1494450D671234D8", item: { components: { "ftbfiltersystem:filter": "item(mekanismgenerators:heat_generator)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.1d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5C163E041407BF74"]
+			icon: { id: "mekanismgenerators:solar_generator" }
+			id: "5FF24B14AD8FBAA9"
+			rewards: [
+				{ id: "1DA02330152932AB", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1BAF805E64DF2896", item: { components: { "ftbfiltersystem:filter": "or(item(mekanismgenerators:solar_generator)item(powah:solar_panel_starter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.6d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5C163E041407BF74"]
+			icon: { id: "mekanismgenerators:wind_generator" }
+			id: "59CE66BC1C955732"
+			rewards: [
+				{ id: "357E9B179CD83293", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "50B8C5B410A240A7", item: { components: { "ftbfiltersystem:filter": "item(mekanismgenerators:wind_generator)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -6.1d
+			y: 7.3d
+		}
+		{
+			dependencies: ["5C163E041407BF74"]
+			icon: { id: "mekanismgenerators:bio_generator" }
+			id: "1140427FF124A822"
+			rewards: [
+				{ id: "3F8CC362C5452758", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "302360E91446F53A", item: { components: { "ftbfiltersystem:filter": "item(mekanismgenerators:bio_generator)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.1d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1140427FF124A822"]
+			icon: { id: "mekanismgenerators:gas_burning_generator" }
+			id: "755AC23BF1FDB35B"
+			rewards: [
+				{ count: 4, id: "34FA5C251D437252", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }
+				{ id: "13AEC345C59BC62B", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "51D36A1DF40E3F36", item: { components: { "ftbfiltersystem:filter": "item(mekanismgenerators:gas_burning_generator)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.1d
+			y: 7.6d
+		}
+		{
+			dependencies: ["7FCD676C3C7FDACC"]
+			icon: { id: "mekanism:basic_energy_cube" }
+			id: "541D2AA717469F12"
+			rewards: [
+				{ id: "384163B6189C925D", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "19B818343AF3380E", item: { components: { "ftbfiltersystem:filter": "or(item(mekanism:basic_energy_cube)item(mekanism:advanced_energy_cube))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -9.95d
+			y: -0.1d
+		}
+		{
+			dependencies: ["541D2AA717469F12"]
+			icon: { id: "powah:energy_cell_starter" }
+			id: "1EA3DE39444A01C7"
+			rewards: [
+				{ id: "50B304CA71E747A4", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "391CD136091A7769", item: { components: { "ftbfiltersystem:filter": "or(item(powah:energy_cell_starter)item(powah:energy_cell_basic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -11.55d
+			y: -1.6d
+		}
+		{
+			dependencies: ["541D2AA717469F12"]
+			icon: { id: "immersiveengineering:capacitor_lv" }
+			id: "5A0F8EEA24FE4978"
+			rewards: [
+				{ id: "36A55F228AACC965", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "7431A61279561B27", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:capacitor_lv)item(immersiveengineering:capacitor_mv)item(immersiveengineering:capacitor_hv))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -11.55d
+			y: -0.1d
+		}
+		{
+			dependencies: ["541D2AA717469F12"]
+			icon: { id: "pipez:energy_pipe" }
+			id: "126FD41CCD0BF454"
+			rewards: [
+				{ count: 4, id: "59B4775A86C25780", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }
+				{ id: "518A326979D84DB7", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 8L, id: "7117EFA2592F780A", item: { components: { "ftbfiltersystem:filter": "or(item(pipez:energy_pipe)item(mekanism:basic_universal_cable)item(powah:energy_cable_starter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -11.55d
+			y: 1.4d
+		}
+		{
+			dependencies: ["7ED53B095556E32C"]
+			id: "37FDDC5FE303165A"
+			rewards: [
+				{ id: "1275650F9309204D", type: "xp", xp: 1000 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 16L, id: "7B8CAFE5AE5ADCC4", item: { count: 1, id: "dysoncubeproject:beam" }, type: "item" }
+			]
+			x: 9.3d
+			y: -7.6d
+		}
+		{
+			dependencies: ["37FDDC5FE303165A"]
+			id: "1ED69DD48247CF28"
+			rewards: [
+				{ id: "1F0A1D2273E83AEB", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "1F17F3B42496C3F4", item: { count: 1, id: "dysoncubeproject:beam_package" }, type: "item" }
+			]
+			x: 7.05d
+			y: -6.0d
+		}
+		{
+			dependencies: ["37FDDC5FE303165A"]
+			id: "5BE861005381439A"
+			rewards: [
+				{ id: "3FA3C5DC9EA63271", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ count: 16L, id: "14FB816DC8B203B3", item: { count: 1, id: "dysoncubeproject:solar_sail" }, type: "item" }
+			]
+			x: 8.55d
+			y: -6.0d
+		}
+		{
+			dependencies: ["37FDDC5FE303165A"]
+			id: "7F80E2E256C9B1AF"
+			rewards: [
+				{ id: "1577EF15FB5E51CC", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "3959B09427EB8314", item: { count: 1, id: "dysoncubeproject:solar_sail_package" }, type: "item" }
+			]
+			x: 10.05d
+			y: -6.0d
+		}
+		{
+			dependencies: ["37FDDC5FE303165A"]
+			id: "544467199DCFD301"
+			rewards: [
+				{ id: "5AA4516C6AAA8B79", type: "xp", xp: 1000 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "37661F0E503D9919", item: { count: 1, id: "dysoncubeproject:em_railejector_controller" }, type: "item" }
+			]
+			x: 11.55d
+			y: -6.0d
+		}
+		{
+			dependencies: ["544467199DCFD301"]
+			id: "3961D64E9FD96263"
+			rewards: [
+				{ count: 4, id: "1EB1AC8A9AA539BA", item: { count: 1, id: "minecraft:lapis_block" }, type: "item" }
+				{ id: "159A1D9B18EED2FA", type: "xp", xp: 1000 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1E0F83C249D1E467", item: { count: 1, id: "dysoncubeproject:ray_receiver_controller" }, type: "item" }
+			]
+			x: 11.55d
+			y: -4.4d
 		}
 	]
 }

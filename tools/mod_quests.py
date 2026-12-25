@@ -375,10 +375,15 @@ def ae2():
 
 CHAPTERS = [('craft_create', '&6Create', 'create:cogwheel', create), ('craft_ae2', '&bApplied Energistics', 'ae2:controller', ae2)]
 def every():
-    import crafts_tech, crafts_magic, crafts_worlds, crafts_rest, crafts_lists, crafts_more
-    return CHAPTERS + [(f'craft_{m}', title, icon, lambda m=m, start=start, parts=parts: lay(m, start, crafts_more.grow(m, parts))) for m, title, icon, start, parts in crafts_tech.ALL + crafts_magic.ALL + crafts_worlds.ALL + crafts_rest.ALL + crafts_lists.ALL]
+    import crafts_tech, crafts_magic, crafts_worlds, crafts_rest, crafts_lists, crafts_more, crafts_first
+    tab = lambda every: [(f'craft_{m}', title, icon, lambda m=m, start=start, parts=parts: lay(m, start, crafts_more.grow(m, parts))) for m, title, icon, start, parts in every]
+    return CHAPTERS + tab(crafts_tech.ALL + crafts_magic.ALL + crafts_worlds.ALL + crafts_rest.ALL + crafts_lists.ALL)
 PLACES = '&aDa World: every place'
 def places(write, group):
     return [write(f'explore_{m}', title, icon, lay(m, start, parts), n, {f'chapter_group.{group}.title': f'"{PLACES}"'} if not n else None, group=group, base='starwrought') for n, (m, title, icon, start, parts) in enumerate(crafts_places.ALL)]
+FIRST = '&bDa World: first steps'
+def firsts(write, group):
+    import crafts_first
+    return [write(f'start_{m}', title, icon, lay(m, start, parts), n, {f'chapter_group.{group}.title': f'"{FIRST}"'} if not n else None, group=group, base='starwrought') for n, (m, title, icon, start, parts) in enumerate(crafts_first.ALL)]
 def chapters(write, group):
     return [write(f, title, icon, make(), n, {f'chapter_group.{group}.title': f'"{GROUP_NAME}"'} if not n else None, group=group, base='starwrought') for n, (f, title, icon, make) in enumerate(every())]

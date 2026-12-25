@@ -1,51 +1,71 @@
 {
-	chapter.130DEB8C7BD488F5.title: "&dPower and furnaces"
-	quest.1374C7E989FE9098.quest_desc: ["All of them, together."]
-	quest.153A640D3445C979.quest_desc: ["Turns one into the next where it stands."]
-	quest.153A640D3445C979.title: "Upgrades"
+	chapter.130DEB8C7BD488F5.title: "&dPower"
+	quest.1140427FF124A822.quest_desc: ["What you did not eat, it burns."]
+	quest.1140427FF124A822.title: "From the farm"
+	quest.126FD41CCD0BF454.quest_desc: ["A cable. Each kind has a limit, and the machine at the far end gets the least."]
+	quest.126FD41CCD0BF454.title: "Move it"
 	quest.1743AF5F3635957B.quest_desc: ["With an Eye of Ender."]
-	quest.1A0DE66AE829EADB.quest_desc: ["Faster."]
+	quest.174A0BF74A1CBF8C.quest_desc: ["Create turns shafts, Modern Industrialization has its own EU, Applied Energistics counts in AE. Their tabs say how to change one into another."]
+	quest.174A0BF74A1CBF8C.title: "The other kinds"
+	quest.17B3E794DA83B8FE.quest_desc: ["Power is counted for each tick, and a second has twenty of them. Forty a tick is 800 a second."]
+	quest.17B3E794DA83B8FE.title: "A tick"
 	quest.1AAFF86D7294BBE5.quest_desc: ["Some, much or very much."]
 	quest.1AAFF86D7294BBE5.title: "Storage"
 	quest.1B19BFBFABEE7A60.quest_desc: ["For the rest."]
 	quest.1BB84363C1B7BE5D.quest_desc: ["Copies settings."]
-	quest.1CA3A74D14994144.quest_desc: ["Twice as fast at that, and nothing else."]
-	quest.1CA3A74D14994144.title: "For ore or food"
 	quest.1E359451AEC6414A.quest_desc: ["The breath of a dragon."]
+	quest.1EA3DE39444A01C7.quest_desc: ["Powah's. It goes up in seven steps."]
+	quest.1EA3DE39444A01C7.title: "A cell"
+	quest.1ED69DD48247CF28.quest_desc: ["Beams, packed for the trip."]
 	quest.1FC5BD106567E838.quest_desc: ["Coal, and it is enough for a start."]
 	quest.1FC5BD106567E838.title: "&dGenerators"
 	quest.1FCF3E40FB6224C2.quest_desc: ["Has a sweet tooth."]
 	quest.30FE00E2A4A35E95.quest_desc: ["Better."]
 	quest.311272275658A348.quest_desc: ["Better."]
-	quest.32FCFD5D5A438DBD.quest_desc: ["Faster."]
-	quest.35BF506A6A48CDE8.quest_desc: ["Faster than stone."]
-	quest.35BF506A6A48CDE8.title: "&dFurnaces"
 	quest.35D0EFD50060C0A0.quest_desc: ["Pearls."]
+	quest.35E40EFD9791DE95.quest_desc: ["Look at the machine: it says what it takes a tick. Add them up, and build for twice that."]
+	quest.35E40EFD9791DE95.title: "How much do I need?"
 	quest.37A7A032EAC7023B.quest_desc: ["Throw redstone on obsidian over bedrock, and hit it. Or craft it."]
 	quest.37A7A032EAC7023B.title: "&dFlux Networks"
+	quest.37FDDC5FE303165A.quest_desc: ["The Dyson Cube Project. You are going to put mirrors around the sun. All of it."]
+	quest.37FDDC5FE303165A.title: "&dAround the sun"
+	quest.3961D64E9FD96263.quest_desc: ["The dish that catches what comes back. The more sails up there, the more you get, and friends can share one sphere."]
 	quest.3A2BCA1A871E5E5C.quest_desc: ["It burns Nether Stars."]
-	quest.3B8AD2F097CBA24E.quest_desc: ["It makes power now."]
 	quest.3B8F371CD7A50B04.quest_desc: ["Eats what you cook."]
 	quest.3CF7FADCE781F9AE.quest_desc: ["Drinks."]
-	quest.3D117A5F4ADDDE4A.quest_desc: ["Faster."]
-	quest.3F6A03AD3A6AA766.quest_desc: ["Fast."]
+	quest.51DE5286B0EEE72E.quest_desc: ["Every machine wants it. How to make it, keep it and move it, from a lump of coal to the sun."]
+	quest.51DE5286B0EEE72E.title: "&dPower"
 	quest.52D5857D0963153D.quest_desc: ["Less room."]
 	quest.52D5857D0963153D.title: "Eight in one"
-	quest.550F7931A53EDAF6.quest_desc: ["Pick one."]
-	quest.550F7931A53EDAF6.title: "Speed or thrift"
-	quest.569B154FDE3E1566.quest_desc: ["For the best of them."]
+	quest.534BA696B069BF47.quest_desc: ["Mekanism's sits beside lava, and warms itself."]
+	quest.534BA696B069BF47.title: "From heat"
+	quest.53F3E916005152D6.quest_desc: ["Almost every machine here speaks the same language. Some call it FE and some RF, and it is one thing. Cables from one mod feed machines from another."]
+	quest.53F3E916005152D6.title: "&dWhat is power?"
+	quest.541D2AA717469F12.quest_desc: ["Mekanism's Energy Cube. It keeps its power when you pick it up."]
+	quest.541D2AA717469F12.title: "&dKeep it"
+	quest.544467199DCFD301.quest_desc: ["A rail as long as a house. Give it packages and power, and it shoots them at the sun."]
 	quest.5703A8D0890B61E7.quest_desc: ["Power goes in here."]
-	quest.59B721504FFE03BC.quest_desc: ["Many small mods that make power, move it, and burn things with it."]
-	quest.59B721504FFE03BC.title: "&dPower and furnaces"
-	quest.59FD67FD28855293.quest_desc: ["Faster."]
-	quest.5A30C87F7DC87983.quest_desc: ["Heat by power, from afar."]
+	quest.59CE66BC1C955732.quest_desc: ["The higher it stands, the more it makes."]
+	quest.59CE66BC1C955732.title: "From the wind"
+	quest.5A0F8EEA24FE4978.quest_desc: ["Immersive Engineering's. Three sizes, one for each wire."]
+	quest.5A0F8EEA24FE4978.title: "A capacitor"
 	quest.5A8271B92A17E4C3.quest_desc: ["And comes out here, in any world."]
 	quest.5AF4DD6C4F2E964A.quest_desc: ["Books with enchantments."]
+	quest.5BE861005381439A.quest_desc: ["Copper, glass and lapis. Each one hangs on a beam up there."]
+	quest.5C163E041407BF74.quest_desc: ["Water and wind cost nothing. Immersive Engineering's wheels turn day and night."]
+	quest.5C163E041407BF74.title: "&dA first generator"
 	quest.5D7F307A3ED962ED.quest_desc: ["Lava."]
+	quest.5FF24B14AD8FBAA9.quest_desc: ["Little, but for ever. It wants to see the sky."]
+	quest.5FF24B14AD8FBAA9.title: "From the sun"
+	quest.70D415E329970E64.quest_desc: ["Powah's Furnator burns coal, and it has six bigger brothers."]
+	quest.70D415E329970E64.title: "From fire"
 	quest.70F56EF559F1A78F.quest_desc: ["And debris."]
-	quest.743EEA1FE786077F.quest_desc: ["Six at once, by power."]
+	quest.755AC23BF1FDB35B.quest_desc: ["Ethylene, from crops. For many it is the first real power."]
+	quest.755AC23BF1FDB35B.title: "From gas"
 	quest.7AAEAA3509E79EF7.quest_desc: ["Better."]
 	quest.7C23AD8C2F31234B.quest_desc: ["Makes it wireless, to all you carry."]
-	quest.7D7D8E276F9C4352.quest_desc: ["Faster."]
 	quest.7ED53B095556E32C.quest_desc: ["It takes emeralds, too."]
+	quest.7F80E2E256C9B1AF.quest_desc: ["Sails, packed for the trip."]
+	quest.7FCD676C3C7FDACC.quest_desc: ["A generator that has nowhere to put its power wastes the fuel. Put a battery between."]
+	quest.7FCD676C3C7FDACC.title: "A little in store"
 }

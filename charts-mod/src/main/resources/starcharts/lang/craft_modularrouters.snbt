@@ -1,8 +1,11 @@
 {
 	chapter.5E06596C36B436E1.title: "&aPipes and routers"
+	quest.101392EBA3331CF1.quest_desc: ["Copies the settings of one card to the next."]
 	quest.10AD02F41A0B5DE3.quest_desc: ["The base."]
 	quest.10AD02F41A0B5DE3.title: "&aLaserIO"
 	quest.110A5C0795B1D97D.quest_desc: ["For upgrades."]
+	quest.114FD81781867876.quest_desc: ["Something pushes, something pulls, and the pipe only joins them. If nothing moves, nobody is pulling."]
+	quest.114FD81781867876.title: "&aHow pipes think"
 	quest.14663014B54DC9CB.quest_desc: ["Pull, draw or sort."]
 	quest.14663014B54DC9CB.title: "Attachments"
 	quest.16497DB960D3FE46.quest_desc: ["Holds the words."]
@@ -14,12 +17,20 @@
 	quest.1993321564801190.title: "Upgrades"
 	quest.1A6C9EF908C42A61.quest_desc: ["Nodes on machines, no cable at all."]
 	quest.1A6C9EF908C42A61.title: "Logistics Networks"
+	quest.1AF030610238C795.quest_desc: ["Keeps your cards together."]
+	quest.1AF030610238C795.title: "&aMore for LaserIO"
+	quest.1C09329B5098438E.quest_desc: ["Send what fits nowhere into one last chest. Then the line never stops."]
+	quest.1C09329B5098438E.title: "Leave a way out"
 	quest.1CDC983AB382C93F.quest_desc: ["Plain pipes."]
 	quest.1CDC983AB382C93F.title: "&aPipez"
 	quest.1F0CDB7AFCACBB2A.quest_desc: ["Names the chests."]
 	quest.32DAB31A49307628.quest_desc: ["Between two nets."]
+	quest.32EE0DCFC53EA120.quest_desc: ["A filter lets some things through, or holds some things back. One wrong setting there is behind most full pipes."]
+	quest.32EE0DCFC53EA120.title: "Filters"
 	quest.337E1BB47477A175.quest_desc: ["Items, liquids, power or redstone."]
 	quest.337E1BB47477A175.title: "Cards"
+	quest.347C00B77168DC87.quest_desc: ["The nearest, the farthest, or each in turn. In turn feeds a row of machines evenly."]
+	quest.347C00B77168DC87.title: "Which one gets it first?"
 	quest.35B1772F5F9ABC06.quest_desc: ["In four colours."]
 	quest.35B1772F5F9ABC06.title: "Net cable"
 	quest.362F7E3E799B2042.quest_desc: ["Pulls, or picks up."]
@@ -28,10 +39,12 @@
 	quest.376337E7D9B5BB88.quest_desc: ["From here to there: eight mods, eight ways. Take the one you like."]
 	quest.376337E7D9B5BB88.title: "&aPipes and routers"
 	quest.3ACB306F322FB5B8.quest_desc: ["Up to nine cards on each side."]
+	quest.3B39C813387230DD.quest_desc: ["Click a chest with it, and a filter sends its things there and nowhere else."]
 	quest.3D00F3437B689A8B.quest_desc: ["Without a cable."]
 	quest.3E12EF6C08A0C049.quest_desc: ["As fast as can be."]
 	quest.3E707FBB113BD062.quest_desc: ["Watch things glide along."]
 	quest.3E707FBB113BD062.title: "Modern Dynamics"
+	quest.51551AB8D744D26F.quest_desc: ["For things that differ only on the inside."]
 	quest.53077BBD7C0959BC.quest_desc: ["Links nodes."]
 	quest.57FADE4F33548C18.quest_desc: ["A bend in the light."]
 	quest.598A0E51644FC5D3.quest_desc: ["One block that does what its modules say."]
@@ -50,8 +63,11 @@
 	quest.755FFB42C3EA04C9.title: "Upgrades"
 	quest.78340E24E5AC4D94.quest_desc: ["Faster."]
 	quest.78340E24E5AC4D94.title: "Overclockers"
+	quest.7AA640F6A116F07C.quest_desc: ["For chemicals."]
 	quest.7AC4C330AD184346.quest_desc: ["Near, far, or to another world. Or into your pockets."]
 	quest.7AC4C330AD184346.title: "Out"
+	quest.7BBF0797B279D20B.quest_desc: ["For Mekanism's gases."]
+	quest.7BBF0797B279D20B.title: "&aMore for Pipez"
 	quest.7CB4DFF6CAB41DAE.quest_desc: ["On the machine."]
 	quest.7CB4DFF6CAB41DAE.title: "Connectors"
 	quest.7CD29FCFA48AF9F2.quest_desc: ["Sets them."]
@@ -63,6 +79,8 @@
 	quest.7D7210E5809963F0.title: "Upgrades"
 	quest.7E24F433D84AAD8A.quest_desc: ["One net, eight channels."]
 	quest.7E24F433D84AAD8A.title: "&aXNet"
+	quest.7EA4503BDFAE74D7.quest_desc: ["Most pipes put things into every chest they touch. Taking out is what you have to tell them."]
+	quest.7EA4503BDFAE74D7.title: "In and out"
 	quest.7F3A84BB2D99C50B.quest_desc: ["Say it in words: every second, take from a, put in b."]
 	quest.7F3A84BB2D99C50B.title: "Super Factory Manager"
 }

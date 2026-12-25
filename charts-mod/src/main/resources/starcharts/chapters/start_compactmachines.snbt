@@ -1,0 +1,275 @@
+{
+	progression_mode: "flexible"
+	autofocus_id: "5723EB5B196F834A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "start_compactmachines"
+	group: "538559BEC52CED6F"
+	icon: { id: "compactmachines:new_machine" }
+	id: "74126CD5A2BA4F7E"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "compactmachines:wall" }
+			id: "5723EB5B196F834A"
+			rewards: [
+				{ id: "355181494D5FB1A2", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 8L, id: "7730B7ECEDEBC6DB", item: { components: { "ftbfiltersystem:filter": "or(item(compactmachines:wall)item(minecraft:polished_deepslate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -5.02d
+			y: 1.23d
+		}
+		{
+			dependencies: ["5723EB5B196F834A"]
+			id: "5EA82DFDE86F54E9"
+			rewards: [
+				{ id: "1ECEBDB580595315", type: "xp", xp: 150 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "70C83F37C46B5611", item: { count: 1, id: "compactmachines:shrinking_module" }, type: "item" }
+			]
+			x: -2.02d
+			y: 1.23d
+		}
+		{
+			dependencies: ["5EA82DFDE86F54E9"]
+			id: "7DB783C8C5DC0DC2"
+			rewards: [
+				{ id: "74A7EFE691063BB3", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "119A48E8A4C3FCE0", item: { count: 1, id: "compactmachines:enlarging_module" }, type: "item" }
+			]
+			x: -0.42d
+			y: 1.98d
+		}
+		{
+			dependencies: ["5EA82DFDE86F54E9"]
+			id: "7187C9E5718B0584"
+			rewards: [
+				{ id: "594769BE2DF49E66", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "580FF7B03F05BD75", item: { count: 1, id: "compactmachines:personal_shrinking_device" }, type: "item" }
+			]
+			x: -0.42d
+			y: 0.48d
+		}
+		{
+			dependencies: ["7DB783C8C5DC0DC2"]
+			id: "5197CF29C5CA5399"
+			rewards: [
+				{ count: 8, id: "3D051892D303584F", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
+				{ id: "11BF292EB7F22B6C", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7C5235B097AAA4AF", item: { count: 1, id: "compactmachines:new_machine" }, type: "item" }
+			]
+			x: 1.18d
+			y: 1.98d
+		}
+		{
+			dependencies: ["5197CF29C5CA5399"]
+			icon: { id: "compactmachines:wall" }
+			id: "1CEF08B3A4BCD6D7"
+			rewards: [
+				{ id: "7BBE2BADFE0CCFC2", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "54015F905E38A46D", type: "checkmark" }
+			]
+			x: 1.93d
+			y: -0.27d
+		}
+		{
+			dependencies: ["1CEF08B3A4BCD6D7"]
+			icon: { id: "minecraft:copper_ingot" }
+			id: "78FF50BA0236EB8B"
+			rewards: [
+				{ id: "72CA1639488C0FBE", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "557C9486D3574103", type: "checkmark" }
+			]
+			x: -0.32d
+			y: -1.88d
+		}
+		{
+			dependencies: ["1CEF08B3A4BCD6D7"]
+			icon: { id: "minecraft:iron_ingot" }
+			id: "388433EF145129D7"
+			rewards: [
+				{ id: "553E3D95AFE6920E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "58DA7688B461EE13", type: "checkmark" }
+			]
+			x: 1.18d
+			y: -1.88d
+		}
+		{
+			dependencies: ["1CEF08B3A4BCD6D7"]
+			icon: { id: "minecraft:gold_ingot" }
+			id: "7BF49F8638F498AA"
+			rewards: [
+				{ id: "7EDD02D026F2F949", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "190767D33FABB508", type: "checkmark" }
+			]
+			x: 2.68d
+			y: -1.88d
+		}
+		{
+			dependencies: ["1CEF08B3A4BCD6D7"]
+			icon: { id: "minecraft:diamond" }
+			id: "318FEE4ECC1C483D"
+			rewards: [
+				{ id: "7041832971DB59E6", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3A15E2B77401CA7E", type: "checkmark" }
+			]
+			x: -1.07d
+			y: -3.18d
+		}
+		{
+			dependencies: ["1CEF08B3A4BCD6D7"]
+			icon: { id: "minecraft:obsidian" }
+			id: "10F1B2E9087667E9"
+			rewards: [
+				{ id: "114BBDB6A7EB6E76", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "78340E8A58BCF417", type: "checkmark" }
+			]
+			x: 0.43d
+			y: -3.18d
+		}
+		{
+			dependencies: ["1CEF08B3A4BCD6D7"]
+			icon: { id: "minecraft:netherite_ingot" }
+			id: "39BD4D64F9DEED95"
+			rewards: [
+				{ id: "3FBB5021AF402CC1", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "36A2FBFD444BFE54", type: "checkmark" }
+			]
+			x: 1.93d
+			y: -3.18d
+		}
+		{
+			dependencies: ["1CEF08B3A4BCD6D7"]
+			icon: { id: "minecraft:diamond_hoe" }
+			id: "1952B5C1E1D631A2"
+			rewards: [
+				{ id: "3F1DF762A83E7CB4", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5CFB35876C0FE06C", type: "checkmark" }
+			]
+			x: 4.92d
+			y: -1.88d
+		}
+		{
+			dependencies: ["1952B5C1E1D631A2"]
+			icon: { id: "minecraft:nether_star" }
+			id: "1C338122803B1EE4"
+			rewards: [
+				{ id: "35F0F5E945781633", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "57EE14BE12E03D13", type: "checkmark" }
+			]
+			x: 4.92d
+			y: -3.48d
+		}
+		{
+			dependencies: ["1CEF08B3A4BCD6D7"]
+			icon: { id: "minecraft:glowstone" }
+			id: "19BB90059CA9076A"
+			rewards: [
+				{ count: 16, id: "309DB73D1804752D", item: { count: 1, id: "minecraft:glowstone" }, type: "item" }
+				{ id: "195685E7045A13E9", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "3BA7BADEC6FBCC0F", type: "checkmark" }
+			]
+			x: 3.42d
+			y: -3.18d
+		}
+		{
+			dependencies: ["5197CF29C5CA5399"]
+			icon: { id: "minecraft:observer" }
+			id: "7F17B73F3F65F65C"
+			rewards: [
+				{ id: "1F7B59F6D8AFEE79", type: "xp", xp: 250 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "51E118A0B3F4D80C", type: "checkmark" }
+			]
+			x: 3.42d
+			y: 1.98d
+		}
+		{
+			dependencies: ["7F17B73F3F65F65C"]
+			icon: { id: "minecraft:blast_furnace" }
+			id: "30ED5239110095FF"
+			rewards: [
+				{ id: "33842170564D713B", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "31B7931E6CE01FD6", type: "checkmark" }
+			]
+			x: 5.02d
+			y: 0.48d
+		}
+		{
+			dependencies: ["7F17B73F3F65F65C"]
+			icon: { id: "minecraft:spawner" }
+			id: "7AE1C0238B70F801"
+			rewards: [
+				{ id: "5D62364ED9722E02", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "31E307AD53B3EA10", type: "checkmark" }
+			]
+			x: 5.02d
+			y: 1.98d
+		}
+		{
+			dependencies: ["7F17B73F3F65F65C"]
+			icon: { id: "minecraft:crafter" }
+			id: "1828B7E1E16CB1FE"
+			rewards: [
+				{ count: 4, id: "76A5968892FA39B7", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }
+				{ id: "11368C8AFBEE6AE1", type: "xp", xp: 250 }
+			]
+			tasks: [
+				{ id: "1E19358A092F7FF0", type: "checkmark" }
+			]
+			x: 5.02d
+			y: 3.48d
+		}
+	]
+}

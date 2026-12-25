@@ -175,13 +175,13 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         if i.startswith('comb '): return f'{{ components: {{ "productivebees:bee_type": "{i[5:]}" }}, count: 1, id: "productivebees:configurable_honeycomb" }}'
         return f'{{ count: 1, id: "{item(i)}" }}'
     def new(s): u = uid(P + s); assert u not in ids, s; ids.add(u); return u
-    c = ['{', *(['\tprogression_mode: "flexible"'] if mod.startswith('explore_') else []), f'\tautofocus_id: "{uid(P + next(iter(Q)))}"', '\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: "{mod}"', f'\tgroup: "{group}"', f'\ticon: {{ id: "{item(icon)}" }}', f'\tid: "{new("chapter")}"', *pictures(images, new), f'\torder_index: {order}', '\tquest_links: [ ]', '\tquests: [']
+    c = ['{', *(['\tprogression_mode: "flexible"'] if mod.startswith(('explore_', 'start_')) else []), f'\tautofocus_id: "{uid(P + next(iter(Q)))}"', '\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: "{mod}"', f'\tgroup: "{group}"', f'\ticon: {{ id: "{item(icon)}" }}', f'\tid: "{new("chapter")}"', *pictures(images, new), f'\torder_index: {order}', '\tquest_links: [ ]', '\tquests: [']
     L = {f'chapter.{uid(P + "chapter")}.title': f'"{title}"', **(extra or {})}; spots = set()
     for k, q in Q.items():
         x, y, needs, want, xp, gifts, name, text = q[:8]; look = q[8] if len(q) > 8 else ''; icon = q[9] if len(q) > 9 else None; assert all(n in Q for n in needs), k; assert (x, y) not in spots, ('two in one place', k); spots.add((x, y))
         u = new(k); c.append('\t\t{')
         if needs: c.append('\t\t\tdependencies: [' + ' '.join(f'"{uid(P + n)}"' for n in needs) + ']')
-        if not mod.startswith(('craft_', 'explore_')) and any(abs(Q[n][1] - y) > 5 or abs(Q[n][0] - x) > 9 for n in needs): c.append('\t\t\thide_dependency_lines: true')
+        if not mod.startswith(('craft_', 'explore_', 'start_')) and any(abs(Q[n][1] - y) > 5 or abs(Q[n][0] - x) > 9 for n in needs): c.append('\t\t\thide_dependency_lines: true')
         if icon: c.append(f'\t\t\ticon: {stack(icon) if icon.startswith("comb ") else chr(123) + " id: " + chr(34) + item(icon) + chr(34) + " " + chr(125)}')
         c.append(f'\t\t\tid: "{u}"'); c.append('\t\t\trewards: [')
         for n, (i, count) in enumerate(gifts): c.append(f'\t\t\t\t{{ count: {count}, id: "{new(k + "/gift" + str(n))}", item: {stack(i)}, type: "item" }}')
@@ -212,15 +212,15 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
 
 def main():
     import main_quests, mod_quests
-    crafts = uid('daworld/group/crafts'); places = uid('daworld/group/places')
-    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places)]
+    crafts = uid('daworld/group/crafts'); places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
     assert len(set().union(*all)) == sum(map(len, all))
     # which tabs there are, with a stamp that changes when a tab does, and our groups with their places
     import hashlib
     names = sorted(f[:-5] for f in os.listdir(OUT + 'chapters')); assert len(names) == len(all), 'an old tab lies about'
     stamp = lambda n: hashlib.sha1(b''.join(open(f'{OUT}{d}/{n}.snbt', 'rb').read() for d in ('chapters', 'lang'))).hexdigest()[:12]
     open(OUT + 'index.txt', 'w', encoding='utf-8', newline='\n').write(''.join(f'{n} {stamp(n)}\n' for n in names))
-    open(OUT + 'groups.txt', 'w', encoding='utf-8', newline='\n').write(f'{GROUP} 0 &bDa World Inc.\n{PACK_GROUPS[0]} 1 Main Questline\n{crafts} 2 {mod_quests.GROUP_NAME}\n{places} 3 {mod_quests.PLACES}\n')
+    open(OUT + 'groups.txt', 'w', encoding='utf-8', newline='\n').write(f'{firsts} 0 {mod_quests.FIRST}\n{GROUP} 1 &bDa World Inc.\n{PACK_GROUPS[0]} 2 Main Questline\n{crafts} 3 {mod_quests.GROUP_NAME}\n{places} 4 {mod_quests.PLACES}\n')
     # several places in one quest: a tag each. A mod that is not there does no harm
     import shutil, crafts_places
     T = 'charts-mod/src/main/resources/data/starcharts/tags/worldgen/'; shutil.rmtree(T, ignore_errors=True)

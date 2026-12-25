@@ -1,0 +1,57 @@
+{
+	chapter.16983F2E4F4136C0.title: "&8Graves"
+	quest.1278F19B66FF0BDE.quest_desc: ["Sneak on the grave, or click it. Everything goes back where it was, armor too."]
+	quest.1278F19B66FF0BDE.title: "Take it back"
+	quest.1358A44DA3B1BE47.quest_desc: ["They blink, and you are a few steps back."]
+	quest.1358A44DA3B1BE47.title: "A quick way out"
+	quest.155386B044A9B5E6.quest_desc: ["Put an Ender Pearl to the key on a crafting table. Now hold the button, and it takes you straight there."]
+	quest.155386B044A9B5E6.title: "The quick way"
+	quest.15B9D26A205910D6.quest_desc: ["When you fall, everything you had goes into a grave on that spot. Nothing is lost, and it does not run out of time."]
+	quest.15B9D26A205910D6.title: "&8Graves"
+	quest.164A3EAD3C82EA9F.quest_desc: ["Says which kind of creature it is for."]
+	quest.1A42DD22CD408E4C.quest_desc: ["You see in the dark, under water, and what is invisible."]
+	quest.1E308DD4B2463022.quest_desc: ["Whatever killed you may still be there. Take a sword and something to eat."]
+	quest.1E308DD4B2463022.title: "Go prepared"
+	quest.1FEA63F036A9723C.quest_desc: ["Longer arms."]
+	quest.30FFBECD13500357.quest_desc: ["Takes you to a friend. Write the name on it with an anvil and some dust."]
+	quest.34B8D411948E6637.quest_desc: ["You wake with a Grave Key. Hold it, and it shows you the way."]
+	quest.34B8D411948E6637.title: "&8After a fall"
+	quest.353F59D30F9140E0.quest_desc: ["Enchants what you hold, or makes its magic stronger."]
+	quest.369C04C506EF32CD.quest_desc: ["Forget them all, and choose again."]
+	quest.36DB889E9BA41EFE.quest_desc: ["You land softly for a long time."]
+	quest.388121A9510CD8CC.quest_desc: ["Copies a scroll."]
+	quest.38D85303C18EBB6E.quest_desc: ["You can breathe down there."]
+	quest.3A6FED355579DB79.quest_desc: ["Marble and dust. Every tablet starts here, and a soul has to wake it."]
+	quest.3A6FED355579DB79.title: "&8Tablets"
+	quest.3A91477B0D404455.quest_desc: ["Your good potions stay with you when you fall."]
+	quest.3F1DE4E25CF4470E.quest_desc: ["Wake it with a soul, and it takes your next death for you."]
+	quest.3F1DE4E25CF4470E.title: "&8Odd things"
+	quest.3F57B78266898C0D.quest_desc: ["The dead drop it, now and then."]
+	quest.3F57B78266898C0D.title: "&8Grave magic"
+	quest.505EE21C64E58FBB.quest_desc: ["Holds your levels, for later or for a friend. A little is lost on the way."]
+	quest.50B59C98BD7FABBE.quest_desc: ["Takes you to a grave you chose. Sneak beside the grave to change it."]
+	quest.50EF9A57487FA19A.quest_desc: ["Pray near a grave, and you learn about death. What you learn buys perks."]
+	quest.523B3E1C9F9BE5A8.quest_desc: ["Paper and dust. Add one thing, and it becomes a spell. A soul has to wake these, too."]
+	quest.523B3E1C9F9BE5A8.title: "&8Scrolls"
+	quest.53A4C6031BF14413.quest_desc: ["Your dog died. It does not have to stay that way."]
+	quest.53AFD25B0DD79FA7.quest_desc: ["It catches trouble. Some of it is worth having."]
+	quest.58CF38B4062B4C60.quest_desc: ["A ghost of a wolf watches this place for a while."]
+	quest.5BFC9A1699932D80.quest_desc: ["The thing stays with you when you fall."]
+	quest.5CF0932C24E0D5E6.quest_desc: ["One for each kind of trouble."]
+	quest.5CF0932C24E0D5E6.title: "And others"
+	quest.5D1DA53918EDDEB7.quest_desc: ["You will see it over the stone. Click it with one of the things in this tab, and it wakes. Do not ask too much of one grave: it can turn on you."]
+	quest.5D1DA53918EDDEB7.title: "The soul"
+	quest.5D8B0FC94DF26B8A.quest_desc: ["Put it up outside and wait. Some night, a soul will come and haunt it."]
+	quest.5D8B0FC94DF26B8A.title: "A grave for nobody"
+	quest.5DF7610F2EA68941.quest_desc: ["Takes you to your bed."]
+	quest.5E16295F152071A9.quest_desc: ["It takes you somewhere rich. Few came back. Do not go in your good armor."]
+	quest.5EDDF5C40140A54A.quest_desc: ["Takes enchantments off, and gives them to you as books."]
+	quest.75E33E78C12F2DB2.quest_desc: ["With a name on it, from an anvil and an iron ingot."]
+	quest.76CD937E3227A77A.quest_desc: ["Hold the book in your other hand and the tool in this one, and click a soul. The tool is whole again."]
+	quest.76CD937E3227A77A.title: "&8Books"
+	quest.77CB9102FEC40C48.quest_desc: ["A diamond full of dust."]
+	quest.79F101593389FB94.quest_desc: ["Takes a thing apart, and gives back what it was made of."]
+	quest.7CB3CE941EB1AF8A.quest_desc: ["Washes off what is bad for you."]
+	quest.7D50E3CE043DD47D.quest_desc: ["Dust and stone."]
+	quest.7D50E3CE043DD47D.title: "Grave marble"
+}

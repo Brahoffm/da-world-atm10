@@ -22,8 +22,8 @@ Compared tab by tab on 2026-12-24: theirs 4,892 quests in 67 tabs, ours 4,821 in
 - [x] Exploring: six tabs, 410 quests, in a section of their own (`tools/crafts_places.py`): lands, finds, the Nether, the End, other worlds, space. Only places this pack can really generate (`tools/places.json`). Never found in the test world: Small Nether Dungeon, Engineer's Tower, Arcane Library
 - [ ] Rewards by chance or choice: 61 reward tables, over 1,300 loot, random and choice rewards. Ours give experience and fixed items
 - [x] Thin tabs filled (`tools/crafts_more.py`), ours now and theirs: Productive Bees 217, 251; Productive Trees 180, 167; Mystical Agriculture 205 with Agradditions, 189; Draconic Evolution 133, 140; Just Dire Things 122, 154; Trinkets 91 with Relics, 50; Eternal Starlight 87, 193; Undergarden 68, 82; Apotheosis 64 with Apothic Enchanting; Bumblezone 54, 114. Not yet opened in the game. No source found for the Bay Leaf sapling, so it has no quest
-- [ ] No tab of their own: Relics, backpacks and their upgrades, a first look at power and at pipes, Iron Furnaces, food and kitchens, tips and tricks, Pylons, a welcome page
-- [ ] Not in any quest: trash cans, Dimensional Storage, Dyson Cube, Compact Machines, Corail Tombstone, Ranged Pumps, the shrinking device
+- [x] First steps (`tools/crafts_first.py`): a section at the top of the book with Welcome 31, Tips and tricks 51, Backpacks 58, Furnaces 28, The kitchen 25, Graves 39, Rooms in a box 19, Pylons 13. Power (46), pipes (51), storage (29) and food (76) grew. Not yet opened in the game
+- [x] Trash cans, Dimensional Storage, Dyson Cube, Compact Machines, Corail Tombstone, Ranged Pumps and the shrinking device have quests now
 - [ ] Other languages: theirs is translated, ours is English only
 
 ## 2. Mods made by the ATM team

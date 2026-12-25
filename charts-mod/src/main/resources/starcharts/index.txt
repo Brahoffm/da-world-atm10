@@ -25,8 +25,8 @@ craft_envirocore af938a88fedc
 craft_eternal_starlight 95d7ec428aac
 craft_evilcraft 8d97a3dc2d9a
 craft_extradisks 2fde28d31bb5
-craft_farmersdelight 870a5505c2cb
-craft_fluxnetworks 13331a1eb9b2
+craft_farmersdelight 99a04e098655
+craft_fluxnetworks fb5ddcc55b55
 craft_forbidden_arcanus f587b1195b1f
 craft_functionalstorage b253478ada32
 craft_handcrafted d72d3bc8fee4
@@ -42,9 +42,9 @@ craft_megacells be4fb416c8e4
 craft_mekanism 60fd968a0f40
 craft_mekmm 5dc7e7a623d6
 craft_minecolonies be3df8d6bd9b
-craft_mob_grinding_utils ed9914c88ec1
+craft_mob_grinding_utils de083c84ae3a
 craft_modern_industrialization f44bd3e9d125
-craft_modularrouters b45d34d76a20
+craft_modularrouters 7226c50689d9
 craft_mysticalagradditions ff356adf0ff6
 craft_mysticalagriculture 70be4fdb00eb
 craft_naturesaura 846b68606231
@@ -63,7 +63,7 @@ craft_rftoolsbase c76ea878999f
 craft_rootsclassic e8a1fc623f52
 craft_securitycraft 98ad06619357
 craft_silentgear 6fc0247a8533
-craft_sophisticatedstorage 8864ab463d45
+craft_sophisticatedstorage f1088f877ebb
 craft_stevescarts 55658ff9bee0
 craft_supplementaries 180c333ad0b4
 craft_the_bumblezone 7421dd64888c
@@ -85,6 +85,14 @@ first_light 46aaa6951d6a
 ironstar 0927a7fdd189
 road_to_the_stars b270a8194a86
 starhold deb7c838088d
+start_compactmachines 819d9d5799f8
+start_cookingforblockheads de71cfc683b8
+start_ironfurnaces 0e54a8224518
+start_pylons fea2b58921d7
+start_sophisticatedbackpacks 7ca4c5cdcc40
+start_tips c2431369a525
+start_tombstone 12c6fdf90ad0
+start_welcome 584a8e9b6c46
 startouched fcb1b0960a75
 starwrought f063211fd58c
 without_end 227f2e38ef8b

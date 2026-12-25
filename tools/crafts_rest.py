@@ -400,7 +400,7 @@ COM = ('computercraft', '&eComputers', 'computercraft:computer_advanced', 'compu
         advancedperipherals:chunk_controller | It never sleeps.
         advancedperipherals:smart_glasses | See what the program says."""),
 ])
-POW = ('fluxnetworks', '&dPower and furnaces', 'fluxnetworks:flux_core', 'minecraft:furnace =&dPower and furnaces | Many small mods that make power, move it, and burn things with it.', [
+POW = ('fluxnetworks', '&dPower', 'fluxnetworks:flux_core', 'minecraft:redstone =&dPower | Every machine wants it. How to make it, keep it and move it, from a lump of coal to the sun.', [
     ('right', None, 50, [('generatorgalore:copper_generator', 1)], """
         generatorgalore:copper_generator =&dGenerators | Coal, and it is enough for a start.
         generatorgalore:iron_generator | Better.
@@ -588,7 +588,7 @@ GEAR = ('silentgear', '&bSilent Gear', 'silentgear:blueprint_paper', 'blueprint_
         silentgems:teleporter_anchor !big | One of them.
         any silentgems:summon_kitty silentgems:summon_puppy @silentgems:summon_kitty =A friend | Meow."""),
 ])
-SOP = ('sophisticatedstorage', '&6Sophisticated storage', 'sophisticatedbackpacks:netherite_backpack', 'minecraft:chest =&6Sophisticated storage | Chests, barrels and backpacks that grow with you, and learn tricks.', [
+SOP = ('sophisticatedstorage', '&6Sophisticated storage', 'sophisticatedstorage:diamond_barrel', 'minecraft:chest =&6Sophisticated storage | Chests and barrels that grow with you, and learn tricks.', [
     ('right', None, 50, [('sophisticatedbackpacks:upgrade_base', 2)], """
         sophisticatedbackpacks:backpack =&6On your back | Press B.
         sophisticatedbackpacks:copper_backpack | Larger.
@@ -724,7 +724,7 @@ FAR = ('farmersdelight', '&aFarming and food', 'farmersdelight:cooking_pot', 'mi
         any cookingforblockheads:white_fridge #cookingforblockheads:fridges @cookingforblockheads:white_fridge =Fridge | Everything in it counts.
         any cookingforblockheads:sink cookingforblockheads:counter cookingforblockheads:cabinet @cookingforblockheads:sink =The rest of it | Sinks, counters, cabinets.
         any cookingforblockheads:milk_jar cookingforblockheads:cow_jar @cookingforblockheads:cow_jar =Milk | An anvil fell on a cow. She is fine.
-        farmingforblockheads:market <^ !big =Market | Buys nothing, sells every seed.
+        farmingforblockheads:market !big =&aMore for the farm | Buys nothing, sells every seed.
         any botanypots:terracotta_botany_pot botanypots:terracotta_hopper_botany_pot @botanypots:terracotta_botany_pot =Botany Pots | A field in one pot. On a hopper it empties itself.
         any sushigocrafting:rice_cooker sushigocrafting:roller sushigocrafting:cutting_board @sushigocrafting:roller <^ =Sushi Go Crafting | Rice, seaweed, fish.
         any sushigocrafting:salmon_maki sushigocrafting:tuna_maki sushigocrafting:salmon_nigiri sushigocrafting:tuna_nigiri sushigocrafting:onigiri @sushigocrafting:salmon_maki !big =Sushi | Fold it well, and it is worth more."""),
@@ -856,7 +856,7 @@ MOB = ('mob_grinding_utils', '&4Mobs at work', 'mob_grinding_utils:saw', 'minecr
     ('left', None, 100, [('minecraft:emerald', 8)], """
         any pylons:infusion_pylon pylons:expulsion_pylon pylons:interdiction_pylon pylons:harvester_pylon pylons:protection_pylon @pylons:infusion_pylon =&4Pylons | Effects while you are gone, no visitors, no monsters, or a field that reaps itself.
         any pylons:potion_filter pylons:mob_filter pylons:player_filter @pylons:potion_filter =Filters | Tell it what.
-        easy_villagers:villager <^ !big =Easy Villagers | Sneak and click, and carry one.
+        easy_villagers:villager !big =&4Easy Villagers | Sneak and click, and carry one.
         easy_villagers:trader | Look at what they sell.
         easy_villagers:auto_trader !big | It trades by itself.
         easy_villagers:farmer | One block, one farmer.

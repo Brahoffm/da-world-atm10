@@ -1,0 +1,66 @@
+{
+	chapter.5006A7F68887F4B6.title: "&bWelcome"
+	chapter_group.538559BEC52CED6F.title: "&bDa World: first steps"
+	quest.1034440EFAAAD163.quest_desc: ["Open the big map with M, choose claims, and draw over the squares of land you live on. Then nobody else can break what stands there."]
+	quest.1034440EFAAAD163.title: "Claim it"
+	quest.10491F8E4396BA75.quest_desc: ["Building tips has a tab of its own. So do furniture and color."]
+	quest.10491F8E4396BA75.title: "I like to build"
+	quest.10814AD592DDC2C7.quest_desc: ["Silos as tall as houses, and shuttles that carry between them."]
+	quest.10814AD592DDC2C7.title: "Starhold"
+	quest.1196D1F3F181BE6D.quest_desc: ["One Cosmic Black Hole, one creative item. Take your time."]
+	quest.1196D1F3F181BE6D.title: "Chapter 4"
+	quest.18DC1DE5AAD5E96C.quest_desc: ["You do not need every mod. Take one for power, one for storage and one for fun, and let the rest wait."]
+	quest.18DC1DE5AAD5E96C.title: "&bPick a road"
+	quest.18FEE25F45EE6E84.quest_desc: ["A wreck that is not from here, and a forge that takes the weapon you already have."]
+	quest.18FEE25F45EE6E84.title: "Star Touched"
+	quest.1E3E61EECFE0B178.quest_desc: ["From wood to diamonds, and through the first gate."]
+	quest.1E3E61EECFE0B178.title: "Chapter 1"
+	quest.1E78AF4B9265A9B9.quest_desc: ["Pin a quest from its own page, and it stays on your screen while you work."]
+	quest.1E78AF4B9265A9B9.title: "Pin it"
+	quest.30C4E7404313BBE3.quest_desc: ["Have the thing in your pockets once, and the quest knows. You keep it."]
+	quest.30C4E7404313BBE3.title: "Nothing to hand in"
+	quest.32939E049A101196.quest_desc: ["Find a flat place with room to grow. Machines take more of it than houses do."]
+	quest.32939E049A101196.title: "Settle down"
+	quest.3763F69296AC78CB.quest_desc: ["Create if you want to see it turn. Immersive Engineering for heavy industry. Mekanism if you want it quick and strong."]
+	quest.3763F69296AC78CB.title: "I like machines"
+	quest.391649C86199D863.quest_desc: ["Made for Da World, and found nowhere else. They stand right below this section, in the list on the left."]
+	quest.391649C86199D863.title: "&bOur own mods"
+	quest.399C2864F5AD048A.quest_desc: ["Pressed matter and starlight, up to the black hole."]
+	quest.399C2864F5AD048A.title: "Starwrought"
+	quest.3BDD3B2724CFD2F6.quest_desc: ["A party shares its quests: what one finishes is done for all. The party button is at the top left of your inventory."]
+	quest.3BDD3B2724CFD2F6.title: "Play together"
+	quest.3C43B61671B82DF2.quest_desc: ["Four chapters, one road. The Main Questline in the list on the left has them all."]
+	quest.3C43B61671B82DF2.title: "&bWhere it all leads"
+	quest.50E88C8C7F8B4437.quest_desc: ["Real power, real storage, and the End."]
+	quest.50E88C8C7F8B4437.title: "Chapter 2"
+	quest.5187F03A75852703.quest_desc: ["Wood, stone, food, a bed. The oldest advice is still right. Chapter 1 goes through it with you."]
+	quest.5187F03A75852703.title: "&bYour first day"
+	quest.51FD5B40E7C287C8.quest_desc: ["See Bounties, then the Twilight Forest, then whatever still frightens you."]
+	quest.51FD5B40E7C287C8.title: "I like a fight"
+	quest.53EE7B0B428A94CC.quest_desc: ["Ars Nouveau for spells you put together. Iron's Spells for a fight. Occultism if you do not mind the company."]
+	quest.53EE7B0B428A94CC.title: "I like magic"
+	quest.574067BE44AAAFC4.quest_desc: ["One book for all of them. A book and an iron nugget make it."]
+	quest.574067BE44AAAFC4.title: "The Da World Guide"
+	quest.57509C03770DC627.quest_desc: ["The exploring tabs list the lands, ruins and worlds that are really out there."]
+	quest.57509C03770DC627.title: "I like to look around"
+	quest.5F14C39D29B9B3A9.quest_desc: ["Your bed is where you wake after a fall. Until you have one, a sleeping bag gets you through the night."]
+	quest.5F14C39D29B9B3A9.title: "Sleep"
+	quest.5FC9A8FC0495AE64.quest_desc: ["Ctrl and F searches the whole book. Tab goes to the next page, Space back to the middle."]
+	quest.5FC9A8FC0495AE64.title: "Find a quest"
+	quest.74B23C7A55E51ED9.quest_desc: ["This book is a map, not a list of chores. Every square is something you can make, find or learn. Start where you like, and come back when you are lost. A quest with a tick box only wants to be read."]
+	quest.74B23C7A55E51ED9.title: "&bWelcome"
+	quest.74DED7DC622B0C39.quest_desc: ["Digging many blocks at once makes you hungry fast. Carry more food than you think you need."]
+	quest.74DED7DC622B0C39.title: "Eat"
+	quest.76191E303417F81D.quest_desc: ["A finished quest holds something for you. Click the reward, or take all of them at once with the button in the corner."]
+	quest.76191E303417F81D.title: "Take your rewards"
+	quest.78A6D50DFA7418E7.quest_desc: ["Star-forged industry: scan for ore, burn strange fuels, build three giants."]
+	quest.78A6D50DFA7418E7.title: "IronStar Industries"
+	quest.79646422BB575EA7.quest_desc: ["Click a square to read it. The line shows what comes before. Finished ones turn bright."]
+	quest.79646422BB575EA7.title: "&bThis book"
+	quest.79E220C01CCCDD55.quest_desc: ["Mystical Agriculture, Productive Bees, Productive Trees. Sooner or later all of them grow diamonds."]
+	quest.79E220C01CCCDD55.title: "I like a quiet farm"
+	quest.79EE34B6E9EB11C5.quest_desc: ["Our own road through the stars. At its end is a Cosmic Black Hole, and nothing in this world is harder to make."]
+	quest.79EE34B6E9EB11C5.title: "Chapter 3"
+	quest.7BF9A7B9992E46C9.quest_desc: ["A Rift, three weekly bosses, and a Merchant who winks."]
+	quest.7BF9A7B9992E46C9.title: "Hollow Void"
+}

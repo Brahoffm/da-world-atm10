@@ -1,0 +1,188 @@
+{
+	progression_mode: "flexible"
+	autofocus_id: "38D8CB369FE18C1E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "start_pylons"
+	group: "538559BEC52CED6F"
+	icon: { id: "pylons:infusion_pylon" }
+	id: "3BFDE59DC8F00C77"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "38D8CB369FE18C1E"
+			rewards: [
+				{ id: "7C7095E719A12239", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ count: 8L, id: "34FE4D0CFAC39EC1", item: { count: 1, id: "minecraft:polished_blackstone" }, type: "item" }
+			]
+			x: -1.87d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38D8CB369FE18C1E"]
+			id: "1F5D129CA4BFF58A"
+			rewards: [
+				{ id: "56F533A4E166CC63", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5D6DA9ABD20F9403", item: { count: 1, id: "pylons:infusion_pylon" }, type: "item" }
+			]
+			x: 1.13d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F5D129CA4BFF58A"]
+			id: "7DA8AF1C80B1B8AF"
+			rewards: [
+				{ id: "7E3A87232F7C3BA1", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7C063DCD3EEA8EAF", item: { count: 1, id: "pylons:potion_filter" }, type: "item" }
+			]
+			x: 2.73d
+			y: -0.75d
+		}
+		{
+			dependencies: ["1F5D129CA4BFF58A"]
+			icon: { id: "minecraft:brewing_stand" }
+			id: "1F1586715ECD9804"
+			rewards: [
+				{ count: 8, id: "50EC5FC0B97EA559", item: { count: 1, id: "minecraft:blaze_powder" }, type: "item" }
+				{ id: "519C4A2EF577BD7C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "32AE601D5EFB30E1", type: "checkmark" }
+			]
+			x: 2.73d
+			y: 0.75d
+		}
+		{
+			dependencies: ["38D8CB369FE18C1E"]
+			id: "10C297271D852435"
+			rewards: [
+				{ id: "56997A6780A637F3", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1DBA14FC331D5339", item: { count: 1, id: "pylons:expulsion_pylon" }, type: "item" }
+			]
+			x: -4.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10C297271D852435"]
+			id: "567EFD6DC376B712"
+			rewards: [
+				{ id: "3C9C8FDD2108832E", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "70930A8D56522E26", item: { count: 1, id: "pylons:player_filter" }, type: "item" }
+			]
+			x: -6.47d
+			y: -1.5d
+		}
+		{
+			dependencies: ["10C297271D852435"]
+			id: "3C3DED7592C7C99E"
+			rewards: [
+				{ id: "5214CD6A15820D81", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "18823532D2359AC1", item: { count: 1, id: "pylons:interdiction_pylon" }, type: "item" }
+			]
+			x: -6.47d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3C3DED7592C7C99E"]
+			id: "7B68517A38C7F5BA"
+			rewards: [
+				{ id: "751513D0CB14D72A", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "5812019E40D20177", item: { count: 1, id: "pylons:mob_filter" }, type: "item" }
+			]
+			x: -8.07d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C3DED7592C7C99E"]
+			id: "5249ADDFC1BEE04E"
+			rewards: [
+				{ count: 4, id: "7ED8EE6862E71E8D", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
+				{ id: "39BAEB48E6A37958", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5B3C3E484E62BB16", item: { count: 1, id: "pylons:lifeless_filter" }, type: "item" }
+			]
+			x: -8.07d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1F5D129CA4BFF58A"]
+			id: "791D7CBD1A0B40BF"
+			rewards: [
+				{ id: "5EADEB2D50DF92D4", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5A934B0A402F92EF", item: { count: 1, id: "pylons:harvester_pylon" }, type: "item" }
+			]
+			x: 4.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["791D7CBD1A0B40BF"]
+			icon: { id: "minecraft:hopper" }
+			id: "150C723236F3E01B"
+			rewards: [
+				{ id: "50AB657FF714342E", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "1E6D856DECB5A453", type: "checkmark" }
+			]
+			x: 6.47d
+			y: -0.75d
+		}
+		{
+			dependencies: ["791D7CBD1A0B40BF"]
+			id: "3F8B476DE296D9B2"
+			rewards: [
+				{ id: "15F3FA42C3DDFFC4", type: "xp", xp: 150 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "3B28404FB03C9CDA", item: { count: 1, id: "pylons:protection_pylon" }, type: "item" }
+			]
+			x: 6.47d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3F8B476DE296D9B2"]
+			id: "3B235C7DE3A7F735"
+			rewards: [
+				{ count: 32, id: "3A1818D9B169E7EA", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
+				{ id: "7E2F0102D314C50C", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "5B7EFE6FE2241028", item: { count: 1, id: "pylons:block_filter" }, type: "item" }
+			]
+			x: 8.07d
+			y: 0.75d
+		}
+	]
+}

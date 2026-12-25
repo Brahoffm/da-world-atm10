@@ -1,30 +1,43 @@
 {
 	chapter.1A2E5871F249D3C3.title: "&aFarming and food"
-	quest.13BA0AB821F598EF.quest_desc: ["Sit down for it."]
-	quest.13BA0AB821F598EF.title: "On a plate"
+	quest.10230823610B33B5.quest_desc: ["Bun, patty, salad, tomato, onion."]
+	quest.109305CECDFBBCFF.quest_desc: ["From the forest."]
+	quest.110E9CC877286034.quest_desc: ["Roll them tight."]
+	quest.11E0235AD1AC2212.quest_desc: ["You should eat more of these."]
+	quest.1261DC2CFCBD0906.quest_desc: ["For the mine."]
+	quest.126DFD0606144E86.quest_desc: ["What to do with the rest of the rice."]
+	quest.141C2A4C50065479.quest_desc: ["One is never enough."]
 	quest.141C36853D6EAE45.quest_desc: ["All in one box."]
 	quest.143DE0AA928FDBE1.quest_desc: ["Cut grass for straw, and much more."]
 	quest.143DE0AA928FDBE1.title: "&aFarmer's Delight"
-	quest.1708F2C15852885D.quest_desc: ["A kitchen, with this in the middle."]
+	quest.15C714BA55991E12.quest_desc: ["Rice and a bowl. It goes with everything."]
+	quest.15C714BA55991E12.title: "&aFrom the pot"
+	quest.163B405A65BCF02E.quest_desc: ["With meat and milk."]
 	quest.1724C22996D945DB.quest_desc: ["Cut it up."]
 	quest.1724C22996D945DB.title: "Fillet knife"
+	quest.176A1CD97A62892D.quest_desc: ["Shoes off."]
+	quest.176A1CD97A62892D.title: "Something for the floor"
+	quest.198194760EA2C811.quest_desc: ["Hide the tin."]
+	quest.198194760EA2C811.title: "Cookies"
 	quest.199EC3846CF0024C.quest_desc: ["You eat every day. It may as well be good."]
 	quest.199EC3846CF0024C.title: "&aFarming and food"
 	quest.1A1FF95958169FE1.quest_desc: ["It is ready."]
 	quest.1A1FF95958169FE1.title: "Dinner"
+	quest.1B4796805E030F9E.quest_desc: ["The oldest one."]
+	quest.1BD1EBDF0FDFAFA9.quest_desc: ["Climb it, or ring a bell from far below."]
+	quest.1BD793E3FFE2FCB2.quest_desc: ["On a stick."]
 	quest.1D20B8A6E5B4C290.quest_desc: ["Some you know."]
 	quest.1D20B8A6E5B4C290.title: "Eighty crops"
-	quest.1D4D8E06FAA7BCA8.quest_desc: ["On the way."]
-	quest.1D4D8E06FAA7BCA8.title: "In the hand"
 	quest.1E8A9EBFD0270429.quest_desc: ["Lay it down, use a knife."]
+	quest.1F6386F8DD1E3E8C.quest_desc: ["You bounce. Put it where you always fall."]
+	quest.1FC96FCC7B8FB6D0.quest_desc: ["Your wolf fights better on it, and your horse runs better."]
+	quest.1FC96FCC7B8FB6D0.title: "Not for you"
 	quest.31A359EB1471D812.quest_desc: ["They stay when you craft."]
 	quest.31A359EB1471D812.title: "Kitchen tools"
-	quest.320AC5E6C3B3F02A.quest_desc: ["An anvil fell on a cow. She is fine."]
-	quest.320AC5E6C3B3F02A.title: "Milk"
-	quest.32BBB6BE500BFD2C.quest_desc: ["Everything in it counts."]
-	quest.32BBB6BE500BFD2C.title: "Fridge"
-	quest.362634AD5B13F12E.quest_desc: ["It cooks nine things."]
-	quest.362634AD5B13F12E.title: "Oven"
+	quest.32D434180F3BD829.quest_desc: ["Whatever the field gives."]
+	quest.33D09A37E3403702.quest_desc: ["Onion, tomato, beetroot. No meat."]
+	quest.34CD12323A39C5C1.quest_desc: ["Mind the thorns."]
+	quest.362A820D6CFDFAFD.quest_desc: ["For when you are ill."]
 	quest.364574815B20EABC.quest_desc: ["On the stove. Bowls beside it."]
 	quest.36B3A82EED729EA5.quest_desc: ["Flour, dough, butter, cheese."]
 	quest.36B3A82EED729EA5.title: "The basics"
@@ -33,22 +46,37 @@
 	quest.3BD5782D01AA67B9.title: "Sushi"
 	quest.3C8D681B5A5D4015.quest_desc: ["Four new plants, out in the wild."]
 	quest.3C8D681B5A5D4015.title: "From the field"
+	quest.3CD14682DCD9AE4B.quest_desc: ["Sit down for it."]
+	quest.3D2F6B50644EB977.quest_desc: ["A whole tray of them."]
+	quest.3F0A32FDFBE3B5B8.quest_desc: ["Bones have one more use."]
+	quest.50B8A2461D96F540.quest_desc: ["And these."]
+	quest.51163C8276BC23DE.quest_desc: ["Four people, or you."]
+	quest.53A7EC02DFD0691E.quest_desc: ["Beef under the knife."]
+	quest.53A7EC02DFD0691E.title: "&aCut and put together"
 	quest.5419CE78FF55ABA4.quest_desc: ["Best under water."]
 	quest.5419CE78FF55ABA4.title: "Neptunium gear"
+	quest.553AECFBEEE0AD39.quest_desc: ["Fry it."]
 	quest.56A50579338774C3.quest_desc: ["They bite sooner."]
+	quest.56F7EE8974197E4A.quest_desc: ["It washes off what ails you."]
+	quest.56F8B7B53675B616.quest_desc: ["For autumn."]
+	quest.58E3D041805A5176.quest_desc: ["Pork under the knife."]
 	quest.59E243D1774690D3.quest_desc: ["Each for something."]
 	quest.59E243D1774690D3.title: "Hooks"
 	quest.5ABC9C87D83B9499.quest_desc: ["It takes time."]
 	quest.5B04E0FFAA63E156.quest_desc: ["Rice, seaweed, fish."]
 	quest.5B04E0FFAA63E156.title: "Sushi Go Crafting"
+	quest.5B3DFA33043128C0.quest_desc: ["Pasta, egg, pork and kelp."]
 	quest.5BC19EEF70F7FC96.quest_desc: ["Each water has its own."]
 	quest.5BC19EEF70F7FC96.title: "Fish"
 	quest.5BE32D7381F2973F.quest_desc: ["A rod that takes hook, line and bait."]
 	quest.5BE32D7381F2973F.title: "&aAquaculture"
-	quest.5CD9BD6B1FCEDFC5.quest_desc: ["Sinks, counters, cabinets."]
-	quest.5CD9BD6B1FCEDFC5.title: "The rest of it"
+	quest.5CE41BF24C3C682F.quest_desc: ["Every pie starts here."]
+	quest.5CE41BF24C3C682F.title: "&aSomething sweet"
+	quest.5D10959C3B9251BA.quest_desc: ["Four of them, woven."]
+	quest.5D10959C3B9251BA.title: "&aFrom straw"
+	quest.5D637371DA253B70.quest_desc: ["Meat, carrot, potato."]
 	quest.5E18308836B7A4B2.quest_desc: ["Buys nothing, sells every seed."]
-	quest.5E18308836B7A4B2.title: "Market"
+	quest.5E18308836B7A4B2.title: "&aMore for the farm"
 	quest.5E850BC10281DA83.quest_desc: ["A field in one pot. On a hopper it empties itself."]
 	quest.5E850BC10281DA83.title: "Botany Pots"
 	quest.5EB200378A6E6C36.quest_desc: ["Metal of the sea."]
@@ -56,18 +84,27 @@
 	quest.5F2748B9153B95F4.quest_desc: ["Not a fish."]
 	quest.5F2748B9153B95F4.title: "What was that?"
 	quest.70FF288BB520E3D3.quest_desc: ["More worms."]
+	quest.71DAF283EB144686.quest_desc: ["Good morning."]
 	quest.774FCAEA1B3AEA6F.quest_desc: ["Six pans at once."]
-	quest.794514A8FEFBAA3E.quest_desc: ["What can I cook with what I have?"]
-	quest.794514A8FEFBAA3E.title: "&aCooking for Blockheads"
+	quest.78CBA0CA2869D18D.quest_desc: ["It turns your teeth black."]
+	quest.79AFA6796E09CA01.quest_desc: ["Sunday."]
+	quest.7A88F3CA06C1A9C9.quest_desc: ["Catch it first."]
 	quest.7B3066D2A6510341.quest_desc: ["For the whole table."]
 	quest.7B3066D2A6510341.title: "A feast"
 	quest.7B4CD4A6B39B27DE.quest_desc: ["One more."]
 	quest.7B4CD4A6B39B27DE.title: "Sweet"
 	quest.7BD7B269C3B47613.quest_desc: ["For ropes, mats and canvas."]
+	quest.7C5DA4583B2340C9.quest_desc: ["Raw is fine. You will see."]
+	quest.7C5DA4583B2340C9.title: "Fish, cut"
+	quest.7C748EB93AC3E368.quest_desc: ["Hot in winter, cold in summer."]
+	quest.7C748EB93AC3E368.title: "To drink"
 	quest.7CF62D6E09F16B61.quest_desc: ["Gardens stand in the wild. Break them for seeds."]
 	quest.7CF62D6E09F16B61.title: "&aPam's HarvestCraft"
+	quest.7D0EC6CD55DC1695.quest_desc: ["One chicken, two cuts."]
+	quest.7D1AAF64680D8E04.quest_desc: ["Fried first, please."]
 	quest.7D5A6210A4FCB940.quest_desc: ["Click the fruit, leave the tree."]
 	quest.7D5A6210A4FCB940.title: "Fifty trees"
-	quest.7F479DF79833E554.quest_desc: ["It keeps you well for minutes."]
-	quest.7F479DF79833E554.title: "A warm soup"
+	quest.7EB6ABDB01D5AB91.quest_desc: ["With rice."]
+	quest.7EB6ABDB01D5AB91.title: "Rolls"
+	quest.7FDA146245383544.quest_desc: ["It glows a little."]
 }

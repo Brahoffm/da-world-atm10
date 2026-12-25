@@ -1,0 +1,77 @@
+{
+	chapter.3E20C51005E4A83C.title: "&6Backpacks"
+	quest.103E3C60CE746848.quest_desc: ["From further away, and you can say exactly what."]
+	quest.11C14C0745E5B4B5.quest_desc: ["Quicker, for food only."]
+	quest.11C14C0745E5B4B5.title: "For food"
+	quest.1201E78A578C1355.quest_desc: ["Eight times."]
+	quest.1304B352094D7C14.quest_desc: ["The largest. At a smithing table."]
+	quest.1346A2F068C8FFD0.quest_desc: ["Leather, string and iron. Every trick starts from one."]
+	quest.1346A2F068C8FFD0.title: "&6Upgrades"
+	quest.13D8F6209F6D3BF5.quest_desc: ["Also gives you a block from the backpack when you pick it with the middle button."]
+	quest.144B3E0089485246.quest_desc: ["Can throw away only what is too much."]
+	quest.1683AF0829855F8C.quest_desc: ["Put metal around the old one. What is inside stays inside."]
+	quest.1683AF0829855F8C.title: "&6Larger ones"
+	quest.171F106D461A6760.quest_desc: ["Drinks your potions for you when it is time."]
+	quest.173CBD3169C029A0.quest_desc: ["A crafting table on its own page."]
+	quest.173CBD3169C029A0.title: "&6A workshop on your back"
+	quest.17AC64164AC930CF.quest_desc: ["A smithing table."]
+	quest.1B9E94B066AA72C0.quest_desc: ["A backpack and two dyes: one for the leather, one for the trim."]
+	quest.1B9E94B066AA72C0.title: "Make it yours"
+	quest.319B2F4B56B89E22.quest_desc: ["An animal in a backpack. It does not mind."]
+	quest.31CAB4EAF77E81BF.quest_desc: ["Music."]
+	quest.32805B2C5AB03898.quest_desc: ["Sneak and click a chest with the backpack, and it empties into it."]
+	quest.32805B2C5AB03898.title: "&6In and out"
+	quest.3349BB77FDDF9D68.quest_desc: ["Presses four into one."]
+	quest.341F260AEFBC206E.quest_desc: ["What you pick up goes straight into the backpack."]
+	quest.34DC987308AD6F5A.quest_desc: ["Decide how hungry you have to be first."]
+	quest.34EA6542380F6704.quest_desc: ["Room for days."]
+	quest.34EFA7AE9AC1EA62.quest_desc: ["Only what you need."]
+	quest.3545888D44E35D04.quest_desc: ["Keeps your levels in the tank, where a fall cannot take them."]
+	quest.35650C8528E29030.quest_desc: ["A whole evening of it."]
+	quest.35EE56AF9EA096FD.quest_desc: ["Only what belongs there."]
+	quest.374626467054EC48.quest_desc: ["Backpacks in backpacks. It costs a Nether Star."]
+	quest.374626467054EC48.title: "&6The best two"
+	quest.37D1F03ECDEF7D5C.quest_desc: ["Quicker, for ore and metal only."]
+	quest.37D1F03ECDEF7D5C.title: "For ore"
+	quest.38B096101513F6AD.quest_desc: ["Moves liquid between the tank and the blocks beside it."]
+	quest.39636E1A360698DD.quest_desc: ["Says what pipes may put in or take out."]
+	quest.39C57A7FBB502101.quest_desc: ["A sleeping bag that folds out of it."]
+	quest.3B96761F4F8BDE77.quest_desc: ["Monsters, too."]
+	quest.520D288E97DCF6C9.quest_desc: ["You decide when that is."]
+	quest.525D1ACA1194FFB4.quest_desc: ["More again."]
+	quest.5517619DC54A149D.quest_desc: ["Hit a tree and you hold the axe. Hit stone and you hold the pickaxe."]
+	quest.5517619DC54A149D.title: "&6For the field"
+	quest.5648EAFE939D1654.quest_desc: ["A stonecutter."]
+	quest.569D69DDC957321B.quest_desc: ["It cannot burn, vanish or fall out of the world. Neither can what is inside."]
+	quest.58B6518522CEBE43.quest_desc: ["Yes, really. For when you want a little of everything."]
+	quest.58B6518522CEBE43.title: "Less in each slot"
+	quest.5D9466CE6599BC63.quest_desc: ["All seven of Chipped's benches fit in, one page each."]
+	quest.5D9466CE6599BC63.title: "A bench for each trade"
+	quest.5DB7909D5F16183C.quest_desc: ["Nine into one, too. Ingots become blocks while you walk."]
+	quest.5E433ECB52EA112F.quest_desc: ["Pulls things in from around you."]
+	quest.5E5533A035443D8E.quest_desc: ["Wear it on your back and press B. Everything in it stays with you, and it can learn dozens of tricks."]
+	quest.5E5533A035443D8E.title: "&6Backpacks"
+	quest.5FD4EB656BAD4986.quest_desc: ["More room, and more places for upgrades."]
+	quest.71D124D6EE2A006C.quest_desc: ["Sixteen times. And two of them multiply."]
+	quest.730B94703D749DD9.quest_desc: ["Takes the ore from the backpack by itself, and puts the ingots back."]
+	quest.736911E550CA851E.quest_desc: ["Also from the world around you, and into the bucket you hold."]
+	quest.737FD8F4A9749708.quest_desc: ["Sort by item, by mod or by tag."]
+	quest.73BCAECB4A958D3F.quest_desc: ["A tank at the side of it."]
+	quest.73BCAECB4A958D3F.title: "&6Liquids, power and more"
+	quest.73FFDC743166666A.quest_desc: ["It takes some of the room, and keeps power there instead."]
+	quest.751E2E0A2F50497F.quest_desc: ["An anvil."]
+	quest.7642229FEC97E3C1.quest_desc: ["Throws away what you choose. Be careful what you choose."]
+	quest.7642229FEC97E3C1.title: "&6Tidy"
+	quest.7800083C369DBA5A.quest_desc: ["A furnace. It burns while you walk."]
+	quest.797E518FCB69C38F.quest_desc: ["Four times."]
+	quest.7A12BF0760267AF7.quest_desc: ["And you say which tool for what."]
+	quest.7A1FB32E16E3D337.quest_desc: ["Says it more exactly."]
+	quest.7AC7F4E925512684.quest_desc: ["Food in the backpack feeds you. You never eat by hand again."]
+	quest.7BBD4F343A717C12.quest_desc: ["Half as much again."]
+	quest.7BBD4F343A717C12.title: "&6More in each slot"
+	quest.7BC26C01C1E8E618.quest_desc: ["Twice as much in every slot."]
+	quest.7BCEDF6F9BC368BA.quest_desc: ["Keeps the stacks in your pockets full while you build."]
+	quest.7C4CBA58D0375F2B.quest_desc: ["The other way: it fills itself from the chest."]
+	quest.7D87461A765D3749.quest_desc: ["Sneak and click, and it stands on the ground like a chest. Pipes can use it there."]
+	quest.7D87461A765D3749.title: "Put it down"
+}

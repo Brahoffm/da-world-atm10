@@ -942,6 +942,8 @@ CUT = {'productivebees': ['=Nests |', '=Far nests |', '=More combs |', '=More up
     'justdirethings': ['=For digging |', '=For seeing |', '=For what falls |', '=For moving |', '=For staying alive |', '=For the bow |'],
     'artifacts': ['=&dArtifacts |', '=For your hands |', '=For your neck |', '=For your head |', '=For your belt |', '=For your pocket |', '=&dRelics |', '=More relics |'],
     'apotheosis': ['=Infused |', '=Better still |', '=From the deep |', '=From the End |', '=Odd shelves |', '=Choosy shelves |', '=Tomes |', '=Tomes for one kind |']}
+import crafts_first
+assert not set(MORE) & set(crafts_first.MORE); MORE |= crafts_first.MORE; CUT |= crafts_first.CUT
 def grow(mod, parts):
     if mod not in MORE: return parts
     cut = CUT.get(mod, []); used = set(); out = []

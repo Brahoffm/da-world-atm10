@@ -1,0 +1,38 @@
+{
+	chapter.32AA2EE3561E2C9C.title: "&7Furnaces"
+	quest.13B9FA198913A39B.quest_desc: ["Six seconds."]
+	quest.15F0273099837902.quest_desc: ["From gold to diamond."]
+	quest.19791758CE88820F.quest_desc: ["Fuel lasts twice as long. A quarter slower."]
+	quest.1C6BDF41DB40B97E.quest_desc: ["Turns it into a smoker. Only food, and faster."]
+	quest.1DBCCF350996A482.quest_desc: ["Four ingots in a second."]
+	quest.1E54142553C58B46.quest_desc: ["Half the time, twice the fuel."]
+	quest.1F9DE79E7015AF9D.quest_desc: ["From obsidian to netherite."]
+	quest.1FEF1921050ECF51.quest_desc: ["Eight seconds."]
+	quest.35FB86DD21A90131.quest_desc: ["Now it is a factory: many things at once, on power instead of coal."]
+	quest.36D1DB0EF67A1CFC.quest_desc: ["Iron makes 40 a tick, gold 160, diamond 240, obsidian 500, netherite 1,000."]
+	quest.36D1DB0EF67A1CFC.title: "How much power?"
+	quest.3AA448586964E3BF.quest_desc: ["Four seconds."]
+	quest.3BDEBD5E6FA683B3.quest_desc: ["From iron to gold."]
+	quest.3D5B12E08A3B155E.quest_desc: ["Two seconds as well, for Eyes of Ender instead of emeralds. It makes a little more power."]
+	quest.3EC8147F74837231.quest_desc: ["Ten seconds for one ingot. You can do better."]
+	quest.3EC8147F74837231.title: "&7Furnaces"
+	quest.53E4873809CE295E.quest_desc: ["A netherite furnace behind colored glass."]
+	quest.547E64C1B5139B71.quest_desc: ["From diamond to emerald."]
+	quest.594CCAD6B358B307.quest_desc: ["Sneak and click a furnace that stands already. It keeps everything in it, and you save the furnace."]
+	quest.594CCAD6B358B307.title: "&7Upgrades"
+	quest.5E467843B5B52C20.quest_desc: ["Nine seconds. A start."]
+	quest.5E467843B5B52C20.title: "&7Faster ones"
+	quest.5F15E9E0AC5D1683.quest_desc: ["Two seconds."]
+	quest.76749F25160BB773.quest_desc: ["One second."]
+	quest.76BF9A1EC989A4E2.quest_desc: ["Give this block power. It heats furnaces far away."]
+	quest.76BF9A1EC989A4E2.title: "&7No more coal"
+	quest.76F7455CA5C5059B.quest_desc: ["One furnace of each kind goes in."]
+	quest.76F7455CA5C5059B.title: "&7All of them at once"
+	quest.78A1F5B8BACF932D.quest_desc: ["Turns it into a blast furnace. Only ore and metal, and faster."]
+	quest.78A1F5B8BACF932D.title: "&7Augments"
+	quest.7944850F46A41403.quest_desc: ["Seven. You can skip it."]
+	quest.7993629F1202E6CB.quest_desc: ["From emerald to obsidian."]
+	quest.7AC75C8FF316AC28.quest_desc: ["The Rainbow Furnace. With one of every furnace linked to it, it makes 50,000 a tick."]
+	quest.7E830B97B51842A4.quest_desc: ["It smelts nothing any more. It burns fuel and makes power."]
+	quest.7FB41F5215D5D721.quest_desc: ["Put it into the heater once, so that it knows where to ask. Then put it in the furnace where the coal goes."]
+}

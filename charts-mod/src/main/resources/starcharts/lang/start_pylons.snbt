@@ -1,0 +1,22 @@
+{
+	chapter.3BFDE59DC8F00C77.title: "&5Pylons"
+	quest.10C297271D852435.quest_desc: ["Other players cannot stay near it."]
+	quest.10C297271D852435.title: "&5Against others"
+	quest.150C723236F3E01B.quest_desc: ["Put a chest beside it, or a hopper."]
+	quest.150C723236F3E01B.title: "Where does it go?"
+	quest.1F1586715ECD9804.quest_desc: ["The filter counts seconds. A potion with redstone fills it much sooner."]
+	quest.1F1586715ECD9804.title: "Longer potions"
+	quest.1F5D129CA4BFF58A.quest_desc: ["It gives you a potion's effect that does not end, however far you go."]
+	quest.1F5D129CA4BFF58A.title: "&5For you"
+	quest.38D8CB369FE18C1E.quest_desc: ["Five pillars. Each does one thing, and does it for as long as it stands."]
+	quest.38D8CB369FE18C1E.title: "&5Pylons"
+	quest.3B235C7DE3A7F735.quest_desc: ["These blocks. Click one with it."]
+	quest.3C3DED7592C7C99E.quest_desc: ["Monsters do not appear near it."]
+	quest.3F8B476DE296D9B2.quest_desc: ["It stops your own hand: you cannot break or hit by accident what you told it to guard."]
+	quest.5249ADDFC1BEE04E.quest_desc: ["Nothing at all appears by itself, over 25 squares of land each way."]
+	quest.567EFD6DC376B712.quest_desc: ["Except these. Click your friends with it."]
+	quest.791D7CBD1A0B40BF.quest_desc: ["Reaps the field around it and plants it again. Put it in the water, or right above."]
+	quest.791D7CBD1A0B40BF.title: "&5For your home"
+	quest.7B68517A38C7F5BA.quest_desc: ["Only these monsters, then. Click one with it."]
+	quest.7DA8AF1C80B1B8AF.quest_desc: ["This says which. Click with it while the effect is on you, and it soaks it up. Do it again until it is full."]
+}

@@ -1,0 +1,348 @@
+{
+	progression_mode: "flexible"
+	autofocus_id: "7A8A4FDBB2CF7B1F"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "start_cookingforblockheads"
+	group: "538559BEC52CED6F"
+	icon: { id: "cookingforblockheads:cooking_table" }
+	id: "1C83D1A39657BC46"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7A8A4FDBB2CF7B1F"
+			rewards: [
+				{ id: "1FDC52616C7B5289", type: "xp", xp: 25 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "174A5DCF6B9D8EE7", item: { count: 1, id: "cookingforblockheads:recipe_book" }, type: "item" }
+			]
+			x: -0.2d
+			y: 3.38d
+		}
+		{
+			dependencies: ["7A8A4FDBB2CF7B1F"]
+			id: "36F3482CD156423A"
+			rewards: [
+				{ id: "7AF3E2724C93C9FD", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "1222CD3D5800C912", item: { count: 1, id: "cookingforblockheads:crafting_book" }, type: "item" }
+			]
+			x: -3.95d
+			y: 3.38d
+		}
+		{
+			dependencies: ["36F3482CD156423A"]
+			id: "116DB6D66FD144E3"
+			rewards: [
+				{ id: "149FD223179E9B59", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "59E9D86910D7A5C9", item: { count: 1, id: "cookingforblockheads:cooking_table" }, type: "item" }
+			]
+			x: -3.2d
+			y: 1.77d
+		}
+		{
+			dependencies: ["116DB6D66FD144E3"]
+			icon: { id: "cookingforblockheads:white_fridge" }
+			id: "598C7B2F5F620AE0"
+			rewards: [
+				{ id: "355678DD49A41B0C", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3981001A9F50AF9C", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_fridge)item_tag(cookingforblockheads:fridges))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -4.7d
+			y: 0.17d
+		}
+		{
+			dependencies: ["116DB6D66FD144E3"]
+			icon: { id: "cookingforblockheads:white_counter" }
+			id: "5E8D2090C669FEA6"
+			rewards: [
+				{ id: "3609D68C8A5ABFB4", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3C83AA4E27E3BA15", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_counter)item(cookingforblockheads:gray_counter)item(cookingforblockheads:black_counter)item(cookingforblockheads:brown_counter)item(cookingforblockheads:red_counter)item(cookingforblockheads:blue_counter)item(cookingforblockheads:green_counter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.2d
+			y: 0.17d
+		}
+		{
+			dependencies: ["116DB6D66FD144E3"]
+			icon: { id: "cookingforblockheads:white_cabinet" }
+			id: "7E0F57D27DF05FAA"
+			rewards: [
+				{ id: "7BF48AD446D24B64", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "152CDD32DC3748C1", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_cabinet)item(cookingforblockheads:gray_cabinet)item(cookingforblockheads:black_cabinet)item(cookingforblockheads:brown_cabinet)item(cookingforblockheads:red_cabinet)item(cookingforblockheads:blue_cabinet)item(cookingforblockheads:green_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -1.7d
+			y: 0.17d
+		}
+		{
+			dependencies: ["116DB6D66FD144E3"]
+			icon: { id: "cookingforblockheads:white_oven" }
+			id: "56BBE8A72C283DB7"
+			rewards: [
+				{ id: "72082C524D55ECAD", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "30CBB7446C895D42", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_oven)item_tag(cookingforblockheads:ovens))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -3.2d
+			y: -1.12d
+		}
+		{
+			dependencies: ["36F3482CD156423A"]
+			id: "1D1ED69DB15EBC1E"
+			rewards: [
+				{ count: 16, id: "7C9187CBD36B4BAF", item: { count: 1, id: "minecraft:apple" }, type: "item" }
+				{ id: "72A7A45715F4F393", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7947C05587E26562", item: { count: 1, id: "cookingforblockheads:no_filter_edition" }, type: "item" }
+			]
+			x: -6.2d
+			y: 1.77d
+		}
+		{
+			dependencies: ["7A8A4FDBB2CF7B1F"]
+			icon: { id: "cookingforblockheads:sink" }
+			id: "1034D36BB29882A6"
+			rewards: [
+				{ id: "3F4D7E0F5D07CA0E", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5EB656099FFA92AD", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:sink)item(cookingforblockheads:white_sink)item(cookingforblockheads:gray_sink)item(cookingforblockheads:black_sink)item(cookingforblockheads:brown_sink)item(cookingforblockheads:red_sink)item(cookingforblockheads:blue_sink))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 1.3d
+			y: 0.38d
+		}
+		{
+			dependencies: ["1034D36BB29882A6"]
+			id: "1304B1AFFCEFDA56"
+			rewards: [
+				{ id: "3D2AC49C786D19CF", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "5243A69DB4A1C63B", item: { count: 1, id: "cookingforblockheads:milk_jar" }, type: "item" }
+			]
+			x: 2.9d
+			y: -2.62d
+		}
+		{
+			dependencies: ["1034D36BB29882A6"]
+			id: "3232552BEF7A0BCD"
+			rewards: [
+				{ id: "5EC4DB5AD212E06F", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "79591B1666095627", item: { count: 1, id: "cookingforblockheads:cow_jar" }, type: "item" }
+			]
+			x: 2.9d
+			y: 2.62d
+		}
+		{
+			dependencies: ["1034D36BB29882A6"]
+			id: "10EE6699F2F7A9ED"
+			rewards: [
+				{ id: "50B6D3A1A3514DDC", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "1EDE7ECA60EDBC3F", item: { count: 1, id: "cookingforblockheads:tool_rack" }, type: "item" }
+			]
+			x: 2.9d
+			y: -1.12d
+		}
+		{
+			dependencies: ["3232552BEF7A0BCD"]
+			icon: { id: "cookingforblockheads:spice_rack" }
+			id: "114EB7B4DD438C0A"
+			rewards: [
+				{ id: "38D209017DE94520", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "71FC49EBBFC874DD", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:spice_rack)item(cookingforblockheads:fruit_basket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 4.5d
+			y: 1.88d
+		}
+		{
+			dependencies: ["3232552BEF7A0BCD"]
+			id: "176A18B04E4FF72E"
+			rewards: [
+				{ id: "594151459B31A30B", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3741C497F7FD2723", item: { count: 1, id: "cookingforblockheads:cutting_board" }, type: "item" }
+			]
+			x: 4.5d
+			y: 3.38d
+		}
+		{
+			dependencies: ["1034D36BB29882A6"]
+			id: "736613ADCAFC36DD"
+			rewards: [
+				{ count: 1, id: "5B453F5AB51D8A6E", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }
+				{ id: "112A4ACE3F752697", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3D3E0BEB31E63CA2", item: { count: 1, id: "cookingforblockheads:toaster" }, type: "item" }
+			]
+			x: 2.9d
+			y: 0.38d
+		}
+		{
+			dependencies: ["56BBE8A72C283DB7"]
+			id: "549CF5A5305DC8A6"
+			rewards: [
+				{ id: "70EEEE7EBF37630A", type: "xp", xp: 100 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "59DC2996D571CE66", item: { count: 1, id: "cookingforblockheads:heating_unit" }, type: "item" }
+			]
+			x: -5.45d
+			y: -1.88d
+		}
+		{
+			dependencies: ["549CF5A5305DC8A6"]
+			id: "565A11ABB3362461"
+			rewards: [
+				{ id: "701BBB628297511D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "128A113CE98FC011", item: { count: 1, id: "cookingforblockheads:ice_unit" }, type: "item" }
+			]
+			x: -7.05d
+			y: -3.38d
+		}
+		{
+			dependencies: ["549CF5A5305DC8A6"]
+			id: "3CC968D0712F4D65"
+			rewards: [
+				{ id: "74E0CD4EA4B1DE97", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1D3FB31FD486C139", item: { count: 1, id: "cookingforblockheads:preservation_chamber" }, type: "item" }
+			]
+			x: -7.05d
+			y: -1.88d
+		}
+		{
+			dependencies: ["549CF5A5305DC8A6"]
+			icon: { id: "cookingforblockheads:connector" }
+			id: "7F34522872F823FF"
+			rewards: [
+				{ id: "7ED452ED4A4682A9", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "1DB03293A5DA4425", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_connector)item(cookingforblockheads:connector)item(cookingforblockheads:gray_connector)item(cookingforblockheads:black_connector)item(cookingforblockheads:brown_connector)item(cookingforblockheads:red_connector)item(cookingforblockheads:blue_connector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -7.05d
+			y: -0.38d
+		}
+		{
+			dependencies: ["549CF5A5305DC8A6"]
+			icon: { id: "cookingforblockheads:black_kitchen_floor" }
+			id: "1BEA3FCCC47FE132"
+			rewards: [
+				{ count: 8, id: "5C5E51233FA70809", item: { count: 1, id: "minecraft:snow_block" }, type: "item" }
+				{ id: "12052C61B3B7D0DF", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "769A7FED0D51EDE2", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:black_kitchen_floor)item(cookingforblockheads:white_kitchen_floor)item(cookingforblockheads:gray_kitchen_floor)item(cookingforblockheads:brown_kitchen_floor)item(cookingforblockheads:red_kitchen_floor)item(cookingforblockheads:blue_kitchen_floor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: -8.35d
+			y: -1.88d
+		}
+		{
+			dependencies: ["1304B1AFFCEFDA56"]
+			icon: { id: "storagedelight:oak_drawer" }
+			id: "5727B87CF75DF4EC"
+			rewards: [
+				{ id: "1FD6DFC3719FDE79", type: "xp", xp: 50 }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "74079D67C88F0B4F", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_drawer)item(storagedelight:spruce_drawer)item(storagedelight:birch_drawer)item(storagedelight:dark_oak_drawer)item(storagedelight:cherry_drawer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 5.15d
+			y: -1.88d
+		}
+		{
+			dependencies: ["5727B87CF75DF4EC"]
+			icon: { id: "storagedelight:oak_drawer_with_books" }
+			id: "55DE16F324F3F0E3"
+			rewards: [
+				{ id: "5D39EA262F88A352", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "7EB7E1260942738B", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_drawer_with_books)item(storagedelight:spruce_drawer_with_books)item(storagedelight:birch_drawer_with_books)item(storagedelight:dark_oak_drawer_with_books)item(storagedelight:cherry_drawer_with_books))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.75d
+			y: -3.38d
+		}
+		{
+			dependencies: ["5727B87CF75DF4EC"]
+			icon: { id: "storagedelight:oak_cabinet_with_glass_doors" }
+			id: "10CBF8850DE28D28"
+			rewards: [
+				{ id: "5F1D05EBD1FE8933", type: "xp", xp: 50 }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "73E5AC11E34C7678", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_cabinet_with_glass_doors)item(storagedelight:spruce_cabinet_with_glass_doors)item(storagedelight:birch_cabinet_with_glass_doors)item(storagedelight:dark_oak_cabinet_with_glass_doors)item(storagedelight:cherry_cabinet_with_glass_doors))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.75d
+			y: -0.38d
+		}
+		{
+			dependencies: ["10CBF8850DE28D28"]
+			icon: { id: "storagedelight:oak_single_door_cabinet" }
+			id: "392CDFCADFF02BFC"
+			rewards: [
+				{ id: "7115151D85052353", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3AD25E51C8E7E130", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_single_door_cabinet)item(storagedelight:spruce_single_door_cabinet)item(storagedelight:birch_single_door_cabinet)item(storagedelight:dark_oak_single_door_cabinet)item(storagedelight:cherry_single_door_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 8.35d
+			y: -0.38d
+		}
+		{
+			dependencies: ["5727B87CF75DF4EC"]
+			icon: { id: "storagedelight:oak_cabinet_with_stone_bricks_countertop" }
+			id: "7796C7A0A844FA0C"
+			rewards: [
+				{ count: 32, id: "386B367460967A83", item: { count: 1, id: "minecraft:oak_planks" }, type: "item" }
+				{ id: "51503C6294882FFE", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3CA06ADC381CB155", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_cabinet_with_stone_bricks_countertop)item(storagedelight:spruce_cabinet_with_stone_bricks_countertop)item(storagedelight:birch_cabinet_with_stone_bricks_countertop)item(storagedelight:dark_oak_cabinet_with_stone_bricks_countertop)item(storagedelight:cherry_cabinet_with_stone_bricks_countertop)item(storagedelight:oak_cabinet_with_polished_andesite_countertop)item(storagedelight:spruce_cabinet_with_polished_andesite_countertop)item(storagedelight:birch_cabinet_with_polished_andesite_countertop)item(storagedelight:dark_oak_cabinet_with_polished_andesite_countertop)item(storagedelight:cherry_cabinet_with_polished_andesite_countertop))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
+			]
+			x: 6.75d
+			y: -1.88d
+		}
+	]
+}

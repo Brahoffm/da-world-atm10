@@ -1,0 +1,94 @@
+{
+	chapter.79BBD554F1503AB7.title: "&eTips and tricks"
+	quest.11AC1442AB54516E.quest_desc: ["With the key held, the up and down arrows change the shape: tunnels, stairs, squares."]
+	quest.11AC1442AB54516E.title: "Another shape"
+	quest.125760AD09EAB8AA.quest_desc: ["Hold the Ultimine key and break one block. Up to sixty-four like it go together. The key is in Controls under FTB Ultimine, and you want one your thumb finds."]
+	quest.125760AD09EAB8AA.title: "&eA whole vein at once"
+	quest.12DB4CF0C866951F.quest_desc: ["Ctrl and O hides the list, and brings it back."]
+	quest.12DB4CF0C866951F.title: "Too much on the screen?"
+	quest.1643B3FA04EB9B74.quest_desc: ["Room for more. It goes on through gold and diamond."]
+	quest.1817749DB8296FCC.quest_desc: ["One block that eats what you do not want. There is one for items, one for liquids and gases, and one for power."]
+	quest.1817749DB8296FCC.title: "&eBlocks worth knowing"
+	quest.185E84263AB27609.quest_desc: ["Hold the button and draw over slots to share a stack out. With Shift, everything you pass over jumps across. The mouse wheel moves things one at a time."]
+	quest.185E84263AB27609.title: "Drag"
+	quest.18773C7FA12E31E0.quest_desc: ["Asks a friend if you may come. They have to say yes."]
+	quest.18773C7FA12E31E0.title: "/tpa and a name"
+	quest.19250AAA4DB52D6D.quest_desc: ["K opens them. You earn points as you play: fighting, digging, moving, farming and power each have a tree."]
+	quest.19250AAA4DB52D6D.title: "Skill trees"
+	quest.19595A50527885C0.quest_desc: ["Press A over an item, and it stays on the left side until you press A again."]
+	quest.19595A50527885C0.title: "Remember this one"
+	quest.1971010EC833DC6D.quest_desc: ["Whole hotbars, worn on your chest. Save the one you build with, load the one you fight with. X fills up what you used."]
+	quest.19ACF0FF4F24B5D3.quest_desc: ["On the claim map, Shift and a click keep a square of land awake while you are far away. Machines there go on working. Use few of them, for the server feels every one."]
+	quest.19ACF0FF4F24B5D3.title: "Leave the lights on"
+	quest.1F9D5F4DF5F16D4E.quest_desc: ["A crafting table on a stick. It opens anywhere."]
+	quest.1F9D5F4DF5F16D4E.title: "A bench in your pocket"
+	quest.1FC9E535D5004DB3.quest_desc: ["One more place on the belt."]
+	quest.303BF28515A7EA03.quest_desc: ["Type these in the chat, with the slash."]
+	quest.303BF28515A7EA03.title: "&eGetting home"
+	quest.30EEAC97B2BA07C9.quest_desc: ["A minus leaves a word out: ingot -gold."]
+	quest.30EEAC97B2BA07C9.title: "Not this"
+	quest.32464E52817F7735.quest_desc: ["A machine can wait for a signal, or stop for one. Look for the small torch on its page."]
+	quest.32464E52817F7735.title: "Redstone"
+	quest.33626A0E9E4FF7EF.quest_desc: ["The largest."]
+	quest.3366FABFE6F5AC2F.quest_desc: ["Small things nobody tells you. Read, try, tick."]
+	quest.3366FABFE6F5AC2F.title: "&eTips and tricks"
+	quest.349B437EC1E285C6.quest_desc: ["Empties lakes, and lava seas too, a little further out each time. It wants power and a pipe, and it puts stone where the liquid was."]
+	quest.3617AD41578A6D79.quest_desc: ["A machine with nowhere to put things stops. Empty it, or put a trash can behind it."]
+	quest.3617AD41578A6D79.title: "Full"
+	quest.363B257EDE9EC57B.quest_desc: ["Many mods have a guide of their own, and it was written by the people who made it."]
+	quest.363B257EDE9EC57B.title: "Read its book"
+	quest.36CAF57B4D3AE7A1.quest_desc: ["Magnets leave things alone around it. Put one beside machines that drop items on the floor."]
+	quest.36CAF57B4D3AE7A1.title: "Not here"
+	quest.3727A2A6BCB11C67.quest_desc: ["Every block costs food. That is the price."]
+	quest.3727A2A6BCB11C67.title: "It makes you hungry"
+	quest.380490908F65042A.quest_desc: ["Your tools hang on it, out of the way. Hold its key and choose one from the ring."]
+	quest.380490908F65042A.title: "Tool belt"
+	quest.388F1152408D0C15.quest_desc: ["All three in one."]
+	quest.38B11DB929456B9A.quest_desc: ["Most machines have a page for their sides. Something has to be set to go in, and something else to come out."]
+	quest.38B11DB929456B9A.title: "The wrong side"
+	quest.3903FDAD3DB2E9DD.quest_desc: ["In a recipe, the small plus puts the ingredients on the bench for you. Hold Shift for as many as will fit."]
+	quest.3903FDAD3DB2E9DD.title: "The plus"
+	quest.3A1E6F06FC65F0A8.quest_desc: ["Look at the bar. If it is empty, follow the cable back."]
+	quest.3A1E6F06FC65F0A8.title: "No power"
+	quest.3B3E8E3DF3988E05.quest_desc: ["Beside your inventory is one slot that throws things away. The last one can still be taken back. T hides it."]
+	quest.3B3E8E3DF3988E05.title: "The trash slot"
+	quest.3BC1DF389A26D865.quest_desc: ["It fells trees, reaps fields, tills earth and strips logs, all the same way."]
+	quest.3BC1DF389A26D865.title: "Not only stone"
+	quest.3C2561500B178482.quest_desc: ["M opens it. Right-click to leave a mark, and give it a name."]
+	quest.3C2561500B178482.title: "The map"
+	quest.3D2C1EC5FAE51B2D.quest_desc: ["It takes away the lights a feral flare lantern left behind."]
+	quest.5268FD335028F367.quest_desc: ["Takes you to where you were before. After a fall, too."]
+	quest.5268FD335028F367.title: "/back"
+	quest.526B3CE174C666E7.quest_desc: ["Makes you very small, and big again. Small enough for a gap one block high."]
+	quest.5353DF6209D9CC40.quest_desc: ["Somewhere far away that nobody picked. Good for finding new land. Once in ten minutes, and never in the End."]
+	quest.5353DF6209D9CC40.title: "/rtp"
+	quest.5429022DBC5B9AE8.quest_desc: ["One torch, and no monsters in a very large circle."]
+	quest.54B0A9B06F0E97D1.quest_desc: ["Type @ and a mod's name into the search bar: @create shows only Create."]
+	quest.54B0A9B06F0E97D1.title: "One mod only"
+	quest.554F5D52D358868F.quest_desc: ["Where everyone began."]
+	quest.554F5D52D358868F.title: "/spawn"
+	quest.566875DAFECA13D6.quest_desc: ["There is more on your screen than you think."]
+	quest.566875DAFECA13D6.title: "&eLook closer"
+	quest.5A8C922F9888DC0A.quest_desc: ["Hold Z."]
+	quest.5A8C922F9888DC0A.title: "Zoom"
+	quest.5BD6D619C2E3EC66.quest_desc: ["Shrink an animal instead, and a glass bottle picks it up."]
+	quest.5BD6D619C2E3EC66.title: "In a bottle"
+	quest.7034300DDC817919.quest_desc: ["Nine times out of ten it is one of these."]
+	quest.7034300DDC817919.title: "&eWhen it does not work"
+	quest.7283203BF4BB88FA.quest_desc: ["The list at the right side of your inventory holds every item there is. Point at one and press R for how it is made."]
+	quest.7283203BF4BB88FA.title: "&eHow do I make this?"
+	quest.76D8A0B5E202D476.quest_desc: ["Up to eleven blocks, and you can tell it what to leave."]
+	quest.7754EB526A6E6474.quest_desc: ["Stand where you live and set it. You have one, so choose well."]
+	quest.7754EB526A6E6474.title: "/sethome and /home"
+	quest.798874988065DB55.quest_desc: ["The box at the top names the block, the mod it is from, and what it is doing right now."]
+	quest.798874988065DB55.title: "What am I looking at?"
+	quest.7A8E087C1F6BE376.quest_desc: ["Most of the work is moving things about. It can be quicker."]
+	quest.7A8E087C1F6BE376.title: "&eYour hands and pockets"
+	quest.7B8C3C5344EAC5E1.quest_desc: ["Everything within five blocks comes to you. H turns it off."]
+	quest.7B8C3C5344EAC5E1.title: "A magnet"
+	quest.7D0FE96D6F61C152.quest_desc: ["A piston for many blocks at once. You choose which side they go in and which they come out. Good for hidden doors."]
+	quest.7D1DDD5CA5A7DDEA.quest_desc: ["The middle button sorts a backpack or one of the better chests."]
+	quest.7D1DDD5CA5A7DDEA.title: "Sort it"
+	quest.7EEC4F03B5658969.quest_desc: ["Press U instead, and you see everything it goes into."]
+	quest.7EEC4F03B5658969.title: "What is it good for?"
+}
