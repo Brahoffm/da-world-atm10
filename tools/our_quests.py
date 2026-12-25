@@ -1,11 +1,11 @@
-"""Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void, Star Touched.
+"""Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void, Star Touched, Star Armory.
 Chapters 3 and 4 of the main questline are in main_quests.py.
 Run from the repo root. Writes them into the Star Charts mod (charts-mod).
 The mod adds them to the quest book when a world starts, and again whenever one of them has changed here; see StarCharts.java."""
 import glob, hashlib, json, os
 OUT = 'charts-mod/src/main/resources/starcharts/'      # the Star Charts mod puts them into the quest book
 def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
-KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'))}
+KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'), ('stararmory', 'armory-mod'))}
 def uid(s): return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
 GROUP = uid('daworld/group'); PACK_GROUPS = '2084F3F6FB861C5B 15E5B587D291A4AA 1AC60211DE7427FC 3D4E23B1100491AB 6614EE2378B8AFB9 2B51AC12041E3F89 6700DB960E16A321 49AECADBA9E79A3B 02FE661031A105D8 5A4775CCD6D26C80'.split()
 
@@ -134,6 +134,53 @@ TOUCHED = {
  'home': (16, 0, ['awake'], ['rift_forge'], 1000, [], None, 'Oru gives you a forge of your own. Set it up at home and feed it power.'),
 }
 
+ARMORY = {
+ 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:golden_carrot', 8)], '&bStar Armory', 'Each giant brings up a metal that nothing else does. The &6Parts Bench&r turns it into armor, weapons and spell gear. The &6Da World Guide&r says what every piece can do.', 'gear', 'fault_helmet'),
+ 'tide_metal': (2.5, -6, ['start'], [('ironstar:tidesteel_ingot', 24)], 250, [('minecraft:netherite_scrap', 2)], None, 'The metal of the Leviathan. A whole set of armor takes 24.', 'big'),
+ 'tide_chest': (5, -7, ['tide_metal'], ['tide_chestplate'], 500, [('ironstar:abyssal_heart', 1)], None, 'The piece with the rare part in it, so start here.', ''),
+ 'tide_armor': (7.5, -7.5, ['tide_chest'], ['tide_helmet', 'tide_chestplate', 'tide_leggings', 'tide_boots'], 1000, [('minecraft:diamond_block', 2)], '&bLeviathan armor', 'Breathe, see and swim fast under water. Every hit pushes a wave through the monsters around.', 'big', 'tide_helmet'),
+ 'tide_weapon': (5, -5.25, ['tide_metal'], ['tide_weapon'], 500, [('minecraft:experience_bottle', 16)], None, 'Right-click pulls the monster you look at to you.', 'big'),
+ 'tide_bow': (7, -5.75, ['tide_weapon'], ['tide_bow'], 250, [('minecraft:arrow', 64)], None, 'Its arrows push a wave where they hit.', ''),
+ 'tide_shield': (8.25, -5.25, ['tide_weapon'], ['tide_shield'], 250, [('minecraft:golden_apple', 2)], None, 'Blocking pushes monsters back.', ''),
+ 'tide_mace': (7, -4.75, ['tide_weapon'], ['tide_mace'], 250, [('minecraft:wind_charge', 16)], None, 'The farther you fall, the harder it hits.', ''),
+ 'tide_tool': (5, -3.75, ['tide_metal'], ['tide_tool'], 250, [('minecraft:experience_bottle', 16)], None, 'Pickaxe, axe, shovel and hoe in one.', ''),
+ 'tide_robe': (2.5, -3.75, ['tide_metal'], ['tide_hood', 'tide_robe', 'tide_skirt', 'tide_shoes'], 1000, [('ironstar:sealed_cloth', 8)], '&bTidecaller robes', 'They feed your spells, and carry the same powers as the armor. They work with both spell mods at once.', 'big', 'tide_hood'),
+ 'tide_book': (0.75, -3.25, ['tide_robe'], ['tide_book'], 500, [('minecraft:lapis_block', 4)], None, 'Worn on your belt it adds half as much again as the robes.', ''),
+ 'belt_metal': (2.5, 0, ['start'], [('ironstar:beltium_ingot', 24)], 500, [('minecraft:netherite_scrap', 2)], None, 'The metal of the Worldeater. A whole set of armor takes 24.', 'big'),
+ 'belt_chest': (5, -1, ['belt_metal'], ['belt_chestplate'], 1000, [('ironstar:core_processor', 1)], None, 'The piece with the rare part in it, so start here.', ''),
+ 'belt_armor': (7.5, -1.5, ['belt_chest'], ['belt_helmet', 'belt_chestplate', 'belt_leggings', 'belt_boots'], 2000, [('minecraft:diamond_block', 2)], '&6Worldeater armor', 'No fire and no knockback. What hurts you heats the core until it bursts.', 'big', 'belt_helmet'),
+ 'belt_weapon': (5, 0.75, ['belt_metal'], ['belt_weapon'], 1000, [('minecraft:experience_bottle', 16)], None, 'A hammer that is also a pickaxe, up to 7 by 7. Sneak and right-click the air to change how wide.', 'big'),
+ 'belt_bow': (7, 0.25, ['belt_weapon'], ['belt_bow'], 500, [('minecraft:arrow', 64)], None, 'Its arrows burst into flames.', ''),
+ 'belt_shield': (8.25, 0.75, ['belt_weapon'], ['belt_shield'], 500, [('minecraft:golden_apple', 2)], None, 'Blocking sets the monster on fire.', ''),
+ 'belt_mace': (7, 1.25, ['belt_weapon'], ['belt_mace'], 500, [('minecraft:wind_charge', 16)], None, 'The farther you fall, the harder it hits.', ''),
+ 'belt_tool': (5, 2.25, ['belt_metal'], ['belt_tool'], 500, [('minecraft:experience_bottle', 16)], None, 'Pickaxe, axe, shovel and hoe in one.', ''),
+ 'belt_robe': (2.5, 2.25, ['belt_metal'], ['belt_hood', 'belt_robe', 'belt_skirt', 'belt_shoes'], 2000, [('ironstar:sealed_cloth', 8)], '&6Starweaver robes', 'They feed your spells, and carry the same powers as the armor. They work with both spell mods at once.', 'big', 'belt_hood'),
+ 'belt_book': (0.75, 2.75, ['belt_robe'], ['belt_book'], 1000, [('minecraft:lapis_block', 4)], None, 'Worn on your belt it adds half as much again as the robes.', ''),
+ 'fault_metal': (2.5, 6, ['start'], [('ironstar:faultsteel_ingot', 24)], 750, [('minecraft:netherite_scrap', 2)], None, 'The metal of the Faultbreaker. A whole set of armor takes 24.', 'big'),
+ 'fault_chest': (5, 5, ['fault_metal'], ['fault_chestplate'], 1500, [('ironstar:fault_processor', 1)], None, 'The piece with the rare part in it, so start here.', ''),
+ 'fault_armor': (7.5, 4.5, ['fault_chest'], ['fault_helmet', 'fault_chestplate', 'fault_leggings', 'fault_boots'], 3000, [('minecraft:diamond_block', 2)], '&aFaultbreaker armor', 'Landing cracks the ground instead of hurting you, and every fifth hit strikes twice.', 'big', 'fault_helmet'),
+ 'fault_weapon': (5, 6.75, ['fault_metal'], ['fault_weapon'], 1500, [('minecraft:experience_bottle', 16)], None, 'Right-click sends a crack along the ground.', 'big'),
+ 'fault_bow': (7, 6.25, ['fault_weapon'], ['fault_bow'], 750, [('minecraft:arrow', 64)], None, 'Its arrows strike a second time.', ''),
+ 'fault_shield': (8.25, 6.75, ['fault_weapon'], ['fault_shield'], 750, [('minecraft:golden_apple', 2)], None, 'Blocking gives part of the damage back.', ''),
+ 'fault_mace': (7, 7.25, ['fault_weapon'], ['fault_mace'], 750, [('minecraft:wind_charge', 16)], None, 'The farther you fall, the harder it hits.', ''),
+ 'fault_tool': (5, 8.25, ['fault_metal'], ['fault_tool'], 750, [('minecraft:experience_bottle', 16)], None, 'Pickaxe, axe, shovel and hoe in one.', ''),
+ 'fault_robe': (2.5, 8.25, ['fault_metal'], ['fault_hood', 'fault_robe', 'fault_skirt', 'fault_shoes'], 3000, [('ironstar:sealed_cloth', 8)], '&aFaultseer robes', 'They feed your spells, and carry the same powers as the armor. They work with both spell mods at once.', 'big', 'fault_hood'),
+ 'fault_book': (0.75, 8.75, ['fault_robe'], ['fault_book'], 1500, [('minecraft:lapis_block', 4)], None, 'Worn on your belt it adds half as much again as the robes.', ''),
+ 'hole': (12, 0, ['tide_armor', 'belt_armor', 'fault_armor'], ['starwrought:cosmic_black_hole'], 5000, [], '&5One to a piece', "Each piece of the last set melts the same piece of all three sets around a &5Cosmic Black Hole&r. The Voidwalker's Crown and The Unmaker already have theirs inside.", 'gear'),
+ 'omni_chest': (14.5, -1, ['hole'], ['omni_chestplate'], 10000, [('minecraft:nether_star', 2)], None, 'Six loops of light turn behind whoever wears it.', 'big'),
+ 'omni_helmet': (15.5, -3, ['omni_chest'], ['omni_helmet'], 10000, [('minecraft:nether_star', 2)], None, "The Voidwalker's Crown goes into this one.", ''),
+ 'omni_legs': (17, -2, ['omni_chest'], ['omni_leggings'], 10000, [('minecraft:nether_star', 2)], None, 'Two more to go.', ''),
+ 'omni_boots': (17, 0, ['omni_chest'], ['omni_boots'], 10000, [('minecraft:nether_star', 2)], None, 'The last step.', ''),
+ 'omni': (20, -1.5, ['omni_helmet', 'omni_legs', 'omni_boots'], ['omni_helmet', 'omni_chestplate', 'omni_leggings', 'omni_boots'], 50000, [('starwrought:star_core', 8)], '&dWearing a black hole', 'Nothing can hurt you. You fly, you never go hungry, and you have the powers of all three sets. Only in the Hollow Rift its protection sleeps.', 'huge', 'omni_helmet'),
+ 'omni_weapon': (14.5, 2, ['hole'], ['omni_weapon'], 10000, [('minecraft:nether_star', 2)], None, 'Right-click opens a black hole where you look. It drags monsters in and crushes them.', 'big'),
+ 'omni_bow': (16.25, 1.5, ['omni_weapon'], ['omni_bow'], 5000, [], None, 'It needs no arrows.', ''),
+ 'omni_shield': (17.5, 2.5, ['omni_weapon'], ['omni_shield'], 5000, [], None, 'Pushes back, burns, and gives double the damage back.', ''),
+ 'omni_mace': (16.25, 3.25, ['omni_weapon'], ['omni_mace'], 5000, [], None, 'The farther you fall, the harder it hits. You can fly now, so fall far.', ''),
+ 'omni_tool': (12.5, 3, ['hole'], ['omni_tool'], 10000, [], None, 'The Unmaker goes into it. It breaks anything, up to 7 by 7.', ''),
+ 'omni_robe': (14.5, 5, ['hole', 'fault_book'], ['omni_hood', 'omni_robe', 'omni_skirt', 'omni_shoes'], 50000, [('starwrought:star_core', 8)], '&dSpells without end', 'With all four robes your spells cost no mana at all.', 'big', 'omni_hood'),
+ 'omni_book': (17, 5, ['omni_robe'], ['omni_book'], 10000, [], None, 'A black hole you can read.', ''),
+}
+
 # ---- IronStar: one quest for each of the mod's own advancements, a row of them for each stage
 STAGES = [('root', '&6Stage 1: by hand', 25), ('casing', '&6Stage 2: drilling', 50), ('pressteel', '&6Stage 3: the works', 100), ('canister', '&6Stage 4: cold power', 250), ('platform_frame', '&6Stage 5: the Leviathan', 500), ('belt', '&6Stage 6: the Worldeater', 1000), ('fault_start', '&6Stage 7: the Faultbreaker', 2000)]
 GIFTS = {'seep': [('bogsalt', 4)], 'crucible': [('minecraft:coal', 16)], 'ferrotite': [('ferrotite_ingot', 4)], 'bench': [('ferrotite_ingot', 8)], 'kiln': [('bog_bricks', 16)], 'rigsteel': [('rigsteel_ingot', 8)], 'power': [('minecraft:coal_block', 4)], 'pressium': [('pressium_ingot', 4)], 'pressteel': [('pressteel_ingot', 4)], 'works': [('machine_casing', 2)],
@@ -233,7 +280,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
 def main():
     import main_quests, mod_quests
     crafts = uid('daworld/group/crafts'); places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
-    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
     assert len(set().union(*all)) == sum(map(len, all)); write_tables()
     # which tabs there are, with a stamp that changes when a tab does, and our groups with their places
     import hashlib

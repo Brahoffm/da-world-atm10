@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_chestplate",
+  "stararmory:tide_robe",
+  "stararmory:belt_chestplate",
+  "stararmory:belt_robe",
+  "stararmory:fault_chestplate",
+  "stararmory:fault_robe",
+  "stararmory:omni_chestplate",
+  "stararmory:omni_robe"
+ ]
+}

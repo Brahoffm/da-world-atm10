@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 9
+  },
+  {
+   "item": "ironstar:abyssite",
+   "count": 5
+  },
+  {
+   "tag": "c:rods/tidesteel",
+   "count": 2
+  },
+  {
+   "item": "minecraft:netherite_ingot",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "stararmory:tide_tool",
+  "count": 1
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/faultsteel",
+   "count": 1
+  },
+  {
+   "item": "ironstar:fault_shard",
+   "count": 2
+  },
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "stararmory:fault_shoes",
+  "count": 1
+ }
+}

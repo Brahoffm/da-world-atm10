@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/beltium",
+   "count": 3
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 8
+  },
+  {
+   "item": "minecraft:book",
+   "count": 1
+  },
+  {
+   "item": "ironstar:core_processor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "stararmory:belt_book",
+  "count": 1
+ }
+}

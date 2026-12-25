@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_leggings",
+  "stararmory:tide_skirt",
+  "stararmory:belt_leggings",
+  "stararmory:belt_skirt",
+  "stararmory:fault_leggings",
+  "stararmory:fault_skirt",
+  "stararmory:omni_leggings",
+  "stararmory:omni_skirt"
+ ]
+}

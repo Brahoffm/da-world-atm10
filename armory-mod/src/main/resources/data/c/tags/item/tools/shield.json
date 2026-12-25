@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_shield",
+  "stararmory:belt_shield",
+  "stararmory:fault_shield",
+  "stararmory:omni_shield"
+ ]
+}

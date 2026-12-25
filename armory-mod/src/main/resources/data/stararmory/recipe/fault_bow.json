@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/faultsteel",
+   "count": 5
+  },
+  {
+   "item": "ironstar:fault_shard",
+   "count": 3
+  },
+  {
+   "item": "minecraft:string",
+   "count": 3
+  }
+ ],
+ "result": {
+  "id": "stararmory:fault_bow",
+  "count": 1
+ }
+}

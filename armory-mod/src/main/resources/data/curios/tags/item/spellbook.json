@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_book",
+  "stararmory:belt_book",
+  "stararmory:fault_book",
+  "stararmory:omni_book"
+ ]
+}

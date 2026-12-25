@@ -1,0 +1,30 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 3
+  },
+  {
+   "item": "ironstar:abyssite",
+   "count": 8
+  },
+  {
+   "item": "minecraft:book",
+   "count": 1
+  },
+  {
+   "item": "ironstar:abyssal_heart",
+   "count": 1
+  },
+  {
+   "item": "minecraft:netherite_ingot",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "stararmory:tide_book",
+  "count": 1
+ }
+}

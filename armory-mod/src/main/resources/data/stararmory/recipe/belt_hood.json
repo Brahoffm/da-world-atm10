@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/beltium",
+   "count": 2
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 3
+  },
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 5
+  }
+ ],
+ "result": {
+  "id": "stararmory:belt_hood",
+  "count": 1
+ }
+}

@@ -84,6 +84,7 @@ explore_worlds 96355571b6ac
 first_light a63693499b6b
 ironstar 1dda4ed52dee
 road_to_the_stars 58cf4b404055
+stararmory c92f83d74ad0
 starhold d261f12a2d05
 start_compactmachines 553b10609a14
 start_cookingforblockheads 82e6cb4df0d2

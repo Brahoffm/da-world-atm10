@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/beltium",
+   "count": 4
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "stararmory:belt_boots",
+  "count": 1
+ }
+}

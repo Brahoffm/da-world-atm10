@@ -1,0 +1,704 @@
+{
+	autofocus_id: "528433D1E0A70968"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stararmory"
+	group: "34E6D11269B5C1E2"
+	icon: { id: "stararmory:fault_helmet" }
+	id: "3C447891975251C7"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "stararmory:fault_helmet" }
+			id: "528433D1E0A70968"
+			rewards: [
+				{ count: 8, id: "5625455F5BC88C2B", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
+				{ id: "1FD3B036B018235E", type: "xp", xp: 10 }
+				{ id: "1B02DF1BC6A62F2F", table_id: 6157656341584226561L, type: "random" }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "5DF3E6080C25E186", item: { count: 1, id: "ironstar:guide" }, type: "item" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["528433D1E0A70968"]
+			hide_dependency_lines: true
+			id: "1D75EEFA5A76ED7E"
+			rewards: [
+				{ count: 2, id: "1949F2FC9FA699BE", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
+				{ id: "76839B868B3D4EC6", type: "xp", xp: 250 }
+				{ id: "1E9C0D20409E2D67", table_id: 6157656341584226561L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5D11F51DC881A9A9", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 24L, id: "7799543A8F23455C", item: { count: 1, id: "ironstar:tidesteel_ingot" }, type: "item" }
+			]
+			x: 2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1D75EEFA5A76ED7E"]
+			id: "74ABDEF5148C6940"
+			rewards: [
+				{ count: 1, id: "1B585993394B29B4", item: { count: 1, id: "ironstar:abyssal_heart" }, type: "item" }
+				{ id: "3F4216CD983565C9", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "7D2013D3BBC5BFA9", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "15684480BAE550CF", item: { count: 1, id: "stararmory:tide_chestplate" }, type: "item" }
+			]
+			x: 5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["74ABDEF5148C6940"]
+			icon: { id: "stararmory:tide_helmet" }
+			id: "34915AC91E40A755"
+			rewards: [
+				{ count: 2, id: "3D618D64C6EC26D0", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
+				{ id: "1FC111EA9539076D", type: "xp", xp: 1000 }
+				{ id: "7274E137AEAA1986", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3CD7B227CF8EF605", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "727C25F44C40796C", item: { count: 1, id: "stararmory:tide_helmet" }, type: "item" }
+				{ id: "3B615302C644BCFE", item: { count: 1, id: "stararmory:tide_chestplate" }, type: "item" }
+				{ id: "7162F11534C5C525", item: { count: 1, id: "stararmory:tide_leggings" }, type: "item" }
+				{ id: "1B450EF0D02378C4", item: { count: 1, id: "stararmory:tide_boots" }, type: "item" }
+			]
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1D75EEFA5A76ED7E"]
+			id: "7C8F5150383208E3"
+			rewards: [
+				{ count: 16, id: "555EE46E4E3BF845", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
+				{ id: "706F84D2E1DE4E9A", type: "xp", xp: 500 }
+				{ id: "35A54C645B470BCF", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "75D9F84B299D64C2", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "33109FFCC6F51906", item: { count: 1, id: "stararmory:tide_weapon" }, type: "item" }
+			]
+			x: 5.0d
+			y: -5.25d
+		}
+		{
+			dependencies: ["7C8F5150383208E3"]
+			id: "1E6EAC69EE103625"
+			rewards: [
+				{ count: 64, id: "7F0E7401F45D22D3", item: { count: 1, id: "minecraft:arrow" }, type: "item" }
+				{ id: "39F10CB9D712DB70", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "58F60B0614C8B6F2", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "36C48F433CFBC793", item: { count: 1, id: "stararmory:tide_bow" }, type: "item" }
+			]
+			x: 7.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["7C8F5150383208E3"]
+			id: "16E896990E5A150F"
+			rewards: [
+				{ count: 2, id: "33CC3310C37C9A83", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "5B57575FECEB4E7B", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7C7F3E2F245DFD82", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "7BF83AAC10C2318D", item: { count: 1, id: "stararmory:tide_shield" }, type: "item" }
+			]
+			x: 8.25d
+			y: -5.25d
+		}
+		{
+			dependencies: ["7C8F5150383208E3"]
+			id: "5B522B6062086656"
+			rewards: [
+				{ count: 16, id: "74B590BCA76D2B53", item: { count: 1, id: "minecraft:wind_charge" }, type: "item" }
+				{ id: "3B9201E0DEFCB383", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "188A93EDEB75B0FB", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "1C32FC7333D6381C", item: { count: 1, id: "stararmory:tide_mace" }, type: "item" }
+			]
+			x: 7.0d
+			y: -4.75d
+		}
+		{
+			dependencies: ["1D75EEFA5A76ED7E"]
+			id: "7284E9C55AC08F94"
+			rewards: [
+				{ count: 16, id: "192BD4AA75A3F4A6", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
+				{ id: "1A650ACC40DE9BC5", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "5EE3C2BD73EB8531", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "15110FF198809DC8", item: { count: 1, id: "stararmory:tide_tool" }, type: "item" }
+			]
+			x: 5.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["1D75EEFA5A76ED7E"]
+			icon: { id: "stararmory:tide_hood" }
+			id: "1074C83B15FEC76F"
+			rewards: [
+				{ count: 8, id: "30F6D40E487EBC54", item: { count: 1, id: "ironstar:sealed_cloth" }, type: "item" }
+				{ id: "3DED7BC47C6BB2F4", type: "xp", xp: 1000 }
+				{ id: "5B9D754B5A8F0B74", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1935E964EE1CBA9F", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "77B0CA842001F63B", item: { count: 1, id: "stararmory:tide_hood" }, type: "item" }
+				{ id: "527AC783F971A4E1", item: { count: 1, id: "stararmory:tide_robe" }, type: "item" }
+				{ id: "7AAB7D7073F32394", item: { count: 1, id: "stararmory:tide_skirt" }, type: "item" }
+				{ id: "78BA7FC45ED0B01A", item: { count: 1, id: "stararmory:tide_shoes" }, type: "item" }
+			]
+			x: 2.5d
+			y: -3.75d
+		}
+		{
+			dependencies: ["1074C83B15FEC76F"]
+			id: "58CD7B836DA2915F"
+			rewards: [
+				{ count: 4, id: "76315D98EA1E9124", item: { count: 1, id: "minecraft:lapis_block" }, type: "item" }
+				{ id: "107705B2784A90AB", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "3B486378D20CF21A", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "13E5096EFB5B0680", item: { count: 1, id: "stararmory:tide_book" }, type: "item" }
+			]
+			x: 0.75d
+			y: -3.25d
+		}
+		{
+			dependencies: ["528433D1E0A70968"]
+			id: "726A8240741D27E8"
+			rewards: [
+				{ count: 2, id: "5DA79DC4D27C5C7E", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
+				{ id: "799E3B974B0F7974", type: "xp", xp: 500 }
+				{ id: "5C23FEFCBDB75DB9", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "503F0BD6E82580FF", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 24L, id: "74886EF11BBC2BF3", item: { count: 1, id: "ironstar:beltium_ingot" }, type: "item" }
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["726A8240741D27E8"]
+			id: "7BD5C2E8956A62B8"
+			rewards: [
+				{ count: 1, id: "1E58B51D802CA43A", item: { count: 1, id: "ironstar:core_processor" }, type: "item" }
+				{ id: "54F684D5C732F091", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "11D8FFE10D06A2E8", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "1E4BB34486045310", item: { count: 1, id: "stararmory:belt_chestplate" }, type: "item" }
+			]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7BD5C2E8956A62B8"]
+			icon: { id: "stararmory:belt_helmet" }
+			id: "5108256389798079"
+			rewards: [
+				{ count: 2, id: "7FF76638DB043C2B", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
+				{ id: "797598995440B3D2", type: "xp", xp: 2000 }
+				{ id: "57D8E5E83210E9DA", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5BFD9E0FDDFEE38A", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "19A5ED3FCE4A3A1F", item: { count: 1, id: "stararmory:belt_helmet" }, type: "item" }
+				{ id: "71564ADD21E02A0E", item: { count: 1, id: "stararmory:belt_chestplate" }, type: "item" }
+				{ id: "3D807BAC63F7E73B", item: { count: 1, id: "stararmory:belt_leggings" }, type: "item" }
+				{ id: "5D1E9752C9025144", item: { count: 1, id: "stararmory:belt_boots" }, type: "item" }
+			]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["726A8240741D27E8"]
+			id: "14E9785127300326"
+			rewards: [
+				{ count: 16, id: "124D72E6C99B2A10", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
+				{ id: "7181C407151990A4", type: "xp", xp: 1000 }
+				{ id: "14146CC111CCAEDF", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "77AE784B9D42B848", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1FF8B6FB37E2685F", item: { count: 1, id: "stararmory:belt_weapon" }, type: "item" }
+			]
+			x: 5.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["14E9785127300326"]
+			id: "110D806E01229846"
+			rewards: [
+				{ count: 64, id: "525AA7D259C81206", item: { count: 1, id: "minecraft:arrow" }, type: "item" }
+				{ id: "7FCDB88142C2FC31", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "5BD4F66CB7B6E86D", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "11CBF63485D36D34", item: { count: 1, id: "stararmory:belt_bow" }, type: "item" }
+			]
+			x: 7.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["14E9785127300326"]
+			id: "1C31B6B799E7E266"
+			rewards: [
+				{ count: 2, id: "1C07D68B9A0653BB", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "7217AB1320DC8669", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "1E07767349DE8E07", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "15DABC41890F2D93", item: { count: 1, id: "stararmory:belt_shield" }, type: "item" }
+			]
+			x: 8.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["14E9785127300326"]
+			id: "3B7CB74221584DCA"
+			rewards: [
+				{ count: 16, id: "1DCF24EB292835CA", item: { count: 1, id: "minecraft:wind_charge" }, type: "item" }
+				{ id: "1D4932BC808370DD", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "12BC9F4351CC909F", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "75F91CA7468CC22B", item: { count: 1, id: "stararmory:belt_mace" }, type: "item" }
+			]
+			x: 7.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["726A8240741D27E8"]
+			id: "536C1C2CD0591BA4"
+			rewards: [
+				{ count: 16, id: "710BFEB5459FC8E9", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
+				{ id: "79A257C11A9896F8", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "351A61C0B9C7CC02", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "1382BC5747F12BEC", item: { count: 1, id: "stararmory:belt_tool" }, type: "item" }
+			]
+			x: 5.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["726A8240741D27E8"]
+			icon: { id: "stararmory:belt_hood" }
+			id: "5BF1C950F7D272C0"
+			rewards: [
+				{ count: 8, id: "734D3C8C9FFF4112", item: { count: 1, id: "ironstar:sealed_cloth" }, type: "item" }
+				{ id: "545AC88808D1A7A1", type: "xp", xp: 2000 }
+				{ id: "5F0B571193A79B49", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7000942CD59C2E10", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "54CD14B9CACAADA1", item: { count: 1, id: "stararmory:belt_hood" }, type: "item" }
+				{ id: "5B1C1C129E954627", item: { count: 1, id: "stararmory:belt_robe" }, type: "item" }
+				{ id: "571FF08147165535", item: { count: 1, id: "stararmory:belt_skirt" }, type: "item" }
+				{ id: "3CCFE35C3BE2C481", item: { count: 1, id: "stararmory:belt_shoes" }, type: "item" }
+			]
+			x: 2.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["5BF1C950F7D272C0"]
+			id: "7BDCC4878DC342A4"
+			rewards: [
+				{ count: 4, id: "52CC678643F8D750", item: { count: 1, id: "minecraft:lapis_block" }, type: "item" }
+				{ id: "5A38A4258E53B4BD", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "36DE893FBCE26F14", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "1A3A369FA035B987", item: { count: 1, id: "stararmory:belt_book" }, type: "item" }
+			]
+			x: 0.75d
+			y: 2.75d
+		}
+		{
+			dependencies: ["528433D1E0A70968"]
+			hide_dependency_lines: true
+			id: "57BEC4CCDCC68848"
+			rewards: [
+				{ count: 2, id: "3A2E9ED5B40438A6", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
+				{ id: "5E3DC7B819C3ABAD", type: "xp", xp: 750 }
+				{ id: "7F480D1B6F36BC95", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1149614E67B65B7A", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ count: 24L, id: "5F67EE4CFBEA949F", item: { count: 1, id: "ironstar:faultsteel_ingot" }, type: "item" }
+			]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["57BEC4CCDCC68848"]
+			id: "3B6400005E21276D"
+			rewards: [
+				{ count: 1, id: "330ECF20D07FD8EA", item: { count: 1, id: "ironstar:fault_processor" }, type: "item" }
+				{ id: "13618DD8B37512A1", type: "xp", xp: 1500 }
+				{ exclude_from_claim_all: true, id: "39897209D932FF03", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "13D96661DC5FD7F8", item: { count: 1, id: "stararmory:fault_chestplate" }, type: "item" }
+			]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3B6400005E21276D"]
+			icon: { id: "stararmory:fault_helmet" }
+			id: "157275A6DB38D4A8"
+			rewards: [
+				{ count: 2, id: "158478324B9202DC", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
+				{ id: "1707775E440425A2", type: "xp", xp: 3000 }
+				{ id: "1D5B78AB9E9FE40F", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5306B5CF10ABB51F", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5C1924386D091CDB", item: { count: 1, id: "stararmory:fault_helmet" }, type: "item" }
+				{ id: "187B723168F38167", item: { count: 1, id: "stararmory:fault_chestplate" }, type: "item" }
+				{ id: "1B943355B14927DA", item: { count: 1, id: "stararmory:fault_leggings" }, type: "item" }
+				{ id: "334D2427EC66C879", item: { count: 1, id: "stararmory:fault_boots" }, type: "item" }
+			]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["57BEC4CCDCC68848"]
+			id: "35BA6312B7CBAB11"
+			rewards: [
+				{ count: 16, id: "7DC8AE1263840F7A", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
+				{ id: "33D3A468E530A56C", type: "xp", xp: 1500 }
+				{ id: "1D002B566D3A2598", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "14B62EA697F21A92", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "72B84A860DE86CC2", item: { count: 1, id: "stararmory:fault_weapon" }, type: "item" }
+			]
+			x: 5.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["35BA6312B7CBAB11"]
+			id: "192335CF7E6E1876"
+			rewards: [
+				{ count: 64, id: "77030ABB992C1ED3", item: { count: 1, id: "minecraft:arrow" }, type: "item" }
+				{ id: "300DB0BAB29C7141", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "1D4EF1BA4B2A8892", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "10408D485FC62D93", item: { count: 1, id: "stararmory:fault_bow" }, type: "item" }
+			]
+			x: 7.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["35BA6312B7CBAB11"]
+			id: "561970C840A0967E"
+			rewards: [
+				{ count: 2, id: "5D962D3FBB7729B6", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "5DCB08D77B662B4D", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "173D38EDB99DAEE0", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "32BDBFD5B5F4F66A", item: { count: 1, id: "stararmory:fault_shield" }, type: "item" }
+			]
+			x: 8.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["35BA6312B7CBAB11"]
+			id: "5E2664884F430784"
+			rewards: [
+				{ count: 16, id: "57C16257BF079781", item: { count: 1, id: "minecraft:wind_charge" }, type: "item" }
+				{ id: "11C80302D95246EA", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "7A6BCA065C4F9B51", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "158DF6256BCC8424", item: { count: 1, id: "stararmory:fault_mace" }, type: "item" }
+			]
+			x: 7.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["57BEC4CCDCC68848"]
+			id: "7F800AB9D9228DC8"
+			rewards: [
+				{ count: 16, id: "569C7989BA50C11B", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
+				{ id: "7F6DB9E87DF1E78F", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "1DDC7E91E31ABE74", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "3AD4F3FAFA2C9381", item: { count: 1, id: "stararmory:fault_tool" }, type: "item" }
+			]
+			x: 5.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["57BEC4CCDCC68848"]
+			icon: { id: "stararmory:fault_hood" }
+			id: "5C5FC2253AF42C42"
+			rewards: [
+				{ count: 8, id: "53284DDE140AFE07", item: { count: 1, id: "ironstar:sealed_cloth" }, type: "item" }
+				{ id: "11FCAFB668BA1673", type: "xp", xp: 3000 }
+				{ id: "1E63F5141D6C9D43", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3E2DA7B0867D4ABC", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "1521ECDF35888D78", item: { count: 1, id: "stararmory:fault_hood" }, type: "item" }
+				{ id: "3ED0BCD58747287A", item: { count: 1, id: "stararmory:fault_robe" }, type: "item" }
+				{ id: "50A3F292614A19DD", item: { count: 1, id: "stararmory:fault_skirt" }, type: "item" }
+				{ id: "3C355994863B0389", item: { count: 1, id: "stararmory:fault_shoes" }, type: "item" }
+			]
+			x: 2.5d
+			y: 8.25d
+		}
+		{
+			dependencies: ["5C5FC2253AF42C42"]
+			id: "55D688D9D83EFC01"
+			rewards: [
+				{ count: 4, id: "54137741C39061BF", item: { count: 1, id: "minecraft:lapis_block" }, type: "item" }
+				{ id: "13E1762C656D3F4F", type: "xp", xp: 1500 }
+				{ exclude_from_claim_all: true, id: "582119D49208BA63", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "56705DEB135AD03D", item: { count: 1, id: "stararmory:fault_book" }, type: "item" }
+			]
+			x: 0.75d
+			y: 8.75d
+		}
+		{
+			dependencies: ["34915AC91E40A755" "5108256389798079" "157275A6DB38D4A8"]
+			hide_dependency_lines: true
+			id: "1D5AADFE1CDD0C2B"
+			rewards: [
+				{ id: "38FCCD93260B27DD", type: "xp", xp: 5000 }
+				{ id: "552E1C43BF226E61", table_id: 4146438410572293441L, type: "random" }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "55F6EC10D7861FF4", item: { count: 1, id: "starwrought:cosmic_black_hole" }, type: "item" }
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D5AADFE1CDD0C2B"]
+			id: "57FF9825D975F5E3"
+			rewards: [
+				{ count: 2, id: "1AC73FCB1CC33312", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
+				{ id: "1795B4AC341F6308", type: "xp", xp: 10000 }
+				{ id: "36A7712A11FF10E3", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "79E5A935DB40B0DE", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "37A8F555E9510EF0", item: { count: 1, id: "stararmory:omni_chestplate" }, type: "item" }
+			]
+			x: 14.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["57FF9825D975F5E3"]
+			id: "57274FE5C7DDCDFF"
+			rewards: [
+				{ count: 2, id: "3D908947EC258F63", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
+				{ id: "16A32C01245F10C6", type: "xp", xp: 10000 }
+				{ exclude_from_claim_all: true, id: "51E84E67F28162E4", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "3B818B0C4C9A92B8", item: { count: 1, id: "stararmory:omni_helmet" }, type: "item" }
+			]
+			x: 15.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["57FF9825D975F5E3"]
+			id: "19DFDF2C88AEE1CD"
+			rewards: [
+				{ count: 2, id: "5D6DB592F59B8568", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
+				{ id: "309B2A0789289356", type: "xp", xp: 10000 }
+				{ exclude_from_claim_all: true, id: "78C7DD0BBFDE8241", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "3ECBE86B57A3A51B", item: { count: 1, id: "stararmory:omni_leggings" }, type: "item" }
+			]
+			x: 17.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["57FF9825D975F5E3"]
+			id: "7C41F68777876023"
+			rewards: [
+				{ count: 2, id: "18E30C9518462BEC", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
+				{ id: "7C77F7D2D1D39C0B", type: "xp", xp: 10000 }
+				{ exclude_from_claim_all: true, id: "15593DBB64663F80", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "151CA8BE97C79F7C", item: { count: 1, id: "stararmory:omni_boots" }, type: "item" }
+			]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57274FE5C7DDCDFF" "19DFDF2C88AEE1CD" "7C41F68777876023"]
+			icon: { id: "stararmory:omni_helmet" }
+			id: "5107D3FECDC4D5E9"
+			rewards: [
+				{ count: 8, id: "76C2B9080D1E7417", item: { count: 1, id: "starwrought:star_core" }, type: "item" }
+				{ id: "1A16A4803829E15D", type: "xp", xp: 50000 }
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{ id: "5E7BA76A5F6FF77A", item: { count: 1, id: "stararmory:omni_helmet" }, type: "item" }
+				{ id: "127CCC8126BFB0E8", item: { count: 1, id: "stararmory:omni_chestplate" }, type: "item" }
+				{ id: "1D8532AC4E257391", item: { count: 1, id: "stararmory:omni_leggings" }, type: "item" }
+				{ id: "32A491D25BCDE118", item: { count: 1, id: "stararmory:omni_boots" }, type: "item" }
+			]
+			x: 20.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1D5AADFE1CDD0C2B"]
+			id: "5EE4677FC9CFE0E1"
+			rewards: [
+				{ count: 2, id: "735C3034FFC0F7C4", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
+				{ id: "7E30B30D4569A1FA", type: "xp", xp: 10000 }
+				{ id: "723493471D0F262C", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "177356875ABCCFC5", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "573E4E8A588FB488", item: { count: 1, id: "stararmory:omni_weapon" }, type: "item" }
+			]
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5EE4677FC9CFE0E1"]
+			id: "138EE27B0ECCB7F0"
+			rewards: [
+				{ id: "11C1894BDE0196BD", type: "xp", xp: 5000 }
+			]
+			tasks: [
+				{ id: "704897B10A1FBA5A", item: { count: 1, id: "stararmory:omni_bow" }, type: "item" }
+			]
+			x: 16.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5EE4677FC9CFE0E1"]
+			id: "72C87DC20A5A2340"
+			rewards: [
+				{ id: "5D041AE85EA2F50C", type: "xp", xp: 5000 }
+			]
+			tasks: [
+				{ id: "31E16498F3D4E729", item: { count: 1, id: "stararmory:omni_shield" }, type: "item" }
+			]
+			x: 17.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5EE4677FC9CFE0E1"]
+			id: "18171C378BAEA129"
+			rewards: [
+				{ id: "7A3D560C2D9A7832", type: "xp", xp: 5000 }
+			]
+			tasks: [
+				{ id: "764504FFA63BB174", item: { count: 1, id: "stararmory:omni_mace" }, type: "item" }
+			]
+			x: 16.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1D5AADFE1CDD0C2B"]
+			id: "1BDAFA3665BC3C4C"
+			rewards: [
+				{ id: "7FC6D0C7C41AD59A", type: "xp", xp: 10000 }
+			]
+			tasks: [
+				{ id: "1CC4234D69FC4DF7", item: { count: 1, id: "stararmory:omni_tool" }, type: "item" }
+			]
+			x: 12.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1D5AADFE1CDD0C2B" "55D688D9D83EFC01"]
+			hide_dependency_lines: true
+			icon: { id: "stararmory:omni_hood" }
+			id: "352BF0404FB4CFE9"
+			rewards: [
+				{ count: 8, id: "1145667A7F65E218", item: { count: 1, id: "starwrought:star_core" }, type: "item" }
+				{ id: "7B4CB718E9C5352C", type: "xp", xp: 50000 }
+				{ id: "538C04011DDF5864", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "37B59DBDEDC9DBF1", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "77E512932561916A", item: { count: 1, id: "stararmory:omni_hood" }, type: "item" }
+				{ id: "17BBEA5864C627E2", item: { count: 1, id: "stararmory:omni_robe" }, type: "item" }
+				{ id: "170558B1379442E6", item: { count: 1, id: "stararmory:omni_skirt" }, type: "item" }
+				{ id: "3714E3F3CBD0D0AF", item: { count: 1, id: "stararmory:omni_shoes" }, type: "item" }
+			]
+			x: 14.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["352BF0404FB4CFE9"]
+			id: "1EA7D75E206290B7"
+			rewards: [
+				{ id: "7C04FD99D3D7636D", type: "xp", xp: 10000 }
+			]
+			tasks: [
+				{ id: "1FA6C349535A11DF", item: { count: 1, id: "stararmory:omni_book" }, type: "item" }
+			]
+			x: 17.0d
+			y: 5.0d
+		}
+	]
+}

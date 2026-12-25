@@ -1,0 +1,42 @@
+{
+ "type": "starwrought:forging",
+ "pattern": [
+  "VSKSV",
+  "SABCS",
+  "K O K",
+  "S D S",
+  "VSKSV"
+ ],
+ "key": {
+  "V": {
+   "item": "starwrought:void_alloy"
+  },
+  "S": {
+   "item": "starwrought:stellar_alloy"
+  },
+  "K": {
+   "item": "starwrought:star_core"
+  },
+  "A": {
+   "item": "stararmory:tide_chestplate"
+  },
+  "B": {
+   "item": "stararmory:belt_chestplate"
+  },
+  "C": {
+   "item": "stararmory:fault_chestplate"
+  },
+  "O": {
+   "item": "starwrought:cosmic_black_hole"
+  },
+  "D": {
+   "item": "starwrought:cosmic_chestplate"
+  }
+ },
+ "result": {
+  "id": "stararmory:omni_chestplate",
+  "count": 1
+ },
+ "time": 2400,
+ "power": 833334
+}

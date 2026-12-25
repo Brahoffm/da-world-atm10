@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:abyssite",
+   "count": 3
+  },
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 5
+  },
+  {
+   "item": "minecraft:netherite_ingot",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "stararmory:tide_hood",
+  "count": 1
+ }
+}

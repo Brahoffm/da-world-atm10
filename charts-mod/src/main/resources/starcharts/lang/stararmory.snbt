@@ -1,0 +1,57 @@
+{
+	chapter.3C447891975251C7.title: "Star Armory"
+	quest.1074C83B15FEC76F.quest_desc: ["They feed your spells, and carry the same powers as the armor. They work with both spell mods at once."]
+	quest.1074C83B15FEC76F.title: "&bTidecaller robes"
+	quest.110D806E01229846.quest_desc: ["Its arrows burst into flames."]
+	quest.138EE27B0ECCB7F0.quest_desc: ["It needs no arrows."]
+	quest.14E9785127300326.quest_desc: ["A hammer that is also a pickaxe, up to 7 by 7. Sneak and right-click the air to change how wide."]
+	quest.157275A6DB38D4A8.quest_desc: ["Landing cracks the ground instead of hurting you, and every fifth hit strikes twice."]
+	quest.157275A6DB38D4A8.title: "&aFaultbreaker armor"
+	quest.16E896990E5A150F.quest_desc: ["Blocking pushes monsters back."]
+	quest.18171C378BAEA129.quest_desc: ["The farther you fall, the harder it hits. You can fly now, so fall far."]
+	quest.192335CF7E6E1876.quest_desc: ["Its arrows strike a second time."]
+	quest.19DFDF2C88AEE1CD.quest_desc: ["Two more to go."]
+	quest.1BDAFA3665BC3C4C.quest_desc: ["The Unmaker goes into it. It breaks anything, up to 7 by 7."]
+	quest.1C31B6B799E7E266.quest_desc: ["Blocking sets the monster on fire."]
+	quest.1D5AADFE1CDD0C2B.quest_desc: ["Each piece of the last set melts the same piece of all three sets around a &5Cosmic Black Hole&r. The Voidwalker's Crown and The Unmaker already have theirs inside."]
+	quest.1D5AADFE1CDD0C2B.title: "&5One to a piece"
+	quest.1D75EEFA5A76ED7E.quest_desc: ["The metal of the Leviathan. A whole set of armor takes 24."]
+	quest.1E6EAC69EE103625.quest_desc: ["Its arrows push a wave where they hit."]
+	quest.1EA7D75E206290B7.quest_desc: ["A black hole you can read."]
+	quest.34915AC91E40A755.quest_desc: ["Breathe, see and swim fast under water. Every hit pushes a wave through the monsters around."]
+	quest.34915AC91E40A755.title: "&bLeviathan armor"
+	quest.352BF0404FB4CFE9.quest_desc: ["With all four robes your spells cost no mana at all."]
+	quest.352BF0404FB4CFE9.title: "&dSpells without end"
+	quest.35BA6312B7CBAB11.quest_desc: ["Right-click sends a crack along the ground."]
+	quest.3B6400005E21276D.quest_desc: ["The piece with the rare part in it, so start here."]
+	quest.3B7CB74221584DCA.quest_desc: ["The farther you fall, the harder it hits."]
+	quest.5107D3FECDC4D5E9.quest_desc: ["Nothing can hurt you. You fly, you never go hungry, and you have the powers of all three sets. Only in the Hollow Rift its protection sleeps."]
+	quest.5107D3FECDC4D5E9.title: "&dWearing a black hole"
+	quest.5108256389798079.quest_desc: ["No fire and no knockback. What hurts you heats the core until it bursts."]
+	quest.5108256389798079.title: "&6Worldeater armor"
+	quest.528433D1E0A70968.quest_desc: ["Each giant brings up a metal that nothing else does. The &6Parts Bench&r turns it into armor, weapons and spell gear. The &6Da World Guide&r says what every piece can do."]
+	quest.528433D1E0A70968.title: "&bStar Armory"
+	quest.536C1C2CD0591BA4.quest_desc: ["Pickaxe, axe, shovel and hoe in one."]
+	quest.55D688D9D83EFC01.quest_desc: ["Worn on your belt it adds half as much again as the robes."]
+	quest.561970C840A0967E.quest_desc: ["Blocking gives part of the damage back."]
+	quest.57274FE5C7DDCDFF.quest_desc: ["The Voidwalker's Crown goes into this one."]
+	quest.57BEC4CCDCC68848.quest_desc: ["The metal of the Faultbreaker. A whole set of armor takes 24."]
+	quest.57FF9825D975F5E3.quest_desc: ["Six loops of light turn behind whoever wears it."]
+	quest.58CD7B836DA2915F.quest_desc: ["Worn on your belt it adds half as much again as the robes."]
+	quest.5B522B6062086656.quest_desc: ["The farther you fall, the harder it hits."]
+	quest.5BF1C950F7D272C0.quest_desc: ["They feed your spells, and carry the same powers as the armor. They work with both spell mods at once."]
+	quest.5BF1C950F7D272C0.title: "&6Starweaver robes"
+	quest.5C5FC2253AF42C42.quest_desc: ["They feed your spells, and carry the same powers as the armor. They work with both spell mods at once."]
+	quest.5C5FC2253AF42C42.title: "&aFaultseer robes"
+	quest.5E2664884F430784.quest_desc: ["The farther you fall, the harder it hits."]
+	quest.5EE4677FC9CFE0E1.quest_desc: ["Right-click opens a black hole where you look. It drags monsters in and crushes them."]
+	quest.726A8240741D27E8.quest_desc: ["The metal of the Worldeater. A whole set of armor takes 24."]
+	quest.7284E9C55AC08F94.quest_desc: ["Pickaxe, axe, shovel and hoe in one."]
+	quest.72C87DC20A5A2340.quest_desc: ["Pushes back, burns, and gives double the damage back."]
+	quest.74ABDEF5148C6940.quest_desc: ["The piece with the rare part in it, so start here."]
+	quest.7BD5C2E8956A62B8.quest_desc: ["The piece with the rare part in it, so start here."]
+	quest.7BDCC4878DC342A4.quest_desc: ["Worn on your belt it adds half as much again as the robes."]
+	quest.7C41F68777876023.quest_desc: ["The last step."]
+	quest.7C8F5150383208E3.quest_desc: ["Right-click pulls the monster you look at to you."]
+	quest.7F800AB9D9228DC8.quest_desc: ["Pickaxe, axe, shovel and hoe in one."]
+}

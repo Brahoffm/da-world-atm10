@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:belt_weapon",
+  "stararmory:tide_tool",
+  "stararmory:belt_tool",
+  "stararmory:fault_tool",
+  "stararmory:omni_tool"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_helmet",
+  "stararmory:tide_hood",
+  "stararmory:belt_helmet",
+  "stararmory:belt_hood",
+  "stararmory:fault_helmet",
+  "stararmory:fault_hood",
+  "stararmory:omni_helmet",
+  "stararmory:omni_hood"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_bow",
+  "stararmory:belt_bow",
+  "stararmory:fault_bow",
+  "stararmory:omni_bow"
+ ]
+}

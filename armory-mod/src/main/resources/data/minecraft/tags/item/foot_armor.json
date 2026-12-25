@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_boots",
+  "stararmory:tide_shoes",
+  "stararmory:belt_boots",
+  "stararmory:belt_shoes",
+  "stararmory:fault_boots",
+  "stararmory:fault_shoes",
+  "stararmory:omni_boots",
+  "stararmory:omni_shoes"
+ ]
+}

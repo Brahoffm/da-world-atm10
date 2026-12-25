@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_weapon",
+  "stararmory:fault_weapon",
+  "stararmory:omni_weapon"
+ ]
+}

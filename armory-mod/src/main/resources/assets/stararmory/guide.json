@@ -1,0 +1,404 @@
+{
+ "name": "stararmory.guide.book",
+ "icon": "stararmory:fault_helmet",
+ "tabs": [
+  {
+   "name": "stararmory.guide.tab.0",
+   "icon": "stararmory:tide_helmet"
+  },
+  {
+   "name": "stararmory.guide.tab.1",
+   "icon": "stararmory:belt_book"
+  },
+  {
+   "name": "stararmory.guide.tab.2",
+   "icon": "stararmory:omni_helmet"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "stararmory:welcome",
+   "name": "stararmory.guide.welcome",
+   "tab": 0,
+   "icon": "stararmory:fault_helmet",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.welcome.1",
+     "items": [
+      "stararmory:tide_helmet",
+      "stararmory:belt_helmet",
+      "stararmory:fault_helmet"
+     ]
+    },
+    {
+     "text": "stararmory.guide.welcome.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stararmory:tide",
+   "name": "stararmory.guide.tide",
+   "tab": 0,
+   "icon": "stararmory:tide_chestplate",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.tide.1",
+     "items": [
+      "stararmory:tide_helmet",
+      "stararmory:tide_chestplate",
+      "stararmory:tide_leggings",
+      "stararmory:tide_boots"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:tide_helmet",
+    "stararmory:tide_chestplate",
+    "stararmory:tide_leggings",
+    "stararmory:tide_boots"
+   ]
+  },
+  {
+   "id": "stararmory:tide_arms",
+   "name": "stararmory.guide.tide_arms",
+   "tab": 0,
+   "icon": "stararmory:tide_weapon",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.tide_arms.1",
+     "items": [
+      "stararmory:tide_weapon",
+      "stararmory:tide_bow",
+      "stararmory:tide_shield",
+      "stararmory:tide_mace"
+     ]
+    },
+    {
+     "text": "stararmory.guide.tide_arms.2",
+     "items": [
+      "stararmory:tide_tool"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:tide_weapon",
+    "stararmory:tide_bow",
+    "stararmory:tide_shield",
+    "stararmory:tide_mace",
+    "stararmory:tide_tool"
+   ]
+  },
+  {
+   "id": "stararmory:belt",
+   "name": "stararmory.guide.belt",
+   "tab": 0,
+   "icon": "stararmory:belt_chestplate",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.belt.1",
+     "items": [
+      "stararmory:belt_helmet",
+      "stararmory:belt_chestplate",
+      "stararmory:belt_leggings",
+      "stararmory:belt_boots"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:belt_helmet",
+    "stararmory:belt_chestplate",
+    "stararmory:belt_leggings",
+    "stararmory:belt_boots"
+   ]
+  },
+  {
+   "id": "stararmory:belt_arms",
+   "name": "stararmory.guide.belt_arms",
+   "tab": 0,
+   "icon": "stararmory:belt_weapon",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.belt_arms.1",
+     "items": [
+      "stararmory:belt_weapon",
+      "stararmory:belt_bow",
+      "stararmory:belt_shield"
+     ]
+    },
+    {
+     "text": "stararmory.guide.belt_arms.2",
+     "items": [
+      "stararmory:belt_mace",
+      "stararmory:belt_tool"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:belt_weapon",
+    "stararmory:belt_bow",
+    "stararmory:belt_shield",
+    "stararmory:belt_mace",
+    "stararmory:belt_tool"
+   ]
+  },
+  {
+   "id": "stararmory:fault",
+   "name": "stararmory.guide.fault",
+   "tab": 0,
+   "icon": "stararmory:fault_chestplate",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.fault.1",
+     "items": [
+      "stararmory:fault_helmet",
+      "stararmory:fault_chestplate",
+      "stararmory:fault_leggings",
+      "stararmory:fault_boots"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:fault_helmet",
+    "stararmory:fault_chestplate",
+    "stararmory:fault_leggings",
+    "stararmory:fault_boots"
+   ]
+  },
+  {
+   "id": "stararmory:fault_arms",
+   "name": "stararmory.guide.fault_arms",
+   "tab": 0,
+   "icon": "stararmory:fault_weapon",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.fault_arms.1",
+     "items": [
+      "stararmory:fault_weapon",
+      "stararmory:fault_bow",
+      "stararmory:fault_shield"
+     ]
+    },
+    {
+     "text": "stararmory.guide.fault_arms.2",
+     "items": [
+      "stararmory:fault_mace",
+      "stararmory:fault_tool"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:fault_weapon",
+    "stararmory:fault_bow",
+    "stararmory:fault_shield",
+    "stararmory:fault_mace",
+    "stararmory:fault_tool"
+   ]
+  },
+  {
+   "id": "stararmory:robes",
+   "name": "stararmory.guide.robes",
+   "tab": 1,
+   "icon": "stararmory:tide_robe",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.robes.1",
+     "items": [
+      "stararmory:tide_robe",
+      "stararmory:belt_robe",
+      "stararmory:fault_robe"
+     ]
+    },
+    {
+     "text": "stararmory.guide.robes.2",
+     "items": [
+      "stararmory:tide_book",
+      "stararmory:belt_book",
+      "stararmory:fault_book"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stararmory:tide_robes",
+   "name": "stararmory.guide.tide_robes",
+   "tab": 1,
+   "icon": "stararmory:tide_hood",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.tide_robes.1",
+     "items": [
+      "stararmory:tide_hood",
+      "stararmory:tide_robe",
+      "stararmory:tide_skirt",
+      "stararmory:tide_shoes",
+      "stararmory:tide_book"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:tide_hood",
+    "stararmory:tide_robe",
+    "stararmory:tide_skirt",
+    "stararmory:tide_shoes",
+    "stararmory:tide_book"
+   ]
+  },
+  {
+   "id": "stararmory:belt_robes",
+   "name": "stararmory.guide.belt_robes",
+   "tab": 1,
+   "icon": "stararmory:belt_hood",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.belt_robes.1",
+     "items": [
+      "stararmory:belt_hood",
+      "stararmory:belt_robe",
+      "stararmory:belt_skirt",
+      "stararmory:belt_shoes",
+      "stararmory:belt_book"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:belt_hood",
+    "stararmory:belt_robe",
+    "stararmory:belt_skirt",
+    "stararmory:belt_shoes",
+    "stararmory:belt_book"
+   ]
+  },
+  {
+   "id": "stararmory:fault_robes",
+   "name": "stararmory.guide.fault_robes",
+   "tab": 1,
+   "icon": "stararmory:fault_hood",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.fault_robes.1",
+     "items": [
+      "stararmory:fault_hood",
+      "stararmory:fault_robe",
+      "stararmory:fault_skirt",
+      "stararmory:fault_shoes",
+      "stararmory:fault_book"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:fault_hood",
+    "stararmory:fault_robe",
+    "stararmory:fault_skirt",
+    "stararmory:fault_shoes",
+    "stararmory:fault_book"
+   ]
+  },
+  {
+   "id": "stararmory:hole",
+   "name": "stararmory.guide.hole",
+   "tab": 2,
+   "icon": "stararmory:omni_chestplate",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.hole.1",
+     "items": [
+      "starwrought:cosmic_black_hole",
+      "stararmory:omni_helmet",
+      "stararmory:omni_tool"
+     ]
+    },
+    {
+     "text": "stararmory.guide.hole.2",
+     "items": [
+      "starwrought:star_forge"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stararmory:hole_armor",
+   "name": "stararmory.guide.hole_armor",
+   "tab": 2,
+   "icon": "stararmory:omni_helmet",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.hole_armor.1",
+     "items": [
+      "stararmory:omni_helmet",
+      "stararmory:omni_chestplate",
+      "stararmory:omni_leggings",
+      "stararmory:omni_boots"
+     ]
+    },
+    {
+     "text": "stararmory.guide.hole_armor.2",
+     "items": [
+      "stararmory:omni_hood",
+      "stararmory:omni_robe",
+      "stararmory:omni_skirt",
+      "stararmory:omni_shoes",
+      "stararmory:omni_book"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:omni_helmet",
+    "stararmory:omni_chestplate",
+    "stararmory:omni_leggings",
+    "stararmory:omni_boots",
+    "stararmory:omni_hood",
+    "stararmory:omni_robe",
+    "stararmory:omni_skirt",
+    "stararmory:omni_shoes",
+    "stararmory:omni_book"
+   ]
+  },
+  {
+   "id": "stararmory:hole_arms",
+   "name": "stararmory.guide.hole_arms",
+   "tab": 2,
+   "icon": "stararmory:omni_weapon",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stararmory.guide.hole_arms.1",
+     "items": [
+      "stararmory:omni_weapon",
+      "stararmory:omni_bow"
+     ]
+    },
+    {
+     "text": "stararmory.guide.hole_arms.2",
+     "items": [
+      "stararmory:omni_shield",
+      "stararmory:omni_mace",
+      "stararmory:omni_tool"
+     ]
+    }
+   ],
+   "make": [
+    "stararmory:omni_weapon",
+    "stararmory:omni_bow",
+    "stararmory:omni_shield",
+    "stararmory:omni_mace",
+    "stararmory:omni_tool"
+   ]
+  }
+ ]
+}

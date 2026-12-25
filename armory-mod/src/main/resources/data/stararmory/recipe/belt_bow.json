@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/beltium",
+   "count": 5
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 3
+  },
+  {
+   "item": "minecraft:string",
+   "count": 3
+  }
+ ],
+ "result": {
+  "id": "stararmory:belt_bow",
+  "count": 1
+ }
+}

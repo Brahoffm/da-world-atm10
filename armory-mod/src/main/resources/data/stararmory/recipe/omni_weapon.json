@@ -1,0 +1,42 @@
+{
+ "type": "starwrought:forging",
+ "pattern": [
+  "VSKSV",
+  "SABCS",
+  "K O K",
+  "S D S",
+  "VSKSV"
+ ],
+ "key": {
+  "V": {
+   "item": "starwrought:void_alloy"
+  },
+  "S": {
+   "item": "starwrought:stellar_alloy"
+  },
+  "K": {
+   "item": "starwrought:star_core"
+  },
+  "A": {
+   "item": "stararmory:tide_weapon"
+  },
+  "B": {
+   "item": "stararmory:belt_weapon"
+  },
+  "C": {
+   "item": "stararmory:fault_weapon"
+  },
+  "O": {
+   "item": "starwrought:cosmic_black_hole"
+  },
+  "D": {
+   "item": "starwrought:starfall_blade"
+  }
+ },
+ "result": {
+  "id": "stararmory:omni_weapon",
+  "count": 1
+ },
+ "time": 2400,
+ "power": 833334
+}

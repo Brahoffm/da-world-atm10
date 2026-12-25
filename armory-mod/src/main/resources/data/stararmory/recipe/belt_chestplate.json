@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/beltium",
+   "count": 8
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 5
+  },
+  {
+   "item": "ironstar:core_processor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "stararmory:belt_chestplate",
+  "count": 1
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/faultsteel",
+   "count": 8
+  },
+  {
+   "item": "ironstar:fault_shard",
+   "count": 6
+  },
+  {
+   "tag": "c:rods/faultsteel",
+   "count": 2
+  },
+  {
+   "item": "ironstar:fault_processor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "stararmory:fault_weapon",
+  "count": 1
+ }
+}

@@ -295,7 +295,7 @@ The guide book, the Star Forge, cosmic armor and the quests:
 | `server/datapacks/` | Datapacks in the server's `datapacks` folder |
 | `server/kubejs/` | Scripts in the server's `kubejs` folder |
 | `server/config/` | Our own quest chapters, one for each of our mods, and the list of sections with ours in it, for the server's `config` folder (made by `tools/our_quests.py`) |
-| `mod/`, `vault-mod/`, `machines-mod/`, `ironstar-mod/`, `starhold-mod/`, `startouched-mod/`, `netfix-mod/` | Source of our own mods: Hollow Void, The Vault, Starwrought, IronStar Industries, Starhold, Star Touched and the server-only Join Fix |
+| `mod/`, `vault-mod/`, `machines-mod/`, `ironstar-mod/`, `starhold-mod/`, `startouched-mod/`, `armory-mod/`, `netfix-mod/` | Source of our own mods: Hollow Void, The Vault, Starwrought, IronStar Industries, Starhold, Star Touched, Star Armory (not released yet) and the server-only Join Fix |
 | `tools/` | Python scripts that build the datapacks and villager files |
 | `images/` | Previews of the villager workshops, outfits, spawn and menus |
 

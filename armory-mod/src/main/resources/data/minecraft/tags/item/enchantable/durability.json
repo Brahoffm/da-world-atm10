@@ -1,0 +1,14 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_bow",
+  "stararmory:tide_shield",
+  "stararmory:tide_mace",
+  "stararmory:belt_bow",
+  "stararmory:belt_shield",
+  "stararmory:belt_mace",
+  "stararmory:fault_bow",
+  "stararmory:fault_shield",
+  "stararmory:fault_mace"
+ ]
+}

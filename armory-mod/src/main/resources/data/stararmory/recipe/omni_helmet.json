@@ -1,0 +1,42 @@
+{
+ "type": "starwrought:forging",
+ "pattern": [
+  "VSKSV",
+  "SABCS",
+  "K O K",
+  "S D S",
+  "VSKSV"
+ ],
+ "key": {
+  "V": {
+   "item": "starwrought:void_alloy"
+  },
+  "S": {
+   "item": "starwrought:stellar_alloy"
+  },
+  "K": {
+   "item": "starwrought:star_core"
+  },
+  "A": {
+   "item": "stararmory:tide_helmet"
+  },
+  "B": {
+   "item": "stararmory:belt_helmet"
+  },
+  "C": {
+   "item": "stararmory:fault_helmet"
+  },
+  "O": {
+   "item": "starwrought:rift_essence"
+  },
+  "D": {
+   "item": "starwrought:voidwalker_crown"
+  }
+ },
+ "result": {
+  "id": "stararmory:omni_helmet",
+  "count": 1
+ },
+ "time": 2400,
+ "power": 833334
+}

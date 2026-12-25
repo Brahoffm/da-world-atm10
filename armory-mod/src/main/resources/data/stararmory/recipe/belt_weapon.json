@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/beltium",
+   "count": 8
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 6
+  },
+  {
+   "tag": "c:rods/beltium",
+   "count": 2
+  },
+  {
+   "item": "ironstar:core_processor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "stararmory:belt_weapon",
+  "count": 1
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/beltium",
+   "count": 8
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 4
+  },
+  {
+   "tag": "c:rods/beltium",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "stararmory:belt_mace",
+  "count": 1
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "stararmory:tide_mace",
+  "stararmory:belt_mace",
+  "stararmory:fault_mace",
+  "stararmory:omni_mace"
+ ]
+}

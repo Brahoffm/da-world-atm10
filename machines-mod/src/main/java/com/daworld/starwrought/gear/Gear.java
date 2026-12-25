@@ -59,13 +59,15 @@ public final class Gear {
         return new ArmorMaterial(Util.make(new EnumMap<>(ArmorItem.Type.class), m -> { m.put(ArmorItem.Type.BOOTS, 6); m.put(ArmorItem.Type.LEGGINGS, 10); m.put(ArmorItem.Type.CHESTPLATE, 12); m.put(ArmorItem.Type.HELMET, 6); m.put(ArmorItem.Type.BODY, 12); }),
                 30, SoundEvents.ARMOR_EQUIP_NETHERITE, () -> Ingredient.EMPTY, List.of(new ArmorMaterial.Layer(Starwrought.rl("cosmic"))), 6, .2f);
     }
+    /** a tool with no uses would break at its first hit; this mark keeps it whole */
+    private static Item.Properties whole(Item.Properties p) { return p.component(net.minecraft.core.component.DataComponents.UNBREAKABLE, new net.minecraft.world.item.component.Unbreakable(false)); }
     static void tips(Item i, List<Component> out, int n) { for (int k = 1; k <= n; k++) out.add(Component.translatable(i.getDescriptionId() + ".tip" + k).withStyle(ChatFormatting.GRAY)); }
     static boolean cosmicSet(LivingEntity e) { for (EquipmentSlot s : new EquipmentSlot[]{EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET}) if (!(e.getItemBySlot(s).getItem() instanceof Armor)) return false; return true; }
 
     /** Starfall Blade: right-click calls stars down on the monsters around you. It never hits players, pets or villagers. */
     public static final class Blade extends SwordItem {
         public static final float STAR = 60; public static final int REACH = 12, WAIT = 160;
-        public Blade(Properties p) { super(COSMIC, p.fireResistant().rarity(Rarity.EPIC).stacksTo(1).attributes(SwordItem.createAttributes(COSMIC, 19, -2.2f))); }
+        public Blade(Properties p) { super(COSMIC, whole(p).fireResistant().rarity(Rarity.EPIC).stacksTo(1).attributes(SwordItem.createAttributes(COSMIC, 19, -2.2f))); }
         @Override public InteractionResultHolder<ItemStack> use(Level l, Player p, InteractionHand h) {
             ItemStack s = p.getItemInHand(h);
             if (l instanceof ServerLevel sl) {
@@ -85,7 +87,7 @@ public final class Gear {
 
     /** Worldbreaker: pickaxe, axe, shovel and hoe in one. It clears 3 by 3; sneak to break a single block. */
     public static final class Breaker extends DiggerItem {
-        public Breaker(Properties p) { super(COSMIC, MINES, p.fireResistant().rarity(Rarity.EPIC).stacksTo(1).attributes(DiggerItem.createAttributes(COSMIC, 5, -2.8f))); }
+        public Breaker(Properties p) { super(COSMIC, MINES, whole(p).fireResistant().rarity(Rarity.EPIC).stacksTo(1).attributes(DiggerItem.createAttributes(COSMIC, 5, -2.8f))); }
         @Override public boolean canPerformAction(ItemStack s, ItemAbility a) { return ItemAbilities.DEFAULT_PICKAXE_ACTIONS.contains(a) || ItemAbilities.DEFAULT_AXE_ACTIONS.contains(a) || ItemAbilities.DEFAULT_SHOVEL_ACTIONS.contains(a) || ItemAbilities.DEFAULT_HOE_ACTIONS.contains(a); }
         private static boolean busy;
         @Override public boolean mineBlock(ItemStack s, Level l, BlockState st, BlockPos at, LivingEntity e) {
