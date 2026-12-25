@@ -1,0 +1,15 @@
+{
+	id: "7F7B39AD919557EF"
+	loot_size: 1
+	order_index: 222
+	rewards: [
+		{ count: 8, id: "7CB013158A4E7717", item: { count: 1, id: "naturesaura:gold_leaf" }, weight: 10.0f }
+		{ count: 8, id: "74D137C2FA1183AB", item: { count: 1, id: "naturesaura:gold_powder" }, weight: 10.0f }
+		{ count: 4, id: "13C8C4DD0FF22C0D", item: { count: 1, id: "naturesaura:infused_iron" }, weight: 10.0f }
+		{ count: 16, id: "11C09FF9FF41C6B7", item: { count: 1, id: "naturesaura:infused_stone" }, weight: 10.0f }
+		{ count: 1, id: "13569861B5007529", item: { count: 1, id: "naturesaura:token_joy" }, weight: 4.0f }
+		{ count: 2, id: "1E8DB9ABE245450C", item: { count: 1, id: "naturesaura:calling_spirit" }, weight: 4.0f }
+		{ count: 1, id: "18FB04E0BFF7F4A3", item: { count: 1, id: "naturesaura:sky_ingot" } }
+	]
+	use_title: true
+}

@@ -1,0 +1,14 @@
+{
+	id: "1971D40B1509738A"
+	loot_size: 1
+	order_index: 262
+	rewards: [
+		{ count: 16, id: "305BAECB86F685CE", item: { count: 1, id: "ars_nouveau:source_gem" } }
+		{ count: 32, id: "1D1BD68522164536", item: { count: 1, id: "irons_spellbooks:arcane_essence" } }
+		{ count: 16, id: "7376C8FCC47E7A87", item: { count: 1, id: "occultism:tallow" } }
+		{ count: 8, id: "30F0FDDFBEA4D9DD", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" } }
+		{ count: 16, id: "74F3EF0F4B5E6D63", item: { count: 1, id: "minecraft:experience_bottle" } }
+		{ count: 32, id: "38288C3461B78A8C", item: { count: 1, id: "minecraft:amethyst_shard" } }
+	]
+	use_title: true
+}

@@ -1,0 +1,18 @@
+{
+	id: "76B2D8FB6D7F95C4"
+	loot_size: 1
+	order_index: 243
+	rewards: [
+		{ count: 8, id: "785C31F44E8AE930", item: { count: 1, id: "farmersdelight:tomato" }, weight: 10.0f }
+		{ count: 8, id: "10FAF722DF9D8F47", item: { count: 1, id: "farmersdelight:onion" }, weight: 10.0f }
+		{ count: 8, id: "1BE8FB9C79D849D0", item: { count: 1, id: "farmersdelight:cabbage" }, weight: 10.0f }
+		{ count: 8, id: "1877BC5BF87ED527", item: { count: 1, id: "farmersdelight:rice" }, weight: 10.0f }
+		{ count: 4, id: "5BC021C04E9C130A", item: { count: 1, id: "farmersdelight:hamburger" }, weight: 10.0f }
+		{ count: 4, id: "1CEA3397F97B768B", item: { count: 1, id: "farmersdelight:canvas" }, weight: 10.0f }
+		{ count: 4, id: "7B7E16628E820A38", item: { count: 1, id: "farmersdelight:rich_soil" }, weight: 4.0f }
+		{ count: 2, id: "50406F832CAF2A24", item: { count: 1, id: "farmersdelight:pasta_with_meatballs" }, weight: 4.0f }
+		{ count: 2, id: "54EF84F8465BD5C6", item: { count: 1, id: "farmersdelight:apple_pie" }, weight: 4.0f }
+		{ count: 1, id: "141DAA4A30028AA7", item: { count: 1, id: "farmersdelight:roast_chicken_block" } }
+	]
+	use_title: true
+}

@@ -78,6 +78,7 @@
 			id: "7FD0105CCC529AB7"
 			rewards: [
 				{ id: "52F53BEC1049B48A", type: "xp", xp: 50 }
+				{ id: "7801F57171FE8C90", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -116,6 +117,7 @@
 			id: "7A2F9817E35EB716"
 			rewards: [
 				{ id: "37BFB4FC08B64A62", type: "xp", xp: 50 }
+				{ id: "1C46098C6910871C", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -191,6 +193,7 @@
 			rewards: [
 				{ count: 8, id: "7D9B01B73EC7E7B0", item: { count: 1, id: "naturesaura:gold_fiber" }, type: "item" }
 				{ id: "74CFCDC18A334A1C", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "791BBC86BE116280", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1AD18E42D9DFBC4A", item: { count: 1, id: "naturesaura:aura_detector" }, type: "item" }
@@ -289,6 +292,7 @@
 			id: "3B1137E8DC01F765"
 			rewards: [
 				{ id: "19F289C51E0E7CCB", type: "xp", xp: 100 }
+				{ id: "15BEDF51B9556A25", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -316,6 +320,7 @@
 			rewards: [
 				{ count: 1, id: "1E4BAB5BD2C13760", item: { count: 1, id: "naturesaura:token_joy" }, type: "item" }
 				{ id: "7DBA63928829B3E2", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "329674F197031F21", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3EBCA97356C77BE0", item: { count: 1, id: "naturesaura:field_creator" }, type: "item" }
@@ -378,6 +383,7 @@
 			id: "16617AAEF0363602"
 			rewards: [
 				{ id: "35EE9BB83C6C1F1A", type: "xp", xp: 100 }
+				{ id: "1AD05E822E4FDDD1", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -416,6 +422,7 @@
 			id: "7D6F78E1A797CDD3"
 			rewards: [
 				{ id: "7FF47CCAF7D87F4B", type: "xp", xp: 100 }
+				{ id: "3690CB7CCBF8DD26", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -466,6 +473,7 @@
 			id: "7A8FD14220FB2C6C"
 			rewards: [
 				{ id: "3EF02F4F8A7D08B8", type: "xp", xp: 100 }
+				{ id: "342AB071D7AD5497", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -493,6 +501,8 @@
 			rewards: [
 				{ count: 8, id: "3B405CB02FA36746", item: { count: 1, id: "naturesaura:infused_iron" }, type: "item" }
 				{ id: "5D1F8B957DE1EBAE", type: "xp", xp: 100 }
+				{ id: "5779896EC56DDFB0", table_id: 9185999282586867695L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5CF0450E58114E15", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -641,6 +651,7 @@
 			id: "58D7EC1311FF94F8"
 			rewards: [
 				{ id: "5E00EB675844B0AA", type: "xp", xp: 100 }
+				{ id: "57AEE15549C7FA59", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -691,6 +702,7 @@
 			id: "5532AE162B21A07C"
 			rewards: [
 				{ id: "7C9D433973146622", type: "xp", xp: 100 }
+				{ id: "38D1404C19D920DF", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -755,6 +767,7 @@
 			rewards: [
 				{ count: 16, id: "732BBBF43EAAEDD6", item: { count: 1, id: "naturesaura:gold_powder" }, type: "item" }
 				{ id: "1331EBFF803818DF", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "72F7BBEE722D00B9", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1813CDD6F2848493", item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:dimension_rail_overworld)item(naturesaura:dimension_rail_nether)item(naturesaura:dimension_rail_end))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -809,6 +822,7 @@
 			id: "10C7C471B3630B90"
 			rewards: [
 				{ id: "500DAF213B2F804E", type: "xp", xp: 100 }
+				{ id: "737DBD29873B6B7F", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -837,6 +851,7 @@
 			id: "1AB725A3F5EDBF56"
 			rewards: [
 				{ id: "36148EBAA592EB0B", type: "xp", xp: 100 }
+				{ id: "1BD8FF1E3348A973", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -983,6 +998,7 @@
 			id: "527FE8E9DC7A86FF"
 			rewards: [
 				{ id: "5C8B351B2D8FE0D9", type: "xp", xp: 100 }
+				{ id: "39A38D30F019137B", table_id: 9185999282586867695L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -998,6 +1014,7 @@
 			rewards: [
 				{ count: 16, id: "3F138358B3CB804C", item: { count: 1, id: "naturesaura:gold_powder" }, type: "item" }
 				{ id: "3DAF98F1FE5D852F", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7B73F8FCD8DDD172", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "347BDB4DAFA03C36", item: { count: 1, id: "naturesaura:pet_reviver" }, type: "item" }

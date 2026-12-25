@@ -41,6 +41,7 @@
 			id: "70313D26A95174D2"
 			rewards: [
 				{ id: "71AD09B6C9FCA6EC", type: "xp", xp: 100 }
+				{ id: "7379D7DDB7301153", table_id: 9105029827510325716L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -55,6 +56,7 @@
 			id: "53A9656B8845B62F"
 			rewards: [
 				{ id: "525286A7BABB5684", type: "xp", xp: 100 }
+				{ id: "737343D4DAC4B868", table_id: 9105029827510325716L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -178,6 +180,7 @@
 			rewards: [
 				{ count: 8, id: "145B2D3371BF87BE", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item" }
 				{ id: "30FD317B167FE6E2", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1A7945B8925ACED7", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7043757F6C27C379", item: { count: 1, id: "forbidden_arcanus:utrem_jar" }, type: "item" }
@@ -190,6 +193,7 @@
 			id: "1A0B405739A7C09D"
 			rewards: [
 				{ id: "5877C6F8F50D564A", type: "xp", xp: 250 }
+				{ id: "53311762E1CA4FB6", table_id: 9105029827510325716L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -241,6 +245,7 @@
 			id: "3EB046DE2C2313EE"
 			rewards: [
 				{ id: "5D1EB03BAB5F0385", type: "xp", xp: 250 }
+				{ id: "7466126F4594FA92", table_id: 9105029827510325716L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -293,6 +298,7 @@
 			rewards: [
 				{ count: 2, id: "148CB2CCF61E12C8", item: { count: 1, id: "forbidden_arcanus:obsidiansteel_ingot" }, type: "item" }
 				{ id: "79CCAB0167D114F7", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "715A2DA151705370", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "759EC799819774F3", item: { components: { "ftbfiltersystem:filter": "or(item(forbidden_arcanus:iron_blacksmith_gavel)item(forbidden_arcanus:golden_blacksmith_gavel)item(forbidden_arcanus:diamond_blacksmith_gavel)item(forbidden_arcanus:netherite_blacksmith_gavel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -367,6 +373,7 @@
 			id: "1C7683D2503AFD86"
 			rewards: [
 				{ id: "167397D731FD4094", type: "xp", xp: 500 }
+				{ id: "7A4031FE3242CF5E", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -393,6 +400,7 @@
 			id: "799F110C4574DC6D"
 			rewards: [
 				{ id: "3D7F06E37BF01C32", type: "xp", xp: 500 }
+				{ id: "74368FFA37FF1D87", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -445,6 +453,7 @@
 			rewards: [
 				{ count: 2, id: "5A8A076CD6077959", item: { count: 1, id: "forbidden_arcanus:aureal_bottle" }, type: "item" }
 				{ id: "1CD1E27FFDE808BA", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "16DE9329C00304CA", table_id: 3990891388480168267L, type: "choice" }
 			]
 			tasks: [
 				{ id: "505FC7E1A55EAB77", item: { count: 1, id: "forbidden_arcanus:ferrognetic_mixture" }, type: "item" }
@@ -458,6 +467,7 @@
 			id: "7FFB90DA4B02D01E"
 			rewards: [
 				{ id: "35D8960187C39671", type: "xp", xp: 500 }
+				{ id: "75F6F0DBD879F787", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -547,6 +557,7 @@
 			id: "7F19D3E5B443EA62"
 			rewards: [
 				{ id: "76A571884D9D0C00", type: "xp", xp: 500 }
+				{ id: "5A4F015E8B330635", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -562,6 +573,7 @@
 			rewards: [
 				{ count: 8, id: "5678D4598177308E", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }, type: "item" }
 				{ id: "3B892E7C96C7379A", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "54986C2C120780D1", table_id: 3990891388480168267L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3ACD95A717BB8D60", item: { count: 1, id: "forbidden_arcanus:bat_soup" }, type: "item" }

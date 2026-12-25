@@ -42,6 +42,7 @@
 			id: "54FA0408D1C47242"
 			rewards: [
 				{ id: "5B79B3ED41BC9A81", type: "xp", xp: 50 }
+				{ id: "56BDBC7CE5CB3CE4", table_id: 2143649419024372377L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -155,6 +156,7 @@
 			id: "5EA87C234CCF90DA"
 			rewards: [
 				{ id: "3B0DCAF81BA43DC6", type: "xp", xp: 50 }
+				{ id: "71C93BCF05760C7B", table_id: 2143649419024372377L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -181,6 +183,7 @@
 			id: "13FE62D40DA51AD0"
 			rewards: [
 				{ id: "1639F257534D0925", type: "xp", xp: 50 }
+				{ id: "57DC0F788338B678", table_id: 2143649419024372377L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -196,6 +199,7 @@
 			rewards: [
 				{ count: 8, id: "7EDD1E0C7268578F", item: { count: 1, id: "ad_astra:iron_plate" }, type: "item" }
 				{ id: "7E9DC7E03DD38389", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5E5E71E3C2F84DB7", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1D3F1FC423DAED88", item: { count: 1, id: "ad_astra:gas_tank" }, type: "item" }
@@ -208,6 +212,7 @@
 			id: "1219FB0EB6064CF8"
 			rewards: [
 				{ id: "75B33D42B5523F22", type: "xp", xp: 100 }
+				{ id: "342DB607D67A1AFF", table_id: 2143649419024372377L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -307,6 +312,7 @@
 			id: "3F61A75DB282AB82"
 			rewards: [
 				{ id: "1172CDB2ADAA6BA9", type: "xp", xp: 100 }
+				{ id: "7A3F4831D2FD4650", table_id: 2143649419024372377L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -321,6 +327,7 @@
 			id: "10208910ACCF95F5"
 			rewards: [
 				{ id: "3554CF5B3F304430", type: "xp", xp: 100 }
+				{ id: "3EF2912106C0CBF1", table_id: 2143649419024372377L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -348,6 +355,7 @@
 			rewards: [
 				{ count: 8, id: "1BD13FA482E19992", item: { count: 1, id: "ad_astra:steel_plate" }, type: "item" }
 				{ id: "74DDEB972C3E29D6", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "37392D2014E014AF", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5B10DCF0D5057116", item: { count: 1, id: "ad_astra:ti_69" }, type: "item" }
@@ -398,6 +406,7 @@
 			id: "15241CA518B214CF"
 			rewards: [
 				{ id: "75E66C0C662ED2DF", type: "xp", xp: 250 }
+				{ id: "1B0558F4FA9F77D4", table_id: 2143649419024372377L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -486,6 +495,8 @@
 			rewards: [
 				{ count: 4, id: "3D1BFBA767A0141B", item: { count: 1, id: "ad_astra:desh_ingot" }, type: "item" }
 				{ id: "3A7B402ADB1E407A", type: "xp", xp: 250 }
+				{ id: "72BBB6B275370127", table_id: 2143649419024372377L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3E8A4C30748AE535", table_id: 3514885882892861150L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -514,6 +525,7 @@
 			id: "75F6AF26BDF71F79"
 			rewards: [
 				{ id: "3578DD47AFA7278C", type: "xp", xp: 500 }
+				{ id: "5AEDD63D79FFA66F", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -565,6 +577,7 @@
 			id: "72EF5A9CF283C2EA"
 			rewards: [
 				{ id: "1FA93E3729C5D3C3", type: "xp", xp: 500 }
+				{ id: "5B4BD4FE63580E59", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -591,6 +604,7 @@
 			id: "74893AA912271EFB"
 			rewards: [
 				{ id: "3C33DC73EC0985CB", type: "xp", xp: 500 }
+				{ id: "5FEFBE089CBB5E2F", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -605,6 +619,7 @@
 			id: "5B8F13C6B9D81AD9"
 			rewards: [
 				{ id: "74F07A21E7A1894A", type: "xp", xp: 500 }
+				{ id: "34EE7D1706FF403B", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -656,6 +671,7 @@
 			id: "7776675E79612ECE"
 			rewards: [
 				{ id: "391EAFFF209FBAC7", type: "xp", xp: 500 }
+				{ id: "742DE6326521435C", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -671,6 +687,8 @@
 			rewards: [
 				{ count: 4, id: "7A393D8CE814DFDF", item: { count: 1, id: "ad_astra:ostrum_ingot" }, type: "item" }
 				{ id: "1263321FBE6C3DEB", type: "xp", xp: 500 }
+				{ id: "34B98AE1D657E311", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1033DEC5FCFD8B32", table_id: 4256499062802430748L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

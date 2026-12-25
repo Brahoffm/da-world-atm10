@@ -54,6 +54,7 @@
 			id: "74E584F0DA1B9584"
 			rewards: [
 				{ id: "3CA4DF94106B6A67", type: "xp", xp: 50 }
+				{ id: "154E6A5C6381A026", table_id: 6141919936058752979L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -104,6 +105,7 @@
 			id: "5B1E2F5FB9097834"
 			rewards: [
 				{ id: "12A67BD9746CA3A9", type: "xp", xp: 50 }
+				{ id: "3070EE4B15FB100F", table_id: 6141919936058752979L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -154,6 +156,7 @@
 			id: "79B48D703A610486"
 			rewards: [
 				{ id: "397EA91BC1F752F9", type: "xp", xp: 50 }
+				{ id: "5B5A1F0A1DDDC0BC", table_id: 6141919936058752979L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -168,6 +171,7 @@
 			id: "1EB779E5AB3228E7"
 			rewards: [
 				{ id: "596905115FD4C88E", type: "xp", xp: 50 }
+				{ id: "3AD25F246E17FBBC", table_id: 6141919936058752979L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -195,6 +199,8 @@
 			rewards: [
 				{ count: 4, id: "58F956EA5061969B", item: { count: 1, id: "astralsorcery:aquamarine" }, type: "item" }
 				{ id: "34222DFEFB1B20F9", type: "xp", xp: 50 }
+				{ id: "5C16657C976BF4A6", table_id: 6141919936058752979L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3D8844875D24B164", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -309,6 +315,8 @@
 			rewards: [
 				{ count: 4, id: "7EF476237CD937C7", item: { count: 1, id: "astralsorcery:parchment" }, type: "item" }
 				{ id: "3F509187A8293FF1", type: "xp", xp: 100 }
+				{ id: "3467223A0F1D1DE9", table_id: 6141919936058752979L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5BE49CCFC4578A10", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

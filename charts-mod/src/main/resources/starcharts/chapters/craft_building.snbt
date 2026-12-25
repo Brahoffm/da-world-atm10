@@ -241,6 +241,7 @@
 			rewards: [
 				{ count: 8, id: "131CFEEE75F79021", item: { count: 1, id: "minecraft:white_dye" }, type: "item" }
 				{ id: "3AC7FC2EAB919CB6", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "34550B2F0D3EC519", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "718979C4653FEFE5", item: { components: { "ftbfiltersystem:filter": "or(item(dyenamics:amber_dye)item(dyenamics:peach_dye)item(dyenamics:mint_dye)item(dyenamics:navy_dye)item(dyenamics:lavender_dye)item(dyenamics:honey_dye)item(dyenamics:rose_dye)item(dyenamics:wine_dye))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -280,6 +281,7 @@
 			id: "7BD3A0AD8D503414"
 			rewards: [
 				{ id: "1ED8A752736743AB", type: "xp", xp: 50 }
+				{ id: "30CEFDC13FE267CB", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -367,6 +369,7 @@
 			rewards: [
 				{ count: 1, id: "3EBE611C7E007EA8", item: { count: 1, id: "rechiseled:chisel" }, type: "item" }
 				{ id: "3125564C8204F690", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "3B7D21E711DC17D7", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "12A8B616C92288FC", item: { count: 1, id: "minecraft:stonecutter" }, type: "item" }
@@ -394,6 +397,7 @@
 			id: "1F8FE94C12E02973"
 			rewards: [
 				{ id: "7B223C8D79460067", type: "xp", xp: 50 }
+				{ id: "3C265CFDF2EE5F46", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -470,6 +474,7 @@
 			rewards: [
 				{ count: 32, id: "79D33D4E45CEAF39", item: { count: 1, id: "framedblocks:framed_cube" }, type: "item" }
 				{ id: "7102B96290BC9DE7", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "79921F1A6C385862", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "186279D5F06D3E27", item: { count: 1, id: "domum_ornamentum:architectscutter" }, type: "item" }
@@ -523,6 +528,7 @@
 			id: "7F014CA109199053"
 			rewards: [
 				{ id: "13D9A1C1B8B46374", type: "xp", xp: 50 }
+				{ id: "3F5FF7C39536062D", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -565,6 +571,7 @@
 			rewards: [
 				{ count: 64, id: "748F513D8A8E8C99", item: { count: 1, id: "minecraft:oak_planks" }, type: "item" }
 				{ id: "57501DF241BCF422", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "73422D9458785331", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5B5D52A786E524EF", item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:oak_log_parapet)item(mcwwindows:spruce_log_parapet)item(mcwwindows:birch_log_parapet)item(mcwwindows:dark_oak_log_parapet)item(mcwwindows:cherry_log_parapet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -606,6 +613,7 @@
 			id: "532349E079CFCE74"
 			rewards: [
 				{ id: "5160F939BB533FC7", type: "xp", xp: 50 }
+				{ id: "7FB70D6B198C46A9", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -660,6 +668,7 @@
 			id: "71AE27C8EC0C1062"
 			rewards: [
 				{ id: "317D989D7B2E6282", type: "xp", xp: 50 }
+				{ id: "1A096E091407C2BF", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -676,6 +685,7 @@
 			rewards: [
 				{ count: 8, id: "39F61B3A01757A52", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }
 				{ id: "709FE4FC530A37E9", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7202BC8A65432A8D", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ count: 8L, id: "58482464496F59F8", item: { components: { "ftbfiltersystem:filter": "or(item(mcwbridges:rope_oak_bridge)item(mcwbridges:rope_spruce_bridge)item(mcwbridges:rope_birch_bridge)item(mcwbridges:rope_dark_oak_bridge)item(mcwbridges:rope_cherry_bridge)item(mcwbridges:iron_bridge)item(mcwbridges:brick_bridge))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -716,6 +726,7 @@
 			id: "72CABEC93ED7982B"
 			rewards: [
 				{ id: "76BC6B96B03F3F0D", type: "xp", xp: 50 }
+				{ id: "1551145C9599EE6F", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -768,6 +779,7 @@
 			id: "3CA10C403607398E"
 			rewards: [
 				{ id: "31A0E21601FB43FC", type: "xp", xp: 50 }
+				{ id: "70D249C40A64D6F6", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -810,6 +822,7 @@
 			rewards: [
 				{ count: 16, id: "3E7F1F616224DE09", item: { count: 1, id: "minecraft:glowstone" }, type: "item" }
 				{ id: "590C718AF15BA8F8", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "373998FF88FE3743", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "30DEAF264BA21D47", item: { components: { "ftbfiltersystem:filter": "or(item(xycraft_world:lamp_cube_white)item(xycraft_world:lamp_flush_white)item(xycraft_world:lamp_pillar_white)item(xycraft_world:lamp_lantern_white))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -838,6 +851,7 @@
 			id: "3EA9C802F27F184D"
 			rewards: [
 				{ id: "5C31604D484AB0C7", type: "xp", xp: 50 }
+				{ id: "12AB44383DE65120", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -890,6 +904,7 @@
 			rewards: [
 				{ count: 64, id: "7D3663C3D6F8D4AB", item: { count: 1, id: "minecraft:glass" }, type: "item" }
 				{ id: "359DC7499C5B85E2", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "75718AF0F88852B3", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1D1C0B0CBC5F2753", item: { components: { "ftbfiltersystem:filter": "or(item(mekanism:structural_glass)item(mekanismgenerators:reactor_glass)item(bigreactors:basic_reactorglass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -917,6 +932,7 @@
 			id: "5786C97DEBE9FF65"
 			rewards: [
 				{ id: "717A25F534A03EBB", type: "xp", xp: 50 }
+				{ id: "341318C541FE813C", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -959,6 +975,7 @@
 			rewards: [
 				{ count: 32, id: "39519FA08DFC9CC2", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "555F3FFABE5E908A", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "36C6E5CE971F7D94", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ count: 8L, id: "182B5DB594E5A677", item: { components: { "ftbfiltersystem:filter": "or(item(biomeswevegone:dacite)item(regions_unexplored:argillite)item(regions_unexplored:chalk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -997,6 +1014,7 @@
 			id: "3F5E608F5E6759FF"
 			rewards: [
 				{ id: "3FAE0C03393670F4", type: "xp", xp: 100 }
+				{ id: "3DDB78A0F008A18A", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1061,6 +1079,7 @@
 			rewards: [
 				{ count: 32, id: "1EFA256232B298E3", item: { count: 1, id: "buildinggadgets2:construction_paste" }, type: "item" }
 				{ id: "7ABA76E37E3B45C3", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5DA3728D21EE64AD", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ count: 16L, id: "71D2ACB3E3F17B33", item: { count: 1, id: "minecraft:scaffolding" }, type: "item" }
@@ -1102,6 +1121,7 @@
 			id: "168A208BC727BC77"
 			rewards: [
 				{ id: "1465AC521FB67E76", type: "xp", xp: 50 }
+				{ id: "5D044A18B917E3FF", table_id: 8871337952871718016L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1170,6 +1190,8 @@
 			rewards: [
 				{ count: 16, id: "5B7BC80C4651F617", item: { count: 1, id: "minecraft:white_wool" }, type: "item" }
 				{ id: "3D483B20D9BB7C0D", type: "xp", xp: 50 }
+				{ id: "163C233E5625BAA5", table_id: 8871337952871718016L, type: "random" }
+				{ exclude_from_claim_all: true, id: "144AC1CA2AA6FA85", table_id: 1625716714181641501L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

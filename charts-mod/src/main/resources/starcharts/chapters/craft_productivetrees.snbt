@@ -42,6 +42,7 @@
 			rewards: [
 				{ count: 16, id: "3A59980377CB7EE0", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "5D2BD3217790D962", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5F190438FC3ABAD4", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1325601B12A2D108", item: { count: 1, id: "productivetrees:upgrade_pollen_sieve" }, type: "item" }
@@ -68,6 +69,7 @@
 			id: "16C9E30DC7A8D71B"
 			rewards: [
 				{ id: "138DCE5FC151BA94", type: "xp", xp: 100 }
+				{ id: "3FBA5097EC3958B7", table_id: 3843068561582707052L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -82,6 +84,7 @@
 			id: "7314123A4D8F5102"
 			rewards: [
 				{ id: "3247CB7A81EBC87B", type: "xp", xp: 100 }
+				{ id: "54D4754C924738CD", table_id: 3843068561582707052L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -98,6 +101,7 @@
 			rewards: [
 				{ count: 16, id: "1D804087D7BF47AC", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "7B53392518B1C91D", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7FB1BC9A76E6A3FF", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "37A41D018A3EDB42", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:sawdust)item_tag(c:dusts/wood))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -453,6 +457,7 @@
 			rewards: [
 				{ count: 8, id: "146E290CC28C20DC", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "547DB51B02E6CA04", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "360ABAA2CBC2414E", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7242435D39B002BC", item: { count: 1, id: "productivetrees:padauk_sapling" }, type: "item" }
@@ -564,6 +569,7 @@
 			rewards: [
 				{ count: 8, id: "170B9B36EC9E1FA6", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "79C760C963083A9A", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5D234DD8BB34F06D", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1E812695B194A569", item: { count: 1, id: "productivetrees:copper_beech_sapling" }, type: "item" }
@@ -651,6 +657,7 @@
 			rewards: [
 				{ count: 8, id: "1BCB9AB5E345E3CF", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "72198FBA46AFA6F5", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5C6EE5D697BF8B09", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5A2AD02347EEFCF2", item: { count: 1, id: "productivetrees:yew_sapling" }, type: "item" }
@@ -750,6 +757,7 @@
 			rewards: [
 				{ count: 8, id: "7BE51AD4E41045C8", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "1286241D9E7ABD08", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "51E4EB2B95F69734", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "547E33A497D24EE3", item: { count: 1, id: "productivetrees:cashew_sapling" }, type: "item" }
@@ -763,6 +771,7 @@
 			rewards: [
 				{ count: 8, id: "34929F727A4BFE64", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "19C02F6A9525EB46", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7596C9684D6F66A6", table_id: 2218454827009995198L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -852,6 +861,7 @@
 			rewards: [
 				{ count: 8, id: "58971CD5D7FD27FE", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "5833FE513877FC52", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1094FEC9571E3243", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5B02658300FE7F8F", item: { count: 1, id: "productivetrees:cultivated_pear_sapling" }, type: "item" }
@@ -963,6 +973,7 @@
 			rewards: [
 				{ count: 8, id: "1B7FFE14789F4BFC", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "7CA4381F92B9F8A8", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3E3E56BF44215AE8", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3338C3E528B45419", item: { count: 1, id: "productivetrees:brown_amber_sapling" }, type: "item" }
@@ -1050,6 +1061,7 @@
 			rewards: [
 				{ count: 8, id: "78780BF75695F12F", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "3AC8ED68F6930BC3", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7B182BA5B28E9868", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5169287D3D1FBA94", item: { count: 1, id: "productivetrees:night_fuchsia_sapling" }, type: "item" }
@@ -1341,6 +1353,7 @@
 			rewards: [
 				{ count: 8, id: "532BE72E1FF48778", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "103976DD5AA8321C", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "34D089F69DC52E8F", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1AA5048E0CD6344C", item: { count: 1, id: "productivetrees:finger_lime_sapling" }, type: "item" }
@@ -1560,6 +1573,7 @@
 			rewards: [
 				{ count: 8, id: "1F520D631E41FF34", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "53862766383091DB", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "70D74D75E79CE386", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7D7C76EB4C8C9D24", item: { count: 1, id: "productivetrees:olive_sapling" }, type: "item" }
@@ -1779,6 +1793,7 @@
 			rewards: [
 				{ count: 8, id: "7E5451647001BC8A", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "7297989950640E6E", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3CE9EB249B7CBCA9", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5BB3B54EF2DD4F6F", item: { count: 1, id: "productivetrees:red_banana_sapling" }, type: "item" }
@@ -2094,6 +2109,7 @@
 			rewards: [
 				{ count: 8, id: "5C428DC8958A590C", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "3B264FF16F1C578F", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7324037DBF30F40F", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "17DE7A549CDCB44F", item: { count: 1, id: "productivetrees:moonlight_magic_crepe_myrtle_sapling" }, type: "item" }
@@ -2220,6 +2236,7 @@
 			rewards: [
 				{ count: 16, id: "17186A2D9AE3C5CB", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "1983091B68C5916B", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "50B25D18FCC1838D", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "781E2DAEA83482C1", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:fustic)item(productivetrees:haematoxylin))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

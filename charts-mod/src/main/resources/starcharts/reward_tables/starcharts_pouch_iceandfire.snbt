@@ -1,0 +1,15 @@
+{
+	id: "5196EA15BA1C3E70"
+	loot_size: 1
+	order_index: 244
+	rewards: [
+		{ count: 2, id: "1C6232C887AD6F48", item: { count: 1, id: "iceandfire:manuscript" }, weight: 10.0f }
+		{ count: 4, id: "7BCEBBA5991C3835", item: { count: 1, id: "iceandfire:dragonbone" }, weight: 10.0f }
+		{ count: 4, id: "32423EDB3F030488", item: { count: 1, id: "iceandfire:dragon_meal" }, weight: 10.0f }
+		{ count: 32, id: "1D5AD7C1163B9994", item: { count: 1, id: "minecraft:arrow" }, weight: 10.0f }
+		{ count: 2, id: "794E693A4DA6E65E", item: { count: 1, id: "iceandfire:pixie_dust" }, weight: 4.0f }
+		{ count: 2, id: "76C954B12B1676B4", item: { count: 1, id: "iceandfire:dread_shard" }, weight: 4.0f }
+		{ count: 2, id: "30F79EF73A46D31A", item: { count: 1, id: "iceandfire:amphithere_feather" } }
+	]
+	use_title: true
+}

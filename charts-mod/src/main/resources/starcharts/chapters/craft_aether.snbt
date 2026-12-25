@@ -92,6 +92,7 @@
 			id: "30E9A5FC10DA305F"
 			rewards: [
 				{ id: "1722A7189B53FF2C", type: "xp", xp: 50 }
+				{ id: "3FAD4F97F4ABC5A0", table_id: 4519104313399866147L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -132,6 +133,7 @@
 			id: "78F0C78A5BB30C8E"
 			rewards: [
 				{ id: "1F58031C0BEE9076", type: "xp", xp: 50 }
+				{ id: "3A32B34738B5BCC5", table_id: 4519104313399866147L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -158,6 +160,7 @@
 			id: "5B091BE6DB482E34"
 			rewards: [
 				{ id: "7FC4A6A3AA9C5D46", type: "xp", xp: 50 }
+				{ id: "3B0ACAEA2D0B9201", table_id: 4519104313399866147L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -186,6 +189,7 @@
 			id: "1743BFDA4E405447"
 			rewards: [
 				{ id: "51CA82E349A169FA", type: "xp", xp: 50 }
+				{ id: "71B7DF5320807B93", table_id: 4519104313399866147L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -213,6 +217,7 @@
 			rewards: [
 				{ count: 2, id: "5215367F1E27D9AB", item: { count: 1, id: "aether:healing_stone" }, type: "item" }
 				{ id: "5CFA8D4EDACAA0D6", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "33129A008A54A550", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "131BE96646226C6F", item: { count: 1, id: "aether:incubator" }, type: "item" }
@@ -241,6 +246,7 @@
 			id: "72402300A96B59D5"
 			rewards: [
 				{ id: "790D688B616B625D", type: "xp", xp: 100 }
+				{ id: "528EB25A9D8CA9B8", table_id: 4519104313399866147L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -341,6 +347,7 @@
 			rewards: [
 				{ count: 1, id: "35C7E79E7D83FA60", item: { count: 1, id: "aether:golden_parachute" }, type: "item" }
 				{ id: "59ED6405F4BF5EA2", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3EBFF917F8D88FC7", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1D83C44FDEFA172B", item: { count: 1, id: "aether:quicksoil" }, type: "item" }
@@ -354,6 +361,7 @@
 			id: "3FADAE719409EEA1"
 			rewards: [
 				{ id: "17E939A797244793", type: "xp", xp: 250 }
+				{ id: "7EFF38EF712AFFAC", table_id: 4519104313399866147L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -393,6 +401,7 @@
 			id: "72EE502478396A41"
 			rewards: [
 				{ id: "1D654283D761C1CD", type: "xp", xp: 250 }
+				{ id: "1785DE09875A8AF5", table_id: 4519104313399866147L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -420,6 +429,7 @@
 			id: "58F3C0389B6762C8"
 			rewards: [
 				{ id: "5343C34F72A44C80", type: "xp", xp: 250 }
+				{ id: "56D239506D864E26", table_id: 4519104313399866147L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -448,6 +458,8 @@
 			rewards: [
 				{ count: 1, id: "79670D7DC69327C7", item: { count: 1, id: "aether:silver_dungeon_key" }, type: "item" }
 				{ id: "76A94F9FB5654011", type: "xp", xp: 250 }
+				{ id: "1AE84EF9E2280E34", table_id: 4519104313399866147L, type: "random" }
+				{ exclude_from_claim_all: true, id: "15812405824A99F2", table_id: 3514885882892861150L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

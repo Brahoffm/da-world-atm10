@@ -1,0 +1,14 @@
+{
+	id: "3B121F58811F3B1C"
+	loot_size: 1
+	order_index: 270
+	rewards: [
+		{ count: 1, id: "7EF57B41FB3CE61B", item: { count: 1, id: "minecraft:totem_of_undying" } }
+		{ count: 2, id: "3B0225C7788A79EF", item: { count: 1, id: "minecraft:netherite_ingot" } }
+		{ count: 4, id: "119C6D7E909BE545", item: { count: 1, id: "minecraft:shulker_shell" } }
+		{ count: 1, id: "742E8BA114993CC4", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
+		{ count: 64, id: "3FB5E5BB2EDFD7E6", item: { count: 1, id: "minecraft:experience_bottle" } }
+		{ count: 16, id: "199046DBD8ECE4B6", item: { count: 1, id: "minecraft:diamond" } }
+	]
+	use_title: true
+}

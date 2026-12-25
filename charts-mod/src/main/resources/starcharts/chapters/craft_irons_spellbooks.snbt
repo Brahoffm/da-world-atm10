@@ -66,6 +66,7 @@
 			id: "3C1CA3ACA841DC4D"
 			rewards: [
 				{ id: "72424C49EF5B9AFF", type: "xp", xp: 50 }
+				{ id: "326EDC8DD395D93B", table_id: 6219115007325733786L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -81,6 +82,7 @@
 			id: "1F933A3618F205BC"
 			rewards: [
 				{ id: "7A0083B54F5E6023", type: "xp", xp: 50 }
+				{ id: "76D19BFF00DEF556", table_id: 6219115007325733786L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -97,6 +99,7 @@
 			rewards: [
 				{ count: 8, id: "1C901676792AFC73", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }
 				{ id: "3397993CF2F06245", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7977C8869E3C6373", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "73A65B10DC9C4FAB", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:druidic_spell_book)item(irons_spellbooks:ice_spell_book)item(irons_spellbooks:villager_spell_book)item(irons_spellbooks:rotten_spell_book)item(irons_spellbooks:blaze_spell_book)item(irons_spellbooks:cursed_doll_spell_book))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -171,6 +174,7 @@
 			id: "56CD9EC620B2DDE5"
 			rewards: [
 				{ id: "743BA25BF8B21EE7", type: "xp", xp: 100 }
+				{ id: "58FC39A0EA3BBB4B", table_id: 6219115007325733786L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -197,6 +201,7 @@
 			id: "124E0CFB4F9BB9F2"
 			rewards: [
 				{ id: "145326C05FBFE022", type: "xp", xp: 100 }
+				{ id: "58AACA2A89FD7057", table_id: 6219115007325733786L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -239,6 +244,8 @@
 			rewards: [
 				{ count: 4, id: "36D695D54A268C0A", item: { count: 1, id: "irons_spellbooks:common_ink" }, type: "item" }
 				{ id: "597CEDC5BAE36684", type: "xp", xp: 100 }
+				{ id: "1063936A9A9229CF", table_id: 6219115007325733786L, type: "random" }
+				{ exclude_from_claim_all: true, id: "79118BE79BD6E297", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -267,6 +274,7 @@
 			id: "5241B1BC941C515F"
 			rewards: [
 				{ id: "3D6AF0411A182EB1", type: "xp", xp: 100 }
+				{ id: "1D031D68B23272FA", table_id: 6219115007325733786L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -306,6 +314,7 @@
 			id: "79E9055C634282B9"
 			rewards: [
 				{ id: "3736F90D78548570", type: "xp", xp: 100 }
+				{ id: "38F89CB05CE6CE18", table_id: 6219115007325733786L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -346,6 +355,7 @@
 			rewards: [
 				{ count: 2, id: "72316F85D289E4A2", item: { count: 1, id: "irons_spellbooks:arcane_ingot" }, type: "item" }
 				{ id: "784D2A3E9D826823", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7790D4B795BFE892", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "14C295AE304FD875", item: { count: 1, id: "irons_spellbooks:lesser_spell_slot_upgrade" }, type: "item" }
@@ -491,6 +501,8 @@
 			rewards: [
 				{ count: 4, id: "53C3295377037490", item: { count: 1, id: "irons_spellbooks:magic_cloth" }, type: "item" }
 				{ id: "1D55C8B87B4C127D", type: "xp", xp: 100 }
+				{ id: "3987C1DDD84FF3FB", table_id: 6219115007325733786L, type: "random" }
+				{ exclude_from_claim_all: true, id: "77D8CE99392CF9E8", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -545,6 +557,7 @@
 			id: "13CE5A1F55D50D2D"
 			rewards: [
 				{ id: "177C568BC82120D0", type: "xp", xp: 100 }
+				{ id: "3AFCD92115113A11", table_id: 6219115007325733786L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -636,6 +649,7 @@
 			rewards: [
 				{ count: 2, id: "5ECA495BAE56E48E", item: { count: 1, id: "irons_spellbooks:mithril_scrap" }, type: "item" }
 				{ id: "5AB5510761840516", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7875ED2DBC229581", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "76E77E353E12F0A4", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:conjurers_talisman)item(irons_spellbooks:greater_conjurers_talisman))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -699,6 +713,8 @@
 			rewards: [
 				{ count: 32, id: "3C0931AF9C7F8B03", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }
 				{ id: "7EBCCD732DE14D7D", type: "xp", xp: 250 }
+				{ id: "1D2CBAEA0EE128A5", table_id: 6219115007325733786L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5BE149CA413048B4", table_id: 1841029246826828679L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

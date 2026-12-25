@@ -1,0 +1,15 @@
+{
+	id: "3EB7156E07227323"
+	loot_size: 1
+	order_index: 225
+	rewards: [
+		{ count: 16, id: "70FFF955C2E2E721", item: { count: 1, id: "aether:ambrosium_shard" }, weight: 10.0f }
+		{ count: 4, id: "1594FB78BF67FB51", item: { count: 1, id: "aether:zanite_gemstone" }, weight: 10.0f }
+		{ count: 8, id: "75E440EA46DE78B0", item: { count: 1, id: "aether:golden_amber" }, weight: 10.0f }
+		{ count: 1, id: "309FD24A3345C408", item: { count: 1, id: "aether:healing_stone" }, weight: 10.0f }
+		{ count: 1, id: "7117B28634215835", item: { count: 1, id: "aether:enchanted_gravitite" }, weight: 4.0f }
+		{ count: 1, id: "550D887D5321F6D4", item: { count: 1, id: "aether:golden_parachute" }, weight: 4.0f }
+		{ count: 1, id: "7BE47B44BCA86286", item: { count: 1, id: "aether:life_shard" } }
+	]
+	use_title: true
+}

@@ -78,6 +78,7 @@
 			id: "5266CBECFB846685"
 			rewards: [
 				{ id: "106EAC1A7D52CB4D", type: "xp", xp: 100 }
+				{ id: "3C8B190E82DD8306", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -93,6 +94,7 @@
 			rewards: [
 				{ count: 2, id: "5EB904DB56E28788", item: { count: 1, id: "auroral:hot_cocoa" }, type: "item" }
 				{ id: "5BD39A19C36634F7", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "518B165BD8A11A4D", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "34F164AE0127C93E", item: { count: 1, id: "auroral:aurora_ender_shard" }, type: "item" }
@@ -119,6 +121,7 @@
 			id: "157DFE4B8E39DD08"
 			rewards: [
 				{ id: "52BC61A4F25FE55A", type: "xp", xp: 250 }
+				{ id: "7CA7175C84EB901C", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -172,6 +175,8 @@
 			rewards: [
 				{ count: 2, id: "3B08CF09014DCC26", item: { count: 1, id: "auroral:shimmerweave_fabric" }, type: "item" }
 				{ id: "58E15B4D39D17B48", type: "xp", xp: 250 }
+				{ id: "5CE0740A12BBC5C0", table_id: 6136414267351957955L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3E66252CCF4C3DC1", table_id: 3514885882892861150L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

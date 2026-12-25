@@ -89,6 +89,7 @@
 			id: "53D29737AF7F4D3A"
 			rewards: [
 				{ id: "70908A356285248C", type: "xp", xp: 100 }
+				{ id: "51D4647820EFAEF8", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -141,6 +142,7 @@
 			rewards: [
 				{ count: 8, id: "34772083E5D3E75E", item: { count: 1, id: "xycraft_machines:resin_ball" }, type: "item" }
 				{ id: "3170BAA7C3414087", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5F7F9867580451DD", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3C789D529BBDD4E8", item: { count: 1, id: "xycraft_machines:ignition_plate" }, type: "item" }
@@ -167,6 +169,7 @@
 			id: "705937F97B54E61A"
 			rewards: [
 				{ id: "5B24598C51354ADA", type: "xp", xp: 100 }
+				{ id: "3E5BC1799824C71E", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -205,6 +208,7 @@
 			id: "7235ADF541EE3E5E"
 			rewards: [
 				{ id: "7891FD4F15B695DB", type: "xp", xp: 100 }
+				{ id: "1B9C52DD83E063BD", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -268,6 +272,7 @@
 			rewards: [
 				{ count: 8, id: "3F96CB6259D2BD64", item: { count: 1, id: "xycraft_machines:foil" }, type: "item" }
 				{ id: "59AE44490135F7A8", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "34D5F5C08BB6DE26", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "76E8CD40086341D4", item: { count: 1, id: "xycraft_machines:soaryn_box" }, type: "item" }
@@ -354,6 +359,7 @@
 			id: "3DBDB49B2D66B992"
 			rewards: [
 				{ id: "583EEFB16759FFA9", type: "xp", xp: 150 }
+				{ id: "1B2DF0DC09260B4F", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -369,6 +375,8 @@
 			rewards: [
 				{ count: 4, id: "5022DF2EDFC71153", item: { count: 1, id: "xycraft_machines:port_item" }, type: "item" }
 				{ id: "1952E99EA5C8F809", type: "xp", xp: 150 }
+				{ id: "7266F53D47C543AD", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7A316348C336734B", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

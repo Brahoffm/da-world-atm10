@@ -1,0 +1,15 @@
+{
+	id: "5062CA3C0FDC376F"
+	loot_size: 1
+	order_index: 227
+	rewards: [
+		{ count: 4, id: "584829E9EFAD9E7B", item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }, weight: 10.0f }
+		{ count: 4, id: "75E46B5BA13C78C4", item: { count: 1, id: "eternal_starlight:glacite_shard" }, weight: 10.0f }
+		{ count: 4, id: "546599C8048A15FE", item: { count: 1, id: "eternal_starlight:deepsilver_ingot" }, weight: 10.0f }
+		{ count: 8, id: "33BB98BA36BCD98E", item: { count: 1, id: "minecraft:golden_carrot" }, weight: 10.0f }
+		{ count: 2, id: "3DDF2BC67405C33A", item: { count: 1, id: "eternal_starlight:aethersent_ingot" }, weight: 4.0f }
+		{ count: 2, id: "1A2DD396D9BB7DD6", item: { count: 1, id: "eternal_starlight:malarite" }, weight: 4.0f }
+		{ count: 1, id: "79405CDC7A38C18F", item: { count: 1, id: "eternal_starlight:starlit_diamond" } }
+	]
+	use_title: true
+}

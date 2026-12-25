@@ -1,0 +1,18 @@
+{
+	id: "585EFEF8720595DA"
+	loot_size: 1
+	order_index: 252
+	rewards: [
+		{ count: 16, id: "71B321E98355A2B4", item: { count: 1, id: "mekanism:ingot_osmium" }, weight: 10.0f }
+		{ count: 8, id: "10A651DCD0CC0495", item: { count: 1, id: "mekanism:alloy_infused" }, weight: 10.0f }
+		{ count: 4, id: "13B9A995BB3ADDE7", item: { count: 1, id: "mekanism:basic_control_circuit" }, weight: 10.0f }
+		{ count: 16, id: "368A672625F3DBCC", item: { count: 1, id: "mekanism:ingot_steel" }, weight: 10.0f }
+		{ count: 8, id: "5844E8F1327A4956", item: { count: 1, id: "mekanism:enriched_redstone" }, weight: 10.0f }
+		{ count: 8, id: "3CE974DB4B58FF4E", item: { count: 1, id: "mekanism:basic_universal_cable" }, weight: 10.0f }
+		{ count: 2, id: "39590B06EC24878C", item: { count: 1, id: "mekanism:advanced_control_circuit" }, weight: 4.0f }
+		{ count: 4, id: "1262B08BE0070B65", item: { count: 1, id: "mekanism:alloy_reinforced" }, weight: 4.0f }
+		{ count: 2, id: "15948B82D142F6A9", item: { count: 1, id: "mekanism:upgrade_speed" }, weight: 4.0f }
+		{ count: 2, id: "3B298FD0CE93FB0D", item: { count: 1, id: "mekanism:elite_control_circuit" } }
+	]
+	use_title: true
+}

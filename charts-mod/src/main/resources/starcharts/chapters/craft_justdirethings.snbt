@@ -27,6 +27,7 @@
 			id: "5638C7446A684238"
 			rewards: [
 				{ id: "5F37BFCC8BB681D2", type: "xp", xp: 50 }
+				{ id: "59AB924F22311A43", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -92,6 +93,7 @@
 			rewards: [
 				{ count: 2, id: "5B2F018EC8679516", item: { count: 1, id: "justdirethings:ferricore_ingot" }, type: "item" }
 				{ id: "58B3ADB0FF793CC9", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "773DB35C1B7A0725", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "13ACA911390AAEEF", item: { count: 1, id: "justdirethings:goosoil_tier1" }, type: "item" }
@@ -104,6 +106,7 @@
 			id: "1983FA822B4D2626"
 			rewards: [
 				{ id: "3F9068428D578D47", type: "xp", xp: 100 }
+				{ id: "1A0761FEE1F969FF", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -169,6 +172,7 @@
 			rewards: [
 				{ count: 2, id: "1031C9C300377584", item: { count: 1, id: "justdirethings:blazegold_ingot" }, type: "item" }
 				{ id: "56589833EAAD94A4", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1EABA646B221B5D2", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7705DE6D579C6BFA", item: { count: 1, id: "justdirethings:goosoil_tier2" }, type: "item" }
@@ -181,6 +185,7 @@
 			id: "185914E93B5DDCE8"
 			rewards: [
 				{ id: "37E796D1D2249B7C", type: "xp", xp: 250 }
+				{ id: "1C987CF4C7840948", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -246,6 +251,7 @@
 			rewards: [
 				{ count: 2, id: "388B6C47532E521C", item: { count: 1, id: "justdirethings:celestigem" }, type: "item" }
 				{ id: "304636DCCB2E7853", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "19DA6093E0B9D770", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "33F8ABDF13016111", item: { count: 1, id: "justdirethings:goosoil_tier3" }, type: "item" }
@@ -258,6 +264,7 @@
 			id: "3EC1F9D34CB50D93"
 			rewards: [
 				{ id: "1224605C2523E33F", type: "xp", xp: 500 }
+				{ id: "7559F2095A1E9D1A", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -323,6 +330,7 @@
 			rewards: [
 				{ count: 2, id: "5C3CB885828787F1", item: { count: 1, id: "justdirethings:eclipsealloy_ingot" }, type: "item" }
 				{ id: "50FBBB8D2A8D8A23", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "3DB9F6C5B53E2C73", table_id: 4030054263701239629L, type: "choice" }
 			]
 			tasks: [
 				{ id: "163A48FF91FFC149", item: { count: 1, id: "justdirethings:goosoil_tier4" }, type: "item" }
@@ -361,6 +369,7 @@
 			id: "5FADE6713829E554"
 			rewards: [
 				{ id: "712CCC4A974490F5", type: "xp", xp: 100 }
+				{ id: "156D7BEF9EAD9BAE", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -567,6 +576,7 @@
 			id: "1EF91CFCFBD793BF"
 			rewards: [
 				{ id: "103D9FC6776CCC78", type: "xp", xp: 100 }
+				{ id: "53406BEC5D008D4F", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -582,6 +592,7 @@
 			rewards: [
 				{ count: 4, id: "39648A9E099AE746", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
 				{ id: "753D56BE2B5E5CF3", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "761B923F719DC027", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "37C739CA0C82E0A3", item: { count: 1, id: "justdirethings:machinesettingscopier" }, type: "item" }
@@ -704,6 +715,7 @@
 			id: "11D642667856D23A"
 			rewards: [
 				{ id: "7461E490817F0A74", type: "xp", xp: 250 }
+				{ id: "3D1B07827126883F", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -742,6 +754,7 @@
 			id: "1AE130C7487B5F1F"
 			rewards: [
 				{ id: "36567A3B8B48D789", type: "xp", xp: 250 }
+				{ id: "1BFA7B5362C53F7D", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -756,6 +769,7 @@
 			id: "17A415064457BC6B"
 			rewards: [
 				{ id: "3EE4A668B238D7C4", type: "xp", xp: 250 }
+				{ id: "3FD746B768BDBB22", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -782,6 +796,7 @@
 			id: "135EBC4670598E27"
 			rewards: [
 				{ id: "1171CE77E2CAAD6C", type: "xp", xp: 250 }
+				{ id: "39242617CCE20587", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -797,6 +812,7 @@
 			rewards: [
 				{ count: 2, id: "78074B87435972C2", item: { count: 1, id: "justdirethings:time_crystal" }, type: "item" }
 				{ id: "7FE1571C71ABAD91", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "54DF97611A074BF8", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "55629C310C12023E", item: { count: 1, id: "justdirethings:portalgun_v2" }, type: "item" }
@@ -824,6 +840,7 @@
 			rewards: [
 				{ count: 4, id: "3E2AFE2C7AAD9906", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
 				{ id: "5351AB7073BF6804", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1ED1520202D0B191", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "794D31693004F7A6", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
@@ -911,6 +928,7 @@
 			rewards: [
 				{ count: 2, id: "7558DF9A36C906FD", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
 				{ id: "1ED16210880614DD", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "1CE6505DB928AF7C", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3A95515FEA4CC861", item: { count: 1, id: "justdirethings:upgrade_instabreak" }, type: "item" }
@@ -962,6 +980,7 @@
 			rewards: [
 				{ count: 2, id: "555DF6A562E672B5", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
 				{ id: "3FFCBB12741925F6", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "1D8D5744233BF287", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1B9A3D30B7F68C35", item: { count: 1, id: "justdirethings:upgrade_glowing" }, type: "item" }
@@ -1001,6 +1020,7 @@
 			rewards: [
 				{ count: 2, id: "179D9DBF546E7E2E", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
 				{ id: "7115946D997DE821", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "70F5FB41932C7F46", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1047CA3DC530CEE3", item: { count: 1, id: "justdirethings:upgrade_dropteleport" }, type: "item" }
@@ -1088,6 +1108,8 @@
 			rewards: [
 				{ count: 2, id: "5F3CADAC0317D8A7", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
 				{ id: "337CA63581B0BA6A", type: "xp", xp: 150 }
+				{ id: "7DC5D4492209072D", table_id: 5887337293999358240L, type: "random" }
+				{ exclude_from_claim_all: true, id: "176638CF70FBE6F3", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1212,6 +1234,7 @@
 			id: "1E92A8184C560E59"
 			rewards: [
 				{ id: "30AA546E9A85F379", type: "xp", xp: 150 }
+				{ id: "7013D3F80047ABCA", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1227,6 +1250,7 @@
 			rewards: [
 				{ count: 2, id: "35FD67F9E416AE1D", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
 				{ id: "7F2C0EA8D4A6BCAB", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "3E8B015C4107D5E3", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5BE975E041EB150D", item: { count: 1, id: "justdirethings:upgrade_time_protection" }, type: "item" }
@@ -1302,6 +1326,7 @@
 			rewards: [
 				{ count: 2, id: "70456EB3B08B4011", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
 				{ id: "3D7E7B04A18C6A80", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "533595864E8FA80F", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7CBA3A2785053082", item: { count: 1, id: "justdirethings:upgrade_noai" }, type: "item" }
@@ -1365,6 +1390,7 @@
 			rewards: [
 				{ count: 2, id: "10FDE564BB1BC5DA", item: { count: 1, id: "justdirethings:upgrade_blank" }, type: "item" }
 				{ id: "559C77124CDBB636", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "51E5D738ACD1C385", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3A3058918FB3057B", item: { count: 1, id: "justdirethings:upgrade_epicarrow" }, type: "item" }
@@ -1427,6 +1453,7 @@
 			id: "792AF275FB20F422"
 			rewards: [
 				{ id: "1948C39BE5E29FF6", type: "xp", xp: 150 }
+				{ id: "3264DEB583CE7FEA", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1466,6 +1493,7 @@
 			rewards: [
 				{ count: 4, id: "5FA0126A3433843C", item: { count: 1, id: "justdirethings:ferricore_ingot" }, type: "item" }
 				{ id: "1D4DB0D9FBBD8CF2", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "12ACBCAD8694D028", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5E7EB82ED244989E", item: { count: 1, id: "justdirethings:template_eclipsealloy" }, type: "item" }
@@ -1528,6 +1556,7 @@
 			id: "3B91015C7AD82AAB"
 			rewards: [
 				{ id: "7DE25B3CA105D07D", type: "xp", xp: 150 }
+				{ id: "3D1812D0C2030EDF", table_id: 5887337293999358240L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1543,6 +1572,7 @@
 			rewards: [
 				{ count: 2, id: "157858F01FC6C280", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }
 				{ id: "5339BE1A8BB60932", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "7892ECFF21CFFC3A", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "14E9052E9EA585AF", item: { count: 1, id: "justdirethings:time_crystal_block" }, type: "item" }

@@ -78,6 +78,7 @@
 			id: "364574815B20EABC"
 			rewards: [
 				{ id: "11A9E629B1B15F00", type: "xp", xp: 50 }
+				{ id: "591EAE9BAD1724DF", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -129,6 +130,7 @@
 			id: "39C70C6578BD72E2"
 			rewards: [
 				{ id: "7CCF4D5D269AAC2B", type: "xp", xp: 50 }
+				{ id: "5BF083B17AF29825", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -145,6 +147,8 @@
 			rewards: [
 				{ count: 4, id: "78519D4E25971038", item: { count: 1, id: "farmersdelight:rich_soil" }, type: "item" }
 				{ id: "1166D85F1A928DCD", type: "xp", xp: 50 }
+				{ id: "513A19D3648B4275", table_id: 8553137216715462084L, type: "random" }
+				{ exclude_from_claim_all: true, id: "76BA6D70E78EDB01", table_id: 2218454827009995198L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -241,6 +245,8 @@
 			rewards: [
 				{ count: 4, id: "3D16A2CD951A1986", item: { count: 1, id: "pamhc2foodcore:doughitem" }, type: "item" }
 				{ id: "3BF4C5D8EFD87087", type: "xp", xp: 50 }
+				{ id: "704924D010D6BD58", table_id: 8553137216715462084L, type: "random" }
+				{ exclude_from_claim_all: true, id: "179CE586954DC89E", table_id: 2218454827009995198L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -255,6 +261,7 @@
 			id: "5E18308836B7A4B2"
 			rewards: [
 				{ id: "33249DDF128B7E9D", type: "xp", xp: 50 }
+				{ id: "1BE51C3313A22F0B", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -297,6 +304,8 @@
 			rewards: [
 				{ count: 16, id: "3AE87713FAE975D2", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "339D0A10E71C0EE4", type: "xp", xp: 50 }
+				{ id: "76F596963C6D86DD", table_id: 8553137216715462084L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5997E47BC94FFB8D", table_id: 2218454827009995198L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -414,6 +423,7 @@
 			id: "5EB200378A6E6C36"
 			rewards: [
 				{ id: "504A3FDF805F6398", type: "xp", xp: 50 }
+				{ id: "709F92273C0DAC01", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -430,6 +440,8 @@
 			rewards: [
 				{ count: 4, id: "7211D280710310DD", item: { count: 1, id: "aquaculture:worm" }, type: "item" }
 				{ id: "5C003F84882C2FE5", type: "xp", xp: 50 }
+				{ id: "3667C8CF1EFCF0B1", table_id: 8553137216715462084L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3AD2B5C7DB67B828", table_id: 2218454827009995198L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -458,6 +470,7 @@
 			id: "3F0A32FDFBE3B5B8"
 			rewards: [
 				{ id: "1D0210704E094D3F", type: "xp", xp: 100 }
+				{ id: "18D618323964B7D8", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -532,6 +545,7 @@
 			id: "5B3DFA33043128C0"
 			rewards: [
 				{ id: "73868141E0C77785", type: "xp", xp: 100 }
+				{ id: "51A88DA67FE671C5", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -570,6 +584,7 @@
 			id: "141C2A4C50065479"
 			rewards: [
 				{ id: "1CC967EF751976DF", type: "xp", xp: 100 }
+				{ id: "19EEACB0E38EE796", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -620,6 +635,7 @@
 			id: "3CD14682DCD9AE4B"
 			rewards: [
 				{ id: "5630964BE048A97A", type: "xp", xp: 100 }
+				{ id: "5184588B5211DFBD", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -671,6 +687,7 @@
 			rewards: [
 				{ count: 8, id: "1E4BC1DCAEA76F9A", item: { count: 1, id: "farmersdelight:cooked_rice" }, type: "item" }
 				{ id: "7CC37216B17E18AF", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "123B8831059B9628", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7A13075770E2AA64", item: { count: 1, id: "farmersdelight:hot_cocoa" }, type: "item" }
@@ -709,6 +726,7 @@
 			id: "10230823610B33B5"
 			rewards: [
 				{ id: "1FEB367337E65D18", type: "xp", xp: 50 }
+				{ id: "7F31A4CFB05A6EAB", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -747,6 +765,7 @@
 			id: "71DAF283EB144686"
 			rewards: [
 				{ id: "769AD842CF7827DC", type: "xp", xp: 50 }
+				{ id: "56CAC6F408F476A7", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -811,6 +830,7 @@
 			id: "3D2F6B50644EB977"
 			rewards: [
 				{ id: "7138B8E1B7440B38", type: "xp", xp: 50 }
+				{ id: "149EFBD004210DCD", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -838,6 +858,7 @@
 			rewards: [
 				{ count: 8, id: "185372197460BE7F", item: { count: 1, id: "farmersdelight:tomato" }, type: "item" }
 				{ id: "7F21CACD2A4099DD", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1F3150CA44174678", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7B75C0C5EBBC4D73", item: { count: 1, id: "farmersdelight:fruit_salad" }, type: "item" }
@@ -850,6 +871,7 @@
 			id: "5CE41BF24C3C682F"
 			rewards: [
 				{ id: "1E86FF604500DE66", type: "xp", xp: 100 }
+				{ id: "317712E5544B450C", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -927,6 +949,7 @@
 			rewards: [
 				{ count: 16, id: "59CBF2C1FFCCE004", item: { count: 1, id: "minecraft:sugar" }, type: "item" }
 				{ id: "7B21B341F3438793", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1F31F4D865BDE540", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "583F8738B85EB08C", item: { count: 1, id: "farmersdelight:melon_popsicle" }, type: "item" }
@@ -978,6 +1001,7 @@
 			id: "1F6386F8DD1E3E8C"
 			rewards: [
 				{ id: "3031A1B40A1F23B6", type: "xp", xp: 50 }
+				{ id: "5AD4307A57F44151", table_id: 8553137216715462084L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -994,6 +1018,7 @@
 			rewards: [
 				{ count: 16, id: "1BD89D7DF799D03A", item: { count: 1, id: "minecraft:string" }, type: "item" }
 				{ id: "508B0D291FB26BF3", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "142729658DD87496", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "74715BCA62346577", item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:dog_food)item(farmersdelight:horse_feed))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

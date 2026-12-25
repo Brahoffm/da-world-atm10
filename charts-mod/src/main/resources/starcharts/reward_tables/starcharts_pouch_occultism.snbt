@@ -1,0 +1,16 @@
+{
+	id: "5E25BE73B9EA7A6B"
+	loot_size: 1
+	order_index: 218
+	rewards: [
+		{ count: 4, id: "5A831505B67676D2", item: { count: 1, id: "occultism:datura_seeds" }, weight: 10.0f }
+		{ count: 8, id: "39F118E4E5E72256", item: { count: 1, id: "occultism:tallow" }, weight: 10.0f }
+		{ count: 8, id: "1D845BFF787650B1", item: { count: 1, id: "occultism:otherstone" }, weight: 10.0f }
+		{ count: 8, id: "5F73B068BB382C7B", item: { count: 1, id: "occultism:otherworld_log" }, weight: 10.0f }
+		{ count: 1, id: "54D018947B7D6904", item: { count: 1, id: "occultism:chalk_white" }, weight: 10.0f }
+		{ count: 2, id: "113F717D5CF2DD8B", item: { count: 1, id: "occultism:spirit_attuned_gem" }, weight: 4.0f }
+		{ count: 1, id: "3586AB6AB047A1B9", item: { count: 1, id: "occultism:book_of_binding_empty" }, weight: 4.0f }
+		{ count: 2, id: "768E69CDDF17727C", item: { count: 1, id: "occultism:iesnium_ingot" } }
+	]
+	use_title: true
+}

@@ -15,6 +15,7 @@
 			rewards: [
 				{ count: 4, id: "3B63F31F85B9B4AA", item: { count: 1, id: "ironstar:rigsteel_ingot" }, type: "item" }
 				{ id: "388618CB73E742F6", type: "xp", xp: 25 }
+				{ id: "15075EDD584F0EDF", table_id: 6157656341584226561L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -91,6 +92,8 @@
 			rewards: [
 				{ count: 1, id: "7821D5F2706F2E74", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
 				{ id: "7398BA73851FE368", type: "xp", xp: 1000 }
+				{ id: "5BC2C2B99448E26C", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "313DAEEF30D06480", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -118,6 +121,8 @@
 			rewards: [
 				{ count: 16, id: "14CE9C01C63A0CBF", item: { count: 1, id: "ironstar:rigsteel_plate" }, type: "item" }
 				{ id: "3C041DEF62E2D5E7", type: "xp", xp: 250 }
+				{ id: "5B13D01A2F97949C", table_id: 6157656341584226561L, type: "random" }
+				{ exclude_from_claim_all: true, id: "74C30D47DA19B299", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -144,6 +149,7 @@
 			id: "19C135D3CD4288FE"
 			rewards: [
 				{ id: "138D0701FD9D5489", type: "xp", xp: 50 }
+				{ id: "3C7594910C0E8838", table_id: 6157656341584226561L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -206,6 +212,7 @@
 			id: "10C9A5EBADC502A6"
 			rewards: [
 				{ id: "59AEC25DC5B78538", type: "xp", xp: 1000 }
+				{ id: "50F469CEF92389A0", table_id: 8927593352232356306L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -257,6 +264,8 @@
 			rewards: [
 				{ count: 1, id: "175D2632EB5EFFA6", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
 				{ id: "38220B6BEF98DD7D", type: "xp", xp: 1000 }
+				{ id: "1829E73E615FD408", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5BF3925454DBD874", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -298,6 +307,8 @@
 			rewards: [
 				{ count: 4, id: "3C1DB78AD061CE55", item: { count: 1, id: "starhold:blank_card" }, type: "item" }
 				{ id: "5943DED287DD24CA", type: "xp", xp: 250 }
+				{ id: "1935C6B2F3B9E41B", table_id: 6157656341584226561L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3A3D73B58263E5D9", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -390,6 +401,7 @@
 			id: "5D423987D72EFC37"
 			rewards: [
 				{ id: "7B6A0D8EFBD63665", type: "xp", xp: 1000 }
+				{ id: "783390FDA3BDF54D", table_id: 8927593352232356306L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d

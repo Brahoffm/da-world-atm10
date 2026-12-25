@@ -67,6 +67,7 @@
 			id: "73996A84289F520C"
 			rewards: [
 				{ id: "363141D0D3AB3EF3", type: "xp", xp: 50 }
+				{ id: "35513D6D9A745087", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -93,6 +94,7 @@
 			id: "7BA52AAF2E5D7B2B"
 			rewards: [
 				{ id: "7C3EB6564BC12781", type: "xp", xp: 50 }
+				{ id: "5CA918D202F8476E", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -134,6 +136,7 @@
 			rewards: [
 				{ count: 4, id: "733C00FFF548A7D4", item: { count: 1, id: "rootsclassic:spell_powder" }, type: "item" }
 				{ id: "36D5D2DFD27B0039", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7AA9404059FCD3BE", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "78C06BEA8006BFCD", item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:nightshade)item(rootsclassic:blackcurrant)item(rootsclassic:redcurrant)item(rootsclassic:whitecurrant)item(rootsclassic:elderberry))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -146,6 +149,7 @@
 			id: "5DC5EBDECC668517"
 			rewards: [
 				{ id: "3B0E4F9F4961D986", type: "xp", xp: 100 }
+				{ id: "5A1293955458E777", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -247,6 +251,7 @@
 			id: "5873E6CE2B77D67D"
 			rewards: [
 				{ id: "33E8FA98C39DE3BF", type: "xp", xp: 100 }
+				{ id: "3AAEC31ECC9605D0", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -275,6 +280,7 @@
 			rewards: [
 				{ count: 4, id: "595ADB1A731665B2", item: { count: 1, id: "rootsclassic:old_root" }, type: "item" }
 				{ id: "3F88D0D6B35353CE", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7F39EB5AAA1647E8", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "374DAAFB8DDCA8BD", item: { count: 1, id: "rootsclassic:engraved_blade" }, type: "item" }

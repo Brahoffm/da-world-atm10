@@ -1,0 +1,14 @@
+{
+	id: "30C762167BDD3EDE"
+	loot_size: 1
+	order_index: 269
+	rewards: [
+		{ count: 4, id: "1E595784BF7F9DB2", item: { count: 1, id: "minecraft:golden_apple" } }
+		{ count: 64, id: "14986E0BC0796E4F", item: { count: 1, id: "minecraft:firework_rocket" } }
+		{ count: 6, id: "72A14AF0B5259C1A", item: { count: 1, id: "minecraft:diamond" } }
+		{ count: 16, id: "12D23FC26D8AC433", item: { count: 1, id: "minecraft:ender_pearl" } }
+		{ count: 32, id: "1F32AF0462E5F9A1", item: { count: 1, id: "minecraft:experience_bottle" } }
+		{ count: 2, id: "1AF1373155FAC830", item: { count: 1, id: "waystones:warp_scroll" } }
+	]
+	use_title: true
+}

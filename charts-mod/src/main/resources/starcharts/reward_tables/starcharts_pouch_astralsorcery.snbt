@@ -1,0 +1,14 @@
+{
+	id: "553C7BA3FBABFFD3"
+	loot_size: 1
+	order_index: 246
+	rewards: [
+		{ count: 8, id: "36FAD2F583039CBA", item: { count: 1, id: "astralsorcery:aquamarine" }, weight: 10.0f }
+		{ count: 4, id: "38B91CA20EB3C563", item: { count: 1, id: "astralsorcery:parchment" }, weight: 10.0f }
+		{ count: 16, id: "398FE90AB5994CCF", item: { count: 1, id: "minecraft:glowstone_dust" }, weight: 10.0f }
+		{ count: 1, id: "5CDFA8F84B25E63B", item: { count: 1, id: "astralsorcery:resonating_gem" }, weight: 4.0f }
+		{ count: 32, id: "18ACD6A061B95979", item: { count: 1, id: "astralsorcery:marble_raw" }, weight: 4.0f }
+		{ count: 8, id: "5E7818D61506882C", item: { count: 1, id: "minecraft:amethyst_block" } }
+	]
+	use_title: true
+}

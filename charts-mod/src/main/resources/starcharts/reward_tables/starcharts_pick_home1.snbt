@@ -1,0 +1,14 @@
+{
+	id: "7B9B5212FA1A938B"
+	loot_size: 1
+	order_index: 272
+	rewards: [
+		{ count: 32, id: "5FC1894EC81E9B38", item: { count: 1, id: "minecraft:quartz_block" } }
+		{ count: 32, id: "14DFD3A62012868C", item: { count: 1, id: "minecraft:sea_lantern" } }
+		{ count: 4, id: "11E5CA8A44B7E7BA", item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" } }
+		{ count: 16, id: "3027D72DD8261359", item: { count: 1, id: "pipez:universal_pipe" } }
+		{ count: 32, id: "5FE48DDEE57A22FE", item: { count: 1, id: "minecraft:bookshelf" } }
+		{ count: 6, id: "5D9284949FAEA9AA", item: { count: 1, id: "minecraft:diamond" } }
+	]
+	use_title: true
+}

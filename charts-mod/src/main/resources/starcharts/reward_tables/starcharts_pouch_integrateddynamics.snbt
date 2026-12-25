@@ -1,0 +1,14 @@
+{
+	id: "73FF03A0A7257E76"
+	loot_size: 1
+	order_index: 235
+	rewards: [
+		{ count: 8, id: "3CAB1ECDF0941277", item: { count: 1, id: "integrateddynamics:cable" }, weight: 10.0f }
+		{ count: 4, id: "1DEF4A03120479EA", item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }, weight: 10.0f }
+		{ count: 8, id: "795141300216C509", item: { count: 1, id: "integrateddynamics:menril_log" }, weight: 10.0f }
+		{ count: 8, id: "5385F8ED2F12969D", item: { count: 1, id: "integrateddynamics:variable" }, weight: 4.0f }
+		{ count: 2, id: "1ABF90BE6BD8789D", item: { count: 1, id: "integrateddynamics:logic_director" }, weight: 4.0f }
+		{ count: 4, id: "309FC7BC54EA0D6F", item: { count: 1, id: "integrateddynamics:crystalized_chorus_chunk" } }
+	]
+	use_title: true
+}

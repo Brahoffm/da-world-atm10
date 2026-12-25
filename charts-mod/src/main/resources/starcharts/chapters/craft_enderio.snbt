@@ -42,6 +42,7 @@
 			id: "5E5CA64D7D714061"
 			rewards: [
 				{ id: "3EB7F1F5CFEC60D5", type: "xp", xp: 50 }
+				{ id: "168F3B34913598AD", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -140,6 +141,7 @@
 			id: "39DA79002405A350"
 			rewards: [
 				{ id: "163CC9E0FD520C9E", type: "xp", xp: 50 }
+				{ id: "7D82C1AA2FC73814", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -192,6 +194,7 @@
 			rewards: [
 				{ count: 16, id: "1F69C9656B971869", item: { count: 1, id: "enderio:conduit_binder" }, type: "item" }
 				{ id: "1D1C94F7424C2CA8", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "541B240956D7E632", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5EEE63CE598736A0", item: { count: 1, id: "enderio:wired_charger" }, type: "item" }
@@ -243,6 +246,7 @@
 			id: "733FF4EAF03E8945"
 			rewards: [
 				{ id: "7A93A49D04CEB257", type: "xp", xp: 50 }
+				{ id: "591EAAE2BA5229CA", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -269,6 +273,7 @@
 			id: "324534B697B9A3AE"
 			rewards: [
 				{ id: "7F922BFF9AEDDF8A", type: "xp", xp: 50 }
+				{ id: "58929C18509C2EDE", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -295,6 +300,7 @@
 			id: "3FC29C725E30D0AF"
 			rewards: [
 				{ id: "1B563B3145DD03C7", type: "xp", xp: 50 }
+				{ id: "54254B475EA6B8C4", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -335,6 +341,7 @@
 			rewards: [
 				{ count: 4, id: "7E3CE7D790CA502D", item: { count: 1, id: "enderio:dark_steel_ingot" }, type: "item" }
 				{ id: "18EAA30A61CD38C4", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1133427F147744A3", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7E794654D823E6FF", item: { components: { "ftbfiltersystem:filter": "or(item(enderio:iron_gear)item(enderio:energized_gear)item(enderio:vibrant_gear)item(enderio:dark_bimetal_gear))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -460,6 +467,7 @@
 			rewards: [
 				{ count: 32, id: "7F5D4FACC2A0BBE5", item: { count: 1, id: "enderio:conduit_binder" }, type: "item" }
 				{ id: "3CAA15401816302B", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3C7BCB1E1FFBF0E2", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "32F2AEC7E682B5DD", item: { components: { "ftbfiltersystem:filter": "or(item(enderio:redstone_and_filter)item(enderio:redstone_or_filter)item(enderio:redstone_not_filter)item(enderio:redstone_nand_filter)item(enderio:redstone_nor_filter)item(enderio:redstone_xor_filter)item(enderio:redstone_xnor_filter)item(enderio:redstone_toggle_filter)item(enderio:redstone_counting_filter)item(enderio:redstone_sensor_filter)item(enderio:redstone_timer_filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -498,6 +506,7 @@
 			id: "712330E739EC2131"
 			rewards: [
 				{ id: "56DC1202B4EA65C1", type: "xp", xp: 100 }
+				{ id: "5720245EA9FF27DD", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -548,6 +557,7 @@
 			id: "723E04395683541B"
 			rewards: [
 				{ id: "58DEE232ED3DB4BC", type: "xp", xp: 100 }
+				{ id: "3851A273685829D2", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -636,6 +646,7 @@
 			rewards: [
 				{ count: 2, id: "79D7687743EA8E38", item: { count: 1, id: "enderio:basic_capacitor" }, type: "item" }
 				{ id: "19BAA2C6D090AF67", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7AA1E6628078FF5C", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "372756B5D7D29BCA", item: { components: { "ftbfiltersystem:filter": "or(item(enderio:wireless_charger_antenna)item(enderio:wireless_charger_antenna_advanced))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -674,6 +685,7 @@
 			id: "769C9D5806D113D4"
 			rewards: [
 				{ id: "59F83B9908362F21", type: "xp", xp: 250 }
+				{ id: "1662B56828D1962D", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -712,6 +724,7 @@
 			id: "367CDFE0932B23DF"
 			rewards: [
 				{ id: "561DC4E10E4B3428", type: "xp", xp: 250 }
+				{ id: "1FF0599A67340C65", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -847,6 +860,8 @@
 			rewards: [
 				{ count: 4, id: "35DF37161AD3CCDD", item: { count: 1, id: "enderio:soul_vial" }, type: "item" }
 				{ id: "1B9F51A983924A2E", type: "xp", xp: 250 }
+				{ id: "71B21CA43866803F", table_id: 8294551302875908767L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1F8312C6CA40F9DD", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -875,6 +890,7 @@
 			id: "39F9D1CE364F5D10"
 			rewards: [
 				{ id: "18201BDD3F14D898", type: "xp", xp: 100 }
+				{ id: "38D8822F5794C331", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1021,6 +1037,7 @@
 			id: "3B47812AB24FB231"
 			rewards: [
 				{ id: "130A8FE5D4DF8EE5", type: "xp", xp: 100 }
+				{ id: "7A6E756EB86ADE6C", table_id: 8294551302875908767L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1036,6 +1053,8 @@
 			rewards: [
 				{ count: 8, id: "1D367A86DCBA9731", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "5463D0F9ECC40DE1", type: "xp", xp: 100 }
+				{ id: "72A85231087BAE88", table_id: 8294551302875908767L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5A3FCB5892208E86", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

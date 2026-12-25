@@ -1,0 +1,18 @@
+{
+	id: "143922B258EC393D"
+	loot_size: 1
+	order_index: 209
+	rewards: [
+		{ count: 16, id: "5AC27E2B526953BF", item: { count: 1, id: "powah:dielectric_paste" }, weight: 10.0f }
+		{ count: 8, id: "796E3403000E7410", item: { count: 1, id: "powah:uraninite" }, weight: 10.0f }
+		{ count: 8, id: "5B9B7BA345318E7E", item: { count: 1, id: "powah:dielectric_rod" }, weight: 10.0f }
+		{ count: 4, id: "1334A4A9997F17E0", item: { count: 1, id: "powah:dielectric_casing" }, weight: 10.0f }
+		{ count: 2, id: "1356928FC86DD228", item: { count: 1, id: "powah:capacitor_basic" }, weight: 10.0f }
+		{ count: 4, id: "383FC078040B8606", item: { count: 1, id: "powah:steel_energized" }, weight: 10.0f }
+		{ count: 2, id: "745DF2E4BE800022", item: { count: 1, id: "powah:capacitor_basic_large" }, weight: 4.0f }
+		{ count: 4, id: "5627E5118777F0F9", item: { count: 1, id: "powah:dry_ice" }, weight: 4.0f }
+		{ count: 1, id: "124B6957E93A7867", item: { count: 1, id: "powah:ender_core" }, weight: 4.0f }
+		{ count: 2, id: "76852AD438FFBA84", item: { count: 1, id: "powah:crystal_blazing" } }
+	]
+	use_title: true
+}

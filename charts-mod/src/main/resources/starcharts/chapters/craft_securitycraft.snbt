@@ -28,6 +28,7 @@
 			id: "1E1E1AC607C81AEF"
 			rewards: [
 				{ id: "7B5A99206F984476", type: "xp", xp: 50 }
+				{ id: "15913602041E39F7", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -104,6 +105,7 @@
 			id: "541093C7DFE3A440"
 			rewards: [
 				{ id: "3CD2E150E4AD449D", type: "xp", xp: 50 }
+				{ id: "1FC9000751590939", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -166,6 +168,7 @@
 			id: "7DD92FD5B9ECD7C3"
 			rewards: [
 				{ id: "3D6FEADA50C668FD", type: "xp", xp: 50 }
+				{ id: "74E6AB3CEF8EF68B", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -218,6 +221,7 @@
 			rewards: [
 				{ count: 1, id: "35F404FAB22939F3", item: { count: 1, id: "securitycraft:universal_block_reinforcer_lvl1" }, type: "item" }
 				{ id: "36C823718A8C3431", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "33763D7993E6981D", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "31068EC904570591", item: { count: 1, id: "securitycraft:universal_block_remover" }, type: "item" }
@@ -244,6 +248,7 @@
 			id: "52A5DA4E33EC87F3"
 			rewards: [
 				{ id: "382304C42E7FDA3B", type: "xp", xp: 250 }
+				{ id: "596868FE66A3D5E0", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -270,6 +275,7 @@
 			id: "57E1E66F82E9F924"
 			rewards: [
 				{ id: "57FF93C96FC60DC0", type: "xp", xp: 250 }
+				{ id: "7B881B3902442238", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -347,6 +353,7 @@
 			id: "1F1C5C1E0540BCB9"
 			rewards: [
 				{ id: "72080E47CA757370", type: "xp", xp: 250 }
+				{ id: "5DE33C71453E10E4", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -375,6 +382,7 @@
 			rewards: [
 				{ count: 1, id: "566EAE154DAAB09C", item: { count: 1, id: "mffs:battery" }, type: "item" }
 				{ id: "7DB1D5133F67C85E", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "15D753A7B7AAD48E", table_id: 8906802929514222475L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3B20B59982A64D5E", item: { count: 1, id: "mffs:remote_controller" }, type: "item" }

@@ -1,0 +1,20 @@
+{
+	id: "1F99617A3CCF4234"
+	loot_size: 3
+	order_index: 257
+	rewards: [
+		{ count: 16, id: "768DF2EDD8C76CE3", item: { count: 1, id: "minecraft:bread" }, weight: 10.0f }
+		{ count: 64, id: "1D0C0CA8F1427D2F", item: { count: 1, id: "minecraft:torch" }, weight: 10.0f }
+		{ count: 2, id: "5CA23ABAA5D04191", item: { count: 1, id: "minecraft:map" }, weight: 10.0f }
+		{ count: 4, id: "7FCA5A230249C8C9", item: { count: 1, id: "minecraft:emerald" }, weight: 10.0f }
+		{ count: 32, id: "53A929DA3320831F", item: { count: 1, id: "minecraft:rail" }, weight: 10.0f }
+		{ count: 16, id: "5623B541CB8CFE86", item: { count: 1, id: "minecraft:cooked_beef" }, weight: 10.0f }
+		{ count: 4, id: "5F5426B6CDF836E2", item: { count: 1, id: "waystones:warp_dust" }, weight: 10.0f }
+		{ count: 4, id: "54655DA90C8173E1", item: { count: 1, id: "minecraft:ender_pearl" }, weight: 4.0f }
+		{ count: 1, id: "3AEB72E977ADC25F", item: { count: 1, id: "minecraft:spyglass" }, weight: 4.0f }
+		{ count: 1, id: "384EB5E321F52D18", item: { count: 1, id: "minecraft:name_tag" }, weight: 4.0f }
+		{ count: 2, id: "71A7FA33A2403372", item: { count: 1, id: "minecraft:lead" }, weight: 4.0f }
+		{ count: 1, id: "1FA4B80DF35FF37B", item: { count: 1, id: "minecraft:saddle" } }
+	]
+	use_title: true
+}

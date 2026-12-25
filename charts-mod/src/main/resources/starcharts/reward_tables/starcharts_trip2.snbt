@@ -1,0 +1,20 @@
+{
+	id: "75F8DCE6D42436F4"
+	loot_size: 3
+	order_index: 258
+	rewards: [
+		{ count: 32, id: "3A74D69970297857", item: { count: 1, id: "minecraft:golden_carrot" }, weight: 10.0f }
+		{ count: 16, id: "774AEA88E5F49BCD", item: { count: 1, id: "minecraft:emerald" }, weight: 10.0f }
+		{ count: 16, id: "35DC82B75871AF2D", item: { count: 1, id: "minecraft:ender_pearl" }, weight: 10.0f }
+		{ count: 32, id: "1E54FE0C1ACA3D4F", item: { count: 1, id: "minecraft:firework_rocket" }, weight: 10.0f }
+		{ count: 4, id: "370D40783E8D83EA", item: { count: 1, id: "minecraft:diamond" }, weight: 10.0f }
+		{ count: 16, id: "3261D4E756426C8E", item: { count: 1, id: "waystones:warp_dust" }, weight: 10.0f }
+		{ count: 4, id: "5143483F5B9451F8", item: { count: 1, id: "minecraft:golden_apple" }, weight: 4.0f }
+		{ count: 2, id: "7EA00B21483E1CD6", item: { count: 1, id: "minecraft:shulker_shell" }, weight: 4.0f }
+		{ count: 4, id: "70C1D7EF8F129DEA", item: { count: 1, id: "minecraft:echo_shard" }, weight: 4.0f }
+		{ count: 1, id: "1E7101052D920E08", item: { count: 1, id: "minecraft:recovery_compass" }, weight: 4.0f }
+		{ count: 1, id: "3240A3BF16BC8AE2", item: { count: 1, id: "minecraft:totem_of_undying" } }
+		{ count: 1, id: "1E0882877393A225", item: { count: 1, id: "minecraft:heart_of_the_sea" } }
+	]
+	use_title: true
+}

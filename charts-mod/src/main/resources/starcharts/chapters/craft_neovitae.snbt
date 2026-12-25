@@ -77,6 +77,7 @@
 			id: "132DF708249FAE8D"
 			rewards: [
 				{ id: "7D3B437AB9AB6804", type: "xp", xp: 100 }
+				{ id: "3B0607B83F2F1590", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -128,6 +129,7 @@
 			id: "1A063865A10DF156"
 			rewards: [
 				{ id: "5A42F2A95D00546D", type: "xp", xp: 100 }
+				{ id: "3FA8EA53F08D79D1", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -154,6 +156,7 @@
 			id: "19232DE8448CFE33"
 			rewards: [
 				{ id: "1435235613DF84FA", type: "xp", xp: 100 }
+				{ id: "5678E75AFEF702A8", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -193,6 +196,7 @@
 			id: "5C013AA861FD4384"
 			rewards: [
 				{ id: "3EF6ACA0414A84DE", type: "xp", xp: 100 }
+				{ id: "5B71C8BB1292A33F", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -207,6 +211,7 @@
 			id: "50421D5BB66A0E8E"
 			rewards: [
 				{ id: "17E9A50A84A326D7", type: "xp", xp: 100 }
+				{ id: "7342BD9F6A5A9CED", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -222,6 +227,7 @@
 			rewards: [
 				{ count: 8, id: "5215273BC4E8D651", item: { count: 1, id: "neovitae:rune_blank" }, type: "item" }
 				{ id: "7A4BEBAD7CBC6BCE", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5376F4491519876E", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7B5F174FB716483A", item: { count: 1, id: "neovitae:incense_altar" }, type: "item" }
@@ -234,6 +240,7 @@
 			id: "3B6DE20FDA01DF0C"
 			rewards: [
 				{ id: "17B8137EA5C36F3A", type: "xp", xp: 100 }
+				{ id: "575D85B1AEBDD1C6", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -284,6 +291,7 @@
 			id: "5215EB9CEF4BAEB0"
 			rewards: [
 				{ id: "507F476423C90902", type: "xp", xp: 100 }
+				{ id: "3BED8E86D85FA313", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -347,6 +355,7 @@
 			id: "322FE72369E4AAB4"
 			rewards: [
 				{ id: "3F6606AA99E96DC3", type: "xp", xp: 100 }
+				{ id: "1D1D53DA0F9F44AB", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -421,6 +430,7 @@
 			id: "7C43560F22FD5082"
 			rewards: [
 				{ id: "3272C51379BD78F7", type: "xp", xp: 100 }
+				{ id: "16F2A905D27EC96B", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -448,6 +458,7 @@
 			rewards: [
 				{ count: 1, id: "18B7CED45E53D73D", item: { count: 1, id: "neovitae:hellfire_forge" }, type: "item" }
 				{ id: "3644FACE79848872", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "76416BE0BD5891C6", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7681199E90FDE40B", item: { count: 1, id: "neovitae:master_core_speed" }, type: "item" }
@@ -474,6 +485,7 @@
 			id: "3F380751AAF7A311"
 			rewards: [
 				{ id: "351CDA3488187B1E", type: "xp", xp: 250 }
+				{ id: "569C866C0C4094C5", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -596,6 +608,7 @@
 			id: "7C3367C77729DFA8"
 			rewards: [
 				{ id: "310415000C8F0B0D", type: "xp", xp: 250 }
+				{ id: "7C4A652E094C4C19", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -635,6 +648,8 @@
 			rewards: [
 				{ count: 16, id: "519360360FE1C07B", item: { count: 1, id: "neovitae:ritual_stone" }, type: "item" }
 				{ id: "5839142440A697CD", type: "xp", xp: 250 }
+				{ id: "3F5989B3B1A9938D", table_id: 4350395280042841880L, type: "random" }
+				{ exclude_from_claim_all: true, id: "76529A5E71FB037D", table_id: 1841029246826828679L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -677,6 +692,7 @@
 			id: "1DE926F31CB12EBD"
 			rewards: [
 				{ id: "77BB61FD5CD6DC7D", type: "xp", xp: 100 }
+				{ id: "553BE6596CAB9A31", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -739,6 +755,7 @@
 			id: "7F8FB57F3C12E3BC"
 			rewards: [
 				{ id: "1D665475FA87817A", type: "xp", xp: 100 }
+				{ id: "33343FC3FC5496A4", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -817,6 +834,7 @@
 			id: "7D526A6A30016635"
 			rewards: [
 				{ id: "5B0CA6EA5E61A8C3", type: "xp", xp: 100 }
+				{ id: "187C28726FD357E8", table_id: 4350395280042841880L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -844,6 +862,7 @@
 			rewards: [
 				{ count: 1, id: "721D97AF5B861337", item: { count: 1, id: "neovitae:arcane_scribe_tool" }, type: "item" }
 				{ id: "3B908C60D79232EC", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3DF25005503DFCB7", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "347676725107C932", item: { count: 1, id: "neovitae:experience_tome" }, type: "item" }
@@ -857,6 +876,7 @@
 			id: "339FDDA73A5920E4"
 			rewards: [
 				{ id: "38B4852AE9813560", type: "xp", xp: 500 }
+				{ id: "773FDED11CFAB444", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -909,6 +929,7 @@
 			rewards: [
 				{ count: 2, id: "53E45B521F8C1C53", item: { count: 1, id: "neovitae:ingot_hellforged" }, type: "item" }
 				{ id: "5363E315A100FA38", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "315B8269E7C25B6F", table_id: 3990891388480168267L, type: "choice" }
 			]
 			tasks: [
 				{ id: "15AC8B2BA2302539", item: { count: 1, id: "neovitae:lex_vitae" }, type: "item" }

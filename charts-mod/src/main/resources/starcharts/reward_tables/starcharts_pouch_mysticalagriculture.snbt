@@ -1,0 +1,16 @@
+{
+	id: "5206A601AD0523FD"
+	loot_size: 1
+	order_index: 219
+	rewards: [
+		{ count: 32, id: "12AC506661AA4018", item: { count: 1, id: "mysticalagriculture:inferium_essence" }, weight: 10.0f }
+		{ count: 8, id: "556F2B16F6FBD287", item: { count: 1, id: "mysticalagriculture:prosperity_shard" }, weight: 10.0f }
+		{ count: 8, id: "1140B61CBE3EE308", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, weight: 10.0f }
+		{ count: 8, id: "79B9F85980E62C90", item: { count: 1, id: "mysticalagriculture:soulium_dust" }, weight: 10.0f }
+		{ count: 8, id: "349A71D5DE795103", item: { count: 1, id: "mysticalagriculture:tertium_essence" }, weight: 4.0f }
+		{ count: 2, id: "1B75761F72EDFDB7", item: { count: 1, id: "mysticalagriculture:prosperity_seed_base" }, weight: 4.0f }
+		{ count: 2, id: "71EA086A0E61012A", item: { count: 1, id: "mysticalagriculture:mystical_fertilizer" }, weight: 4.0f }
+		{ count: 4, id: "5DF5B0CE59D33004", item: { count: 1, id: "mysticalagriculture:imperium_essence" } }
+	]
+	use_title: true
+}

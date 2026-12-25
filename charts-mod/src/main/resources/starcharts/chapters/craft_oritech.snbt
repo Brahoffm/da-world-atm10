@@ -90,6 +90,7 @@
 			id: "19724ACD80F5030F"
 			rewards: [
 				{ id: "350AF2A01F8C609D", type: "xp", xp: 50 }
+				{ id: "74E866F057B830D9", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -140,6 +141,7 @@
 			id: "13E72B55436E6C3D"
 			rewards: [
 				{ id: "585671CE52C946FD", type: "xp", xp: 50 }
+				{ id: "1EE5A762609D3D86", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -191,6 +193,8 @@
 			rewards: [
 				{ count: 16, id: "3B73E22C3FC28780", item: { count: 1, id: "oritech:machine_plating_block" }, type: "item" }
 				{ id: "3189789213C90BA7", type: "xp", xp: 50 }
+				{ id: "7DE84AE79AD6C086", table_id: 6801566288205897114L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1482F1C24EF85E7F", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -305,6 +309,7 @@
 			id: "1B72393720A42A58"
 			rewards: [
 				{ id: "35B960A2EA64B89F", type: "xp", xp: 50 }
+				{ id: "72411ACD58F9EC3E", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -343,6 +348,7 @@
 			id: "179AD56DB6234A15"
 			rewards: [
 				{ id: "7B242EEC07B05C78", type: "xp", xp: 50 }
+				{ id: "592863885D3CA25C", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -370,6 +376,7 @@
 			rewards: [
 				{ count: 16, id: "147436C0AA8C83BC", item: { count: 1, id: "oritech:energy_pipe" }, type: "item" }
 				{ id: "7AB4276291AD8F45", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "13FD9EC56BF537A8", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "57C6FFFCA6E00F51", item: { count: 1, id: "oritech:charger_block" }, type: "item" }
@@ -444,6 +451,7 @@
 			id: "1B16810E50CD9AFA"
 			rewards: [
 				{ id: "3694C60A64D103A0", type: "xp", xp: 100 }
+				{ id: "17909754A6827146", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -506,6 +514,7 @@
 			id: "17548BE5071111A1"
 			rewards: [
 				{ id: "7FE41A366EF291D2", type: "xp", xp: 100 }
+				{ id: "126C20C5535460D3", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -583,6 +592,7 @@
 			rewards: [
 				{ count: 8, id: "1C16AFC79FC0DC3C", item: { count: 1, id: "oritech:plastic_sheet" }, type: "item" }
 				{ id: "32479DFEB67C4EE0", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7C988605AF282720", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "194F5BEE9123ACB0", item: { count: 1, id: "oritech:advanced_computing_engine" }, type: "item" }
@@ -646,6 +656,7 @@
 			id: "705BB7817F29BD80"
 			rewards: [
 				{ id: "3D02CA9605D2B376", type: "xp", xp: 100 }
+				{ id: "3BA781B6A32C1C6B", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -732,6 +743,7 @@
 			id: "3DC9E464A4C5002F"
 			rewards: [
 				{ id: "56E6B0D948BC222B", type: "xp", xp: 100 }
+				{ id: "1FB019F909C9CC66", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -746,6 +758,7 @@
 			id: "181D05DEBD82FB82"
 			rewards: [
 				{ id: "3FEA1C8F4AD30D80", type: "xp", xp: 100 }
+				{ id: "369F5243F54C8889", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -761,6 +774,7 @@
 			rewards: [
 				{ count: 4, id: "5B40F82D072ED046", item: { count: 1, id: "oritech:adamant_ingot" }, type: "item" }
 				{ id: "50A20B2A80167E50", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1AD024DE7DAFA6CB", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7F2D8D6D0B8931D0", item: { count: 1, id: "oritech:overcharged_crystal" }, type: "item" }
@@ -823,6 +837,7 @@
 			id: "16AE20B7A07D5ED5"
 			rewards: [
 				{ id: "110586AE60F4E2ED", type: "xp", xp: 100 }
+				{ id: "760FD1FF616D6884", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -969,6 +984,7 @@
 			id: "3CA220C55D3BD8F4"
 			rewards: [
 				{ id: "3362BF3DDE314F32", type: "xp", xp: 100 }
+				{ id: "559675F119888560", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -984,6 +1000,7 @@
 			rewards: [
 				{ count: 2, id: "11B47CC0FCC3F4E9", item: { count: 1, id: "oritech:machine_speed_addon" }, type: "item" }
 				{ id: "386D8A95D20D78A4", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "11B15217BE732DF1", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5CD7E9C637189AE2", item: { count: 1, id: "oritech:shrinker_block" }, type: "item" }
@@ -1046,6 +1063,7 @@
 			id: "3CF83234E6CD0720"
 			rewards: [
 				{ id: "5DB186D4EED7D8D0", type: "xp", xp: 100 }
+				{ id: "7E98986C0BA4BB59", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1060,6 +1078,7 @@
 			id: "7CFD2A46FB521F2E"
 			rewards: [
 				{ id: "71B6E0D755A8C71A", type: "xp", xp: 100 }
+				{ id: "37C01C7D9EBB31F5", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1146,6 +1165,7 @@
 			id: "3E62E2F5FB0C5B49"
 			rewards: [
 				{ id: "3B7FFFDA04766F98", type: "xp", xp: 100 }
+				{ id: "151F556C770751A8", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1173,6 +1193,7 @@
 			rewards: [
 				{ count: 4, id: "55B157D2A192808B", item: { count: 1, id: "oritech:machine_core_3" }, type: "item" }
 				{ id: "3A10BD3F0BC2094A", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "13C54AF7EA9CEDC5", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "76D974ACA3CB6030", item: { count: 1, id: "oritech:unstable_container" }, type: "item" }
@@ -1211,6 +1232,7 @@
 			id: "786EE8917DACF13F"
 			rewards: [
 				{ id: "77B6B55A18839A5C", type: "xp", xp: 250 }
+				{ id: "16D666945436F532", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1237,6 +1259,7 @@
 			id: "794E87C90A3A4575"
 			rewards: [
 				{ id: "74132B580F2609AB", type: "xp", xp: 250 }
+				{ id: "7B7E3FFF6DA7AE65", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1288,6 +1311,7 @@
 			rewards: [
 				{ count: 8, id: "51D7C3ECF80872A1", item: { count: 1, id: "oritech:superconductor" }, type: "item" }
 				{ id: "30669D30EF12F637", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3E2CE609D7E9F591", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5AD22307EF61085C", item: { count: 1, id: "oritech:particle_collector_block" }, type: "item" }
@@ -1350,6 +1374,7 @@
 			id: "7DCB7A28F19272DE"
 			rewards: [
 				{ id: "5288BD8E0094C172", type: "xp", xp: 250 }
+				{ id: "5C9A4883828739A3", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1436,6 +1461,7 @@
 			id: "3D6A75B7F37BE62F"
 			rewards: [
 				{ id: "1B021D4AB097336D", type: "xp", xp: 250 }
+				{ id: "35CD5C3F92FF7539", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1451,6 +1477,7 @@
 			rewards: [
 				{ count: 4, id: "16857F52282475FE", item: { count: 1, id: "oritech:reactor_vent" }, type: "item" }
 				{ id: "3A3B13EC6E735C84", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "11D3971792ED666D", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1C22AFE8660C81E7", item: { count: 1, id: "oritech:reactor_redstone_port" }, type: "item" }
@@ -1489,6 +1516,7 @@
 			id: "5F36C45A83D0B203"
 			rewards: [
 				{ id: "3A2122A0F73A14B6", type: "xp", xp: 100 }
+				{ id: "3AD77BC9B64A37E1", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1503,6 +1531,7 @@
 			id: "30EE677979F57253"
 			rewards: [
 				{ id: "7804C0B3928D1FA5", type: "xp", xp: 100 }
+				{ id: "1394B0E28B237E6D", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1541,6 +1570,7 @@
 			id: "7BE11D5092B5D90C"
 			rewards: [
 				{ id: "753D40B3601734D2", type: "xp", xp: 100 }
+				{ id: "50CBF4A84DA71621", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1591,6 +1621,7 @@
 			id: "3E3F750CDF0E06AC"
 			rewards: [
 				{ id: "5A41B778C2F14C80", type: "xp", xp: 100 }
+				{ id: "789084A6BCE1D849", table_id: 6801566288205897114L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1630,6 +1661,7 @@
 			rewards: [
 				{ count: 1, id: "196DF2E359EE6514", item: { count: 1, id: "oritech:unholy_intelligence" }, type: "item" }
 				{ id: "336241FA548FDF7F", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "54549F5ACB6B9EBD", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "54802C010DFDCE5C", item: { count: 1, id: "oritech:arcane_augment_station" }, type: "item" }

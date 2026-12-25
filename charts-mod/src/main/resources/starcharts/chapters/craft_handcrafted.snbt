@@ -69,6 +69,7 @@
 			id: "3E6F634F8350300F"
 			rewards: [
 				{ id: "721F674CF615C92A", type: "xp", xp: 50 }
+				{ id: "3FD84576691D21AD", table_id: 6571849670426934414L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -123,6 +124,7 @@
 			id: "764FFB68F93AEBEA"
 			rewards: [
 				{ id: "313AAAAC7099DF98", type: "xp", xp: 50 }
+				{ id: "7062588667B68CE1", table_id: 6571849670426934414L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -152,6 +154,7 @@
 			rewards: [
 				{ count: 32, id: "51D69BABDDEE4DE7", item: { count: 1, id: "minecraft:oak_log" }, type: "item" }
 				{ id: "1266C9F39AFBED12", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7611F7F83EC9F4CC", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1EFDF4CCF69D0A6C", item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:oak_cabinet)item(storagedelight:oak_drawer)item(storagedelight:glass_oak_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -192,6 +195,7 @@
 			id: "7ACEBB7E34E02728"
 			rewards: [
 				{ id: "3CAF724033A58442", type: "xp", xp: 50 }
+				{ id: "31E69F01FFE59C3F", table_id: 6571849670426934414L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -258,6 +262,7 @@
 			rewards: [
 				{ count: 64, id: "766EAB46AA4E932E", item: { count: 1, id: "minecraft:stone" }, type: "item" }
 				{ id: "5B078BED0A15D0F2", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1E083F89F96AC806", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3D0130797CFFCF9F", item: { components: { "ftbfiltersystem:filter": "or(item(everythingcopper:copper_ladder)item(everythingcopper:copper_rail)item(everythingcopper:copper_hopper)item(everythingcopper:copper_anvil))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -338,6 +343,7 @@
 			id: "1A7F776D0BA45232"
 			rewards: [
 				{ id: "552583F7AEE81385", type: "xp", xp: 50 }
+				{ id: "16534507CC0CFE6B", table_id: 6571849670426934414L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -406,6 +412,7 @@
 			rewards: [
 				{ count: 16, id: "586D158BA9EB19DE", item: { count: 1, id: "minecraft:glowstone" }, type: "item" }
 				{ id: "16889E8479B5AD83", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "34A3051A544080F4", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "52AC2ABA9F739634", item: { components: { "ftbfiltersystem:filter": "or(item(additional_lights:al_lamp_oak_planks)item(additional_lights:fire_pit_l_stone_bricks)item(additional_lights:standing_torch_l_stone_bricks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

@@ -150,6 +150,8 @@
 			rewards: [
 				{ count: 8, id: "7689058CA466E8B2", item: { count: 1, id: "mahoutsukai:powdered_iron" }, type: "item" }
 				{ id: "5DB2B50094FC4FD7", type: "xp", xp: 50 }
+				{ id: "5EC0E5C4718B54DA", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "72743CBED06B547B", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -250,6 +252,7 @@
 			id: "1A8556DD1CA75BF4"
 			rewards: [
 				{ id: "715978D8057BF826", type: "xp", xp: 100 }
+				{ id: "3064AE498ED3FCC1", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -288,6 +291,7 @@
 			id: "5142F8AFDEBBC915"
 			rewards: [
 				{ id: "7BB3823173423E0F", type: "xp", xp: 100 }
+				{ id: "1D0C9E03DFC7146A", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -327,6 +331,7 @@
 			rewards: [
 				{ count: 2, id: "5904E0670D3B01AF", item: { count: 1, id: "mahoutsukai:spell_cloth" }, type: "item" }
 				{ id: "5E4D703C91B5246E", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "590EF53097955B11", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3112B3FCD6C9CAA4", item: { count: 1, id: "mahoutsukai:mahoujin_projector" }, type: "item" }

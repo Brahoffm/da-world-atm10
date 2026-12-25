@@ -41,6 +41,7 @@
 			id: "71A531099660266E"
 			rewards: [
 				{ id: "1F6366B8DA6A2028", type: "xp", xp: 50 }
+				{ id: "750A91AC44208584", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -151,6 +152,7 @@
 			id: "7E98FA54F76AD33F"
 			rewards: [
 				{ id: "59CC0213804AB03E", type: "xp", xp: 50 }
+				{ id: "705C828E6A7A8A27", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -177,6 +179,7 @@
 			id: "753330CA8FEBC181"
 			rewards: [
 				{ id: "73BE0F09CC9884BC", type: "xp", xp: 50 }
+				{ id: "7542FA1D32004971", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -192,6 +195,7 @@
 			rewards: [
 				{ count: 4, id: "7E53F9AD2F46D736", item: { count: 1, id: "evilcraft:dark_gem" }, type: "item" }
 				{ id: "713437CC43C0F511", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5B6FADAFC9874828", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5444E07B302CB196", item: { count: 1, id: "evilcraft:entangled_chalice" }, type: "item" }
@@ -280,6 +284,7 @@
 			id: "7F79A943CEF94523"
 			rewards: [
 				{ id: "3FC54C4E0F2B51B5", type: "xp", xp: 100 }
+				{ id: "112B5C806CA7FCB4", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -355,6 +360,7 @@
 			id: "71ED479FDFF0E6D6"
 			rewards: [
 				{ id: "3DF4A414919DE42E", type: "xp", xp: 100 }
+				{ id: "70BE7F7C7461D9AD", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -370,6 +376,7 @@
 			rewards: [
 				{ count: 2, id: "3FE1F272041ABA2C", item: { count: 1, id: "evilcraft:dark_power_gem" }, type: "item" }
 				{ id: "308DA6A0283981B1", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "35DEA382CF7FCFB3", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7BF341226D27771F", item: { count: 1, id: "evilcraft:exalted_crafter_empowered" }, type: "item" }
@@ -397,6 +404,7 @@
 			id: "39FED8045132D877"
 			rewards: [
 				{ id: "320FC34086BE2BFB", type: "xp", xp: 250 }
+				{ id: "15BC8981053B32FC", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -483,6 +491,7 @@
 			id: "776C2C1E8801B3C8"
 			rewards: [
 				{ id: "77C6A8FA2E9C11AA", type: "xp", xp: 250 }
+				{ id: "502C19F81489BC28", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -533,6 +542,7 @@
 			id: "57612B96261325E8"
 			rewards: [
 				{ id: "1EDEF25FDCC23EA9", type: "xp", xp: 250 }
+				{ id: "160D9F69E30E7F85", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -572,6 +582,7 @@
 			rewards: [
 				{ count: 1, id: "17ADC04AAF775372", item: { count: 1, id: "evilcraft:garmonbozia" }, type: "item" }
 				{ id: "798ECF61D09229DE", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "5DEA5836D2FE5C95", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "70BCA60C71F21D19", item: { count: 1, id: "evilcraft:vengeance_pickaxe" }, type: "item" }
@@ -598,6 +609,7 @@
 			id: "584085DAC3CC5985"
 			rewards: [
 				{ id: "1247A714116728E7", type: "xp", xp: 100 }
+				{ id: "50601F4A7D262A4C", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -708,6 +720,7 @@
 			id: "177C58EBD63E9BDD"
 			rewards: [
 				{ id: "5FBAC3E99C27FBC1", type: "xp", xp: 100 }
+				{ id: "74736AFEE7C9165A", table_id: 8635643894099003682L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -747,6 +760,7 @@
 			rewards: [
 				{ count: 1, id: "1A40784F9C4BA0D0", item: { count: 1, id: "evilcraft:blood_orb_filled" }, type: "item" }
 				{ id: "1A6EF0EDC588C2BC", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7501740CD675CCE5", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1D08875C35A6F3FA", item: { count: 1, id: "evilcraft:eternal_water" }, type: "item" }

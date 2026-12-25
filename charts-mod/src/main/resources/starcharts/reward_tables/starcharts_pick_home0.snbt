@@ -1,0 +1,14 @@
+{
+	id: "168FB4BCF636451D"
+	loot_size: 1
+	order_index: 271
+	rewards: [
+		{ count: 64, id: "5108615263D280A5", item: { count: 1, id: "minecraft:oak_log" } }
+		{ count: 64, id: "1C77D451938B3F96", item: { count: 1, id: "minecraft:stone_bricks" } }
+		{ count: 64, id: "3750DAEB20715078", item: { count: 1, id: "minecraft:glass" } }
+		{ count: 8, id: "3A028EADCEDE9B66", item: { count: 1, id: "minecraft:chest" } }
+		{ count: 16, id: "1C68E560D014CCD9", item: { count: 1, id: "minecraft:lantern" } }
+		{ count: 64, id: "5E395E78D9BF1DBC", item: { count: 1, id: "minecraft:white_wool" } }
+	]
+	use_title: true
+}

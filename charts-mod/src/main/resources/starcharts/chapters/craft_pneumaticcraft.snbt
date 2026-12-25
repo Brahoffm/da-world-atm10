@@ -90,6 +90,7 @@
 			id: "5534B325563C931A"
 			rewards: [
 				{ id: "1F4990F6E8BCBA75", type: "xp", xp: 50 }
+				{ id: "3AAAB06A7922CF80", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -141,6 +142,7 @@
 			id: "58208943A08C8D61"
 			rewards: [
 				{ id: "3FFFE0725BE39438", type: "xp", xp: 50 }
+				{ id: "1175520E80EC0486", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -216,6 +218,7 @@
 			rewards: [
 				{ count: 16, id: "12C8CC974895F420", item: { count: 1, id: "pneumaticcraft:pressure_tube" }, type: "item" }
 				{ id: "137745B993ED3E92", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1B56CF264BE803E8", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3993E942AE1B796A", item: { count: 1, id: "pneumaticcraft:pneumatic_dynamo" }, type: "item" }
@@ -291,6 +294,7 @@
 			id: "19D5F662504BEFB2"
 			rewards: [
 				{ id: "35C79D887CB2A3E8", type: "xp", xp: 100 }
+				{ id: "3605229557217C53", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -390,6 +394,8 @@
 			rewards: [
 				{ count: 32, id: "36629EBA1FD536FA", item: { count: 1, id: "pneumaticcraft:reinforced_stone" }, type: "item" }
 				{ id: "1B813DB57DBC0C94", type: "xp", xp: 100 }
+				{ id: "350DBAC9FC16BB05", table_id: 5959292894817833053L, type: "random" }
+				{ exclude_from_claim_all: true, id: "13CAC06DAD0E8ACF", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -454,6 +460,7 @@
 			id: "575C210CFC14A184"
 			rewards: [
 				{ id: "1BD2ABFB2988B4E5", type: "xp", xp: 100 }
+				{ id: "78FB98463D9A9F64", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -468,6 +475,7 @@
 			id: "7B0AB8BD72D7C2E1"
 			rewards: [
 				{ id: "7009E0813510D686", type: "xp", xp: 100 }
+				{ id: "33BC3625CDDFA487", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -568,6 +576,7 @@
 			rewards: [
 				{ count: 2, id: "5231BEEB62016D19", item: { count: 1, id: "pneumaticcraft:small_tank" }, type: "item" }
 				{ id: "7ADA64C858BCD08B", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7BB0B7C3B0DBB6D0", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "3B481CD9FFF6BF66", item: { count: 1, id: "pneumaticcraft:thermal_lagging" }, type: "item" }
@@ -703,6 +712,7 @@
 			rewards: [
 				{ count: 16, id: "3FB4547AB50078FF", item: { count: 1, id: "pneumaticcraft:pressure_tube" }, type: "item" }
 				{ id: "1B9746447B59AAB7", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "33E9C27887E679FC", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5F97FFA5AE642952", item: { count: 1, id: "pneumaticcraft:module_expansion_card" }, type: "item" }
@@ -765,6 +775,7 @@
 			id: "1088D4DADDF34FD2"
 			rewards: [
 				{ id: "5BE3507F80568246", type: "xp", xp: 50 }
+				{ id: "34F0099EED4BF5E1", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -803,6 +814,7 @@
 			id: "70F14B813C3B74B6"
 			rewards: [
 				{ id: "1573C3C840C42F6A", type: "xp", xp: 50 }
+				{ id: "7E59A686C56AD3A4", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -889,6 +901,7 @@
 			id: "5D05C2AD84A2EA1E"
 			rewards: [
 				{ id: "797C77A0144A3DEB", type: "xp", xp: 50 }
+				{ id: "73CAA121F96B6F19", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -916,6 +929,7 @@
 			rewards: [
 				{ count: 2, id: "1B2CCCE5A2D156B5", item: { count: 1, id: "pneumaticcraft:air_canister" }, type: "item" }
 				{ id: "5FB0D1083EF47EEC", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "18DB85C27F1109FE", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "19CDBB2A91170BED", item: { count: 1, id: "pneumaticcraft:sentry_turret" }, type: "item" }
@@ -928,6 +942,7 @@
 			id: "763FFDE859E3B2C7"
 			rewards: [
 				{ id: "55195F27A9B51BB2", type: "xp", xp: 250 }
+				{ id: "7AEDED81921EF335", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -954,6 +969,7 @@
 			id: "11BF3EBE10EF1E7B"
 			rewards: [
 				{ id: "134B5154EC442A83", type: "xp", xp: 250 }
+				{ id: "721B58B8026C9C75", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1052,6 +1068,7 @@
 			id: "78331395D29B0C5A"
 			rewards: [
 				{ id: "5F661B8FA891E593", type: "xp", xp: 250 }
+				{ id: "10E057869A75BB8E", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1079,6 +1096,7 @@
 			rewards: [
 				{ count: 64, id: "70FC0D285AE0AD0E", item: { count: 1, id: "pneumaticcraft:programming_puzzle" }, type: "item" }
 				{ id: "1EB062E380A53AC9", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7A7622BE32F0B721", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "37E60BC7D4E3C349", item: { count: 1, id: "pneumaticcraft:remote" }, type: "item" }
@@ -1167,6 +1185,8 @@
 			rewards: [
 				{ count: 2, id: "33A4D488BE063620", item: { count: 1, id: "pneumaticcraft:printed_circuit_board" }, type: "item" }
 				{ id: "7343764EA1832ED4", type: "xp", xp: 250 }
+				{ id: "3FDD7FED758DA9DA", table_id: 5959292894817833053L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3CA879F88117E6CB", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1195,6 +1215,7 @@
 			id: "5CE0BD86E997743D"
 			rewards: [
 				{ id: "74DC7424803BA20D", type: "xp", xp: 250 }
+				{ id: "7CC57BB24AD9DF69", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1353,6 +1374,7 @@
 			id: "31BD5A083D24812D"
 			rewards: [
 				{ id: "5FF23AA509B3B729", type: "xp", xp: 250 }
+				{ id: "7AFE1F73B2CFD87C", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1452,6 +1474,7 @@
 			rewards: [
 				{ count: 2, id: "74DED84C1F765019", item: { count: 1, id: "pneumaticcraft:speed_upgrade" }, type: "item" }
 				{ id: "1B2093DA8AA61BAC", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "17E07A60C80CFBAC", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3501FBFD86F39315", item: { count: 1, id: "pneumaticcraft:stomp_upgrade" }, type: "item" }
@@ -1490,6 +1513,7 @@
 			id: "16597B949E5146B2"
 			rewards: [
 				{ id: "52167890B18A956C", type: "xp", xp: 100 }
+				{ id: "3D35CF2BA2619B19", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1529,6 +1553,7 @@
 			id: "35E3B91340EB8449"
 			rewards: [
 				{ id: "5663E59EBE71DD20", type: "xp", xp: 100 }
+				{ id: "32BFABE3F46263AD", table_id: 5959292894817833053L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1641,6 +1666,7 @@
 			rewards: [
 				{ count: 1, id: "307AA377BC73D217", item: { count: 1, id: "pneumaticcraft:air_canister" }, type: "item" }
 				{ id: "7AB449909B5A6F58", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5870CA91999A3C7B", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "51D48F99F36A7785", item: { count: 1, id: "pneumaticcraft:sourdough_bread" }, type: "item" }

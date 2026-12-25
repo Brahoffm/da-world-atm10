@@ -67,6 +67,7 @@
 			id: "1534B0DC9D44F23D"
 			rewards: [
 				{ id: "3657561E5ED8EA63", type: "xp", xp: 250 }
+				{ id: "3BEB89DBB4B8841F", table_id: 6874186861644470356L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -81,6 +82,7 @@
 			id: "378AE361DE7BDF60"
 			rewards: [
 				{ id: "1E713C21D90B4D4A", type: "xp", xp: 250 }
+				{ id: "5C2F05939ECD71FF", table_id: 6874186861644470356L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -110,6 +112,7 @@
 			rewards: [
 				{ count: 1, id: "18D5A64DD5C13A9C", item: { count: 1, id: "extradisks:withering_processor" }, type: "item" }
 				{ id: "7A41DA065DCDA961", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3255301CF50437F4", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "15DDAC1AB81D1EC7", item: { components: { "ftbfiltersystem:filter": "or(item(extradisks:65536b_chemical_storage_disk)item(extradisks:262144b_chemical_storage_disk)item(extradisks:1048576b_chemical_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -137,6 +140,7 @@
 			id: "73245852277FD9AB"
 			rewards: [
 				{ id: "53BFB6F202F8D1B9", type: "xp", xp: 250 }
+				{ id: "16CB692D195ADBA5", table_id: 6874186861644470356L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -191,6 +195,7 @@
 			id: "7C15DCF1C84A26F0"
 			rewards: [
 				{ id: "315B0EC96C016DDF", type: "xp", xp: 250 }
+				{ id: "704809D8A59A489A", table_id: 6874186861644470356L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -245,6 +250,7 @@
 			rewards: [
 				{ count: 16, id: "56F97C4E3DC2F177", item: { count: 1, id: "refinedstorage:quartz_enriched_iron" }, type: "item" }
 				{ id: "55CD76C2ACD3156F", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "35358BABF49F9541", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5B2BCDC912A4F782", item: { components: { "ftbfiltersystem:filter": "or(item(refinedtypes:1k_soul_storage_disk)item(refinedtypes:8k_soul_storage_disk)item(refinedtypes:64k_soul_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

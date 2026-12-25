@@ -103,6 +103,7 @@
 			id: "1515C8A49A369D0E"
 			rewards: [
 				{ id: "78C78DAC735D1797", type: "xp", xp: 100 }
+				{ id: "316A0B039D652554", table_id: 4429742809230322946L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -117,6 +118,7 @@
 			id: "5134B0F57A014DFD"
 			rewards: [
 				{ id: "3C2E13AEB3D75C3B", type: "xp", xp: 100 }
+				{ id: "1F595E828C298CAC", table_id: 4429742809230322946L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -193,6 +195,7 @@
 			rewards: [
 				{ count: 8, id: "10441A16701DF98C", item: { count: 1, id: "createaddition:copper_wire" }, type: "item" }
 				{ id: "74B3878CD721854A", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "193E1EB09175B14E", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7EC31C8D1B7BA281", item: { count: 1, id: "createaddition:digital_adapter" }, type: "item" }
@@ -231,6 +234,7 @@
 			id: "3547363D4210D0B5"
 			rewards: [
 				{ id: "1836AC2D9ED1752B", type: "xp", xp: 250 }
+				{ id: "19C49456BF3C2503", table_id: 4429742809230322946L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -257,6 +261,7 @@
 			id: "5C6E2D61BBB3C4A7"
 			rewards: [
 				{ id: "1AEE01F74D379B89", type: "xp", xp: 250 }
+				{ id: "3A5A35F7B61D100B", table_id: 4429742809230322946L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -319,6 +324,7 @@
 			id: "3DFD42CBB740A000"
 			rewards: [
 				{ id: "17E09B26EEDB6178", type: "xp", xp: 250 }
+				{ id: "1310B1159C18B95E", table_id: 4429742809230322946L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -346,6 +352,7 @@
 			rewards: [
 				{ count: 16, id: "7DBC0AC157F859FE", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
 				{ id: "5AF38B79BAC69A89", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7E74055A7827E076", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1F456E1A55F43180", item: { count: 1, id: "create_hypertube:hypertube_accelerator" }, type: "item" }
@@ -387,6 +394,7 @@
 			id: "59A6D2D2CBD63757"
 			rewards: [
 				{ id: "1F584A1F8AF8D037", type: "xp", xp: 100 }
+				{ id: "1EB1A82E60F0F40E", table_id: 4429742809230322946L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -414,6 +422,8 @@
 			rewards: [
 				{ count: 8, id: "7494AB39387BE0A7", item: { count: 1, id: "create:brass_ingot" }, type: "item" }
 				{ id: "71ED6F241BEDA845", type: "xp", xp: 100 }
+				{ id: "75FFB7BA817D447B", table_id: 4429742809230322946L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1E33F09D72141EBA", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

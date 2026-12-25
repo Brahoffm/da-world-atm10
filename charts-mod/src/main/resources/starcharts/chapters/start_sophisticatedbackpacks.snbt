@@ -66,6 +66,7 @@
 			id: "34EA6542380F6704"
 			rewards: [
 				{ id: "195246AFE14DD522", type: "xp", xp: 50 }
+				{ id: "3BDB5A7F36231C9D", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -80,6 +81,7 @@
 			id: "1304B352094D7C14"
 			rewards: [
 				{ id: "73D715A540E42ACC", type: "xp", xp: 50 }
+				{ id: "7FBC6D39002E3754", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -121,6 +123,7 @@
 			id: "1346A2F068C8FFD0"
 			rewards: [
 				{ id: "54714593A8EFE35A", type: "xp", xp: 50 }
+				{ id: "7487F817ADDA82D9", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -183,6 +186,7 @@
 			id: "7AC7F4E925512684"
 			rewards: [
 				{ id: "1753AEDCEC2A1764", type: "xp", xp: 50 }
+				{ id: "53F3155B3B469EF7", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -210,6 +214,7 @@
 			rewards: [
 				{ count: 8, id: "36BB9DDE6D96A667", item: { count: 1, id: "minecraft:leather" }, type: "item" }
 				{ id: "5F079F7B84DB76AB", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7F0A9940DC9343DD", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "78C8327EF76C0720", item: { count: 1, id: "sophisticatedbackpacks:sleeping_upgrade" }, type: "item" }
@@ -222,6 +227,7 @@
 			id: "32805B2C5AB03898"
 			rewards: [
 				{ id: "577CDC59B295B1D3", type: "xp", xp: 100 }
+				{ id: "77E5AF4A61BC503D", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -272,6 +278,7 @@
 			id: "7BCEDF6F9BC368BA"
 			rewards: [
 				{ id: "1E33770049D3B69F", type: "xp", xp: 100 }
+				{ id: "5966B2FB282D95B0", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -311,6 +318,7 @@
 			rewards: [
 				{ count: 4, id: "5F214D7716102461", item: { count: 1, id: "minecraft:chest" }, type: "item" }
 				{ id: "1ADC5F43C21DC71A", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "59846EC3B902097F", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "76EBD85D3F423EEB", item: { count: 1, id: "sophisticatedbackpacks:advanced_filter_upgrade" }, type: "item" }
@@ -323,6 +331,7 @@
 			id: "7642229FEC97E3C1"
 			rewards: [
 				{ id: "782B7A2320AC11D3", type: "xp", xp: 100 }
+				{ id: "7946857E2099D025", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -362,6 +371,8 @@
 			rewards: [
 				{ count: 64, id: "7FFB56AE9557B5E1", item: { count: 1, id: "minecraft:cobblestone" }, type: "item" }
 				{ id: "5AF21F071EA3C19E", type: "xp", xp: 100 }
+				{ id: "10614C238C6DE695", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "384706D80A3803EC", table_id: 1625716714181641501L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -414,6 +425,7 @@
 			id: "1201E78A578C1355"
 			rewards: [
 				{ id: "709904CCE762A052", type: "xp", xp: 150 }
+				{ id: "59D855D2DE3821F7", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -428,6 +440,7 @@
 			id: "71D124D6EE2A006C"
 			rewards: [
 				{ id: "7515633CD9EEC658", type: "xp", xp: 150 }
+				{ id: "1FF88617AFB1C15F", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -444,6 +457,7 @@
 			rewards: [
 				{ count: 4, id: "77697C3848367C13", item: { count: 1, id: "minecraft:copper_block" }, type: "item" }
 				{ id: "16E70789FB967AF9", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "110A90C038976854", table_id: 8906802929514222475L, type: "choice" }
 			]
 			tasks: [
 				{ id: "122103E8284ECD46", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:stack_downgrade_tier_1)item(sophisticatedbackpacks:stack_downgrade_tier_2)item(sophisticatedbackpacks:stack_downgrade_tier_3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -456,6 +470,7 @@
 			id: "173CBD3169C029A0"
 			rewards: [
 				{ id: "5C9D4128B5C4F956", type: "xp", xp: 100 }
+				{ id: "18AB921B1EFBEBEB", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -518,6 +533,7 @@
 			id: "730B94703D749DD9"
 			rewards: [
 				{ id: "7F129722ADD84008", type: "xp", xp: 100 }
+				{ id: "124C1B4410501FC3", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -560,6 +576,7 @@
 			rewards: [
 				{ count: 32, id: "3F8C6F511AFA0B94", item: { count: 1, id: "minecraft:coal" }, type: "item" }
 				{ id: "3BE22ADD1A62B03D", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1B700D50050E23E8", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "13DA91A0B668A8BD", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:chipped/mason_table_upgrade)item(sophisticatedbackpacks:chipped/carpenters_table_upgrade)item(sophisticatedbackpacks:chipped/glassblower_upgrade)item(sophisticatedbackpacks:chipped/loom_table_upgrade)item(sophisticatedbackpacks:chipped/botanist_workbench_upgrade)item(sophisticatedbackpacks:chipped/alchemy_bench_upgrade)item(sophisticatedbackpacks:chipped/tinkering_table_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -572,6 +589,7 @@
 			id: "73BCAECB4A958D3F"
 			rewards: [
 				{ id: "337C6A543DF9B18E", type: "xp", xp: 150 }
+				{ id: "54897F4C07786649", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -610,6 +628,7 @@
 			id: "3545888D44E35D04"
 			rewards: [
 				{ id: "1344BC7AAED43E38", type: "xp", xp: 150 }
+				{ id: "571AD1B905A2809D", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -649,6 +668,7 @@
 			rewards: [
 				{ count: 8, id: "15F9F8832F0B83E3", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
 				{ id: "1A75F7A474AE6869", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "55B3BC36DCDD7F28", table_id: 8906802929514222475L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7446B4A3E7C0B2D8", item: { count: 1, id: "sophisticatedbackpacks:advanced_jukebox_upgrade" }, type: "item" }
@@ -661,6 +681,7 @@
 			id: "5517619DC54A149D"
 			rewards: [
 				{ id: "3E9A07510FA6AF97", type: "xp", xp: 150 }
+				{ id: "346D1F72A1C931D2", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -724,6 +745,7 @@
 			rewards: [
 				{ count: 8, id: "539771C13C607CED", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "349B1B5FAF9D8C5B", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "33DE61F696B3E40C", table_id: 8906802929514222475L, type: "choice" }
 			]
 			tasks: [
 				{ id: "13D40153B6D17D8B", item: { count: 1, id: "sophisticatedbackpacks:advanced_mob_catcher_upgrade" }, type: "item" }
@@ -736,6 +758,7 @@
 			id: "374626467054EC48"
 			rewards: [
 				{ id: "7D4B511565D4DE67", type: "xp", xp: 500 }
+				{ id: "398EA9028EE7B88B", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -751,6 +774,8 @@
 			rewards: [
 				{ count: 1, id: "579B9D61938DDF9A", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
 				{ id: "1ECC828B7C3DFDE4", type: "xp", xp: 500 }
+				{ id: "1E8202364A97C4E8", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1CCF6BD6DD983756", table_id: 8447733451670980187L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

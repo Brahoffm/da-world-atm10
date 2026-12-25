@@ -1,0 +1,15 @@
+{
+	id: "1DBFC5C9FFEB9299"
+	loot_size: 1
+	order_index: 229
+	rewards: [
+		{ count: 8, id: "54066FD59FE61FE3", item: { count: 1, id: "ad_astra:iron_plate" }, weight: 10.0f }
+		{ count: 8, id: "3A4C3B4FFD5EC9C1", item: { count: 1, id: "ad_astra:steel_plate" }, weight: 10.0f }
+		{ count: 1, id: "37D97323B72CD0E9", item: { count: 1, id: "ad_astra:oxygen_bucket" }, weight: 10.0f }
+		{ count: 2, id: "704E0E9F0981D591", item: { count: 1, id: "ad_astra:rocket_fin" }, weight: 10.0f }
+		{ count: 4, id: "1A8DC91E802AD56C", item: { count: 1, id: "ad_astra:desh_ingot" }, weight: 4.0f }
+		{ count: 1, id: "3376BFE38841898B", item: { count: 1, id: "ad_astra:steel_tank" }, weight: 4.0f }
+		{ count: 2, id: "1D415ED1288D58C1", item: { count: 1, id: "ad_astra:ostrum_ingot" } }
+	]
+	use_title: true
+}

@@ -41,6 +41,7 @@
 			id: "570D7F4BB0416E50"
 			rewards: [
 				{ id: "308783CB06D8C930", type: "xp", xp: 50 }
+				{ id: "56FC1B7FD2FE95BA", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -127,6 +128,7 @@
 			id: "56A0EECDD028C3CC"
 			rewards: [
 				{ id: "5F3F77FA2AE6764B", type: "xp", xp: 50 }
+				{ id: "70BA740C0CEE0F1A", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -180,6 +182,8 @@
 			rewards: [
 				{ count: 8, id: "1B4B72661B14A821", item: { count: 1, id: "rftoolsbase:dimensionalshard" }, type: "item" }
 				{ id: "16E37168BD8707D0", type: "xp", xp: 50 }
+				{ id: "3F26F6F12C622DA9", table_id: 4341076876370588057L, type: "random" }
+				{ exclude_from_claim_all: true, id: "162DB7B860489991", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -195,6 +199,7 @@
 			id: "1B0326CE6A3CE58D"
 			rewards: [
 				{ id: "3340B9974F1FD46D", type: "xp", xp: 100 }
+				{ id: "7D3A4269A32C9A77", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -270,6 +275,7 @@
 			id: "5D4CB276198A33BF"
 			rewards: [
 				{ id: "5E186A522B95E2AB", type: "xp", xp: 100 }
+				{ id: "36DFBFC779526D29", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -296,6 +302,7 @@
 			id: "33A67C7A06D295DB"
 			rewards: [
 				{ id: "531E819ED05BF487", type: "xp", xp: 100 }
+				{ id: "5C9C221A8D07EC13", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -349,6 +356,7 @@
 			rewards: [
 				{ count: 1, id: "5A38F543B65502EF", item: { count: 1, id: "rftoolsbase:infused_diamond" }, type: "item" }
 				{ id: "58376336BEB6D3D1", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1495AD10261EEA4D", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5CAC67795614BF7D", item: { count: 1, id: "rftoolsutility:redstone_receiver" }, type: "item" }
@@ -361,6 +369,7 @@
 			id: "7E37511C99F7A5F0"
 			rewards: [
 				{ id: "1A23535A3FE4D033", type: "xp", xp: 250 }
+				{ id: "31E4D925A9AFBD43", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -436,6 +445,7 @@
 			id: "19B439F4A8A9FB1E"
 			rewards: [
 				{ id: "3ADB6359B0E639DF", type: "xp", xp: 250 }
+				{ id: "517CB15FEE7C5ABC", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -476,6 +486,7 @@
 			rewards: [
 				{ count: 2, id: "1E4FB983ECB01076", item: { count: 1, id: "rftoolsbase:infused_enderpearl" }, type: "item" }
 				{ id: "5AACE7B9B6260C39", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3F2C9E305620184E", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "56EC0321E83F056C", item: { count: 1, id: "rftoolsbase:tablet" }, type: "item" }
@@ -488,6 +499,7 @@
 			id: "546EBCED7E007D39"
 			rewards: [
 				{ id: "1922D3CB99CFF207", type: "xp", xp: 250 }
+				{ id: "14CC2DAF395149EE", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -515,6 +527,7 @@
 			id: "10F566642E554372"
 			rewards: [
 				{ id: "7DCAE49B3179BA8F", type: "xp", xp: 250 }
+				{ id: "3E51164198A958BA", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -579,6 +592,7 @@
 			id: "1D8E901C8F14AE63"
 			rewards: [
 				{ id: "76B041DE4F78B6CD", type: "xp", xp: 250 }
+				{ id: "7C6A024DE18EEC97", table_id: 4341076876370588057L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -606,6 +620,7 @@
 			rewards: [
 				{ count: 16, id: "58BB81999D0614FB", item: { count: 1, id: "rftoolsbase:dimensionalshard" }, type: "item" }
 				{ id: "5B4EA020856FED7D", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "5986E6586A7C0054", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5FD01EF3ABBFC8A4", item: { count: 1, id: "rftoolsbuilder:vehicle_builder" }, type: "item" }

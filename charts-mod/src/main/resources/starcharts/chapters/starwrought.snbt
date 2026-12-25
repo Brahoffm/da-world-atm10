@@ -14,6 +14,7 @@
 			rewards: [
 				{ count: 32, id: "7A5FE76EEA5ABF5F", item: { count: 1, id: "minecraft:gravel" }, type: "item" }
 				{ id: "1C4B5598D8F65AD2", type: "xp", xp: 10 }
+				{ id: "7268F634BFBC1098", table_id: 6157656341584226561L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -29,6 +30,7 @@
 			rewards: [
 				{ count: 4, id: "5103D67D6E9A844C", item: { count: 1, id: "starwrought:stardust" }, type: "item" }
 				{ id: "197A9143048B897A", type: "xp", xp: 25 }
+				{ id: "392CC714AF076CE7", table_id: 6157656341584226561L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -136,6 +138,7 @@
 			rewards: [
 				{ count: 1, id: "74B4B72B5BA12970", item: { count: 1, id: "starwrought:fortune_rune" }, type: "item" }
 				{ id: "1A969F1AC42F7D4F", type: "xp", xp: 100 }
+				{ id: "1AF8889EE02097CD", table_id: 6157656341584226561L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -151,6 +154,7 @@
 			rewards: [
 				{ count: 32, id: "12BD0D0350AD7411", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "5501C5CEBBE38164", type: "xp", xp: 100 }
+				{ id: "59DB52D6B705DB9B", table_id: 6157656341584226561L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -166,6 +170,7 @@
 			rewards: [
 				{ count: 8, id: "3B585503D2CBB2DC", item: { count: 1, id: "starwrought:star_alloy" }, type: "item" }
 				{ id: "50D70FA9D18AFE2F", type: "xp", xp: 100 }
+				{ id: "5ADE4C21204C3B92", table_id: 6157656341584226561L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -246,6 +251,8 @@
 			rewards: [
 				{ count: 8, id: "30167A9462B199BC", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "5E3964DDAC27E8B7", type: "xp", xp: 250 }
+				{ id: "5BFFAF7E298C03A6", table_id: 6157656341584226561L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3C814EE4F3E95440", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -261,6 +268,8 @@
 			rewards: [
 				{ count: 2, id: "12AEB2C04C5340B3", item: { count: 1, id: "starwrought:speed_rune" }, type: "item" }
 				{ id: "379E09903BE8E02D", type: "xp", xp: 250 }
+				{ id: "776AB5600365E18C", table_id: 6157656341584226561L, type: "random" }
+				{ exclude_from_claim_all: true, id: "13653F04004ACEC9", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -278,6 +287,8 @@
 				{ count: 4, id: "51B8DE8FA9460018", item: { count: 1, id: "starwrought:void_matter" }, type: "item" }
 				{ count: 1, id: "7F13CE6337D9D029", item: { count: 1, id: "starwrought:void_crystal" }, type: "item" }
 				{ id: "1F215DDA85B6CC1C", type: "xp", xp: 250 }
+				{ id: "558EDAD996C74403", table_id: 6157656341584226561L, type: "random" }
+				{ exclude_from_claim_all: true, id: "14EEE1CF0BFB5173", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -293,6 +304,7 @@
 			rewards: [
 				{ count: 8, id: "536B02A55D5B0A99", item: { count: 1, id: "starwrought:void_matter" }, type: "item" }
 				{ id: "143F685C1CF8061A", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7CEFFECA092E7082", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "358EC7271DF9B6BF", item: { count: 1, id: "starwrought:void_alloy" }, type: "item" }
@@ -306,6 +318,7 @@
 			rewards: [
 				{ count: 1, id: "3E157911E54A2D17", item: { count: 1, id: "starwrought:void_crystal" }, type: "item" }
 				{ id: "540C2BFF24F1EFB5", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3457BA66176C504D", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ count: 8L, id: "1983ABBA9936ED05", item: { count: 1, id: "starwrought:void_casing" }, type: "item" }
@@ -319,6 +332,8 @@
 			rewards: [
 				{ count: 1, id: "18EBB8A12B69E883", item: { count: 1, id: "starwrought:compressed_cobblestone_4" }, type: "item" }
 				{ id: "7156315C3DB9106B", type: "xp", xp: 250 }
+				{ id: "5025A26307CF4ADA", table_id: 6157656341584226561L, type: "random" }
+				{ exclude_from_claim_all: true, id: "100AD3759D1E92FD", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -334,6 +349,7 @@
 			rewards: [
 				{ count: 1, id: "5A8A84BDDB8E44F8", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
 				{ id: "13B82B75B28F33CF", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "59EFDB4BDFA5EA7D", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "565DADDEFEDB3518", item: { count: 1, id: "starwrought:matter_singularity" }, type: "item" }
@@ -347,6 +363,7 @@
 			rewards: [
 				{ count: 1, id: "7F408120932C8BDC", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
 				{ id: "1C9D33298C75C0CD", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "3EC0EB89C42EFBE3", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "58BBA2489DFBA9F8", item: { count: 1, id: "starwrought:tidal_singularity" }, type: "item" }
@@ -360,6 +377,7 @@
 			rewards: [
 				{ count: 1, id: "75AECC9967353A2B", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
 				{ id: "36A3EF1DDAD5E9B3", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "7D176A0BBC501834", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "15B3B33338556874", item: { count: 1, id: "starwrought:light_singularity" }, type: "item" }
@@ -373,6 +391,7 @@
 			rewards: [
 				{ count: 16, id: "5951D0B7F3306738", item: { count: 1, id: "starwrought:soul" }, type: "item" }
 				{ id: "73C19083726C2C8F", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3AF731C4D3DF6015", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7B83A8129BDCE54F", item: { count: 1, id: "starwrought:soul_lantern" }, type: "item" }
@@ -386,6 +405,7 @@
 			rewards: [
 				{ count: 1, id: "1E6B7D82F91971E2", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
 				{ id: "52BA57C950E927E2", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "5F321F097DF6FFC9", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1E6647CC6F32B7BE", item: { count: 1, id: "starwrought:soul_singularity" }, type: "item" }
@@ -399,6 +419,7 @@
 			rewards: [
 				{ count: 1, id: "58E3608D1A735F2E", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
 				{ id: "1F7AABD3111757A3", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "39AF7A8777CE2C41", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "755888C42FDC890A", item: { count: 1, id: "starwrought:living_singularity" }, type: "item" }
@@ -412,6 +433,7 @@
 			rewards: [
 				{ count: 4, id: "7A4634B74DA00355", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "3980A8AF357DC2B7", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "5E36B5D6A6F7A36C", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "51C0263B58DC3580", item: { count: 1, id: "starwrought:unmade_heart" }, type: "item" }
@@ -425,6 +447,7 @@
 			rewards: [
 				{ count: 4, id: "70E9D68300EE2AE6", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "57C896E166444E3E", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "1707A8EAB9C3E00A", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "586D7ECD8A0F0FDF", item: { count: 1, id: "starwrought:devourer_fang" }, type: "item" }
@@ -438,6 +461,7 @@
 			rewards: [
 				{ count: 4, id: "39A55A5A4156647D", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "58811DE6BF6A7B39", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "3EDB6E67837A8E8C", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "73E871ABDA987D05", item: { count: 1, id: "starwrought:echo_mirror" }, type: "item" }
@@ -451,6 +475,8 @@
 			rewards: [
 				{ count: 1, id: "16098C0C277B6825", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
 				{ id: "76A00DC2431C9251", type: "xp", xp: 500 }
+				{ id: "3357C720556E3C8C", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1EB9790D382175AC", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -466,6 +492,7 @@
 			rewards: [
 				{ count: 1, id: "7DB053CD2C1A8DB6", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "7CD778A6C722F3BF", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "16439147E69153EE", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "796F2660D915D1B1", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
@@ -479,6 +506,8 @@
 			rewards: [
 				{ count: 4, id: "3238013526174306", item: { count: 1, id: "starwrought:void_alloy" }, type: "item" }
 				{ id: "364614186EFE3E2D", type: "xp", xp: 500 }
+				{ id: "78A7F6365D861FBC", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "79AD1D899BA2F2A4", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -494,6 +523,8 @@
 			rewards: [
 				{ count: 32, id: "73A0810F7B295CA6", item: { count: 1, id: "starwrought:void_matter" }, type: "item" }
 				{ id: "72F1689379F9BE52", type: "xp", xp: 1000 }
+				{ id: "1BEEC4458D15D650", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "721EED68CFBD97B8", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -509,6 +540,8 @@
 			rewards: [
 				{ count: 2, id: "3E184667FE44A77D", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "78F12A8A27B98C2C", type: "xp", xp: 2000 }
+				{ id: "53E7EAC7011D9973", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "719C2A04324C94BF", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -524,6 +557,7 @@
 			rewards: [
 				{ count: 1, id: "73ED37E3208385C1", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "311B035B67678BE0", type: "xp", xp: 2000 }
+				{ exclude_from_claim_all: true, id: "55059F13CD2F7288", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "196799DD6BC486BD", item: { count: 1, id: "starwrought:starfall_blade" }, type: "item" }
@@ -537,6 +571,7 @@
 			rewards: [
 				{ count: 1, id: "7242566CE5E5660D", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "7F222253FD218FDD", type: "xp", xp: 2000 }
+				{ exclude_from_claim_all: true, id: "77EEF94A823DB58B", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7AC63E1743F6B108", item: { count: 1, id: "starwrought:worldbreaker" }, type: "item" }
@@ -550,6 +585,7 @@
 			rewards: [
 				{ count: 4, id: "55548C68A145C9E2", item: { count: 1, id: "minecraft:echo_shard" }, type: "item" }
 				{ id: "3B2DA4C4548CD27D", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "164BF7E0497BA166", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "535EC928B7D6AB94", item: { count: 1, id: "dwquests:hollow_seal" }, type: "item" }
@@ -563,6 +599,8 @@
 			rewards: [
 				{ count: 4, id: "33F9262EE6622A99", item: { count: 1, id: "starwrought:void_alloy" }, type: "item" }
 				{ id: "559665DA21862AFD", type: "xp", xp: 1000 }
+				{ id: "51BA936DBC9B7471", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "78DB64703DB040AB", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -578,6 +616,8 @@
 			rewards: [
 				{ count: 3, id: "1E455E0AF95736EF", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
 				{ id: "3D4F23E5A87CA15A", type: "xp", xp: 5000 }
+				{ id: "7CBAAF711ECAA3D2", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1292191D7430BE62", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -596,6 +636,8 @@
 			rewards: [
 				{ count: 4, id: "34A65A1FF647FB67", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "5FF618B60282D7B5", type: "xp", xp: 3000 }
+				{ id: "541F0A0785C80802", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "523E6C1E0388CE7F", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -612,6 +654,7 @@
 			rewards: [
 				{ count: 1, id: "36A3965B8650FC5E", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "1261A64251D901FD", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "5721E01CF494D33A", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "72E1F39C0ED147DB", item: { count: 1, id: "starwrought:fallen_core" }, type: "item" }
@@ -626,6 +669,7 @@
 			rewards: [
 				{ count: 1, id: "761013FAE5830931", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "70FFD67F2B9D809D", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "103020E4E09A7789", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5F8F89ED5FABBF99", item: { count: 1, id: "starwrought:eternal_seed" }, type: "item" }
@@ -640,6 +684,7 @@
 			rewards: [
 				{ count: 1, id: "3E22948D5910857B", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "52BCEB1D1CE74F9C", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "170CAB72EB9D79C9", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1658CD25F88FD020", item: { count: 1, id: "starwrought:drifter_compass" }, type: "item" }
@@ -654,6 +699,7 @@
 			rewards: [
 				{ count: 1, id: "1FD3F618AC222F8E", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "548FCEE7B19FE29D", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "56C58B38B9DE5333", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "36CAA19E4A2BAEF1", item: { count: 1, id: "starwrought:undying_ember" }, type: "item" }
@@ -668,6 +714,7 @@
 			rewards: [
 				{ count: 1, id: "52E7725245DA0D9F", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "14D3F14C60A0FE57", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "72CBFCF47C209043", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "19A870683D7DF0DF", item: { count: 1, id: "starwrought:rift_shard" }, type: "item" }
@@ -682,6 +729,7 @@
 			rewards: [
 				{ count: 1, id: "5946042D11F01DA3", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "3B98657E83DE1B4F", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "5265D1B7F21C9B8A", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5E5EC952FCDA8520", item: { count: 1, id: "starwrought:first_spark" }, type: "item" }
@@ -695,6 +743,7 @@
 			rewards: [
 				{ count: 1, id: "1A085B3DD6A48286", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "372A40D0216C514C", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "5C60D54093325F29", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "712D7FA81E33279A", item: { count: 1, id: "starwrought:captured_horizon" }, type: "item" }
@@ -709,6 +758,7 @@
 			rewards: [
 				{ count: 1, id: "361814556D1E6F1C", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "13E8F8850F19B4CA", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "34686B463E38A5A7", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7B51FB80C9899DA5", item: { count: 1, id: "starwrought:folded_space" }, type: "item" }
@@ -722,6 +772,8 @@
 			rewards: [
 				{ count: 8, id: "31C81C03712C756F", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "3E141D6342AB91A6", type: "xp", xp: 10000 }
+				{ id: "75EBEA3BCCE05046", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "78723607DDC285F2", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d

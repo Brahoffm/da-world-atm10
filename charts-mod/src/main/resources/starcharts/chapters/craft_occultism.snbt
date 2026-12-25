@@ -126,6 +126,7 @@
 			id: "7802D9B239B8BBFF"
 			rewards: [
 				{ id: "3838C77722CB7F58", type: "xp", xp: 50 }
+				{ id: "3CECD9DD5EF271CD", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -165,6 +166,7 @@
 			rewards: [
 				{ count: 4, id: "57216DD6A825AE93", item: { count: 1, id: "occultism:datura_seeds" }, type: "item" }
 				{ id: "73F548F60C527E8A", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "36D72B911E9F097A", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "1F623EE6CEFD0056", item: { count: 1, id: "occultism:large_candle" }, type: "item" }
@@ -227,6 +229,7 @@
 			id: "30C0232274A5B113"
 			rewards: [
 				{ id: "5DD07FD4451FFD5F", type: "xp", xp: 100 }
+				{ id: "7DBD49F60DD857CD", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -278,6 +281,7 @@
 			id: "1590A41681D9AE63"
 			rewards: [
 				{ id: "135A12E1AA75EDF4", type: "xp", xp: 100 }
+				{ id: "5AF69A7FD61BFC85", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -329,6 +333,8 @@
 			rewards: [
 				{ count: 1, id: "17FAC05551EAD831", item: { count: 1, id: "occultism:chalk_white" }, type: "item" }
 				{ id: "17DB3E0A8F664A69", type: "xp", xp: 100 }
+				{ id: "12CEDD5F1F81AFE7", table_id: 6784037817953188459L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5745318EBBD15D84", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -405,6 +411,7 @@
 			id: "1D68F6ACF12AE62D"
 			rewards: [
 				{ id: "12E44A3E8F62546E", type: "xp", xp: 100 }
+				{ id: "515F09EBEC680250", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -419,6 +426,7 @@
 			id: "17B64DA31A38A356"
 			rewards: [
 				{ id: "748B4AC6549D4E21", type: "xp", xp: 100 }
+				{ id: "74020FD1F00F180C", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -458,6 +466,7 @@
 			id: "5CB9602B64C7038E"
 			rewards: [
 				{ id: "39567507CAA719F7", type: "xp", xp: 100 }
+				{ id: "78EE2EB275FC640B", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -497,6 +506,7 @@
 			rewards: [
 				{ count: 1, id: "3A896B53A9B29648", item: { count: 1, id: "occultism:book_of_binding_empty" }, type: "item" }
 				{ id: "52085EB9C9F3AFE2", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "146DBBB8E604BFCF", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "55E67C8A4E807DCC", item: { count: 1, id: "occultism:trinity_gem" }, type: "item" }
@@ -509,6 +519,7 @@
 			id: "767AB83EE41D9F6C"
 			rewards: [
 				{ id: "55933800731409DA", type: "xp", xp: 250 }
+				{ id: "188197CB56B54813", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -559,6 +570,7 @@
 			id: "7CEF37FB639F2E10"
 			rewards: [
 				{ id: "761E6E3F22692A52", type: "xp", xp: 250 }
+				{ id: "569CCC97A68875F6", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -609,6 +621,7 @@
 			id: "1B88FE9F5CBF2300"
 			rewards: [
 				{ id: "77DADF8F43527D12", type: "xp", xp: 250 }
+				{ id: "5FDA4CC5DF17B4AC", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -648,6 +661,7 @@
 			rewards: [
 				{ count: 2, id: "5AEE8A447B5491BC", item: { count: 1, id: "occultism:iesnium_ingot" }, type: "item" }
 				{ id: "73670F1D4F47D2BA", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "5CEE127ED4000FDA", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3CDCC42D234956C0", item: { count: 1, id: "occultism:spirit_grindstone" }, type: "item" }
@@ -660,6 +674,7 @@
 			id: "5E1A2189DCA6B703"
 			rewards: [
 				{ id: "70260A5B076DFDB7", type: "xp", xp: 250 }
+				{ id: "36934D5ACA0A83B6", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -734,6 +749,7 @@
 			id: "71ED04218E357CD7"
 			rewards: [
 				{ id: "300E73557116B9AB", type: "xp", xp: 250 }
+				{ id: "336B5C8A720014C5", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -784,6 +800,7 @@
 			id: "167563AD274CEC1D"
 			rewards: [
 				{ id: "7E6B3C6E2E0F36A0", type: "xp", xp: 250 }
+				{ id: "5D6AD4D70E40CE07", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -824,6 +841,7 @@
 			rewards: [
 				{ count: 1, id: "75AD06718A844629", item: { count: 1, id: "occultism:storage_remote" }, type: "item" }
 				{ id: "3118F551B63E2D6D", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "5405313DE7066E0E", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "372110201F9B05BB", item: { components: { "ftbfiltersystem:filter": "or(item(occultism:ritual_satchel_t1)item(occultism:ritual_satchel_t2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -923,6 +941,7 @@
 			id: "540343C9206F5C58"
 			rewards: [
 				{ id: "374331B53DD8C7F8", type: "xp", xp: 250 }
+				{ id: "76CBA17CFA341D54", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -961,6 +980,7 @@
 			id: "3F7F0145594D0DF2"
 			rewards: [
 				{ id: "77026921F6CD7CC7", type: "xp", xp: 250 }
+				{ id: "1330FAAA232A4EC1", table_id: 6784037817953188459L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -988,6 +1008,7 @@
 			rewards: [
 				{ count: 16, id: "7931B2F6C57A825A", item: { count: 1, id: "occultism:tallow" }, type: "item" }
 				{ id: "74CE06E7BEA00D55", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "12E441C4D26A12BF", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "331E2E606FC9E38B", item: { count: 1, id: "occultism:eldritch_chalice" }, type: "item" }

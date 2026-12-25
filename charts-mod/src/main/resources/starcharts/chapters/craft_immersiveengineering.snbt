@@ -101,6 +101,7 @@
 			id: "594AEF7B04EFA855"
 			rewards: [
 				{ id: "145494538B5920F5", type: "xp", xp: 25 }
+				{ id: "34332DDFE79CB460", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -128,6 +129,7 @@
 			id: "7A14AA66E07F70F5"
 			rewards: [
 				{ id: "1F0C72C4FE8804B7", type: "xp", xp: 25 }
+				{ id: "18935833EDE1CC14", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -168,6 +170,8 @@
 			rewards: [
 				{ count: 16, id: "54F08DDF6DC46B26", item: { count: 1, id: "immersiveengineering:coal_coke" }, type: "item" }
 				{ id: "17F79DE7671B078A", type: "xp", xp: 25 }
+				{ id: "78E8168D7B457816", table_id: 8663110652612252146L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1B542FA63521874F", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -280,6 +284,7 @@
 			id: "148278BE2D4517D0"
 			rewards: [
 				{ id: "307D93A844702648", type: "xp", xp: 25 }
+				{ id: "13575B8BA15AA189", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -295,6 +300,7 @@
 			rewards: [
 				{ count: 32, id: "321EC0A71A48DB02", item: { count: 1, id: "immersiveengineering:hemp_fiber" }, type: "item" }
 				{ id: "7D6D3B1990C6CADC", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "52C549A566584104", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7609FFC7BA638305", item: { count: 1, id: "immersiveengineering:thermoelectric_generator" }, type: "item" }
@@ -441,6 +447,7 @@
 			id: "7E7379687BE09C3E"
 			rewards: [
 				{ id: "38DCD698D0C3FAAE", type: "xp", xp: 50 }
+				{ id: "5D0F2217117085B5", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -539,6 +546,7 @@
 			id: "17812B098B17006F"
 			rewards: [
 				{ id: "772E041F846E5A82", type: "xp", xp: 50 }
+				{ id: "7F32BAEC85739CAF", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -555,6 +563,7 @@
 			rewards: [
 				{ count: 16, id: "34EFB62151F728AB", item: { count: 1, id: "immersiveengineering:wirecoil_copper" }, type: "item" }
 				{ id: "5323817F22B96CDD", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "58B091ACFABC8FF7", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3A79C19EBAB5DDE6", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:armor_faraday_helmet)item(immersiveengineering:armor_faraday_chestplate)item(immersiveengineering:armor_faraday_leggings)item(immersiveengineering:armor_faraday_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -605,6 +614,7 @@
 			id: "718946D0C2F285DF"
 			rewards: [
 				{ id: "51C763611B26DBDA", type: "xp", xp: 50 }
+				{ id: "327FF983D437DF49", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -703,6 +713,7 @@
 			id: "52E5C6043FD089D4"
 			rewards: [
 				{ id: "7E00998421A1A29B", type: "xp", xp: 50 }
+				{ id: "52A150965BE5B4B4", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -814,6 +825,7 @@
 			rewards: [
 				{ count: 8, id: "30F7BDFD8FA08F87", item: { count: 1, id: "immersiveengineering:component_iron" }, type: "item" }
 				{ id: "1788FF42F05CD410", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "359FD02578E66524", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "519B05099CC05E3D", item: { count: 1, id: "immersiveengineering:toolbox" }, type: "item" }
@@ -1023,6 +1035,7 @@
 			rewards: [
 				{ count: 1, id: "59A5FB6FCE3F4ABB", item: { count: 1, id: "immersiveengineering:mold_plate" }, type: "item" }
 				{ id: "74759D2585287B4E", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "567E3E66598DC50A", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1D05DDF35D4E4D26", item: { count: 1, id: "immersiveengineering:reinforced_crate" }, type: "item" }
@@ -1098,6 +1111,7 @@
 			id: "5DFDE28856D3BF85"
 			rewards: [
 				{ id: "137AABC481A57A9A", type: "xp", xp: 100 }
+				{ id: "77C0EBAC84D3FE04", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1136,6 +1150,7 @@
 			id: "330105487D4526DE"
 			rewards: [
 				{ id: "705265C20E0B6344", type: "xp", xp: 100 }
+				{ id: "353B6F4EEA042071", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1162,6 +1177,7 @@
 			id: "768D46890C539CC2"
 			rewards: [
 				{ id: "714488F0BAAD5E25", type: "xp", xp: 100 }
+				{ id: "17D015B3DAA2013A", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1238,6 +1254,7 @@
 			rewards: [
 				{ count: 8, id: "3FB68E11984EEEA7", item: { count: 1, id: "immersiveengineering:component_steel" }, type: "item" }
 				{ id: "167C172D940871FC", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7CF7EC6EB344E2E1", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3A6AA6A84DD502DD", item: { count: 1, id: "immersiveengineering:ersatz_leather" }, type: "item" }
@@ -1384,6 +1401,7 @@
 			id: "5790B08ADF0CAAD1"
 			rewards: [
 				{ id: "1234842185EE3FDA", type: "xp", xp: 50 }
+				{ id: "7077179D913A1F1F", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1448,6 +1466,7 @@
 			rewards: [
 				{ count: 8, id: "1C84A12A17B65B94", item: { count: 1, id: "immersiveengineering:wirecoil_redstone" }, type: "item" }
 				{ id: "1A2BC55EBAA3DF95", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "13619E8D51248D70", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "12F4BD5A94E8F5FE", item: { count: 1, id: "immersiveengineering:fluorescent_tube" }, type: "item" }
@@ -1474,6 +1493,7 @@
 			id: "19211218FC15273A"
 			rewards: [
 				{ id: "348353A5C5EE7065", type: "xp", xp: 100 }
+				{ id: "5162FC2C37FA73ED", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1573,6 +1593,7 @@
 			id: "519BE84FE0BCC937"
 			rewards: [
 				{ id: "1D58CB9FC1CA4178", type: "xp", xp: 100 }
+				{ id: "5243AF3BFC992A8D", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1662,6 +1683,7 @@
 			id: "39CFB4E13880449B"
 			rewards: [
 				{ id: "302D633FDD48BA79", type: "xp", xp: 100 }
+				{ id: "79B84E09EAFC8853", table_id: 8663110652612252146L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1801,6 +1823,7 @@
 			rewards: [
 				{ count: 1, id: "13D8870BDF590FE0", item: { count: 1, id: "immersiveengineering:drillhead_iron" }, type: "item" }
 				{ id: "3B8971536F050B9F", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1D9FEA051314E1B2", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7B63F0438A330349", item: { count: 1, id: "immersiveengineering:turret_chem" }, type: "item" }

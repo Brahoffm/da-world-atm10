@@ -1,0 +1,18 @@
+{
+	id: "74F6E42514493A81"
+	loot_size: 1
+	order_index: 242
+	rewards: [
+		{ count: 16, id: "55B28E6F894BA9CB", item: { count: 1, id: "pipez:item_pipe" }, weight: 10.0f }
+		{ count: 16, id: "78E449BF496E2C56", item: { count: 1, id: "pipez:fluid_pipe" }, weight: 10.0f }
+		{ count: 16, id: "515FD27FB43AFEC8", item: { count: 1, id: "pipez:energy_pipe" }, weight: 10.0f }
+		{ count: 4, id: "78BBC8768E29B35A", item: { count: 1, id: "modularrouters:blank_module" }, weight: 10.0f }
+		{ count: 4, id: "10CE8E21A701D0B4", item: { count: 1, id: "laserio:logic_chip" }, weight: 10.0f }
+		{ count: 8, id: "389FD371933C4284", item: { count: 1, id: "xnet:netcable_blue" }, weight: 10.0f }
+		{ count: 4, id: "797FE8D11B4E2076", item: { count: 1, id: "modularrouters:blank_upgrade" }, weight: 4.0f }
+		{ count: 1, id: "335F1B1E7EDB5A96", item: { count: 1, id: "laserio:laser_node" }, weight: 4.0f }
+		{ count: 1, id: "78EBA3D00E1DBA0E", item: { count: 1, id: "pipez:improved_upgrade" }, weight: 4.0f }
+		{ count: 1, id: "1D86166EAE606AF7", item: { count: 1, id: "pipez:advanced_upgrade" } }
+	]
+	use_title: true
+}

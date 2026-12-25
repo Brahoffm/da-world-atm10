@@ -1,0 +1,17 @@
+{
+	id: "557463D1690F2901"
+	loot_size: 1
+	order_index: 203
+	rewards: [
+		{ count: 8, id: "321C216DD2A5BA1E", item: { count: 1, id: "starwrought:stardust" }, weight: 10.0f }
+		{ count: 4, id: "5E3B16329779DA9E", item: { count: 1, id: "ironstar:rigsteel_ingot" }, weight: 10.0f }
+		{ count: 4, id: "587B6A46A8B14282", item: { count: 1, id: "ironstar:rigsteel_plate" }, weight: 10.0f }
+		{ count: 4, id: "7A84EE9D86D1AB52", item: { count: 1, id: "ironstar:bellsteel_ingot" }, weight: 10.0f }
+		{ count: 2, id: "12B03401910F27E9", item: { count: 1, id: "starwrought:star_alloy" }, weight: 10.0f }
+		{ count: 1, id: "387A66DAAF70EEC7", item: { count: 1, id: "starwrought:sun_crystal" }, weight: 4.0f }
+		{ count: 2, id: "5A10878BD8AFE483", item: { count: 1, id: "starwrought:copper_frame" }, weight: 4.0f }
+		{ count: 2, id: "1B7AE45E2C54CB2A", item: { count: 1, id: "starhold:blank_card" }, weight: 4.0f }
+		{ count: 1, id: "1BA85CACF89D3578", item: { count: 1, id: "starwrought:thrift_rune" } }
+	]
+	use_title: true
+}

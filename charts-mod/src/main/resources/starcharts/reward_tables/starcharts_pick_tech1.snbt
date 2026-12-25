@@ -1,0 +1,14 @@
+{
+	id: "39EA0DDDA55DFE49"
+	loot_size: 1
+	order_index: 260
+	rewards: [
+		{ count: 2, id: "7C7D1EB09B22D4B5", item: { count: 1, id: "create:precision_mechanism" } }
+		{ count: 4, id: "575DBA8EA5AF8CE2", item: { count: 1, id: "mekanism:advanced_control_circuit" } }
+		{ count: 8, id: "565E6F0289011BBC", item: { count: 1, id: "ae2:engineering_processor" } }
+		{ count: 16, id: "7C006FB63D737FD8", item: { count: 1, id: "powah:steel_energized" } }
+		{ count: 8, id: "3A8C785DE4252773", item: { count: 1, id: "enderio:dark_steel_ingot" } }
+		{ count: 2, id: "1F3A65129ADA22DB", item: { count: 1, id: "pneumaticcraft:printed_circuit_board" } }
+	]
+	use_title: true
+}

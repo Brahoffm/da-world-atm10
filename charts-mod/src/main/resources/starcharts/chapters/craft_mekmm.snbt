@@ -68,6 +68,8 @@
 			rewards: [
 				{ count: 4, id: "1605867A37499012", item: { count: 1, id: "mekanism:advanced_control_circuit" }, type: "item" }
 				{ id: "5E2DE554E29E2132", type: "xp", xp: 250 }
+				{ id: "5A992C0E2A284E91", table_id: 6367807266166773210L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3573D2C9C12BE72E", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -111,6 +113,8 @@
 			rewards: [
 				{ count: 2, id: "55FAFD77F56ADBA9", item: { count: 1, id: "mekanism:elite_control_circuit" }, type: "item" }
 				{ id: "311C11D50D324B7A", type: "xp", xp: 250 }
+				{ id: "325461F9EA48100B", table_id: 6367807266166773210L, type: "random" }
+				{ exclude_from_claim_all: true, id: "30B039CEFD189E3A", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -175,6 +179,7 @@
 			id: "569D4E50C17BA7E7"
 			rewards: [
 				{ id: "3D3AEF8BA42252F0", type: "xp", xp: 500 }
+				{ id: "507BEF56D8F63B3B", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -190,6 +195,8 @@
 			rewards: [
 				{ count: 1, id: "7142BBEDD7898CC6", item: { count: 1, id: "mekanism:ultimate_control_circuit" }, type: "item" }
 				{ id: "3078674CA2006CCF", type: "xp", xp: 500 }
+				{ id: "5A9C5DABB890A70B", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "78B4B02B03685C27", table_id: 4030054263701239629L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -230,6 +237,7 @@
 			id: "5CA1980D8936A299"
 			rewards: [
 				{ id: "70EC63ADD1DAAB24", type: "xp", xp: 500 }
+				{ id: "1550BE29D9017BA5", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -244,6 +252,7 @@
 			id: "74DCA068B4DD0058"
 			rewards: [
 				{ id: "1F96BE5C4F3597B3", type: "xp", xp: 500 }
+				{ id: "7D0EFE7D550516E5", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -259,6 +268,7 @@
 			rewards: [
 				{ count: 1, id: "7F58C704AD18F7B9", item: { count: 1, id: "mekanism:ultimate_control_circuit" }, type: "item" }
 				{ id: "54C83F8DDE7D064C", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "3B3C3F2A56FC44FF", table_id: 4030054263701239629L, type: "choice" }
 			]
 			tasks: [
 				{ id: "52FB8FAA762FD6B2", item: { count: 1, id: "mekmm:wireless_charging_station" }, type: "item" }

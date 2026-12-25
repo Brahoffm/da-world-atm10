@@ -80,6 +80,8 @@
 			rewards: [
 				{ count: 8, id: "5B471FECEC99133A", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
 				{ id: "71A9E09846F2740D", type: "xp", xp: 100 }
+				{ id: "76B6BCE59FE05D1E", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1A181956B33A9241", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -94,6 +96,7 @@
 			id: "35A406FF315BDE47"
 			rewards: [
 				{ id: "7FA76BE0D62A2AA2", type: "xp", xp: 100 }
+				{ id: "3CBFD4B23C13FB38", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -135,6 +138,8 @@
 			rewards: [
 				{ count: 1, id: "5870E53EC89B7D68", item: { count: 1, id: "irons_jewelry:ruby" }, type: "item" }
 				{ id: "5AEFFD4BE59A8EEA", type: "xp", xp: 100 }
+				{ id: "7912D679BE1CAEEC", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "11D845CDE08F051A", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -177,6 +182,7 @@
 			id: "3397A3A5C5D3B56E"
 			rewards: [
 				{ id: "35CC1D46DF8A8B14", type: "xp", xp: 100 }
+				{ id: "1A77F3CE3A6D9B04", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -217,6 +223,7 @@
 			id: "3DB2D180E1A385AC"
 			rewards: [
 				{ id: "156B10586FD1C38D", type: "xp", xp: 100 }
+				{ id: "5DA9F1093A47B596", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -282,6 +289,8 @@
 			rewards: [
 				{ count: 2, id: "7EED32A4B7E8F178", item: { count: 1, id: "reliquary:mob_charm_fragment" }, type: "item" }
 				{ id: "1F8A59D3933E394C", type: "xp", xp: 100 }
+				{ id: "524791A7C6CEF6EB", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1F3D0F84699AE704", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -407,6 +416,7 @@
 			rewards: [
 				{ count: 1, id: "59A19F51EE30E00B", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "7E4248078F39459C", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "7CEC487B857CEEFE", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5890B3F341157BFD", item: { count: 1, id: "artifacts:kitty_slippers" }, type: "item" }
@@ -518,6 +528,7 @@
 			rewards: [
 				{ count: 1, id: "570C8C34C8906680", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "30A8C3E1B6BD1A72", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "78C5C09A43E58FA3", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "18889728EBAB2598", item: { count: 1, id: "artifacts:pickaxe_heater" }, type: "item" }
@@ -629,6 +640,7 @@
 			rewards: [
 				{ count: 1, id: "742E44E6C02C2DD3", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "3FEF480D794EB991", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "7808BC1EAE73BA37", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3A08767E89B0B37F", item: { count: 1, id: "artifacts:charm_of_shrinking" }, type: "item" }
@@ -728,6 +740,7 @@
 			rewards: [
 				{ count: 1, id: "73886DC449BA5796", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "1414B342CFCC2F06", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "3C59D644739202DD", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7B5483C461E7E7CF", item: { count: 1, id: "artifacts:novelty_drinking_hat" }, type: "item" }
@@ -740,6 +753,7 @@
 			id: "1E232E2AE05AAAD5"
 			rewards: [
 				{ id: "1BDB975DC0569B0A", type: "xp", xp: 150 }
+				{ id: "3C9FCD71AAAE1384", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -862,6 +876,7 @@
 			id: "1F206DF337BAB008"
 			rewards: [
 				{ id: "76F4F6D6832BD5F4", type: "xp", xp: 150 }
+				{ id: "162564351AA9FEF9", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -877,6 +892,7 @@
 			rewards: [
 				{ count: 1, id: "50C8475FF31B5CB5", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "56E6E3401434A971", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "72D7122E068DFD38", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "34C3A946A9668277", item: { count: 1, id: "artifacts:whoopee_cushion" }, type: "item" }
@@ -1048,6 +1064,8 @@
 			rewards: [
 				{ count: 8, id: "38F65F3DDF845E1E", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
 				{ id: "3D73184652244126", type: "xp", xp: 150 }
+				{ id: "5D3E9AD1E09FE62C", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "34A4BD8FC73848A1", table_id: 1841029246826828679L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1088,6 +1106,7 @@
 			id: "3BA07A37483FB01A"
 			rewards: [
 				{ id: "78C2E92B0366B6AD", type: "xp", xp: 150 }
+				{ id: "30F8CDCFC1E55212", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1151,6 +1170,7 @@
 			rewards: [
 				{ count: 8, id: "79FF1B75C77670E4", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
 				{ id: "195AB848765DAC4A", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "30F7F9E7BFC3F2FA", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "78187CDE96AB2FBF", item: { count: 1, id: "relics:pet_bone" }, type: "item" }

@@ -82,6 +82,7 @@
 			id: "1987E96C5C29BEF1"
 			rewards: [
 				{ id: "1F6424D53BCF3E3A", type: "xp", xp: 50 }
+				{ id: "3E0A81C7AF1ED98D", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -97,6 +98,7 @@
 			id: "112DA423CA34C72A"
 			rewards: [
 				{ id: "505671EBDCF80DBD", type: "xp", xp: 50 }
+				{ id: "78B4375791D3033B", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -162,6 +164,7 @@
 			id: "5566D0AE19753A46"
 			rewards: [
 				{ id: "188A5AFB6A67FB35", type: "xp", xp: 50 }
+				{ id: "3DDA89F25044DD1C", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -217,6 +220,8 @@
 			rewards: [
 				{ count: 2, id: "52C90FFE81CB7DB1", item: { count: 1, id: "sophisticatedstorage:upgrade_base" }, type: "item" }
 				{ id: "382D54E21795F33A", type: "xp", xp: 50 }
+				{ id: "1997B45D20721877", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5EC6095272D789D2", table_id: 1625716714181641501L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -286,6 +291,7 @@
 			id: "32F4D6DE6404BABE"
 			rewards: [
 				{ id: "565E8E1DCE1BD179", type: "xp", xp: 150 }
+				{ id: "505962D421C1BCA0", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -325,6 +331,8 @@
 			rewards: [
 				{ count: 16, id: "1C193F18F4016B1E", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
 				{ id: "57836F6C84DA00F7", type: "xp", xp: 150 }
+				{ id: "5A3438A9321D73EF", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1ED6773AC66D9A91", table_id: 8906802929514222475L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -365,6 +373,7 @@
 			id: "147ADB5A25AA5AAA"
 			rewards: [
 				{ id: "3DDBB31EE716BDF3", type: "xp", xp: 150 }
+				{ id: "35D6E5F10C0BAB64", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -392,6 +401,7 @@
 			rewards: [
 				{ count: 8, id: "562825282EE4B5BC", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "333BDFA7546D38AD", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "16E1F21403B2B498", table_id: 8906802929514222475L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1AFC202AA71C564C", item: { count: 1, id: "dimstorage:dimensional_tablet" }, type: "item" }

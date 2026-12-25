@@ -1,0 +1,16 @@
+{
+	id: "170BE463DE64FD75"
+	loot_size: 1
+	order_index: 247
+	rewards: [
+		{ count: 32, id: "7C3EB1CF2AFBA07B", item: { count: 1, id: "minecraft:bread" }, weight: 10.0f }
+		{ count: 64, id: "5B2D45A8FB3CBEF7", item: { count: 1, id: "minecraft:oak_log" }, weight: 10.0f }
+		{ count: 64, id: "3A48531396F9FEEC", item: { count: 1, id: "minecraft:stone_bricks" }, weight: 10.0f }
+		{ count: 64, id: "70AA92EF183D83E9", item: { count: 1, id: "minecraft:torch" }, weight: 10.0f }
+		{ count: 16, id: "78D7FA153E8EE094", item: { count: 1, id: "minecraft:cooked_beef" }, weight: 10.0f }
+		{ count: 16, id: "5C214CFE8A2B59BD", item: { count: 1, id: "minecraft:iron_ingot" }, weight: 4.0f }
+		{ count: 4, id: "7624BDB3CCBD1765", item: { count: 1, id: "minecraft:emerald" }, weight: 4.0f }
+		{ count: 2, id: "1FE03D8A88B93191", item: { count: 1, id: "minecraft:diamond" } }
+	]
+	use_title: true
+}

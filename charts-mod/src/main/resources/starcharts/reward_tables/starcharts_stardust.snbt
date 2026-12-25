@@ -1,0 +1,19 @@
+{
+	id: "52718D1761163996"
+	loot_size: 1
+	order_index: 200
+	rewards: [
+		{ count: 16, id: "7E4BD4E01479DF71", item: { count: 1, id: "minecraft:iron_ingot" }, weight: 10.0f }
+		{ count: 32, id: "78D66A0AC7C7B368", item: { count: 1, id: "minecraft:copper_ingot" }, weight: 10.0f }
+		{ count: 32, id: "7C5578A4807BD00E", item: { count: 1, id: "minecraft:coal" }, weight: 10.0f }
+		{ count: 16, id: "5AC5ECE31132DC5B", item: { count: 1, id: "minecraft:redstone" }, weight: 10.0f }
+		{ count: 8, id: "599C0DAA2AA3836D", item: { count: 1, id: "minecraft:golden_carrot" }, weight: 10.0f }
+		{ count: 64, id: "5CF79C1E96B80EB0", item: { count: 1, id: "minecraft:torch" }, weight: 10.0f }
+		{ count: 32, id: "78C9482C62243073", item: { count: 1, id: "minecraft:arrow" }, weight: 10.0f }
+		{ count: 8, id: "54BE93C2CC18BDF0", item: { count: 1, id: "minecraft:gold_ingot" }, weight: 4.0f }
+		{ count: 4, id: "10D3C3136511C066", item: { count: 1, id: "minecraft:experience_bottle" }, weight: 4.0f }
+		{ count: 2, id: "39A382D56632E392", item: { count: 1, id: "minecraft:ender_pearl" }, weight: 4.0f }
+		{ count: 2, id: "3AD77AE2EFF3D4B7", item: { count: 1, id: "minecraft:diamond" } }
+	]
+	use_title: true
+}

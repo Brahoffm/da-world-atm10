@@ -1,0 +1,16 @@
+{
+	id: "51B4061391BDC120"
+	loot_size: 1
+	order_index: 231
+	rewards: [
+		{ count: 4, id: "3B9AF23F4ABBE5EF", item: { count: 1, id: "justdirethings:ferricore_ingot" }, weight: 10.0f }
+		{ count: 4, id: "73173BE4884E5CCD", item: { count: 1, id: "justdirethings:coal_t1" }, weight: 10.0f }
+		{ count: 8, id: "597E5B6550D591E6", item: { count: 1, id: "minecraft:slime_ball" }, weight: 10.0f }
+		{ count: 4, id: "113937D71D768065", item: { count: 1, id: "minecraft:redstone_block" }, weight: 10.0f }
+		{ count: 2, id: "5E0C814B1027797A", item: { count: 1, id: "justdirethings:blazegold_ingot" }, weight: 4.0f }
+		{ count: 2, id: "7E41B6D7174027C5", item: { count: 1, id: "justdirethings:upgrade_blank" }, weight: 4.0f }
+		{ count: 4, id: "11F013B36D0B64F0", item: { count: 1, id: "justdirethings:coal_t2" }, weight: 4.0f }
+		{ count: 1, id: "758E25BFE01E03EC", item: { count: 1, id: "justdirethings:celestigem" } }
+	]
+	use_title: true
+}

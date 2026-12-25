@@ -78,6 +78,7 @@
 			id: "331F30CE2ECCDEFA"
 			rewards: [
 				{ id: "1779AF4960F19AE8", type: "xp", xp: 50 }
+				{ id: "30F48EE771315784", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -117,6 +118,7 @@
 			id: "761C8CF8746EBF28"
 			rewards: [
 				{ id: "3A33B7EF2990257B", type: "xp", xp: 50 }
+				{ id: "56170EDCFA2E2B9D", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -133,6 +135,7 @@
 			rewards: [
 				{ count: 8, id: "5B75CB6E38F0A7C3", item: { count: 1, id: "waystones:warp_dust" }, type: "item" }
 				{ id: "5F16530F22BBDBF1", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7F39F24ED7425A9B", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "33938E95A3501EF2", item: { components: { "ftbfiltersystem:filter": "or(item(waystones:black_portstone)item(waystones:white_portstone)item(waystones:red_portstone)item(waystones:blue_portstone)item(waystones:green_portstone)item(waystones:yellow_portstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -146,6 +149,7 @@
 			id: "11D1BAEC7377AABA"
 			rewards: [
 				{ id: "51E6360A1555DB36", type: "xp", xp: 100 }
+				{ id: "1E56EC1721AAAC2F", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -197,6 +201,7 @@
 			id: "1CDD402BCAFB3132"
 			rewards: [
 				{ id: "38C645B412449F4A", type: "xp", xp: 100 }
+				{ id: "34C49FF640C74EA3", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -225,6 +230,7 @@
 			id: "5C51C9FAC27EBEA7"
 			rewards: [
 				{ id: "7E1A660F3996ABB6", type: "xp", xp: 100 }
+				{ id: "70189C3F837BA2FD", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -254,6 +260,7 @@
 			rewards: [
 				{ count: 1, id: "56D3117AED5EA89C", item: { count: 1, id: "ironjetpacks:strap" }, type: "item" }
 				{ id: "1C043A5308676D2F", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "73F17F83AB58ACE3", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "394DE6D73282D151", item: { components: { "ftbfiltersystem:filter": "or(item_tag(comforts:hammocks)item(comforts:hammock_red))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

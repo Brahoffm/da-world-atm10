@@ -1,0 +1,18 @@
+{
+	id: "78398D3D4ADB11F2"
+	loot_size: 1
+	order_index: 208
+	rewards: [
+		{ count: 16, id: "5060C517FD7D37FD", item: { count: 1, id: "immersiveengineering:coal_coke" }, weight: 10.0f }
+		{ count: 32, id: "3458E07BCD21C7EE", item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }, weight: 10.0f }
+		{ count: 16, id: "52132F48DD5F268A", item: { count: 1, id: "immersiveengineering:hemp_fiber" }, weight: 10.0f }
+		{ count: 4, id: "328B6976898CDAA6", item: { count: 1, id: "immersiveengineering:component_iron" }, weight: 10.0f }
+		{ count: 8, id: "17BF3126969BA96F", item: { count: 1, id: "immersiveengineering:wirecoil_copper" }, weight: 10.0f }
+		{ count: 16, id: "73FFFE9FDC6D798B", item: { count: 1, id: "immersiveengineering:cokebrick" }, weight: 10.0f }
+		{ count: 4, id: "7143618D392F6AE7", item: { count: 1, id: "immersiveengineering:component_steel" }, weight: 4.0f }
+		{ count: 8, id: "73CA1DCBE8D8C47B", item: { count: 1, id: "immersiveengineering:wirecoil_electrum" }, weight: 4.0f }
+		{ count: 2, id: "12C2386D747BCE36", item: { count: 1, id: "immersiveengineering:light_engineering" }, weight: 4.0f }
+		{ count: 2, id: "377EAF2C2EE61439", item: { count: 1, id: "immersiveengineering:heavy_engineering" } }
+	]
+	use_title: true
+}

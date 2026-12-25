@@ -69,6 +69,7 @@
 			id: "38683752197BC996"
 			rewards: [
 				{ id: "719CA7996E8B3311", type: "xp", xp: 50 }
+				{ id: "547D147804FB7BBA", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -133,6 +134,7 @@
 			id: "10A9B56C08B71908"
 			rewards: [
 				{ id: "7423C6DC8411D52E", type: "xp", xp: 50 }
+				{ id: "7866D5D8B8FBF186", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -160,6 +162,7 @@
 			rewards: [
 				{ count: 2, id: "5B6C962015D8453A", item: { count: 1, id: "stevescarts:component_simple_pcb" }, type: "item" }
 				{ id: "3B007FC7CDE24C8A", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "17D59664BA558B79", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "56045C245CD87DDC", item: { count: 1, id: "stevescarts:galgadorian_metal" }, type: "item" }
@@ -173,6 +176,7 @@
 			id: "766AF584DFD1D6F7"
 			rewards: [
 				{ id: "59ED53F171330689", type: "xp", xp: 100 }
+				{ id: "3E8EFE47305AB284", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -214,6 +218,7 @@
 			id: "1B0C0F1D4C9D6F17"
 			rewards: [
 				{ id: "1597762D0FABD556", type: "xp", xp: 100 }
+				{ id: "72FA4129537CF678", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -293,6 +298,7 @@
 			id: "54F4DD38E36344AE"
 			rewards: [
 				{ id: "7CD0EA4023A59EB2", type: "xp", xp: 100 }
+				{ id: "19F5BA142F75D996", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -369,6 +375,7 @@
 			rewards: [
 				{ count: 1, id: "178D85D82E7BDF4E", item: { count: 1, id: "stevescarts:reinforced_metal" }, type: "item" }
 				{ id: "19092C335C40042D", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "781E696443F7186B", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1DF4C2442790A6B1", item: { components: { "ftbfiltersystem:filter": "or(item(stevescarts:upgrade_batteries)item(stevescarts:upgrade_power_crystal)item(stevescarts:upgrade_experienced_assembler)item(stevescarts:upgrade_cart_modifier)item(stevescarts:upgrade_cart_deployer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

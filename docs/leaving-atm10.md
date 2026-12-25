@@ -20,7 +20,7 @@ ATM10 is All Rights Reserved for two folders, by its own LICENSE and readme file
 Compared tab by tab on 2026-12-24: theirs 4,892 quests in 67 tabs, ours 4,821 in 84.
 
 - [x] Exploring: six tabs, 410 quests, in a section of their own (`tools/crafts_places.py`): lands, finds, the Nether, the End, other worlds, space. Only places this pack can really generate (`tools/places.json`). Never found in the test world: Small Nether Dungeon, Engineer's Tower, Arcane Library
-- [ ] Rewards by chance or choice: 61 reward tables, over 1,300 loot, random and choice rewards. Ours give experience and fixed items
+- [x] Rewards by chance or choice (`tools/rewards.py`): 76 tables of our own (theirs 61), given 1,780 times (theirs 1,400): 1,067 random, 597 pick-one, 116 crates of three. Star Charts installs them. Installer run on a copy of the quest folder; not yet opened in the game
 - [x] Thin tabs filled (`tools/crafts_more.py`), ours now and theirs: Productive Bees 217, 251; Productive Trees 180, 167; Mystical Agriculture 205 with Agradditions, 189; Draconic Evolution 133, 140; Just Dire Things 122, 154; Trinkets 91 with Relics, 50; Eternal Starlight 87, 193; Undergarden 68, 82; Apotheosis 64 with Apothic Enchanting; Bumblezone 54, 114. Not yet opened in the game. No source found for the Bay Leaf sapling, so it has no quest
 - [x] First steps (`tools/crafts_first.py`): a section at the top of the book with Welcome 31, Tips and tricks 51, Backpacks 58, Furnaces 28, The kitchen 25, Graves 39, Rooms in a box 19, Pylons 13. Power (46), pipes (51), storage (29) and food (76) grew. Not yet opened in the game
 - [x] Trash cans, Dimensional Storage, Dyson Cube, Compact Machines, Corail Tombstone, Ranged Pumps and the shrinking device have quests now

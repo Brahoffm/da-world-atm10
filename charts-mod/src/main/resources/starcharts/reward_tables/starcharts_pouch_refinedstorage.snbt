@@ -1,0 +1,17 @@
+{
+	id: "12FA5846CFA78F44"
+	loot_size: 1
+	order_index: 213
+	rewards: [
+		{ count: 16, id: "7A9CC5E8C1935105", item: { count: 1, id: "refinedstorage:quartz_enriched_iron" }, weight: 10.0f }
+		{ count: 8, id: "19EF5D328B957A1B", item: { count: 1, id: "refinedstorage:processor_binding" }, weight: 10.0f }
+		{ count: 8, id: "7788A8DF57C99DEE", item: { count: 1, id: "refinedstorage:cable" }, weight: 10.0f }
+		{ count: 2, id: "52BB9E6EDF921D38", item: { count: 1, id: "refinedstorage:basic_processor" }, weight: 10.0f }
+		{ count: 8, id: "7DA85016C8F5E059", item: { count: 1, id: "ae2:silicon" }, weight: 10.0f }
+		{ count: 2, id: "778E95B1A110A0B1", item: { count: 1, id: "refinedstorage:improved_processor" }, weight: 4.0f }
+		{ count: 2, id: "1BF7DA28E69E8A95", item: { count: 1, id: "refinedstorage:machine_casing" }, weight: 4.0f }
+		{ count: 1, id: "50E4CDB3AC7BF72A", item: { count: 1, id: "refinedstorage:1k_storage_part" }, weight: 4.0f }
+		{ count: 1, id: "7C4EAFD3384BF642", item: { count: 1, id: "refinedstorage:4k_storage_part" } }
+	]
+	use_title: true
+}

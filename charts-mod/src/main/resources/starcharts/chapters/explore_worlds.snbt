@@ -110,6 +110,7 @@
 			id: "34B3C11814361E72"
 			rewards: [
 				{ id: "5D5C644CBAA019E8", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "37DC027798DFC45C", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -164,6 +165,7 @@
 			id: "3DB50323B5D3C321"
 			rewards: [
 				{ id: "569FCC3F420E2E9B", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "735D4D0300608BEB", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -284,6 +286,7 @@
 			rewards: [
 				{ count: 16, id: "124C229AE10A4448", item: { count: 1, id: "minecraft:glow_berries" }, type: "item" }
 				{ id: "3BC127903308AB4B", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5A22CBA8C07F9575", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -353,6 +356,7 @@
 			id: "586A7A99769AB3DE"
 			rewards: [
 				{ id: "74BDC0F9D427FCE8", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "53B91986961E497B", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -382,6 +386,7 @@
 			rewards: [
 				{ count: 16, id: "755AE4ED58E53DE8", item: { count: 1, id: "aether:ambrosium_shard" }, type: "item" }
 				{ id: "781501D50BAB413A", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7ECA49AF23206B8C", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "aether:gold_dungeon", id: "573CF9C4BBEFB1DC", type: "structure" }
@@ -462,6 +467,7 @@
 			id: "72DFB69100D8A4F6"
 			rewards: [
 				{ id: "1D4B633E7AABC87E", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1649778F542CC3C6", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -516,6 +522,7 @@
 			id: "3E6C1DF96738318F"
 			rewards: [
 				{ id: "308320E2509354AF", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "758333D7EABE1BD7", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -545,6 +552,7 @@
 			rewards: [
 				{ count: 8, id: "58AB4488379E6996", item: { count: 1, id: "undergarden:underbeans" }, type: "item" }
 				{ id: "7EB037AF6B18A3E9", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "18897E927974500C", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "undergarden:catacombs", id: "7D31E16D26EC4EE1", type: "structure" }
@@ -651,6 +659,7 @@
 			id: "76B564929CF0D18C"
 			rewards: [
 				{ id: "7C66A9984DEC3A9E", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "16BEE092D1B01971", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -757,6 +766,7 @@
 			id: "5077835328E78760"
 			rewards: [
 				{ id: "53867C675B84ACAE", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5F769B76FEC479F4", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -786,6 +796,7 @@
 			rewards: [
 				{ count: 16, id: "7ED9A1F77F403FDD", item: { count: 1, id: "minecraft:honey_bottle" }, type: "item" }
 				{ id: "3CBF4BC8D80D3050", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5D868DADA3D1BB3A", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "#starcharts:find_sempiternal_sanctum", id: "3E1D3F771ED74347", type: "structure" }
@@ -879,6 +890,7 @@
 			id: "55E154B5567311A8"
 			rewards: [
 				{ id: "1843FA43888AB7E2", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3EE46D3B75A9CDFF", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -946,6 +958,7 @@
 			id: "398C50FB0B711926"
 			rewards: [
 				{ id: "3C4F4DDF83C5A5F4", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5A478AA70956E8B8", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -975,6 +988,7 @@
 			rewards: [
 				{ count: 8, id: "307A8E11AEB60CA3", item: { count: 1, id: "eternal_starlight:lunar_berries" }, type: "item" }
 				{ id: "78EAFA8861E36261", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "59CE0FDC621B7069", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "eternal_starlight:stranghoul_den", id: "71428DBB17EF5088", type: "structure" }
@@ -1043,6 +1057,7 @@
 			rewards: [
 				{ count: 4, id: "7F3AEA223671FA51", item: { count: 1, id: "minecraft:echo_shard" }, type: "item" }
 				{ id: "1A96A2AB8FCF09EB", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "78F6273D6143BE00", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d

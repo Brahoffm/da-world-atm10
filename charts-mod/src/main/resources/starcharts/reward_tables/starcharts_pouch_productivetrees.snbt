@@ -1,0 +1,17 @@
+{
+	id: "3555527ECC9BD16C"
+	loot_size: 1
+	order_index: 239
+	rewards: [
+		{ count: 32, id: "1F0BA3B85A9F1798", item: { count: 1, id: "minecraft:bone_meal" }, weight: 10.0f }
+		{ count: 4, id: "52AFF48002395B56", item: { count: 1, id: "minecraft:oak_sapling" }, weight: 10.0f }
+		{ count: 4, id: "363B647B3CF173C6", item: { count: 1, id: "minecraft:cherry_sapling" }, weight: 10.0f }
+		{ count: 16, id: "3130376D1A19F83F", item: { count: 1, id: "minecraft:apple" }, weight: 10.0f }
+		{ count: 8, id: "5E202BE2D33045B6", item: { count: 1, id: "productivetrees:roasted_coffee_bean" }, weight: 10.0f }
+		{ count: 16, id: "5642F3E1C12F2184", item: { count: 1, id: "productivetrees:sawdust" }, weight: 10.0f }
+		{ count: 1, id: "7FA89AD67C2D2D6B", item: { count: 1, id: "minecraft:golden_apple" }, weight: 4.0f }
+		{ count: 4, id: "5D3BDB843FF22B7D", item: { count: 1, id: "minecraft:honey_bottle" }, weight: 4.0f }
+		{ count: 1, id: "3C88C3F2DEAA918F", item: { count: 1, id: "minecraft:sniffer_egg" } }
+	]
+	use_title: true
+}

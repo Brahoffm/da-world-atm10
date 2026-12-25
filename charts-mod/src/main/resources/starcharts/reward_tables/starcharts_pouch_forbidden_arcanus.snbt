@@ -1,0 +1,15 @@
+{
+	id: "7E5B90633A16D1D4"
+	loot_size: 1
+	order_index: 220
+	rewards: [
+		{ count: 4, id: "73B99B021F0492B7", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }, weight: 10.0f }
+		{ count: 8, id: "3D28184CEBAEF0C4", item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }, weight: 10.0f }
+		{ count: 32, id: "12EFE245D641754F", item: { count: 1, id: "forbidden_arcanus:darkstone" }, weight: 10.0f }
+		{ count: 4, id: "592CCE44390A630B", item: { count: 1, id: "forbidden_arcanus:mundabitur_dust" }, weight: 10.0f }
+		{ count: 2, id: "151A66F06D6531C3", item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }, weight: 4.0f }
+		{ count: 2, id: "71DDC04777F6AEED", item: { count: 1, id: "forbidden_arcanus:rune" }, weight: 4.0f }
+		{ count: 1, id: "122CDF80507B266A", item: { count: 1, id: "forbidden_arcanus:obsidiansteel_ingot" } }
+	]
+	use_title: true
+}

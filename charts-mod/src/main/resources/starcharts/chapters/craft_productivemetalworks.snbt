@@ -55,6 +55,7 @@
 			id: "1A8C2A885CFE0679"
 			rewards: [
 				{ id: "5452069AABCC95AD", type: "xp", xp: 50 }
+				{ id: "7B3F4298BA8741E7", table_id: 4311531597927266815L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -120,6 +121,7 @@
 			id: "7AF4224C28FCE8B4"
 			rewards: [
 				{ id: "133B373059CF3F73", type: "xp", xp: 50 }
+				{ id: "33BFCC6A62963BAD", table_id: 4311531597927266815L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -172,6 +174,7 @@
 			id: "1A08D8139FC6C082"
 			rewards: [
 				{ id: "1D6D32C835C05B6C", type: "xp", xp: 50 }
+				{ id: "51AC53E2AEEEFA5C", table_id: 4311531597927266815L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -187,6 +190,7 @@
 			rewards: [
 				{ count: 16, id: "7212CE8F623B4E56", item: { count: 1, id: "productivemetalworks:fire_brick" }, type: "item" }
 				{ id: "1836F71C8B75F2AE", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "713621C1FCD4F829", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5251F1EE79F49545", item: { count: 1, id: "productivemetalworks:meat_ingot" }, type: "item" }
@@ -229,6 +233,7 @@
 			rewards: [
 				{ count: 16, id: "7617A2B82FDD3DFE", item: { count: 1, id: "productivemetalworks:fire_brick" }, type: "item" }
 				{ id: "525A09862DB67418", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1DD6BD17035F6761", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "552B69E3D636B0ED", item: { components: { "ftbfiltersystem:filter": "or(item(sgearmetalworks:ring_cast)item(sgearmetalworks:bracelet_cast)item(sgearmetalworks:necklace_cast))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

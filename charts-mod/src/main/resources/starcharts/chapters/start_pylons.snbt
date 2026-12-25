@@ -28,6 +28,7 @@
 			id: "1F5D129CA4BFF58A"
 			rewards: [
 				{ id: "56F533A4E166CC63", type: "xp", xp: 100 }
+				{ id: "363B7904BC547C89", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -68,6 +69,7 @@
 			id: "10C297271D852435"
 			rewards: [
 				{ id: "56997A6780A637F3", type: "xp", xp: 100 }
+				{ id: "7D3B67198CE5E676", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -94,6 +96,7 @@
 			id: "3C3DED7592C7C99E"
 			rewards: [
 				{ id: "5214CD6A15820D81", type: "xp", xp: 100 }
+				{ id: "18E53CA0FE29D47B", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -121,6 +124,8 @@
 			rewards: [
 				{ count: 4, id: "7ED8EE6862E71E8D", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "39BAEB48E6A37958", type: "xp", xp: 100 }
+				{ id: "5B89500882FCEB77", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "15C3A8AA0E0555EB", table_id: 1625716714181641501L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -135,6 +140,7 @@
 			id: "791D7CBD1A0B40BF"
 			rewards: [
 				{ id: "5EADEB2D50DF92D4", type: "xp", xp: 150 }
+				{ id: "78BD40BA5704D37C", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -162,6 +168,7 @@
 			id: "3F8B476DE296D9B2"
 			rewards: [
 				{ id: "15F3FA42C3DDFFC4", type: "xp", xp: 150 }
+				{ id: "72B3CCB642731735", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -177,6 +184,7 @@
 			rewards: [
 				{ count: 32, id: "3A1818D9B169E7EA", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
 				{ id: "7E2F0102D314C50C", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "1D873F8F05E5B4D6", table_id: 8906802929514222475L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5B7EFE6FE2241028", item: { count: 1, id: "pylons:block_filter" }, type: "item" }

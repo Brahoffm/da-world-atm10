@@ -105,6 +105,7 @@
 			id: "516A0DB299276FF4"
 			rewards: [
 				{ id: "169DC6A0EB361E37", type: "xp", xp: 50 }
+				{ id: "772713667B1A73FB", table_id: 1535300221963922729L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -173,6 +174,7 @@
 			rewards: [
 				{ count: 8, id: "7D443D758BD4BB39", item: { count: 1, id: "silentgear:blueprint_paper" }, type: "item" }
 				{ id: "521FD4FABC16A37D", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5A571F97631FA1C1", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7B38EB1B431FE6AD", item: { components: { "ftbfiltersystem:filter": "or(item(silentgear:ring)item(silentgear:bracelet)item(silentgear:necklace))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -260,6 +262,7 @@
 			id: "32DFBDDC13D18574"
 			rewards: [
 				{ id: "7ADCB35D0BA44AC3", type: "xp", xp: 100 }
+				{ id: "3B52C699E71426B1", table_id: 1535300221963922729L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -310,6 +313,7 @@
 			id: "1A4C1F1233405DEC"
 			rewards: [
 				{ id: "55034FEE4EF374C2", type: "xp", xp: 100 }
+				{ id: "584CA0964EB10ACF", table_id: 1535300221963922729L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -338,6 +342,8 @@
 			rewards: [
 				{ count: 4, id: "3775817BF0BF8B7C", item: { count: 1, id: "silentgear:crimson_iron_ingot" }, type: "item" }
 				{ id: "7BBA4792C82F8462", type: "xp", xp: 100 }
+				{ id: "7D02788C016C50EB", table_id: 1535300221963922729L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5A52ADF70D4A9C40", table_id: 8801111515387386643L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -378,6 +384,7 @@
 			id: "7B6A0400CA3A172B"
 			rewards: [
 				{ id: "7788A07B5DC26069", type: "xp", xp: 250 }
+				{ id: "50B21EA48327C94E", table_id: 1535300221963922729L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -455,6 +462,7 @@
 			rewards: [
 				{ count: 1, id: "11C8A6F33FFB6D2A", item: { count: 1, id: "silentgear:advanced_upgrade_base" }, type: "item" }
 				{ id: "57E0626A2EECD516", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7EFDBAF024A6E411", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7FC3EF499D5697C4", item: { count: 1, id: "silentgear:mod_kit" }, type: "item" }
@@ -519,6 +527,7 @@
 			id: "37C44F2B2BC3A3A3"
 			rewards: [
 				{ id: "5D947AA97216F0B8", type: "xp", xp: 100 }
+				{ id: "7B7C148CDE585246", table_id: 1535300221963922729L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -535,6 +544,7 @@
 			rewards: [
 				{ count: 1, id: "1629C437E2B1FF09", item: { count: 1, id: "silentgems:chaos_essence" }, type: "item" }
 				{ id: "577371F43E41D754", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7657E4A940155ABA", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7957122A14C0831F", item: { components: { "ftbfiltersystem:filter": "or(item(silentgems:summon_kitty)item(silentgems:summon_puppy))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

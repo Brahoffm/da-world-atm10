@@ -1,0 +1,19 @@
+{
+	id: "142F45B0D6463ACF"
+	loot_size: 3
+	order_index: 255
+	rewards: [
+		{ count: 32, id: "391CB0D3BB390F77", item: { count: 1, id: "minecraft:arrow" }, weight: 10.0f }
+		{ count: 16, id: "5A978A4BAB0B1244", item: { count: 1, id: "minecraft:golden_carrot" }, weight: 10.0f }
+		{ count: 16, id: "57E6066D21CA2315", item: { count: 1, id: "minecraft:iron_ingot" }, weight: 10.0f }
+		{ count: 8, id: "756BDDC3ACE68C36", item: { count: 1, id: "minecraft:experience_bottle" }, weight: 10.0f }
+		{ count: 16, id: "7B72ABC330DBB321", item: { count: 1, id: "minecraft:gunpowder" }, weight: 10.0f }
+		{ count: 32, id: "38E85021A5DE6F53", item: { count: 1, id: "minecraft:bone" }, weight: 10.0f }
+		{ count: 32, id: "5911B57338B8851E", item: { count: 1, id: "minecraft:string" }, weight: 10.0f }
+		{ count: 1, id: "1126407A64F162F5", item: { count: 1, id: "minecraft:golden_apple" }, weight: 4.0f }
+		{ count: 2, id: "548D8C2B9F84BE76", item: { count: 1, id: "minecraft:diamond" }, weight: 4.0f }
+		{ count: 8, id: "557A08D2A2E13CAB", item: { count: 1, id: "minecraft:ender_pearl" }, weight: 4.0f }
+		{ count: 1, id: "30BEB8775E8F3D5B", item: { count: 1, id: "minecraft:saddle" } }
+	]
+	use_title: true
+}

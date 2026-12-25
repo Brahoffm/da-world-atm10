@@ -1,0 +1,14 @@
+{
+	id: "1A5A9FA3EBBE6A2F"
+	loot_size: 1
+	order_index: 259
+	rewards: [
+		{ count: 16, id: "14E7F9DE614E0C30", item: { count: 1, id: "create:brass_ingot" } }
+		{ count: 16, id: "37CF540B824E1E59", item: { count: 1, id: "mekanism:ingot_steel" } }
+		{ count: 8, id: "3F4B7B03F1E1DA17", item: { count: 1, id: "immersiveengineering:component_iron" } }
+		{ count: 4, id: "7A7D1E472CF29A91", item: { count: 1, id: "powah:capacitor_basic" } }
+		{ count: 4, id: "1A7DCAA7D83CC698", item: { count: 1, id: "mekanism:basic_control_circuit" } }
+		{ count: 8, id: "75FB8CDFF9C7622E", item: { count: 1, id: "minecraft:redstone_block" } }
+	]
+	use_title: true
+}

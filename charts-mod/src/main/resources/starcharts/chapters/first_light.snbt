@@ -16,6 +16,7 @@
 				{ count: 16, id: "1E798AA587BD1C49", item: { count: 1, id: "minecraft:torch" }, type: "item" }
 				{ count: 8, id: "17C982ED1FF2A3BA", item: { count: 1, id: "minecraft:bread" }, type: "item" }
 				{ id: "1E0379A15F2BB578", type: "xp", xp: 10 }
+				{ id: "14320DCE998F8C89", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -138,6 +139,7 @@
 			rewards: [
 				{ count: 8, id: "3D0CAE271DB96819", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }
 				{ id: "7F425E9ECBEA9667", type: "xp", xp: 50 }
+				{ id: "332F7E5E4AE106EF", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -180,6 +182,7 @@
 			rewards: [
 				{ count: 64, id: "5C4D06897F103984", item: { count: 1, id: "minecraft:arrow" }, type: "item" }
 				{ id: "759A08793AD0817A", type: "xp", xp: 100 }
+				{ id: "16F02FDA4E268190", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -196,6 +199,7 @@
 			rewards: [
 				{ count: 8, id: "7ECCE44338E690C3", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "52ADF6E628068870", type: "xp", xp: 500 }
+				{ id: "5BE13730EF1F7D86", table_id: 8927593352232356306L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -211,6 +215,7 @@
 			rewards: [
 				{ count: 4, id: "5FBDB2656CC046F6", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "15D24E171F2E2559", type: "xp", xp: 250 }
+				{ id: "391B1ABE4C504859", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -292,6 +297,7 @@
 			rewards: [
 				{ count: 8, id: "1F2C59E99519E2D0", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
 				{ id: "3FE55B52C5E60B0B", type: "xp", xp: 50 }
+				{ id: "7C865E6298E67714", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -347,6 +353,7 @@
 			rewards: [
 				{ count: 4, id: "5A8F153F61333A5A", item: { count: 1, id: "minecraft:item_frame" }, type: "item" }
 				{ id: "5C40A9766521FA6D", type: "xp", xp: 100 }
+				{ id: "73BFD1B739963F3C", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -387,6 +394,7 @@
 			rewards: [
 				{ count: 4, id: "5E26C9C5CC74744D", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "392DCC88B899D8C1", type: "xp", xp: 100 }
+				{ id: "558C2BF8C5F81151", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -413,6 +421,7 @@
 			id: "129CE1E30E0C3745"
 			rewards: [
 				{ id: "1471CCF0B4C7C18C", type: "xp", xp: 100 }
+				{ id: "14A19D8C11CB70F4", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -466,6 +475,7 @@
 			id: "56D250ABDA17FC21"
 			rewards: [
 				{ id: "31C4FBB1A73E2D9C", type: "xp", xp: 100 }
+				{ id: "7B5DE51DE213ECB6", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -521,6 +531,7 @@
 			id: "5D5804A1A6731B84"
 			rewards: [
 				{ id: "3C2745507A99A339", type: "xp", xp: 250 }
+				{ id: "3C2A077666C4B94C", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -563,6 +574,7 @@
 			rewards: [
 				{ count: 4, id: "13DEAE9C192F2C12", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }
 				{ id: "1699860BF3E87125", type: "xp", xp: 50 }
+				{ id: "7BFBC1BF32279D6D", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -618,6 +630,7 @@
 			rewards: [
 				{ count: 1, id: "33A604E265BC3C66", item: { count: 1, id: "minecraft:lava_bucket" }, type: "item" }
 				{ id: "567973AF886FF8B2", type: "xp", xp: 100 }
+				{ id: "16626FAB0C14443D", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -699,6 +712,7 @@
 				{ count: 2, id: "50B7D853FBB1F2E6", item: { count: 1, id: "minecraft:raw_iron_block" }, type: "item" }
 				{ count: 2, id: "308B74BE52114F94", item: { count: 1, id: "minecraft:raw_copper_block" }, type: "item" }
 				{ id: "7170F459470E0B43", type: "xp", xp: 250 }
+				{ id: "76C956912EF50801", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -752,6 +766,7 @@
 			id: "1337C6A8878F3472"
 			rewards: [
 				{ id: "38C0793959374F24", type: "xp", xp: 250 }
+				{ id: "5507746F79751060", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -818,6 +833,7 @@
 			rewards: [
 				{ count: 32, id: "35C87E82046758BE", item: { count: 1, id: "minecraft:white_wool" }, type: "item" }
 				{ id: "7B65CAB36CD8AA55", type: "xp", xp: 250 }
+				{ id: "3811979994E36DDA", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -847,6 +863,7 @@
 			rewards: [
 				{ count: 32, id: "1B48B5E2FE840438", item: { count: 1, id: "minecraft:firework_rocket" }, type: "item" }
 				{ id: "373E6E4477017F27", type: "xp", xp: 500 }
+				{ id: "30CC7C79AEEF3C26", table_id: 8927593352232356306L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d

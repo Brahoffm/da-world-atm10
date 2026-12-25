@@ -1,0 +1,15 @@
+{
+	id: "3C5E4A707D791807"
+	loot_size: 1
+	order_index: 226
+	rewards: [
+		{ count: 4, id: "125DB8CEA445143F", item: { count: 1, id: "undergarden:cloggrum_ingot" }, weight: 10.0f }
+		{ count: 16, id: "749B688FE4A6A5F7", item: { count: 1, id: "undergarden:underbeans" }, weight: 10.0f }
+		{ count: 16, id: "3F8BE13FC2C84ABB", item: { count: 1, id: "undergarden:shard_torch" }, weight: 10.0f }
+		{ count: 32, id: "1E17726195B8F010", item: { count: 1, id: "undergarden:depthrock_pebble" }, weight: 10.0f }
+		{ count: 4, id: "7DAF17F8D16345A5", item: { count: 1, id: "undergarden:froststeel_ingot" }, weight: 4.0f }
+		{ count: 2, id: "14ED68BA104AC01E", item: { count: 1, id: "undergarden:utherium_crystal" }, weight: 4.0f }
+		{ count: 1, id: "70FD057D04A9A429", item: { count: 1, id: "undergarden:regalium_crystal" } }
+	]
+	use_title: true
+}

@@ -1,0 +1,14 @@
+{
+	id: "3C3E9A6B46BB3199"
+	loot_size: 1
+	order_index: 236
+	rewards: [
+		{ count: 8, id: "5D18F8E117C2F91B", item: { count: 1, id: "rftoolsbase:dimensionalshard" }, weight: 10.0f }
+		{ count: 1, id: "1A2D3B38203FB47D", item: { count: 1, id: "rftoolsbase:machine_frame" }, weight: 10.0f }
+		{ count: 2, id: "31C3D1208E5C3ADE", item: { count: 1, id: "minecraft:redstone_block" }, weight: 10.0f }
+		{ count: 4, id: "70424F9748FCEBF9", item: { count: 1, id: "minecraft:ender_pearl" }, weight: 10.0f }
+		{ count: 1, id: "17B13811918267A7", item: { count: 1, id: "rftoolsbase:infused_enderpearl" }, weight: 4.0f }
+		{ count: 1, id: "718A832178431A0D", item: { count: 1, id: "rftoolsbase:infused_diamond" } }
+	]
+	use_title: true
+}

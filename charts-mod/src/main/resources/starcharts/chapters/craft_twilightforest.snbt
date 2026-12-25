@@ -66,6 +66,7 @@
 			id: "1C83DDE85E5A4B17"
 			rewards: [
 				{ id: "5F920F06B7161065", type: "xp", xp: 50 }
+				{ id: "33F913E9BF8F46F8", table_id: 5883361010637928099L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -180,6 +181,7 @@
 			rewards: [
 				{ count: 1, id: "3A5674A6C2D2C518", item: { count: 1, id: "twilightforest:magic_beans" }, type: "item" }
 				{ id: "3183403C2775B05A", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "71CA9FD106D2A5EC", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "152892FDA9A3B2AC", item: { count: 1, id: "twilightforest:transformation_powder" }, type: "item" }
@@ -192,6 +194,7 @@
 			id: "5EBA9499984C34D4"
 			rewards: [
 				{ id: "728EE91FF1A397B5", type: "xp", xp: 250 }
+				{ id: "3AFB01F3475A68DD", table_id: 5883361010637928099L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -219,6 +222,7 @@
 			id: "789314EE0F4AC4A0"
 			rewards: [
 				{ id: "19C5A51FDE98D08F", type: "xp", xp: 250 }
+				{ id: "16C336ACF463B115", table_id: 5883361010637928099L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -246,6 +250,7 @@
 			id: "53E12FA067E32BB7"
 			rewards: [
 				{ id: "59ADC8B9E4B5DFAA", type: "xp", xp: 250 }
+				{ id: "533FA2E8E99AB45C", table_id: 5883361010637928099L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -272,6 +277,7 @@
 			id: "5CBE1C5DF3638745"
 			rewards: [
 				{ id: "1DCAFD3A8989D2A3", type: "xp", xp: 250 }
+				{ id: "31D61FA814AF4CDA", table_id: 5883361010637928099L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -300,6 +306,7 @@
 			rewards: [
 				{ count: 1, id: "7690AC03F0CCCD2E", item: { count: 1, id: "twilightforest:charm_of_life_1" }, type: "item" }
 				{ id: "3D1D3EEA284214CC", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3236080EB6FD21A0", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "507C3345C8103A5C", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:fiery_sword)item(twilightforest:fiery_pickaxe)item(twilightforest:fiery_helmet)item(twilightforest:fiery_chestplate)item(twilightforest:fiery_leggings)item(twilightforest:fiery_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -376,6 +383,7 @@
 			id: "73CC4175CAEB3AF8"
 			rewards: [
 				{ id: "3F4C11DFF3DAB94F", type: "xp", xp: 250 }
+				{ id: "1112B453B76B750A", table_id: 5883361010637928099L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -427,6 +435,8 @@
 			rewards: [
 				{ count: 1, id: "771C7A4D4FA31515", item: { count: 1, id: "twilightforest:charm_of_keeping_1" }, type: "item" }
 				{ id: "555060BCFEE42F4F", type: "xp", xp: 250 }
+				{ id: "38F11F25A7A57B6A", table_id: 5883361010637928099L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7317DECC827A09A2", table_id: 3514885882892861150L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -441,6 +451,7 @@
 			id: "33ADEB013D0FDE32"
 			rewards: [
 				{ id: "79D9501EC6EB75AC", type: "xp", xp: 250 }
+				{ id: "3B0FD7D562F65836", table_id: 5883361010637928099L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -505,6 +516,7 @@
 			id: "700B294255BB8418"
 			rewards: [
 				{ id: "5A147D36D508A973", type: "xp", xp: 250 }
+				{ id: "150935E01173DAF7", table_id: 5883361010637928099L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -521,6 +533,8 @@
 			rewards: [
 				{ count: 1, id: "55C1A6C6EEFB10D5", item: { count: 1, id: "twilightforest:charm_of_life_1" }, type: "item" }
 				{ id: "1F008FCE08E179CA", type: "xp", xp: 250 }
+				{ id: "79056212A20B2560", table_id: 5883361010637928099L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1AA168F948FBF523", table_id: 3514885882892861150L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -535,6 +549,7 @@
 			id: "39637684A725BBDB"
 			rewards: [
 				{ id: "7D240D371E014D73", type: "xp", xp: 500 }
+				{ id: "5D3CACC36B43CA5D", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -561,6 +576,7 @@
 			id: "3321BDE374AB85C5"
 			rewards: [
 				{ id: "157CD53E717B47B3", type: "xp", xp: 500 }
+				{ id: "5D18F8E1F90DA035", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -587,6 +603,7 @@
 			id: "300AF6A09BD756B1"
 			rewards: [
 				{ id: "5287869AD121FBC0", type: "xp", xp: 500 }
+				{ id: "15A700A9EEE0A3DC", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -613,6 +630,7 @@
 			id: "79DE4CD3D6443B52"
 			rewards: [
 				{ id: "7D0938FCCABCC4FE", type: "xp", xp: 500 }
+				{ id: "51DDCD76B8FA3F12", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -640,6 +658,7 @@
 			rewards: [
 				{ count: 1, id: "322BF467C59A45D3", item: { count: 1, id: "twilightforest:magic_beans" }, type: "item" }
 				{ id: "373673E7ADB15380", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "75A0A2C244F4C282", table_id: 4256499062802430748L, type: "choice" }
 			]
 			tasks: [
 				{ id: "14027AF20BE2DA7B", item: { count: 1, id: "twilightforest:peacock_feather_fan" }, type: "item" }
@@ -652,6 +671,7 @@
 			id: "7C7422D0ABBF4C7B"
 			rewards: [
 				{ id: "30D2D9D4923E8ABE", type: "xp", xp: 250 }
+				{ id: "1ABE3982495F283E", table_id: 5883361010637928099L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -769,6 +789,8 @@
 			rewards: [
 				{ count: 2, id: "5A024E17BB735222", item: { count: 1, id: "twilightforest:twilight_oak_sapling" }, type: "item" }
 				{ id: "35AF7ADE31BE3995", type: "xp", xp: 250 }
+				{ id: "544B917231257B1B", table_id: 5883361010637928099L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3A8C6F561F20E116", table_id: 3514885882892861150L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

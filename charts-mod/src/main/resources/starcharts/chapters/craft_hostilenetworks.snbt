@@ -53,6 +53,7 @@
 			id: "7ADC9D85E5582376"
 			rewards: [
 				{ id: "7BCEBCCCF9F98CCD", type: "xp", xp: 100 }
+				{ id: "10908F2C37AD3CE8", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -104,6 +105,7 @@
 			id: "76ED02F1B5F03A6A"
 			rewards: [
 				{ id: "576D9E64E88529B9", type: "xp", xp: 100 }
+				{ id: "3D0F47F2257D04E5", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -119,6 +121,7 @@
 			rewards: [
 				{ count: 8, id: "34F5E3DABAB2A222", item: { count: 1, id: "hostilenetworks:prediction_matrix" }, type: "item" }
 				{ id: "5B6B257FF5E50D7C", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "74DE032C3EA996CB", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "12374926622D4C9C", item: { count: 1, id: "hostilenetworks:fab_directive" }, type: "item" }

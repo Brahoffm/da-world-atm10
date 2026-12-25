@@ -52,6 +52,8 @@
 			rewards: [
 				{ count: 2, id: "712B7A9ED017E85D", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "12BC01FA56750192", type: "xp", xp: 10000 }
+				{ id: "56CAC4FAC505BC6A", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "537A21BE8FC87D02", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -115,6 +117,8 @@
 			rewards: [
 				{ count: 2, id: "53D6E20520457F5C", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "70ECCA4BBE8E5717", type: "xp", xp: 10000 }
+				{ id: "716E64FE23735F58", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5B057D083A4D2494", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -178,6 +182,8 @@
 			rewards: [
 				{ count: 2, id: "14D7E6BC7F296E01", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "792568BB1A0FF5A2", type: "xp", xp: 10000 }
+				{ id: "3598D894B54BF475", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "32B24F278530A4A1", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -241,6 +247,8 @@
 			rewards: [
 				{ count: 2, id: "3D41B2A0CADF2876", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "54F21F34F0D17548", type: "xp", xp: 10000 }
+				{ id: "716E80A507ABB82B", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "195159ED5F61D479", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -296,6 +304,8 @@
 			rewards: [
 				{ count: 2, id: "192964F5EF0D1B97", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "34309739C8210B30", type: "xp", xp: 10000 }
+				{ id: "18534D5A9E88CEA1", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "341C20E18662F683", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -360,6 +370,8 @@
 			rewards: [
 				{ count: 2, id: "168E28D85F8013BC", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "3A2C6F816132AB2B", type: "xp", xp: 10000 }
+				{ id: "503BAF9AE5CFD1BD", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "57939CFBD95C09F5", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -424,6 +436,8 @@
 			rewards: [
 				{ count: 2, id: "3AD4F3DBD5E148C4", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "3633D5D7FC758A6F", type: "xp", xp: 10000 }
+				{ id: "1A98384FBE995F3A", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "76677CB562C1A2B8", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -488,6 +502,8 @@
 			rewards: [
 				{ count: 2, id: "5424E5EE4D5AED72", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
 				{ id: "3B0BF7CCD65D5980", type: "xp", xp: 10000 }
+				{ id: "1FA98734B86A6770", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5CC2DD4B6C82FB59", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d

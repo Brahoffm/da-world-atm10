@@ -1,0 +1,18 @@
+{
+	id: "5BF541F5A9F2FF52"
+	loot_size: 1
+	order_index: 206
+	rewards: [
+		{ count: 16, id: "554B70A3D9C6C486", item: { count: 1, id: "ae2:certus_quartz_crystal" }, weight: 10.0f }
+		{ count: 8, id: "34A90F781792B7F4", item: { count: 1, id: "ae2:fluix_crystal" }, weight: 10.0f }
+		{ count: 8, id: "7B45DABE697E3255", item: { count: 1, id: "ae2:silicon" }, weight: 10.0f }
+		{ count: 16, id: "5327B0DB306E3B21", item: { count: 1, id: "ae2:sky_stone_block" }, weight: 10.0f }
+		{ count: 4, id: "564E8D037CE15321", item: { count: 1, id: "ae2:quartz_fiber" }, weight: 10.0f }
+		{ count: 16, id: "547E20BEF8A34630", item: { count: 1, id: "ae2:fluix_glass_cable" }, weight: 10.0f }
+		{ count: 4, id: "174522053DD3A58A", item: { count: 1, id: "ae2:logic_processor" }, weight: 4.0f }
+		{ count: 4, id: "5855D7A0C148AD61", item: { count: 1, id: "ae2:calculation_processor" }, weight: 4.0f }
+		{ count: 4, id: "76B91849DE9DDEA9", item: { count: 1, id: "ae2:engineering_processor" }, weight: 4.0f }
+		{ count: 1, id: "107F517B5F8C43E2", item: { count: 1, id: "ae2:item_storage_cell_4k" } }
+	]
+	use_title: true
+}

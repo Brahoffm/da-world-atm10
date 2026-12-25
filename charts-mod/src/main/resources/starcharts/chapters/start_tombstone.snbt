@@ -84,6 +84,7 @@
 			id: "3F57B78266898C0D"
 			rewards: [
 				{ id: "379F24764B3F08CB", type: "xp", xp: 100 }
+				{ id: "7E9E35EDCEB6E6CA", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -112,6 +113,7 @@
 			id: "5D8B0FC94DF26B8A"
 			rewards: [
 				{ id: "3DB1C3036A7E2A02", type: "xp", xp: 100 }
+				{ id: "547641FB5F10EEED", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -140,6 +142,7 @@
 			rewards: [
 				{ count: 16, id: "71BC478D4A9A3F47", item: { count: 1, id: "minecraft:bone" }, type: "item" }
 				{ id: "1924931E64E73AC8", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "748F2CAF48C94DF3", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "35AB7666E3BBE1BA", item: { count: 1, id: "tombstone:grave_plate" }, type: "item" }
@@ -152,6 +155,7 @@
 			id: "3A6FED355579DB79"
 			rewards: [
 				{ id: "78256EFE40675AD9", type: "xp", xp: 150 }
+				{ id: "5121FD7C35D27659", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -178,6 +182,7 @@
 			id: "50B59C98BD7FABBE"
 			rewards: [
 				{ id: "10F4A00478A618A6", type: "xp", xp: 150 }
+				{ id: "3ED76CFDD8A9CA55", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -217,6 +222,7 @@
 			rewards: [
 				{ count: 4, id: "71BDC44D3CD0A94F", item: { count: 1, id: "tombstone:grave_dust" }, type: "item" }
 				{ id: "549E62873D9C604E", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "3A14CA87808676FB", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1649DCD6491F9F1C", item: { count: 1, id: "tombstone:tablet_of_cupidity" }, type: "item" }
@@ -229,6 +235,7 @@
 			id: "523B3E1C9F9BE5A8"
 			rewards: [
 				{ id: "568CF85B226DEC23", type: "xp", xp: 150 }
+				{ id: "1B3C700515C06B07", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -243,6 +250,7 @@
 			id: "505EE21C64E58FBB"
 			rewards: [
 				{ id: "7A89CC772225250B", type: "xp", xp: 150 }
+				{ id: "5DFB83F448D04608", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -331,6 +339,7 @@
 			rewards: [
 				{ count: 4, id: "5FB2A16CD1F91033", item: { count: 1, id: "tombstone:grave_dust" }, type: "item" }
 				{ id: "56CA81480E58D78A", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "3D2556DBD7CDAD01", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "12C41FBB4DCBFF5A", item: { components: { "ftbfiltersystem:filter": "or(item(tombstone:scroll_of_frost_resistance)item(tombstone:scroll_of_lightning_resistance)item(tombstone:scroll_of_mercy)item(tombstone:scroll_of_unstable_intangibility))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -343,6 +352,7 @@
 			id: "76CD937E3227A77A"
 			rewards: [
 				{ id: "3D7449D56316E2D4", type: "xp", xp: 150 }
+				{ id: "7BBBA8CEA33725A6", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -357,6 +367,7 @@
 			id: "5EDDF5C40140A54A"
 			rewards: [
 				{ id: "5AF3FB7016DA3A87", type: "xp", xp: 150 }
+				{ id: "1C31B171D910FD83", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -395,6 +406,7 @@
 			id: "5BFC9A1699932D80"
 			rewards: [
 				{ id: "544BB2112EE65117", type: "xp", xp: 150 }
+				{ id: "3D44CDEB29D944C3", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -410,6 +422,7 @@
 			rewards: [
 				{ count: 4, id: "37734BF1A7AE5C31", item: { count: 1, id: "minecraft:book" }, type: "item" }
 				{ id: "7881885AE1C50EE6", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "71F29257C48DC6F3", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "17793E325E9B618B", item: { count: 1, id: "tombstone:book_of_scribe" }, type: "item" }
@@ -422,6 +435,7 @@
 			id: "3F1DE4E25CF4470E"
 			rewards: [
 				{ id: "3AFB098FFAD68214", type: "xp", xp: 250 }
+				{ id: "76E163564D2DEF25", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -497,6 +511,7 @@
 			id: "53A4C6031BF14413"
 			rewards: [
 				{ id: "7EE021B22BA04BA5", type: "xp", xp: 250 }
+				{ id: "398BF1B779EF89F2", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -512,6 +527,7 @@
 			rewards: [
 				{ count: 1, id: "518A96838E678B3A", item: { count: 1, id: "minecraft:totem_of_undying" }, type: "item" }
 				{ id: "3235AC01048CDFB6", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "35B426FC19F9F131", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1234E7CD4F7844F0", item: { count: 1, id: "tombstone:bone_needle" }, type: "item" }

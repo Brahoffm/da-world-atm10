@@ -1,0 +1,16 @@
+{
+	id: "14A9A845DC3BD807"
+	loot_size: 1
+	order_index: 238
+	rewards: [
+		{ count: 8, id: "3DAC604785241378", item: { count: 1, id: "productivebees:honey_treat" }, weight: 10.0f }
+		{ count: 8, id: "15F1295785F30CE0", item: { count: 1, id: "productivebees:wax" }, weight: 10.0f }
+		{ count: 4, id: "50DE3915D7F2B201", item: { count: 1, id: "productivebees:bee_cage" }, weight: 10.0f }
+		{ count: 16, id: "7DF7E7F8E23CDC1A", item: { count: 1, id: "minecraft:honeycomb" }, weight: 10.0f }
+		{ count: 1, id: "1EA1FC72A45CE9DD", item: { count: 1, id: "productivebees:sturdy_bee_cage" }, weight: 4.0f }
+		{ count: 8, id: "1125D0A2C3A7F886", item: { components: { "productivebees:bee_type": "productivebees:iron" }, count: 1, id: "productivebees:configurable_honeycomb" }, weight: 4.0f }
+		{ count: 8, id: "5A8018F16C6F1D28", item: { components: { "productivebees:bee_type": "productivebees:redstone" }, count: 1, id: "productivebees:configurable_honeycomb" }, weight: 4.0f }
+		{ count: 4, id: "19CDDCD05A1915D0", item: { components: { "productivebees:bee_type": "productivebees:diamond" }, count: 1, id: "productivebees:configurable_honeycomb" } }
+	]
+	use_title: true
+}

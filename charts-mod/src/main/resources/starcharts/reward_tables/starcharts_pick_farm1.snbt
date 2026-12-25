@@ -1,0 +1,14 @@
+{
+	id: "3E817686A1677908"
+	loot_size: 1
+	order_index: 266
+	rewards: [
+		{ count: 32, id: "1C5CE1E199B9136A", item: { count: 1, id: "mysticalagriculture:prudentium_essence" } }
+		{ count: 4, id: "33103A837E4EA2B1", item: { count: 1, id: "productivebees:sturdy_bee_cage" } }
+		{ count: 4, id: "3C8BE74C684B7BE3", item: { count: 1, id: "mysticalagriculture:prosperity_seed_base" } }
+		{ count: 4, id: "73ADDCEC7853ADA2", item: { count: 1, id: "minecraft:golden_apple" } }
+		{ count: 64, id: "37A4FC2D52BBE953", item: { count: 1, id: "industrialforegoing:fertilizer" } }
+		{ count: 8, id: "5009CC9DACD98743", item: { count: 1, id: "minecraft:slime_block" } }
+	]
+	use_title: true
+}

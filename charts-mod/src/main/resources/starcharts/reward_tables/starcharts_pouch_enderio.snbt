@@ -1,0 +1,18 @@
+{
+	id: "731C2A76AB2C0A9F"
+	loot_size: 1
+	order_index: 214
+	rewards: [
+		{ count: 8, id: "354ACBAD7287D3D6", item: { count: 1, id: "enderio:conduit_binder" }, weight: 10.0f }
+		{ count: 4, id: "5DBBADD62CE24503", item: { count: 1, id: "enderio:conductive_alloy_ingot" }, weight: 10.0f }
+		{ count: 4, id: "5A851490FBB12F40", item: { count: 1, id: "enderio:pulsating_alloy_ingot" }, weight: 10.0f }
+		{ count: 2, id: "588B39B7BC679EB7", item: { count: 1, id: "enderio:energetic_alloy_ingot" }, weight: 10.0f }
+		{ count: 8, id: "3CC8E9E7C65BFBAA", item: { count: 1, id: "enderio:grains_of_infinity" }, weight: 10.0f }
+		{ count: 2, id: "120D67F89648B037", item: { count: 1, id: "enderio:basic_capacitor" }, weight: 10.0f }
+		{ count: 4, id: "38A1789AEB704AA6", item: { count: 1, id: "enderio:dark_steel_ingot" }, weight: 4.0f }
+		{ count: 4, id: "371061A12CF8D2EE", item: { count: 1, id: "enderio:soularium_ingot" }, weight: 4.0f }
+		{ count: 2, id: "389D76D849C42DF0", item: { count: 1, id: "enderio:vibrant_alloy_ingot" }, weight: 4.0f }
+		{ count: 1, id: "5A6383C12E7642AF", item: { count: 1, id: "enderio:double_layer_capacitor" } }
+	]
+	use_title: true
+}

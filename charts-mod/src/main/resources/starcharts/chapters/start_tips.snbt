@@ -196,6 +196,7 @@
 			id: "380490908F65042A"
 			rewards: [
 				{ id: "7E35E10ACB975401", type: "xp", xp: 25 }
+				{ id: "52B65D70AD084977", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -247,6 +248,8 @@
 			rewards: [
 				{ count: 4, id: "55606773F6A74E26", item: { count: 1, id: "minecraft:chest" }, type: "item" }
 				{ id: "37D6CE85B218BE5A", type: "xp", xp: 25 }
+				{ id: "1FB9DA84C70D1BC4", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5DE71B8B5EF8407E", table_id: 8801111515387386643L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -316,6 +319,7 @@
 			id: "7B8C3C5344EAC5E1"
 			rewards: [
 				{ id: "1EBC1947FD171DC8", type: "xp", xp: 25 }
+				{ id: "1B9BF8CC75CCF016", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -344,6 +348,7 @@
 			rewards: [
 				{ count: 1, id: "3903D71BB0F91B12", item: { count: 1, id: "minecraft:iron_pickaxe" }, type: "item" }
 				{ id: "7F974285C6CEDC35", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "114265859843BC51", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "38DFB9CCDFE3812C", item: { components: { "ftbfiltersystem:filter": "or(item(simplemagnets:basic_demagnetization_coil)item(simplemagnets:advanced_demagnetization_coil))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -551,6 +556,7 @@
 			id: "7D0FE96D6F61C152"
 			rewards: [
 				{ id: "123115F62437C828", type: "xp", xp: 50 }
+				{ id: "37588E1ED17597D3", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -589,6 +595,7 @@
 			id: "349B437EC1E285C6"
 			rewards: [
 				{ id: "1707E9D81694A12D", type: "xp", xp: 50 }
+				{ id: "38DAF04D9C9613CF", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d

@@ -71,6 +71,7 @@
 			id: "5B8C60FBC92BF418"
 			rewards: [
 				{ id: "3F5D869D348832AB", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7270E43FD605F5E8", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -152,6 +153,7 @@
 			rewards: [
 				{ count: 32, id: "14D1754BE9348DA5", item: { count: 1, id: "minecraft:gold_nugget" }, type: "item" }
 				{ id: "32B07BD9D809A686", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "77425C2B44416954", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "regions_unexplored:redstone_abyss", id: "3893B37742287BA7", type: "biome" }
@@ -193,6 +195,7 @@
 			id: "52327EDE4B3F6E44"
 			rewards: [
 				{ id: "78DF3D84C55A62D9", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3222F1E62AAEBFB1", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -273,6 +276,7 @@
 			id: "777AC97B5571D9EF"
 			rewards: [
 				{ id: "5CFB5378428B5E8E", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "75B3B6F55474B5BF", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -289,6 +293,7 @@
 			rewards: [
 				{ count: 8, id: "3FBC400362FC3824", item: { count: 1, id: "minecraft:blaze_rod" }, type: "item" }
 				{ id: "763A885F2246D19B", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3AA0ECB6990AD69B", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "#starcharts:find_piglins_at_home", id: "5609747F1927FEF2", type: "structure" }
@@ -369,6 +374,7 @@
 			id: "1B4091A86DF8DA22"
 			rewards: [
 				{ id: "738C5AC4E4E00E64", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1209F82364154AFA", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -437,6 +443,7 @@
 			rewards: [
 				{ count: 8, id: "1C0BA11B33A6DFD0", item: { count: 1, id: "minecraft:magma_cream" }, type: "item" }
 				{ id: "54D9AC0BE5996CC4", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7410831F8F24C0E2", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "mns:train", id: "39798818C7FA91A2", type: "structure" }
@@ -544,6 +551,7 @@
 			rewards: [
 				{ count: 2, id: "10A35B9201D8362E", item: { count: 1, id: "minecraft:gold_block" }, type: "item" }
 				{ id: "5E46D714BEE791E3", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "39937A19BC1D1C84", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "#starcharts:find_nether_towers", id: "1E139985412596B2", type: "structure" }
@@ -611,6 +619,7 @@
 			id: "10252D7A0B3072A1"
 			rewards: [
 				{ id: "3A171C7EDFB3F727", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "72485C20536B2C26", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -627,6 +636,7 @@
 			rewards: [
 				{ count: 2, id: "17E2A25598A917A8", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
 				{ id: "561C999345A314E9", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "1919603928439BD8", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "explorify:black_spiral", id: "32679C9912837ED0", type: "structure" }

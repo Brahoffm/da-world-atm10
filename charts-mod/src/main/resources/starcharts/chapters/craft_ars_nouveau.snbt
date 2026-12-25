@@ -41,6 +41,7 @@
 			id: "372A1600C99A6F8E"
 			rewards: [
 				{ id: "1D1BEE8ADE6AA832", type: "xp", xp: 50 }
+				{ id: "7368ABF0BD07B4D9", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -139,6 +140,7 @@
 			id: "50F7F14CB55170D9"
 			rewards: [
 				{ id: "3778E49705A33640", type: "xp", xp: 50 }
+				{ id: "315F59A8D2B1372B", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -202,6 +204,7 @@
 			rewards: [
 				{ count: 8, id: "36C6CA6F20E882AF", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
 				{ id: "7D4CE7A93B1F1259", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "3146D0DCBA991791", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7D94135F2C9AF85B", item: { count: 1, id: "ars_nouveau:dominion_wand" }, type: "item" }
@@ -228,6 +231,7 @@
 			id: "5C5E52CB8F0F05ED"
 			rewards: [
 				{ id: "3BDA4FB002D1CC15", type: "xp", xp: 100 }
+				{ id: "1872E11223A05A2B", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -316,6 +320,7 @@
 			id: "1234A6B626C0D924"
 			rewards: [
 				{ id: "7B7E8285C0578590", type: "xp", xp: 100 }
+				{ id: "594B7757A7183B37", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -342,6 +347,7 @@
 			id: "5C0627F90FC65E4E"
 			rewards: [
 				{ id: "5A3841D42DFDA2FD", type: "xp", xp: 100 }
+				{ id: "71CF2831E672F82F", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -357,6 +363,8 @@
 			rewards: [
 				{ count: 8, id: "3C6A3AAC5750ACE4", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, type: "item" }
 				{ id: "59E303851A66D6B0", type: "xp", xp: 100 }
+				{ id: "332F9381670C8B7D", table_id: 4066372904369647706L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1D5D6401C1A7BB3A", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -424,6 +432,7 @@
 			id: "5944ACACF86E4517"
 			rewards: [
 				{ id: "113ACE006E5B6245", type: "xp", xp: 100 }
+				{ id: "312BA5AA2EB723BA", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -560,6 +569,7 @@
 			rewards: [
 				{ count: 4, id: "5F1417665C30DF0D", item: { count: 1, id: "ars_nouveau:blank_thread" }, type: "item" }
 				{ id: "3C13FAE39B9B1CF0", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "718D0B4F7AD2E382", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "33402BDA4EEFEC34", item: { count: 1, id: "ars_nouveau:alchemists_crown" }, type: "item" }
@@ -572,6 +582,7 @@
 			id: "11ACBCDBCF7B2567"
 			rewards: [
 				{ id: "3A0DDDCB8FB09590", type: "xp", xp: 100 }
+				{ id: "1CF4E536E2368E94", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -647,6 +658,7 @@
 			id: "55B58AF3C6E073AF"
 			rewards: [
 				{ id: "1B2FF90CD2F737E3", type: "xp", xp: 100 }
+				{ id: "16B1D01F76D0F07A", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -662,6 +674,7 @@
 			rewards: [
 				{ count: 8, id: "5F54FBFA50E69F36", item: { count: 1, id: "ars_nouveau:sourceberry_bush" }, type: "item" }
 				{ id: "11C68B31E4CCC1A6", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1905E6AD54CE1B05", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "514BC6F4382BD075", item: { count: 1, id: "ars_nouveau:ritual_scrying" }, type: "item" }
@@ -674,6 +687,7 @@
 			id: "791F1F652213AA81"
 			rewards: [
 				{ id: "72A214D230DA671B", type: "xp", xp: 100 }
+				{ id: "7FE66555552E7DCD", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -700,6 +714,7 @@
 			id: "3A2BE6B3B190343C"
 			rewards: [
 				{ id: "3BBF22ECA9BDF6D1", type: "xp", xp: 100 }
+				{ id: "31D7CAAD7627496C", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -786,6 +801,7 @@
 			id: "7DBEEBF9CEFCEA5C"
 			rewards: [
 				{ id: "55DA03F657B9DF57", type: "xp", xp: 100 }
+				{ id: "724030115ACC3A03", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -849,6 +865,7 @@
 			rewards: [
 				{ count: 16, id: "56DE470E50E7FFB6", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
 				{ id: "1C4A82A7671B9812", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1A0FBC59A46FDBB2", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7E7CD33DD751C46B", item: { count: 1, id: "ars_nouveau:mimic_scroll" }, type: "item" }
@@ -935,6 +952,7 @@
 			id: "7372433C99CC4F3F"
 			rewards: [
 				{ id: "5861E5F4E4519D7C", type: "xp", xp: 100 }
+				{ id: "1CFA5118DAA4103B", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -997,6 +1015,7 @@
 			id: "5592EA5170EA95B1"
 			rewards: [
 				{ id: "51094D94041C85A4", type: "xp", xp: 100 }
+				{ id: "103FCBA81BDEB48A", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1048,6 +1067,7 @@
 			rewards: [
 				{ count: 2, id: "79A4BB72BB30B6E7", item: { count: 1, id: "ars_nouveau:warp_scroll" }, type: "item" }
 				{ id: "747D44BACF324BAE", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5197546E019AA9F0", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1A31B51F4FB1D945", item: { count: 1, id: "ars_nouveau:planarium" }, type: "item" }
@@ -1134,6 +1154,7 @@
 			id: "78AD343769119D3A"
 			rewards: [
 				{ id: "3F3DC9174B4272F0", type: "xp", xp: 100 }
+				{ id: "3D791D4C01D32E6D", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1185,6 +1206,7 @@
 			id: "3EDBECC764DB4487"
 			rewards: [
 				{ id: "5C035F766360D41D", type: "xp", xp: 100 }
+				{ id: "7CF692AC6F78DE6A", table_id: 4066372904369647706L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1260,6 +1282,7 @@
 			rewards: [
 				{ count: 16, id: "3FAF7EE85DD3018E", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
 				{ id: "703515E9BFB1026D", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "35CC9A5508F7C734", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3B9CFC869C8AC8B5", item: { count: 1, id: "ars_nouveau:source_berry_pie" }, type: "item" }

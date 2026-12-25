@@ -1,0 +1,16 @@
+{
+	id: "1A20C3C74DDB4AB9"
+	loot_size: 1
+	order_index: 228
+	rewards: [
+		{ count: 16, id: "1545CA82DA48FC22", item: { count: 1, id: "the_bumblezone:pollen_puff" }, weight: 10.0f }
+		{ count: 8, id: "191B73FCAA68B8C7", item: { count: 1, id: "the_bumblezone:honey_crystal_shards" }, weight: 10.0f }
+		{ count: 16, id: "790B5213D5692443", item: { count: 1, id: "the_bumblezone:carvable_wax" }, weight: 10.0f }
+		{ count: 4, id: "337876745BABBCF2", item: { count: 1, id: "the_bumblezone:bee_stinger" }, weight: 10.0f }
+		{ count: 4, id: "374F4FEBF9AF968E", item: { count: 1, id: "minecraft:honey_bottle" }, weight: 10.0f }
+		{ count: 4, id: "7C65723E3B8BFF5F", item: { count: 1, id: "the_bumblezone:honey_crystal" }, weight: 4.0f }
+		{ count: 4, id: "370E0FD5E2129710", item: { count: 1, id: "the_bumblezone:bee_bread" }, weight: 4.0f }
+		{ count: 1, id: "5E2B3636596C57A4", item: { count: 1, id: "the_bumblezone:royal_jelly_bottle" } }
+	]
+	use_title: true
+}

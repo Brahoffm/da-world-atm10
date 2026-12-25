@@ -1,0 +1,16 @@
+{
+	id: "111EDE05E3898500"
+	loot_size: 1
+	order_index: 233
+	rewards: [
+		{ count: 16, id: "5015BDD5650334E4", item: { count: 1, id: "railcraft:standard_rail" }, weight: 10.0f }
+		{ count: 8, id: "70693A316FAEB834", item: { count: 1, id: "railcraft:wooden_tie" }, weight: 10.0f }
+		{ count: 8, id: "729409FDE8D90210", item: { count: 1, id: "railcraft:coal_coke" }, weight: 10.0f }
+		{ count: 16, id: "302BB5B366B387AA", item: { count: 1, id: "railcraft:reinforced_track" }, weight: 10.0f }
+		{ count: 16, id: "1376AC31B1CA0E00", item: { count: 1, id: "minecraft:powered_rail" }, weight: 10.0f }
+		{ count: 2, id: "57FD36BDE9A75453", item: { count: 1, id: "railcraft:signal_lamp" }, weight: 4.0f }
+		{ count: 16, id: "5ED6C9A74586BFBC", item: { count: 1, id: "railcraft:high_speed_track" }, weight: 4.0f }
+		{ count: 16, id: "192741CCA1A66EC8", item: { count: 1, id: "railcraft:electric_track" } }
+	]
+	use_title: true
+}

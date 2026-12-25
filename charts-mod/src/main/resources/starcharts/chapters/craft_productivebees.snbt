@@ -66,6 +66,7 @@
 			id: "5FE28A12B6F77041"
 			rewards: [
 				{ id: "1FDF17C562C4CDC6", type: "xp", xp: 50 }
+				{ id: "5C1B624C052DD9AD", table_id: 1488906169823778823L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -106,6 +107,8 @@
 			rewards: [
 				{ count: 8, id: "5536B94A7EB9A46D", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "31F4C75C38CCDFFA", type: "xp", xp: 50 }
+				{ id: "5D575E344746D9BE", table_id: 1488906169823778823L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3EFF1F3E7E5B696F", table_id: 2218454827009995198L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -158,6 +161,7 @@
 			id: "5E604CBACF68730B"
 			rewards: [
 				{ id: "7699D42C4A6C7D87", type: "xp", xp: 100 }
+				{ id: "19D4436C3BA0B679", table_id: 1488906169823778823L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -172,6 +176,7 @@
 			id: "1E786303B8E81417"
 			rewards: [
 				{ id: "19DEC8E054290193", type: "xp", xp: 100 }
+				{ id: "59B60DCBD0DEEEA0", table_id: 1488906169823778823L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -211,6 +216,7 @@
 			rewards: [
 				{ count: 8, id: "107B60655A7040AA", item: { count: 1, id: "productivebees:wax" }, type: "item" }
 				{ id: "56139CA44FDD40CF", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3E0A845CBC48C8F7", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3B49B9130AC89B20", item: { count: 1, id: "productivebees:catcher" }, type: "item" }
@@ -249,6 +255,7 @@
 			id: "34539ECE680970D9"
 			rewards: [
 				{ id: "7BEDEAE66E241DC3", type: "xp", xp: 250 }
+				{ id: "156A8E094CBC7991", table_id: 1488906169823778823L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -312,6 +319,8 @@
 			rewards: [
 				{ count: 8, id: "7EAA674F6E5A098C", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "53BBB3AF4B5CE96D", type: "xp", xp: 250 }
+				{ id: "72C5C9B0D0E34B10", table_id: 1488906169823778823L, type: "random" }
+				{ exclude_from_claim_all: true, id: "52D8B57DD3CC67C4", table_id: 4504011422952814856L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -326,6 +335,7 @@
 			id: "7FB3E3F605783336"
 			rewards: [
 				{ id: "3B834E4BC0E62B22", type: "xp", xp: 250 }
+				{ id: "589FBD2530D7AA5C", table_id: 1488906169823778823L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -413,6 +423,7 @@
 			id: "5E6F45EEEBE9D444"
 			rewards: [
 				{ id: "54433C91E4A4B1BD", type: "xp", xp: 250 }
+				{ id: "1EFCAA7C3A2C4598", table_id: 1488906169823778823L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -441,6 +452,7 @@
 			rewards: [
 				{ count: 16, id: "7B0AC70C8BE11F2B", item: { count: 1, id: "productivebees:wax" }, type: "item" }
 				{ id: "34D4E8ED8096E53C", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "5CBA83FFFE7DE623", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "586CC93C8E067F38", item: { components: { "ftbfiltersystem:filter": "or(item(modularbees:electrode_copper)item(modularbees:electrode_iron)item(modularbees:electrode_gold)item(modularbees:electrode_netherite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -553,6 +565,7 @@
 			id: "19E9A05ADE2BE1D8"
 			rewards: [
 				{ id: "748ED056F677EC25", type: "xp", xp: 100 }
+				{ id: "7DEE1B05E5898C08", table_id: 1488906169823778823L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -580,6 +593,7 @@
 			rewards: [
 				{ count: 8, id: "35D9C4697B2BF171", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "3679CC64A4655A13", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1BC9A0D2B877024E", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3E6D6234F97DB88B", item: { count: 1, id: "productivebees:honeycomb_powdery" }, type: "item" }
@@ -618,6 +632,7 @@
 			id: "574673BDB9FE9966"
 			rewards: [
 				{ id: "191A20120DF66701", type: "xp", xp: 150 }
+				{ id: "70CD27265E30467A", table_id: 1488906169823778823L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -632,6 +647,7 @@
 			id: "5AF1B0EA47898DB6"
 			rewards: [
 				{ id: "732CA8E2111B16C9", type: "xp", xp: 150 }
+				{ id: "7E276E6EDEDA94BE", table_id: 1488906169823778823L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -683,6 +699,7 @@
 			rewards: [
 				{ count: 8, id: "3C141C1E3F0BB21A", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "57810ED1561F8E9C", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "7B0C24CCCE920250", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5021B21C75FB1E82", item: { count: 1, id: "productivelib:upgrade_entity_filter" }, type: "item" }
@@ -959,6 +976,7 @@
 			rewards: [
 				{ count: 4, id: "5778F9ED58FA2735", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "364EEA883373369E", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "52F4D44141CC0AD6", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "17E6F5B83194C90F", item: { components: { "productivebees:bee_type": "productivebees:black_quartz" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
@@ -1014,6 +1032,7 @@
 			rewards: [
 				{ count: 4, id: "1FA405C1D5AE62D8", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "52D00E6FD2ED3970", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "7E16FAE11E9857DF", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5EA42B31F4D5813E", item: { components: { "productivebees:bee_type": "productivebees:tainted_gold" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
@@ -1121,6 +1140,7 @@
 			rewards: [
 				{ count: 4, id: "5B3C11F79CB8FC28", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "785DCB4603A77230", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "542AA48AE219B1E1", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3CC61F9B520ACF44", item: { components: { "productivebees:bee_type": "productivebees:vibrant_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
@@ -1488,6 +1508,7 @@
 			rewards: [
 				{ count: 4, id: "71C4D1909058211E", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "7FF0D38E56ED669F", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "1B700BBEC52CCDE2", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5402474437B3CE8C", item: { components: { "productivebees:bee_type": "productivebees:breeze" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
@@ -1660,6 +1681,7 @@
 			rewards: [
 				{ count: 4, id: "5813BBE545FB122F", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "755657AB3BBDC08B", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "7104A99C1DC56ADC", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5BAB341ADBC7827F", item: { components: { "productivebees:bee_type": "productivebees:silicon" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
@@ -1806,6 +1828,7 @@
 			rewards: [
 				{ count: 4, id: "1CE1FD346626B052", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "3833A19845841800", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "767AFD383DB32AB6", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5A9570AAA1A0E106", item: { components: { "productivebees:bee_type": "productivebees:pulsating_alloy" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
@@ -1913,6 +1936,7 @@
 			rewards: [
 				{ count: 4, id: "787EC6514FF60CDF", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "596DABA5908E99DD", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "32190DE87EC9626D", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1FB33E0BFFD60183", item: { components: { "productivebees:bee_type": "productivebees:anglesite_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
@@ -2371,6 +2395,7 @@
 			rewards: [
 				{ count: 4, id: "1C64517884B3AF4A", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "5C572C6325379BF6", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "7F972D1B230992CD", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "34102AA7D2F035D3", item: { components: { "productivebees:bee_type": "productivebees:nitro_crystal" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
@@ -2725,6 +2750,7 @@
 			rewards: [
 				{ count: 4, id: "7366024C2F10D082", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 				{ id: "36E6CB5B71BDE7C2", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "5DEDC97BA41EEADD", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "15745E38B4C9B0F0", item: { components: { "productivebees:bee_type": "productivebees:garnet" }, count: 1, id: "productivebees:configurable_honeycomb" }, match_components: "fuzzy", type: "item" }
@@ -2836,6 +2862,7 @@
 			rewards: [
 				{ count: 16, id: "17102D95C7D67474", item: { count: 1, id: "productivebees:wax" }, type: "item" }
 				{ id: "50A9C658470FC8A7", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3C0D6A1277032E5D", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "170D5A7254C646B6", item: { count: 1, id: "modularbees:me_beehive_export" }, type: "item" }

@@ -1,0 +1,19 @@
+{
+	id: "79CCCE38DEE8650C"
+	loot_size: 3
+	order_index: 256
+	rewards: [
+		{ count: 4, id: "72AB382CC14A6337", item: { count: 1, id: "minecraft:golden_apple" }, weight: 10.0f }
+		{ count: 32, id: "16AE4C2B009C6442", item: { count: 1, id: "minecraft:experience_bottle" }, weight: 10.0f }
+		{ count: 4, id: "53D5C5735FE5CFC9", item: { count: 1, id: "minecraft:diamond" }, weight: 10.0f }
+		{ count: 16, id: "143784BF366DB852", item: { count: 1, id: "minecraft:blaze_rod" }, weight: 10.0f }
+		{ count: 32, id: "18250132EB900AA7", item: { count: 1, id: "minecraft:spectral_arrow" }, weight: 10.0f }
+		{ count: 16, id: "7657EEA00F70E4EC", item: { count: 1, id: "minecraft:ender_pearl" }, weight: 10.0f }
+		{ count: 2, id: "3F2F659CA94DA4A8", item: { count: 1, id: "minecraft:netherite_scrap" }, weight: 4.0f }
+		{ count: 1, id: "3DF442830C0AFEAF", item: { count: 1, id: "minecraft:totem_of_undying" }, weight: 4.0f }
+		{ count: 1, id: "5EF74B06505B316D", item: { count: 1, id: "minecraft:wither_skeleton_skull" }, weight: 4.0f }
+		{ count: 1, id: "1D7EADC2B859EEF2", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
+		{ count: 2, id: "72B20602ECE67238", item: { count: 1, id: "minecraft:netherite_ingot" } }
+	]
+	use_title: true
+}

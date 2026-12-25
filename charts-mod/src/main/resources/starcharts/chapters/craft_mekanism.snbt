@@ -67,6 +67,7 @@
 			id: "1D98E6448D51AA90"
 			rewards: [
 				{ id: "521CC30D1B1922F5", type: "xp", xp: 50 }
+				{ id: "7C1321EEC7ADD7BF", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -166,6 +167,7 @@
 			id: "70F10BAE0E8AED16"
 			rewards: [
 				{ id: "5A84CF2B3E89F68E", type: "xp", xp: 50 }
+				{ id: "1929A8F5E804C5A7", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -194,6 +196,7 @@
 			rewards: [
 				{ count: 8, id: "71130F68A8ECFDE4", item: { count: 1, id: "mekanism:alloy_infused" }, type: "item" }
 				{ id: "1873D8E48BF6D889", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "30495227F51C64F3", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5A887EE6F8E91425", item: { count: 1, id: "mekanism:teleportation_core" }, type: "item" }
@@ -244,6 +247,7 @@
 			id: "58B5130B72D99A2A"
 			rewards: [
 				{ id: "103E61B24A2DA9CD", type: "xp", xp: 100 }
+				{ id: "59DC1D19F551465A", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -258,6 +262,7 @@
 			id: "1936B1D8E6424A07"
 			rewards: [
 				{ id: "5BADD82665855FF1", type: "xp", xp: 100 }
+				{ id: "1663AB509208DDB8", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -296,6 +301,7 @@
 			id: "7A4FF0C4B102081C"
 			rewards: [
 				{ id: "17D5CB250658B849", type: "xp", xp: 100 }
+				{ id: "33165B2A80641C60", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -386,6 +392,7 @@
 			id: "7E46E7155A023A48"
 			rewards: [
 				{ id: "50C5C10B7966222A", type: "xp", xp: 100 }
+				{ id: "134AD7E84268D38A", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -402,6 +409,7 @@
 			rewards: [
 				{ count: 2, id: "5BF4E5082D7E3468", item: { count: 1, id: "mekanism:upgrade_speed" }, type: "item" }
 				{ id: "3590E0F32058C0E4", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "76C569BF26D7BC7C", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "78D50EE1EEDD49D1", item: { components: { "ftbfiltersystem:filter": "or(item(mekanism:basic_tier_installer)item(mekanism:advanced_tier_installer)item(mekanism:elite_tier_installer)item(mekanism:ultimate_tier_installer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -488,6 +496,7 @@
 			id: "388F3EAB3833BAC8"
 			rewards: [
 				{ id: "59DADD64DD835FDA", type: "xp", xp: 50 }
+				{ id: "315863E27EB0F54C", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -563,6 +572,7 @@
 			rewards: [
 				{ count: 4, id: "1A314933F9CBE35A", item: { count: 1, id: "mekanism:upgrade_energy" }, type: "item" }
 				{ id: "7CE0668B5CF38036", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5D81CB1BAB8A8AE4", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "51F041319838018F", item: { count: 1, id: "mekanism:security_desk" }, type: "item" }
@@ -661,6 +671,7 @@
 			id: "5C75BF8999C25C1A"
 			rewards: [
 				{ id: "30E999865467BF8A", type: "xp", xp: 50 }
+				{ id: "3B582D46F6916A24", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -703,6 +714,8 @@
 			rewards: [
 				{ count: 32, id: "7E90F031DF8044C5", item: { count: 1, id: "mekanism:basic_universal_cable" }, type: "item" }
 				{ id: "18CF339D3C601794", type: "xp", xp: 50 }
+				{ id: "55B411DA47F6DB0A", table_id: 1941437525779618712L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5CF1043EAC2C4CFD", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -795,6 +808,7 @@
 			id: "1F096FF18DDC3982"
 			rewards: [
 				{ id: "74CFE0D2641A25BA", type: "xp", xp: 50 }
+				{ id: "1E8D68DFECEC37AE", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -845,6 +859,7 @@
 			id: "303A559D39A6ABBA"
 			rewards: [
 				{ id: "1BE5AB48C5B6A720", type: "xp", xp: 50 }
+				{ id: "5F0E70E0AE8C880D", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -898,6 +913,8 @@
 			rewards: [
 				{ count: 4, id: "1E1F8D46F4F00B94", item: { count: 1, id: "mekanism:energy_tablet" }, type: "item" }
 				{ id: "708E4BF7B2A7CCA6", type: "xp", xp: 50 }
+				{ id: "710FE53FE8E0287B", table_id: 1941437525779618712L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1BAB7AF8C0CB108D", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -986,6 +1003,7 @@
 			id: "5F07E1F617EE7147"
 			rewards: [
 				{ id: "1EEED734D41E77F9", type: "xp", xp: 100 }
+				{ id: "1A7BA3723BF97FDC", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1036,6 +1054,7 @@
 			id: "1D6CC1831852EBDD"
 			rewards: [
 				{ id: "3C723E060D3452AC", type: "xp", xp: 100 }
+				{ id: "38B20B20529F7F51", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1074,6 +1093,7 @@
 			id: "5788057AC8B72841"
 			rewards: [
 				{ id: "729C2DE64C1869F2", type: "xp", xp: 100 }
+				{ id: "5E76FAD498915E64", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1161,6 +1181,7 @@
 			rewards: [
 				{ count: 64, id: "1B2B9B4F9C6BCE9C", item: { count: 1, id: "mekanism:bio_fuel" }, type: "item" }
 				{ id: "729E2F37C59F7D09", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "11D36172284BE3FC", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ count: 2L, id: "53A4224D33DA37AF", item: { count: 1, id: "mekanismgenerators:saturating_condenser" }, type: "item" }
@@ -1235,6 +1256,7 @@
 			id: "5C534B9B936582C5"
 			rewards: [
 				{ id: "5E0CD167B28C9309", type: "xp", xp: 100 }
+				{ id: "73FE2AB4C112F842", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1299,6 +1321,7 @@
 			id: "3C015E6DBE254071"
 			rewards: [
 				{ id: "75DD3F3F6B336F12", type: "xp", xp: 100 }
+				{ id: "587EABE47D9E5747", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1349,6 +1372,7 @@
 			id: "15807484613DD12A"
 			rewards: [
 				{ id: "13E8952614BC3750", type: "xp", xp: 100 }
+				{ id: "77E1D13F9CA3E9AB", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1400,6 +1424,7 @@
 			rewards: [
 				{ count: 32, id: "7E526B228CCA30DD", item: { count: 1, id: "mekanism:basic_pressurized_tube" }, type: "item" }
 				{ id: "16D799E9F9F2AEE5", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "17C8B5E8B6401AAE", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3BB2542137CA065F", item: { count: 1, id: "mekanism:canteen" }, type: "item" }
@@ -1451,6 +1476,7 @@
 			id: "73D70C1CB7F8DCFF"
 			rewards: [
 				{ id: "546336EC3E7316C4", type: "xp", xp: 250 }
+				{ id: "1CC72F8A5E49FB61", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1501,6 +1527,7 @@
 			id: "51348EB73222E702"
 			rewards: [
 				{ id: "5D0BA410A1467A20", type: "xp", xp: 250 }
+				{ id: "51855085CDF022F1", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1551,6 +1578,7 @@
 			id: "73C368D6665E5C08"
 			rewards: [
 				{ id: "735F36AC29885A35", type: "xp", xp: 250 }
+				{ id: "15CB9EC09ABD1C17", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1577,6 +1605,7 @@
 			id: "1CEE3CF16EA36FC5"
 			rewards: [
 				{ id: "3BC076FDECA2A2E4", type: "xp", xp: 250 }
+				{ id: "76381B790F776385", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1615,6 +1644,7 @@
 			id: "56078AFC58BE61FE"
 			rewards: [
 				{ id: "399B045A39FCA84E", type: "xp", xp: 250 }
+				{ id: "551477F5042396E5", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1633,6 +1663,8 @@
 				{ count: 1, id: "3BCDE476E5D277D9", item: { count: 1, id: "mekanism:hazmat_pants" }, type: "item" }
 				{ count: 1, id: "7EFC2E1035227A55", item: { count: 1, id: "mekanism:hazmat_boots" }, type: "item" }
 				{ id: "116DDAC7B64C8696", type: "xp", xp: 250 }
+				{ id: "18D8954639C263B6", table_id: 1941437525779618712L, type: "random" }
+				{ exclude_from_claim_all: true, id: "53A8E3EAFCF54D19", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1697,6 +1729,7 @@
 			id: "14EC9E1B606CDFE4"
 			rewards: [
 				{ id: "75DBE07E906B5734", type: "xp", xp: 250 }
+				{ id: "1A28714424F52C49", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1748,6 +1781,7 @@
 			rewards: [
 				{ count: 2, id: "5D31B2D9B2E32BF0", item: { count: 1, id: "mekanism:pellet_polonium" }, type: "item" }
 				{ id: "5F0D9D98AE14EE19", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "1F9F8AD6DBCF7058", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "52D0C8619C1108BD", item: { count: 1, id: "mekanismgenerators:fusion_reactor_logic_adapter" }, type: "item" }
@@ -1798,6 +1832,7 @@
 			id: "7FFA867EB595F17D"
 			rewards: [
 				{ id: "3BB3AB53D1256354", type: "xp", xp: 250 }
+				{ id: "746DD8439ABB83E7", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1812,6 +1847,7 @@
 			id: "70CDAA8884C2107E"
 			rewards: [
 				{ id: "5777321E3E6F34DD", type: "xp", xp: 250 }
+				{ id: "5F89C5C26DF1C3A2", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1922,6 +1958,7 @@
 			id: "5279E708DA50B41E"
 			rewards: [
 				{ id: "1D0FE52CB69FBD87", type: "xp", xp: 250 }
+				{ id: "1790DED7C2E0FA6F", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1949,6 +1986,8 @@
 			rewards: [
 				{ count: 1, id: "59705F24A6182879", item: { count: 1, id: "mekanism:teleportation_core" }, type: "item" }
 				{ id: "74B1B41517A06544", type: "xp", xp: 250 }
+				{ id: "1C6D560E43C551F1", table_id: 1941437525779618712L, type: "random" }
+				{ exclude_from_claim_all: true, id: "38D659A22A968949", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1990,6 +2029,7 @@
 			id: "7A4F392EBFF0A8AD"
 			rewards: [
 				{ id: "189BE1736A928F68", type: "xp", xp: 100 }
+				{ id: "7BC97B7B79DC2126", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2064,6 +2104,7 @@
 			id: "7B0C871049ECDA5E"
 			rewards: [
 				{ id: "1C09AEEE6EEE92FA", type: "xp", xp: 100 }
+				{ id: "1C835040D7F68688", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2126,6 +2167,7 @@
 			id: "5A51838D86417C07"
 			rewards: [
 				{ id: "58A0CD52E4C5B8A5", type: "xp", xp: 100 }
+				{ id: "146B5E17AA8DBE6F", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2164,6 +2206,7 @@
 			id: "15F753241F15DE80"
 			rewards: [
 				{ id: "31E1C22DDD1B627E", type: "xp", xp: 100 }
+				{ id: "7E9400346D954780", table_id: 1941437525779618712L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2215,6 +2258,8 @@
 			rewards: [
 				{ count: 2, id: "30D82289B66E06A9", item: { count: 1, id: "mekanism:energy_tablet" }, type: "item" }
 				{ id: "13436827B60203D3", type: "xp", xp: 100 }
+				{ id: "593868B174621155", table_id: 1941437525779618712L, type: "random" }
+				{ exclude_from_claim_all: true, id: "52F26B31010E2CE0", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2305,6 +2350,7 @@
 			rewards: [
 				{ count: 1, id: "55E016753D6C96AE", item: { count: 1, id: "mekanism:pigment_mixer" }, type: "item" }
 				{ id: "724051F495E636EC", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "3E28B9B741D1F926", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "586407DAA7456F88", item: { components: { "ftbfiltersystem:filter": "or(item(mekanism:salt)item_tag(c:dusts/salt))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

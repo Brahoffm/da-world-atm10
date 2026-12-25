@@ -55,6 +55,7 @@
 			id: "5813473BB438B33F"
 			rewards: [
 				{ id: "1918FEA85E6C7CFB", type: "xp", xp: 50 }
+				{ id: "5A4E9F1D85903C41", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -81,6 +82,7 @@
 			id: "50CB37C5133A0D24"
 			rewards: [
 				{ id: "5681C070360FE95E", type: "xp", xp: 50 }
+				{ id: "1E60E3F99AADABFD", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -122,6 +124,7 @@
 			rewards: [
 				{ count: 16, id: "330750C2F41810CD", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
 				{ id: "38DA96AE9DD9168A", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "79DB3E5F63766283", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3F72858DD2FCD053", item: { components: { "ftbfiltersystem:filter": "or(item(little_big_redstone:sequencer)item(little_big_redstone:selector)item(little_big_redstone:comparator)item(little_big_redstone:calculator)item(little_big_redstone:randomizer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -134,6 +137,7 @@
 			id: "7039DD0722DC4675"
 			rewards: [
 				{ id: "1C28627B168ED17A", type: "xp", xp: 50 }
+				{ id: "53D646370AEC209A", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -211,6 +215,7 @@
 			rewards: [
 				{ count: 16, id: "76C88DC9DE1050D8", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
 				{ id: "50D97124A1A5A7A4", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5E7C3427875E732E", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1D196A7FA67D4E46", item: { count: 1, id: "morered:hexidecrubrometer" }, type: "item" }

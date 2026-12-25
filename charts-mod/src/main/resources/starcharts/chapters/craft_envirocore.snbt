@@ -77,6 +77,7 @@
 			id: "59736A272447F692"
 			rewards: [
 				{ id: "1C3AFE964B127800", type: "xp", xp: 250 }
+				{ id: "37587C11A90F2F72", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -91,6 +92,7 @@
 			id: "799F48A5080CE4C0"
 			rewards: [
 				{ id: "1B7AD475FE07009A", type: "xp", xp: 250 }
+				{ id: "5C8906913BDACA78", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -153,6 +155,7 @@
 			id: "5F8E77BD0C80F2F3"
 			rewards: [
 				{ id: "79B5FDD5F3739C2C", type: "xp", xp: 250 }
+				{ id: "71F42F33A7925F87", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -191,6 +194,7 @@
 			id: "3D76988255AA9F39"
 			rewards: [
 				{ id: "502D6747B267218C", type: "xp", xp: 250 }
+				{ id: "1F886B6004D61778", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -206,6 +210,8 @@
 			rewards: [
 				{ count: 2, id: "57D0E42CCB4D4558", item: { count: 1, id: "envirocore:litherite_crystal" }, type: "item" }
 				{ id: "7071C7CE71F53596", type: "xp", xp: 250 }
+				{ id: "75E735F7C742A6EE", table_id: 6136414267351957955L, type: "random" }
+				{ exclude_from_claim_all: true, id: "57BB8E2B11ABEEDC", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

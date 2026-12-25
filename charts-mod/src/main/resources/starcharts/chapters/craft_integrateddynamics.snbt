@@ -65,6 +65,7 @@
 			id: "7AB7C80FC07C44FE"
 			rewards: [
 				{ id: "3EB23638173CB1A9", type: "xp", xp: 50 }
+				{ id: "5764F5FAEA6A6A36", table_id: 8358403421956832886L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -164,6 +165,7 @@
 			rewards: [
 				{ count: 8, id: "303ACFA1F986854C", item: { count: 1, id: "integrateddynamics:cable" }, type: "item" }
 				{ id: "5D109F0A6F1E78B2", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "30BF20972CCABB7D", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1BA467CD86425919", item: { count: 1, id: "integrateddynamics:coal_generator" }, type: "item" }
@@ -190,6 +192,7 @@
 			id: "34D0C4FE57177ADC"
 			rewards: [
 				{ id: "77449B3E953BCBF0", type: "xp", xp: 100 }
+				{ id: "3DCE7F9739CA263B", table_id: 8358403421956832886L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -277,6 +280,7 @@
 			id: "7D863C1FC3585B3F"
 			rewards: [
 				{ id: "1704D1EF1959D1F2", type: "xp", xp: 100 }
+				{ id: "7D74839C8A08F1D3", table_id: 8358403421956832886L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -306,6 +310,7 @@
 			rewards: [
 				{ count: 8, id: "73959945F59EA23D", item: { count: 1, id: "integrateddynamics:variable" }, type: "item" }
 				{ id: "1C335466893ECAD0", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "58AD1A4145AB52F6", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "743B9C0A119DB228", item: { components: { "ftbfiltersystem:filter": "or(item(integrateddynamics:part_display_panel)item(integrateddynamics:part_static_light_panel)item(integrateddynamics:part_dynamic_light_panel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -347,6 +352,7 @@
 			id: "7CB64D6B211CC12A"
 			rewards: [
 				{ id: "10E0C790F9A16060", type: "xp", xp: 250 }
+				{ id: "1C18D06FF704D551", table_id: 8358403421956832886L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -387,6 +393,7 @@
 			id: "36EA5E150CAA3C4B"
 			rewards: [
 				{ id: "33989EDC18AEFC90", type: "xp", xp: 250 }
+				{ id: "33FF3E6E5993738F", table_id: 8358403421956832886L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -403,6 +410,7 @@
 			rewards: [
 				{ count: 16, id: "317EB894033D398D", item: { count: 1, id: "integrateddynamics:cable" }, type: "item" }
 				{ id: "5A05D3CB3515B57E", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3B6BF4FFE6EDB868", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1897CA085C5236C9", item: { components: { "ftbfiltersystem:filter": "or(item(integrateddynamics:part_connector_mono_directional)item(integrateddynamics:part_connector_omni_directional))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

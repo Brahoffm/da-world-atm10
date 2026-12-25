@@ -1,0 +1,14 @@
+{
+	id: "198CA6588637D387"
+	loot_size: 1
+	order_index: 263
+	rewards: [
+		{ count: 4, id: "521BE539E78E7B83", item: { count: 1, id: "irons_spellbooks:arcane_ingot" } }
+		{ count: 4, id: "18F89187DCB5B033", item: { count: 1, id: "ars_nouveau:wilden_horn" } }
+		{ count: 8, id: "3AF1ED283FCC2885", item: { count: 1, id: "forbidden_arcanus:deorum_ingot" } }
+		{ count: 4, id: "10AF3B828DAE7753", item: { count: 1, id: "occultism:iesnium_ingot" } }
+		{ count: 32, id: "33B20E4904582A59", item: { count: 1, id: "naturesaura:infused_iron" } }
+		{ count: 32, id: "1A11E74739983C4C", item: { count: 1, id: "minecraft:experience_bottle" } }
+	]
+	use_title: true
+}

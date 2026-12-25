@@ -1,0 +1,19 @@
+{
+	id: "5528EC43982701C3"
+	loot_size: 1
+	order_index: 201
+	rewards: [
+		{ count: 16, id: "5AE01133491A5E18", item: { count: 1, id: "minecraft:gold_ingot" }, weight: 10.0f }
+		{ count: 32, id: "38309F09FE9D90FD", item: { count: 1, id: "minecraft:lapis_lazuli" }, weight: 10.0f }
+		{ count: 4, id: "51F889B58BB2B7EF", item: { count: 1, id: "minecraft:redstone_block" }, weight: 10.0f }
+		{ count: 8, id: "1D79B0758C22B351", item: { count: 1, id: "minecraft:experience_bottle" }, weight: 10.0f }
+		{ count: 4, id: "72378B77634FA3EB", item: { count: 1, id: "minecraft:ender_pearl" }, weight: 10.0f }
+		{ count: 4, id: "362D3D74B4215192", item: { count: 1, id: "minecraft:blaze_rod" }, weight: 10.0f }
+		{ count: 32, id: "5C61FE421A5F93A0", item: { count: 1, id: "minecraft:quartz" }, weight: 10.0f }
+		{ count: 3, id: "5F4690B7B7FB8B58", item: { count: 1, id: "minecraft:diamond" }, weight: 4.0f }
+		{ count: 8, id: "321EB7CDCFF648AA", item: { count: 1, id: "minecraft:emerald" }, weight: 4.0f }
+		{ count: 2, id: "7C4B2AE160417FC5", item: { count: 1, id: "minecraft:golden_apple" }, weight: 4.0f }
+		{ count: 1, id: "3547405D699A495E", item: { count: 1, id: "minecraft:netherite_scrap" } }
+	]
+	use_title: true
+}

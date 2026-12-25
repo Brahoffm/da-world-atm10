@@ -1,0 +1,18 @@
+{
+	id: "386EA89CA939F05A"
+	loot_size: 1
+	order_index: 216
+	rewards: [
+		{ count: 8, id: "38E2D6822CC55493", item: { count: 1, id: "ars_nouveau:source_gem" }, weight: 10.0f }
+		{ count: 8, id: "343FE4CF78313A8F", item: { count: 1, id: "ars_nouveau:magebloom_fiber" }, weight: 10.0f }
+		{ count: 8, id: "1E070993DE1CB662", item: { count: 1, id: "ars_nouveau:sourceberry_bush" }, weight: 10.0f }
+		{ count: 4, id: "72F21D2579D001C6", item: { count: 1, id: "ars_nouveau:blank_parchment" }, weight: 10.0f }
+		{ count: 1, id: "5A36269E9350F128", item: { count: 1, id: "ars_nouveau:warp_scroll" }, weight: 10.0f }
+		{ count: 2, id: "183951E4268FA26A", item: { count: 1, id: "ars_nouveau:blank_thread" }, weight: 4.0f }
+		{ count: 2, id: "5658D2AB39A703E3", item: { count: 1, id: "ars_nouveau:manipulation_essence" }, weight: 4.0f }
+		{ count: 2, id: "3492BF6745AFB91A", item: { count: 1, id: "ars_nouveau:abjuration_essence" }, weight: 4.0f }
+		{ count: 2, id: "18EF7BE46122DB90", item: { count: 1, id: "ars_nouveau:conjuration_essence" }, weight: 4.0f }
+		{ count: 2, id: "1977727647B6CC05", item: { count: 1, id: "ars_nouveau:wilden_horn" } }
+	]
+	use_title: true
+}

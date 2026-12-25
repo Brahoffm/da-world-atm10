@@ -150,6 +150,7 @@
 			id: "185D0AEC8E1596F7"
 			rewards: [
 				{ id: "561557621E43394A", type: "xp", xp: 250 }
+				{ id: "18CEBCA830481329", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -166,6 +167,7 @@
 			rewards: [
 				{ count: 1, id: "3C3E236B88B1F959", item: { count: 1, id: "deeperdarker:warden_carapace" }, type: "item" }
 				{ id: "1600568856B4B67E", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "559276117B0B5EE3", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "35E5D1B0A386D907", item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:resonarium_pickaxe)item(deeperdarker:resonarium_axe)item(deeperdarker:resonarium_shovel)item(deeperdarker:resonarium_sword)item(deeperdarker:resonarium_hoe)item(deeperdarker:resonarium_helmet)item(deeperdarker:resonarium_chestplate)item(deeperdarker:resonarium_leggings)item(deeperdarker:resonarium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -178,6 +180,7 @@
 			id: "51B97DB765A6C940"
 			rewards: [
 				{ id: "3778F846CC247BFE", type: "xp", xp: 500 }
+				{ id: "7B1FD25E2436E3CF", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -217,6 +220,7 @@
 			id: "3A17992B8A1E5D72"
 			rewards: [
 				{ id: "1F06278FF0B0DE6B", type: "xp", xp: 500 }
+				{ id: "3B0C11672A57AD5D", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -268,6 +272,7 @@
 			id: "52EE72C8130C4FED"
 			rewards: [
 				{ id: "7EF6A73149FB785A", type: "xp", xp: 500 }
+				{ id: "5D2364F5925434CA", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -294,6 +299,7 @@
 			id: "522AFE8CF3891375"
 			rewards: [
 				{ id: "7A037153FD00618E", type: "xp", xp: 500 }
+				{ id: "7DCC274E7E851E52", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -309,6 +315,7 @@
 			rewards: [
 				{ count: 4, id: "7763698C548564C8", item: { count: 1, id: "deeperdarker:soul_dust" }, type: "item" }
 				{ id: "70E4BC81C20F98E1", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "5CD7743F7F0A35B6", table_id: 4256499062802430748L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5F35715E2B5B74C0", item: { count: 1, id: "deeperdarker:ancient_compass" }, type: "item" }

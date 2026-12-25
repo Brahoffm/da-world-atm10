@@ -126,6 +126,7 @@
 			id: "1A832BEA02B86294"
 			rewards: [
 				{ id: "3158EAF351FDE4B6", type: "xp", xp: 100 }
+				{ id: "5C6184FBC5647F08", table_id: 5792414430064818031L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -141,6 +142,7 @@
 			rewards: [
 				{ count: 4, id: "5ABEB76FD1EADAC7", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
 				{ id: "723F812DB60CAC01", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "755E41E77EEAE612", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5CA38ED73F066695", item: { count: 1, id: "eternal_starlight:book" }, type: "item" }
@@ -292,6 +294,7 @@
 			id: "73258E39F43CF0DA"
 			rewards: [
 				{ id: "78B3C1979104B6C8", type: "xp", xp: 100 }
+				{ id: "3DA45BECAC7E696B", table_id: 5792414430064818031L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -307,6 +310,7 @@
 			id: "37C9345B979F76B3"
 			rewards: [
 				{ id: "1998A7D994805574", type: "xp", xp: 100 }
+				{ id: "5A8BE8D3110B2234", table_id: 5792414430064818031L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -322,6 +326,7 @@
 			rewards: [
 				{ count: 2, id: "72FAA593322CBB7E", item: { count: 1, id: "eternal_starlight:aethersent_ingot" }, type: "item" }
 				{ id: "7296820207ED32FC", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1F9490AD50B3076C", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ count: 2L, id: "3E3B4A1C52495C28", item: { count: 1, id: "eternal_starlight:unrealium_ingot" }, type: "item" }
@@ -335,6 +340,7 @@
 			id: "1D557AB9C038D91E"
 			rewards: [
 				{ id: "7F32456F24EC58F5", type: "xp", xp: 500 }
+				{ id: "16ECC7583F3BAC0B", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -387,6 +393,7 @@
 			id: "32971F537C3B407E"
 			rewards: [
 				{ id: "53D1047469CB9500", type: "xp", xp: 500 }
+				{ id: "1D1F978D2BA32913", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -427,6 +434,7 @@
 			id: "7021319621A06BCA"
 			rewards: [
 				{ id: "7C374ECEBCDFDA85", type: "xp", xp: 500 }
+				{ id: "5BAFA7ACCAA9D72F", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -442,6 +450,7 @@
 			rewards: [
 				{ count: 1, id: "1332B8BECFC38305", item: { count: 1, id: "eternal_starlight:starcore" }, type: "item" }
 				{ id: "52982CDE78E39CBB", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "1ACE739C4E368CDA", table_id: 4256499062802430748L, type: "choice" }
 			]
 			tasks: [
 				{ id: "54FDAE267F6C0BE1", item: { count: 1, id: "eternal_starlight:blossom_of_stars" }, type: "item" }
@@ -591,6 +600,7 @@
 			rewards: [
 				{ count: 2, id: "5EE9B4F00F604376", item: { count: 1, id: "eternal_starlight:aethersent_ingot" }, type: "item" }
 				{ id: "75DA6A5BC487073C", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "3550258D394F67ED", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "70DDA0AF13C8D3E1", item: { count: 1, id: "eternal_starlight:thioquartz_shard" }, type: "item" }
@@ -714,6 +724,7 @@
 			rewards: [
 				{ count: 8, id: "798EA5F2122CC2A7", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
 				{ id: "7883BF4FA5FCB87A", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "1AA5CC3BBB9FEF95", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "135921E393160AAD", item: { count: 1, id: "eternal_starlight:shadow_snail_pie" }, type: "item" }
@@ -741,6 +752,7 @@
 			id: "75137F636C34E979"
 			rewards: [
 				{ id: "74866D770489D891", type: "xp", xp: 250 }
+				{ id: "7357C2CFD49F5C3E", table_id: 5792414430064818031L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -832,6 +844,7 @@
 			rewards: [
 				{ count: 4, id: "191F7C6DE402FDA9", item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }, type: "item" }
 				{ id: "173649287E0B7803", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "5B37032C8987F592", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3B762CE430398E07", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:amaramber_sword)item(eternal_starlight:amaramber_pickaxe)item(eternal_starlight:amaramber_axe)item(eternal_starlight:amaramber_hoe)item(eternal_starlight:amaramber_shovel)item(eternal_starlight:amaramber_sickle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -955,6 +968,7 @@
 			id: "1F520F75FA529D90"
 			rewards: [
 				{ id: "1D023DCF7D604AA3", type: "xp", xp: 200 }
+				{ id: "567B61A02A811F7E", table_id: 5792414430064818031L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -970,6 +984,7 @@
 			rewards: [
 				{ count: 32, id: "5F015D343A7B9DD1", item: { count: 1, id: "minecraft:arrow" }, type: "item" }
 				{ id: "1021366E0F90FBBA", type: "xp", xp: 200 }
+				{ exclude_from_claim_all: true, id: "11C661999F187A00", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "185FCB80E16FA884", item: { count: 1, id: "eternal_starlight:underminer" }, type: "item" }
@@ -1024,6 +1039,7 @@
 			rewards: [
 				{ count: 8, id: "5D8DB79A7335A218", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
 				{ id: "53709A3DAE33CF64", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "5A82DF2986EFFDED", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "346CAE11B00E4C2E", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:lunar_mat)item(eternal_starlight:starlit_painting))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -1052,6 +1068,7 @@
 			id: "7A789194F708C48F"
 			rewards: [
 				{ id: "7C2998345CFB6527", type: "xp", xp: 1000 }
+				{ id: "70663A079F58B63B", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1067,6 +1084,7 @@
 			id: "3841564FAB0AF171"
 			rewards: [
 				{ id: "5348496F4DA377E6", type: "xp", xp: 1000 }
+				{ id: "1F8326D03D8DBC27", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1082,6 +1100,7 @@
 			id: "1D73C9D2C79B5482"
 			rewards: [
 				{ id: "3DAFAE1145C96D90", type: "xp", xp: 1000 }
+				{ id: "76A7166B1FC2BCFE", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1124,6 +1143,7 @@
 			rewards: [
 				{ count: 1, id: "32D6DCB1F1C3F9FB", item: { count: 1, id: "eternal_starlight:starcore" }, type: "item" }
 				{ id: "5D4946E919FCDB04", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "1FC8C333B9D75AA8", table_id: 4256499062802430748L, type: "choice" }
 			]
 			tasks: [
 				{ entity: "eternal_starlight:nightfall_spider", id: "50E3864440CFEFDD", type: "kill", value: 10L }

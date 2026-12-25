@@ -102,6 +102,7 @@
 			rewards: [
 				{ count: 16, id: "37A9514F93A169C4", item: { count: 1, id: "powah:dielectric_paste" }, type: "item" }
 				{ id: "389788EA2A3BFAE1", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "3D4DFD1C129F7895", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "77E340D3B8567768", item: { count: 1, id: "powah:wrench" }, type: "item" }
@@ -114,6 +115,7 @@
 			id: "38467ED4CF676AE3"
 			rewards: [
 				{ id: "31B240708F9A33B0", type: "xp", xp: 100 }
+				{ id: "32A9B4A21A1F7857", table_id: 1457234103822465341L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -188,6 +190,7 @@
 			id: "7B6EE924423A467A"
 			rewards: [
 				{ id: "599E836E9FD6D1B6", type: "xp", xp: 100 }
+				{ id: "3E2205AD12B2417F", table_id: 1457234103822465341L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -239,6 +242,7 @@
 			rewards: [
 				{ count: 8, id: "5B3BB787FFC02F5F", item: { count: 1, id: "powah:steel_energized" }, type: "item" }
 				{ id: "732FF4AD5A7FF5E8", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "115C720C9B7B1DD9", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "54ECE9ED9A1B4D80", item: { count: 1, id: "powah:uraninite" }, type: "item" }
@@ -302,6 +306,8 @@
 			rewards: [
 				{ count: 2, id: "7ACA74E9EEEB115A", item: { count: 1, id: "powah:capacitor_basic_large" }, type: "item" }
 				{ id: "32646CFC799CC30C", type: "xp", xp: 100 }
+				{ id: "51B94CF7AC6D5E36", table_id: 1457234103822465341L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3AE5DA6E8E8BE885", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -391,6 +397,8 @@
 			rewards: [
 				{ count: 16, id: "3D28577E918E6E9A", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }
 				{ id: "3F8DB1F3F5352F0A", type: "xp", xp: 100 }
+				{ id: "34138E9E9998EF8A", table_id: 1457234103822465341L, type: "random" }
+				{ exclude_from_claim_all: true, id: "53569DEB8457E979", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -480,6 +488,8 @@
 			rewards: [
 				{ count: 1, id: "7389224A9021F0B2", item: { count: 1, id: "minecraft:lava_bucket" }, type: "item" }
 				{ id: "137FEBCFA23107BF", type: "xp", xp: 100 }
+				{ id: "547710CD1F47A965", table_id: 1457234103822465341L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1853F03FCCD517E8", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -569,6 +579,8 @@
 			rewards: [
 				{ count: 8, id: "71CC7DFEC5CF47CB", item: { count: 1, id: "powah:dry_ice" }, type: "item" }
 				{ id: "1A712DC318491E9E", type: "xp", xp: 100 }
+				{ id: "55C57F96881A615B", table_id: 1457234103822465341L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7AC54D2B9A6E86C3", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -669,6 +681,7 @@
 			id: "32447849266AC28F"
 			rewards: [
 				{ id: "3C10429A999C14BB", type: "xp", xp: 100 }
+				{ id: "3CEB7DD3ED0F854C", table_id: 1457234103822465341L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -684,6 +697,7 @@
 			rewards: [
 				{ count: 4, id: "1A360DD1B0FFBA5B", item: { count: 1, id: "powah:photoelectric_pane" }, type: "item" }
 				{ id: "5CC8D444FF5C0494", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "795143A6EBF6CAA1", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "553DF66B36DFD027", item: { count: 1, id: "powah:lens_of_ender" }, type: "item" }
@@ -771,6 +785,8 @@
 			rewards: [
 				{ count: 32, id: "50498451F89F505B", item: { count: 1, id: "powah:uraninite" }, type: "item" }
 				{ id: "702D24BD434F2CBD", type: "xp", xp: 250 }
+				{ id: "304A1EC15CEDF2B3", table_id: 1457234103822465341L, type: "random" }
+				{ exclude_from_claim_all: true, id: "72C04B166BC6C1BA", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -860,6 +876,8 @@
 			rewards: [
 				{ count: 16, id: "5D1C9FAC2CC5090D", item: { count: 1, id: "powah:energy_cable_basic" }, type: "item" }
 				{ id: "73F0FB94B9A08156", type: "xp", xp: 50 }
+				{ id: "7CC17D899F4847C1", table_id: 1457234103822465341L, type: "random" }
+				{ exclude_from_claim_all: true, id: "73673E05EFA22E9F", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -948,6 +966,7 @@
 			id: "5DF99CAA72D5CF36"
 			rewards: [
 				{ id: "11B540B66A98C799", type: "xp", xp: 50 }
+				{ id: "335CA4607103144C", table_id: 1457234103822465341L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -988,6 +1007,8 @@
 			rewards: [
 				{ count: 1, id: "726630EE0699F107", item: { count: 1, id: "powah:battery_basic" }, type: "item" }
 				{ id: "54F97FB687981DA4", type: "xp", xp: 50 }
+				{ id: "36A9F00594744275", table_id: 1457234103822465341L, type: "random" }
+				{ exclude_from_claim_all: true, id: "17EBB253EFE79C2E", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1029,6 +1050,7 @@
 			id: "1F701E53DCF29979"
 			rewards: [
 				{ id: "5CE8EDD2000583B6", type: "xp", xp: 100 }
+				{ id: "589563EF499B1FD9", table_id: 1457234103822465341L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1068,6 +1090,7 @@
 			id: "14A7E6D6927AAEC4"
 			rewards: [
 				{ id: "3F78E1EA2BA74C4D", type: "xp", xp: 100 }
+				{ id: "12B4F8E551A39840", table_id: 1457234103822465341L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1167,6 +1190,7 @@
 			id: "36E1B907E5F1F5E0"
 			rewards: [
 				{ id: "7A1AD499D48AA4AA", type: "xp", xp: 100 }
+				{ id: "32CAE9AAE5BA70B2", table_id: 1457234103822465341L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1220,6 +1244,7 @@
 			rewards: [
 				{ count: 2, id: "75D0A6A5415A871C", item: { count: 1, id: "powah:ender_core" }, type: "item" }
 				{ id: "742D51D1C4676C5B", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5963DFBCB04FDF57", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3B79D1D087312258", item: { components: { "ftbfiltersystem:filter": "or(item(powah:energy_discharger_basic)item(powah:energy_discharger_hardened)item(powah:energy_discharger_blazing)item(powah:energy_discharger_niotic)item(powah:energy_discharger_spirited)item(powah:energy_discharger_nitro))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

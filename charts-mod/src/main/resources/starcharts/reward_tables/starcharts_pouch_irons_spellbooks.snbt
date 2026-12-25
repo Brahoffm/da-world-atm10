@@ -1,0 +1,17 @@
+{
+	id: "564EBC261CF3839A"
+	loot_size: 1
+	order_index: 217
+	rewards: [
+		{ count: 16, id: "34675A1324F23CF3", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, weight: 10.0f }
+		{ count: 2, id: "3A7E3849B133522F", item: { count: 1, id: "irons_spellbooks:common_ink" }, weight: 10.0f }
+		{ count: 2, id: "1B31C776DF2C5E60", item: { count: 1, id: "irons_spellbooks:magic_cloth" }, weight: 10.0f }
+		{ count: 2, id: "5618CF1CDAEBC4EE", item: { count: 1, id: "irons_spellbooks:hogskin" }, weight: 10.0f }
+		{ count: 16, id: "14A18A927B5B94AB", item: { count: 1, id: "minecraft:paper" }, weight: 10.0f }
+		{ count: 2, id: "5A4C072E09D52DDE", item: { count: 1, id: "irons_spellbooks:uncommon_ink" }, weight: 4.0f }
+		{ count: 1, id: "534A5EAC2F29650A", item: { count: 1, id: "irons_spellbooks:arcane_ingot" }, weight: 4.0f }
+		{ count: 2, id: "751AA33E59CA508C", item: { count: 1, id: "irons_spellbooks:cinder_essence" }, weight: 4.0f }
+		{ count: 1, id: "57A4FB5443BE995C", item: { count: 1, id: "irons_spellbooks:rare_ink" } }
+	]
+	use_title: true
+}

@@ -128,6 +128,7 @@
 			id: "11E8924A1BCF8149"
 			rewards: [
 				{ id: "782999E1899A66C3", type: "xp", xp: 50 }
+				{ id: "7E732BA6803C21B3", table_id: 4349996137088358407L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -155,6 +156,8 @@
 			rewards: [
 				{ count: 2, id: "10B9EC34FFB2A78C", item: { count: 1, id: "undergarden:cloggrum_ingot" }, type: "item" }
 				{ id: "13767B51B69AA44F", type: "xp", xp: 50 }
+				{ id: "7DDFF7CBD90227D6", table_id: 4349996137088358407L, type: "random" }
+				{ exclude_from_claim_all: true, id: "73660D0F2E3C69E0", table_id: 8801111515387386643L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -247,6 +250,7 @@
 			id: "1DB62B6414DDC0BC"
 			rewards: [
 				{ id: "707B92C435698437", type: "xp", xp: 100 }
+				{ id: "1E869A02E44DB711", table_id: 4349996137088358407L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -288,6 +292,7 @@
 			rewards: [
 				{ count: 4, id: "1210B58764C68047", item: { count: 1, id: "undergarden:utheric_shard" }, type: "item" }
 				{ id: "533B56DEBF297609", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7CC838C8D44A6FDC", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ count: 2L, id: "35118F1110C5B3BB", item: { count: 1, id: "undergarden:regalium_crystal" }, type: "item" }
@@ -300,6 +305,7 @@
 			id: "51BB2678AF8F2380"
 			rewards: [
 				{ id: "3D50DF5DE99AFA8E", type: "xp", xp: 500 }
+				{ id: "76CAA5448E98B73B", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -327,6 +333,7 @@
 			id: "1377BABD35BCD814"
 			rewards: [
 				{ id: "76B29033D02CC5BC", type: "xp", xp: 500 }
+				{ id: "3F2638EE8F242872", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -379,6 +386,7 @@
 			rewards: [
 				{ count: 4, id: "3F52EF79FF96A050", item: { count: 1, id: "undergarden:utherium_crystal" }, type: "item" }
 				{ id: "1AA5F2A87DAEDAA4", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "1964AAAE82AA8C32", table_id: 4256499062802430748L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3FF1159657DF2B49", item: { count: 1, id: "undergarden:gloomper_leg" }, type: "item" }
@@ -503,6 +511,7 @@
 			rewards: [
 				{ count: 8, id: "3BC9373D3DE40E01", item: { count: 1, id: "undergarden:underbeans" }, type: "item" }
 				{ id: "5FCF94D0472E7385", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3A47C13B79982C5D", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1F04DEA6B5B48A14", item: { count: 1, id: "undergarden:underbean_on_a_stick" }, type: "item" }
@@ -617,6 +626,7 @@
 			rewards: [
 				{ count: 4, id: "797774DC1E527801", item: { count: 1, id: "undergarden:cloggrum_ingot" }, type: "item" }
 				{ id: "33691067202C2BAC", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "11ACA0FC3396F252", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5E60F9CEF4FCF0BC", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:mogmoss_rug)item(undergarden:blue_mogmoss_rug))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -704,6 +714,7 @@
 			rewards: [
 				{ count: 32, id: "500CCA21D0A509C9", item: { count: 1, id: "undergarden:depthrock_pebble" }, type: "item" }
 				{ id: "323BFCCA75CE9FBA", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "50117665DBD1DFAF", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "12508B318BFC1FDC", item: { count: 1, id: "undergarden:spear" }, type: "item" }
@@ -837,6 +848,8 @@
 			rewards: [
 				{ count: 2, id: "5B41A870833F2CE2", item: { count: 1, id: "undergarden:utherium_crystal" }, type: "item" }
 				{ id: "3775D15F00579794", type: "xp", xp: 250 }
+				{ id: "5689E36B2C14D87D", table_id: 4349996137088358407L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3D70D699AFFCB7A0", table_id: 3514885882892861150L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -879,6 +892,7 @@
 			rewards: [
 				{ count: 8, id: "55EF90A785F90D9E", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
 				{ id: "7A4CD6E5697C58B8", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "3C68FBC52EF42F79", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3A9EC34369FDF56F", item: { count: 1, id: "undergarden:crumbling_catalyst" }, type: "item" }

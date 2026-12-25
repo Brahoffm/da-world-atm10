@@ -60,6 +60,7 @@
 			rewards: [
 				{ count: 20, id: "364F4E8A5D9E02FA", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }
 				{ id: "16D830968562CAEE", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "597457458BBDD3F9", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -104,6 +105,7 @@
 			rewards: [
 				{ count: 15, id: "57F9C2D44F9617C4", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }
 				{ id: "1C4F9A6A40976FBC", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "730F456CF2AC2031", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -148,6 +150,7 @@
 			rewards: [
 				{ count: 40, id: "312AD43DD7EDDA0F", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }
 				{ id: "1D920D6669858110", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "3CE306933AD9A025", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -223,6 +226,7 @@
 			rewards: [
 				{ count: 80, id: "160F029361B7CF8B", item: { count: 1, id: "minecraft:arrow" }, type: "item" }
 				{ id: "590C360F7B901502", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "142550406105C9BA", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -267,6 +271,7 @@
 			rewards: [
 				{ count: 80, id: "556DF00958780F75", item: { count: 1, id: "minecraft:arrow" }, type: "item" }
 				{ id: "3021650392AE5B8F", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "5117EC4F7FDDE69A", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -311,6 +316,7 @@
 			rewards: [
 				{ count: 20, id: "12D48D3DC5732922", item: { count: 1, id: "minecraft:slime_ball" }, type: "item" }
 				{ id: "37E9A18A064BE668", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "5065DCE7E4EA0176", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -386,6 +392,7 @@
 			rewards: [
 				{ count: 30, id: "5B4E9AA3F596E94B", item: { count: 1, id: "minecraft:gunpowder" }, type: "item" }
 				{ id: "31D90A96B4A2E7FD", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "1C3FAA5F9A5C9F95", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -657,6 +664,7 @@
 			rewards: [
 				{ count: 10, id: "537BA0586167346F", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "351EF217EA15781D", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "73950740D512EEC9", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -956,6 +964,7 @@
 			rewards: [
 				{ count: 40, id: "1F37A2F8CC08DD55", item: { count: 1, id: "minecraft:string" }, type: "item" }
 				{ id: "7737BBDF28350BB7", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "1B4FB8215502F2C6", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1000,6 +1009,7 @@
 			rewards: [
 				{ count: 20, id: "3D02599700DAA31C", item: { count: 1, id: "minecraft:spider_eye" }, type: "item" }
 				{ id: "5F60494D1903B0DD", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "796FFD9266AB4E37", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1044,6 +1054,7 @@
 			rewards: [
 				{ count: 20, id: "5085379B01815AB6", item: { count: 1, id: "minecraft:slime_ball" }, type: "item" }
 				{ id: "58447AB677D0018B", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "32F62424D8439736", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1089,6 +1100,7 @@
 				{ count: 8, id: "51778E3B7D3B5CB2", item: { count: 1, id: "minecraft:cobweb" }, type: "item" }
 				{ count: 80, id: "7A37C82F903B9FF8", item: { count: 1, id: "minecraft:iron_nugget" }, type: "item" }
 				{ id: "7684A38D9F5CE584", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "3CF19145CB2FEEE5", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1135,6 +1147,7 @@
 			rewards: [
 				{ count: 10, id: "372D277AE0C1D2BD", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
 				{ id: "7AB2A18F94C7FDE0", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "3F1D887EFFBAE305", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1179,6 +1192,7 @@
 			rewards: [
 				{ count: 15, id: "7E22BE1D2AE5CC48", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
 				{ id: "3BBE9997F837E087", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "3D59DE2B00B15670", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1223,6 +1237,7 @@
 			rewards: [
 				{ count: 20, id: "3C3AC863933B361A", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
 				{ id: "7C107C0EA42838BD", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5CACFA61FCFABBA6", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1267,6 +1282,7 @@
 			rewards: [
 				{ count: 30, id: "38D32132A7CD5D14", item: { count: 1, id: "minecraft:glowstone_dust" }, type: "item" }
 				{ id: "7C03475CC9FC53E2", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "3ABDB32414CF8E69", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1284,6 +1300,7 @@
 				{ count: 8, id: "3B039D82898FD48C", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
 				{ count: 1, id: "5BAA7AE2A47F6EA8", item: { count: 1, id: "minecraft:saddle" }, type: "item" }
 				{ id: "344F0089C6A93BED", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1858BCCF20C36A74", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1330,6 +1347,7 @@
 			rewards: [
 				{ count: 10, id: "5BBCA129DA40BCE9", item: { count: 1, id: "minecraft:blaze_rod" }, type: "item" }
 				{ id: "54C391E55A03D0AE", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "78301FFEF1D247BC", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1374,6 +1392,7 @@
 			rewards: [
 				{ count: 10, id: "55571B7AF1A0E5CF", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }
 				{ id: "74EA8C650F65B049", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "34E8FC32BF82E3D0", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1418,6 +1437,7 @@
 			rewards: [
 				{ count: 15, id: "58E3C4CE215C51DA", item: { count: 1, id: "minecraft:magma_cream" }, type: "item" }
 				{ id: "593EBB2C9E9E3821", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "30BA20BD280EAEE5", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1462,6 +1482,7 @@
 			rewards: [
 				{ count: 5, id: "55DA00021ED45B30", item: { count: 1, id: "minecraft:ghast_tear" }, type: "item" }
 				{ id: "70C2D76A0442C765", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "58E85C1F5D20E253", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1506,6 +1527,7 @@
 			rewards: [
 				{ count: 40, id: "7291D88B06C2BECA", item: { count: 1, id: "minecraft:cooked_porkchop" }, type: "item" }
 				{ id: "3CDB095B649F060F", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1EB26FB6424925A9", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1523,6 +1545,7 @@
 				{ count: 8, id: "733AC17C7F2C691C", item: { count: 1, id: "minecraft:magma_cream" }, type: "item" }
 				{ count: 2, id: "71A8FE9141981E68", item: { count: 1, id: "minecraft:gold_block" }, type: "item" }
 				{ id: "71E447E8F9DE52F1", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7A87DCC9C0A42E1D", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1569,6 +1592,7 @@
 			rewards: [
 				{ count: 5, id: "15426599339AC4F3", item: { count: 1, id: "minecraft:shulker_shell" }, type: "item" }
 				{ id: "5A8C30D92272BC51", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1306BA2E06A97820", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1613,6 +1637,7 @@
 			rewards: [
 				{ count: 10, id: "7472E39A9E73A038", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "3B0D0E80C9BEDF2A", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7A8CFB74CAD993A2", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1657,6 +1682,7 @@
 			rewards: [
 				{ count: 10, id: "796606F199CD3C3D", item: { count: 1, id: "minecraft:phantom_membrane" }, type: "item" }
 				{ id: "547198DD09D3DE8E", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "37C55FF1F8A9F1C5", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1701,6 +1727,7 @@
 			rewards: [
 				{ count: 40, id: "51973C2EB509C176", item: { count: 1, id: "minecraft:prismarine_crystals" }, type: "item" }
 				{ id: "5D54E48C925B36B6", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1BC8994F5B1A5E83", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1746,6 +1773,7 @@
 				{ count: 2, id: "70DC9E03D0002664", item: { count: 1, id: "minecraft:shulker_shell" }, type: "item" }
 				{ count: 40, id: "7B9D251E4373648D", item: { count: 1, id: "minecraft:wind_charge" }, type: "item" }
 				{ id: "18D45281F3E4A3F0", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "77A8466851BCEE8D", table_id: 1454457830475446991L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1778,6 +1806,7 @@
 			rewards: [
 				{ count: 8, id: "77EFDC227E2EE8A5", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "77DB8409182F0ED0", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "35A91BC0C55E7474", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1794,6 +1823,7 @@
 			rewards: [
 				{ count: 8, id: "78A4237EE437A6CD", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "50BC1658FEB651C0", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "3AEE5CB87247877C", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1811,6 +1841,7 @@
 				{ count: 2, id: "3DB22E328161E711", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
 				{ count: 16, id: "585D409B11B40E44", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "12BB5FC38F1F7C3D", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "18D9EA3A0D36B5B2", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1843,6 +1874,7 @@
 			rewards: [
 				{ count: 3, id: "751C68F655F1A4D0", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "1EBC03192610204A", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "1D177EC4627CF72A", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1873,6 +1905,7 @@
 			rewards: [
 				{ count: 5, id: "3149764675EA778A", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "32DF313B8B723E1F", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "77721C0DCA160212", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1903,6 +1936,7 @@
 			rewards: [
 				{ count: 5, id: "12F7B54894FFB680", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "1D92342278C851AA", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "37FA7FEC5ABF20A1", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1934,6 +1968,7 @@
 				{ count: 8, id: "70DEEBF2B65D6582", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ count: 5, id: "59DE738C631C181C", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "356FB301D834FAAA", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "75C2D4A292F18CEC", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1966,6 +2001,7 @@
 			rewards: [
 				{ count: 4, id: "166E5F213C1C83E8", item: { count: 1, id: "minecraft:gold_block" }, type: "item" }
 				{ id: "5B9C719FDF961013", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "11A3AD0B8136EC97", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1982,6 +2018,7 @@
 			rewards: [
 				{ count: 6, id: "71037CBD94E359E6", item: { count: 1, id: "minecraft:gold_block" }, type: "item" }
 				{ id: "78196C9A672A607D", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "3F7FBC15A7E4596C", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1998,6 +2035,7 @@
 			rewards: [
 				{ count: 4, id: "7758081F52740CAB", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "1B6C388BD0A477B5", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "1B13D822D42CDE76", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2014,6 +2052,7 @@
 			rewards: [
 				{ count: 4, id: "3F721B6EF8B78B54", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "1AEF4E9A2FA7CA4C", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "7B348ED012C3B4A5", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2030,6 +2069,7 @@
 			rewards: [
 				{ count: 6, id: "7C1614F372A50604", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "5B1D6A5938104A86", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "7667C566468E70D2", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2046,6 +2086,7 @@
 			rewards: [
 				{ count: 4, id: "7F391BCA4720709A", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "39AF5E56688AA86A", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "10A756D86FC49E40", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2062,6 +2103,7 @@
 			rewards: [
 				{ count: 4, id: "3FC4AFE0AE1A2B36", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "11C5AA832DBC6AE3", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "3CE7AA07CF1D52F8", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2079,6 +2121,7 @@
 				{ count: 8, id: "3057A64D97D4CBD7", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ count: 6, id: "1A58A823A88E7C50", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "5D9DFE2AA5CE1E96", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "13456D88DBA04982", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2111,6 +2154,7 @@
 			rewards: [
 				{ count: 8, id: "78C999CC86692142", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "1355341FD9F35B6F", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "169D1A9D8BA1FAB2", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2127,6 +2171,7 @@
 			rewards: [
 				{ count: 10, id: "115C0F595F9F9CDD", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "320CAE491B7A7E0B", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "58C0B21808B9854B", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2143,6 +2188,7 @@
 			rewards: [
 				{ count: 8, id: "1FE4594B1702EF2C", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "75758AC7128FA94C", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "79EDFB09884D5C59", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2159,6 +2205,7 @@
 			rewards: [
 				{ count: 10, id: "13F5E667868150E9", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "16E3B232BCE192EA", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "1521D4F418E5D742", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2175,6 +2222,7 @@
 			rewards: [
 				{ count: 10, id: "11AF49DE37870347", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "5EB5AAF58D707448", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "32C9F36490BBE44D", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2191,6 +2239,7 @@
 			rewards: [
 				{ count: 10, id: "1D93A14871624CBA", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "13670EAD247DA976", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "5653F60875D85BFD", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2208,6 +2257,7 @@
 				{ count: 1, id: "19C7C03D00D1F00B", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
 				{ count: 10, id: "1932DD9B5CFFA0BB", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "78F1DA5434DB519B", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "7ACF79B713CC0FA4", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2254,6 +2304,7 @@
 			rewards: [
 				{ count: 5, id: "3DC71A029C52DBB2", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "1A5525792BCBFB55", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "5B679F2C61BE91AE", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2270,6 +2321,7 @@
 			rewards: [
 				{ count: 5, id: "78FC0C3C50EA698A", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "7D9456D43969BC78", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "7BF88D613BDF6F01", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2286,6 +2338,7 @@
 			rewards: [
 				{ count: 5, id: "5A6FEA14CCF0925A", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "59F53F5E327C054E", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "1B7CD1C9136EB859", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2302,6 +2355,7 @@
 			rewards: [
 				{ count: 8, id: "3A1D2DABBFB31BC9", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "70AE0505A6B1A1DC", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "5E7ADCD0D2026164", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2318,6 +2372,7 @@
 			rewards: [
 				{ count: 8, id: "77F526275EB4E4DC", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "708971E10D2A4CF9", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "79F5C444A5FB1B5E", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2335,6 +2390,7 @@
 				{ count: 8, id: "1E70C5E23807CAD7", item: { count: 1, id: "iceandfire:dragonbone" }, type: "item" }
 				{ count: 8, id: "14E4C7698EEB2721", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "51A381AE64956278", type: "xp", xp: 750 }
+				{ exclude_from_claim_all: true, id: "3B782E984F7F85E8", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2367,6 +2423,7 @@
 			rewards: [
 				{ count: 2, id: "71A0DCBDB4994E50", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
 				{ id: "5DEDB8C191413E7B", type: "xp", xp: 1500 }
+				{ exclude_from_claim_all: true, id: "70D97152D58104B4", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2383,6 +2440,7 @@
 			rewards: [
 				{ count: 2, id: "1AE1C823B6633FCA", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
 				{ id: "10417D2D1DE09DBA", type: "xp", xp: 1500 }
+				{ exclude_from_claim_all: true, id: "796F7241EB908E40", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2400,6 +2458,7 @@
 				{ count: 4, id: "12070621F6E997AE", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
 				{ count: 4, id: "56A52947697E8EEC", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
 				{ id: "74B9B98820257FE2", type: "xp", xp: 1500 }
+				{ exclude_from_claim_all: true, id: "7B45491EE4F75430", table_id: 8776616517491516684L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d

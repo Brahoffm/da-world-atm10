@@ -55,6 +55,7 @@
 			id: "7187C9E5718B0584"
 			rewards: [
 				{ id: "594769BE2DF49E66", type: "xp", xp: 150 }
+				{ id: "11DE5CC360B1980A", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -70,6 +71,8 @@
 			rewards: [
 				{ count: 8, id: "3D051892D303584F", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "11BF292EB7F22B6C", type: "xp", xp: 150 }
+				{ id: "745BCB49E62D5A86", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "78F25BF23B7A57E0", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

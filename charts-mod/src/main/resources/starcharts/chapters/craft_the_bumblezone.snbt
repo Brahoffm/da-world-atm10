@@ -175,6 +175,7 @@
 			rewards: [
 				{ count: 8, id: "3DB01836808305B3", item: { count: 1, id: "the_bumblezone:pollen_puff" }, type: "item" }
 				{ id: "59CA8C92EEC28436", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7986FEC5B7DDA20B", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "58308D8DA41E1DBF", item: { count: 1, id: "the_bumblezone:bee_soup" }, type: "item" }
@@ -201,6 +202,7 @@
 			id: "70E96DDE5C78F0A0"
 			rewards: [
 				{ id: "16ECC1C754C23D29", type: "xp", xp: 100 }
+				{ id: "751FD9FE1931E313", table_id: 1882719905012992697L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -304,6 +306,7 @@
 			rewards: [
 				{ count: 4, id: "10584B8425714E50", item: { count: 1, id: "the_bumblezone:bee_stinger" }, type: "item" }
 				{ id: "128C39ECFD9FD031", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3195762701878D94", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1C2CED5281ACE3DC", item: { count: 1, id: "the_bumblezone:buzzing_briefcase" }, type: "item" }
@@ -316,6 +319,7 @@
 			id: "787BE17D2537FC78"
 			rewards: [
 				{ id: "5CB6F96C264559FA", type: "xp", xp: 500 }
+				{ id: "7232E2D95D0BB4B3", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -342,6 +346,7 @@
 			id: "1D1E4131C6D4EA61"
 			rewards: [
 				{ id: "572DA89F9BA728BE", type: "xp", xp: 500 }
+				{ id: "521B9727D41FBD09", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -358,6 +363,8 @@
 			rewards: [
 				{ count: 2, id: "712EC6861C4A310D", item: { count: 1, id: "the_bumblezone:royal_jelly_bottle" }, type: "item" }
 				{ id: "3E6835A7AADCC7D2", type: "xp", xp: 500 }
+				{ id: "169D58B2EB9CD806", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "79A94DF1CB77B3C2", table_id: 3600272710726301718L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -473,6 +480,7 @@
 			rewards: [
 				{ count: 8, id: "38A4F9ADBCAFB6CE", item: { count: 1, id: "the_bumblezone:honey_crystal_shards" }, type: "item" }
 				{ id: "73E5432A9230D83C", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "16B4DDEEA3C044BC", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "74949F500A52C0B9", item: { count: 1, id: "the_bumblezone:glistering_honey_crystal" }, type: "item" }
@@ -561,6 +569,7 @@
 			rewards: [
 				{ count: 16, id: "5EBB1ED6D9D20FFF", item: { count: 1, id: "the_bumblezone:pollen_puff" }, type: "item" }
 				{ id: "729CA9D76F873B6A", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "55812B54D533943A", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "70868BD60E5AA7AD", item: { count: 1, id: "the_bumblezone:pile_of_pollen_suspicious" }, type: "item" }
@@ -616,6 +625,7 @@
 			rewards: [
 				{ count: 1, id: "57B69930BA0760B7", item: { count: 1, id: "the_bumblezone:royal_jelly_bottle" }, type: "item" }
 				{ id: "54D901A18C96CD22", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7A70983191B78BEF", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ entity: "the_bumblezone:rootmin", id: "3F1975FA3BC9DA22", type: "kill", value: 3L }
@@ -691,6 +701,8 @@
 			rewards: [
 				{ count: 2, id: "74760AF8887243EF", item: { count: 1, id: "the_bumblezone:royal_jelly_bottle" }, type: "item" }
 				{ id: "123F7470A5B9F61F", type: "xp", xp: 1000 }
+				{ id: "3255492A34FE73BF", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "32AF256C873E2A90", table_id: 3600272710726301718L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

@@ -1,0 +1,14 @@
+{
+	id: "3D9088592B602FE5"
+	loot_size: 1
+	order_index: 274
+	rewards: [
+		{ count: 16, id: "58E577010C648D2B", item: { count: 1, id: "starwrought:star_alloy" } }
+		{ count: 32, id: "7251D8841EAC78DE", item: { count: 1, id: "ironstar:rigsteel_plate" } }
+		{ count: 4, id: "749669376B6E99EF", item: { count: 1, id: "starwrought:sun_crystal" } }
+		{ count: 8, id: "5E431C2997096DA7", item: { count: 1, id: "ironstar:beltium_ingot" } }
+		{ count: 1, id: "74CB5FE5149D1C86", item: { count: 1, id: "starwrought:thrift_rune" } }
+		{ count: 1, id: "5D865974567EFEA6", item: { count: 1, id: "starwrought:fortune_rune" } }
+	]
+	use_title: true
+}

@@ -1,0 +1,16 @@
+{
+	id: "5F8641EB1F967493"
+	loot_size: 1
+	order_index: 237
+	rewards: [
+		{ count: 8, id: "193500D34C601DB9", item: { count: 1, id: "fluxnetworks:flux_dust" }, weight: 10.0f }
+		{ count: 4, id: "7DE2FCFBAE051087", item: { count: 1, id: "minecraft:redstone_block" }, weight: 10.0f }
+		{ count: 4, id: "5D8AC56638DC8DCB", item: { count: 1, id: "minecraft:coal_block" }, weight: 10.0f }
+		{ count: 8, id: "3B7168906E4F8A72", item: { count: 1, id: "pipez:energy_pipe" }, weight: 10.0f }
+		{ count: 4, id: "308FFE3D18937198", item: { count: 1, id: "minecraft:copper_block" }, weight: 10.0f }
+		{ count: 1, id: "3ABB01EB94DEA53B", item: { count: 1, id: "fluxnetworks:flux_core" }, weight: 4.0f }
+		{ count: 1, id: "14D039FB697E3154", item: { count: 1, id: "generatorgalore:iron_generator" }, weight: 4.0f }
+		{ count: 1, id: "333E8BFC0E6FE51D", item: { count: 1, id: "generatorgalore:gold_generator" } }
+	]
+	use_title: true
+}

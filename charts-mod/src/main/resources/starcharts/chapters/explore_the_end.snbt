@@ -85,6 +85,7 @@
 			rewards: [
 				{ count: 16, id: "379B021EBCC83C2B", item: { count: 1, id: "minecraft:chorus_fruit" }, type: "item" }
 				{ id: "7562F4CF507D9435", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3F6813DDC678DAC4", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "nullscape:void_barrens", id: "352C1FDA754EE6D4", type: "biome" }
@@ -126,6 +127,7 @@
 			id: "3857E2606ABCDE3D"
 			rewards: [
 				{ id: "3FED7F01E5E3022D", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "5362381062106468", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -194,6 +196,7 @@
 			rewards: [
 				{ count: 4, id: "5DB917F88AE20E9E", item: { count: 1, id: "minecraft:shulker_shell" }, type: "item" }
 				{ id: "533C32B81ECA3C56", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "76FB3E13090EDE93", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "repurposed_structures:ancient_city_end", id: "372821DBA7B92E51", type: "structure" }
@@ -274,6 +277,7 @@
 			id: "1F763B01F72F671B"
 			rewards: [
 				{ id: "5D0F590DD20306B1", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "142D65200A02C5D4", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -303,6 +307,7 @@
 			rewards: [
 				{ count: 16, id: "7A06980A07C8B291", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "1C768EC9AD20B034", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "136BF6A0103AD0E5", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "nullscape:rift", id: "72DF6EBDD3982571", type: "structure" }
@@ -370,6 +375,7 @@
 			id: "538E03EE900FD646"
 			rewards: [
 				{ id: "7D5FFFF838207501", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "774AC54D760AC070", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -386,6 +392,7 @@
 			rewards: [
 				{ count: 2, id: "5567206F7EF6CF9D", item: { count: 1, id: "minecraft:end_crystal" }, type: "item" }
 				{ id: "5481CE2E5FF1BEDE", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "39675DA7709FC1C2", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ structure: "startouched:ship_end", id: "5669A99DB17AC6A9", type: "structure" }

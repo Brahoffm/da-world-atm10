@@ -53,6 +53,7 @@
 			id: "37A3F8940F122F7A"
 			rewards: [
 				{ id: "746268FED6BD197D", type: "xp", xp: 50 }
+				{ id: "7CDBC5FE805FA7C6", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -79,6 +80,7 @@
 			id: "3FDDCEAF0DF97DFF"
 			rewards: [
 				{ id: "7DCA200FDA1FB7D3", type: "xp", xp: 50 }
+				{ id: "1CAFA28B04101FE4", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -117,6 +119,7 @@
 			id: "13648545E4B43256"
 			rewards: [
 				{ id: "179BF7826653439C", type: "xp", xp: 50 }
+				{ id: "7E25E95789CF957E", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -206,6 +209,7 @@
 			rewards: [
 				{ count: 16, id: "766D37EF24918274", item: { count: 1, id: "industrialforegoing:plastic" }, type: "item" }
 				{ id: "1E150E1ABEEBAB0E", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "50A1363DBE47336C", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "72A250540A51EA17", item: { count: 1, id: "industrialforegoing:machine_settings_copier" }, type: "item" }
@@ -232,6 +236,7 @@
 			id: "3C3A0B332C48ABE6"
 			rewards: [
 				{ id: "3D5A51889B45645F", type: "xp", xp: 100 }
+				{ id: "1AE9839D79127ECE", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -354,6 +359,7 @@
 			id: "39B9C3E24BE65983"
 			rewards: [
 				{ id: "19AA81AFC03A9555", type: "xp", xp: 100 }
+				{ id: "5004FC8F3C65C33D", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -369,6 +375,7 @@
 			rewards: [
 				{ count: 32, id: "595C76E639DF8441", item: { count: 1, id: "industrialforegoing:fertilizer" }, type: "item" }
 				{ id: "349649B4927F3CD6", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3801996A9CE79FA4", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5F41CCCA1550F27D", item: { count: 1, id: "industrialforegoing:hydroponic_simulation_processor" }, type: "item" }
@@ -419,6 +426,7 @@
 			id: "101978F860F57F50"
 			rewards: [
 				{ id: "567B7A30A9C19008", type: "xp", xp: 100 }
+				{ id: "37F4D954209EB234", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -445,6 +453,7 @@
 			id: "59F160B8272B8100"
 			rewards: [
 				{ id: "342776F483FEC1A5", type: "xp", xp: 100 }
+				{ id: "1D785800394B3F2E", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -495,6 +504,7 @@
 			id: "184C570E94EFF05B"
 			rewards: [
 				{ id: "700AC8A778E6D29C", type: "xp", xp: 100 }
+				{ id: "5EA313F6FEC8A3EA", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -510,6 +520,7 @@
 			rewards: [
 				{ count: 16, id: "15312C42C06A01EC", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
 				{ id: "5CAFC11D91FC6BC1", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "79FBA5F7475FD737", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "102D7CCAB1E41D28", item: { count: 1, id: "industrialforegoing:meat_feeder" }, type: "item" }
@@ -548,6 +559,7 @@
 			id: "106DB10F9C45208D"
 			rewards: [
 				{ id: "7DED4C45636FDE16", type: "xp", xp: 100 }
+				{ id: "304084216FD3D403", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -755,6 +767,8 @@
 			rewards: [
 				{ count: 1, id: "74247EF1B77E7097", item: { count: 1, id: "industrialforegoing:biofuel_bucket" }, type: "item" }
 				{ id: "5759E8CF01BB1167", type: "xp", xp: 100 }
+				{ id: "335643D3754324B6", table_id: 4151777226616647040L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5A11E50E6D60EBDA", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -783,6 +797,7 @@
 			id: "3405D71392DEC0AF"
 			rewards: [
 				{ id: "1145AB94221D5C88", type: "xp", xp: 250 }
+				{ id: "3B92C70207895C68", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -906,6 +921,7 @@
 			id: "3AA5889D0D34A513"
 			rewards: [
 				{ id: "1EFCD1E8B1667A0C", type: "xp", xp: 250 }
+				{ id: "7A3F6B5D2DBB2633", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -933,6 +949,7 @@
 			rewards: [
 				{ count: 1, id: "5FB25C6358BB362D", item: { count: 1, id: "industrialforegoing:white_laser_lens" }, type: "item" }
 				{ id: "370B88390B1543F2", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7DEE192C21F9565C", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "101EEB9541528A08", item: { count: 1, id: "industrialforegoing:fluid_sieving_machine" }, type: "item" }
@@ -1007,6 +1024,7 @@
 			id: "73DD58E359B962D2"
 			rewards: [
 				{ id: "744AA6B055051D21", type: "xp", xp: 250 }
+				{ id: "37F7B4473371B31F", table_id: 4151777226616647040L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1082,6 +1100,8 @@
 			rewards: [
 				{ count: 32, id: "567D28296AC52AAB", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
 				{ id: "7B0EA6805F329475", type: "xp", xp: 250 }
+				{ id: "34EDED976EFB8149", table_id: 4151777226616647040L, type: "random" }
+				{ exclude_from_claim_all: true, id: "58B51AF65696FE79", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

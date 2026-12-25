@@ -27,6 +27,7 @@
 			id: "59086C0B29C370BC"
 			rewards: [
 				{ id: "75743AEF73D2EAB5", type: "xp", xp: 1000 }
+				{ id: "514AA00C6100EDF2", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -77,6 +78,7 @@
 			id: "139B3D51B6B08DCD"
 			rewards: [
 				{ id: "120C484F343C9C81", type: "xp", xp: 1000 }
+				{ id: "3B72FF81DE53CE10", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -105,6 +107,7 @@
 			rewards: [
 				{ count: 4, id: "5A974EDA219150B2", item: { count: 1, id: "mysticalagradditions:insanium_essence" }, type: "item" }
 				{ id: "7D1427C777BF297E", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "19CC8D6C316C9105", table_id: 3600272710726301718L, type: "choice" }
 			]
 			tasks: [
 				{ id: "582C1A3BEC92A717", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagradditions:nitro_crystal_crux)item(mysticalagradditions:awakened_draconium_crux)item(mysticalagradditions:neutronium_crux))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -171,6 +174,8 @@
 			rewards: [
 				{ count: 3, id: "77F91A45D6869042", item: { count: 1, id: "mysticalagradditions:nether_star_shard" }, type: "item" }
 				{ id: "1870F2D00EEBB994", type: "xp", xp: 250 }
+				{ id: "1608E6FCF975E597", table_id: 6136414267351957955L, type: "random" }
+				{ exclude_from_claim_all: true, id: "74837D7FA9CDBC90", table_id: 4504011422952814856L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

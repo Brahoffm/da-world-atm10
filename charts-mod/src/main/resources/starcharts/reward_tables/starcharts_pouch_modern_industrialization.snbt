@@ -1,0 +1,17 @@
+{
+	id: "31731A06D17CB87E"
+	loot_size: 1
+	order_index: 215
+	rewards: [
+		{ count: 16, id: "527048EB7955B547", item: { count: 1, id: "modern_industrialization:coke" }, weight: 10.0f }
+		{ count: 16, id: "15F14778F514228C", item: { count: 1, id: "modern_industrialization:bronze_ingot" }, weight: 10.0f }
+		{ count: 8, id: "5D84CD196374757E", item: { count: 1, id: "modern_industrialization:steel_ingot" }, weight: 10.0f }
+		{ count: 8, id: "3AC6C0F3474B298C", item: { count: 1, id: "modern_industrialization:rubber_sheet" }, weight: 10.0f }
+		{ count: 16, id: "1EE3330ADCC8FBCF", item: { count: 1, id: "modern_industrialization:fire_clay_brick" }, weight: 10.0f }
+		{ count: 2, id: "34377AD1C0AE36CD", item: { count: 1, id: "modern_industrialization:analog_circuit" }, weight: 4.0f }
+		{ count: 1, id: "1D6C82D40AD9EFF0", item: { count: 1, id: "modern_industrialization:motor" }, weight: 4.0f }
+		{ count: 2, id: "5F0AA0F5444BF589", item: { count: 1, id: "modern_industrialization:inductor" }, weight: 4.0f }
+		{ count: 1, id: "70D34A56CCDD716E", item: { count: 1, id: "modern_industrialization:electronic_circuit" } }
+	]
+	use_title: true
+}

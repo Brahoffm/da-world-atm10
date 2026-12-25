@@ -1,0 +1,18 @@
+{
+	id: "3D799B9D7E83AD02"
+	loot_size: 1
+	order_index: 250
+	rewards: [
+		{ count: 16, id: "7D6E811EC86515E9", item: { count: 1, id: "create:andesite_alloy" }, weight: 10.0f }
+		{ count: 16, id: "77A6F90F698FB3B1", item: { count: 1, id: "create:shaft" }, weight: 10.0f }
+		{ count: 8, id: "3087B583981578BF", item: { count: 1, id: "create:cogwheel" }, weight: 10.0f }
+		{ count: 4, id: "17782F2A04B4D3B0", item: { count: 1, id: "create:belt_connector" }, weight: 10.0f }
+		{ count: 16, id: "74ACE46B68EEF038", item: { count: 1, id: "create:zinc_ingot" }, weight: 10.0f }
+		{ count: 8, id: "1E30874375622132", item: { count: 1, id: "create:brass_ingot" }, weight: 10.0f }
+		{ count: 4, id: "55493E48BADF5EE7", item: { count: 1, id: "create:electron_tube" }, weight: 4.0f }
+		{ count: 4, id: "7DA8D7ACA4A0B570", item: { count: 1, id: "create:brass_casing" }, weight: 4.0f }
+		{ count: 2, id: "3A9A6071AB3EC027", item: { count: 1, id: "create:sturdy_sheet" }, weight: 4.0f }
+		{ count: 2, id: "1FB5FC68ECA9B111", item: { count: 1, id: "create:precision_mechanism" } }
+	]
+	use_title: true
+}

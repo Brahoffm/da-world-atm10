@@ -15,6 +15,7 @@
 			rewards: [
 				{ count: 16, id: "1392A500B94D3067", item: { count: 1, id: "minecraft:torch" }, type: "item" }
 				{ id: "323FCC1662B2B76B", type: "xp", xp: 10 }
+				{ id: "717BA821E22137B8", table_id: 6157656341584226561L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -57,6 +58,7 @@
 			rewards: [
 				{ count: 4, id: "1FC42F061DBA242E", item: { count: 1, id: "minecraft:echo_shard" }, type: "item" }
 				{ id: "3E83E5279A3D4A66", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7C444A6286A07927", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7A36E87766509832", item: { count: 1, id: "dwquests:hollow_seal" }, type: "item" }
@@ -122,6 +124,8 @@
 			rewards: [
 				{ count: 4, id: "7AC1F4C9258DED15", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "7A2620D40DFE82A7", type: "xp", xp: 500 }
+				{ id: "1762EFB7C66A2456", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "39EF68170C8CF836", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -137,6 +141,8 @@
 			rewards: [
 				{ count: 4, id: "308A705BF4C8B45D", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "54C676FA76BD7A5D", type: "xp", xp: 500 }
+				{ id: "33E34C52C33D2042", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "38916035C961ADBE", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -152,6 +158,8 @@
 			rewards: [
 				{ count: 4, id: "71FDEDB6D9A93B4A", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "3F65E19E93D59422", type: "xp", xp: 500 }
+				{ id: "7A06548CFAA6E31C", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "71BA4ADBB89227FF", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -167,6 +175,8 @@
 			rewards: [
 				{ count: 8, id: "13F31245305005A1", item: { count: 1, id: "minecraft:echo_shard" }, type: "item" }
 				{ id: "3C3E046CB17442E3", type: "xp", xp: 1000 }
+				{ id: "71D614B58EC9D9A0", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5BC0F8910072D284", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

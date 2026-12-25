@@ -25,6 +25,7 @@ import org.slf4j.Logger;
 @Mod(StarCharts.MODID)
 public final class StarCharts {
     public static final String MODID = "starcharts";
+    private static final String TABLE = "reward_tables/";     // how a table is told from a tab in starcharts.txt
     private static final Logger LOG = LogUtils.getLogger();
 
     public StarCharts() {
@@ -49,12 +50,23 @@ public final class StarCharts {
             CompoundTag words = parse(bytes("lang/" + name + ".snbt"));
             for (String key : words.getAllKeys()) if (fresh || !lang.contains(key)) { if (!words.get(key).equals(lang.get(key))) texts++; lang.put(key, words.get(key)); }
         }
-        int gone = 0; for (String name : had.keySet()) if (!ours.containsKey(name) && Files.deleteIfExists(chapters.resolve(name + ".snbt"))) gone++;
+        // rewards by chance and by choice: one file for each table, and their titles
+        Path tables = quests.resolve("reward_tables"); Files.createDirectories(tables); Map<String, String> loot = pairs(lines("tables.txt")); boolean titles = false;
+        for (var e : loot.entrySet()) {
+            Path to = tables.resolve(e.getKey() + ".snbt"); boolean fresh = !e.getValue().equals(had.get(TABLE + e.getKey())); titles |= fresh;
+            if (fresh || !Files.exists(to)) { Files.write(to, bytes("reward_tables/" + e.getKey() + ".snbt")); written++; }
+        }
+        CompoundTag names = parse(bytes("lang/reward_tables.snbt"));
+        for (String key : names.getAllKeys()) if ((titles || !lang.contains(key)) && !names.get(key).equals(lang.get(key))) { texts++; lang.put(key, names.get(key)); }
+        int gone = 0; for (String name : had.keySet()) {
+            boolean table = name.startsWith(TABLE); String file = table ? name.substring(TABLE.length()) : name;
+            if (!(table ? loot : ours).containsKey(file) && Files.deleteIfExists((table ? tables : chapters).resolve(file + ".snbt"))) gone++;
+        }
         CompoundTag groups = Files.exists(groupFile) ? read(groupFile) : new CompoundTag(); boolean moved = groups(groups, lang);
         if (texts > 0 || moved) write(langFile, lang);
         if (moved) write(groupFile, groups);
-        List<String> now = new ArrayList<>(); ours.forEach((k, v) -> now.add(k + " " + v)); Files.write(note, now);
-        return ours.size() + " tabs, " + written + " written, " + gone + " taken away, " + texts + " texts changed";
+        List<String> now = new ArrayList<>(); ours.forEach((k, v) -> now.add(k + " " + v)); loot.forEach((k, v) -> now.add(TABLE + k + " " + v)); Files.write(note, now);
+        return ours.size() + " tabs, " + loot.size() + " reward tables, " + written + " written, " + gone + " taken away, " + texts + " texts changed";
     }
 
     /** groups.txt: "id place title". Adds ours where they are missing; the order that is there stays */

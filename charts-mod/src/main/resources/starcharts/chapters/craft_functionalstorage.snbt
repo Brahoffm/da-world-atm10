@@ -70,6 +70,7 @@
 			id: "58A54E3913583DFA"
 			rewards: [
 				{ id: "3E2E6B413944B73D", type: "xp", xp: 50 }
+				{ id: "1980D4B8319EFCDA", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -109,6 +110,7 @@
 			id: "57900008F6DBBB77"
 			rewards: [
 				{ id: "7451F8CF664EBE2E", type: "xp", xp: 50 }
+				{ id: "72B01661C5235FDB", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -123,6 +125,7 @@
 			id: "71C7E1B91ADAC479"
 			rewards: [
 				{ id: "5C60C36AA39A7E1C", type: "xp", xp: 50 }
+				{ id: "7CA85CD848B1E976", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -162,6 +165,7 @@
 			rewards: [
 				{ count: 1, id: "725CF5A0010B8A4B", item: { count: 1, id: "functionalstorage:copper_upgrade" }, type: "item" }
 				{ id: "506E92FE2D67D3E2", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "3150B2C48DDCF3C5", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5B9221EFB3D27EB0", item: { count: 1, id: "functionalstorage:configuration_tool" }, type: "item" }
@@ -212,6 +216,7 @@
 			id: "3BA0F23C6D79BD86"
 			rewards: [
 				{ id: "515438FE4B49E846", type: "xp", xp: 100 }
+				{ id: "39E964DBDFDEAE4C", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -275,6 +280,7 @@
 			rewards: [
 				{ count: 1, id: "33C680206C5404AC", item: { count: 1, id: "functionalstorage:copper_upgrade" }, type: "item" }
 				{ id: "3DE653A40A549748", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "32604A52F2D71697", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "796F2078133D7ED8", item: { count: 1, id: "functionalstorage:pusher_upgrade" }, type: "item" }

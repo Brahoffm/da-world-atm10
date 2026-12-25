@@ -1,0 +1,14 @@
+{
+	id: "753C60D0F808865B"
+	loot_size: 1
+	order_index: 273
+	rewards: [
+		{ count: 1, id: "548670CC6FF801EB", item: { count: 1, id: "minecraft:beacon" } }
+		{ count: 1, id: "711FE27BE2400CAE", item: { count: 1, id: "minecraft:shulker_box" } }
+		{ count: 2, id: "5B8D6AC8F6AB28AD", item: { count: 1, id: "minecraft:netherite_ingot" } }
+		{ count: 2, id: "1EEA9F87B078F458", item: { count: 1, id: "minecraft:diamond_block" } }
+		{ count: 1, id: "7D8B77A0F96B6660", item: { count: 1, id: "sophisticatedstorage:diamond_barrel" } }
+		{ count: 64, id: "73BA17FA2DAC6E21", item: { count: 1, id: "minecraft:sea_lantern" } }
+	]
+	use_title: true
+}

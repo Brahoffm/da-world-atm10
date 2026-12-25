@@ -77,6 +77,7 @@
 			id: "375CDA330FF74C30"
 			rewards: [
 				{ id: "1FB29119746CEFE5", type: "xp", xp: 50 }
+				{ id: "1BA563307DEEAFD5", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -176,6 +177,7 @@
 			id: "3B70EAC65A8D1191"
 			rewards: [
 				{ id: "10132CC1831B6C16", type: "xp", xp: 50 }
+				{ id: "347AB2A21CFD99C6", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -190,6 +192,7 @@
 			id: "7FB7B21229EEBABB"
 			rewards: [
 				{ id: "1430E5DB8F6AAB61", type: "xp", xp: 50 }
+				{ id: "7FDE28B0DDD5834A", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -217,6 +220,7 @@
 			rewards: [
 				{ count: 16, id: "75FCFE026513C98C", item: { count: 1, id: "modern_industrialization:coke" }, type: "item" }
 				{ id: "5DBA5B9F6329BE74", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "78E0E5B47AD833B8", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3725A67C1DFAF4EA", item: { count: 1, id: "modern_industrialization:wrench" }, type: "item" }
@@ -291,6 +295,7 @@
 			id: "145D2DAA2CD31E31"
 			rewards: [
 				{ id: "54109791D6BA0FB4", type: "xp", xp: 100 }
+				{ id: "10D6932C96428A7C", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -354,6 +359,7 @@
 			id: "1F4C3A6869513251"
 			rewards: [
 				{ id: "12E6EA3D10F9EE41", type: "xp", xp: 100 }
+				{ id: "786A63ED313AFE73", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -381,6 +387,7 @@
 			id: "19E26B1BB83201E4"
 			rewards: [
 				{ id: "1D2B6EB8F852023A", type: "xp", xp: 100 }
+				{ id: "3EF41B7EE87A1DE2", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -410,6 +417,7 @@
 			rewards: [
 				{ count: 16, id: "167D999C79A96D3C", item: { count: 1, id: "modern_industrialization:steel_ingot" }, type: "item" }
 				{ id: "76606D3D4B307A8F", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7336D098A851E2E9", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "556FD9101A4B398A", item: { components: { "ftbfiltersystem:filter": "or(item(modern_industrialization:bronze_item_input_hatch)item(modern_industrialization:bronze_item_output_hatch)item(modern_industrialization:bronze_fluid_input_hatch)item(modern_industrialization:bronze_fluid_output_hatch)item(modern_industrialization:steel_item_input_hatch)item(modern_industrialization:steel_item_output_hatch)item(modern_industrialization:steel_fluid_input_hatch)item(modern_industrialization:steel_fluid_output_hatch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -472,6 +480,7 @@
 			id: "19D90D16B51F9F27"
 			rewards: [
 				{ id: "52FB697E5133E84D", type: "xp", xp: 100 }
+				{ id: "7EE29CABA0C96949", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -570,6 +579,7 @@
 			id: "32CC76D2B0540CDE"
 			rewards: [
 				{ id: "10DBE5F14805DA7F", type: "xp", xp: 100 }
+				{ id: "30165558AD254E8E", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -620,6 +630,7 @@
 			id: "3DBA2F9CC13D5737"
 			rewards: [
 				{ id: "11A53BFDC791A3E2", type: "xp", xp: 100 }
+				{ id: "3A42B5F3C32282E5", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -661,6 +672,7 @@
 			rewards: [
 				{ count: 2, id: "3F2FB60FDC3628DA", item: { count: 1, id: "modern_industrialization:analog_circuit" }, type: "item" }
 				{ id: "7064B6266A068981", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3B4D8F0593612B58", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "113BBD268BCDBABB", item: { components: { "ftbfiltersystem:filter": "or(item(extended_industrialization:lv_solar_panel)item(extended_industrialization:mv_solar_panel)item(extended_industrialization:hv_solar_panel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -820,6 +832,7 @@
 			id: "7534E48B199BC263"
 			rewards: [
 				{ id: "5C689547A2351DC6", type: "xp", xp: 100 }
+				{ id: "5AF1F2DE4FBE7211", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -834,6 +847,7 @@
 			id: "177129C275284BA2"
 			rewards: [
 				{ id: "1BCC3CA259B9B336", type: "xp", xp: 100 }
+				{ id: "7241D906A91ADB11", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -897,6 +911,7 @@
 			rewards: [
 				{ count: 4, id: "185A5D10C11271DE", item: { count: 1, id: "modern_industrialization:basic_upgrade" }, type: "item" }
 				{ id: "718A3001A88FBD10", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "31E1B29D49BDFB4B", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "51E3F7F42B0542EF", item: { count: 1, id: "modern_industrialization:configurable_chest" }, type: "item" }
@@ -947,6 +962,7 @@
 			id: "3F436395EAEE5E2F"
 			rewards: [
 				{ id: "56F639DC87ECAF4B", type: "xp", xp: 250 }
+				{ id: "5C1C743772361996", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -973,6 +989,7 @@
 			id: "75CB9D4C7A30D96D"
 			rewards: [
 				{ id: "70EF754114F7A342", type: "xp", xp: 250 }
+				{ id: "5CBCCE5C63EB9267", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1035,6 +1052,7 @@
 			id: "30A2C7DD8857D344"
 			rewards: [
 				{ id: "738BE49824A46CF6", type: "xp", xp: 250 }
+				{ id: "138B90E527073AC6", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1049,6 +1067,7 @@
 			id: "52E07D0A43984881"
 			rewards: [
 				{ id: "3CA7301865F50749", type: "xp", xp: 250 }
+				{ id: "75DC4CEC01A3AD16", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1075,6 +1094,7 @@
 			id: "5F7B52F856E1B867"
 			rewards: [
 				{ id: "1B7177724E632D3C", type: "xp", xp: 250 }
+				{ id: "15EB55990DA6AC7C", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1115,6 +1135,7 @@
 			rewards: [
 				{ count: 2, id: "5729A7735155FC3A", item: { count: 1, id: "modern_industrialization:electronic_circuit" }, type: "item" }
 				{ id: "5F8D14BE19BC4E82", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "717D9F8255EF532D", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "500F53C82ADDE105", item: { count: 1, id: "modern_industrialization:advanced_upgrade" }, type: "item" }
@@ -1177,6 +1198,7 @@
 			id: "53DB3EA6FB63BE67"
 			rewards: [
 				{ id: "53AB518C54AD3F23", type: "xp", xp: 250 }
+				{ id: "509C65F82BF8A886", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1239,6 +1261,7 @@
 			id: "1B1148A9DD6B3428"
 			rewards: [
 				{ id: "34BE449276E36354", type: "xp", xp: 250 }
+				{ id: "131AF8B084C3A20C", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1253,6 +1276,7 @@
 			id: "7F864DC1BDAAB4AF"
 			rewards: [
 				{ id: "37D99E0832DC4C66", type: "xp", xp: 250 }
+				{ id: "1C2D0750721AFD8E", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1303,6 +1327,7 @@
 			id: "38CB7EFA308584AF"
 			rewards: [
 				{ id: "714C3BBAB908AB03", type: "xp", xp: 250 }
+				{ id: "5088D83537D3088A", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1331,6 +1356,7 @@
 			rewards: [
 				{ count: 1, id: "7FFB3ED84E5FDBAE", item: { count: 1, id: "modern_industrialization:digital_circuit" }, type: "item" }
 				{ id: "73D32091078F62E1", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "52F3EAEF5BD2F39D", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "19275427AB2B0E43", item: { components: { "ftbfiltersystem:filter": "or(item(extended_industrialization:large_electric_furnace)item(extended_industrialization:large_electric_macerator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -1381,6 +1407,7 @@
 			id: "13401FC2494F8A7D"
 			rewards: [
 				{ id: "3C0BCFB5231108A3", type: "xp", xp: 500 }
+				{ id: "104553BC7D07F8E6", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1431,6 +1458,7 @@
 			id: "52544918CAB3DE86"
 			rewards: [
 				{ id: "302ED26EC143AEC5", type: "xp", xp: 500 }
+				{ id: "7174ED4F0B879BD6", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1506,6 +1534,7 @@
 			id: "18F150FD924B45FF"
 			rewards: [
 				{ id: "1B7F96614AAB6C34", type: "xp", xp: 500 }
+				{ id: "5F7F7B89C56AF432", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1533,6 +1562,7 @@
 			rewards: [
 				{ count: 1, id: "32001E56049D94A8", item: { count: 1, id: "modern_industrialization:processing_unit" }, type: "item" }
 				{ id: "38F6CD97FF5485FE", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "32B477B20EED00BA", table_id: 4030054263701239629L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "34EF304615F232E9", item: { count: 1, id: "modern_industrialization:blastproof_casing" }, type: "item" }
@@ -1559,6 +1589,7 @@
 			id: "7150B0768614DBDD"
 			rewards: [
 				{ id: "78A6C75565F76972", type: "xp", xp: 1000 }
+				{ id: "78E3EFB8EFB41786", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1597,6 +1628,7 @@
 			id: "1E83330268928DC9"
 			rewards: [
 				{ id: "330B0E6A279D523F", type: "xp", xp: 1000 }
+				{ id: "73EC1C7CC3D6F71A", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1611,6 +1643,7 @@
 			id: "36C7FF0101F7FFD1"
 			rewards: [
 				{ id: "54D679494F9B77C3", type: "xp", xp: 1000 }
+				{ id: "1CB7845FDA06E174", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1637,6 +1670,7 @@
 			id: "376EFCB8A26DE02D"
 			rewards: [
 				{ id: "5312626B1664219C", type: "xp", xp: 1000 }
+				{ id: "3674081410B248D0", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1663,6 +1697,7 @@
 			id: "79D28F080CF1DF84"
 			rewards: [
 				{ id: "11D3A9DCFF3D63EF", type: "xp", xp: 1000 }
+				{ id: "5C77F1A59541B5A8", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1703,6 +1738,8 @@
 			rewards: [
 				{ count: 1, id: "1787753DCAB9B018", item: { count: 1, id: "modern_industrialization:quantum_circuit" }, type: "item" }
 				{ id: "5857FD9D3CDE625C", type: "xp", xp: 1000 }
+				{ id: "3603E213134E79B9", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1C24D68D2E7BC629", table_id: 4030054263701239629L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1743,6 +1780,7 @@
 			id: "1E2924ECE66EFDB8"
 			rewards: [
 				{ id: "3B0D46C7A8ACFBB0", type: "xp", xp: 100 }
+				{ id: "325203B5A2E42DCC", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1817,6 +1855,7 @@
 			id: "131A82EAC9479DA9"
 			rewards: [
 				{ id: "3996F34ED73DF4EA", type: "xp", xp: 100 }
+				{ id: "13187DF9BD5EE483", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1844,6 +1883,7 @@
 			id: "1C063FBA057400B7"
 			rewards: [
 				{ id: "7BE8684DC77254F0", type: "xp", xp: 100 }
+				{ id: "729C95464DB2F23D", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1871,6 +1911,7 @@
 			rewards: [
 				{ count: 1, id: "18539137C8D40A5F", item: { count: 1, id: "modern_industrialization:diesel_bucket" }, type: "item" }
 				{ id: "1D76941C54316DAE", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "163AD2F539797264", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "12230ADBBE376970", item: { count: 1, id: "extended_industrialization:nano_saber" }, type: "item" }
@@ -1933,6 +1974,7 @@
 			id: "17D84D26B94D5760"
 			rewards: [
 				{ id: "10A714680241C5D3", type: "xp", xp: 250 }
+				{ id: "15DA0AE316536D65", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1959,6 +2001,7 @@
 			id: "16C305547B8BF862"
 			rewards: [
 				{ id: "10EFD337355C8359", type: "xp", xp: 250 }
+				{ id: "51912B280306275F", table_id: 3563220346766932094L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2010,6 +2053,7 @@
 			rewards: [
 				{ count: 4, id: "3C71E22D9B9C3471", item: { count: 1, id: "extended_industrialization:copper_tesla_winding" }, type: "item" }
 				{ id: "7938FF0C3029CBB3", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7E6FD9A40254BF94", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "16D47F364D3B40E1", item: { count: 1, id: "extended_industrialization:electric_beacon" }, type: "item" }

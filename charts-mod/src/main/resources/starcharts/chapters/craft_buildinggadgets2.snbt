@@ -53,6 +53,7 @@
 			id: "5EC307854723447C"
 			rewards: [
 				{ id: "5C9863BFAA4A42FC", type: "xp", xp: 50 }
+				{ id: "58E4F689E55FEF4F", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -143,6 +144,7 @@
 			rewards: [
 				{ count: 64, id: "16C17900C068A78F", item: { count: 1, id: "minecraft:cobblestone" }, type: "item" }
 				{ id: "58CD04ED097F8CC1", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5036F5CD4B7F1A54", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7A048045D17145C9", item: { components: { "ftbfiltersystem:filter": "or(item(crafting_on_a_stick:crafting_table)item(crafting_on_a_stick:anvil)item(crafting_on_a_stick:smithing_table)item(crafting_on_a_stick:stonecutter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -156,6 +158,7 @@
 			id: "30E2F6AD622945EF"
 			rewards: [
 				{ id: "374F527E38EBAB7F", type: "xp", xp: 100 }
+				{ id: "7D8D22B8D6DA5AD9", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -248,6 +251,7 @@
 			rewards: [
 				{ count: 2, id: "534B2E629CA1AD6A", item: { count: 1, id: "mininggadgets:upgrade_empty" }, type: "item" }
 				{ id: "59D84291EA8F4831", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7552F109EE0D608D", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5E8B3923BA83FEA1", item: { components: { "ftbfiltersystem:filter": "or(item(mininggadgets:upgrade_battery_1)item(mininggadgets:upgrade_battery_2)item(mininggadgets:upgrade_battery_3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -275,6 +279,7 @@
 			id: "78B0E93C2A255737"
 			rewards: [
 				{ id: "1D6B3D4BC6363FDC", type: "xp", xp: 250 }
+				{ id: "3AEFA4A02FCCC363", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -290,6 +295,7 @@
 			id: "167D74D7178055FA"
 			rewards: [
 				{ id: "3161BD2B650AC2BB", type: "xp", xp: 250 }
+				{ id: "1563C7F9CAA393A0", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -318,6 +324,7 @@
 			rewards: [
 				{ count: 2, id: "34A90B8B6A928276", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 				{ id: "5EEBD11EFC2A31DF", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "724BBCF8C8A0E316", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "54A57983FE310597", item: { count: 1, id: "quarryplus:status_checker" }, type: "item" }

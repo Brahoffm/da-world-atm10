@@ -96,6 +96,7 @@
 			id: "399EE6A35AE6EF84"
 			rewards: [
 				{ id: "33299F5313D89075", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "7CF128D2E5775E75", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -176,6 +177,7 @@
 			id: "11913123626ACA24"
 			rewards: [
 				{ id: "56553D7C8389BC13", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "39F73FF99C5DF4DF", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -218,6 +220,7 @@
 			rewards: [
 				{ count: 16, id: "1916DB67BD771834", item: { count: 1, id: "minecraft:bread" }, type: "item" }
 				{ id: "5C8AA21A15E760B1", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "1EEF89763FBBF965", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "regions_unexplored:steppe", id: "1BC0464F790558D8", type: "biome" }
@@ -298,6 +301,7 @@
 			id: "51D1A1BB39D20D7E"
 			rewards: [
 				{ id: "14413C4E3F4F64BB", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "39F63BEFD011EC96", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -378,6 +382,7 @@
 			id: "3040912639E493DB"
 			rewards: [
 				{ id: "5A0AC1B341F29425", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "3D95A97F970E686A", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -433,6 +438,7 @@
 			rewards: [
 				{ count: 16, id: "3B76E322D9A5CBCB", item: { count: 1, id: "minecraft:apple" }, type: "item" }
 				{ id: "386EC73783633A04", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "7E2894241A56389B", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "biomeswevegone:aspen_boreal", id: "74F1CFF987DF3B62", type: "biome" }
@@ -474,6 +480,7 @@
 			id: "3E04B16F867D0D5F"
 			rewards: [
 				{ id: "7AFACCFBA87A5BD8", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "3FA635C0A1C090D7", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -554,6 +561,7 @@
 			id: "7CE8B19C473A76A2"
 			rewards: [
 				{ id: "3950D563A6448E70", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "1FC0B948DD503550", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -635,6 +643,7 @@
 			rewards: [
 				{ count: 32, id: "5E6714172D705904", item: { count: 1, id: "minecraft:spruce_log" }, type: "item" }
 				{ id: "39C087C189901B12", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "7223425FDE6FF720", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "biomeswevegone:shattered_glacier", id: "7B81C77845DB5321", type: "biome" }
@@ -702,6 +711,7 @@
 			id: "7C36E2E6F2C434B1"
 			rewards: [
 				{ id: "38AEE440C33A58CE", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "763A53AF7F15A4E1", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -756,6 +766,7 @@
 			id: "7B10B9CEDE3841D6"
 			rewards: [
 				{ id: "316EF735DAD8EAD4", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "3966F36A8216F78E", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -811,6 +822,7 @@
 			rewards: [
 				{ count: 8, id: "1AC34119A54FB18B", item: { count: 1, id: "minecraft:cactus" }, type: "item" }
 				{ id: "75BD26F2A4DF83B8", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "5A928E380E0935E9", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "#starcharts:land_chaparral", id: "53A9355CE87895E6", type: "biome" }
@@ -891,6 +903,7 @@
 			id: "3006C9A52A79916F"
 			rewards: [
 				{ id: "7AFC405CE683902E", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "38E88B0C9EFEB806", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -946,6 +959,7 @@
 			rewards: [
 				{ count: 32, id: "14C94AED50856246", item: { count: 1, id: "minecraft:melon_slice" }, type: "item" }
 				{ id: "37C3267F46029D62", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7CA9EDBC59DFB69B", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "#starcharts:land_dark_shores", id: "39AAE7A39204053D", type: "biome" }
@@ -1000,6 +1014,7 @@
 			id: "34BABDE4A5095A82"
 			rewards: [
 				{ id: "3D667D1A6F0040F4", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7F3EEDBE19E646F7", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1094,6 +1109,7 @@
 			rewards: [
 				{ count: 8, id: "78E7A3E69DB5B37C", item: { count: 1, id: "minecraft:slime_ball" }, type: "item" }
 				{ id: "5B4FABE48BEF7C36", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "34D986F470FB8A62", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "regions_unexplored:willow_forest", id: "5CCFD8DF488C5A7D", type: "biome" }
@@ -1135,6 +1151,7 @@
 			id: "1374E6A819518977"
 			rewards: [
 				{ id: "17DF4A488F7C74E1", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5BD44B8076CA459A", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1242,6 +1259,7 @@
 			rewards: [
 				{ count: 4, id: "1634EC19B2781BD7", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
 				{ id: "3A84469AC1123A68", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "38BE9CF47E637DD1", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "biomeswevegone:lush_stacks", id: "78A78CFD57674181", type: "biome" }
@@ -1335,6 +1353,7 @@
 			id: "590F017929DB4FBE"
 			rewards: [
 				{ id: "74EB2578F111D640", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "51B1AD2596F5348D", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1390,6 +1409,7 @@
 			rewards: [
 				{ count: 16, id: "74A75EFFE5FFE61D", item: { count: 1, id: "minecraft:cooked_cod" }, type: "item" }
 				{ id: "162D76798B017205", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "70B6420CD9C110A7", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1446,6 +1466,7 @@
 			id: "30AD780F8B648147"
 			rewards: [
 				{ id: "3C69430F2492A988", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "3A33AFE2F10136CE", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1488,6 +1509,7 @@
 			rewards: [
 				{ count: 64, id: "3EA01C6718C72767", item: { count: 1, id: "minecraft:torch" }, type: "item" }
 				{ id: "1CFA3C2836232FB6", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "355E70D397131A3B", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1583,6 +1605,7 @@
 			id: "38B5425EF11D4D34"
 			rewards: [
 				{ id: "369D5546B269EAE8", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1FA65EC058901C5F", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1637,6 +1660,7 @@
 			id: "199FFC7C3640E36E"
 			rewards: [
 				{ id: "731704CD0E823F2E", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7A8D747A97EB3FEF", table_id: 2276958264246616628L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1653,6 +1677,7 @@
 			rewards: [
 				{ count: 8, id: "5EE41E725E7E01DA", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
 				{ id: "32D47AB5DC1DC767", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1CB4E8E0F3EAE8D4", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "regions_unexplored:ashen_woodland", id: "75D40EE1FBA9A975", type: "biome" }

@@ -138,6 +138,7 @@
 			id: "31FEB31F0CA1D5C3"
 			rewards: [
 				{ id: "3EEF1283E4F49AD5", type: "xp", xp: 50 }
+				{ id: "338E758616FB1545", table_id: 1278608079288073766L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -189,6 +190,7 @@
 			rewards: [
 				{ count: 8, id: "347DC4A9EBE072E1", item: { count: 1, id: "supplementaries:rope" }, type: "item" }
 				{ id: "1A6A7AD962C5AF71", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "192DB8EE4B7F5460", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "53C59DDBA62F59D0", item: { count: 1, id: "supplementaries:present" }, type: "item" }
@@ -312,6 +314,7 @@
 			id: "133109CB9CCC0035"
 			rewards: [
 				{ id: "5B7183B3888E2917", type: "xp", xp: 50 }
+				{ id: "18378E1DF54B86C9", table_id: 1278608079288073766L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -374,6 +377,7 @@
 			id: "14A68C032375DDBB"
 			rewards: [
 				{ id: "5A5628DF757C8C05", type: "xp", xp: 50 }
+				{ id: "53C4DE47FD8A5C11", table_id: 1278608079288073766L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -401,6 +405,7 @@
 			rewards: [
 				{ count: 2, id: "74D8E86DA404F8D4", item: { count: 1, id: "supplementaries:bomb" }, type: "item" }
 				{ id: "534820BF75F8252A", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "714174D0145EB871", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1B7CDE93CBA7BC7A", item: { count: 1, id: "supplementaries:flute" }, type: "item" }

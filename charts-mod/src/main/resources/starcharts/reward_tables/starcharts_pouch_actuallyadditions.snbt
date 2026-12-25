@@ -1,0 +1,15 @@
+{
+	id: "5508966F06CB07F7"
+	loot_size: 1
+	order_index: 234
+	rewards: [
+		{ count: 8, id: "34BA5342E1E660E1", item: { count: 1, id: "actuallyadditions:restonia_crystal" }, weight: 10.0f }
+		{ count: 8, id: "369063C917CE5280", item: { count: 1, id: "actuallyadditions:black_quartz" }, weight: 10.0f }
+		{ count: 8, id: "7C96041EDDA462B0", item: { count: 1, id: "actuallyadditions:canola_seeds" }, weight: 10.0f }
+		{ count: 8, id: "1934E5F3FF75B003", item: { count: 1, id: "actuallyadditions:coffee_beans" }, weight: 10.0f }
+		{ count: 4, id: "1D3E7D099BEC1C94", item: { count: 1, id: "actuallyadditions:palis_crystal" }, weight: 4.0f }
+		{ count: 1, id: "5AEC59F4E3A39AEC", item: { count: 1, id: "actuallyadditions:drill_core" }, weight: 4.0f }
+		{ count: 2, id: "1FEAE8151D341A83", item: { count: 1, id: "actuallyadditions:diamatine_crystal" } }
+	]
+	use_title: true
+}

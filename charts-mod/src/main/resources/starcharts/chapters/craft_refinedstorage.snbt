@@ -151,6 +151,7 @@
 			rewards: [
 				{ count: 16, id: "188CA2F94A66C464", item: { count: 1, id: "refinedstorage:quartz_enriched_iron" }, type: "item" }
 				{ id: "7698E42C600A6886", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "105FE36AD27AAAB4", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "14E6FF8E05315991", item: { count: 1, id: "refinedstorage:configuration_card" }, type: "item" }
@@ -163,6 +164,7 @@
 			id: "783F1426A18EF753"
 			rewards: [
 				{ id: "5A1985AAA08CAB9A", type: "xp", xp: 100 }
+				{ id: "39AE6B2F2FCB9120", table_id: 1367502498015186756L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -213,6 +215,7 @@
 			id: "39A47562F4B51B79"
 			rewards: [
 				{ id: "52604248FA90894C", type: "xp", xp: 100 }
+				{ id: "125DA3D2B314CB17", table_id: 1367502498015186756L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -252,6 +255,7 @@
 			rewards: [
 				{ count: 1, id: "3C85C36294143E14", item: { count: 1, id: "refinedstorage:1k_storage_disk" }, type: "item" }
 				{ id: "7B2C66224E9B7A77", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "778EB1F5569212D8", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3A7778264E39A769", item: { count: 1, id: "refinedstorage:relay" }, type: "item" }
@@ -362,6 +366,7 @@
 			id: "70A1D003B16761CF"
 			rewards: [
 				{ id: "7A857ADFE7F617F5", type: "xp", xp: 100 }
+				{ id: "3FDA5957EC3E23B0", table_id: 1367502498015186756L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -426,6 +431,8 @@
 			rewards: [
 				{ count: 4, id: "5C493B2C0D2DA147", item: { count: 1, id: "refinedstorage:storage_housing" }, type: "item" }
 				{ id: "1F12C3D10F3755CC", type: "xp", xp: 100 }
+				{ id: "7F8834970BAC4212", table_id: 1367502498015186756L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1C20B6EA7B008507", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -466,6 +473,7 @@
 			id: "56861BB22CD829F6"
 			rewards: [
 				{ id: "114FDDE2949ECECE", type: "xp", xp: 100 }
+				{ id: "192018C24AF2B522", table_id: 1367502498015186756L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -614,6 +622,7 @@
 			rewards: [
 				{ count: 4, id: "1037E6F27E6AC100", item: { count: 1, id: "refinedstorage:upgrade" }, type: "item" }
 				{ id: "1469B8D5D4026CC4", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "5ABEF07DC986ABF3", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "16D507E9C5DCDC1B", item: { count: 1, id: "refinedstorage:range_upgrade" }, type: "item" }
@@ -626,6 +635,7 @@
 			id: "323BD33CC89EA2E1"
 			rewards: [
 				{ id: "14B548335F5E69A8", type: "xp", xp: 250 }
+				{ id: "52E7FFF20E6480B9", table_id: 1367502498015186756L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -689,6 +699,7 @@
 			rewards: [
 				{ count: 16, id: "7AB33CCC635EF554", item: { count: 1, id: "refinedstorage:pattern" }, type: "item" }
 				{ id: "574F938550196AFF", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "743670651DFE07B6", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "14B5F8946B378823", item: { count: 1, id: "refinedstorage:wireless_autocrafting_monitor" }, type: "item" }
@@ -715,6 +726,7 @@
 			id: "5C05A870C14F4287"
 			rewards: [
 				{ id: "5D93172CE5F632D3", type: "xp", xp: 250 }
+				{ id: "763E84B19D767024", table_id: 1367502498015186756L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -753,6 +765,7 @@
 			id: "57E406A4A28A579B"
 			rewards: [
 				{ id: "7DBCE8421BBCFA2B", type: "xp", xp: 250 }
+				{ id: "3FE569EA4A60EE13", table_id: 1367502498015186756L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -792,6 +805,7 @@
 			rewards: [
 				{ count: 8, id: "762EBEEF4225B7F5", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "121343FCDF5070F3", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "32B8F67984F96684", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1F44D475C1803760", item: { count: 1, id: "refinedstorage:fallback_security_card" }, type: "item" }

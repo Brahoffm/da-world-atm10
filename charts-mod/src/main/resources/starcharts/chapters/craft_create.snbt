@@ -174,6 +174,7 @@
 			id: "1BD0581628BAB421"
 			rewards: [
 				{ id: "5FF28DE347893341", type: "xp", xp: 25 }
+				{ id: "15727254C2938F34", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -189,6 +190,8 @@
 			rewards: [
 				{ count: 16, id: "5FF3C1B5B5D542A7", item: { count: 1, id: "create:shaft" }, type: "item" }
 				{ id: "5EE72C9B03EADADC", type: "xp", xp: 25 }
+				{ id: "7DBA01BFD57F5773", table_id: 1382862696404226521L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7B6659AEB142AB18", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -229,6 +232,7 @@
 			id: "5DDE396D0C5B12AF"
 			rewards: [
 				{ id: "18E9ED13DDE2D58E", type: "xp", xp: 50 }
+				{ id: "37BD30EDDD695FD9", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -315,6 +319,7 @@
 			id: "7F00CA52F9B89685"
 			rewards: [
 				{ id: "3D5B44FA8A5F63DD", type: "xp", xp: 50 }
+				{ id: "7E0035F4FCDBE59F", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -330,6 +335,7 @@
 			rewards: [
 				{ count: 16, id: "7F6D175A2617041A", item: { count: 1, id: "create:white_sail" }, type: "item" }
 				{ id: "1C2B01B07B532FC1", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "51430B895864DAB6", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "121470DDD6626D34", item: { count: 1, id: "create:flywheel" }, type: "item" }
@@ -440,6 +446,7 @@
 			id: "320661B0791FA508"
 			rewards: [
 				{ id: "563FEFF928B9D282", type: "xp", xp: 50 }
+				{ id: "798872F0B71D726C", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -491,6 +498,8 @@
 			rewards: [
 				{ count: 8, id: "782E2F4174A31325", item: { count: 1, id: "create:brass_ingot" }, type: "item" }
 				{ id: "19BA68253686BF02", type: "xp", xp: 50 }
+				{ id: "13D712AD3D97557B", table_id: 1382862696404226521L, type: "random" }
+				{ exclude_from_claim_all: true, id: "564EAD466882175C", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -631,6 +640,7 @@
 			id: "5503B5CC8034FF83"
 			rewards: [
 				{ id: "7A7A217D74F8710B", type: "xp", xp: 50 }
+				{ id: "385EE35645CE5A1C", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -659,6 +669,8 @@
 			rewards: [
 				{ count: 2, id: "12A8148079422888", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }
 				{ id: "3F3CAFDF8A6DFA0E", type: "xp", xp: 50 }
+				{ id: "53C6603D693FE275", table_id: 1382862696404226521L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7A956D955C135BF7", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -856,6 +868,8 @@
 			rewards: [
 				{ count: 4, id: "12DB4546713E0BB1", item: { count: 1, id: "create:belt_connector" }, type: "item" }
 				{ id: "5C17524CB348E8F4", type: "xp", xp: 50 }
+				{ id: "342E7039430C9FAD", table_id: 1382862696404226521L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3058DCCA1BD2C209", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -957,6 +971,7 @@
 			id: "57891BC631126742"
 			rewards: [
 				{ id: "76A95E801FD9B2BF", type: "xp", xp: 50 }
+				{ id: "178AD3AF82E11C71", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -996,6 +1011,7 @@
 			rewards: [
 				{ count: 16, id: "1331951691E45826", item: { count: 1, id: "create:fluid_pipe" }, type: "item" }
 				{ id: "3F3043312F3BED9C", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "11108F12F9C35A87", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "52006687FD0BB8CD", item: { count: 1, id: "create:steam_whistle" }, type: "item" }
@@ -1070,6 +1086,7 @@
 			id: "3CB8591755A8B543"
 			rewards: [
 				{ id: "59DD272F6B89E36D", type: "xp", xp: 100 }
+				{ id: "58D80DC5397F0165", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1241,6 +1258,7 @@
 			id: "1799D22748F6AFF9"
 			rewards: [
 				{ id: "7BD8D6966155A557", type: "xp", xp: 100 }
+				{ id: "7F7C4D50DFDE7024", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1304,6 +1322,7 @@
 			rewards: [
 				{ count: 1, id: "75F8B5FDE463201A", item: { count: 1, id: "create:super_glue" }, type: "item" }
 				{ id: "7747B02818F66DE7", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7978C3BAF4D184D2", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "786CB62236B7EC59", item: { count: 1, id: "create:nozzle" }, type: "item" }
@@ -1402,6 +1421,7 @@
 			id: "1133BDD5926F63A8"
 			rewards: [
 				{ id: "5369515E41D4A985", type: "xp", xp: 50 }
+				{ id: "11B16CA9BE8E6E8B", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1464,6 +1484,7 @@
 			id: "141D38C092DD6D05"
 			rewards: [
 				{ id: "3442910DBAF1CEB7", type: "xp", xp: 50 }
+				{ id: "783E95611CCD0A11", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1491,6 +1512,7 @@
 			rewards: [
 				{ count: 2, id: "1BC8972A23A7593F", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }
 				{ id: "17E80D6A735E7607", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "5D624753FE006F1F", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "50746BB1BEB77266", item: { count: 1, id: "create:cuckoo_clock" }, type: "item" }
@@ -1541,6 +1563,7 @@
 			id: "127397CEEE7960AB"
 			rewards: [
 				{ id: "363CA0F746253B6E", type: "xp", xp: 100 }
+				{ id: "71B9A4E72772BC93", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1604,6 +1627,7 @@
 			id: "179E0F83CB756996"
 			rewards: [
 				{ id: "5B3D04401A37DF02", type: "xp", xp: 100 }
+				{ id: "7A5DE376F81142F0", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1643,6 +1667,7 @@
 			id: "7A1C80C8134CC0BD"
 			rewards: [
 				{ id: "5158192556D860E0", type: "xp", xp: 100 }
+				{ id: "70E1E3BCA1B5079B", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1670,6 +1695,7 @@
 			rewards: [
 				{ count: 32, id: "3029F4F1978625ED", item: { count: 1, id: "create:cardboard" }, type: "item" }
 				{ id: "57BD28517F274876", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "53AF6275CC078643", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3146E7C1A116F567", item: { count: 1, id: "create:cardboard_sword" }, type: "item" }
@@ -1708,6 +1734,7 @@
 			id: "197154369C77E49C"
 			rewards: [
 				{ id: "358560558B43BD77", type: "xp", xp: 100 }
+				{ id: "380C0DF5DC7D07A5", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1760,6 +1787,7 @@
 				{ count: 64, id: "134C1B2ED7D3265E", item: { count: 1, id: "create:track" }, type: "item" }
 				{ count: 2, id: "758F45D6A6838025", item: { count: 1, id: "create:schedule" }, type: "item" }
 				{ id: "34DCCDB6718B9C13", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "542294526C7DF075", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7E4EA57F8883E9E0", item: { count: 1, id: "create:track_observer" }, type: "item" }
@@ -1847,6 +1875,7 @@
 			id: "1D2096F6843F588A"
 			rewards: [
 				{ id: "1C8592AB0E1CCC58", type: "xp", xp: 100 }
+				{ id: "124AE36D96CED871", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1909,6 +1938,7 @@
 			id: "5238A16B6C9D00C0"
 			rewards: [
 				{ id: "19D75A9DE6A5ECE8", type: "xp", xp: 100 }
+				{ id: "7CA76694B9B06BB6", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1948,6 +1978,7 @@
 			rewards: [
 				{ count: 16, id: "3C411F92D79898A1", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
 				{ id: "76A3FE6780C9F7B3", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "369092E6F7CF2515", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "518B84508757EC47", item: { count: 1, id: "create:haunted_bell" }, type: "item" }
@@ -1998,6 +2029,7 @@
 			id: "16E5CBFC6E6475D3"
 			rewards: [
 				{ id: "3BCD0886FA453171", type: "xp", xp: 50 }
+				{ id: "335524BC0CAA33CD", table_id: 1382862696404226521L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2037,6 +2069,7 @@
 			rewards: [
 				{ count: 16, id: "72C1838C2D9865C5", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }
 				{ id: "14C9221171C5078B", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "37E183235DADD505", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ count: 2L, id: "3B014DBDCF81CD6C", item: { count: 1, id: "create:copycat_step" }, type: "item" }
@@ -2112,6 +2145,7 @@
 			rewards: [
 				{ count: 4, id: "31EA7E4836E72BCC", item: { count: 1, id: "create:builders_tea" }, type: "item" }
 				{ id: "168AD4F929ABD12D", type: "xp", xp: 25 }
+				{ exclude_from_claim_all: true, id: "79A18EEF680CDDBE", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "39661D007CEBFF24", item: { count: 1, id: "create:builders_tea" }, type: "item" }

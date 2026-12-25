@@ -53,6 +53,7 @@
 			id: "562DADD863A126F0"
 			rewards: [
 				{ id: "54E5F852B9E8AB0F", type: "xp", xp: 50 }
+				{ id: "7A3928BF2DC4038F", table_id: 8578443687012465611L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -68,6 +69,7 @@
 			rewards: [
 				{ count: 2, id: "71A28E960159E6CE", item: { count: 1, id: "apothic_enchanting:basic_bookshelf" }, type: "item" }
 				{ id: "1C46662080CAA07F", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "13259AA0E3072A3F", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "548809F3D256AAD4", item: { count: 1, id: "apothic_enchanting:ender_library" }, type: "item" }
@@ -142,6 +144,7 @@
 			id: "1E6BB37313DA10E6"
 			rewards: [
 				{ id: "7DAB343F327C1119", type: "xp", xp: 100 }
+				{ id: "147BE959353997FA", table_id: 8578443687012465611L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -169,6 +172,7 @@
 			id: "14756481EDA726B0"
 			rewards: [
 				{ id: "59192AF6635DAB97", type: "xp", xp: 100 }
+				{ id: "509F8957A8A6ADC3", table_id: 8578443687012465611L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -195,6 +199,7 @@
 			id: "58B81D54E20F90AD"
 			rewards: [
 				{ id: "5C250C09B54A04A4", type: "xp", xp: 100 }
+				{ id: "1BCE6A5DC426730B", table_id: 8578443687012465611L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -248,6 +253,7 @@
 			rewards: [
 				{ count: 8, id: "35E0DDEF219DEE48", item: { count: 1, id: "apotheosis:gem_dust" }, type: "item" }
 				{ id: "1BE0048E2D750E46", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "55D0DABE61701E63", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1C337FA668B3DF2B", item: { count: 1, id: "apotheosis:potion_charm" }, type: "item" }
@@ -260,6 +266,7 @@
 			id: "10AC356D5BB20513"
 			rewards: [
 				{ id: "73AFD0197ED00719", type: "xp", xp: 250 }
+				{ id: "1559DC871C3A60D9", table_id: 8578443687012465611L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -289,6 +296,7 @@
 			rewards: [
 				{ count: 16, id: "7D34ED0F5FA3C9A7", item: { count: 1, id: "apotheosis:gem_dust" }, type: "item" }
 				{ id: "31CC94C0D507F83E", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3EAD9551CC8B39ED", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1266A2F8CA080BE6", item: { components: { "ftbfiltersystem:filter": "or(item(apotheosis:redstone_control_spawner_rune)item(apotheosis:ignore_light_spawner_rune)item(apotheosis:ignore_players_spawner_rune)item(apotheosis:ignore_conditions_spawner_rune)item(apotheosis:no_ai_spawner_rune)item(apotheosis:echoing_spawner_rune))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -472,6 +480,7 @@
 			rewards: [
 				{ count: 32, id: "78E36D03E8334BAF", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }
 				{ id: "77AF4294C29BA80C", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1B6638022D591BBE", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5F2C9919C27E79DD", item: { count: 1, id: "apothic_enchanting:draconic_endshelf" }, type: "item" }
@@ -571,6 +580,8 @@
 			rewards: [
 				{ count: 32, id: "799057E7333B6B26", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }
 				{ id: "5E732A67707FE089", type: "xp", xp: 100 }
+				{ id: "5D39271D635B72AB", table_id: 8578443687012465611L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3743E7EB30848907", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -720,6 +731,8 @@
 			rewards: [
 				{ count: 16, id: "1588641B21EF9B07", item: { count: 1, id: "minecraft:book" }, type: "item" }
 				{ id: "33BE7410594C731E", type: "xp", xp: 100 }
+				{ id: "5F42A6EABA930572", table_id: 8578443687012465611L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5E5F89E1B29298B8", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -809,6 +822,8 @@
 			rewards: [
 				{ count: 16, id: "75D181C3FF6550B1", item: { count: 1, id: "minecraft:experience_bottle" }, type: "item" }
 				{ id: "1AF86742C6097F4B", type: "xp", xp: 150 }
+				{ id: "7DEDEB6FA26FF9B5", table_id: 8578443687012465611L, type: "random" }
+				{ exclude_from_claim_all: true, id: "770BCA6BE8FDA351", table_id: 1841029246826828679L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

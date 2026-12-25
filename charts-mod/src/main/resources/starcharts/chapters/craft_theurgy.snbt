@@ -65,6 +65,7 @@
 			id: "514E6C01870D7A72"
 			rewards: [
 				{ id: "75802C0DD9C99F63", type: "xp", xp: 50 }
+				{ id: "3AC8882213831A12", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -81,6 +82,7 @@
 			rewards: [
 				{ count: 8, id: "7787A8037A3252FA", item: { count: 1, id: "theurgy:mercury_shard" }, type: "item" }
 				{ id: "1ECD70D22D3566B6", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7EC90BF8604919EC", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7858175CF37BE55F", item: { components: { "ftbfiltersystem:filter": "or(item(theurgy:sulfur_attuned_divination_rod_abundant)item(theurgy:sulfur_attuned_divination_rod_common)item(theurgy:sulfur_attuned_divination_rod_rare)item(theurgy:sulfur_attuned_divination_rod_precious)item(theurgy:amethyst_divination_rod))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -107,6 +109,7 @@
 			id: "30A4639A1A05858F"
 			rewards: [
 				{ id: "58C704AD6975FC7C", type: "xp", xp: 100 }
+				{ id: "757BE7452C633F1B", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -121,6 +124,7 @@
 			id: "7F41C26303DCB12E"
 			rewards: [
 				{ id: "514D4098BCF303A9", type: "xp", xp: 100 }
+				{ id: "5C0AF799061BA0C3", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -135,6 +139,7 @@
 			id: "1154904A4C98DEA2"
 			rewards: [
 				{ id: "16D2535886BB7EDE", type: "xp", xp: 100 }
+				{ id: "5BFBF36DF352D8C0", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -234,6 +239,8 @@
 			rewards: [
 				{ count: 4, id: "788B44C8623F87C2", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }
 				{ id: "1E1B2504CEB73436", type: "xp", xp: 100 }
+				{ id: "7ADAEE24F0F4DA29", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5F8FE194FBBC0F06", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -322,6 +329,7 @@
 			id: "73444649E7FC220E"
 			rewards: [
 				{ id: "1F785985C3544465", type: "xp", xp: 250 }
+				{ id: "77DCFFF9B3DA1975", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -360,6 +368,7 @@
 			id: "7A7B9C683BDA13BB"
 			rewards: [
 				{ id: "78E8F47FFB34BD08", type: "xp", xp: 250 }
+				{ id: "5D67BBFA41D22954", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -375,6 +384,7 @@
 			rewards: [
 				{ count: 4, id: "13CFE398BD67E90C", item: { count: 1, id: "theurgy:mercury_crystal" }, type: "item" }
 				{ id: "3B6741EC2EC967B3", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "3CF1E6B45E211E66", table_id: 1841029246826828679L, type: "choice" }
 			]
 			tasks: [
 				{ count: 2L, id: "1EAF9EB96E1E9C13", item: { count: 1, id: "theurgy:mercury_crystal" }, type: "item" }
@@ -486,6 +496,8 @@
 			rewards: [
 				{ count: 16, id: "7470B0B923ED7603", item: { count: 1, id: "theurgy:copper_wire" }, type: "item" }
 				{ id: "1E28EF3A6E028F1E", type: "xp", xp: 100 }
+				{ id: "5F7C99D02C63F04A", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1A87EFA56843D7ED", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

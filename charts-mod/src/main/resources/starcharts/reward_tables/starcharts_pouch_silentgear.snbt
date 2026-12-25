@@ -1,0 +1,15 @@
+{
+	id: "154E7B6AE1BCED29"
+	loot_size: 1
+	order_index: 241
+	rewards: [
+		{ count: 4, id: "301EE4B8F2473C34", item: { count: 1, id: "silentgear:blueprint_paper" }, weight: 10.0f }
+		{ count: 4, id: "793ACF0D51EAA5AC", item: { count: 1, id: "silentgear:crimson_iron_ingot" }, weight: 10.0f }
+		{ count: 4, id: "34788FE625B88F7C", item: { count: 1, id: "silentgear:azure_silver_ingot" }, weight: 10.0f }
+		{ count: 8, id: "127197C8124ADDB1", item: { count: 1, id: "silentgear:netherwood_charcoal" }, weight: 10.0f }
+		{ count: 2, id: "1AA63C06962856A7", item: { count: 1, id: "silentgear:blaze_gold_ingot" }, weight: 4.0f }
+		{ count: 4, id: "52BE009CA3AFC2A9", item: { count: 1, id: "silentgear:bort" }, weight: 4.0f }
+		{ count: 1, id: "341634492EDE41DF", item: { count: 1, id: "silentgear:crimson_steel_ingot" } }
+	]
+	use_title: true
+}

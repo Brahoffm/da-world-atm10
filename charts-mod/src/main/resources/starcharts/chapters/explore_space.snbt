@@ -44,6 +44,7 @@
 			id: "1AC61A4059CEA204"
 			rewards: [
 				{ id: "11977810B041151B", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "58FEA8241E9236D0", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -111,6 +112,7 @@
 			id: "19FF2619DCFB1398"
 			rewards: [
 				{ id: "5D64F3C26DA08AB2", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "1F203AFF251CC91D", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -165,6 +167,7 @@
 			id: "53ECD8E37BF64623"
 			rewards: [
 				{ id: "16DB4990FAF26102", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "74B2A567CC76DFA0", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -232,6 +235,7 @@
 			id: "5F0D6580CBDDF780"
 			rewards: [
 				{ id: "53C586FAB06619B8", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "335FB128DBEB9A4B", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -248,6 +252,7 @@
 			rewards: [
 				{ count: 16, id: "751285924C818574", item: { count: 1, id: "ad_astra:cheese" }, type: "item" }
 				{ id: "551C47D2BFACDD73", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "5361DCD4D2325EEE", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ biome: "ad_astra:glacio_ice_peaks", id: "518BF156681C0FA4", type: "biome" }
@@ -328,6 +333,7 @@
 			id: "187515647C44CF4E"
 			rewards: [
 				{ id: "190DEC545DF536A3", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "5F187B17699F1065", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -344,6 +350,7 @@
 			rewards: [
 				{ count: 4, id: "3D3CC570016B31A5", item: { count: 1, id: "ironstar:skysteel_ingot" }, type: "item" }
 				{ id: "349BC22E766C95B0", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "77F14A2C4C86F386", table_id: 8500787180621543156L, type: "loot" }
 			]
 			shape: "hexagon"
 			size: 1.3d

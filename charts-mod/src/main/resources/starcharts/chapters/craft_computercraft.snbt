@@ -137,6 +137,7 @@
 			id: "361D989B542D7C8B"
 			rewards: [
 				{ id: "1132540155132692", type: "xp", xp: 50 }
+				{ id: "5CA2844A2729856E", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -176,6 +177,7 @@
 			id: "54CCE0D40BC4CCBB"
 			rewards: [
 				{ id: "5A05D8B1037E9C96", type: "xp", xp: 50 }
+				{ id: "5CD91CBAA55E7239", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -191,6 +193,7 @@
 			rewards: [
 				{ count: 16, id: "556667FD53007FA5", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
 				{ id: "5439FEC20CB4D3E3", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "77142F6CA7F47F61", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1DB2F62D43B75422", item: { count: 1, id: "computercraft:turtle_advanced" }, type: "item" }
@@ -277,6 +280,7 @@
 			id: "3F22CB4B6839615F"
 			rewards: [
 				{ id: "3C21827DABBE5967", type: "xp", xp: 100 }
+				{ id: "7640F1A958B6A2B7", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -304,6 +308,7 @@
 			id: "3C74481A4A70CA3B"
 			rewards: [
 				{ id: "7050093AFF27AFCA", type: "xp", xp: 100 }
+				{ id: "3238682E10198922", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -331,6 +336,7 @@
 			id: "701C7952D8DAB797"
 			rewards: [
 				{ id: "354E0A950C76E3A4", type: "xp", xp: 100 }
+				{ id: "11FD70B03744AF98", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -358,6 +364,7 @@
 			rewards: [
 				{ count: 1, id: "78D7F3FCAE816308", item: { count: 1, id: "advancedperipherals:peripheral_casing" }, type: "item" }
 				{ id: "3A3B999E28173E51", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "34119BB95C08735C", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "50ABACE178B91B7C", item: { count: 1, id: "advancedperipherals:smart_glasses" }, type: "item" }

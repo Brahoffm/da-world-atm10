@@ -129,6 +129,7 @@
 			id: "354109C3F1F4188F"
 			rewards: [
 				{ id: "509353E25EBBBCD8", type: "xp", xp: 50 }
+				{ id: "716B208E1857485B", table_id: 5910594087098328061L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -144,6 +145,8 @@
 			rewards: [
 				{ count: 32, id: "1971E3C14660521E", item: { count: 1, id: "mysticalagriculture:inferium_essence" }, type: "item" }
 				{ id: "3C30CDE8AAE1FB26", type: "xp", xp: 50 }
+				{ id: "19677E0E6BDB2B95", table_id: 5910594087098328061L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1DD14D1577EA2326", table_id: 2218454827009995198L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -223,6 +226,7 @@
 			rewards: [
 				{ count: 16, id: "7FE86561E4D8FFC6", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, type: "item" }
 				{ id: "703F456F9DAD7156", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "38E4AF2C20274C77", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "53E86D5E2FF48491", item: { count: 1, id: "mysticalagriculture:prudentium_watering_can" }, type: "item" }
@@ -300,6 +304,7 @@
 			rewards: [
 				{ count: 16, id: "7FA536725C54E1DB", item: { count: 1, id: "mysticalagriculture:tertium_essence" }, type: "item" }
 				{ id: "77E226BAC9FEB194", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "591AADD26F05B133", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5E49C547C68062A2", item: { count: 1, id: "mysticalagriculture:tertium_watering_can" }, type: "item" }
@@ -377,6 +382,7 @@
 			rewards: [
 				{ count: 16, id: "34F64BD576B090A1", item: { count: 1, id: "mysticalagriculture:imperium_essence" }, type: "item" }
 				{ id: "71889F3087C725D8", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "18E1CAF6009F2F06", table_id: 3600272710726301718L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7B649200A2D6A107", item: { count: 1, id: "mysticalagriculture:imperium_watering_can" }, type: "item" }
@@ -389,6 +395,7 @@
 			id: "3431139B23F25013"
 			rewards: [
 				{ id: "74D70C86F5DDACAA", type: "xp", xp: 1000 }
+				{ id: "15D76009F066897F", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -454,6 +461,7 @@
 			rewards: [
 				{ count: 16, id: "7E5F27594A7BBD15", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, type: "item" }
 				{ id: "172811CC3193FA6A", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "36058061DF4BEE35", table_id: 3600272710726301718L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3E35E35381A7DCDC", item: { count: 1, id: "mysticalagriculture:supremium_watering_can" }, type: "item" }
@@ -480,6 +488,7 @@
 			id: "7A673DCB997651D5"
 			rewards: [
 				{ id: "5DC00D60D0982338", type: "xp", xp: 100 }
+				{ id: "713D8E5650A877BB", table_id: 5910594087098328061L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -532,6 +541,8 @@
 			rewards: [
 				{ count: 4, id: "19F22A3557371FE3", item: { count: 1, id: "mysticalagriculture:prosperity_seed_base" }, type: "item" }
 				{ id: "139489EA59FC176C", type: "xp", xp: 100 }
+				{ id: "106860DEB3B90D3B", table_id: 5910594087098328061L, type: "random" }
+				{ exclude_from_claim_all: true, id: "530236B0E582F6B6", table_id: 2218454827009995198L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -572,6 +583,7 @@
 			id: "304E16106783FBEA"
 			rewards: [
 				{ id: "71C93DFC455C408E", type: "xp", xp: 100 }
+				{ id: "5E47830798B860DD", table_id: 5910594087098328061L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -647,6 +659,7 @@
 			rewards: [
 				{ count: 16, id: "1B2B2107AAB8D0CA", item: { count: 1, id: "mysticalagriculture:soulium_dust" }, type: "item" }
 				{ id: "1E40AF689B6A4793", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "12A49E5CA0DDE5F1", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "372D239DA6B7360A", item: { count: 1, id: "mysticalagriculture:blank_skull" }, type: "item" }
@@ -697,6 +710,7 @@
 			id: "7BAD9C96A5F3566E"
 			rewards: [
 				{ id: "13149517B77872B0", type: "xp", xp: 1000 }
+				{ id: "12F5B634401072AA", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -725,6 +739,8 @@
 			rewards: [
 				{ count: 16, id: "7B8387B678F080D7", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, type: "item" }
 				{ id: "1955EBE4A7DA5DA9", type: "xp", xp: 1000 }
+				{ id: "7A524D0E4AAA5216", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "74113A10DAC7F962", table_id: 3600272710726301718L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -766,6 +782,7 @@
 			id: "57E56C031E6DA43F"
 			rewards: [
 				{ id: "51CE79CE8A0D4FB0", type: "xp", xp: 100 }
+				{ id: "52313A5EBF034869", table_id: 5910594087098328061L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -829,6 +846,7 @@
 			id: "7C6EB283133D596C"
 			rewards: [
 				{ id: "10E83E048F22A8E3", type: "xp", xp: 100 }
+				{ id: "19CED0EA88AB40E7", table_id: 5910594087098328061L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -844,6 +862,7 @@
 			rewards: [
 				{ count: 2, id: "36220C7FE39107B0", item: { count: 1, id: "mysticalagriculture:unattuned_augment" }, type: "item" }
 				{ id: "1FE8E88D71ED437D", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3FB3B365638DED5E", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "114CB6D7AF64A7DA", item: { count: 1, id: "mysticalagriculture:watering_can" }, type: "item" }
@@ -907,6 +926,7 @@
 			rewards: [
 				{ count: 8, id: "3593673B1AC4FE9E", item: { count: 1, id: "mysticalagriculture:inferium_essence" }, type: "item" }
 				{ id: "3CB8347B244DD8BB", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1E53824B91276D96", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "790678F77DC454F9", item: { count: 1, id: "mysticalagriculture:deepslate_seeds" }, type: "item" }
@@ -1126,6 +1146,7 @@
 			rewards: [
 				{ count: 8, id: "1284E5A3D102B50C", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, type: "item" }
 				{ id: "152E6A2BC5AE7350", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1D5ACB0EEA266E50", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3E15D97C858328E1", item: { count: 1, id: "mysticalagriculture:unexplored_wood_seeds" }, type: "item" }
@@ -1477,6 +1498,7 @@
 			rewards: [
 				{ count: 8, id: "7258EA084D459597", item: { count: 1, id: "mysticalagriculture:tertium_essence" }, type: "item" }
 				{ id: "389526E92CF91C91", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "5E5EC0550CC89F4D", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "540A65EC55ABE8C8", item: { count: 1, id: "mysticalagriculture:xychorium_gem_seeds" }, type: "item" }
@@ -1840,6 +1862,7 @@
 			rewards: [
 				{ count: 8, id: "15A7109A00DEF1B2", item: { count: 1, id: "mysticalagriculture:imperium_essence" }, type: "item" }
 				{ id: "1500C17AB19E52EB", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "1F0E809C88DCA8FB", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "76E3912824632B4B", item: { count: 1, id: "mysticalagriculture:blazing_crystal_seeds" }, type: "item" }
@@ -2047,6 +2070,7 @@
 			rewards: [
 				{ count: 8, id: "74FEA4064E59FAAB", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, type: "item" }
 				{ id: "32DC76E6EEC0EDF0", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "7B80F47671A33015", table_id: 3600272710726301718L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3BDA4120C35E983D", item: { count: 1, id: "mysticalagriculture:entro_seeds" }, type: "item" }
@@ -2290,6 +2314,7 @@
 			rewards: [
 				{ count: 16, id: "10D15A2A7639398C", item: { count: 1, id: "mysticalagriculture:soulium_dust" }, type: "item" }
 				{ id: "31BD75CF35559720", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "147C58D9267CF103", table_id: 4504011422952814856L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1B49EB0AE69A5926", item: { count: 1, id: "mysticalagriculture:wither_skeleton_seeds" }, type: "item" }
@@ -2370,6 +2395,7 @@
 			id: "59D446BCF8724A45"
 			rewards: [
 				{ id: "153EC681672A2689", type: "xp", xp: 100 }
+				{ id: "1F5029329D058334", table_id: 5910594087098328061L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -2399,6 +2425,7 @@
 			rewards: [
 				{ count: 8, id: "53402ADAB11E4754", item: { count: 1, id: "mysticalagriculture:prosperity_shard" }, type: "item" }
 				{ id: "17747C0F3F760870", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "165B756327FAEB12", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "77B4F852A473824A", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:inferium_staff)item(mysticalagriculture:prudentium_staff)item(mysticalagriculture:tertium_staff)item(mysticalagriculture:imperium_staff)item(mysticalagriculture:supremium_staff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

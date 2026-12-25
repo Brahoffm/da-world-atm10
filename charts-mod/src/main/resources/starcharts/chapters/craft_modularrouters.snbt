@@ -79,6 +79,7 @@
 			id: "7AC4C330AD184346"
 			rewards: [
 				{ id: "5C89B6F8A39B0554", type: "xp", xp: 50 }
+				{ id: "145E4EE7328A5B9B", table_id: 8428174600575728257L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -134,6 +135,7 @@
 			rewards: [
 				{ count: 4, id: "1133470C683AEA58", item: { count: 1, id: "modularrouters:blank_module" }, type: "item" }
 				{ id: "579318AE44F35D38", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "1D30534D02FCE2AD", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "304AF08136D08AC8", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:bulk_item_filter)item(modularrouters:mod_filter)item(modularrouters:tag_filter)item(modularrouters:regex_filter)item(modularrouters:inspection_filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -198,6 +200,7 @@
 			id: "3E12EF6C08A0C049"
 			rewards: [
 				{ id: "57CC58D529CC0C8A", type: "xp", xp: 50 }
+				{ id: "520F42DA1D0DA0DB", table_id: 8428174600575728257L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -240,6 +243,7 @@
 			rewards: [
 				{ count: 1, id: "11267960E46A1ED0", item: { count: 1, id: "pipez:basic_upgrade" }, type: "item" }
 				{ id: "52B7C633F74E7978", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "598370CC5631D525", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3D125A75B4172203", item: { components: { "ftbfiltersystem:filter": "or(item(moderndynamics:lv_cable)item(moderndynamics:mv_cable)item(moderndynamics:hv_cable))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -278,6 +282,7 @@
 			id: "3ACB306F322FB5B8"
 			rewards: [
 				{ id: "12FA2F8A00FD3E19", type: "xp", xp: 100 }
+				{ id: "5C0D4768DA1446B3", table_id: 8428174600575728257L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -344,6 +349,7 @@
 			rewards: [
 				{ count: 4, id: "38939DC481C224F6", item: { count: 1, id: "laserio:logic_chip" }, type: "item" }
 				{ id: "573987C18432DD21", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7C212580123A04FE", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "326CD09A047CCF90", item: { components: { "ftbfiltersystem:filter": "or(item(laserio:overclocker_card)item(laserio:overclocker_node))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -356,6 +362,7 @@
 			id: "7E24F433D84AAD8A"
 			rewards: [
 				{ id: "119C634C784CAF12", type: "xp", xp: 100 }
+				{ id: "7D349676B709D05F", table_id: 8428174600575728257L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -420,6 +427,7 @@
 			id: "7F3A84BB2D99C50B"
 			rewards: [
 				{ id: "11BF4374EF606860", type: "xp", xp: 100 }
+				{ id: "12942564A6B044E6", table_id: 8428174600575728257L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -522,6 +530,8 @@
 			rewards: [
 				{ count: 8, id: "3254FCB8AF3EDF45", item: { count: 1, id: "xnet:netcable_blue" }, type: "item" }
 				{ id: "7CFFDA6E922C5026", type: "xp", xp: 100 }
+				{ id: "3332DDB255A87610", table_id: 8428174600575728257L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7361F150DC537149", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -607,6 +617,7 @@
 			id: "7BBF0797B279D20B"
 			rewards: [
 				{ id: "17590E600A07EE61", type: "xp", xp: 100 }
+				{ id: "39C9F1DB4125E3B8", table_id: 8428174600575728257L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -622,6 +633,7 @@
 			rewards: [
 				{ count: 1, id: "52BCAB03D4118655", item: { count: 1, id: "pipez:wrench" }, type: "item" }
 				{ id: "3B132B259898FD88", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "53FE1E456ABEDADA", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5E28D337CCADA063", item: { count: 1, id: "pipez:filter_destination_tool" }, type: "item" }
@@ -634,6 +646,7 @@
 			id: "1AF030610238C795"
 			rewards: [
 				{ id: "3A461249D094A8A3", type: "xp", xp: 150 }
+				{ id: "7B3083233E684B45", table_id: 8428174600575728257L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -673,6 +686,7 @@
 			rewards: [
 				{ count: 4, id: "745E81DD34C3387D", item: { count: 1, id: "laserio:logic_chip" }, type: "item" }
 				{ id: "53D4175CA867E99D", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "5A09394D8482867A", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7BDD6FB12A54E972", item: { count: 1, id: "laserio:filter_nbt" }, type: "item" }

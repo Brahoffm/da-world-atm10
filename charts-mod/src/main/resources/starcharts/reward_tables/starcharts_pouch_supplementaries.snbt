@@ -1,0 +1,17 @@
+{
+	id: "11BE874614E8FE26"
+	loot_size: 1
+	order_index: 254
+	rewards: [
+		{ count: 64, id: "30748D30B5B16917", item: { count: 1, id: "minecraft:stone_bricks" }, weight: 10.0f }
+		{ count: 64, id: "5C2C204719B69030", item: { count: 1, id: "minecraft:oak_planks" }, weight: 10.0f }
+		{ count: 64, id: "5BBEAF6062434DD9", item: { count: 1, id: "minecraft:glass" }, weight: 10.0f }
+		{ count: 64, id: "14D0D5B2A5EC23C7", item: { count: 1, id: "minecraft:white_concrete" }, weight: 10.0f }
+		{ count: 16, id: "5457E707FE80C2CC", item: { count: 1, id: "minecraft:lantern" }, weight: 10.0f }
+		{ count: 32, id: "71D7185426C88718", item: { count: 1, id: "framedblocks:framed_cube" }, weight: 10.0f }
+		{ count: 16, id: "103E019720BC8ABC", item: { count: 1, id: "minecraft:sea_lantern" }, weight: 4.0f }
+		{ count: 32, id: "3823E3F1646A5045", item: { count: 1, id: "minecraft:quartz_block" }, weight: 4.0f }
+		{ count: 32, id: "1E8BD480186B1590", item: { count: 1, id: "minecraft:shroomlight" } }
+	]
+	use_title: true
+}

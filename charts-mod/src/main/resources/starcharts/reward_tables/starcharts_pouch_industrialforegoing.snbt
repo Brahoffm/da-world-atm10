@@ -1,0 +1,16 @@
+{
+	id: "399E1363FB0AAD80"
+	loot_size: 1
+	order_index: 212
+	rewards: [
+		{ count: 16, id: "1C7E3B078D798B1E", item: { count: 1, id: "industrialforegoing:plastic" }, weight: 10.0f }
+		{ count: 8, id: "5D054505AEFA94A0", item: { count: 1, id: "industrialforegoing:dryrubber" }, weight: 10.0f }
+		{ count: 16, id: "518038EE3909A726", item: { count: 1, id: "industrialforegoing:fertilizer" }, weight: 10.0f }
+		{ count: 8, id: "764E7E06BAE08FC0", item: { count: 1, id: "industrialforegoing:conveyor" }, weight: 10.0f }
+		{ count: 8, id: "712F2F2762151C1C", item: { count: 1, id: "minecraft:slime_ball" }, weight: 10.0f }
+		{ count: 1, id: "3058F0B6EFF94D11", item: { count: 1, id: "industrialforegoing:machine_frame_pity" }, weight: 4.0f }
+		{ count: 2, id: "10419F1E69087BC4", item: { count: 1, id: "industrialforegoing:pink_slime_ingot" }, weight: 4.0f }
+		{ count: 1, id: "7F034452F9CFEB55", item: { count: 1, id: "industrialforegoing:machine_frame_simple" } }
+	]
+	use_title: true
+}

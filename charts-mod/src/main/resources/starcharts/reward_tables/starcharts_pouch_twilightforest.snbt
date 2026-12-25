@@ -1,0 +1,16 @@
+{
+	id: "51A5E5AAF474F6A3"
+	loot_size: 1
+	order_index: 224
+	rewards: [
+		{ count: 4, id: "55957C8A00D7F8B0", item: { count: 1, id: "twilightforest:ironwood_ingot" }, weight: 10.0f }
+		{ count: 4, id: "154DB1D48B465759", item: { count: 1, id: "twilightforest:steeleaf_ingot" }, weight: 10.0f }
+		{ count: 16, id: "56AA013622EE3953", item: { count: 1, id: "twilightforest:torchberries" }, weight: 10.0f }
+		{ count: 2, id: "79E6A4D0E121BF5B", item: { count: 1, id: "twilightforest:naga_scale" }, weight: 10.0f }
+		{ count: 1, id: "3F8060FB91C73E9C", item: { count: 1, id: "twilightforest:charm_of_life_1" }, weight: 4.0f }
+		{ count: 1, id: "560A2615B21EE911", item: { count: 1, id: "twilightforest:charm_of_keeping_1" }, weight: 4.0f }
+		{ count: 9, id: "7A25150D0AA7F617", item: { count: 1, id: "twilightforest:armor_shard" }, weight: 4.0f }
+		{ count: 2, id: "78577CC5ED0B74B2", item: { count: 1, id: "twilightforest:carminite" } }
+	]
+	use_title: true
+}

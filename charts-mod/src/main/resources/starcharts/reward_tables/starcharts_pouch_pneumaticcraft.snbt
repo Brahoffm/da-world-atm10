@@ -1,0 +1,18 @@
+{
+	id: "52B3A9506C20505D"
+	loot_size: 1
+	order_index: 211
+	rewards: [
+		{ count: 32, id: "724A19DE05941557", item: { count: 1, id: "pneumaticcraft:reinforced_stone" }, weight: 10.0f }
+		{ count: 8, id: "5D7DEF3519BA42D0", item: { count: 1, id: "pneumaticcraft:pressure_tube" }, weight: 10.0f }
+		{ count: 8, id: "3BF402E6F25EA9CE", item: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }, weight: 10.0f }
+		{ count: 4, id: "36E56FF2C9582F44", item: { count: 1, id: "pneumaticcraft:plastic" }, weight: 10.0f }
+		{ count: 8, id: "3375AD5B722C73A9", item: { count: 1, id: "pneumaticcraft:pressure_chamber_wall" }, weight: 10.0f }
+		{ count: 4, id: "1068FBD898301741", item: { count: 1, id: "pneumaticcraft:heat_pipe" }, weight: 10.0f }
+		{ count: 4, id: "32870AF74658C5CC", item: { count: 1, id: "pneumaticcraft:capacitor" }, weight: 4.0f }
+		{ count: 4, id: "5699F49BB1B514B1", item: { count: 1, id: "pneumaticcraft:transistor" }, weight: 4.0f }
+		{ count: 2, id: "72D0ED054761B8A9", item: { count: 1, id: "pneumaticcraft:speed_upgrade" }, weight: 4.0f }
+		{ count: 2, id: "55CFD008AF942DBE", item: { count: 1, id: "pneumaticcraft:printed_circuit_board" } }
+	]
+	use_title: true
+}

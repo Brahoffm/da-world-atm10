@@ -15,6 +15,7 @@
 			rewards: [
 				{ count: 8, id: "7C0D6BDE7AD73965", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
 				{ id: "17FD2A869A3B94D2", type: "xp", xp: 10 }
+				{ id: "131926419AD90381", table_id: 6157656341584226561L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.6d
@@ -42,6 +43,7 @@
 			rewards: [
 				{ count: 8, id: "17F4EEF90FFD7672", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 				{ id: "1FEE2D8954C02157", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7A1DDA1CBC8ED16D", table_id: 4436195549521129445L, type: "choice" }
 			]
 			tasks: [
 				{ id: "38A719AEF6984FED", item: { count: 1, id: "startouched:rift_compass" }, type: "item" }
@@ -56,6 +58,8 @@
 			rewards: [
 				{ count: 2, id: "5FC60D100340C972", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "34FF5D45DBB6F037", type: "xp", xp: 500 }
+				{ id: "3371E9168847EF25", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "56CB932B2EFE0B5F", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -85,6 +89,8 @@
 			rewards: [
 				{ count: 4, id: "329761608ABEDC39", item: { count: 1, id: "starwrought:void_matter" }, type: "item" }
 				{ id: "191162353D9B3748", type: "xp", xp: 500 }
+				{ id: "39AABFB629550410", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "59BDCF7598A72847", table_id: 4436195549521129445L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -101,6 +107,7 @@
 			rewards: [
 				{ count: 2, id: "33CC2DBC8AF80280", item: { count: 1, id: "starwrought:void_crystal" }, type: "item" }
 				{ id: "3CF2FEBF27D4F770", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "752820E9060222B1", table_id: 6175258031088014277L, type: "choice" }
 			]
 			tasks: [
 				{ advancement: "startouched:three_stars", criterion: "", id: "1296930828EB3BC9", type: "advancement" }
@@ -127,6 +134,8 @@
 			rewards: [
 				{ count: 1, id: "5A689A05F52D5D8D", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 				{ id: "545BA9BD6A045A95", type: "xp", xp: 2000 }
+				{ id: "3A0DCB13DE4C0851", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3D0CCDCA0AA6F32D", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -143,6 +152,8 @@
 			rewards: [
 				{ count: 2, id: "773BD09376903A98", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }
 				{ id: "7B558F52969A5F23", type: "xp", xp: 5000 }
+				{ id: "11A2303E972DD68F", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5E46C8945517D2C9", table_id: 6175258031088014277L, type: "choice" }
 			]
 			shape: "gear"
 			size: 1.6d

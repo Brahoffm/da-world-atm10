@@ -1,0 +1,14 @@
+{
+	id: "1EC988E94A2E71BE"
+	loot_size: 1
+	order_index: 265
+	rewards: [
+		{ count: 64, id: "756AE0767EA08DD3", item: { count: 1, id: "minecraft:bone_meal" } }
+		{ count: 32, id: "7A7B39722555D57C", item: { count: 1, id: "mysticalagriculture:inferium_essence" } }
+		{ count: 16, id: "5EA8CA0DC1C863D2", item: { count: 1, id: "productivebees:honey_treat" } }
+		{ count: 8, id: "7197AAA7A70402C1", item: { count: 1, id: "farmersdelight:rich_soil" } }
+		{ count: 16, id: "558DA5DD52DB8875", item: { count: 1, id: "minecraft:golden_carrot" } }
+		{ count: 16, id: "1FF2ED5B61000691", item: { count: 1, id: "minecraft:hay_block" } }
+	]
+	use_title: true
+}

@@ -1,0 +1,14 @@
+{
+	id: "37EDA1002D75F74D"
+	loot_size: 1
+	order_index: 261
+	rewards: [
+		{ count: 4, id: "302E0C984E432677", item: { count: 1, id: "mekanism:elite_control_circuit" } }
+		{ count: 1, id: "5508C929BC54A49A", item: { count: 1, id: "ae2:item_storage_cell_16k" } }
+		{ count: 4, id: "30995D27E386610A", item: { count: 1, id: "powah:crystal_niotic" } }
+		{ count: 8, id: "162619495398975B", item: { count: 1, id: "mekanism:upgrade_speed" } }
+		{ count: 8, id: "55BE1796C19CCF1C", item: { count: 1, id: "oritech:superconductor" } }
+		{ count: 2, id: "7802304190E4A747", item: { count: 1, id: "minecraft:netherite_ingot" } }
+	]
+	use_title: true
+}

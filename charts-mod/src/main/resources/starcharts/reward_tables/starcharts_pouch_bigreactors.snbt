@@ -1,0 +1,15 @@
+{
+	id: "7743BC1189FDF2E6"
+	loot_size: 1
+	order_index: 232
+	rewards: [
+		{ count: 8, id: "3C9A51064A70322C", item: { count: 1, id: "bigreactors:graphite_ingot" }, weight: 10.0f }
+		{ count: 8, id: "14E809C8FFB5B4A8", item: { count: 1, id: "bigreactors:yellorium_ingot" }, weight: 10.0f }
+		{ count: 8, id: "5AAEC28989596940", item: { count: 1, id: "bigreactors:basic_reactorcasing" }, weight: 10.0f }
+		{ count: 4, id: "75D0D4827560E365", item: { count: 1, id: "bigreactors:basic_reactorglass" }, weight: 10.0f }
+		{ count: 4, id: "361CCCB02D381D0F", item: { count: 1, id: "bigreactors:cyanite_ingot" }, weight: 4.0f }
+		{ count: 2, id: "54DC68B98937F9A6", item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }, weight: 4.0f }
+		{ count: 2, id: "721FA8F94EE0DC6D", item: { count: 1, id: "bigreactors:blutonium_ingot" } }
+	]
+	use_title: true
+}

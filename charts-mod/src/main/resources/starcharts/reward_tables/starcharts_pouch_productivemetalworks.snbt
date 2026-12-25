@@ -1,0 +1,15 @@
+{
+	id: "3BD5A3251453B9FF"
+	loot_size: 1
+	order_index: 240
+	rewards: [
+		{ count: 16, id: "13BA515089BC995C", item: { count: 1, id: "productivemetalworks:fire_brick" }, weight: 10.0f }
+		{ count: 16, id: "35C1D9E6FEF450A8", item: { count: 1, id: "productivemetalworks:fire_clay" }, weight: 10.0f }
+		{ count: 16, id: "7D1DB3C7C92E0CA6", item: { count: 1, id: "minecraft:raw_iron" }, weight: 10.0f }
+		{ count: 16, id: "7DF1BB37B3983C46", item: { count: 1, id: "minecraft:raw_copper" }, weight: 10.0f }
+		{ count: 16, id: "143CCF6027A8D7AE", item: { count: 1, id: "minecraft:raw_gold" }, weight: 4.0f }
+		{ count: 1, id: "138D7B7FCE569E5E", item: { count: 1, id: "minecraft:lava_bucket" }, weight: 4.0f }
+		{ count: 1, id: "19E29B0FE4CE6FBB", item: { count: 1, id: "minecraft:netherite_scrap" } }
+	]
+	use_title: true
+}

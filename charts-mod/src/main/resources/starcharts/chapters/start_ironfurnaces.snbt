@@ -42,6 +42,7 @@
 			id: "1FEF1921050ECF51"
 			rewards: [
 				{ id: "56B291DF792D3A9B", type: "xp", xp: 50 }
+				{ id: "1FA91A7366465D11", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -80,6 +81,7 @@
 			id: "3AA448586964E3BF"
 			rewards: [
 				{ id: "767D0B0131010571", type: "xp", xp: 50 }
+				{ id: "74D871BF61134518", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -118,6 +120,7 @@
 			id: "76749F25160BB773"
 			rewards: [
 				{ id: "74EBA366C8EA88C7", type: "xp", xp: 50 }
+				{ id: "1A88B2837E93D75A", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -133,6 +136,8 @@
 			rewards: [
 				{ count: 32, id: "5A4865C6974D57D4", item: { count: 1, id: "minecraft:coal" }, type: "item" }
 				{ id: "134798569B846813", type: "xp", xp: 50 }
+				{ id: "540947CCD418F97E", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "775949B7643D4B4C", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -197,6 +202,7 @@
 			id: "7993629F1202E6CB"
 			rewards: [
 				{ id: "59E040C303FDE55E", type: "xp", xp: 50 }
+				{ id: "12E0A4E628EE54CD", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -212,6 +218,8 @@
 			rewards: [
 				{ count: 8, id: "5DB75EC37682320C", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }
 				{ id: "7A53D715B2D7A954", type: "xp", xp: 50 }
+				{ id: "1FCC0F4770FC9E1A", table_id: 5940684515031005590L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7E27B7B4DF88D547", table_id: 1899005719273695791L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -252,6 +260,7 @@
 			id: "1E54142553C58B46"
 			rewards: [
 				{ id: "7E63128711FD473A", type: "xp", xp: 100 }
+				{ id: "51C92522284A7548", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -278,6 +287,7 @@
 			id: "35FB86DD21A90131"
 			rewards: [
 				{ id: "1B583D3DFE26016A", type: "xp", xp: 100 }
+				{ id: "3417EDE703AF2A04", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -318,6 +328,7 @@
 			id: "76BF9A1EC989A4E2"
 			rewards: [
 				{ id: "5C2FBA8ACFD82276", type: "xp", xp: 150 }
+				{ id: "755B32C47CACE483", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -333,6 +344,7 @@
 			rewards: [
 				{ count: 2, id: "3032FE4CC28DE110", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }
 				{ id: "79E4F0D9B10FF7FE", type: "xp", xp: 150 }
+				{ exclude_from_claim_all: true, id: "32184777EB8BA50E", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "38C6F70042F2D237", item: { count: 1, id: "ironfurnaces:item_heater" }, type: "item" }
@@ -345,6 +357,7 @@
 			id: "76F7455CA5C5059B"
 			rewards: [
 				{ id: "3454F8E3FB3C4AF6", type: "xp", xp: 1000 }
+				{ id: "5D43DC6C5CA23BF5", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -359,6 +372,7 @@
 			id: "53E4873809CE295E"
 			rewards: [
 				{ id: "3DB7C42AEC060B78", type: "xp", xp: 1000 }
+				{ id: "7914754B24F2E68A", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -374,6 +388,8 @@
 			rewards: [
 				{ count: 1, id: "755CAE73FCE44486", item: { count: 1, id: "minecraft:diamond_block" }, type: "item" }
 				{ id: "3C4544522BAC84E1", type: "xp", xp: 1000 }
+				{ id: "1E271993AFF634B4", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7DC24C1B8265883F", table_id: 4030054263701239629L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

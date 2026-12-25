@@ -1,0 +1,18 @@
+{
+	id: "5E640480BCC8DD9A"
+	loot_size: 1
+	order_index: 210
+	rewards: [
+		{ count: 8, id: "14AA4D36C2F0DD06", item: { count: 1, id: "oritech:machine_plating_block" }, weight: 10.0f }
+		{ count: 8, id: "5785888B5ECAC437", item: { count: 1, id: "oritech:energy_pipe" }, weight: 10.0f }
+		{ count: 8, id: "5178366C88B2298E", item: { count: 1, id: "oritech:item_pipe" }, weight: 10.0f }
+		{ count: 4, id: "7A40D8CAB7674497", item: { count: 1, id: "oritech:plastic_sheet" }, weight: 10.0f }
+		{ count: 2, id: "7A22BB2DB3BEE62B", item: { count: 1, id: "oritech:magnetic_coil" }, weight: 10.0f }
+		{ count: 1, id: "1B3304E5859C245E", item: { count: 1, id: "oritech:motor" }, weight: 10.0f }
+		{ count: 2, id: "32D248A106639438", item: { count: 1, id: "oritech:machine_core_2" }, weight: 4.0f }
+		{ count: 4, id: "5A8CC3C624C4186F", item: { count: 1, id: "oritech:carbon_fibre_strands" }, weight: 4.0f }
+		{ count: 2, id: "79DE020625350DBF", item: { count: 1, id: "oritech:adamant_ingot" }, weight: 4.0f }
+		{ count: 1, id: "3F7E1CA832F9FCB4", item: { count: 1, id: "oritech:machine_speed_addon" } }
+	]
+	use_title: true
+}

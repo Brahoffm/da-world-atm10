@@ -167,6 +167,23 @@ def pictures(images, new):
     for n, (t, x, y, w, h) in enumerate(images): out += ['\t\t{', f'\t\t\theight: {float(h)}d', f'\t\t\tid: "{new("image" + str(n))}"', f'\t\t\timage: "{t}"', '\t\t\torder: -1', '\t\t\trotation: 0.0d', f'\t\t\twidth: {float(w)}d', f'\t\t\tx: {float(x)}d', f'\t\t\ty: {float(y)}d', '\t\t}']
     return out + ['\t]']
 
+import rewards
+TABLES = rewards.tables(); GIVEN = {}
+def write_tables():
+    """reward_tables/<name>.snbt, their titles in lang/, and tables.txt with a stamp for each"""
+    import hashlib, shutil
+    shutil.rmtree(OUT + 'reward_tables', ignore_errors=True); os.makedirs(OUT + 'reward_tables'); L = {}; index = []
+    used = [t for t in TABLES if any(t == u for _, u in GIVEN)]
+    for n, t in enumerate(used):
+        title, size, items = TABLES[t]; me = uid('daworld/reward/' + t); L[f'reward_table.{me}.title'] = '"' + title + '"'; c = ['{', f'\tid: "{me}"', f'\tloot_size: {size}', f'\torder_index: {200 + n}', '\trewards: [']
+        for i, count, weight in items:
+            what = f'{{ components: {{ "productivebees:bee_type": "{i[5:]}" }}, count: 1, id: "productivebees:configurable_honeycomb" }}' if i.startswith('comb ') else f'{{ count: 1, id: "{i}" }}'
+            c.append(f'\t\t{{ count: {count}, id: "{uid("daworld/reward/" + t + "/" + i)}", item: {what}{"" if weight == 1 else ", weight: " + str(float(weight)) + "f"} }}')
+        text = '\n'.join(c + ['\t]', '\tuse_title: true', '}']) + '\n'; open(f'{OUT}reward_tables/starcharts_{t}.snbt', 'w', encoding='utf-8', newline='\n').write(text); index.append(f'starcharts_{t} {hashlib.sha1((text + title).encode()).hexdigest()[:12]}')
+    open(OUT + 'lang/reward_tables.snbt', 'w', encoding='utf-8', newline='\n').write('\n'.join(['{'] + [f'\t{k}: {v}' for k, v in sorted(L.items())] + ['}']) + '\n')
+    open(OUT + 'tables.txt', 'w', encoding='utf-8', newline='\n').write('\n'.join(index) + '\n')
+    print('reward tables:', len(used), 'of', len(TABLES), {k: sum(v for (a, _), v in GIVEN.items() if a == k) for k in ('random', 'loot', 'choice')}, 'unused:', [t for t in TABLES if t not in used])
+
 def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images=()):
     base = base or mod; ids = set(); P = mod + '/'
     def item(i):
@@ -186,6 +203,9 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         c.append(f'\t\t\tid: "{u}"'); c.append('\t\t\trewards: [')
         for n, (i, count) in enumerate(gifts): c.append(f'\t\t\t\t{{ count: {count}, id: "{new(k + "/gift" + str(n))}", item: {stack(i)}, type: "item" }}')
         if xp: c.append(f'\t\t\t\t{{ id: "{new(k + "/xp")}", type: "xp", xp: {xp} }}')
+        for kind, t in rewards.place(mod, k, q):      # by chance or by choice; the table is in reward_tables/
+            assert t in TABLES, t; GIVEN[kind, t] = GIVEN.get((kind, t), 0) + 1
+            c.append(f'\t\t\t\t{{ {"exclude_from_claim_all: true, " if kind != "random" else ""}id: "{new(k + "/" + kind)}", table_id: {int(uid("daworld/reward/" + t), 16)}L, type: "{kind}" }}')
         c.append('\t\t\t]')
         if look: c.append(f'\t\t\tshape: "{"gear" if look in ("gear", "huge") else "hexagon"}"'); c.append(f'\t\t\tsize: {dict(gear=1.6, huge=3.0).get(look, 1.3)}d')
         c.append('\t\t\ttasks: [')
@@ -214,7 +234,7 @@ def main():
     import main_quests, mod_quests
     crafts = uid('daworld/group/crafts'); places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
     all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bDa World Inc."'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
-    assert len(set().union(*all)) == sum(map(len, all))
+    assert len(set().union(*all)) == sum(map(len, all)); write_tables()
     # which tabs there are, with a stamp that changes when a tab does, and our groups with their places
     import hashlib
     names = sorted(f[:-5] for f in os.listdir(OUT + 'chapters')); assert len(names) == len(all), 'an old tab lies about'

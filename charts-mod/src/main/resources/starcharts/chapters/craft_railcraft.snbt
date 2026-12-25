@@ -28,6 +28,7 @@
 			id: "512E0E7F272C7054"
 			rewards: [
 				{ id: "1233C2325961E6A2", type: "xp", xp: 50 }
+				{ id: "184E561FD7DD3B59", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -103,6 +104,7 @@
 			id: "1A662F62B0DDDEA5"
 			rewards: [
 				{ id: "3AF933D520EA85C7", type: "xp", xp: 50 }
+				{ id: "345ED32BA97EE2C4", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -193,6 +195,7 @@
 			rewards: [
 				{ count: 16, id: "1913E34C9ED43808", item: { count: 1, id: "railcraft:standard_rail" }, type: "item" }
 				{ id: "1195A974FCD400A3", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "700927818C61DF84", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7946F07431FF0ACE", item: { count: 1, id: "railcraft:iron_spike_maul" }, type: "item" }
@@ -231,6 +234,7 @@
 			id: "19F05585E3170361"
 			rewards: [
 				{ id: "538FD8DF586ABF49", type: "xp", xp: 100 }
+				{ id: "3FAB1B27E1E94A2F", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -269,6 +273,7 @@
 			id: "7E4363D2075BC684"
 			rewards: [
 				{ id: "7176744981D511AC", type: "xp", xp: 100 }
+				{ id: "3A7CBE5CE2BEEF6A", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -298,6 +303,7 @@
 			rewards: [
 				{ count: 8, id: "1E9F4DC737F15C32", item: { count: 1, id: "railcraft:coal_coke" }, type: "item" }
 				{ id: "1A1827DDE13F6915", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7B0A1263E0545089", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5C2625E6710AF3AF", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:iron_crowbar)item(railcraft:steel_crowbar)item(railcraft:diamond_crowbar))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -310,6 +316,7 @@
 			id: "3E6BB069A9EF50F8"
 			rewards: [
 				{ id: "572FD0B1C5923BC3", type: "xp", xp: 250 }
+				{ id: "336A97337563220C", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -361,6 +368,7 @@
 			id: "7E34B1082931E23D"
 			rewards: [
 				{ id: "17E0E8F17BD7CC01", type: "xp", xp: 250 }
+				{ id: "50896592A898A46B", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -399,6 +407,7 @@
 			id: "5B70E7EC392DF830"
 			rewards: [
 				{ id: "56915D0948868AA1", type: "xp", xp: 250 }
+				{ id: "35D0756815BFB06C", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -426,6 +435,7 @@
 			rewards: [
 				{ count: 32, id: "744BE7E406E1ADDA", item: { count: 1, id: "railcraft:standard_rail" }, type: "item" }
 				{ id: "36212263BFA61ACC", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "7AD1D1F2F494E3C0", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "714A0226E7C4F83D", item: { count: 1, id: "railcraft:overalls" }, type: "item" }
@@ -488,6 +498,7 @@
 			id: "7EC102151D7F684B"
 			rewards: [
 				{ id: "111D4DAF06D8AF0C", type: "xp", xp: 100 }
+				{ id: "5ED3FFCC82F70524", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -540,6 +551,7 @@
 			id: "106B70AC2418419C"
 			rewards: [
 				{ id: "3C1B5E3105408395", type: "xp", xp: 100 }
+				{ id: "78D4A648A1CA0BBB", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -581,6 +593,7 @@
 			rewards: [
 				{ count: 2, id: "35894C622D9ADA7E", item: { count: 1, id: "railcraft:signal_lamp" }, type: "item" }
 				{ id: "5341D6545CA418F3", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1233B28FAB4F23F9", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "16FAEFFB8A244531", item: { count: 1, id: "railcraft:cart_dispenser" }, type: "item" }
@@ -656,6 +669,7 @@
 			id: "58CE58A4F4CF8482"
 			rewards: [
 				{ id: "7CBBDBF4C1996B29", type: "xp", xp: 250 }
+				{ id: "5DF2C015EA47AE61", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -670,6 +684,7 @@
 			id: "306059B9478DABB6"
 			rewards: [
 				{ id: "334A3CD776D7BD16", type: "xp", xp: 250 }
+				{ id: "34DFA66907865700", table_id: 1233667464819737856L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -710,6 +725,7 @@
 			rewards: [
 				{ count: 16, id: "7F5C40E8A26A8749", item: { count: 1, id: "railcraft:coal_coke" }, type: "item" }
 				{ id: "1323BC7FE8B48EED", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "14C397447A248FFC", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1F2CBB9CCE890B09", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:world_spike)item(railcraft:personal_world_spike))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

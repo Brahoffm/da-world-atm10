@@ -1,0 +1,13 @@
+{
+	id: "55B2EC761B6113C5"
+	loot_size: 1
+	order_index: 275
+	rewards: [
+		{ count: 4, id: "74D28B2F000E9C6E", item: { count: 1, id: "starwrought:void_matter" } }
+		{ count: 2, id: "7749D861B6A8E488", item: { count: 1, id: "starwrought:void_crystal" } }
+		{ count: 8, id: "72B3CFD5A4231C49", item: { count: 1, id: "ironstar:abyssite" } }
+		{ count: 1, id: "706E1AD6B6E2BB60", item: { count: 1, id: "minecraft:nether_star" } }
+		{ count: 3, id: "1E9FCECC22B3C0E7", item: { count: 1, id: "minecraft:netherite_ingot" } }
+	]
+	use_title: true
+}

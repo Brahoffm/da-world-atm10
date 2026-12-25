@@ -41,6 +41,7 @@
 			id: "5B08C126465B2468"
 			rewards: [
 				{ id: "330CE943CA4DC9FC", type: "xp", xp: 100 }
+				{ id: "70B9F2E876448C4A", table_id: 5879143742616387184L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -120,6 +121,7 @@
 			rewards: [
 				{ count: 3, id: "36EDC45893A395AF", item: { count: 1, id: "iceandfire:manuscript" }, type: "item" }
 				{ id: "3D97EB4FED9C6BCE", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3F53E4EED89C92EE", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1957F7640C5785E9", item: { count: 1, id: "iceandfire:earplugs" }, type: "item" }
@@ -183,6 +185,7 @@
 			id: "188BEA5591A6E4FD"
 			rewards: [
 				{ id: "168FFB6CB04D795D", type: "xp", xp: 100 }
+				{ id: "52D06C5FFD12EEB8", table_id: 5879143742616387184L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -197,6 +200,7 @@
 			id: "1EB423BDACB66DCE"
 			rewards: [
 				{ id: "7EB2718F8FF0FF31", type: "xp", xp: 100 }
+				{ id: "1822016D73014C90", table_id: 5879143742616387184L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -235,6 +239,7 @@
 			id: "3EDC7C93EA0EFE70"
 			rewards: [
 				{ id: "13F6CF71BFF74E6C", type: "xp", xp: 100 }
+				{ id: "5D42DC70E8977CE9", table_id: 5879143742616387184L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -324,6 +329,7 @@
 			id: "3735380CAF69F233"
 			rewards: [
 				{ id: "1C2AF6E0C63C025D", type: "xp", xp: 100 }
+				{ id: "712A4BB6EA87357E", table_id: 5879143742616387184L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -352,6 +358,7 @@
 			rewards: [
 				{ count: 4, id: "52F5050D18EA7B51", item: { count: 1, id: "iceandfire:pixie_dust" }, type: "item" }
 				{ id: "5BF7AD7B9B450621", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "112757D99C13B142", table_id: 8801111515387386643L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7D0CB767881ECD6B", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:deathworm_egg)item(iceandfire:deathworm_egg_giant))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -364,6 +371,7 @@
 			id: "73E69A40E326E4AB"
 			rewards: [
 				{ id: "704552DF60E1BA0A", type: "xp", xp: 500 }
+				{ id: "7B1F03A284448D57", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -418,6 +426,7 @@
 			id: "364AD8C7867F256D"
 			rewards: [
 				{ id: "38DB946E503DD253", type: "xp", xp: 500 }
+				{ id: "37A3BB0861C7F7ED", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -495,6 +504,7 @@
 			rewards: [
 				{ count: 4, id: "13B8BA0829E32BDB", item: { count: 1, id: "iceandfire:dragonbone" }, type: "item" }
 				{ id: "3598196D084A3375", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "348C57928870CB76", table_id: 4256499062802430748L, type: "choice" }
 			]
 			tasks: [
 				{ id: "79A21C1ADE217E90", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:summoning_crystal_fire)item(iceandfire:summoning_crystal_ice)item(iceandfire:summoning_crystal_lightning))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -523,6 +533,7 @@
 			id: "34510CAE53FBE47A"
 			rewards: [
 				{ id: "7FE2B7AFF5BA05A9", type: "xp", xp: 1000 }
+				{ id: "582A3899C542B2D1", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -551,6 +562,7 @@
 			id: "3F4B89859C0F9259"
 			rewards: [
 				{ id: "574B5418C03597DA", type: "xp", xp: 1000 }
+				{ id: "383DE7B3D0A04316", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -593,6 +605,8 @@
 			rewards: [
 				{ count: 16, id: "5DA2EEFB34FF9052", item: { count: 1, id: "iceandfire:dragonbone" }, type: "item" }
 				{ id: "71E6AEC6BD66F565", type: "xp", xp: 1000 }
+				{ id: "335DBE50ED8CF860", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "7BB25FA9D64CE183", table_id: 4256499062802430748L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -633,6 +647,7 @@
 			id: "5D6E41B3BB00DD5D"
 			rewards: [
 				{ id: "17AD4EA69997076E", type: "xp", xp: 250 }
+				{ id: "18EB3CD065023905", table_id: 5879143742616387184L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -673,6 +688,7 @@
 			rewards: [
 				{ count: 2, id: "7646CDBC10F6BA74", item: { count: 1, id: "iceandfire:ectoplasm" }, type: "item" }
 				{ id: "77A955D6CA173A7E", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "76CACB8F96433356", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "5FB6FE71AF8B9615", item: { count: 1, id: "iceandfire:dread_key" }, type: "item" }

@@ -1,0 +1,14 @@
+{
+	id: "31F6BCF4915FB816"
+	loot_size: 1
+	order_index: 267
+	rewards: [
+		{ count: 32, id: "5CC178C11D70F441", item: { count: 1, id: "mysticalagriculture:tertium_essence" } }
+		{ count: 16, id: "501C6E96FBAD159A", item: { count: 1, id: "mysticalagriculture:imperium_essence" } }
+		{ count: 16, id: "7AEA2A45260DFA41", item: { components: { "productivebees:bee_type": "productivebees:diamond" }, count: 1, id: "productivebees:configurable_honeycomb" } }
+		{ count: 16, id: "3F9C28071E365A2A", item: { components: { "productivebees:bee_type": "productivebees:emerald" }, count: 1, id: "productivebees:configurable_honeycomb" } }
+		{ count: 1, id: "5D93875830BCEBFA", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
+		{ count: 6, id: "52D926DD8287F46E", item: { count: 1, id: "minecraft:netherite_scrap" } }
+	]
+	use_title: true
+}

@@ -29,6 +29,7 @@
 			id: "3585DE8C864F3FB6"
 			rewards: [
 				{ id: "52E23757471B8367", type: "xp", xp: 50 }
+				{ id: "183349D62A9FC177", table_id: 1660672005200215413L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -43,6 +44,7 @@
 			id: "348FF8EB7F33836C"
 			rewards: [
 				{ id: "7AD5D3F083BC73C1", type: "xp", xp: 50 }
+				{ id: "1CC5B85699A4DABD", table_id: 1660672005200215413L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -153,6 +155,7 @@
 			id: "5466F77BA0F4B884"
 			rewards: [
 				{ id: "7597E7A11D86AA94", type: "xp", xp: 50 }
+				{ id: "7A86288E5EB02209", table_id: 1660672005200215413L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -192,6 +195,7 @@
 			rewards: [
 				{ count: 16, id: "1F67D398DA7A3C09", item: { count: 1, id: "minecraft:bread" }, type: "item" }
 				{ id: "7D90557A8B656D60", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "33EF377AEE419B48", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "113FC1BA4DF228EB", item: { count: 1, id: "minecolonies:blockhutbaker" }, type: "item" }
@@ -218,6 +222,7 @@
 			id: "59A9058162DCE7B6"
 			rewards: [
 				{ id: "76E64687E7E01BA6", type: "xp", xp: 100 }
+				{ id: "3559BBAE12261910", table_id: 1660672005200215413L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -281,6 +286,7 @@
 			id: "525BBCBCCF29DA2C"
 			rewards: [
 				{ id: "588F6E33C198E30A", type: "xp", xp: 100 }
+				{ id: "5163A5DB8D519CC5", table_id: 1660672005200215413L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -359,6 +365,7 @@
 			id: "37873A7029198EC1"
 			rewards: [
 				{ id: "10B68E845AD8E427", type: "xp", xp: 100 }
+				{ id: "362FBFF260F9D373", table_id: 1660672005200215413L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -387,6 +394,7 @@
 			rewards: [
 				{ count: 16, id: "79D28B4E7FE44AEC", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }
 				{ id: "3087F4BF15D53709", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7987FBDE68BEF755", table_id: 1625716714181641501L, type: "choice" }
 			]
 			tasks: [
 				{ id: "31593BDA4C34F44E", item: { components: { "ftbfiltersystem:filter": "or(item(minecolonies:scroll_tp)item(minecolonies:scroll_area_tp)item(minecolonies:scroll_guard_help))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

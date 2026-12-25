@@ -41,6 +41,7 @@
 			id: "352EA9C49A544B48"
 			rewards: [
 				{ id: "7EB8F84A45CE393F", type: "xp", xp: 500 }
+				{ id: "1D8C647BD8C6C6BB", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -67,6 +68,7 @@
 			id: "3E7751482C4AA744"
 			rewards: [
 				{ id: "5E88EE8D74B1DF21", type: "xp", xp: 500 }
+				{ id: "530A767C6D9FF9D1", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -93,6 +95,7 @@
 			id: "72366907D9437128"
 			rewards: [
 				{ id: "314CE4CC4A788D2A", type: "xp", xp: 500 }
+				{ id: "742BC1CF40EAE326", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -119,6 +122,7 @@
 			id: "32A38ABC973DA5AD"
 			rewards: [
 				{ id: "3732E9C7F2D09CA0", type: "xp", xp: 500 }
+				{ id: "7FDCB30C9C59372B", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -145,6 +149,7 @@
 			id: "5B3EB4D9208C3AF4"
 			rewards: [
 				{ id: "1B509EAFACC8E9AF", type: "xp", xp: 500 }
+				{ id: "57893E8015278B74", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -171,6 +176,7 @@
 			id: "5D29E4AB7D946282"
 			rewards: [
 				{ id: "54BC9490B7FB7F0C", type: "xp", xp: 500 }
+				{ id: "5EEE557B2914E91E", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -197,6 +203,7 @@
 			id: "77A61EFB13D6B86E"
 			rewards: [
 				{ id: "72F930789ED5839D", type: "xp", xp: 500 }
+				{ id: "7870493B2570AA63", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -224,6 +231,8 @@
 			rewards: [
 				{ count: 4, id: "75D610B5B23AC755", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "394FDCD88232D6D5", type: "xp", xp: 500 }
+				{ id: "16F7E698A15E997E", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3A8F64C15BCED9A8", table_id: 4256499062802430748L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -238,6 +247,7 @@
 			id: "502FB5ED0561FE67"
 			rewards: [
 				{ id: "5B265C089DCC4E3A", type: "xp", xp: 500 }
+				{ id: "32E9515DD89E0C5B", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -265,6 +275,7 @@
 			id: "352CB79BBF4D5ED4"
 			rewards: [
 				{ id: "7A072B1ECE1CAC74", type: "xp", xp: 500 }
+				{ id: "3D95F4E97E038540", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -292,6 +303,7 @@
 			id: "7838BC1E4B4CC780"
 			rewards: [
 				{ id: "595DF9EC4E3EABCC", type: "xp", xp: 500 }
+				{ id: "76AA88B1D87CB543", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -355,6 +367,7 @@
 			rewards: [
 				{ count: 1, id: "1FA97CDF45C4C4F6", item: { count: 1, id: "cataclysm:burning_ashes" }, type: "item" }
 				{ id: "75A36FF84BB3498F", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "3DBF82E17F89AEE4", table_id: 4256499062802430748L, type: "choice" }
 			]
 			tasks: [
 				{ id: "79C4A0F02BF35091", item: { count: 1, id: "cataclysm:cursed_bow" }, type: "item" }
@@ -367,6 +380,7 @@
 			id: "5496CBA067F05486"
 			rewards: [
 				{ id: "7FFF7FA115BE669F", type: "xp", xp: 500 }
+				{ id: "7706B84907B27D71", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -429,6 +443,7 @@
 			id: "7A3C1CE3B1ACFF0D"
 			rewards: [
 				{ id: "5E208D072CCE9C88", type: "xp", xp: 500 }
+				{ id: "1BE8F47BF4C75271", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -456,6 +471,7 @@
 			rewards: [
 				{ count: 8, id: "37FD12932162469B", item: { count: 1, id: "cataclysm:void_scatter_arrow" }, type: "item" }
 				{ id: "7CA332AFD88E3AE5", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "11D5AE68A12C8F2F", table_id: 4256499062802430748L, type: "choice" }
 			]
 			tasks: [
 				{ id: "11AA739C66B45C50", item: { count: 1, id: "cataclysm:gauntlet_of_maelstrom" }, type: "item" }
@@ -532,6 +548,7 @@
 			id: "51B81C26D293F90F"
 			rewards: [
 				{ id: "15651B24D7B5A0F9", type: "xp", xp: 250 }
+				{ id: "786CA4C27C6DEC5D", table_id: 6136414267351957955L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -596,6 +613,7 @@
 			rewards: [
 				{ count: 4, id: "744DF32FF85D6120", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
 				{ id: "792B26F2FD18F6BC", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "702C83FF8CBD8390", table_id: 3514885882892861150L, type: "choice" }
 			]
 			tasks: [
 				{ id: "19C159C47EAC82BB", item: { count: 1, id: "cataclysm:necklace_of_the_desert" }, type: "item" }

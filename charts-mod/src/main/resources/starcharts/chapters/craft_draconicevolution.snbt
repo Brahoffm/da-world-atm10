@@ -53,6 +53,7 @@
 			id: "5CD3EA9364225E1C"
 			rewards: [
 				{ id: "33EED0380F83B848", type: "xp", xp: 250 }
+				{ id: "3289F84D2079DAEB", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -79,6 +80,7 @@
 			id: "5A7FA93AB44296F0"
 			rewards: [
 				{ id: "77AF9F632ED42E6C", type: "xp", xp: 250 }
+				{ id: "14F1322DE8644415", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -105,6 +107,7 @@
 			id: "386A9FE5F46303D5"
 			rewards: [
 				{ id: "3E150C06B9462097", type: "xp", xp: 250 }
+				{ id: "1418241CDE0B634F", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -119,6 +122,7 @@
 			id: "79BDA903E8009709"
 			rewards: [
 				{ id: "3DA413D14BF11572", type: "xp", xp: 250 }
+				{ id: "176DFBFE536E1DB8", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -158,6 +162,7 @@
 			id: "125747D572859411"
 			rewards: [
 				{ id: "7635F4ACEEE0C5D2", type: "xp", xp: 250 }
+				{ id: "768528A5E05C91A6", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -172,6 +177,7 @@
 			id: "5A956DD3BD405EA1"
 			rewards: [
 				{ id: "34EFAE3E5E95C29B", type: "xp", xp: 250 }
+				{ id: "1A4CBEF7E83AFA76", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -187,6 +193,7 @@
 			rewards: [
 				{ count: 8, id: "5401DCA6D723310D", item: { count: 1, id: "draconicevolution:draconium_ingot" }, type: "item" }
 				{ id: "1EA99ECAC4FD3F8F", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "39087F4BF1744B63", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ count: 4L, id: "712E522B0E7DDD14", item: { count: 1, id: "draconicevolution:chaotic_crafting_injector" }, type: "item" }
@@ -226,6 +233,7 @@
 			id: "722581998C3B7640"
 			rewards: [
 				{ id: "1255A0A7846292A3", type: "xp", xp: 500 }
+				{ id: "190D34BA7110FF14", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -253,6 +261,7 @@
 			id: "35B040D85C974D81"
 			rewards: [
 				{ id: "1A4952C96EB2D3E8", type: "xp", xp: 500 }
+				{ id: "7B9FCB69E514EEFB", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -267,6 +276,7 @@
 			id: "5D7B5131BBC8B6D3"
 			rewards: [
 				{ id: "1BE98C0AE56294A1", type: "xp", xp: 500 }
+				{ id: "70953AE1A1689794", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -294,6 +304,7 @@
 			id: "18BE5A52911AEF27"
 			rewards: [
 				{ id: "1028A9C6C54CC755", type: "xp", xp: 500 }
+				{ id: "1A32E1619C2B3384", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -308,6 +319,7 @@
 			id: "3F4D73F7945FACD3"
 			rewards: [
 				{ id: "7FD406BF3B9EC42B", type: "xp", xp: 500 }
+				{ id: "5288D58C59328D50", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -323,6 +335,7 @@
 			rewards: [
 				{ count: 1, id: "1F256683A683938B", item: { count: 1, id: "draconicevolution:item_draconium_energy" }, type: "item" }
 				{ id: "7855FBFDF6C0AD8C", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "528D33566F233088", table_id: 4030054263701239629L, type: "choice" }
 			]
 			tasks: [
 				{ id: "309597654CF39455", item: { count: 1, id: "draconicevolution:chaotic_capacitor" }, type: "item" }
@@ -335,6 +348,7 @@
 			id: "15044AA8E276D714"
 			rewards: [
 				{ id: "1702507DB49A36F2", type: "xp", xp: 500 }
+				{ id: "548F00D7F09D7D94", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -460,6 +474,7 @@
 			id: "12CE6816DFF4755B"
 			rewards: [
 				{ id: "39D6E94467AFEDEF", type: "xp", xp: 500 }
+				{ id: "3A6D0453CD4D07ED", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -487,6 +502,8 @@
 			rewards: [
 				{ count: 16, id: "12C12B732D55A4DB", item: { count: 1, id: "draconicevolution:draconium_ingot" }, type: "item" }
 				{ id: "526E9DBADCDA968D", type: "xp", xp: 500 }
+				{ id: "5615B277D92D2950", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1095C0C61EDC0743", table_id: 4030054263701239629L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -515,6 +532,7 @@
 			id: "38160CB4DCBB2895"
 			rewards: [
 				{ id: "7B1FFF817318D262", type: "xp", xp: 100 }
+				{ id: "1DD05F8A88D46F26", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -554,6 +572,7 @@
 			id: "54231B77AC2AF565"
 			rewards: [
 				{ id: "369FF4EFE08205DB", type: "xp", xp: 100 }
+				{ id: "7B93F52101FA9341", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -604,6 +623,7 @@
 			id: "50099C9B82428325"
 			rewards: [
 				{ id: "5589E2573BF0D88A", type: "xp", xp: 100 }
+				{ id: "3A256BB1E84EC0FF", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -630,6 +650,7 @@
 			id: "3A6233D14D075B90"
 			rewards: [
 				{ id: "53934963D5D7CF56", type: "xp", xp: 100 }
+				{ id: "5CC35D9EADBBF91C", table_id: 5802917912552881722L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -705,6 +726,7 @@
 			rewards: [
 				{ count: 16, id: "73B63D34536DA03F", item: { count: 1, id: "draconicevolution:draconium_dust" }, type: "item" }
 				{ id: "55B325527771863D", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "3F4310F1B9206397", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3802AE96D614BC6C", item: { count: 1, id: "draconicevolution:energy_transfuser" }, type: "item" }
@@ -780,6 +802,7 @@
 			rewards: [
 				{ count: 16, id: "3023C629FE0D465C", item: { count: 1, id: "draconicevolution:draconium_dust" }, type: "item" }
 				{ id: "3EA05813ACBCCEB7", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "575BDE761F13ADAA", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "58B71CAD6FC9DBFA", item: { count: 1, id: "draconicevolution:item_draconium_auto_feed" }, type: "item" }
@@ -1095,6 +1118,7 @@
 			rewards: [
 				{ count: 16, id: "51773C209AD0DB9A", item: { count: 1, id: "draconicevolution:draconium_dust" }, type: "item" }
 				{ id: "308F42B9D165B4B1", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "18F6BB536DBE62C7", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "79B3FC1C1F3FE1E6", item: { count: 1, id: "draconicevolution:item_wyvern_proj_damage" }, type: "item" }
@@ -1350,6 +1374,7 @@
 			rewards: [
 				{ count: 16, id: "15A6970B40E14FDD", item: { count: 1, id: "draconicevolution:draconium_dust" }, type: "item" }
 				{ id: "569AEDA2E00D6C2B", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "7BAC5C09F817FAE0", table_id: 4030054263701239629L, type: "choice" }
 			]
 			tasks: [
 				{ id: "1B672431A1D6FDF3", item: { count: 1, id: "draconicevolution:item_draconic_proj_anti_immune" }, type: "item" }
@@ -1569,6 +1594,7 @@
 			rewards: [
 				{ count: 16, id: "76BFB86DDEE80395", item: { count: 1, id: "draconicevolution:draconium_dust" }, type: "item" }
 				{ id: "51183E3A646BA144", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "31442E06FA3C92DC", table_id: 4030054263701239629L, type: "choice" }
 			]
 			tasks: [
 				{ id: "764E47D42BF403AF", item: { count: 1, id: "draconicevolution:item_chaotic_proj_damage" }, type: "item" }
@@ -1607,6 +1633,7 @@
 			id: "7AA93E88424F1228"
 			rewards: [
 				{ id: "7DB28D0C867060B9", type: "xp", xp: 500 }
+				{ id: "7093304E8C758530", table_id: 4146438410572293441L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -1646,6 +1673,7 @@
 			rewards: [
 				{ count: 8, id: "188F74EF1FB2CF5D", item: { count: 1, id: "draconicevolution:draconium_ingot" }, type: "item" }
 				{ id: "7580C5856219653A", type: "xp", xp: 500 }
+				{ exclude_from_claim_all: true, id: "14B276BA27ED3B22", table_id: 4030054263701239629L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3CE10C0CFEB132C2", item: { count: 1, id: "draconicevolution:generator" }, type: "item" }
@@ -1675,6 +1703,8 @@
 			rewards: [
 				{ count: 16, id: "378613ABA6B9A113", item: { count: 1, id: "draconicevolution:draconium_ingot" }, type: "item" }
 				{ id: "719F5983FF757419", type: "xp", xp: 1000 }
+				{ id: "78458C03B7F1221A", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "718AA8B377E46F93", table_id: 4030054263701239629L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

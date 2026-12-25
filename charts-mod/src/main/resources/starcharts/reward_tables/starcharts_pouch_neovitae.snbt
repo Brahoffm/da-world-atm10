@@ -1,0 +1,14 @@
+{
+	id: "3C5FB575337D5718"
+	loot_size: 1
+	order_index: 223
+	rewards: [
+		{ count: 4, id: "3C23903C2757320B", item: { count: 1, id: "neovitae:rune_blank" }, weight: 10.0f }
+		{ count: 4, id: "30BBC27ED69B4A32", item: { count: 1, id: "neovitae:tabula_rasa" }, weight: 10.0f }
+		{ count: 4, id: "54958828C79A15B3", item: { count: 1, id: "neovitae:ritual_stone" }, weight: 10.0f }
+		{ count: 8, id: "3F3E72F1C5284B37", item: { count: 1, id: "neovitae:throwing_dagger" }, weight: 10.0f }
+		{ count: 2, id: "7C2655F10577D753", item: { count: 1, id: "neovitae:tabula_robur" }, weight: 4.0f }
+		{ count: 1, id: "74B2495C340D91DC", item: { count: 1, id: "neovitae:ingot_hellforged" } }
+	]
+	use_title: true
+}

@@ -43,6 +43,7 @@
 			id: "5CC474E72BE002E9"
 			rewards: [
 				{ id: "3FB68780EED9375A", type: "xp", xp: 100 }
+				{ id: "3AD129D1295FD005", table_id: 1465777925465640324L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -146,6 +147,7 @@
 			id: "58E82F577FBDABE5"
 			rewards: [
 				{ id: "1D218D6046C2AB48", type: "xp", xp: 100 }
+				{ id: "39630C0DB8862195", table_id: 1465777925465640324L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -161,6 +163,7 @@
 			rewards: [
 				{ count: 1, id: "19E8B18DAD6BECA1", item: { count: 1, id: "ars_elemental:mark_of_mastery" }, type: "item" }
 				{ id: "567106B06FB36CDF", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "1B8321E9093CE820", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3E5DB4115A300CF3", item: { count: 1, id: "ars_elemental:spell_mirror" }, type: "item" }
@@ -188,6 +191,7 @@
 			id: "7E7B8AF548D4F451"
 			rewards: [
 				{ id: "1D0314447744AA17", type: "xp", xp: 100 }
+				{ id: "13436D124F7CA419", table_id: 1465777925465640324L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -265,6 +269,7 @@
 			id: "3CE8154E4A82DAF5"
 			rewards: [
 				{ id: "757FB96FDF05651F", type: "xp", xp: 100 }
+				{ id: "7F2A580F3CBE830D", table_id: 1465777925465640324L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -304,6 +309,7 @@
 			rewards: [
 				{ count: 16, id: "5AC48A08750472E8", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
 				{ id: "367FC50318A9A4A6", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "75580BED809C9A74", table_id: 1833479667379172234L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3211601E3E3ADC49", item: { count: 1, id: "ars_controle:remote" }, type: "item" }
@@ -330,6 +336,7 @@
 			id: "5E46E636EFF86F96"
 			rewards: [
 				{ id: "7A07A7E9D01054AA", type: "xp", xp: 100 }
+				{ id: "7117072FCF698353", table_id: 1465777925465640324L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -382,6 +389,7 @@
 			id: "5145D37991118687"
 			rewards: [
 				{ id: "13F2821E3C98E8FC", type: "xp", xp: 100 }
+				{ id: "780138459CC14E3A", table_id: 1465777925465640324L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -421,6 +429,8 @@
 			rewards: [
 				{ count: 16, id: "504BC2D529B37FD3", item: { count: 1, id: "ars_nouveau:source_gem" }, type: "item" }
 				{ id: "3381B7C966B20909", type: "xp", xp: 100 }
+				{ id: "150D8A272B290D87", table_id: 1465777925465640324L, type: "random" }
+				{ exclude_from_claim_all: true, id: "3CABA6169AABD63F", table_id: 1833479667379172234L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d

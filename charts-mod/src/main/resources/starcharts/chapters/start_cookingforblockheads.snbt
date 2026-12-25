@@ -42,6 +42,7 @@
 			id: "116DB6D66FD144E3"
 			rewards: [
 				{ id: "149FD223179E9B59", type: "xp", xp: 50 }
+				{ id: "50C9162922667734", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -96,6 +97,7 @@
 			id: "56BBE8A72C283DB7"
 			rewards: [
 				{ id: "72082C524D55ECAD", type: "xp", xp: 50 }
+				{ id: "58E9A5898ECFC256", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -111,6 +113,7 @@
 			rewards: [
 				{ count: 16, id: "7C9187CBD36B4BAF", item: { count: 1, id: "minecraft:apple" }, type: "item" }
 				{ id: "72A7A45715F4F393", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "11AE139E87617592", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "7947C05587E26562", item: { count: 1, id: "cookingforblockheads:no_filter_edition" }, type: "item" }
@@ -124,6 +127,7 @@
 			id: "1034D36BB29882A6"
 			rewards: [
 				{ id: "3F4D7E0F5D07CA0E", type: "xp", xp: 50 }
+				{ id: "7D56F4D59FE99E20", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -150,6 +154,7 @@
 			id: "3232552BEF7A0BCD"
 			rewards: [
 				{ id: "5EC4DB5AD212E06F", type: "xp", xp: 50 }
+				{ id: "396CD187F9A2B561", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -202,6 +207,7 @@
 			rewards: [
 				{ count: 1, id: "5B453F5AB51D8A6E", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }
 				{ id: "112A4ACE3F752697", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "58D2F43DDFDEE355", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3D3E0BEB31E63CA2", item: { count: 1, id: "cookingforblockheads:toaster" }, type: "item" }
@@ -214,6 +220,7 @@
 			id: "549CF5A5305DC8A6"
 			rewards: [
 				{ id: "70EEEE7EBF37630A", type: "xp", xp: 100 }
+				{ id: "3EB79F0163ADB7AC", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -267,6 +274,7 @@
 			rewards: [
 				{ count: 8, id: "5C5E51233FA70809", item: { count: 1, id: "minecraft:snow_block" }, type: "item" }
 				{ id: "12052C61B3B7D0DF", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "573939F3C38AF175", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "769A7FED0D51EDE2", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:black_kitchen_floor)item(cookingforblockheads:white_kitchen_floor)item(cookingforblockheads:gray_kitchen_floor)item(cookingforblockheads:brown_kitchen_floor)item(cookingforblockheads:red_kitchen_floor)item(cookingforblockheads:blue_kitchen_floor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
@@ -308,6 +316,7 @@
 			id: "10CBF8850DE28D28"
 			rewards: [
 				{ id: "5F1D05EBD1FE8933", type: "xp", xp: 50 }
+				{ id: "74A9BC33CCCCA4CB", table_id: 5940684515031005590L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -337,6 +346,7 @@
 			rewards: [
 				{ count: 32, id: "386B367460967A83", item: { count: 1, id: "minecraft:oak_planks" }, type: "item" }
 				{ id: "51503C6294882FFE", type: "xp", xp: 50 }
+				{ exclude_from_claim_all: true, id: "7A4ED3A60BE471A3", table_id: 2218454827009995198L, type: "choice" }
 			]
 			tasks: [
 				{ id: "3CA06ADC381CB155", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_cabinet_with_stone_bricks_countertop)item(storagedelight:spruce_cabinet_with_stone_bricks_countertop)item(storagedelight:birch_cabinet_with_stone_bricks_countertop)item(storagedelight:dark_oak_cabinet_with_stone_bricks_countertop)item(storagedelight:cherry_cabinet_with_stone_bricks_countertop)item(storagedelight:oak_cabinet_with_polished_andesite_countertop)item(storagedelight:spruce_cabinet_with_polished_andesite_countertop)item(storagedelight:birch_cabinet_with_polished_andesite_countertop)item(storagedelight:dark_oak_cabinet_with_polished_andesite_countertop)item(storagedelight:cherry_cabinet_with_polished_andesite_countertop))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }

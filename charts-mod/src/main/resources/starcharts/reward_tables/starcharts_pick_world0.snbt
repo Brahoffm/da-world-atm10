@@ -1,0 +1,14 @@
+{
+	id: "7A23D44AFF43DB13"
+	loot_size: 1
+	order_index: 268
+	rewards: [
+		{ count: 16, id: "11E83D2840154AAD", item: { count: 1, id: "minecraft:golden_carrot" } }
+		{ count: 64, id: "38548464136B1885", item: { count: 1, id: "minecraft:arrow" } }
+		{ count: 8, id: "37A3C9A0572D133B", item: { count: 1, id: "minecraft:ender_pearl" } }
+		{ count: 8, id: "722DB4CEDFF49A2D", item: { count: 1, id: "waystones:warp_dust" } }
+		{ count: 64, id: "749AF0A672D4CC1A", item: { count: 1, id: "minecraft:torch" } }
+		{ count: 32, id: "7C6AC0ECEE16A826", item: { count: 1, id: "minecraft:iron_ingot" } }
+	]
+	use_title: true
+}

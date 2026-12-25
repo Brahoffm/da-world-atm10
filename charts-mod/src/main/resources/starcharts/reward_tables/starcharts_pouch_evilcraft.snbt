@@ -1,0 +1,14 @@
+{
+	id: "77D7F85E3A8AC922"
+	loot_size: 1
+	order_index: 221
+	rewards: [
+		{ count: 4, id: "7F09B138331535A1", item: { count: 1, id: "evilcraft:dark_gem" }, weight: 10.0f }
+		{ count: 4, id: "31AF3D29820599E6", item: { count: 1, id: "evilcraft:hardened_blood_shard" }, weight: 10.0f }
+		{ count: 2, id: "3C221C5F75B7A0D8", item: { count: 1, id: "evilcraft:undead_sapling" }, weight: 10.0f }
+		{ count: 1, id: "5E4182F1F4B61C9F", item: { count: 1, id: "evilcraft:dark_power_gem" }, weight: 4.0f }
+		{ count: 1, id: "59E70CC0A71390CB", item: { count: 1, id: "evilcraft:blood_infusion_core" }, weight: 4.0f }
+		{ count: 1, id: "5ADFA321589A2CB1", item: { count: 1, id: "evilcraft:garmonbozia" } }
+	]
+	use_title: true
+}

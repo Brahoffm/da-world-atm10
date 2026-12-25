@@ -78,6 +78,7 @@
 			id: "390ADEC45D9129FC"
 			rewards: [
 				{ id: "72A1BB5146BB5080", type: "xp", xp: 100 }
+				{ id: "5916AF547D521660", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -129,6 +130,7 @@
 			id: "3D98445F75032B50"
 			rewards: [
 				{ id: "5D1E1CF97452A8CD", type: "xp", xp: 100 }
+				{ id: "54CB9D5A605DDA82", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -156,6 +158,7 @@
 			rewards: [
 				{ count: 8, id: "7AF6B12F1DC9A269", item: { count: 1, id: "bigreactors:yellorium_ingot" }, type: "item" }
 				{ id: "1F906C72D7B9D51F", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "7534A10941F5FAE4", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "359EA3D5A91E75B9", item: { count: 1, id: "bigreactors:basic_reactorchargingportfe" }, type: "item" }
@@ -266,6 +269,7 @@
 			id: "5FE96397CFEBEEC5"
 			rewards: [
 				{ id: "12C7F5CF55764D71", type: "xp", xp: 100 }
+				{ id: "5DDB304AEC3E6BBE", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -328,6 +332,7 @@
 			id: "3FD89B543A2B66B4"
 			rewards: [
 				{ id: "1FDA18E5416CC952", type: "xp", xp: 100 }
+				{ id: "34C8BD4D7507C89F", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -343,6 +348,7 @@
 			rewards: [
 				{ count: 8, id: "5C4074E457E68C3A", item: { count: 1, id: "bigreactors:cyanite_ingot" }, type: "item" }
 				{ id: "5560FFDE766ADA34", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "32C7FCA435C47A00", table_id: 1899005719273695791L, type: "choice" }
 			]
 			tasks: [
 				{ id: "74213CF8637E3B75", item: { count: 1, id: "bigreactors:ridiculite_ingot" }, type: "item" }
@@ -381,6 +387,7 @@
 			id: "536A016102EC312A"
 			rewards: [
 				{ id: "79D9884839B20CEF", type: "xp", xp: 250 }
+				{ id: "5F95B5E807A14DF2", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -432,6 +439,7 @@
 			id: "58C2CC2AFF09AA50"
 			rewards: [
 				{ id: "14DADCDD81F9089C", type: "xp", xp: 250 }
+				{ id: "7E02373A4E4903F2", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -472,6 +480,8 @@
 			rewards: [
 				{ count: 8, id: "3C0B368F877232E8", item: { count: 1, id: "bigreactors:reinforced_reactorcasing" }, type: "item" }
 				{ id: "721424BA3267C868", type: "xp", xp: 250 }
+				{ id: "7172CC7079C816A5", table_id: 8593919297468625638L, type: "random" }
+				{ exclude_from_claim_all: true, id: "327BCA3FAAA297C0", table_id: 4173163250325519945L, type: "choice" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -512,6 +522,7 @@
 			id: "7C531CD115D1A83A"
 			rewards: [
 				{ id: "78BC1B421F5BAE54", type: "xp", xp: 250 }
+				{ id: "13262E1771FAF8F3", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -576,6 +587,7 @@
 			id: "5B4125E49E443537"
 			rewards: [
 				{ id: "5F5F00040FDC8C65", type: "xp", xp: 250 }
+				{ id: "1D31CFB05F7A4D8D", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -602,6 +614,7 @@
 			id: "351E423008060835"
 			rewards: [
 				{ id: "75912172274ACFFE", type: "xp", xp: 250 }
+				{ id: "1D0D54016FB1FFC0", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -652,6 +665,7 @@
 			id: "5575AABECDDA8B3F"
 			rewards: [
 				{ id: "1E64E2B7F790E67A", type: "xp", xp: 250 }
+				{ id: "196265BF38D18BB4", table_id: 8593919297468625638L, type: "random" }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -668,6 +682,7 @@
 			rewards: [
 				{ count: 16, id: "1689C24433C2B324", item: { count: 1, id: "bigreactors:graphite_ingot" }, type: "item" }
 				{ id: "59DB22230F471ECA", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "1329BDAEC2E8D2CA", table_id: 4173163250325519945L, type: "choice" }
 			]
 			tasks: [
 				{ id: "71964B52BAC99D00", item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:energizerpowerport_fe)item(bigreactors:energizerpowerport_fe_active))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
