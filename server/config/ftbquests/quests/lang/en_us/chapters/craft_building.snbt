@@ -1,0 +1,160 @@
+{
+	chapter.59BCFF4FCD1EAFDE.title: "&aBuilding tips"
+	quest.100D3BCD765C0654.quest_desc: ["Multiblocks have their own. It looks good in an ordinary window, too."]
+	quest.100D3BCD765C0654.title: "Glass for machines"
+	quest.101CC94B187101A8.quest_desc: ["Changes how they join."]
+	quest.105AD7CC2CB2EED9.quest_desc: ["A garden without one is a field."]
+	quest.105AD7CC2CB2EED9.title: "A fence"
+	quest.11251BCE699DAEC5.quest_desc: ["Wood: planks, logs, crates, doors."]
+	quest.1144F1AF1A2729FB.quest_desc: ["Fifteen blocks at a click. Take it as soon as you can."]
+	quest.1144F1AF1A2729FB.title: "&aBy the hundred"
+	quest.115C8422134C0341.quest_desc: ["A smoking chimney. Hay under it makes the smoke go higher."]
+	quest.1193217F3D100AB1.quest_desc: ["Lanterns, chains, bars, redstone lamps."]
+	quest.11F8527205D75AFB.quest_desc: ["Plants, leaves, mushrooms, vines."]
+	quest.1318CAEA8D875E44.quest_desc: ["One to the left."]
+	quest.14611727D46DC8B9.quest_desc: ["Ars Nouveau's trees come in four colors."]
+	quest.14611727D46DC8B9.title: "Archwood"
+	quest.147230075C7136DB.quest_desc: ["Click a framed block with it, and it glows."]
+	quest.1510034F7D576BF7.quest_desc: ["Nothing is born where there is any light at all. So light for the look, and hide the rest."]
+	quest.1510034F7D576BF7.title: "&aLight"
+	quest.15BAF068219D8989.quest_desc: ["Like the megatorch, but for animals."]
+	quest.15DEC9D4D318D674.quest_desc: ["A little bone meal and it is a garden."]
+	quest.15DEC9D4D318D674.title: "Grass and flowers"
+	quest.1668974B879ACBE9.quest_desc: ["Trapdoors as shutters, buttons as knobs, walls as posts, a barrel as a crate. Look at what a block looks like, not at what it is called."]
+	quest.1668974B879ACBE9.title: "Small things"
+	quest.168A208BC727BC77.quest_desc: ["For all the plans."]
+	quest.168A208BC727BC77.title: "An office"
+	quest.16DF40EB62D9DC09.quest_desc: ["Dyenamics brings the ones between the sixteen. Wool, concrete, glass, beds and candles."]
+	quest.16DF40EB62D9DC09.title: "More colors"
+	quest.173E3BF805E0BBAB.quest_desc: ["The other way: choose two blocks, and get one timber frame, shingle or door out of both."]
+	quest.18100E6FC75DC624.quest_desc: ["Changed your mind about the wall? Swap it."]
+	quest.18320EA4FF35AC27.quest_desc: ["Machines, cables and pipes want space. Leave a floor of two or three blocks under the machine hall, and you will thank yourself later."]
+	quest.18320EA4FF35AC27.title: "Leave room"
+	quest.192D9BC05803C6BC.quest_desc: ["Lay the outline on the ground in wool or dirt and walk through it. Moving a line of dirt is cheap, moving a wall is not."]
+	quest.192D9BC05803C6BC.title: "Draw it small"
+	quest.197067629CBC2A7A.quest_desc: ["One large pane, no lines between."]
+	quest.197067629CBC2A7A.title: "&aGlass"
+	quest.1B5EBFB73F665463.quest_desc: ["For the path."]
+	quest.1B5EBFB73F665463.title: "Street lamps"
+	quest.1BE750E1636E5050.quest_desc: ["Furnish in groups: a couch, a table, a lamp. Not one thing along each wall."]
+	quest.1BE750E1636E5050.title: "&aInside"
+	quest.1C32306BD4D200B6.quest_desc: ["You see them. They see a wall."]
+	quest.1E55A09ED8F58A32.quest_desc: ["Puts light in every dark corner around it by itself."]
+	quest.1EB5847C368A3EC7.quest_desc: ["Steep for towers and cold lands, flat for warm ones. Let it hang over the wall by one block."]
+	quest.1EB5847C368A3EC7.title: "Which roof"
+	quest.1F8FE94C12E02973.quest_desc: ["All the shapes, in one table. Slopes, corners, half slabs, pillars, prisms."]
+	quest.31DA2ADE65DA0565.quest_desc: ["Looks for the biome you want. Many biomes, many trees."]
+	quest.31DA2ADE65DA0565.title: "&aNew woods"
+	quest.3438722B46B1529A.quest_desc: ["A fence that is green."]
+	quest.3438722B46B1529A.title: "A hedge"
+	quest.34C64538C0AA20DC.quest_desc: ["A shape without a skin. Click it with any block, and it wears that one."]
+	quest.34C64538C0AA20DC.title: "&aFramed blocks"
+	quest.35407C67531CDA61.quest_desc: ["For large doors, to large machines."]
+	quest.35407C67531CDA61.title: "A garage"
+	quest.3541CDF1F7509E89.quest_desc: ["Go far away and look at it from there, by day and by night. You will see at once what is missing."]
+	quest.3541CDF1F7509E89.title: "Step back"
+	quest.3574825A9AF6CAE4.quest_desc: ["Pull the frame one block out, and set the wall behind it. Shadows do half the work."]
+	quest.3574825A9AF6CAE4.title: "Depth"
+	quest.367E2EECC7720897.quest_desc: ["A box is a box, whatever it is made of. Put two or three boxes of different size and height together, and it is a house."]
+	quest.367E2EECC7720897.title: "&aShape"
+	quest.36A69B5658153D55.quest_desc: ["The plain one. It wastes nothing, a crafting table does."]
+	quest.3749FAFEDDE6BD89.quest_desc: ["They move, too."]
+	quest.3749FAFEDDE6BD89.title: "Curtains"
+	quest.376466F51BF2C353.quest_desc: ["Turns them after you have placed them."]
+	quest.37B95881639FBB9C.quest_desc: ["Even the door."]
+	quest.393FF664CFA65CCC.quest_desc: ["Regions Unexplored. Some of them are blue."]
+	quest.393FF664CFA65CCC.title: "Stranger woods"
+	quest.39D4B129069DABD3.quest_desc: ["You have fought enough for them. See the bounties."]
+	quest.39D4B129069DABD3.title: "Trophies"
+	quest.3BB17652BF3CC087.quest_desc: ["They match the doors."]
+	quest.3BB17652BF3CC087.title: "Trapdoors"
+	quest.3BEF117291CA7DE7.quest_desc: ["Two ordinary dyes, most of the time."]
+	quest.3BEF117291CA7DE7.title: "Mix them"
+	quest.3CA10C403607398E.quest_desc: ["For a high hall. A low one, and you hit your head."]
+	quest.3CA10C403607398E.title: "A chandelier"
+	quest.3CD7B020EDDA920A.quest_desc: ["For the flowers."]
+	quest.3CD7B020EDDA920A.title: "Window sills"
+	quest.3CE18E1E42771403.quest_desc: ["Every room, one plant."]
+	quest.3CE18E1E42771403.title: "Something green"
+	quest.3EA9C802F27F184D.quest_desc: ["Keeps monsters out and lets you in, or the other way round."]
+	quest.3EA9C802F27F184D.title: "Glass you walk through"
+	quest.3EEA2F3F29144FFC.quest_desc: ["Plant bushes where wall and ground meet. That hard line is what makes a house look dropped there."]
+	quest.3EEA2F3F29144FFC.title: "&aOutside"
+	quest.3F53B1A2922F9983.quest_desc: ["They move."]
+	quest.3F53B1A2922F9983.title: "Shutters and blinds"
+	quest.3F5E608F5E6759FF.quest_desc: ["The second tower is free."]
+	quest.5016114F54D403D2.quest_desc: ["Decide what each room is for before you build it. Storage, machines, magic, a bed. The rooms tell you how large the house must be."]
+	quest.5016114F54D403D2.title: "Give it a job"
+	quest.518505E52F6237AE.quest_desc: ["Once a year, go all in."]
+	quest.518505E52F6237AE.title: "A holiday"
+	quest.52180D545ED0A933.quest_desc: ["Over the water you dug, so that you need one."]
+	quest.52180D545ED0A933.title: "A bridge"
+	quest.52D89B6E26D4F9A3.quest_desc: ["And undo is on the same tool."]
+	quest.532349E079CFCE74.quest_desc: ["It is a castle now."]
+	quest.532349E079CFCE74.title: "A portcullis"
+	quest.5479224A7774998B.quest_desc: ["Shelves that hold things, a globe that turns."]
+	quest.5479224A7774998B.title: "Odds and ends"
+	quest.54A026E9BFEF7204.quest_desc: ["Build one big tree by hand: a trunk that leans, branches, leaves in clouds. It holds the whole yard together."]
+	quest.54A026E9BFEF7204.title: "A tree of your own"
+	quest.55329319A0C2141D.quest_desc: ["It can really cook, not only look like it."]
+	quest.55329319A0C2141D.title: "A kitchen"
+	quest.5624393A34C3FA0D.quest_desc: ["Whole cliffs of them, and all take a chisel."]
+	quest.5624393A34C3FA0D.title: "New stones"
+	quest.563CD8CC7E593EA0.quest_desc: ["Takes one down in memory, skin and all, and sets it again."]
+	quest.564E97FC039319B0.quest_desc: ["Climb inside, sneak to go down, knock out the lowest to take all of it."]
+	quest.5786C97DEBE9FF65.quest_desc: ["Oh The Biomes We've Gone: from nearly white to nearly black."]
+	quest.5786C97DEBE9FF65.title: "Woods from far away"
+	quest.578E860BEBD77617.quest_desc: ["Take three blocks: one for most of it, one for the frame, one for the odd spot. More than five, and it gets loud."]
+	quest.578E860BEBD77617.title: "&aColor"
+	quest.57AFF34CBA972CBA.quest_desc: ["Macaw's. They come steep, flat and for the attic, and they fit each other."]
+	quest.57AFF34CBA972CBA.title: "&aRoofs"
+	quest.57BAE6E1A9072B1F.quest_desc: ["For beside the path."]
+	quest.57BAE6E1A9072B1F.title: "Garden lights"
+	quest.590773D3BD182ADD.quest_desc: ["How to make a base you like coming home to. Ticks are advice: read, try, tick. The rest are blocks worth knowing, and one of each is enough."]
+	quest.590773D3BD182ADD.title: "&aBuilding tips"
+	quest.592835844DFCDF31.quest_desc: ["Blend with neighbors: stone, andesite, gravel, cobblestone. Scatter them where they meet."]
+	quest.592835844DFCDF31.title: "From one to the next"
+	quest.599EC6B49B82CEFE.quest_desc: ["Framed slopes with roof tiles on them look softer than stairs. Try a prism on the ridge."]
+	quest.599EC6B49B82CEFE.title: "Roofs that slope"
+	quest.59CEB13A181B2C88.quest_desc: ["Its blocks often join up into one large picture. Lay a whole wall and see."]
+	quest.5A36A3F306188767.quest_desc: ["A door says what kind of house it is."]
+	quest.5A36A3F306188767.title: "&aWays in"
+	quest.5A5760DB9F2AE703.quest_desc: ["Shape first, then roof, then windows, then details. Who starts with the details never finishes the roof."]
+	quest.5A5760DB9F2AE703.title: "Build in turns"
+	quest.5ABD971EC91AD398.quest_desc: ["Wool and carpet."]
+	quest.5ABF625697946AA5.quest_desc: ["They run on power. Put this next to your bed."]
+	quest.5E06BDB9397EE8B1.quest_desc: ["Simply Light: thin, clean and bright."]
+	quest.5E06BDB9397EE8B1.title: "Plain lamps"
+	quest.710B373EFBD4F274.quest_desc: ["Glass with frames, shapes and patterns."]
+	quest.71AE27C8EC0C1062.quest_desc: ["From the gate to the door. Let it bend a little."]
+	quest.71AE27C8EC0C1062.title: "A path"
+	quest.72CABEC93ED7982B.quest_desc: ["No monster appears near it, in a large circle. Then all your lamps are only for looks."]
+	quest.73AE9470FB4F43DC.quest_desc: ["One block, a hundred faces. Hold a chisel, choose a look, and swap the ones in the wall in place."]
+	quest.73AE9470FB4F43DC.title: "&aChisels"
+	quest.7414F22C292650A1.quest_desc: ["The small brother, and no power needed."]
+	quest.7414F22C292650A1.title: "A construction stick"
+	quest.74501A9DD79FF5D3.quest_desc: ["XyCraft: every color, and they really glow."]
+	quest.74501A9DD79FF5D3.title: "Colored lamps"
+	quest.7464D61EEE4626D6.quest_desc: ["Yes, really. And it looks right."]
+	quest.75631AE9A899EDB1.quest_desc: ["Mix a few cracked and mossy ones in, more at the bottom than at the top. New walls look made, old ones look lived in."]
+	quest.75631AE9A899EDB1.title: "Wear and tear"
+	quest.75F7202C4609CCDF.quest_desc: ["A rug in the middle makes a large room small enough to like. So does a lower ceiling."]
+	quest.75F7202C4609CCDF.title: "Floors"
+	quest.782926034B4B10E4.quest_desc: ["Glass, and a lamp."]
+	quest.78465423E6F6C693.quest_desc: ["Look at the place first. A house that follows the hill looks better than a hill cut flat for a house."]
+	quest.78465423E6F6C693.title: "&aBefore you start"
+	quest.7BD3A0AD8D503414.quest_desc: ["Chipped has a bench for each trade. This one does stone."]
+	quest.7C426A517D864C86.quest_desc: ["A pond with uneven edges, gravel and clay on the floor, a lily pad. Never a square one."]
+	quest.7C426A517D864C86.title: "Water"
+	quest.7E06D0F28290B485.quest_desc: ["Froglights and other glowing things."]
+	quest.7E2FB427AD849216.quest_desc: ["Dark below, light above looks steady. The other way round looks as if it might fall on you."]
+	quest.7E2FB427AD849216.title: "Light and dark"
+	quest.7E6C2A53241F4343.quest_desc: ["Stairs, slabs and walls along a flat side stop it from looking flat. A few, not all over."]
+	quest.7E6C2A53241F4343.title: "Break the line"
+	quest.7E7CE5A3E9DCF892.quest_desc: ["A circle is long lines on the sides and short ones on the corners: 5, 2, 1, 1, 2, 5. Look one up, nobody does it by heart."]
+	quest.7E7CE5A3E9DCF892.title: "Round things"
+	quest.7F014CA109199053.quest_desc: ["Two high at least, and the same height all round."]
+	quest.7F014CA109199053.title: "Windows"
+	quest.7F8300538CD5EDA2.quest_desc: ["A bright block with a carpet or a slab of glass on it lights the room, and nobody sees how."]
+	quest.7F8300538CD5EDA2.title: "Under the carpet"
+}

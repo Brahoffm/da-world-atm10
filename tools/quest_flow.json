@@ -285,6 +285,18 @@
 "ad_astra:jet_suit_pants": [
 "ad_astra:netherite_space_pants"
 ],
+"ad_astra:netherite_space_boots": [
+"minecraft:netherite_boots"
+],
+"ad_astra:netherite_space_helmet": [
+"minecraft:netherite_helmet"
+],
+"ad_astra:netherite_space_pants": [
+"minecraft:netherite_leggings"
+],
+"ad_astra:netherite_space_suit": [
+"minecraft:netherite_chestplate"
+],
 "ad_astra:ostrum_engine": [
 "ad_astra:desh_engine",
 "ad_astra:fan"
@@ -1389,9 +1401,33 @@
 "aquaculture:neptunium_sword": [
 "aquaculture:neptunium_ingot"
 ],
+"ars_elemancy:cinder_boots": [
+"ars_elemental:air_boots",
+"ars_elemental:fire_boots"
+],
 "ars_elemancy:cinder_focus": [
 "ars_elemental:air_focus",
 "ars_elemental:fire_focus"
+],
+"ars_elemancy:cinder_hat": [
+"ars_elemental:air_hat",
+"ars_elemental:fire_hat"
+],
+"ars_elemancy:cinder_leggings": [
+"ars_elemental:air_leggings",
+"ars_elemental:fire_leggings"
+],
+"ars_elemancy:cinder_robes": [
+"ars_elemental:air_robes",
+"ars_elemental:fire_robes"
+],
+"ars_elemancy:elemancer_boots": [
+"ars_elemancy:cinder_boots",
+"ars_elemancy:lava_boots",
+"ars_elemancy:mire_boots",
+"ars_elemancy:silt_boots",
+"ars_elemancy:tempest_boots",
+"ars_elemancy:vapor_boots"
 ],
 "ars_elemancy:elemancer_focus": [
 "ars_elemancy:cinder_focus",
@@ -1401,43 +1437,195 @@
 "ars_elemancy:tempest_focus",
 "ars_elemancy:vapor_focus"
 ],
+"ars_elemancy:elemancer_hat": [
+"ars_elemancy:cinder_hat",
+"ars_elemancy:lava_hat",
+"ars_elemancy:mire_hat",
+"ars_elemancy:silt_hat",
+"ars_elemancy:tempest_hat",
+"ars_elemancy:vapor_hat"
+],
+"ars_elemancy:elemancer_leggings": [
+"ars_elemancy:cinder_leggings",
+"ars_elemancy:lava_leggings",
+"ars_elemancy:mire_leggings",
+"ars_elemancy:silt_leggings",
+"ars_elemancy:tempest_leggings",
+"ars_elemancy:vapor_leggings"
+],
+"ars_elemancy:elemancer_robes": [
+"ars_elemancy:cinder_robes",
+"ars_elemancy:lava_robes",
+"ars_elemancy:mire_robes",
+"ars_elemancy:silt_robes",
+"ars_elemancy:tempest_robes",
+"ars_elemancy:vapor_robes"
+],
+"ars_elemancy:lava_boots": [
+"ars_elemental:earth_boots",
+"ars_elemental:fire_boots"
+],
 "ars_elemancy:lava_focus": [
 "ars_elemental:earth_focus",
 "ars_elemental:fire_focus"
+],
+"ars_elemancy:lava_hat": [
+"ars_elemental:earth_hat",
+"ars_elemental:fire_hat"
+],
+"ars_elemancy:lava_leggings": [
+"ars_elemental:earth_leggings",
+"ars_elemental:fire_leggings"
+],
+"ars_elemancy:lava_robes": [
+"ars_elemental:earth_robes",
+"ars_elemental:fire_robes"
+],
+"ars_elemancy:mire_boots": [
+"ars_elemental:aqua_boots",
+"ars_elemental:earth_boots"
 ],
 "ars_elemancy:mire_focus": [
 "ars_elemental:earth_focus",
 "ars_elemental:water_focus"
 ],
+"ars_elemancy:mire_hat": [
+"ars_elemental:aqua_hat",
+"ars_elemental:earth_hat"
+],
+"ars_elemancy:mire_leggings": [
+"ars_elemental:aqua_leggings",
+"ars_elemental:earth_leggings"
+],
+"ars_elemancy:mire_robes": [
+"ars_elemental:aqua_robes",
+"ars_elemental:earth_robes"
+],
+"ars_elemancy:silt_boots": [
+"ars_elemental:air_boots",
+"ars_elemental:earth_boots"
+],
 "ars_elemancy:silt_focus": [
 "ars_elemental:air_focus",
 "ars_elemental:earth_focus"
+],
+"ars_elemancy:silt_hat": [
+"ars_elemental:air_hat",
+"ars_elemental:earth_hat"
+],
+"ars_elemancy:silt_leggings": [
+"ars_elemental:air_leggings",
+"ars_elemental:earth_leggings"
+],
+"ars_elemancy:silt_robes": [
+"ars_elemental:air_robes",
+"ars_elemental:earth_robes"
+],
+"ars_elemancy:tempest_boots": [
+"ars_elemental:air_boots",
+"ars_elemental:aqua_boots"
 ],
 "ars_elemancy:tempest_focus": [
 "ars_elemental:air_focus",
 "ars_elemental:water_focus"
 ],
+"ars_elemancy:tempest_hat": [
+"ars_elemental:air_hat",
+"ars_elemental:aqua_hat"
+],
+"ars_elemancy:tempest_leggings": [
+"ars_elemental:air_leggings",
+"ars_elemental:aqua_leggings"
+],
+"ars_elemancy:tempest_robes": [
+"ars_elemental:air_robes",
+"ars_elemental:aqua_robes"
+],
+"ars_elemancy:vapor_boots": [
+"ars_elemental:aqua_boots",
+"ars_elemental:fire_boots"
+],
 "ars_elemancy:vapor_focus": [
 "ars_elemental:fire_focus",
 "ars_elemental:water_focus"
 ],
+"ars_elemancy:vapor_hat": [
+"ars_elemental:aqua_hat",
+"ars_elemental:fire_hat"
+],
+"ars_elemancy:vapor_leggings": [
+"ars_elemental:aqua_leggings",
+"ars_elemental:fire_leggings"
+],
+"ars_elemancy:vapor_robes": [
+"ars_elemental:aqua_robes",
+"ars_elemental:fire_robes"
+],
 "ars_elemental:advanced_prism": [
 "ars_nouveau:source_gem"
+],
+"ars_elemental:air_boots": [
+"ars_nouveau:arcanist_boots"
 ],
 "ars_elemental:air_focus": [
 "ars_elemental:lesser_air_focus"
 ],
+"ars_elemental:air_hat": [
+"ars_nouveau:arcanist_hood"
+],
+"ars_elemental:air_leggings": [
+"ars_nouveau:arcanist_leggings"
+],
+"ars_elemental:air_robes": [
+"ars_nouveau:arcanist_robes"
+],
 "ars_elemental:air_turret": [
 "ars_elemental:air_focus"
+],
+"ars_elemental:aqua_boots": [
+"ars_nouveau:arcanist_boots"
+],
+"ars_elemental:aqua_hat": [
+"ars_nouveau:arcanist_hood"
+],
+"ars_elemental:aqua_leggings": [
+"ars_nouveau:arcanist_leggings"
+],
+"ars_elemental:aqua_robes": [
+"ars_nouveau:arcanist_robes"
+],
+"ars_elemental:earth_boots": [
+"ars_nouveau:arcanist_boots"
 ],
 "ars_elemental:earth_focus": [
 "ars_elemental:lesser_earth_focus"
 ],
+"ars_elemental:earth_hat": [
+"ars_nouveau:arcanist_hood"
+],
+"ars_elemental:earth_leggings": [
+"ars_nouveau:arcanist_leggings"
+],
+"ars_elemental:earth_robes": [
+"ars_nouveau:arcanist_robes"
+],
 "ars_elemental:earth_turret": [
 "ars_elemental:earth_focus"
 ],
+"ars_elemental:fire_boots": [
+"ars_nouveau:arcanist_boots"
+],
 "ars_elemental:fire_focus": [
 "ars_elemental:lesser_fire_focus"
+],
+"ars_elemental:fire_hat": [
+"ars_nouveau:arcanist_hood"
+],
+"ars_elemental:fire_leggings": [
+"ars_nouveau:arcanist_leggings"
+],
+"ars_elemental:fire_robes": [
+"ars_nouveau:arcanist_robes"
 ],
 "ars_elemental:fire_turret": [
 "ars_elemental:fire_focus"
@@ -1499,19 +1687,23 @@
 ],
 "ars_nouveau:arcanist_boots": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:iron_boots"
 ],
 "ars_nouveau:arcanist_hood": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:iron_helmet"
 ],
 "ars_nouveau:arcanist_leggings": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:iron_leggings"
 ],
 "ars_nouveau:arcanist_robes": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:iron_chestplate"
 ],
 "ars_nouveau:archmage_spell_book": [
 "ars_nouveau:apprentice_spell_book"
@@ -1522,19 +1714,23 @@
 ],
 "ars_nouveau:battlemage_boots": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:diamond_boots"
 ],
 "ars_nouveau:battlemage_hood": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:diamond_helmet"
 ],
 "ars_nouveau:battlemage_leggings": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:diamond_leggings"
 ],
 "ars_nouveau:battlemage_robes": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:diamond_chestplate"
 ],
 "ars_nouveau:belt_of_levitation": [
 "ars_nouveau:air_essence",
@@ -1587,10 +1783,12 @@
 "ars_nouveau:manipulation_essence"
 ],
 "ars_nouveau:enchanters_shield": [
-"ars_nouveau:enchanting_apparatus"
+"ars_nouveau:enchanting_apparatus",
+"minecraft:shield"
 ],
 "ars_nouveau:enchanters_sword": [
-"ars_nouveau:enchanting_apparatus"
+"ars_nouveau:enchanting_apparatus",
+"minecraft:diamond_sword"
 ],
 "ars_nouveau:fire_essence": [
 "ars_nouveau:source_gem"
@@ -1725,27 +1923,33 @@
 ],
 "ars_nouveau:sorcerer_boots": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:golden_boots"
 ],
 "ars_nouveau:sorcerer_hood": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:golden_helmet"
 ],
 "ars_nouveau:sorcerer_leggings": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:golden_leggings"
 ],
 "ars_nouveau:sorcerer_robes": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:magebloom_fiber"
+"ars_nouveau:magebloom_fiber",
+"minecraft:golden_chestplate"
 ],
 "ars_nouveau:spell_bow": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:manipulation_essence"
+"ars_nouveau:manipulation_essence",
+"minecraft:bow"
 ],
 "ars_nouveau:spell_crossbow": [
 "ars_nouveau:enchanting_apparatus",
-"ars_nouveau:manipulation_essence"
+"ars_nouveau:manipulation_essence",
+"minecraft:crossbow"
 ],
 "ars_nouveau:spell_sensor": [
 "ars_nouveau:enchanting_apparatus"
@@ -1915,6 +2119,42 @@
 "ars_nouveau:wixie_hat": [
 "ars_nouveau:magebloom_fiber"
 ],
+"ars_technica:artificer_cap": [
+"ars_nouveau:sorcerer_hood"
+],
+"ars_technica:artificer_pants": [
+"ars_nouveau:sorcerer_leggings"
+],
+"ars_technica:artificer_shoes": [
+"ars_nouveau:sorcerer_boots"
+],
+"ars_technica:artificer_tunic": [
+"ars_nouveau:sorcerer_robes"
+],
+"ars_technica:machinaguard_boots": [
+"ars_nouveau:battlemage_boots"
+],
+"ars_technica:machinaguard_chestplate": [
+"ars_nouveau:battlemage_robes"
+],
+"ars_technica:machinaguard_helmet": [
+"ars_nouveau:battlemage_hood"
+],
+"ars_technica:machinaguard_leggings": [
+"ars_nouveau:battlemage_leggings"
+],
+"ars_technica:technomancer_boots": [
+"ars_nouveau:arcanist_boots"
+],
+"ars_technica:technomancer_chestplate": [
+"ars_nouveau:arcanist_robes"
+],
+"ars_technica:technomancer_helmet": [
+"ars_nouveau:arcanist_hood"
+],
+"ars_technica:technomancer_leggings": [
+"ars_nouveau:arcanist_leggings"
+],
 "artifacts:eternal_steak": [
 "artifacts:everlasting_beef"
 ],
@@ -1971,7 +2211,8 @@
 ],
 "auroral:shimmersteel_bow": [
 "auroral:shimmersteel_ingot",
-"auroral:shimmersteel_upgrade_smithing_template"
+"auroral:shimmersteel_upgrade_smithing_template",
+"minecraft:bow"
 ],
 "auroral:shimmersteel_hoe": [
 "auroral:shimmersteel_ingot",
@@ -1982,7 +2223,8 @@
 ],
 "auroral:shimmersteel_pickaxe": [
 "auroral:shimmersteel_ingot",
-"auroral:shimmersteel_upgrade_smithing_template"
+"auroral:shimmersteel_upgrade_smithing_template",
+"minecraft:iron_pickaxe"
 ],
 "auroral:shimmersteel_shovel": [
 "auroral:shimmersteel_ingot",
@@ -2259,16 +2501,20 @@
 "cataclysm:cursium_ingot"
 ],
 "cataclysm:cursium_boots": [
-"cataclysm:cursium_ingot"
+"cataclysm:cursium_ingot",
+"minecraft:netherite_boots"
 ],
 "cataclysm:cursium_chestplate": [
-"cataclysm:cursium_ingot"
+"cataclysm:cursium_ingot",
+"minecraft:netherite_chestplate"
 ],
 "cataclysm:cursium_helmet": [
-"cataclysm:cursium_ingot"
+"cataclysm:cursium_ingot",
+"minecraft:netherite_helmet"
 ],
 "cataclysm:cursium_leggings": [
-"cataclysm:cursium_ingot"
+"cataclysm:cursium_ingot",
+"minecraft:netherite_leggings"
 ],
 "cataclysm:gauntlet_of_bulwark": [
 "cataclysm:bulwark_of_the_flame",
@@ -2280,22 +2526,26 @@
 ],
 "cataclysm:ignitium_boots": [
 "cataclysm:ignitium_ingot",
-"cataclysm:ignitium_upgrade_smithing_template"
+"cataclysm:ignitium_upgrade_smithing_template",
+"minecraft:netherite_boots"
 ],
 "cataclysm:ignitium_chestplate": [
 "cataclysm:ignitium_ingot",
-"cataclysm:ignitium_upgrade_smithing_template"
+"cataclysm:ignitium_upgrade_smithing_template",
+"minecraft:netherite_chestplate"
 ],
 "cataclysm:ignitium_elytra_chestplate": [
 "cataclysm:ignitium_chestplate"
 ],
 "cataclysm:ignitium_helmet": [
 "cataclysm:ignitium_ingot",
-"cataclysm:ignitium_upgrade_smithing_template"
+"cataclysm:ignitium_upgrade_smithing_template",
+"minecraft:netherite_helmet"
 ],
 "cataclysm:ignitium_leggings": [
 "cataclysm:ignitium_ingot",
-"cataclysm:ignitium_upgrade_smithing_template"
+"cataclysm:ignitium_upgrade_smithing_template",
+"minecraft:netherite_leggings"
 ],
 "cataclysm:laser_gatling": [
 "cataclysm:witherite_ingot"
@@ -2333,10 +2583,14 @@
 "minecraft:crafting_table"
 ],
 "chipped:botanist_workbench": [
-"minecraft:crafting_table"
+"minecraft:crafting_table",
+"minecraft:flower_pot"
 ],
 "chipped:carpenters_table": [
 "minecraft:crafting_table"
+],
+"chipped:chisel": [
+"chipped:mason_table"
 ],
 "chipped:glassblower": [
 "minecraft:crafting_table"
@@ -2349,6 +2603,9 @@
 ],
 "chipped:tinkering_table": [
 "minecraft:crafting_table"
+],
+"chipped:watering_can": [
+"chipped:botanist_workbench"
 ],
 "computercraft:computer_advanced": [
 "computercraft:computer_normal"
@@ -2379,6 +2636,9 @@
 "connectedglass:clear_glass": [
 "connectedglass:borderless_glass"
 ],
+"connectedglass:scratched_glass": [
+"connectedglass:clear_glass"
+],
 "constructionstick:copper_stick": [
 "constructionstick:template_angel",
 "constructionstick:template_battery",
@@ -2408,6 +2668,9 @@
 "constructionstick:template_battery",
 "constructionstick:template_destruction",
 "constructionstick:template_replacement"
+],
+"cookingforblockheads:cooking_table": [
+"minecraft:bone_meal"
 ],
 "create:adjustable_chain_gearshift": [
 "create:electron_tube",
@@ -2913,15 +3176,18 @@
 ],
 "deeperdarker:resonarium_boots": [
 "deeperdarker:resonarium_plate",
-"deeperdarker:resonarium_upgrade_smithing_template"
+"deeperdarker:resonarium_upgrade_smithing_template",
+"minecraft:diamond_boots"
 ],
 "deeperdarker:resonarium_chestplate": [
 "deeperdarker:resonarium_plate",
-"deeperdarker:resonarium_upgrade_smithing_template"
+"deeperdarker:resonarium_upgrade_smithing_template",
+"minecraft:diamond_chestplate"
 ],
 "deeperdarker:resonarium_helmet": [
 "deeperdarker:resonarium_plate",
-"deeperdarker:resonarium_upgrade_smithing_template"
+"deeperdarker:resonarium_upgrade_smithing_template",
+"minecraft:diamond_helmet"
 ],
 "deeperdarker:resonarium_hoe": [
 "deeperdarker:resonarium_plate",
@@ -2929,11 +3195,13 @@
 ],
 "deeperdarker:resonarium_leggings": [
 "deeperdarker:resonarium_plate",
-"deeperdarker:resonarium_upgrade_smithing_template"
+"deeperdarker:resonarium_upgrade_smithing_template",
+"minecraft:diamond_leggings"
 ],
 "deeperdarker:resonarium_pickaxe": [
 "deeperdarker:resonarium_plate",
-"deeperdarker:resonarium_upgrade_smithing_template"
+"deeperdarker:resonarium_upgrade_smithing_template",
+"minecraft:diamond_pickaxe"
 ],
 "deeperdarker:resonarium_plate": [
 "deeperdarker:resonarium"
@@ -2944,7 +3212,8 @@
 ],
 "deeperdarker:resonarium_sword": [
 "deeperdarker:resonarium_plate",
-"deeperdarker:resonarium_upgrade_smithing_template"
+"deeperdarker:resonarium_upgrade_smithing_template",
+"minecraft:diamond_sword"
 ],
 "deeperdarker:resonarium_upgrade_smithing_template": [
 "deeperdarker:resonarium"
@@ -2965,15 +3234,18 @@
 ],
 "deeperdarker:warden_boots": [
 "deeperdarker:reinforced_echo_shard",
-"deeperdarker:warden_upgrade_smithing_template"
+"deeperdarker:warden_upgrade_smithing_template",
+"minecraft:netherite_boots"
 ],
 "deeperdarker:warden_chestplate": [
 "deeperdarker:reinforced_echo_shard",
-"deeperdarker:warden_upgrade_smithing_template"
+"deeperdarker:warden_upgrade_smithing_template",
+"minecraft:netherite_chestplate"
 ],
 "deeperdarker:warden_helmet": [
 "deeperdarker:reinforced_echo_shard",
-"deeperdarker:warden_upgrade_smithing_template"
+"deeperdarker:warden_upgrade_smithing_template",
+"minecraft:netherite_helmet"
 ],
 "deeperdarker:warden_hoe": [
 "deeperdarker:reinforced_echo_shard",
@@ -2981,11 +3253,13 @@
 ],
 "deeperdarker:warden_leggings": [
 "deeperdarker:reinforced_echo_shard",
-"deeperdarker:warden_upgrade_smithing_template"
+"deeperdarker:warden_upgrade_smithing_template",
+"minecraft:netherite_leggings"
 ],
 "deeperdarker:warden_pickaxe": [
 "deeperdarker:reinforced_echo_shard",
-"deeperdarker:warden_upgrade_smithing_template"
+"deeperdarker:warden_upgrade_smithing_template",
+"minecraft:netherite_pickaxe"
 ],
 "deeperdarker:warden_shovel": [
 "deeperdarker:reinforced_echo_shard",
@@ -2993,7 +3267,8 @@
 ],
 "deeperdarker:warden_sword": [
 "deeperdarker:reinforced_echo_shard",
-"deeperdarker:warden_upgrade_smithing_template"
+"deeperdarker:warden_upgrade_smithing_template",
+"minecraft:netherite_sword"
 ],
 "draconicevolution:advanced_dislocator": [
 "draconicevolution:dislocator",
@@ -3387,7 +3662,8 @@
 "draconicevolution:wyvern_bow": [
 "draconicevolution:basic_relay_crystal",
 "draconicevolution:draconium_core",
-"draconicevolution:draconium_ingot"
+"draconicevolution:draconium_ingot",
+"minecraft:bow"
 ],
 "draconicevolution:wyvern_capacitor": [
 "draconicevolution:draconium_ingot",
@@ -3418,7 +3694,8 @@
 "draconicevolution:wyvern_pickaxe": [
 "draconicevolution:basic_relay_crystal",
 "draconicevolution:draconium_core",
-"draconicevolution:draconium_ingot"
+"draconicevolution:draconium_ingot",
+"minecraft:diamond_pickaxe"
 ],
 "draconicevolution:wyvern_relay_crystal": [
 "draconicevolution:basic_relay_crystal",
@@ -3433,11 +3710,36 @@
 "draconicevolution:wyvern_sword": [
 "draconicevolution:basic_relay_crystal",
 "draconicevolution:draconium_core",
-"draconicevolution:draconium_ingot"
+"draconicevolution:draconium_ingot",
+"minecraft:diamond_sword"
 ],
 "draconicevolution:wyvern_wireless_crystal": [
 "draconicevolution:particle_generator",
 "draconicevolution:wyvern_relay_crystal"
+],
+"dyenamics:amber_wool": [
+"dyenamics:amber_dye"
+],
+"dyenamics:honey_wool": [
+"dyenamics:honey_dye"
+],
+"dyenamics:lavender_wool": [
+"dyenamics:lavender_dye"
+],
+"dyenamics:mint_wool": [
+"dyenamics:mint_dye"
+],
+"dyenamics:navy_wool": [
+"dyenamics:navy_dye"
+],
+"dyenamics:peach_wool": [
+"dyenamics:peach_dye"
+],
+"dyenamics:rose_wool": [
+"dyenamics:rose_dye"
+],
+"dyenamics:wine_wool": [
+"dyenamics:wine_dye"
 ],
 "easy_villagers:converter": [
 "minecraft:rotten_flesh"
@@ -3923,6 +4225,12 @@
 "eternal_starlight:starfall_longbow": [
 "eternal_starlight:aethersent_ingot"
 ],
+"eternal_starlight:starfire_pickaxe": [
+"eternal_starlight:thermal_springstone_pickaxe"
+],
+"eternal_starlight:starfire_sword": [
+"eternal_starlight:thermal_springstone_sword"
+],
 "eternal_starlight:starlit_diamond_axe": [
 "eternal_starlight:starlit_diamond"
 ],
@@ -4354,12 +4662,14 @@
 "modern_industrialization:large_motor"
 ],
 "extended_industrialization:nano_boots": [
+"minecraft:netherite_boots",
 "modern_industrialization:assembler",
 "modern_industrialization:electronic_circuit",
 "modern_industrialization:large_motor"
 ],
 "extended_industrialization:nano_chestplate": [
 "extended_industrialization:nano_gravichestplate",
+"minecraft:netherite_chestplate",
 "modern_industrialization:assembler",
 "modern_industrialization:electronic_circuit",
 "modern_industrialization:large_motor"
@@ -4369,16 +4679,34 @@
 "modern_industrialization:gravichestplate"
 ],
 "extended_industrialization:nano_helmet": [
+"minecraft:netherite_helmet",
 "modern_industrialization:assembler",
 "modern_industrialization:electronic_circuit",
 "modern_industrialization:large_motor"
 ],
 "extended_industrialization:nano_leggings": [
+"minecraft:netherite_leggings",
 "modern_industrialization:assembler",
 "modern_industrialization:electronic_circuit",
 "modern_industrialization:large_motor"
 ],
+"extended_industrialization:nano_quantum_boots": [
+"extended_industrialization:nano_boots"
+],
+"extended_industrialization:nano_quantum_chestplate": [
+"extended_industrialization:nano_chestplate"
+],
+"extended_industrialization:nano_quantum_helmet": [
+"extended_industrialization:nano_helmet"
+],
+"extended_industrialization:nano_quantum_leggings": [
+"extended_industrialization:nano_leggings"
+],
+"extended_industrialization:nano_quantum_saber": [
+"extended_industrialization:nano_saber"
+],
 "extended_industrialization:nano_saber": [
+"minecraft:netherite_sword",
 "modern_industrialization:assembler",
 "modern_industrialization:electronic_circuit",
 "modern_industrialization:large_motor"
@@ -4807,10 +5135,28 @@
 "forbidden_arcanus:test_tube": [
 "forbidden_arcanus:rune"
 ],
+"framedblocks:framed_blueprint": [
+"framedblocks:framed_cube"
+],
+"framedblocks:framed_hammer": [
+"framedblocks:framed_cube"
+],
 "framedblocks:framed_panel": [
 "framedblocks:framed_cube"
 ],
+"framedblocks:framed_slab": [
+"framedblocks:framed_cube",
+"framedblocks:framed_hammer",
+"framedblocks:framed_wrench"
+],
 "framedblocks:framed_slope": [
+"framedblocks:framed_cube"
+],
+"framedblocks:framed_stairs": [
+"framedblocks:framed_cube",
+"framedblocks:framed_wrench"
+],
+"framedblocks:framed_wrench": [
 "framedblocks:framed_cube"
 ],
 "framedblocks:framing_saw": [
@@ -5167,6 +5513,18 @@
 ],
 "iceandfire:netherite_hippogryph_armor": [
 "iceandfire:diamond_hippogryph_armor"
+],
+"iceandfire:sheep_boots": [
+"minecraft:leather_boots"
+],
+"iceandfire:sheep_chestplate": [
+"minecraft:leather_chestplate"
+],
+"iceandfire:sheep_helmet": [
+"minecraft:leather_helmet"
+],
+"iceandfire:sheep_leggings": [
+"minecraft:leather_leggings"
 ],
 "iceandfire:silver_axe": [
 "iceandfire:silver_ingot"
@@ -5898,7 +6256,8 @@
 ],
 "industrialforegoing:infinity_trident": [
 "industrialforegoing:dissolution_chamber",
-"industrialforegoing:pink_slime"
+"industrialforegoing:pink_slime",
+"minecraft:trident"
 ],
 "industrialforegoing:laser_drill": [
 "industrialforegoing:plastic"
@@ -6623,6 +6982,9 @@
 "irons_spellbooks:protection_rune",
 "irons_spellbooks:upgrade_orb"
 ],
+"irons_spellbooks:pumpkin_helmet": [
+"minecraft:leather_helmet"
+],
 "irons_spellbooks:pyrium_staff": [
 "irons_spellbooks:magic_cloth"
 ],
@@ -6673,16 +7035,20 @@
 "irons_spellbooks:mithril_scrap"
 ],
 "irons_spellbooks:wandering_magician_boots": [
-"irons_spellbooks:arcane_essence"
+"irons_spellbooks:arcane_essence",
+"minecraft:leather_boots"
 ],
 "irons_spellbooks:wandering_magician_chestplate": [
-"irons_spellbooks:arcane_essence"
+"irons_spellbooks:arcane_essence",
+"minecraft:leather_chestplate"
 ],
 "irons_spellbooks:wandering_magician_helmet": [
-"irons_spellbooks:arcane_essence"
+"irons_spellbooks:arcane_essence",
+"minecraft:leather_helmet"
 ],
 "irons_spellbooks:wandering_magician_leggings": [
-"irons_spellbooks:arcane_essence"
+"irons_spellbooks:arcane_essence",
+"minecraft:leather_leggings"
 ],
 "irons_spellbooks:wayward_compass": [
 "irons_spellbooks:arcane_essence"
@@ -6827,6 +7193,9 @@
 "justdirethings:upgrade_swimspeed",
 "justdirethings:upgrade_walkspeed"
 ],
+"justdirethings:celestigem_paxel": [
+"justdirethings:celestigem_pickaxe"
+],
 "justdirethings:celestigem_pickaxe": [
 "justdirethings:blazegold_pickaxe",
 "justdirethings:celestigem",
@@ -6913,6 +7282,10 @@
 "justdirethings:upgrade_runspeed",
 "justdirethings:upgrade_swimspeed",
 "justdirethings:upgrade_walkspeed"
+],
+"justdirethings:eclipsealloy_paxel": [
+"justdirethings:celestigem_paxel",
+"justdirethings:eclipsealloy_pickaxe"
 ],
 "justdirethings:eclipsealloy_pickaxe": [
 "justdirethings:celestigem_pickaxe",
@@ -7353,8 +7726,41 @@
 "mahoutsukai:spell_cloth": [
 "mahoutsukai:dagger"
 ],
+"mcwdoors:garage_black_door": [
+"mcwdoors:garage_white_door"
+],
+"mcwdoors:garage_silver_door": [
+"mcwdoors:garage_white_door"
+],
+"mcwlights:garden_light": [
+"minecraft:glowstone_dust"
+],
+"mcwlights:round_garden_light": [
+"minecraft:glowstone_dust"
+],
+"mcwlights:thin_garden_light": [
+"minecraft:glowstone_dust"
+],
+"mcwlights:tower_garden_light": [
+"minecraft:glowstone_dust"
+],
+"mcwtrpdoors:birch_barn_trapdoor": [
+"mcwtrpdoors:birch_glass_trapdoor"
+],
+"mcwtrpdoors:cherry_barn_trapdoor": [
+"mcwtrpdoors:cherry_glass_trapdoor"
+],
+"mcwtrpdoors:dark_oak_barn_trapdoor": [
+"mcwtrpdoors:dark_oak_glass_trapdoor"
+],
 "mcwtrpdoors:oak_barn_trapdoor": [
 "mcwtrpdoors:oak_glass_trapdoor"
+],
+"mcwtrpdoors:spruce_barn_trapdoor": [
+"mcwtrpdoors:spruce_glass_trapdoor"
+],
+"mcwwindows:oak_shutter": [
+"regions_unexplored:alpha_log"
 ],
 "megacells:16m_crafting_storage": [
 "megacells:cell_component_16m"
@@ -8196,6 +8602,53 @@
 "mekanism:basic_control_circuit",
 "mekanism:energy_tablet"
 ],
+"mekanismtools:bronze_paxel": [
+"mekanismtools:bronze_pickaxe"
+],
+"mekanismtools:bronze_shield": [
+"minecraft:shield"
+],
+"mekanismtools:diamond_paxel": [
+"minecraft:diamond_axe",
+"minecraft:diamond_pickaxe"
+],
+"mekanismtools:gold_paxel": [
+"minecraft:golden_pickaxe"
+],
+"mekanismtools:iron_paxel": [
+"minecraft:iron_axe",
+"minecraft:iron_pickaxe"
+],
+"mekanismtools:lapis_lazuli_paxel": [
+"mekanismtools:lapis_lazuli_pickaxe"
+],
+"mekanismtools:netherite_paxel": [
+"mekanismtools:diamond_paxel"
+],
+"mekanismtools:osmium_paxel": [
+"mekanismtools:osmium_pickaxe"
+],
+"mekanismtools:osmium_shield": [
+"minecraft:shield"
+],
+"mekanismtools:refined_glowstone_paxel": [
+"mekanismtools:refined_glowstone_pickaxe"
+],
+"mekanismtools:refined_obsidian_paxel": [
+"mekanismtools:refined_obsidian_pickaxe"
+],
+"mekanismtools:steel_paxel": [
+"mekanismtools:steel_pickaxe"
+],
+"mekanismtools:steel_shield": [
+"minecraft:shield"
+],
+"mekanismtools:stone_paxel": [
+"minecraft:stone_pickaxe"
+],
+"mekanismtools:wood_paxel": [
+"minecraft:wooden_pickaxe"
+],
 "mekmm:advanced_max_chemical_tank": [
 "mekmm:advanced_mid_chemical_tank",
 "mekmm:basic_max_chemical_tank"
@@ -8478,8 +8931,89 @@
 "minecraft:copper_ingot": [
 "theurgy:mercury_shard"
 ],
+"minecraft:crossbow": [
+"minecraft:bow"
+],
+"minecraft:diamond_boots": [
+"minecraft:golden_boots"
+],
+"minecraft:diamond_chestplate": [
+"minecraft:golden_chestplate"
+],
+"minecraft:diamond_helmet": [
+"minecraft:golden_helmet"
+],
+"minecraft:diamond_leggings": [
+"minecraft:golden_leggings"
+],
+"minecraft:diamond_pickaxe": [
+"minecraft:golden_pickaxe"
+],
+"minecraft:diamond_sword": [
+"minecraft:golden_sword"
+],
 "minecraft:gold_nugget": [
 "reliquary:zombie_heart"
+],
+"minecraft:golden_boots": [
+"minecraft:iron_boots"
+],
+"minecraft:golden_chestplate": [
+"minecraft:iron_chestplate"
+],
+"minecraft:golden_helmet": [
+"minecraft:iron_helmet"
+],
+"minecraft:golden_leggings": [
+"minecraft:iron_leggings"
+],
+"minecraft:golden_pickaxe": [
+"minecraft:iron_pickaxe"
+],
+"minecraft:golden_sword": [
+"minecraft:iron_sword"
+],
+"minecraft:iron_boots": [
+"minecraft:chainmail_boots"
+],
+"minecraft:iron_chestplate": [
+"minecraft:chainmail_chestplate"
+],
+"minecraft:iron_helmet": [
+"minecraft:chainmail_helmet"
+],
+"minecraft:iron_leggings": [
+"minecraft:chainmail_leggings"
+],
+"minecraft:iron_pickaxe": [
+"minecraft:stone_pickaxe"
+],
+"minecraft:iron_sword": [
+"minecraft:stone_sword"
+],
+"minecraft:netherite_axe": [
+"minecraft:diamond_axe"
+],
+"minecraft:netherite_boots": [
+"minecraft:diamond_boots"
+],
+"minecraft:netherite_chestplate": [
+"minecraft:diamond_chestplate"
+],
+"minecraft:netherite_helmet": [
+"minecraft:diamond_helmet"
+],
+"minecraft:netherite_leggings": [
+"minecraft:diamond_leggings"
+],
+"minecraft:netherite_pickaxe": [
+"minecraft:diamond_pickaxe"
+],
+"minecraft:netherite_sword": [
+"minecraft:diamond_sword"
+],
+"minecraft:trident": [
+"minecraft:diamond_sword"
 ],
 "mininggadgets:mininggadget": [
 "mininggadgets:upgrade_empty"
@@ -9054,9 +9588,11 @@
 "modern_industrialization:motor"
 ],
 "modern_industrialization:quantum_boots": [
+"minecraft:netherite_boots",
 "modern_industrialization:quantum_upgrade"
 ],
 "modern_industrialization:quantum_chestplate": [
+"minecraft:netherite_chestplate",
 "modern_industrialization:quantum_upgrade"
 ],
 "modern_industrialization:quantum_circuit": [
@@ -9066,9 +9602,11 @@
 "modern_industrialization:qubit"
 ],
 "modern_industrialization:quantum_helmet": [
+"minecraft:netherite_helmet",
 "modern_industrialization:quantum_upgrade"
 ],
 "modern_industrialization:quantum_leggings": [
+"minecraft:netherite_leggings",
 "modern_industrialization:quantum_upgrade"
 ],
 "modern_industrialization:quantum_machine_hull": [
@@ -9365,6 +9903,12 @@
 "mysticalagradditions:dragon_egg_crux": [
 "mysticalagradditions:insanium_essence"
 ],
+"mysticalagradditions:imperium_paxel": [
+"mysticalagriculture:imperium_pickaxe"
+],
+"mysticalagradditions:inferium_paxel": [
+"mysticalagriculture:inferium_pickaxe"
+],
 "mysticalagradditions:insanium_apple": [
 "mysticalagradditions:insanium_essence"
 ],
@@ -9390,11 +9934,20 @@
 "mysticalagradditions:nitro_crystal_crux": [
 "mysticalagradditions:insanium_essence"
 ],
+"mysticalagradditions:prudentium_paxel": [
+"mysticalagriculture:prudentium_pickaxe"
+],
 "mysticalagradditions:supremium_apple": [
 "mysticalagriculture:supremium_essence"
 ],
 "mysticalagradditions:supremium_coal": [
 "mysticalagriculture:supremium_essence"
+],
+"mysticalagradditions:supremium_paxel": [
+"mysticalagriculture:supremium_pickaxe"
+],
+"mysticalagradditions:tertium_paxel": [
+"mysticalagriculture:tertium_pickaxe"
 ],
 "mysticalagriculture:absorption_i_augment": [
 "mysticalagriculture:inferium_essence",
@@ -9407,8 +9960,14 @@
 "mysticalagriculture:awakened_supremium_boots": [
 "mysticalagriculture:supremium_boots"
 ],
+"mysticalagriculture:awakened_supremium_bow": [
+"mysticalagriculture:supremium_bow"
+],
 "mysticalagriculture:awakened_supremium_chestplate": [
 "mysticalagriculture:supremium_chestplate"
+],
+"mysticalagriculture:awakened_supremium_crossbow": [
+"mysticalagriculture:supremium_crossbow"
 ],
 "mysticalagriculture:awakened_supremium_growth_accelerator": [
 "mysticalagriculture:awakened_supremium_essence"
@@ -9418,6 +9977,18 @@
 ],
 "mysticalagriculture:awakened_supremium_leggings": [
 "mysticalagriculture:supremium_leggings"
+],
+"mysticalagriculture:awakened_supremium_pickaxe": [
+"mysticalagriculture:supremium_pickaxe"
+],
+"mysticalagriculture:awakened_supremium_scythe": [
+"mysticalagriculture:supremium_scythe"
+],
+"mysticalagriculture:awakened_supremium_sickle": [
+"mysticalagriculture:supremium_sickle"
+],
+"mysticalagriculture:awakened_supremium_sword": [
+"mysticalagriculture:supremium_sword"
 ],
 "mysticalagriculture:awakening_altar": [
 "mysticalagriculture:soulstone"
@@ -9452,6 +10023,9 @@
 "mysticalagriculture:health_boost_i_augment": [
 "mysticalagriculture:inferium_essence",
 "mysticalagriculture:unattuned_augment"
+],
+"mysticalagriculture:hostile_soulium_dagger": [
+"mysticalagriculture:soulium_dagger"
 ],
 "mysticalagriculture:imperium_axe": [
 "mysticalagriculture:tertium_axe"
@@ -9516,6 +10090,18 @@
 "mysticalagriculture:mystical_fertilizer",
 "mysticalagriculture:tertium_watering_can"
 ],
+"mysticalagriculture:inferium_boots": [
+"minecraft:diamond_boots"
+],
+"mysticalagriculture:inferium_bow": [
+"minecraft:bow"
+],
+"mysticalagriculture:inferium_chestplate": [
+"minecraft:diamond_chestplate"
+],
+"mysticalagriculture:inferium_crossbow": [
+"minecraft:crossbow"
+],
 "mysticalagriculture:inferium_essence": [
 "mysticalagriculture:inferium_seeds",
 "mysticalagriculture:prudentium_essence"
@@ -9526,8 +10112,20 @@
 "mysticalagriculture:inferium_growth_accelerator": [
 "mysticalagriculture:inferium_essence"
 ],
+"mysticalagriculture:inferium_helmet": [
+"minecraft:diamond_helmet"
+],
+"mysticalagriculture:inferium_leggings": [
+"minecraft:diamond_leggings"
+],
+"mysticalagriculture:inferium_pickaxe": [
+"minecraft:diamond_pickaxe"
+],
 "mysticalagriculture:inferium_seeds": [
 "mysticalagriculture:inferium_essence"
+],
+"mysticalagriculture:inferium_sword": [
+"minecraft:diamond_sword"
 ],
 "mysticalagriculture:inferium_upgrade": [
 "mysticalagriculture:inferium_essence",
@@ -9571,6 +10169,9 @@
 "mysticalagriculture:no_fall_damage_augment": [
 "mysticalagriculture:tertium_essence",
 "mysticalagriculture:unattuned_augment"
+],
+"mysticalagriculture:passive_soulium_dagger": [
+"mysticalagriculture:soulium_dagger"
 ],
 "mysticalagriculture:prosperity_seed_base": [
 "mysticalagriculture:prosperity_shard"
@@ -9646,6 +10247,7 @@
 "mysticalagriculture:soulium_dagger"
 ],
 "mysticalagriculture:soulium_dagger": [
+"minecraft:golden_sword",
 "mysticalagriculture:soulium_dust"
 ],
 "mysticalagriculture:soulium_seed_base": [
@@ -10339,18 +10941,23 @@
 "neovitae:spiritus_gem_petty"
 ],
 "neovitae:sentient_boots": [
+"minecraft:iron_boots",
 "neovitae:reagent_binding"
 ],
 "neovitae:sentient_helmet": [
+"minecraft:iron_helmet",
 "neovitae:reagent_binding"
 ],
 "neovitae:sentient_leggings": [
+"minecraft:iron_leggings",
 "neovitae:reagent_binding"
 ],
 "neovitae:sentient_pickaxe": [
+"minecraft:iron_pickaxe",
 "neovitae:spiritus_gem_petty"
 ],
 "neovitae:sentient_plate": [
+"minecraft:iron_chestplate",
 "neovitae:reagent_binding"
 ],
 "neovitae:sentient_scythe": [
@@ -10360,6 +10967,7 @@
 "neovitae:spiritus_gem_petty"
 ],
 "neovitae:sentient_sword": [
+"minecraft:iron_sword",
 "neovitae:spiritus_gem_petty"
 ],
 "neovitae:shaped_charge": [
@@ -11330,6 +11938,18 @@
 "pneumaticcraft:charging_module",
 "pneumaticcraft:pressure_tube"
 ],
+"pneumaticcraft:compressed_iron_boots": [
+"minecraft:leather_boots"
+],
+"pneumaticcraft:compressed_iron_chestplate": [
+"minecraft:leather_chestplate"
+],
+"pneumaticcraft:compressed_iron_helmet": [
+"minecraft:leather_helmet"
+],
+"pneumaticcraft:compressed_iron_leggings": [
+"minecraft:leather_leggings"
+],
 "pneumaticcraft:coordinate_tracker_upgrade": [
 "pneumaticcraft:gps_tool"
 ],
@@ -11451,6 +12071,7 @@
 ],
 "pneumaticcraft:pneumatic_boots": [
 "pneumaticcraft:air_canister",
+"pneumaticcraft:compressed_iron_boots",
 "pneumaticcraft:printed_circuit_board"
 ],
 "pneumaticcraft:pneumatic_chestplate": [
@@ -11464,10 +12085,12 @@
 ],
 "pneumaticcraft:pneumatic_helmet": [
 "pneumaticcraft:air_canister",
+"pneumaticcraft:compressed_iron_helmet",
 "pneumaticcraft:printed_circuit_board"
 ],
 "pneumaticcraft:pneumatic_leggings": [
 "pneumaticcraft:air_canister",
+"pneumaticcraft:compressed_iron_leggings",
 "pneumaticcraft:printed_circuit_board"
 ],
 "pneumaticcraft:pneumatic_wrench": [
@@ -12904,6 +13527,9 @@
 "rootsclassic:birch_bark",
 "rootsclassic:verdant_sprig"
 ],
+"rootsclassic:engraved_blade": [
+"minecraft:stone_sword"
+],
 "rootsclassic:entangler_standing_stone": [
 "rootsclassic:attuned_standing_stone",
 "rootsclassic:infernal_bulb",
@@ -12950,6 +13576,7 @@
 "rootsclassic:verdant_sprig"
 ],
 "rootsclassic:living_pickaxe": [
+"minecraft:wooden_pickaxe",
 "rootsclassic:oak_bark",
 "rootsclassic:verdant_sprig"
 ],
@@ -12958,6 +13585,7 @@
 "rootsclassic:verdant_sprig"
 ],
 "rootsclassic:living_sword": [
+"minecraft:wooden_sword",
 "rootsclassic:oak_bark",
 "rootsclassic:verdant_sprig"
 ],
@@ -12984,15 +13612,19 @@
 "rootsclassic:whitecurrant"
 ],
 "rootsclassic:sylvan_boots": [
+"minecraft:leather_boots",
 "rootsclassic:birch_bark"
 ],
 "rootsclassic:sylvan_hood": [
+"minecraft:leather_helmet",
 "rootsclassic:birch_bark"
 ],
 "rootsclassic:sylvan_robe": [
+"minecraft:leather_chestplate",
 "rootsclassic:birch_bark"
 ],
 "rootsclassic:sylvan_tunic": [
+"minecraft:leather_leggings",
 "rootsclassic:birch_bark"
 ],
 "rootsclassic:vacuum_standing_stone": [
@@ -13577,6 +14209,33 @@
 "supplementaries:cannon": [
 "supplementaries:slingshot"
 ],
+"supplementaries:item_shelf": [
+"ars_nouveau:blue_archwood_log",
+"ars_nouveau:green_archwood_log",
+"ars_nouveau:purple_archwood_log",
+"ars_nouveau:red_archwood_log",
+"biomeswevegone:aspen_log",
+"biomeswevegone:baobab_log",
+"biomeswevegone:cika_log",
+"biomeswevegone:ebony_log",
+"biomeswevegone:fir_log",
+"biomeswevegone:holly_log",
+"biomeswevegone:maple_log",
+"biomeswevegone:palm_log",
+"biomeswevegone:pine_log",
+"regions_unexplored:alpha_log",
+"regions_unexplored:baobab_log",
+"regions_unexplored:joshua_log",
+"regions_unexplored:kapok_log",
+"regions_unexplored:larch_log",
+"regions_unexplored:maple_log",
+"regions_unexplored:mauve_log",
+"regions_unexplored:palm_log",
+"regions_unexplored:pine_log"
+],
+"supplementaries:planter": [
+"minecraft:bone_meal"
+],
 "the_bumblezone:bee_bread": [
 "the_bumblezone:pollen_puff"
 ],
@@ -13674,21 +14333,27 @@
 "twilightforest:charm_of_life_1"
 ],
 "twilightforest:fiery_boots": [
+"minecraft:iron_boots",
 "twilightforest:fiery_ingot"
 ],
 "twilightforest:fiery_chestplate": [
+"minecraft:iron_chestplate",
 "twilightforest:fiery_ingot"
 ],
 "twilightforest:fiery_helmet": [
+"minecraft:iron_helmet",
 "twilightforest:fiery_ingot"
 ],
 "twilightforest:fiery_leggings": [
+"minecraft:iron_leggings",
 "twilightforest:fiery_ingot"
 ],
 "twilightforest:fiery_pickaxe": [
+"minecraft:iron_pickaxe",
 "twilightforest:fiery_ingot"
 ],
 "twilightforest:fiery_sword": [
+"minecraft:iron_sword",
 "twilightforest:fiery_ingot"
 ],
 "twilightforest:ironwood_axe": [
@@ -14021,6 +14686,16 @@
 "xycraft_machines:valve": [
 "xycraft_machines:machine_base",
 "xycraft_machines:port_fluid"
+],
+"xycraft_world:lamp_lantern_white": [
+"dyenamics:amber_dye",
+"dyenamics:honey_dye",
+"dyenamics:lavender_dye",
+"dyenamics:mint_dye",
+"dyenamics:navy_dye",
+"dyenamics:peach_dye",
+"dyenamics:rose_dye",
+"dyenamics:wine_dye"
 ]
 },
 "shared": {
@@ -14056,11 +14731,11 @@
 "c:gems/ruby",
 "Ruby"
 ],
-"irons_jewelry:sapphire": [
+"iceandfire:sapphire_gem": [
 "c:gems/sapphire",
 "Sapphire"
 ],
-"iceandfire:sapphire_gem": [
+"irons_jewelry:sapphire": [
 "c:gems/sapphire",
 "Sapphire"
 ],
@@ -14124,7 +14799,7 @@
 "c:silicon",
 "Silicon"
 ],
-"refinedstorage:silicon": [
+"oritech:silicon": [
 "c:silicon",
 "Silicon"
 ],
@@ -14132,7 +14807,7 @@
 "c:silicon",
 "Silicon"
 ],
-"oritech:silicon": [
+"refinedstorage:silicon": [
 "c:silicon",
 "Silicon"
 ],

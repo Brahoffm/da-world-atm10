@@ -1,0 +1,323 @@
+{
+	chapter.732D926C8A004A00.title: "&cBounties"
+	quest.105AE7959B7EDD9C.quest_desc: ["Its name tells you where to look."]
+	quest.105AE7959B7EDD9C.title: "Bamboo creeper"
+	quest.10703BF94DFCE95A.quest_desc: ["Its name tells you where to look."]
+	quest.10703BF94DFCE95A.title: "Snowy creeper"
+	quest.10B931C37EB7A58F.quest_desc: ["Bring something to eat."]
+	quest.10B931C37EB7A58F.title: "Husks: more"
+	quest.11B25732E0A2256F.quest_desc: ["It fights the way you do."]
+	quest.11B25732E0A2256F.title: "The Echo"
+	quest.11B68B273AA013DF.quest_desc: ["At the bottom of the maze."]
+	quest.11B68B273AA013DF.title: "The Minoshroom"
+	quest.120B7727F98C7C27.quest_desc: ["Get close, or get cover."]
+	quest.120B7727F98C7C27.title: "Skeletons"
+	quest.1327A34FE5B640C1.quest_desc: ["Its name tells you where to look."]
+	quest.1327A34FE5B640C1.title: "Mushroom Enderman"
+	quest.133976EE5D7C1866.quest_desc: ["Dress warmly."]
+	quest.133976EE5D7C1866.title: "Strays: more"
+	quest.13D07B03255531BE.quest_desc: ["The village sleeps well."]
+	quest.13D07B03255531BE.title: "Zombies: the lot"
+	quest.13D1FB4C639D2EC4.quest_desc: ["Its name tells you where to look."]
+	quest.13D1FB4C639D2EC4.title: "Warped Enderman"
+	quest.143460934C6C8B83.quest_desc: ["Zombies, wet."]
+	quest.143460934C6C8B83.title: "Drowned"
+	quest.147A8832E00D9BDD.quest_desc: ["They come with a raid. You came with a plan."]
+	quest.147A8832E00D9BDD.title: "Ravagers"
+	quest.1500369E53E6ADB0.quest_desc: ["No more flags."]
+	quest.1500369E53E6ADB0.title: "Pillagers: the lot"
+	quest.15CCD8EAD87E1516.quest_desc: ["Iron's Spells. He sits in his catacombs, and gets up twice."]
+	quest.15CCD8EAD87E1516.title: "The Dead King"
+	quest.15D6947867F201E2.quest_desc: ["Its name tells you where to look."]
+	quest.15D6947867F201E2.title: "Savanna creeper"
+	quest.1601D3AD5F6D4F37.quest_desc: ["Its name tells you where to look."]
+	quest.1601D3AD5F6D4F37.title: "Cave Enderman"
+	quest.1640F2BB75EE2B21.quest_desc: ["It has the water, you have the air."]
+	quest.1640F2BB75EE2B21.title: "The Leviathan"
+	quest.16F0A9792042E502.quest_desc: ["Sponge is nice, too."]
+	quest.16F0A9792042E502.title: "Guardians: more"
+	quest.16FC999357DED3E3.quest_desc: ["Stay off its teeth."]
+	quest.16FC999357DED3E3.title: "The Devourer"
+	quest.170391CA90CAA4DA.quest_desc: ["Half Wither, half machine."]
+	quest.170391CA90CAA4DA.title: "The Harbinger"
+	quest.173FFA703520B10D.quest_desc: ["All that, for a mite."]
+	quest.173FFA703520B10D.title: "Endermites: the lot"
+	quest.17F4456C543ED70E.quest_desc: ["Fight under a low roof."]
+	quest.17F4456C543ED70E.title: "Endermen: more"
+	quest.187F002530E7392F.quest_desc: ["They live in trial chambers."]
+	quest.187F002530E7392F.title: "Breezes: more"
+	quest.18925CF6F63260FC.quest_desc: ["The desert is yours."]
+	quest.18925CF6F63260FC.title: "Husks: the lot"
+	quest.18FA31050B159C0D.quest_desc: ["Mind your head."]
+	quest.18FA31050B159C0D.title: "Shulkers"
+	quest.196495B6F373EF52.quest_desc: ["Its name tells you where to look."]
+	quest.196495B6F373EF52.title: "Beach creeper"
+	quest.199F1FBDAC062878.quest_desc: ["Break their line of sight."]
+	quest.199F1FBDAC062878.title: "Guardians"
+	quest.1AA7EE9BE7DB5623.quest_desc: ["Its name tells you where to look."]
+	quest.1AA7EE9BE7DB5623.title: "Hills creeper"
+	quest.1B0DFF6E58B037D9.quest_desc: ["All six."]
+	quest.1B0DFF6E58B037D9.title: "The Knight Phantoms"
+	quest.1BB9F8A14978DAED.quest_desc: ["A zombie from the snow."]
+	quest.1BB9F8A14978DAED.title: "Gelid"
+	quest.1C7E6D04D4867D96.quest_desc: ["Do not sleep for three nights."]
+	quest.1C7E6D04D4867D96.title: "Phantoms"
+	quest.1CA004948494B31C.quest_desc: ["The swamp smells better."]
+	quest.1CA004948494B31C.title: "Bogged: the lot"
+	quest.1CA35E1F7B6C547E.quest_desc: ["It has waited a long time, in the Undergarden."]
+	quest.1CA35E1F7B6C547E.title: "The Forgotten Guardian"
+	quest.1CB989E414F7AD9D.quest_desc: ["Dinner for the village."]
+	quest.1CB989E414F7AD9D.title: "Hoglins: the lot"
+	quest.1D33469DB26DC783.quest_desc: ["Even the snow is quiet."]
+	quest.1D33469DB26DC783.title: "Strays: the lot"
+	quest.1DC7DA80ECC7805C.quest_desc: ["Cut its power first."]
+	quest.1DC7DA80ECC7805C.title: "The Starlight Golem"
+	quest.1DD33A486EEBAE6D.quest_desc: ["The mine is open again."]
+	quest.1DD33A486EEBAE6D.title: "Cave spiders: the lot"
+	quest.1DE2D0B5FA521020.quest_desc: ["Its name tells you where to look."]
+	quest.1DE2D0B5FA521020.title: "Savanna Enderman"
+	quest.1EB0AA456D134E32.quest_desc: ["The young ones count, too."]
+	quest.1EB0AA456D134E32.title: "A fire dragon"
+	quest.1ED720D8621C5098.quest_desc: ["Stand in a corner."]
+	quest.1ED720D8621C5098.title: "Blazes: more"
+	quest.1FB63C833B2FA91A.quest_desc: ["Many small ones count, too."]
+	quest.1FB63C833B2FA91A.title: "Slimes: more"
+	quest.3025F09125D15C4B.quest_desc: ["Storm and sea."]
+	quest.3025F09125D15C4B.title: "Scylla"
+	quest.317C3994ECB811EB.quest_desc: ["You could also just walk away."]
+	quest.317C3994ECB811EB.title: "The Warden"
+	quest.31FF8CB3AAE8852A.quest_desc: ["Slow. It only needs one hit."]
+	quest.31FF8CB3AAE8852A.title: "The Netherite Monstrosity"
+	quest.321DF00286765F10.quest_desc: ["Iron's Spells, and it is hot in there."]
+	quest.321DF00286765F10.title: "The knight of fire"
+	quest.32EA514D9642D94A.quest_desc: ["The Naga. Let it run into something."]
+	quest.32EA514D9642D94A.title: "&cThe Twilight Forest"
+	quest.33042EEB22F6CF80.quest_desc: ["Under a pyramid, for good reason."]
+	quest.33042EEB22F6CF80.title: "The Ancient Remnant"
+	quest.335521EB67585049.quest_desc: ["The Unmade. Our own three wait behind the portal at spawn."]
+	quest.335521EB67585049.title: "&5The Hollow Rift"
+	quest.3391651377F02DCA.quest_desc: ["The temple is yours."]
+	quest.3391651377F02DCA.title: "Guardians: the lot"
+	quest.33CEF00B369D397E.quest_desc: ["Its name tells you where to look."]
+	quest.33CEF00B369D397E.title: "Dark oak Enderman"
+	quest.355414B5B4E49AB2.quest_desc: ["Ten medals first, she is strict about that."]
+	quest.355414B5B4E49AB2.title: "The Valkyrie Queen"
+	quest.358A2116157E6C79.quest_desc: ["You know the way by now."]
+	quest.358A2116157E6C79.title: "Zombies: more"
+	quest.35F3CF64D5DB42E3.quest_desc: ["Its name tells you where to look."]
+	quest.35F3CF64D5DB42E3.title: "Swamp Enderman"
+	quest.365A6A56435B21C4.quest_desc: ["The sea is yours."]
+	quest.365A6A56435B21C4.title: "Drowned: the lot"
+	quest.367F1B36C794068D.quest_desc: ["Its name tells you where to look."]
+	quest.367F1B36C794068D.title: "Desert creeper"
+	quest.368A559C985C0B6E.quest_desc: ["In swamps by night, or deep in certain chunks."]
+	quest.368A559C985C0B6E.title: "Slimes"
+	quest.36A66D2D32A5868D.quest_desc: ["They climb."]
+	quest.36A66D2D32A5868D.title: "Spiders"
+	quest.374B5C13AC882811.quest_desc: ["More boxes than things."]
+	quest.374B5C13AC882811.title: "Shulkers: the lot"
+	quest.378110C8CF1D7EFF.quest_desc: ["Go to bed."]
+	quest.378110C8CF1D7EFF.title: "Phantoms: the lot"
+	quest.37FA89E9FF40BB85.quest_desc: ["Its name tells you where to look."]
+	quest.37FA89E9FF40BB85.title: "Windswept Enderman"
+	quest.38B3C32A6C4EEE58.quest_desc: ["Its name tells you where to look."]
+	quest.38B3C32A6C4EEE58.title: "Badlands creeper"
+	quest.38D8BC2708257543.quest_desc: ["Bones for the garden."]
+	quest.38D8BC2708257543.title: "Skeletons: more"
+	quest.38DB5DD8276A1B1E.quest_desc: ["Its name tells you where to look."]
+	quest.38DB5DD8276A1B1E.title: "Dark oak creeper"
+	quest.39A2870802250893.quest_desc: ["A skeleton that lay in the water."]
+	quest.39A2870802250893.title: "Murk"
+	quest.39DE23A04CFED529.quest_desc: ["Your walls thank you."]
+	quest.39DE23A04CFED529.title: "Creepers: more"
+	quest.39E668E65DA91CEA.quest_desc: ["Gold does not calm them."]
+	quest.39E668E65DA91CEA.title: "Piglin brutes"
+	quest.39E7D09E99592883.quest_desc: ["Ars Nouveau. You have to call it."]
+	quest.39E7D09E99592883.title: "The Wilden Chimera"
+	quest.3B60E3F8D0ED0655.quest_desc: ["The fortress is dark."]
+	quest.3B60E3F8D0ED0655.title: "Blazes: the lot"
+	quest.3C4A182A7B35AA05.quest_desc: ["The one with the axe."]
+	quest.3C4A182A7B35AA05.title: "Vindicators"
+	quest.3CAD6557D916F94B.quest_desc: ["Silence, and no hole in the floor."]
+	quest.3CAD6557D916F94B.title: "Creepers: the lot"
+	quest.3D251EAF40685DD8.quest_desc: ["Send his own shots back at him."]
+	quest.3D251EAF40685DD8.title: "The Lich"
+	quest.3EC2F59F19A8DB6B.quest_desc: ["Wait for the sun."]
+	quest.3EC2F59F19A8DB6B.title: "Trolls"
+	quest.3EEC22A30257B2F8.quest_desc: ["Look at their feet."]
+	quest.3EEC22A30257B2F8.title: "Endermen"
+	quest.3F4A828C5EE086D0.quest_desc: ["He drops a totem."]
+	quest.3F4A828C5EE086D0.title: "Evokers"
+	quest.3F7A0B081789A4FF.quest_desc: ["Burn the necks."]
+	quest.3F7A0B081789A4FF.title: "The other hydra"
+	quest.3FF2D99D134637FE.quest_desc: ["You throw a lot."]
+	quest.3FF2D99D134637FE.title: "Endermites: more"
+	quest.502B9A9017547D62.quest_desc: ["The crystals first."]
+	quest.502B9A9017547D62.title: "The Ender Dragon"
+	quest.507B9A988078193C.quest_desc: ["Keep them two blocks low, they can't follow."]
+	quest.507B9A988078193C.title: "Wither skeletons"
+	quest.5092394C23EAE48B.quest_desc: ["A skeleton the jungle grew over."]
+	quest.5092394C23EAE48B.title: "Verdant"
+	quest.50B87F0A2C7BBF86.quest_desc: ["Dinner, but it fights."]
+	quest.50B87F0A2C7BBF86.title: "Hoglins"
+	quest.510D2FA375BE0632.quest_desc: ["Its name tells you where to look."]
+	quest.510D2FA375BE0632.title: "Snowy Enderman"
+	quest.5120DA328A69546D.quest_desc: ["The floor is clean."]
+	quest.5120DA328A69546D.title: "Slimes: the lot"
+	quest.51F4289E47475798.quest_desc: ["Only stone in the stone."]
+	quest.51F4289E47475798.title: "Silverfish: the lot"
+	quest.52112C661C437801.quest_desc: ["More skulls than you will ever need."]
+	quest.52112C661C437801.title: "Wither skeletons: the lot"
+	quest.531AF689940B71CB.quest_desc: ["Its name tells you where to look."]
+	quest.531AF689940B71CB.title: "Mushroom creeper"
+	quest.539E64A4474A925A.quest_desc: ["She drinks when you hit her. Hit faster."]
+	quest.539E64A4474A925A.title: "Witches"
+	quest.53A67743389CE808.quest_desc: ["No more crying."]
+	quest.53A67743389CE808.title: "Ghasts: the lot"
+	quest.53C1F982DE1A43B5.quest_desc: ["Its name tells you where to look."]
+	quest.53C1F982DE1A43B5.title: "Ocean creeper"
+	quest.54CBA70A75CB43AA.quest_desc: ["A flower, in a way."]
+	quest.54CBA70A75CB43AA.title: "The Lunar Monstrosity"
+	quest.54D1BFEF9F204FDF.quest_desc: ["Try the basalt."]
+	quest.54D1BFEF9F204FDF.title: "Magma cubes: more"
+	quest.550C8E8D201C2159.quest_desc: ["Its name tells you where to look."]
+	quest.550C8E8D201C2159.title: "Nether Enderman"
+	quest.553A134D22CCDECA.quest_desc: ["Bring a bow."]
+	quest.553A134D22CCDECA.title: "Shulkers: more"
+	quest.555B241E8D002864.quest_desc: ["Its name tells you where to look."]
+	quest.555B241E8D002864.title: "Flower Enderman"
+	quest.5560762F767A5CE4.quest_desc: ["Stand close, she throws badly."]
+	quest.5560762F767A5CE4.title: "Witches: more"
+	quest.556AD772CF9FA2CA.quest_desc: ["You will not need so many."]
+	quest.556AD772CF9FA2CA.title: "Evokers: the lot"
+	quest.5625E2534E5E7A6B.quest_desc: ["Underground, please."]
+	quest.5625E2534E5E7A6B.title: "The Wither"
+	quest.56D8039C09B2FD92.quest_desc: ["Hit into the open mouth."]
+	quest.56D8039C09B2FD92.title: "The Hydra"
+	quest.5790D0999D791C3C.quest_desc: ["Its name tells you where to look."]
+	quest.5790D0999D791C3C.title: "Island Enderman"
+	quest.57C0F5C6788AA942.quest_desc: ["Mind the tridents."]
+	quest.57C0F5C6788AA942.title: "Drowned: more"
+	quest.583313907EEFFE3B.quest_desc: ["Bring the traps to life."]
+	quest.583313907EEFFE3B.title: "The Ur-Ghast"
+	quest.58ADE2060F515F63.quest_desc: ["Bring milk."]
+	quest.58ADE2060F515F63.title: "Bogged: more"
+	quest.58EA74B6A6433A32.quest_desc: ["Its name tells you where to look."]
+	quest.58EA74B6A6433A32.title: "End Enderman"
+	quest.590431D53FEF3AE1.quest_desc: ["An Elder Guardian. He makes your arms tired."]
+	quest.590431D53FEF3AE1.title: "&cThe old bosses"
+	quest.598650C873DA4E0E.quest_desc: ["Do not hit them slowly."]
+	quest.598650C873DA4E0E.title: "Silverfish: more"
+	quest.599F6996D0F51C79.quest_desc: ["It is a little cooler now."]
+	quest.599F6996D0F51C79.title: "Magma cubes: the lot"
+	quest.59B84B6905BC07A0.quest_desc: ["Skeletons from the snow. Their arrows slow you."]
+	quest.59B84B6905BC07A0.title: "Strays"
+	quest.5A863B3669E8473C.quest_desc: ["And another."]
+	quest.5A863B3669E8473C.title: "Evokers: more"
+	quest.5AAE5EEB5CFCCE99.quest_desc: ["Its name tells you where to look."]
+	quest.5AAE5EEB5CFCCE99.title: "Dripstone creeper"
+	quest.5AFDA4F330144496.quest_desc: ["Throw pearls until one crawls out."]
+	quest.5AFDA4F330144496.title: "Endermites"
+	quest.5B19D24412553666.quest_desc: ["A zombie from the jungle."]
+	quest.5B19D24412553666.title: "Thicket"
+	quest.5B2DE3AF63BC2909.quest_desc: ["The tower first."]
+	quest.5B2DE3AF63BC2909.title: "Pillagers: more"
+	quest.5B75B8E626A8474A.quest_desc: ["At the top of a very tall palace."]
+	quest.5B75B8E626A8474A.title: "The Snow Queen"
+	quest.5BF94F8E0EF90480.quest_desc: ["Three skulls, was it?"]
+	quest.5BF94F8E0EF90480.title: "Wither skeletons: more"
+	quest.5C75E81ED5B58C8E.quest_desc: ["The Slider, in the Aether. Only a pickaxe hurts it."]
+	quest.5C75E81ED5B58C8E.title: "&cOther worlds"
+	quest.5CA239A129857B31.quest_desc: ["It starts with ten."]
+	quest.5CA239A129857B31.title: "Zombies"
+	quest.5D118A6B4C2C1B86.quest_desc: ["Zombies, dried. Look in the desert."]
+	quest.5D118A6B4C2C1B86.title: "Husks"
+	quest.5DC5A011305F913F.quest_desc: ["They fly a flag, you can't miss it."]
+	quest.5DC5A011305F913F.title: "Pillagers"
+	quest.5E19D7E7513ACAC3.quest_desc: ["Its name tells you where to look."]
+	quest.5E19D7E7513ACAC3.title: "Coral Enderman"
+	quest.5FAB50521EEA32F6.quest_desc: ["And again."]
+	quest.5FAB50521EEA32F6.title: "Ghasts: more"
+	quest.7003CD993C48AC9A.quest_desc: ["You can look up again."]
+	quest.7003CD993C48AC9A.title: "Endermen: the lot"
+	quest.705DA6066CEB942B.quest_desc: ["They jump, you duck."]
+	quest.705DA6066CEB942B.title: "Magma cubes"
+	quest.7148FD2E6B060501.quest_desc: ["Hit his ice back at him."]
+	quest.7148FD2E6B060501.title: "The Sun Spirit"
+	quest.717AD493DA8F3BD0.quest_desc: ["Its name tells you where to look."]
+	quest.717AD493DA8F3BD0.title: "Crimson Enderman"
+	quest.72620896DA455D62.quest_desc: ["By day they only look at you."]
+	quest.72620896DA455D62.title: "Spiders: more"
+	quest.72F0347F6E34775E.quest_desc: ["The Ender Guardian. Bring good armor to all of these."]
+	quest.72F0347F6E34775E.title: "&cL_Ender's Cataclysm"
+	quest.7347D8E2D5B6E1D8.quest_desc: ["Take off the metal."]
+	quest.7347D8E2D5B6E1D8.title: "A lightning dragon"
+	quest.7384FB8C5DC97F84.quest_desc: ["It nests in the cold."]
+	quest.7384FB8C5DC97F84.title: "An ice dragon"
+	quest.73D376E6962C5354.quest_desc: ["Break the spawner last."]
+	quest.73D376E6962C5354.title: "Cave spiders: more"
+	quest.74606615984CC5BD.quest_desc: ["Its name tells you where to look."]
+	quest.74606615984CC5BD.title: "Badlands Enderman"
+	quest.7552FDBABF8D7D75.quest_desc: ["You look tired."]
+	quest.7552FDBABF8D7D75.title: "Phantoms: more"
+	quest.75888703BC1D58C0.quest_desc: ["Send it back to them."]
+	quest.75888703BC1D58C0.title: "Ghasts"
+	quest.75BDB56FC861866E.quest_desc: ["A cyclops. He counts his sheep."]
+	quest.75BDB56FC861866E.title: "&cBeasts of legend"
+	quest.762ECCD88B5B6542.quest_desc: ["Its name tells you where to look."]
+	quest.762ECCD88B5B6542.title: "Cave creeper"
+	quest.774C2751FB548BF9.quest_desc: ["Keep a door between you."]
+	quest.774C2751FB548BF9.title: "Vindicators: more"
+	quest.777F2C8550588343.quest_desc: ["Not a rattle left."]
+	quest.777F2C8550588343.title: "Skeletons: the lot"
+	quest.781D26EACDFFEF8B.quest_desc: ["The hut is for sale."]
+	quest.781D26EACDFFEF8B.title: "Witches: the lot"
+	quest.782FDF30F406CAB9.quest_desc: ["No wind."]
+	quest.782FDF30F406CAB9.title: "Breezes: the lot"
+	quest.787EA809D1E5F5A8.quest_desc: ["Do not look."]
+	quest.787EA809D1E5F5A8.title: "The Gorgon"
+	quest.7900FF9B7C26B348.quest_desc: ["He heals when he hits you."]
+	quest.7900FF9B7C26B348.title: "Ignis"
+	quest.7938252DCDA20C8B.quest_desc: ["Watch him, he comes from behind."]
+	quest.7938252DCDA20C8B.title: "Maledictus"
+	quest.798F2DDCA328DC41.quest_desc: ["Its name tells you where to look."]
+	quest.798F2DDCA328DC41.title: "Soul Enderman"
+	quest.7A6848564A1A854F.quest_desc: ["Its name tells you where to look."]
+	quest.7A6848564A1A854F.title: "Swamp creeper"
+	quest.7B058D3E1A31C202.quest_desc: ["They fear warped fungus."]
+	quest.7B058D3E1A31C202.title: "Hoglins: more"
+	quest.7B1E2222A33ED686.quest_desc: ["Hit, step back, hit."]
+	quest.7B1E2222A33ED686.title: "Creepers"
+	quest.7B49323EF1FB8C3D.quest_desc: ["Arrows do nothing. Walk up to it."]
+	quest.7B49323EF1FB8C3D.title: "Breezes"
+	quest.7BA1E5F9228281D0.quest_desc: ["Dust everywhere, but no webs."]
+	quest.7BA1E5F9228281D0.title: "Spiders: the lot"
+	quest.7BC34F981C1EC9ED.quest_desc: ["Someone pays for every one of these. The kill has to be yours, or a teammate's: machines earn nothing here. Every bounty is paid once."]
+	quest.7BC34F981C1EC9ED.title: "&cBounties"
+	quest.7C0B4BC708645C7E.quest_desc: ["Its name tells you where to look."]
+	quest.7C0B4BC708645C7E.title: "Desert Enderman"
+	quest.7CF8B10A7CAA6446.quest_desc: ["Its name tells you where to look."]
+	quest.7CF8B10A7CAA6446.title: "Spruce creeper"
+	quest.7D2CA3CB9ECDC397.quest_desc: ["Snowballs hurt them."]
+	quest.7D2CA3CB9ECDC397.title: "Blazes"
+	quest.7E01A3A92605FB46.quest_desc: ["Its name tells you where to look."]
+	quest.7E01A3A92605FB46.title: "Birch creeper"
+	quest.7E1B7EEF7E604D9F.quest_desc: ["All axes down."]
+	quest.7E1B7EEF7E604D9F.title: "Vindicators: the lot"
+	quest.7E4F784B1BFCC53D.quest_desc: ["Skeletons from the swamp. Their arrows are poisoned."]
+	quest.7E4F784B1BFCC53D.title: "Bogged"
+	quest.7E75DC1209B02ACC.quest_desc: ["It jumps. Be on land."]
+	quest.7E75DC1209B02ACC.title: "A sea serpent"
+	quest.7E7808E5AD7F9B54.quest_desc: ["Small and poisonous. Look in old mines."]
+	quest.7E7808E5AD7F9B54.title: "Cave spiders"
+	quest.7E90276530E55A08.quest_desc: ["They live in the stone of strongholds."]
+	quest.7E90276530E55A08.title: "Silverfish"
+	quest.7EC9FC70093E6DD7.quest_desc: ["He throws you. Come back."]
+	quest.7EC9FC70093E6DD7.title: "The Alpha Yeti"
+	quest.7ECE62CD6BD1A52F.quest_desc: ["Its name tells you where to look."]
+	quest.7ECE62CD6BD1A52F.title: "Ice spike Enderman"
+	quest.7F0D4C9CE00A1433.quest_desc: ["Its name tells you where to look."]
+	quest.7F0D4C9CE00A1433.title: "Jungle creeper"
+	quest.7F8765BD508DFD3E.quest_desc: ["Draconic Evolution's, at the middle of chaos."]
+	quest.7F8765BD508DFD3E.title: "The Draconic Guardian"
+}

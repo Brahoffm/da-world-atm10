@@ -4,13 +4,17 @@ import json, math, os
 DATA = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'quest_flow.json'), encoding='utf-8'))
 
 def items(q):
-    out = [i for w in q[3] for i in (w[0] if isinstance(w, tuple) else w).replace('any ', '').split() if i[0] != '#']
+    if q[3] == 'check': return []
+    out = [i for w in q[3] if not (w[0] if isinstance(w, tuple) else w).startswith('kill ') for i in (w[0] if isinstance(w, tuple) else w).replace('any ', '').split() if i[0] != '#']
     return out
+
+def q_kill(q): return q[3][0][0] if q[3] != 'check' and isinstance(q[3][0], tuple) and q[3][0][0].startswith('kill ') else None
 
 def link(parts, Q, own, first):
     """parts: [[key, ...], ...]; own: links the author set by hand. Returns key -> the one quest it hangs on, by recipe where there is one"""
     up = {}; seen = [first]
     def made(k, among):                       # the latest of the earlier quests that this one is really made from
+        if q_kill(Q[k]): return next((o for o in reversed(among) if q_kill(Q[o]) == q_kill(Q[k])), None)       # more of the same
         need = {x for i in items(Q[k]) for x in DATA['made'].get(i, [])}
         return next((o for o in reversed(among) if o != first and need & set(items(Q[o]))), None)
     for part in parts:

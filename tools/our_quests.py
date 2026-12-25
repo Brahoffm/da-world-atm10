@@ -194,6 +194,8 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         else:
             for n, w in enumerate(want):
                 i, count = w if isinstance(w, tuple) else (w, 1)
+                if i.startswith('kill '):
+                    assert icon and name, k; c.append(f'\t\t\t\t{{ entity: "{i[5:]}", id: "{new(k + "/task" + str(n))}", type: "kill", value: {count}L }}'); continue
                 if i.startswith('any '):      # one of several: "any <item> <item> #<tag>"
                     each = [f'item_tag({a[1:]})' if a[0] == '#' else f'item({item(a)})' for a in i.split()[1:]]; f = each[0] if len(each) == 1 else 'or(' + ''.join(each) + ')'; assert name and icon, k
                     c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {{ components: {{ "ftbfiltersystem:filter": "{f}" }}, count: 1, id: "ftbfiltersystem:smart_filter" }}, type: "item" }}'); continue

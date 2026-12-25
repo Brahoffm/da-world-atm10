@@ -1,0 +1,265 @@
+{
+	chapter.75F451C1903F6164.title: "&bArmor"
+	quest.103B89E6D59928CD.quest_desc: ["The rare one."]
+	quest.103B89E6D59928CD.title: "Red deathworm"
+	quest.1050E158B4FAFCB1.quest_desc: ["Only two parts, and they stay with you when you die."]
+	quest.1050E158B4FAFCB1.title: "Phantom"
+	quest.122AC5CE66B18C2A.quest_desc: ["Lightning."]
+	quest.122AC5CE66B18C2A.title: "Copper scales"
+	quest.12A89D348A93F64C.quest_desc: ["Current runs around you, not through you."]
+	quest.12A89D348A93F64C.title: "Faraday suit"
+	quest.1356D5F2E8F113D9.quest_desc: ["Ars Elemancy joins them: fire and earth."]
+	quest.1356D5F2E8F113D9.title: "&bTwo schools"
+	quest.13B2D8EF6B9F8106.quest_desc: ["All four."]
+	quest.13B2D8EF6B9F8106.title: "Elemancer"
+	quest.14AC3827DFC0984A.quest_desc: ["Air and earth."]
+	quest.14AC3827DFC0984A.title: "Silt"
+	quest.153C07291BE6E423.quest_desc: ["A cold troll, tanned."]
+	quest.153C07291BE6E423.title: "Frost troll"
+	quest.168B62C29B446512.quest_desc: ["You fish for it. Good for swimmers."]
+	quest.168B62C29B446512.title: "Neptunium"
+	quest.168D512B8C540A1F.quest_desc: ["Silver. The dead don't like it."]
+	quest.168D512B8C540A1F.title: "&bIce and Fire"
+	quest.1693A0E97D6B241D.quest_desc: ["Off the Alpha Yeti. Whoever hits you freezes."]
+	quest.1693A0E97D6B241D.title: "Yeti"
+	quest.1752992AFF3BA83F.quest_desc: ["Modern Industrialization, extended."]
+	quest.1752992AFF3BA83F.title: "Nano suit"
+	quest.17896D25989DFFF2.quest_desc: ["From sap. A mask and a chestplate, no more than that."]
+	quest.17896D25989DFFF2.title: "Amaramber"
+	quest.1891D6E8A4588F10.quest_desc: ["Ice."]
+	quest.1891D6E8A4588F10.title: "Blue scales"
+	quest.199868FBD4586621.quest_desc: ["Water and earth."]
+	quest.199868FBD4586621.title: "Mire"
+	quest.19B3B31E984765AF.quest_desc: ["Nobody makes it. Villagers sell it, zombies wear it."]
+	quest.19B3B31E984765AF.title: "Chainmail"
+	quest.1BF61B3973D93FCA.quest_desc: ["The second."]
+	quest.1BF61B3973D93FCA.title: "Prudentium"
+	quest.1D259DEBAD606BE1.quest_desc: ["It protects better the more it is worn down."]
+	quest.1D259DEBAD606BE1.title: "&bThe Aether"
+	quest.1E7821A566402A7D.quest_desc: ["It shone."]
+	quest.1E7821A566402A7D.title: "Bronze serpent"
+	quest.1EA314C96B6E8726.quest_desc: ["The third."]
+	quest.1EA314C96B6E8726.title: "Tertium"
+	quest.1EE8CBB44356B4E6.quest_desc: ["Oritech's, and it needs charge."]
+	quest.1EE8CBB44356B4E6.title: "Exo suit"
+	quest.1FAC8615E36DA941.quest_desc: ["Iron and a dragon's blood, in a forge that a dragon heats."]
+	quest.1FAC8615E36DA941.title: "Fire dragonsteel"
+	quest.1FAFEB75F13D95DA.quest_desc: ["And from far below."]
+	quest.1FAFEB75F13D95DA.title: "Depth"
+	quest.301344BC6223DA01.quest_desc: ["Brass, and spells behind it."]
+	quest.301344BC6223DA01.title: "Machinaguard"
+	quest.303676F9C88C8022.quest_desc: ["The Undergarden's best."]
+	quest.303676F9C88C8022.title: "Utherium"
+	quest.30386D7C1DB5B61E.quest_desc: ["A bad sign at sea."]
+	quest.30386D7C1DB5B61E.title: "Red serpent"
+	quest.3104833C614FD3F3.quest_desc: ["Steel, the plain way."]
+	quest.3104833C614FD3F3.title: "&bMetals"
+	quest.311771212402F08A.quest_desc: ["Roots, iron and a little gold."]
+	quest.311771212402F08A.title: "&bThe Twilight Forest"
+	quest.31222C2C63116DC7.quest_desc: ["Seven colors of serpent, seven sets. Good in water, all of them."]
+	quest.31222C2C63116DC7.title: "&bSea serpents"
+	quest.313F5835F73C0189.quest_desc: ["Leaves, harder than they look."]
+	quest.313F5835F73C0189.title: "Steeleaf"
+	quest.323F8FF6C496494A.quest_desc: ["Mystical Agriculture grows armor in five steps, and each is made from the last. All take augments."]
+	quest.323F8FF6C496494A.title: "&bFrom the field"
+	quest.3247D75DDABE3052.quest_desc: ["Found in silver dungeons. It carries you."]
+	quest.3247D75DDABE3052.title: "Valkyrie"
+	quest.32528D857C21BA5A.quest_desc: ["Nature's Aura again, from the End."]
+	quest.32528D857C21BA5A.title: "Sky"
+	quest.32531646CD75A1C2.quest_desc: ["From falling stars."]
+	quest.32531646CD75A1C2.title: "Aethersent"
+	quest.327672E7A909CF07.quest_desc: ["Sneak, and you are just another box."]
+	quest.327672E7A909CF07.title: "Cardboard"
+	quest.32B28210B5A44DC8.quest_desc: ["Fire."]
+	quest.32B28210B5A44DC8.title: "Green scales"
+	quest.32B6849BDE481F88.quest_desc: ["Heavy."]
+	quest.32B6849BDE481F88.title: "Osmium"
+	quest.32C08163453F5CAA.quest_desc: ["Runs on pressure. Upgrades make it whatever you need."]
+	quest.32C08163453F5CAA.title: "&bPowered suits"
+	quest.33D44E449F298FB3.quest_desc: ["For the school of water."]
+	quest.33D44E449F298FB3.title: "Water mage"
+	quest.350FE98FECD0F036.quest_desc: ["More for nature. It smells."]
+	quest.350FE98FECD0F036.title: "Plagued"
+	quest.3534815C6A4FF6F8.quest_desc: ["The last of the four."]
+	quest.3534815C6A4FF6F8.title: "Eclipse Alloy"
+	quest.357F8C7B8853FB0F.quest_desc: ["You took it for weed."]
+	quest.357F8C7B8853FB0F.title: "Green serpent"
+	quest.3599172F02D760F9.quest_desc: ["Lightning."]
+	quest.3599172F02D760F9.title: "Electric scales"
+	quest.35DC717CD6AB936E.quest_desc: ["One more, for those who can't stop. Wear all of it."]
+	quest.35DC717CD6AB936E.title: "Awakened Supremium"
+	quest.360FDD1A310F5B38.quest_desc: ["For mages who stand in front."]
+	quest.360FDD1A310F5B38.title: "Battlemage"
+	quest.37E058FDB435197A.quest_desc: ["Fire and water."]
+	quest.37E058FDB435197A.title: "Vapor"
+	quest.39B3DE9B3A978FEF.quest_desc: ["Fools a cyclops."]
+	quest.39B3DE9B3A978FEF.title: "Sheep"
+	quest.39D59F06FE8D5CBE.quest_desc: ["Hardly anything goes through it."]
+	quest.39D59F06FE8D5CBE.title: "Refined obsidian"
+	quest.39E9B20B291A1A74.quest_desc: ["Light, cheap, and you can dye it."]
+	quest.39E9B20B291A1A74.title: "&bThe first ones"
+	quest.3A1F326CD50979D7.quest_desc: ["Out of Ignis. Lava is a bath to you."]
+	quest.3A1F326CD50979D7.title: "&bFrom the great bosses"
+	quest.3AB3D608C83EF663.quest_desc: ["Copper and tin."]
+	quest.3AB3D608C83EF663.title: "Bronze"
+	quest.3AC0C9B9EC40E723.quest_desc: ["You saw it late."]
+	quest.3AC0C9B9EC40E723.title: "Deep blue serpent"
+	quest.3B82D9B0205F79CC.quest_desc: ["Blue, and good to enchant."]
+	quest.3B82D9B0205F79CC.title: "Lapis lazuli"
+	quest.3C443D67039996C2.quest_desc: ["The Undergarden's plain metal."]
+	quest.3C443D67039996C2.title: "&bOther worlds"
+	quest.3CB7BF99DA6A9325.quest_desc: ["More for the magic of the End."]
+	quest.3CB7BF99DA6A9325.title: "Shadow-walker"
+	quest.3D3B94ABBB712EDA.quest_desc: ["Lightning."]
+	quest.3D3B94ABBB712EDA.title: "Black scales"
+	quest.3D50C92988D64014.quest_desc: ["Fill it with oxygen before you go."]
+	quest.3D50C92988D64014.title: "&bFor space"
+	quest.3DA87DCAFA59854C.quest_desc: ["Out of Maledictus."]
+	quest.3DA87DCAFA59854C.title: "Cursium"
+	quest.3EB1A0460547D45E.quest_desc: ["Ice."]
+	quest.3EB1A0460547D45E.title: "White scales"
+	quest.3F3B4BAE08AB0650.quest_desc: ["Fire."]
+	quest.3F3B4BAE08AB0650.title: "Bronze scales"
+	quest.3F4C0F4A90706184.quest_desc: ["Roots Classic. Bark and leaves."]
+	quest.3F4C0F4A90706184.title: "Sylvan"
+	quest.3F6FD38FE9D6BB51.quest_desc: ["The third. From here on they hold power."]
+	quest.3F6FD38FE9D6BB51.title: "Celestigem"
+	quest.3FE7D13D15305BCE.quest_desc: ["More for blood."]
+	quest.3FE7D13D15305BCE.title: "Cultist"
+	quest.5008A199996B35F9.quest_desc: ["Hard to miss."]
+	quest.5008A199996B35F9.title: "Purple serpent"
+	quest.50DFEE782E654ACC.quest_desc: ["Fire."]
+	quest.50DFEE782E654ACC.title: "Gray scales"
+	quest.51DA828DD8C2009C.quest_desc: ["Both at once."]
+	quest.51DA828DD8C2009C.title: "Nano-quantum suit"
+	quest.52867D57FAD98CBD.quest_desc: ["Are you sure it is there?"]
+	quest.52867D57FAD98CBD.title: "Unrealium"
+	quest.530C4A002CEA2096.quest_desc: ["For the school of air."]
+	quest.530C4A002CEA2096.title: "Air mage"
+	quest.532CEDC3BF814F1E.quest_desc: ["One part stops a quarter of all harm. You can do that sum."]
+	quest.532CEDC3BF814F1E.title: "Quantum armor"
+	quest.536512622D714DAB.quest_desc: ["From the knights below the stronghold."]
+	quest.536512622D714DAB.title: "Knightmetal"
+	quest.53A4C9FB9336C123.quest_desc: ["From the Otherside."]
+	quest.53A4C9FB9336C123.title: "Resonarium"
+	quest.53B572B28FDD2D26.quest_desc: ["A bit of both."]
+	quest.53B572B28FDD2D26.title: "Arcanist"
+	quest.5410A91D58C7FFDD.quest_desc: ["For the places where the ground is hot."]
+	quest.5410A91D58C7FFDD.title: "Netherite space suit"
+	quest.5411CD5AA156C88E.quest_desc: ["Ice."]
+	quest.5411CD5AA156C88E.title: "Sapphire scales"
+	quest.558774868D622362.quest_desc: ["Ice."]
+	quest.558774868D622362.title: "Silver scales"
+	quest.55D7C8D14BEE29F5.quest_desc: ["From another desert."]
+	quest.55D7C8D14BEE29F5.title: "White deathworm"
+	quest.55EFB25D1153F54D.quest_desc: ["A little more engineer."]
+	quest.55EFB25D1153F54D.title: "Technomancer"
+	quest.56C40568E254EB35.quest_desc: ["Where every wizard starts."]
+	quest.56C40568E254EB35.title: "&bIron's robes"
+	quest.56F8C924A33E2881.quest_desc: ["Every full set in the pack that you can get. Each quest wants all four parts at once, on you or in your bags. Wear what you like best, collect the rest."]
+	quest.56F8C924A33E2881.title: "&bArmor"
+	quest.575E6C7C3B377106.quest_desc: ["Ars Nouveau, light: the most mana, the least cover."]
+	quest.575E6C7C3B377106.title: "&bFor mages"
+	quest.578B97A084A4F81A.quest_desc: ["Jump higher in the full set."]
+	quest.578B97A084A4F81A.title: "Gravitite"
+	quest.58116E825B9094F1.quest_desc: ["Mekanism's own cut."]
+	quest.58116E825B9094F1.title: "Steel"
+	quest.58953B31B111F1EE.quest_desc: ["A set for each color of dragon. This one flew over warm lands and breathed fire."]
+	quest.58953B31B111F1EE.title: "&bDragon scales"
+	quest.58B74E86CAEB096C.quest_desc: ["More for lightning."]
+	quest.58B74E86CAEB096C.title: "Electromancer"
+	quest.58C718D04177AFE8.quest_desc: ["Good enough for your first nights."]
+	quest.58C718D04177AFE8.title: "Iron"
+	quest.58D3D4A7E81A4464.quest_desc: ["Air to breathe, and a way up."]
+	quest.58D3D4A7E81A4464.title: "Jet suit"
+	quest.59662B69546A53A0.quest_desc: ["A troll, tanned."]
+	quest.59662B69546A53A0.title: "Forest troll"
+	quest.5A4A479659FD31F2.quest_desc: ["The second."]
+	quest.5A4A479659FD31F2.title: "Blazegold"
+	quest.5AD30096DA9537C8.quest_desc: ["It holds modules, and knows your ME system."]
+	quest.5AD30096DA9537C8.title: "Advanced AE quantum"
+	quest.5B6D38A14BA14A4C.quest_desc: ["Nature's Aura: iron that a tree has blessed."]
+	quest.5B6D38A14BA14A4C.title: "&bOther arts"
+	quest.5BB1B381E5A10824.quest_desc: ["Blood of the hydra. Whoever hits you burns."]
+	quest.5BB1B381E5A10824.title: "Fiery"
+	quest.5C7648AFE85D4BE0.quest_desc: ["The first of four. Each can learn abilities."]
+	quest.5C7648AFE85D4BE0.title: "Ferricore"
+	quest.5D43B83291E41D76.quest_desc: ["Our own, and the last word in armor. See the Starwrought tab."]
+	quest.5D43B83291E41D76.title: "&5Cosmic"
+	quest.5DC4ED5CECB2FD53.quest_desc: ["The one from the pictures."]
+	quest.5DC4ED5CECB2FD53.title: "Wizard"
+	quest.5EF753B5099651CE.quest_desc: ["Fire does nothing to you."]
+	quest.5EF753B5099651CE.title: "Phoenix"
+	quest.5F016BAE607015B7.quest_desc: ["A large troll, tanned."]
+	quest.5F016BAE607015B7.title: "Mountain troll"
+	quest.5F04E3B23074F1B2.quest_desc: ["Iron that has been through an explosion."]
+	quest.5F04E3B23074F1B2.title: "Compressed iron"
+	quest.5F71B564773BA942.quest_desc: ["Fire and air."]
+	quest.5F71B564773BA942.title: "Cinder"
+	quest.7048706D2BD0CEF2.quest_desc: ["From below."]
+	quest.7048706D2BD0CEF2.title: "Deepsilver"
+	quest.72E403CE3DC16B59.quest_desc: ["Diamonds, lit from inside."]
+	quest.72E403CE3DC16B59.title: "Starlit diamond"
+	quest.730A46E635096566.quest_desc: ["Half mage, half engineer."]
+	quest.730A46E635096566.title: "Artificer"
+	quest.7325121C8C0F4708.quest_desc: ["Weak, but it takes enchantments well, and piglins leave you alone."]
+	quest.7325121C8C0F4708.title: "Gold"
+	quest.73FA07BB8773DF11.quest_desc: ["The fourth."]
+	quest.73FA07BB8773DF11.title: "Imperium"
+	quest.74004C4DB55E0A25.quest_desc: ["Empty it is nothing. Fill it with modules."]
+	quest.74004C4DB55E0A25.title: "MekaSuit"
+	quest.7408E9DDA8A0C5B5.quest_desc: ["Netherite, and what a Warden leaves behind."]
+	quest.7408E9DDA8A0C5B5.title: "Warden"
+	quest.746C981B62228A53.quest_desc: ["You will be seen."]
+	quest.746C981B62228A53.title: "Refined glowstone"
+	quest.74B34A7A4157EDD6.quest_desc: ["Not only for autumn."]
+	quest.74B34A7A4157EDD6.title: "Pumpkin"
+	quest.74C9DCA60B88325A.quest_desc: ["Ars Elemental: made from Ars Nouveau's, each for one school."]
+	quest.74C9DCA60B88325A.title: "Fire mage"
+	quest.74E7383521EB55DF.quest_desc: ["The fifth."]
+	quest.74E7383521EB55DF.title: "Supremium"
+	quest.7514D86706D995B5.quest_desc: ["For the school of earth."]
+	quest.7514D86706D995B5.title: "Earth mage"
+	quest.7610E516A98520B0.quest_desc: ["More for holy magic."]
+	quest.7610E516A98520B0.title: "Priest"
+	quest.762A535556CDA39F.quest_desc: ["Warm fur."]
+	quest.762A535556CDA39F.title: "Arctic"
+	quest.765F3C5D393EF212.quest_desc: ["More for evocation."]
+	quest.765F3C5D393EF212.title: "Archevoker"
+	quest.76ED325EB79E1129.quest_desc: ["Neo Vitae. It lives, and it is hungry."]
+	quest.76ED325EB79E1129.title: "Sentient"
+	quest.76FA8605F8CD1B79.quest_desc: ["The last of the seven."]
+	quest.76FA8605F8CD1B79.title: "Teal serpent"
+	quest.77FA7257592DCD18.quest_desc: ["Mana, and netherite around it."]
+	quest.77FA7257592DCD18.title: "Netherite battlemage"
+	quest.785713A05E5B0712.quest_desc: ["Good enough for the Nether."]
+	quest.785713A05E5B0712.title: "Diamond"
+	quest.788B40D3B8CA192F.quest_desc: ["More for fire."]
+	quest.788B40D3B8CA192F.title: "Pyromancer"
+	quest.79A25378B74DFF34.quest_desc: ["From the desert."]
+	quest.79A25378B74DFF34.title: "Yellow deathworm"
+	quest.7A5D1C896FC62243.quest_desc: ["Water and air."]
+	quest.7A5D1C896FC62243.title: "Tempest"
+	quest.7B00DD55D64CEB4F.quest_desc: ["Only two parts, there is no more snake."]
+	quest.7B00DD55D64CEB4F.title: "Naga"
+	quest.7B1975D1950D0C28.quest_desc: ["And with the third."]
+	quest.7B1975D1950D0C28.title: "Lightning dragonsteel"
+	quest.7B3151CAD16D948E.quest_desc: ["Lightning."]
+	quest.7B3151CAD16D948E.title: "Amethyst scales"
+	quest.7B8A9D8A61A01FBF.quest_desc: ["It goes green on you."]
+	quest.7B8A9D8A61A01FBF.title: "Copper"
+	quest.7B90582950F416BD.quest_desc: ["From hot springs."]
+	quest.7B90582950F416BD.title: "&bEternal Starlight"
+	quest.7BB79A582BB38DA2.quest_desc: ["From the cold."]
+	quest.7BB79A582BB38DA2.title: "Glacite"
+	quest.7BC0D266A8BDA8A1.quest_desc: ["The Undergarden, but cold."]
+	quest.7BC0D266A8BDA8A1.title: "Froststeel"
+	quest.7C7586DFB87E8EAF.quest_desc: ["Walks well under water."]
+	quest.7C7586DFB87E8EAF.title: "Neptune"
+	quest.7DECBCB2DF6471C8.quest_desc: ["More for ice."]
+	quest.7DECBCB2DF6471C8.title: "Cryomancer"
+	quest.7E83FDF6EC331275.quest_desc: ["The same, with the other breath."]
+	quest.7E83FDF6EC331275.title: "Ice dragonsteel"
+	quest.7F824D5C6F1B1680.quest_desc: ["Smith it from diamond with an upgrade template. It does not burn in lava."]
+	quest.7F824D5C6F1B1680.title: "Netherite"
+}

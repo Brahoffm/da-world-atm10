@@ -189,6 +189,15 @@ final class DevWonders {
         }));
     }
     // ---- mode "crafts": the chapters about other mods. Too many to wait for the book's own look around, so each item is tried on its task at once
+    /** a bounty: the prey must exist, and one that a player really kills must count */
+    private static void hunt(net.minecraft.server.level.ServerPlayer p, Object team, Object t, Object q) throws ReflectiveOperationException {
+        if (!t.getClass().getSimpleName().equals("KillTask")) return;
+        var f = t.getClass().getDeclaredField("entityTypeId"); f.setAccessible(true); var who = (net.minecraft.resources.ResourceLocation) f.get(t);
+        if (!BuiltInRegistries.ENTITY_TYPE.containsKey(who)) { log("FAILED no such prey: {} in {}", who, title(q)); return; }
+        var e = BuiltInRegistries.ENTITY_TYPE.get(who).create(p.serverLevel()); if (!(e instanceof net.minecraft.world.entity.LivingEntity prey)) { log("FAILED {} can't be hunted, in {}", who, title(q)); return; }
+        long before = (long) call(team, "getProgress", t); prey.moveTo(p.getX(), p.getY(), p.getZ());
+        call(t, "kill", team, prey); long now = (long) call(team, "getProgress", t); if (now <= before) log("FAILED a kill of {} does not count, in {}", who, title(q));
+    }
     private static void crafts(Minecraft mc) {
         at(5, () -> { mc.options.hideGui = false; mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(2); mc.resizeDisplay(); });
         at(40, safe("plan", () -> {
@@ -196,7 +205,7 @@ final class DevWonders {
             log("{} chapters", ids.size());
             for (String c : ids) at(4, () -> server(p -> { try { Object team = call(file(false), "getOrCreateTeamData", p); int done = 0, gifts = 0, bad = 0; var all = new java.util.ArrayList<Object>(quests(c, false)); int before;
                 do { before = all.size(); for (Object q : List.copyOf(all)) if ((boolean) call(team, "canStartTasks", q)) { all.remove(q);
-                    for (Object t : (java.util.Collection<?>) call(q, "getTasks")) { if (t.getClass().getSimpleName().equals("ItemTask")) { ItemStack i = one((ItemStack) call(t, "getItemStack"), title(q)); if (i.isEmpty() || BuiltInRegistries.ITEM.getKey(i.getItem()).toString().contains("missing")) { bad++; log("FAILED no item in {}", title(q)); } else if (!(boolean) t.getClass().getMethod("test", ItemStack.class).invoke(t, i)) { bad++; log("FAILED {} is not taken by {}", i, title(q)); } } call(team, "setProgress", t, (long) call(t, "getMaxProgress")); }
+                    for (Object t : (java.util.Collection<?>) call(q, "getTasks")) { if (t.getClass().getSimpleName().equals("ItemTask")) { ItemStack i = one((ItemStack) call(t, "getItemStack"), title(q)); if (i.isEmpty() || BuiltInRegistries.ITEM.getKey(i.getItem()).toString().contains("missing")) { bad++; log("FAILED no item in {}", title(q)); } else if (!(boolean) t.getClass().getMethod("test", ItemStack.class).invoke(t, i)) { bad++; log("FAILED {} is not taken by {}", i, title(q)); } } hunt(p, team, t, q); call(team, "setProgress", t, (long) call(t, "getMaxProgress")); }
                     if ((boolean) call(team, "isCompleted", q)) done++; else log("FAILED not done: {}", title(q));
                     for (Object r : (java.util.Collection<?>) call(q, "getRewards")) { p.getInventory().clearContent(); int xp = p.totalExperience; call(team, "claimReward", p, r, false); gifts++; if (p.getInventory().isEmpty() && p.totalExperience == xp) { bad++; log("FAILED empty reward in {}", title(q)); } } } } while (all.size() < before);
                 for (Object q : all) log("FAILED never opens: {}", title(q));
