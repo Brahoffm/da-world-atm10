@@ -9,6 +9,7 @@ ATM10 is All Rights Reserved for two folders, by its own LICENSE and readme file
 - [x] Main questline: Chapters 1 to 4 written (`tools/main_quests.py`)
 - [x] A tab for each content mod: 70 of them, about 3,600 quests, each hanging on what it is really made from (`tools/mod_quests.py`, `tools/crafts_*.py`, `tools/quest_flow.py`)
 - [x] Tabs across all mods: armor (131 quests), tools (110), weapons (127), bounties (160), building tips (93) (`tools/crafts_lists.py`)
+- [x] All of it in a mod of its own, Star Charts (`charts-mod`), which puts the quests into the quest book by itself
 - [ ] 63 reward tables
 - [ ] Scripts: 248 files, about 20,000 lines. They remove and change recipes in many mods, and add about 670 of their own
 - [ ] Extra files in `kubejs/data` (loot, ore placement, tags) and the pictures in `kubejs/assets/atm`
