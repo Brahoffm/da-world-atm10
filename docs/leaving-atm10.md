@@ -32,9 +32,9 @@ No other mod needs any of these to start.
 
 | Mod | What goes with it | What to do |
 | --- | --- | --- |
-| All the Modium | Three metals, the Mining Dimension, the Other, the Beyond, teleport pads | Our late metals and the Shattered Belt cover the metals; a place for mining is still missing |
-| All the Ores | Common ores, plates, gears, rods, hammers | See part 3 |
-| All the Compressed | Compressed blocks | Starwrought compresses cobblestone and Stardust; others would go |
+| All the Modium | Three metals, the Mining Dimension, the Other, the Beyond, teleport pads | Covered: the Shattered Belt is our mining world, with lost islands that carry the ores of the Overworld, the deep, the Nether and the End, and other mods' ores too. Our late metals replace the three. No match for the Other and the Beyond |
+| All the Ores | Common ores, plates, gears, rods, hammers | Covered by our Stellar Ores (branch `stellar-ores`, not merged here yet): every ore and ingot of theirs, ruby, peridot and cinnabar included |
+| All the Compressed | Compressed blocks | Starwrought compresses cobblestone, iron, copper, gold and Stardust; others would go |
 | All the Tweaks | The ATM Star and its parts | Replaced by the Cosmic Black Hole |
 | Wizard Gear, Arcanist Gear | Armour for two magic mods | Goes, or we make our own |
 | Potions Master | Potions that show ores | The scanners of IronStar Industries |
@@ -48,9 +48,9 @@ KubeJS Tweaks, All the Leaks and the Lang Splitter are open (MIT), so they could
 Other mods in the pack also have tin, lead, nickel, silver, osmium, uranium, zinc, aluminium, platinum and iridium. Their ore placement still has to be checked in a fresh world.
 
 - [ ] Choose which mod's version of each metal everything turns into (Almost Unified)
-- [ ] Only All the Ores has ruby, peridot and cinnabar ore. Chromium in Modern Industrialization has a recipe from ruby
-- [ ] Only All the Ores makes osmium plates, needed for three Mekanism modules
-- [ ] Only All the Ores makes lumium, signalum and enderium; no other mod's machines need them
+- [x] Ruby, peridot and cinnabar ore: Stellar Ores has them. Chromium in Modern Industrialization has a recipe from ruby
+- [x] Osmium plates, needed for three Mekanism modules: Stellar Ores has them
+- [x] Lumium, signalum and enderium: Stellar Ores has them
 
 ## 4. Things that would have no recipe
 
