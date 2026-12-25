@@ -10,11 +10,21 @@ ATM10 is All Rights Reserved for two folders, by its own LICENSE and readme file
 - [x] A tab for each content mod: 70 of them, about 3,600 quests, each hanging on what it is really made from (`tools/mod_quests.py`, `tools/crafts_*.py`, `tools/quest_flow.py`)
 - [x] Tabs across all mods: armor (131 quests), tools (110), weapons (127), bounties (160), building tips (93) (`tools/crafts_lists.py`)
 - [x] All of it in a mod of its own, Star Charts (`charts-mod`), which puts the quests into the quest book by itself
-- [ ] 63 reward tables
 - [ ] Scripts: 248 files, about 20,000 lines. They remove and change recipes in many mods, and add about 670 of their own
 - [ ] Extra files in `kubejs/data` (loot, ore placement, tags) and the pictures in `kubejs/assets/atm`
 - [ ] Title screen, loading screen and backgrounds (`config/fancymenu`, `config/drippyloadingscreen`)
 - [ ] Settings of the 500 mods: start from each mod's defaults and set what we want ourselves
+
+### Quests: what theirs still has and ours hasn't
+
+Compared tab by tab on 2026-12-24: theirs 4,892 quests in 67 tabs, ours 4,821 in 84.
+
+- [ ] Exploring: they ask players to find about 80 structures, 53 biomes and 12 dimensions. Ours has almost none of that (Bumblezone, Cataclysm, Ice and Fire, Iron's Spells, Undergarden, Eternal Starlight, Aether, Deeper and Darker)
+- [ ] Rewards by chance or choice: 61 reward tables, over 1,300 loot, random and choice rewards. Ours give experience and fixed items
+- [ ] Thin tabs: Productive Trees (15 quests, theirs 167), Productive Bees (38, 251), Eternal Starlight (34, 193), Mystical Agriculture (83 with Agradditions, 189), Bumblezone (28, 114), Just Dire Things (71, 154), Draconic Evolution (61, 140), Undergarden (29, 82), Artifacts (29, 50), Apothic Enchanting (inside Apotheosis, 59)
+- [ ] No tab of their own: Relics, backpacks and their upgrades, a first look at power and at pipes, Iron Furnaces, food and kitchens, tips and tricks, Pylons, a welcome page
+- [ ] Not in any quest: trash cans, Dimensional Storage, Dyson Cube, Compact Machines, Corail Tombstone, Ranged Pumps, the shrinking device
+- [ ] Other languages: theirs is translated, ours is English only
 
 ## 2. Mods made by the ATM team
 
