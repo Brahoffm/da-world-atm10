@@ -1,0 +1,1693 @@
+{
+ "root": {
+  "title": "Farming & Food",
+  "description": "Harvest crops, breed animals, fish and cook to earn Farming points.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:cooking_pot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.7,
+  "cost": 1,
+  "rewards": []
+ },
+ "gourmet_t1_1": {
+  "title": "Quick Bites",
+  "description": "+15% eating speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:consuming_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "gourmet_t1_2": {
+  "title": "Iron Stomach",
+  "description": "-10% hunger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_beef"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stamina",
+     "value": 0.444,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "gourmet_t1_3": {
+  "title": "Hearty Meals",
+  "description": "+1 heart",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:baked_potato"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "gourmet_t1_god": {
+  "title": "Second Helping I",
+  "description": "5% chance food isn't used up when eaten",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_secondhelping_5_far_gourmet_t1_god"
+    }
+   }
+  ]
+ },
+ "gourmet_t2_1": {
+  "title": "Nourished",
+  "description": "Restore a little hunger every 45 seconds",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_nourished_1_far_gourmet_t2_1"
+    }
+   }
+  ]
+ },
+ "gourmet_t2_2": {
+  "title": "Wholesome Diet",
+  "description": "+20% natural regeneration",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glistering_melon_slice"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:natural_regeneration",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "gourmet_t2_3": {
+  "title": "Quick Bites II",
+  "description": "+20% eating speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cookie"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:consuming_speed",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "gourmet_t2_god": {
+  "title": "Second Helping II",
+  "description": "10% chance food isn't used up",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_secondhelping_10_far_gourmet_t2_god"
+    }
+   }
+  ]
+ },
+ "gourmet_t3_1": {
+  "title": "Hearty Meals II",
+  "description": "+1 heart",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:beef_stew"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "gourmet_t3_c1": {
+  "title": "Feaster",
+  "description": "+25% eating speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cake"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:consuming_speed",
+     "value": 0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "gourmet_t3_c2": {
+  "title": "Ascetic",
+  "description": "-20% hunger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dried_kelp"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stamina",
+     "value": 1.0,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "gourmet_t3_god": {
+  "title": "Second Helping III",
+  "description": "20% chance food isn't used up",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_secondhelping_20_far_gourmet_t3_god"
+    }
+   }
+  ]
+ },
+ "gourmet_cap": {
+  "title": "Feast Master",
+  "description": "+2 hearts and -15% hunger. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:cooking_pot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stamina",
+     "value": 0.706,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "harvest_t1_1": {
+  "title": "Seed Pouch I",
+  "description": "5% chance harvested crops drop extra seeds",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat_seeds"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_seeds_5_far_harvest_t1_1"
+    }
+   }
+  ]
+ },
+ "harvest_t1_2": {
+  "title": "Green Thumb",
+  "description": "+0.5 luck",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone_meal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "harvest_t1_3": {
+  "title": "Light Tread",
+  "description": "You never trample farmland",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:farmland"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_lighttread_1_far_harvest_t1_3"
+    }
+   }
+  ]
+ },
+ "harvest_t1_god": {
+  "title": "Bountiful Harvest I",
+  "description": "5% chance crops drop double",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_bountiful_5_far_harvest_t1_god"
+    }
+   }
+  ]
+ },
+ "harvest_t2_1": {
+  "title": "Seed Pouch II",
+  "description": "10% chance for extra seeds",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:melon_seeds"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_seeds_10_far_harvest_t2_1"
+    }
+   }
+  ]
+ },
+ "harvest_t2_2": {
+  "title": "Replanter",
+  "description": "25% chance harvested crops replant themselves",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_replant_25_far_harvest_t2_2"
+    }
+   }
+  ]
+ },
+ "harvest_t2_3": {
+  "title": "Sickle Swing",
+  "description": "15% chance harvesting with a hoe also harvests ripe crops around it",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_hoe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_sickle_15_far_harvest_t2_3"
+    }
+   }
+  ]
+ },
+ "harvest_t2_god": {
+  "title": "Bountiful Harvest II",
+  "description": "10% chance crops drop double",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_bountiful_10_far_harvest_t2_god"
+    }
+   }
+  ]
+ },
+ "harvest_t3_1": {
+  "title": "Seed Pouch III",
+  "description": "20% chance for extra seeds",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:pumpkin_seeds"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_seeds_20_far_harvest_t3_1"
+    }
+   }
+  ]
+ },
+ "harvest_t3_c1": {
+  "title": "Reaper",
+  "description": "Sickle Swing 30%",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_hoe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_sickle_30_far_harvest_t3_c1"
+    }
+   }
+  ]
+ },
+ "harvest_t3_c2": {
+  "title": "Gardener",
+  "description": "Replanter 50%",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:flower_pot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_replant_50_far_harvest_t3_c2"
+    }
+   }
+  ]
+ },
+ "harvest_t3_god": {
+  "title": "Bountiful Harvest III",
+  "description": "20% chance crops drop double",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_bountiful_20_far_harvest_t3_god"
+    }
+   }
+  ]
+ },
+ "harvest_cap": {
+  "title": "Harvest Moon",
+  "description": "Harvested crops always replant themselves. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_hoe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_replant_100_far_harvest_cap"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "angler_t1_1": {
+  "title": "Lucky Lure",
+  "description": "+0.5 luck",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fishing_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "angler_t1_2": {
+  "title": "Patient Angler",
+  "description": "+10% experience gained",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "angler_t1_3": {
+  "title": "River Wader",
+  "description": "+10% swim speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "angler_t1_god": {
+  "title": "Double Catch I",
+  "description": "5% chance fishing gives an extra catch",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_doublecatch_5_far_angler_t1_god"
+    }
+   }
+  ]
+ },
+ "angler_t2_1": {
+  "title": "Lucky Lure II",
+  "description": "+0.5 luck",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fishing_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "angler_t2_2": {
+  "title": "Angler's Patience",
+  "description": "+10% XP from orbs",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:experience",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "angler_t2_3": {
+  "title": "Sea Legs",
+  "description": "Hold your breath longer",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:pufferfish"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "angler_t2_god": {
+  "title": "Double Catch II",
+  "description": "10% chance for an extra catch",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:salmon_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_doublecatch_10_far_angler_t2_god"
+    }
+   }
+  ]
+ },
+ "angler_t3_1": {
+  "title": "Treasure Angler",
+  "description": "+0.5 luck",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nautilus_shell"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "angler_t3_c1": {
+  "title": "Deep Sea",
+  "description": "+15% swim speed and longer breath",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:trident"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "angler_t3_c2": {
+  "title": "Old Salt",
+  "description": "+10% experience gained and +0.5 luck",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_boat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "angler_t3_god": {
+  "title": "Double Catch III",
+  "description": "20% chance for an extra catch",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tropical_fish_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_doublecatch_20_far_angler_t3_god"
+    }
+   }
+  ]
+ },
+ "angler_cap": {
+  "title": "Sea's Bounty",
+  "description": "+0.5 luck and +5% Double Catch. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:heart_of_the_sea"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_doublecatchx_5_far_angler_cap"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "rancher_t1_1": {
+  "title": "Pack Leader",
+  "description": "+10% pet damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:tamed_damage",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "rancher_t1_2": {
+  "title": "Butcher",
+  "description": "10% chance animals you kill drop an extra item",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:porkchop"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_butcher_10_far_rancher_t1_2"
+    }
+   }
+  ]
+ },
+ "rancher_t1_3": {
+  "title": "Herder",
+  "description": "+10% mount speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lead"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:mount_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "rancher_t1_god": {
+  "title": "Twins I",
+  "description": "5% chance breeding gives a second baby",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:egg"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_twins_5_far_rancher_t1_god"
+    }
+   }
+  ]
+ },
+ "rancher_t2_1": {
+  "title": "Pack Leader II",
+  "description": "+15% pet damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:tamed_damage",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "rancher_t2_2": {
+  "title": "Loyal Pets",
+  "description": "Your pets take -20% damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:name_tag"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_loyalpets_20_far_rancher_t2_2"
+    }
+   }
+  ]
+ },
+ "rancher_t2_3": {
+  "title": "Fast Growth",
+  "description": "Babies you breed grow up 25% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_fastgrowth_25_far_rancher_t2_3"
+    }
+   }
+  ]
+ },
+ "rancher_t2_god": {
+  "title": "Twins II",
+  "description": "10% chance for a second baby",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:egg"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_twins_10_far_rancher_t2_god"
+    }
+   }
+  ]
+ },
+ "rancher_t3_1": {
+  "title": "Beast Bond",
+  "description": "Your pets nearby slowly regenerate",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_beastbond_1_far_rancher_t3_1"
+    }
+   }
+  ]
+ },
+ "rancher_t3_c1": {
+  "title": "Alpha",
+  "description": "+20% pet damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wolf_armor"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:tamed_damage",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "rancher_t3_c2": {
+  "title": "Shepherd",
+  "description": "Butcher chance 25%",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shears"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_butcher_25_far_rancher_t3_c2"
+    }
+   }
+  ]
+ },
+ "rancher_t3_god": {
+  "title": "Twins III",
+  "description": "20% chance for a second baby",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:turtle_egg"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_twins_20_far_rancher_t3_god"
+    }
+   }
+  ]
+ },
+ "rancher_cap": {
+  "title": "Beastmaster",
+  "description": "+20% pet damage and +5% Twins chance. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lead"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:tamed_damage",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_twinsx_5_far_rancher_cap"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "link_t2_gourmet_harvest": {
+  "title": "Gourmet & Harvest Link",
+  "description": "+15% natural regeneration. Opens tier 2 of Gourmet and Harvest; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glistering_melon_slice"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:natural_regeneration",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_harvest_angler": {
+  "title": "Harvest & Angler Link",
+  "description": "+0.5 luck. Opens tier 2 of Harvest and Angler; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_angler_rancher": {
+  "title": "Angler & Rancher Link",
+  "description": "+10% experience gained. Opens tier 2 of Angler and Rancher; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_rancher_gourmet": {
+  "title": "Rancher & Gourmet Link",
+  "description": "+1 heart. Opens tier 2 of Rancher and Gourmet; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_gourmet_harvest": {
+  "title": "Gourmet & Harvest Link",
+  "description": "10% chance eating gives Saturation. Opens tier 3 of Gourmet and Harvest; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_cookedsat_10_far_link_t3_gourmet_harvest"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_harvest_angler": {
+  "title": "Harvest & Angler Link",
+  "description": "+10% experience gained. Opens tier 3 of Harvest and Angler; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_angler_rancher": {
+  "title": "Angler & Rancher Link",
+  "description": "+10% pet damage. Opens tier 3 of Angler and Rancher; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:tamed_damage",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_rancher_gourmet": {
+  "title": "Rancher & Gourmet Link",
+  "description": "-10% hunger. Opens tier 3 of Rancher and Gourmet; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stamina",
+     "value": 0.444,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ }
+}

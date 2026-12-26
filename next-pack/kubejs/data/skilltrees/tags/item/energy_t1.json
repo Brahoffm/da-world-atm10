@@ -1,0 +1,65 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "mekanism:basic_energy_cube",
+   "required": false
+  },
+  {
+   "id": "mekanismgenerators:heat_generator",
+   "required": false
+  },
+  {
+   "id": "mekanismgenerators:solar_generator",
+   "required": false
+  },
+  {
+   "id": "mekanism:energy_tablet",
+   "required": false
+  },
+  {
+   "id": "powah:energy_cell_starter",
+   "required": false
+  },
+  {
+   "id": "powah:solar_panel_starter",
+   "required": false
+  },
+  {
+   "id": "powah:thermo_generator_starter",
+   "required": false
+  },
+  {
+   "id": "powah:battery_starter",
+   "required": false
+  },
+  {
+   "id": "powah:energy_cell_basic",
+   "required": false
+  },
+  {
+   "id": "powah:solar_panel_basic",
+   "required": false
+  },
+  {
+   "id": "powah:thermo_generator_basic",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:capacitor_lv",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:thermoelectric_generator",
+   "required": false
+  },
+  {
+   "id": "fluxnetworks:flux_point",
+   "required": false
+  },
+  {
+   "id": "fluxnetworks:flux_plug",
+   "required": false
+  }
+ ]
+}

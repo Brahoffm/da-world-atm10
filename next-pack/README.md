@@ -7,11 +7,13 @@ Put together by Event Horizon for the coming pack in which [Stellar Ores](../ste
 - `kubejs/data/ironstar`: IronStar's drills and the Worldeater bring up our metals. With IronStar 0.5.0 the Shattered Belt is the mining world, our own original work: its islands hold the ores of every world, those of other mods too.
 - `config/almostunified`: our rules for which version wins, Star Links' shared parts included.
 - `config/mysticalcustomization`: seeds of our own for things Mystical Agriculture has none for.
+- `config/mekanismcovers.json`: turns off a way of drawing that crashes with the Sodium in this pack as soon as a world opens.
+- Skill trees and their perks, Voidrend, the Void Mantle, the Hollow Gate and the villagers' houses: brought over from `server/` by `tools/next_ours.py`, with the ATM metals in them replaced by ours. It stops if one is left.
 - `config/fancymenu`: the Event Horizon title and loading screens, drawn by `tools/make_brand.py` and then `DW_LOOK=next python tools/make_loading.py`.
 - `kubejs/startup_scripts`, `server_scripts`, `client_scripts`, `assets`: the villager jobs, their trades and their looks.
 - `config/ftbquests`: the quest book's own settings. The quests come from Star Charts.
 
-Written by `tools/next_pack.py`, then `links-mod/parts.py`; don't edit by hand. The quests for Stellar Ores are in Star Charts (`charts-mod`).
+Written by `tools/next_pack.py` (which also runs `tools/next_ours.py`), then `links-mod/parts.py`; don't edit by hand. The quests for Stellar Ores are in Star Charts (`charts-mod`).
 
 Extreme Reactors keeps its own yellorite and yellorium, because they are part of its fuel system.
 

@@ -60,3 +60,6 @@ for n, (name, tier, of, colour) in {'azure_silver': ('Azure Silver', 3, '#c:ingo
     rock = 'gem' in n or 'quartz' in n; js(f'config/mysticalcustomization/crops/{n}.json', {'name': name, 'type': 'mysticalagriculture:resource', 'tier': f'mysticalagriculture:{tier}', 'ingredient': {'tag': of[1:]} if of[0] == '#' else {'item': of}, 'color': '#' + colour,
         'textures': {'flower': 'mysticalagriculture:block/flower_' + ('rock' if rock else 'ingot'), 'essence': 'mysticalagriculture:item/essence_' + ('quartz' if rock else 'ingot')}})
 for m, l in off.items(): print(m, l)
+# Mekanism Covers draws see-through covers by a part of Sodium that newer versions no longer have: with this left on, the game crashes as soon as a world opens
+js('config/mekanismcovers.json', {'disableAdvancedCoverRendering': True, 'enableShaderCompatibleRendering': True})
+import subprocess, sys; subprocess.run([sys.executable, 'tools/next_ours.py'], check=True)

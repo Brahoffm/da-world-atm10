@@ -18,10 +18,9 @@ public final class MerchantData {
     public static final boolean STARWROUGHT = ModList.get().isLoaded("starwrought");
     @SafeVarargs private static <T> List<T> plus(List<T> base, T... ours) { List<T> l = new ArrayList<>(base); if (STARWROUGHT) l.addAll(List.of(ours)); return List.copyOf(l); }
 
-    /** one metal or another, by what the pack has: always one of them, so that the same day asks for the same place in the list */
-    private static Req metal(int count, String id, String name, String ours, String oursName) {
-        if (has(id)) return new Req(count, id, name);
-        return has(ours) ? new Req(count, ours, oursName) : new Req(count, "minecraft:netherite_ingot", "Netherite Ingot");
+    /** a metal of ours, or netherite without its mod: always one of them, so that the same day asks for the same place in the list */
+    private static Req metal(int count, String id, String name) {
+        return has(id) ? new Req(count, id, name) : new Req(count, "minecraft:netherite_ingot", "Netherite Ingot");
     }
     private static boolean has(String id) { return ModList.get().isLoaded(id.substring(0, id.indexOf(':'))); }
 
@@ -30,7 +29,7 @@ public final class MerchantData {
                     new Req(8, "mysticalagriculture:supremium_ingot", "Supremium Ingot"),
                     new Req(4, "mekanism:ultimate_control_circuit", "Ultimate Control Circuit"),
                     new Req(1, "ae2:cell_component_256k", "256k ME Storage Component"),
-                    metal(4, "allthemodium:vibranium_allthemodium_alloy_ingot", "Vibranium-Allthemodium Alloy Ingot", "ironstar:shadesteel_ingot", "Shadesteel Ingot"),
+                    metal(4, "ironstar:shadesteel_ingot", "Shadesteel Ingot"),
                     new Req(8, "powah:crystal_nitro", "Nitro Crystal"),
                     new Req(1, "draconicevolution:awakened_core", "Draconic Core"),
                     new Req(16, "mekanism:pellet_polonium", "Polonium Pellet"),
@@ -44,7 +43,7 @@ public final class MerchantData {
                     new Req(4, "mysticalagradditions:insanium_ingot", "Insanium Ingot"),
                     new Req(1, "powah:energy_cell_nitro", "Nitro Energy Cell"),
                     new Req(4, "mekanism:sps_casing", "SPS Casing"),
-                    metal(4, "allthemodium:unobtainium_ingot", "Unobtainium Ingot", "ironstar:faultsteel_ingot", "Faultsteel Ingot"),
+                    metal(4, "ironstar:faultsteel_ingot", "Faultsteel Ingot"),
                     new Req(1, "modern_industrialization:quantum_helmet", "Quantum Helmet"),
                     new Req(1, "mekanism:qio_drive_supermassive", "Supermassive QIO Drive")),
                     new Req(8, "starwrought:void_alloy", "Void Alloy Ingot"),

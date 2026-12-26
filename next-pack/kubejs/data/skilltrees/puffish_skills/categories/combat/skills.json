@@ -1,0 +1,398 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "blade_t1_1": {
+  "definition": "blade_t1_1",
+  "x": 0,
+  "y": -70,
+  "root": false
+ },
+ "blade_t1_2": {
+  "definition": "blade_t1_2",
+  "x": 0,
+  "y": -112,
+  "root": false
+ },
+ "blade_t1_3": {
+  "definition": "blade_t1_3",
+  "x": 0,
+  "y": -154,
+  "root": false
+ },
+ "blade_t1_god": {
+  "definition": "blade_t1_god",
+  "x": 0,
+  "y": -196,
+  "root": false
+ },
+ "blade_t2_1": {
+  "definition": "blade_t2_1",
+  "x": 0,
+  "y": -291,
+  "root": false
+ },
+ "blade_t2_2": {
+  "definition": "blade_t2_2",
+  "x": 0,
+  "y": -333,
+  "root": false
+ },
+ "blade_t2_3": {
+  "definition": "blade_t2_3",
+  "x": 0,
+  "y": -375,
+  "root": false
+ },
+ "blade_t2_god": {
+  "definition": "blade_t2_god",
+  "x": 0,
+  "y": -417,
+  "root": false
+ },
+ "blade_t3_1": {
+  "definition": "blade_t3_1",
+  "x": 0,
+  "y": -512,
+  "root": false
+ },
+ "blade_t3_c1": {
+  "definition": "blade_t3_c1",
+  "x": 30,
+  "y": -554,
+  "root": false
+ },
+ "blade_t3_c2": {
+  "definition": "blade_t3_c2",
+  "x": -30,
+  "y": -554,
+  "root": false
+ },
+ "blade_t3_god": {
+  "definition": "blade_t3_god",
+  "x": 0,
+  "y": -596,
+  "root": false
+ },
+ "blade_cap": {
+  "definition": "blade_cap",
+  "x": 0,
+  "y": -701,
+  "root": false
+ },
+ "precision_t1_1": {
+  "definition": "precision_t1_1",
+  "x": 70,
+  "y": 0,
+  "root": false
+ },
+ "precision_t1_2": {
+  "definition": "precision_t1_2",
+  "x": 112,
+  "y": 0,
+  "root": false
+ },
+ "precision_t1_3": {
+  "definition": "precision_t1_3",
+  "x": 154,
+  "y": 0,
+  "root": false
+ },
+ "precision_t1_4": {
+  "definition": "precision_t1_4",
+  "x": 196,
+  "y": 0,
+  "root": false
+ },
+ "precision_t1_god": {
+  "definition": "precision_t1_god",
+  "x": 238,
+  "y": 0,
+  "root": false
+ },
+ "precision_t2_1": {
+  "definition": "precision_t2_1",
+  "x": 333,
+  "y": 0,
+  "root": false
+ },
+ "precision_t2_2": {
+  "definition": "precision_t2_2",
+  "x": 375,
+  "y": 0,
+  "root": false
+ },
+ "precision_t2_3": {
+  "definition": "precision_t2_3",
+  "x": 417,
+  "y": 0,
+  "root": false
+ },
+ "precision_t2_god": {
+  "definition": "precision_t2_god",
+  "x": 459,
+  "y": 0,
+  "root": false
+ },
+ "precision_t3_1": {
+  "definition": "precision_t3_1",
+  "x": 554,
+  "y": 0,
+  "root": false
+ },
+ "precision_t3_c1": {
+  "definition": "precision_t3_c1",
+  "x": 596,
+  "y": 30,
+  "root": false
+ },
+ "precision_t3_c2": {
+  "definition": "precision_t3_c2",
+  "x": 596,
+  "y": -30,
+  "root": false
+ },
+ "precision_t3_god": {
+  "definition": "precision_t3_god",
+  "x": 638,
+  "y": 0,
+  "root": false
+ },
+ "precision_cap": {
+  "definition": "precision_cap",
+  "x": 743,
+  "y": 0,
+  "root": false
+ },
+ "bulwark_t1_1": {
+  "definition": "bulwark_t1_1",
+  "x": 0,
+  "y": 70,
+  "root": false
+ },
+ "bulwark_t1_2": {
+  "definition": "bulwark_t1_2",
+  "x": 0,
+  "y": 112,
+  "root": false
+ },
+ "bulwark_t1_3": {
+  "definition": "bulwark_t1_3",
+  "x": 0,
+  "y": 154,
+  "root": false
+ },
+ "bulwark_t1_4": {
+  "definition": "bulwark_t1_4",
+  "x": 0,
+  "y": 196,
+  "root": false
+ },
+ "bulwark_t1_god": {
+  "definition": "bulwark_t1_god",
+  "x": 0,
+  "y": 238,
+  "root": false
+ },
+ "bulwark_t2_1": {
+  "definition": "bulwark_t2_1",
+  "x": 0,
+  "y": 333,
+  "root": false
+ },
+ "bulwark_t2_2": {
+  "definition": "bulwark_t2_2",
+  "x": 0,
+  "y": 375,
+  "root": false
+ },
+ "bulwark_t2_3": {
+  "definition": "bulwark_t2_3",
+  "x": 0,
+  "y": 417,
+  "root": false
+ },
+ "bulwark_t2_4": {
+  "definition": "bulwark_t2_4",
+  "x": 0,
+  "y": 459,
+  "root": false
+ },
+ "bulwark_t2_god": {
+  "definition": "bulwark_t2_god",
+  "x": 0,
+  "y": 501,
+  "root": false
+ },
+ "bulwark_t3_1": {
+  "definition": "bulwark_t3_1",
+  "x": 0,
+  "y": 596,
+  "root": false
+ },
+ "bulwark_t3_2": {
+  "definition": "bulwark_t3_2",
+  "x": 0,
+  "y": 638,
+  "root": false
+ },
+ "bulwark_t3_c1": {
+  "definition": "bulwark_t3_c1",
+  "x": -30,
+  "y": 680,
+  "root": false
+ },
+ "bulwark_t3_c2": {
+  "definition": "bulwark_t3_c2",
+  "x": 30,
+  "y": 680,
+  "root": false
+ },
+ "bulwark_t3_god": {
+  "definition": "bulwark_t3_god",
+  "x": 0,
+  "y": 722,
+  "root": false
+ },
+ "bulwark_cap": {
+  "definition": "bulwark_cap",
+  "x": 0,
+  "y": 827,
+  "root": false
+ },
+ "survival_t1_1": {
+  "definition": "survival_t1_1",
+  "x": -70,
+  "y": 0,
+  "root": false
+ },
+ "survival_t1_2": {
+  "definition": "survival_t1_2",
+  "x": -112,
+  "y": 0,
+  "root": false
+ },
+ "survival_t1_3": {
+  "definition": "survival_t1_3",
+  "x": -154,
+  "y": 0,
+  "root": false
+ },
+ "survival_t1_4": {
+  "definition": "survival_t1_4",
+  "x": -196,
+  "y": 0,
+  "root": false
+ },
+ "survival_t1_god": {
+  "definition": "survival_t1_god",
+  "x": -238,
+  "y": 0,
+  "root": false
+ },
+ "survival_t2_1": {
+  "definition": "survival_t2_1",
+  "x": -333,
+  "y": 0,
+  "root": false
+ },
+ "survival_t2_2": {
+  "definition": "survival_t2_2",
+  "x": -375,
+  "y": 0,
+  "root": false
+ },
+ "survival_t2_3": {
+  "definition": "survival_t2_3",
+  "x": -417,
+  "y": 0,
+  "root": false
+ },
+ "survival_t2_god": {
+  "definition": "survival_t2_god",
+  "x": -459,
+  "y": 0,
+  "root": false
+ },
+ "survival_t3_1": {
+  "definition": "survival_t3_1",
+  "x": -554,
+  "y": 0,
+  "root": false
+ },
+ "survival_t3_c1": {
+  "definition": "survival_t3_c1",
+  "x": -596,
+  "y": -30,
+  "root": false
+ },
+ "survival_t3_c2": {
+  "definition": "survival_t3_c2",
+  "x": -596,
+  "y": 30,
+  "root": false
+ },
+ "survival_t3_god": {
+  "definition": "survival_t3_god",
+  "x": -638,
+  "y": 0,
+  "root": false
+ },
+ "survival_cap": {
+  "definition": "survival_cap",
+  "x": -743,
+  "y": 0,
+  "root": false
+ },
+ "link_t2_blade_precision": {
+  "definition": "link_t2_blade_precision",
+  "x": 156,
+  "y": -156,
+  "root": false
+ },
+ "link_t2_precision_bulwark": {
+  "definition": "link_t2_precision_bulwark",
+  "x": 171,
+  "y": 171,
+  "root": false
+ },
+ "link_t2_bulwark_survival": {
+  "definition": "link_t2_bulwark_survival",
+  "x": -171,
+  "y": 171,
+  "root": false
+ },
+ "link_t2_survival_blade": {
+  "definition": "link_t2_survival_blade",
+  "x": -156,
+  "y": -156,
+  "root": false
+ },
+ "link_t3_blade_precision": {
+  "definition": "link_t3_blade_precision",
+  "x": 315,
+  "y": -315,
+  "root": false
+ },
+ "link_t3_precision_bulwark": {
+  "definition": "link_t3_precision_bulwark",
+  "x": 346,
+  "y": 346,
+  "root": false
+ },
+ "link_t3_bulwark_survival": {
+  "definition": "link_t3_bulwark_survival",
+  "x": -346,
+  "y": 346,
+  "root": false
+ },
+ "link_t3_survival_blade": {
+  "definition": "link_t3_survival_blade",
+  "x": -315,
+  "y": -315,
+  "root": false
+ }
+}

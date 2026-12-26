@@ -1,0 +1,13 @@
+{
+ "title": "Energy",
+ "description": "Craft generators, batteries and energy storage to earn Energy points.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "powah:battery_starter"
+  }
+ },
+ "background": "minecraft:textures/gui/advancements/backgrounds/end.png",
+ "unlocked_by_default": true,
+ "starting_points": 1
+}

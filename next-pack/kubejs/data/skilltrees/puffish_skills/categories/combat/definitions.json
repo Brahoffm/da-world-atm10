@@ -1,0 +1,1895 @@
+{
+ "root": {
+  "title": "Combat",
+  "description": "Fight to earn Combat points. Tiers 2 and 3 open through Links between neighbouring branches.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.7,
+  "cost": 1,
+  "rewards": []
+ },
+ "blade_t1_1": {
+  "title": "Brute Force",
+  "description": "+4% melee damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "blade_t1_2": {
+  "title": "Swordsman",
+  "description": "+4% sword damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sword_damage",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "blade_t1_3": {
+  "title": "Shield Bash",
+  "description": "Blocking a melee hit knocks the attacker back",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_shieldbash_1_com_blade_t1_3"
+    }
+   }
+  ]
+ },
+ "blade_t1_god": {
+  "title": "Crushing Blow I",
+  "description": "5% chance a hit deals bonus damage equal to 10% of the target's max health",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:mace"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_crush_5_com_blade_t1_god"
+    }
+   }
+  ]
+ },
+ "blade_t2_1": {
+  "title": "Axeman",
+  "description": "+6% axe damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "blade_t2_2": {
+  "title": "Quick Hands",
+  "description": "+5% attack speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "blade_t2_3": {
+  "title": "Riposte",
+  "description": "Your next hit after blocking deals +25% damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_riposte_25_com_blade_t2_3"
+    }
+   }
+  ]
+ },
+ "blade_t2_god": {
+  "title": "Crushing Blow II",
+  "description": "10% chance for bonus damage equal to 10% of the target's max health",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:mace"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_crush_10_com_blade_t2_god"
+    }
+   }
+  ]
+ },
+ "blade_t3_1": {
+  "title": "Sweeping Edge",
+  "description": "+20% sweep damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sweeping_damage_ratio",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "blade_t3_c1": {
+  "title": "Duelist",
+  "description": "+0.5 attack reach and +5% attack speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:trident"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.entity_interaction_range",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "blade_t3_c2": {
+  "title": "Berserker",
+  "description": "+6% melee damage, -1 armor",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:redstone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": -1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "blade_t3_god": {
+  "title": "Crushing Blow III",
+  "description": "20% chance for bonus damage equal to 10% of the target's max health (5s cooldown per boss)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:mace"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_crush_20_com_blade_t3_god"
+    }
+   }
+  ]
+ },
+ "blade_cap": {
+  "title": "Warlord",
+  "description": "+6% melee damage and +5% attack speed. Needs 79 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_spent_points": 79
+ },
+ "precision_t1_1": {
+  "title": "Keen Eye",
+  "description": "+4% crit chance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spyglass"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_chance",
+     "value": 0.04,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "precision_t1_2": {
+  "title": "Steady Draw",
+  "description": "+10% bow draw speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:draw_speed",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "precision_t1_3": {
+  "title": "Arrow Ward",
+  "description": "-8% projectile damage taken",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:arrow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_projred_8_com_precision_t1_3"
+    }
+   }
+  ]
+ },
+ "precision_t1_4": {
+  "title": "Ember Ward",
+  "description": "-10% fire and lava damage taken",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:magma_cream"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_firered_10_com_precision_t1_4"
+    }
+   }
+  ]
+ },
+ "precision_t1_god": {
+  "title": "Execute I",
+  "description": "5% chance to instantly kill a non-boss below 20% health",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wither_skeleton_skull"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_execute_5_com_precision_t1_god"
+    }
+   }
+  ]
+ },
+ "precision_t2_1": {
+  "title": "Brutal Crits",
+  "description": "+20% crit damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_damage",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "precision_t2_2": {
+  "title": "Marksman",
+  "description": "+8% ranged damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:crossbow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:ranged_damage",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "precision_t2_3": {
+  "title": "Armor Piercer",
+  "description": "Ignore 2 points of armor",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spectral_arrow"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:armor_pierce",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "precision_t2_god": {
+  "title": "Execute II",
+  "description": "10% chance to instantly kill a non-boss below 20% health",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wither_skeleton_skull"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_execute_10_com_precision_t2_god"
+    }
+   }
+  ]
+ },
+ "precision_t3_1": {
+  "title": "Long Arm",
+  "description": "+0.5 attack reach",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:end_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.entity_interaction_range",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "precision_t3_c1": {
+  "title": "Sniper",
+  "description": "+15% arrow damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:target"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:arrow_damage",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "precision_t3_c2": {
+  "title": "Deflection",
+  "description": "10% chance to completely deflect a projectile",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_deflect_10_com_precision_t3_c2"
+    }
+   }
+  ]
+ },
+ "precision_t3_god": {
+  "title": "Execute III",
+  "description": "20% chance to instantly kill a non-boss below 20% health",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wither_skeleton_skull"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_execute_20_com_precision_t3_god"
+    }
+   }
+  ]
+ },
+ "precision_cap": {
+  "title": "Executioner",
+  "description": "+5% crit chance and +20% crit damage. Needs 79 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wither_skeleton_skull"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_chance",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_damage",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_spent_points": 79
+ },
+ "bulwark_t1_1": {
+  "title": "Toughened",
+  "description": "+1 heart",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "bulwark_t1_2": {
+  "title": "Iron Skin",
+  "description": "+1 armor",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "bulwark_t1_3": {
+  "title": "Shield Bearer",
+  "description": "-20% knockback while blocking",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_shieldbearer_20_com_bulwark_t1_3"
+    }
+   }
+  ]
+ },
+ "bulwark_t1_4": {
+  "title": "Quench",
+  "description": "-25% burn time",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:water_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.burning_time",
+     "value": -0.25,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "bulwark_t1_god": {
+  "title": "Last Stand I",
+  "description": "5% chance to survive a killing blow on 1 heart (60s cooldown)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_laststand_5_com_bulwark_t1_god"
+    }
+   }
+  ]
+ },
+ "bulwark_t2_1": {
+  "title": "Hardened",
+  "description": "+2 armor toughness",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor_toughness",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "bulwark_t2_2": {
+  "title": "Quick Guard",
+  "description": "A shield disabled by an axe recovers 50% faster",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_quickguard_1_com_bulwark_t2_2"
+    }
+   }
+  ]
+ },
+ "bulwark_t2_3": {
+  "title": "Hardened Hide",
+  "description": "-10% projectile damage taken",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_projred_10_com_bulwark_t2_3"
+    }
+   }
+  ]
+ },
+ "bulwark_t2_4": {
+  "title": "Steadfast",
+  "description": "+20% knockback resistance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:anvil"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "bulwark_t2_god": {
+  "title": "Last Stand II",
+  "description": "10% chance to survive a killing blow on 1 heart (60s cooldown)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_laststand_10_com_bulwark_t2_god"
+    }
+   }
+  ]
+ },
+ "bulwark_t3_1": {
+  "title": "Spiked Shield",
+  "description": "Blocking a melee hit reflects 30% of it back at the attacker",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cactus"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_spiked_30_com_bulwark_t3_1"
+    }
+   }
+  ]
+ },
+ "bulwark_t3_2": {
+  "title": "Spell Guard",
+  "description": "-10% magic damage taken",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_magicred_10_com_bulwark_t3_2"
+    }
+   }
+  ]
+ },
+ "bulwark_t3_c1": {
+  "title": "Fortress",
+  "description": "+2 armor and +2 armor toughness",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor_toughness",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "bulwark_t3_c2": {
+  "title": "Salamander",
+  "description": "-25% fire and lava damage, immune to magma blocks",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:magma_cream"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_firered_25_com_bulwark_t3_c2"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_magma_1_com_bulwark_t3_c2"
+    }
+   }
+  ]
+ },
+ "bulwark_t3_god": {
+  "title": "Last Stand III",
+  "description": "20% chance to survive a killing blow on 1 heart (60s cooldown)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_laststand_20_com_bulwark_t3_god"
+    }
+   }
+  ]
+ },
+ "bulwark_cap": {
+  "title": "Juggernaut",
+  "description": "+2 hearts, +2 armor, -15% fire and -10% projectile damage. Needs 79 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_firered_15_com_bulwark_cap"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_projred_10_com_bulwark_cap"
+    }
+   }
+  ],
+  "required_spent_points": 79
+ },
+ "survival_t1_1": {
+  "title": "Bloodthirst",
+  "description": "+2% life steal",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:redstone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:life_steal",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "survival_t1_2": {
+  "title": "Recovery",
+  "description": "+15% natural regeneration",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glistering_melon_slice"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:natural_regeneration",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "survival_t1_3": {
+  "title": "Warded Blood",
+  "description": "-8% magic damage taken",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:potion"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_magicred_8_com_survival_t1_3"
+    }
+   }
+  ]
+ },
+ "survival_t1_4": {
+  "title": "Fire Walker",
+  "description": "-10% fire and lava damage taken",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_firered_10_com_survival_t1_4"
+    }
+   }
+  ]
+ },
+ "survival_t1_god": {
+  "title": "Second Wind I",
+  "description": "5% chance to heal 2 hearts on a kill",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_secondwind_5_com_survival_t1_god"
+    }
+   }
+  ]
+ },
+ "survival_t2_1": {
+  "title": "Vitality",
+  "description": "+10% healing received",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glistering_melon_slice"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "survival_t2_2": {
+  "title": "Evasion",
+  "description": "+3% dodge chance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:phantom_membrane"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "survival_t2_3": {
+  "title": "Shield Regen",
+  "description": "Blocking a hit heals half a heart (5s cooldown)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_shieldregen_1_com_survival_t2_3"
+    }
+   }
+  ]
+ },
+ "survival_t2_god": {
+  "title": "Second Wind II",
+  "description": "10% chance to heal 2 hearts on a kill",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_secondwind_10_com_survival_t2_god"
+    }
+   }
+  ]
+ },
+ "survival_t3_1": {
+  "title": "Hex Breaker",
+  "description": "25% chance to shrug off a harmful effect",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:milk_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_cleanse_25_com_survival_t3_1"
+    }
+   }
+  ]
+ },
+ "survival_t3_c1": {
+  "title": "Vampire",
+  "description": "+3% life steal",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fermented_spider_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:life_steal",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "survival_t3_c2": {
+  "title": "Phoenix",
+  "description": "Survive a fire or lava death on 1 heart with Fire Resistance (5 min cooldown)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_phoenix_1_com_survival_t3_c2"
+    }
+   }
+  ]
+ },
+ "survival_t3_god": {
+  "title": "Second Wind III",
+  "description": "20% chance to heal 2 hearts on a kill",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_secondwind_20_com_survival_t3_god"
+    }
+   }
+  ]
+ },
+ "survival_cap": {
+  "title": "Undying",
+  "description": "+25% overheal, +3% dodge, -10% magic damage. Needs 79 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:overheal",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:dodge_chance",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_magicred_10_com_survival_cap"
+    }
+   }
+  ],
+  "required_spent_points": 79
+ },
+ "link_t2_blade_precision": {
+  "title": "Blade & Precision Link",
+  "description": "+3% crit chance. Opens tier 2 of Blade and Precision; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spyglass"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_chance",
+     "value": 0.03,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_precision_bulwark": {
+  "title": "Precision & Bulwark Link",
+  "description": "Heat Shield: -10% fire and -10% projectile damage. Opens tier 2 of Precision and Bulwark; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_firered_10_com_link_t2_precision_bulwark"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_projred_10_com_link_t2_precision_bulwark"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_bulwark_survival": {
+  "title": "Bulwark & Survival Link",
+  "description": "+1 heart. Opens tier 2 of Bulwark and Survival; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_survival_blade": {
+  "title": "Survival & Blade Link",
+  "description": "+2% life steal. Opens tier 2 of Survival and Blade; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:redstone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:life_steal",
+     "value": 0.02,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_blade_precision": {
+  "title": "Blade & Precision Link",
+  "description": "+15% crit damage. Opens tier 3 of Blade and Precision; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:crit_damage",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_precision_bulwark": {
+  "title": "Precision & Bulwark Link",
+  "description": "+1 armor and -10% fire damage. Opens tier 3 of Precision and Bulwark; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_firered_10_com_link_t3_precision_bulwark"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_bulwark_survival": {
+  "title": "Bulwark & Survival Link",
+  "description": "Shield Mastery: +1 heart and +10% knockback resistance. Opens tier 3 of Bulwark and Survival; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_survival_blade": {
+  "title": "Survival & Blade Link",
+  "description": "+4% melee damage. Opens tier 3 of Survival and Blade; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_skills": 2
+ }
+}

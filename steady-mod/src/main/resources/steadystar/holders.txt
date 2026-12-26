@@ -1,0 +1,35 @@
+# Fields of other mods that still hold a closed world: class.field, one a line; "in", "clear" and "drop" before it: see Release.java. Found with tools/HeldWorlds.java in the Event Horizon pack, 2026-12-25.
+
+# the server of a closed world
+dev.compactmods.machines.server.CompactMachinesServer.CURRENT_SERVER
+dev.compactmods.machines.api.CompactMachines.ROOM_REGISTRAR
+dev.compactmods.machines.api.CompactMachines.ROOM_DATA_ACCESSOR
+dev.compactmods.machines.api.CompactMachines.PLAYER_HISTORY_API
+dev.compactmods.machines.api.CompactMachines.SPAWN_MANAGERS
+dev.compactmods.machines.api.CompactMachines.ROOM_UPGRADE_DATA_ACCESSOR
+neoforge.com.cursee.disenchanting_table.DisenchantingTableServerNeoForge.SERVER
+earth.terrarium.adastra.AdAstra.registryAccessSupplier
+com.copycatsplus.copycats.utility.LogicalSidedProvider.server
+in net.puffish.skillsmod.SkillsMod.instance
+in observable.Observable.PROFILER$delegate
+clear com.connectivity.networkstats.NetworkStatGatherer.minuteData
+clear com.connectivity.networkstats.NetworkStatGatherer.connectionPacketData
+
+# the world the player last saw
+com.euphoriapatches.euphoria_patcher.integration.iris.DimensionShaderRefresh.lastLevel
+cn.leolezury.eternalstarlight.common.client.posteffect.PostEffectRenderer.currentLevel
+in mekanism.common.Mekanism.playerState
+software.bernie.geckolib.loading.math.MolangQueries.ACTOR
+snownee.jade.impl.ObjectDataCenter.accessor
+drop net.geforcemods.securitycraft.entity.camera.CameraViewAreaExtension.sectionRenderDispatcher
+in com.ldtteam.structurize.event.WorldRenderContext.INSTANCE
+in com.minecolonies.core.client.render.worldevent.WorldEventContext.INSTANCE
+com.buuz135.transfer_labels.storage.client.LabelClientStorage.LABELS
+reliquary.util.TooltipBuilder.context
+de.ellpeck.naturesaura.misc.LevelData.client
+blusunrize.immersiveengineering.api.wires.GlobalWireNetwork.lastClientNet
+in io.redspace.ironsspellbooks.render.animation.IronsAdjustmentModifier.INSTANCE
+clear com.buuz135.smithingtemplateviewer.SmithingTrimWrapper.INSTANCES
+drop mezz.jei.library.plugins.vanilla.anvil.AnvilHelper.ANVIL_MENU
+drop mezz.jei.library.plugins.vanilla.grindstone.GrindstoneHelper.GRINDSTONE_MENU
+drop invtweaks.events.ClientEvents.isJEIKeyboardActive

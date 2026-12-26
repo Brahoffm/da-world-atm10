@@ -1,0 +1,156 @@
+{
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "min(30 + 6 * level + 0.08 * level ^ 2, 3000) * 2.857"
+  }
+ },
+ "level_limit": 136,
+ "sources": [
+  {
+   "type": "puffish_skills:mine_block",
+   "data": {
+    "variables": {
+     "ore": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "#c:ores"
+        }
+       }
+      ]
+     },
+     "deep": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "#c:ores_in_ground/deepslate"
+        }
+       }
+      ]
+     },
+     "nether": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "#c:ores_in_ground/netherrack"
+        }
+       }
+      ]
+     },
+     "end": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "#c:ores_in_ground/end_stone"
+        }
+       }
+      ]
+     },
+     "debris": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "minecraft:ancient_debris"
+        }
+       }
+      ]
+     },
+     "atm": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "ironstar:beltium_ore"
+        }
+       }
+      ]
+     },
+     "vib": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "#c:ores/iridium"
+        }
+       }
+      ]
+     },
+     "unob": {
+      "operations": [
+       {
+        "type": "get_mined_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "ironstar:abyssite_cluster"
+        }
+       }
+      ]
+     }
+    },
+    "experience": [
+     {
+      "condition": "ore & !deep & !nether & !end & !debris & !atm & !vib & !unob",
+      "expression": "4"
+     },
+     {
+      "condition": "deep & !atm & !vib & !unob",
+      "expression": "6"
+     },
+     {
+      "condition": "nether & !atm & !vib & !unob",
+      "expression": "6"
+     },
+     {
+      "condition": "end & !atm & !vib & !unob",
+      "expression": "10"
+     },
+     {
+      "condition": "debris",
+      "expression": "25"
+     },
+     {
+      "condition": "atm",
+      "expression": "20"
+     },
+     {
+      "condition": "vib",
+      "expression": "30"
+     },
+     {
+      "condition": "unob",
+      "expression": "40"
+     }
+    ]
+   }
+  }
+ ]
+}

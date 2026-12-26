@@ -1,0 +1,368 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "conservation_t1_1": {
+  "definition": "conservation_t1_1",
+  "x": 0,
+  "y": -70,
+  "root": false
+ },
+ "conservation_t1_2": {
+  "definition": "conservation_t1_2",
+  "x": 0,
+  "y": -112,
+  "root": false
+ },
+ "conservation_t1_3": {
+  "definition": "conservation_t1_3",
+  "x": 0,
+  "y": -154,
+  "root": false
+ },
+ "conservation_t1_god": {
+  "definition": "conservation_t1_god",
+  "x": 0,
+  "y": -196,
+  "root": false
+ },
+ "conservation_t2_1": {
+  "definition": "conservation_t2_1",
+  "x": 0,
+  "y": -291,
+  "root": false
+ },
+ "conservation_t2_2": {
+  "definition": "conservation_t2_2",
+  "x": 0,
+  "y": -333,
+  "root": false
+ },
+ "conservation_t2_3": {
+  "definition": "conservation_t2_3",
+  "x": 0,
+  "y": -375,
+  "root": false
+ },
+ "conservation_t2_god": {
+  "definition": "conservation_t2_god",
+  "x": 0,
+  "y": -417,
+  "root": false
+ },
+ "conservation_t3_1": {
+  "definition": "conservation_t3_1",
+  "x": 0,
+  "y": -512,
+  "root": false
+ },
+ "conservation_t3_c1": {
+  "definition": "conservation_t3_c1",
+  "x": 30,
+  "y": -554,
+  "root": false
+ },
+ "conservation_t3_c2": {
+  "definition": "conservation_t3_c2",
+  "x": -30,
+  "y": -554,
+  "root": false
+ },
+ "conservation_t3_god": {
+  "definition": "conservation_t3_god",
+  "x": 0,
+  "y": -596,
+  "root": false
+ },
+ "conservation_cap": {
+  "definition": "conservation_cap",
+  "x": 0,
+  "y": -701,
+  "root": false
+ },
+ "capacitance_t1_1": {
+  "definition": "capacitance_t1_1",
+  "x": 70,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_t1_2": {
+  "definition": "capacitance_t1_2",
+  "x": 112,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_t1_3": {
+  "definition": "capacitance_t1_3",
+  "x": 154,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_t1_god": {
+  "definition": "capacitance_t1_god",
+  "x": 196,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_t2_1": {
+  "definition": "capacitance_t2_1",
+  "x": 291,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_t2_2": {
+  "definition": "capacitance_t2_2",
+  "x": 333,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_t2_3": {
+  "definition": "capacitance_t2_3",
+  "x": 375,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_t2_god": {
+  "definition": "capacitance_t2_god",
+  "x": 417,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_t3_1": {
+  "definition": "capacitance_t3_1",
+  "x": 512,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_t3_c1": {
+  "definition": "capacitance_t3_c1",
+  "x": 554,
+  "y": 30,
+  "root": false
+ },
+ "capacitance_t3_c2": {
+  "definition": "capacitance_t3_c2",
+  "x": 554,
+  "y": -30,
+  "root": false
+ },
+ "capacitance_t3_god": {
+  "definition": "capacitance_t3_god",
+  "x": 596,
+  "y": 0,
+  "root": false
+ },
+ "capacitance_cap": {
+  "definition": "capacitance_cap",
+  "x": 701,
+  "y": 0,
+  "root": false
+ },
+ "engineer_t1_1": {
+  "definition": "engineer_t1_1",
+  "x": 0,
+  "y": 70,
+  "root": false
+ },
+ "engineer_t1_2": {
+  "definition": "engineer_t1_2",
+  "x": 0,
+  "y": 112,
+  "root": false
+ },
+ "engineer_t1_3": {
+  "definition": "engineer_t1_3",
+  "x": 0,
+  "y": 154,
+  "root": false
+ },
+ "engineer_t1_god": {
+  "definition": "engineer_t1_god",
+  "x": 0,
+  "y": 196,
+  "root": false
+ },
+ "engineer_t2_1": {
+  "definition": "engineer_t2_1",
+  "x": 0,
+  "y": 291,
+  "root": false
+ },
+ "engineer_t2_2": {
+  "definition": "engineer_t2_2",
+  "x": 0,
+  "y": 333,
+  "root": false
+ },
+ "engineer_t2_3": {
+  "definition": "engineer_t2_3",
+  "x": 0,
+  "y": 375,
+  "root": false
+ },
+ "engineer_t2_god": {
+  "definition": "engineer_t2_god",
+  "x": 0,
+  "y": 417,
+  "root": false
+ },
+ "engineer_t3_1": {
+  "definition": "engineer_t3_1",
+  "x": 0,
+  "y": 512,
+  "root": false
+ },
+ "engineer_t3_c1": {
+  "definition": "engineer_t3_c1",
+  "x": -30,
+  "y": 554,
+  "root": false
+ },
+ "engineer_t3_c2": {
+  "definition": "engineer_t3_c2",
+  "x": 30,
+  "y": 554,
+  "root": false
+ },
+ "engineer_t3_god": {
+  "definition": "engineer_t3_god",
+  "x": 0,
+  "y": 596,
+  "root": false
+ },
+ "engineer_cap": {
+  "definition": "engineer_cap",
+  "x": 0,
+  "y": 701,
+  "root": false
+ },
+ "industrialist_t1_1": {
+  "definition": "industrialist_t1_1",
+  "x": -70,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_t1_2": {
+  "definition": "industrialist_t1_2",
+  "x": -112,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_t1_3": {
+  "definition": "industrialist_t1_3",
+  "x": -154,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_t1_god": {
+  "definition": "industrialist_t1_god",
+  "x": -196,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_t2_1": {
+  "definition": "industrialist_t2_1",
+  "x": -291,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_t2_2": {
+  "definition": "industrialist_t2_2",
+  "x": -333,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_t2_3": {
+  "definition": "industrialist_t2_3",
+  "x": -375,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_t2_god": {
+  "definition": "industrialist_t2_god",
+  "x": -417,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_t3_1": {
+  "definition": "industrialist_t3_1",
+  "x": -512,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_t3_c1": {
+  "definition": "industrialist_t3_c1",
+  "x": -554,
+  "y": -30,
+  "root": false
+ },
+ "industrialist_t3_c2": {
+  "definition": "industrialist_t3_c2",
+  "x": -554,
+  "y": 30,
+  "root": false
+ },
+ "industrialist_t3_god": {
+  "definition": "industrialist_t3_god",
+  "x": -596,
+  "y": 0,
+  "root": false
+ },
+ "industrialist_cap": {
+  "definition": "industrialist_cap",
+  "x": -701,
+  "y": 0,
+  "root": false
+ },
+ "link_t2_conservation_capacitance": {
+  "definition": "link_t2_conservation_capacitance",
+  "x": 141,
+  "y": -141,
+  "root": false
+ },
+ "link_t2_capacitance_engineer": {
+  "definition": "link_t2_capacitance_engineer",
+  "x": 141,
+  "y": 141,
+  "root": false
+ },
+ "link_t2_engineer_industrialist": {
+  "definition": "link_t2_engineer_industrialist",
+  "x": -141,
+  "y": 141,
+  "root": false
+ },
+ "link_t2_industrialist_conservation": {
+  "definition": "link_t2_industrialist_conservation",
+  "x": -141,
+  "y": -141,
+  "root": false
+ },
+ "link_t3_conservation_capacitance": {
+  "definition": "link_t3_conservation_capacitance",
+  "x": 300,
+  "y": -300,
+  "root": false
+ },
+ "link_t3_capacitance_engineer": {
+  "definition": "link_t3_capacitance_engineer",
+  "x": 300,
+  "y": 300,
+  "root": false
+ },
+ "link_t3_engineer_industrialist": {
+  "definition": "link_t3_engineer_industrialist",
+  "x": -300,
+  "y": 300,
+  "root": false
+ },
+ "link_t3_industrialist_conservation": {
+  "definition": "link_t3_industrialist_conservation",
+  "x": -300,
+  "y": -300,
+  "root": false
+ }
+}

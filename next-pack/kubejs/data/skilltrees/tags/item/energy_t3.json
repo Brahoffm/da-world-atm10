@@ -1,0 +1,97 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "mekanism:elite_energy_cube",
+   "required": false
+  },
+  {
+   "id": "mekanism:ultimate_energy_cube",
+   "required": false
+  },
+  {
+   "id": "mekanism:advanced_induction_cell",
+   "required": false
+  },
+  {
+   "id": "mekanism:elite_induction_cell",
+   "required": false
+  },
+  {
+   "id": "mekanism:ultimate_induction_cell",
+   "required": false
+  },
+  {
+   "id": "mekanismgenerators:turbine_rotor",
+   "required": false
+  },
+  {
+   "id": "mekanismgenerators:fission_reactor_casing",
+   "required": false
+  },
+  {
+   "id": "mekanismgenerators:fusion_reactor_controller",
+   "required": false
+  },
+  {
+   "id": "powah:energy_cell_blazing",
+   "required": false
+  },
+  {
+   "id": "powah:energy_cell_niotic",
+   "required": false
+  },
+  {
+   "id": "powah:energy_cell_spirited",
+   "required": false
+  },
+  {
+   "id": "powah:energy_cell_nitro",
+   "required": false
+  },
+  {
+   "id": "powah:solar_panel_blazing",
+   "required": false
+  },
+  {
+   "id": "powah:solar_panel_niotic",
+   "required": false
+  },
+  {
+   "id": "powah:solar_panel_spirited",
+   "required": false
+  },
+  {
+   "id": "powah:solar_panel_nitro",
+   "required": false
+  },
+  {
+   "id": "powah:reactor_blazing",
+   "required": false
+  },
+  {
+   "id": "powah:reactor_niotic",
+   "required": false
+  },
+  {
+   "id": "powah:reactor_spirited",
+   "required": false
+  },
+  {
+   "id": "powah:reactor_nitro",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:capacitor_hv",
+   "required": false
+  },
+  {
+   "id": "fluxnetworks:herculean_flux_storage",
+   "required": false
+  },
+  {
+   "id": "fluxnetworks:gargantuan_flux_storage",
+   "required": false
+  }
+ ]
+}

@@ -29,6 +29,7 @@ sourceSets.main.resources {
 }
 
 repositories {
+    maven { url 'https://maven.blamejared.com/' } // JEI, to know when it is done with its lists (optional in game)
     // Add here additional repositories if required by some of the dependencies below.
 }
 
@@ -126,6 +127,7 @@ configurations {
 }
 
 dependencies {
+    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:19.27.0.350"
     // Example optional mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"

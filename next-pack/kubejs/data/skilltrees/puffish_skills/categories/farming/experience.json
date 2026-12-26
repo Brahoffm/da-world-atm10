@@ -1,0 +1,221 @@
+{
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "min(30 + 6 * level + 0.08 * level ^ 2, 3000) * 2.857"
+  }
+ },
+ "level_limit": 136,
+ "sources": [
+  {
+   "type": "puffish_skills:break_block",
+   "data": {
+    "variables": {
+     "crop7": {
+      "operations": [
+       {
+        "type": "get_broken_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "#minecraft:crops",
+         "state": {
+          "age": "7"
+         }
+        }
+       }
+      ]
+     },
+     "beet": {
+      "operations": [
+       {
+        "type": "get_broken_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "minecraft:beetroots",
+         "state": {
+          "age": "3"
+         }
+        }
+       }
+      ]
+     },
+     "wart": {
+      "operations": [
+       {
+        "type": "get_broken_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "minecraft:nether_wart",
+         "state": {
+          "age": "3"
+         }
+        }
+       }
+      ]
+     },
+     "cocoa": {
+      "operations": [
+       {
+        "type": "get_broken_block_state"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "block": "minecraft:cocoa",
+         "state": {
+          "age": "2"
+         }
+        }
+       }
+      ]
+     }
+    },
+    "experience": [
+     {
+      "condition": "crop7",
+      "expression": "2"
+     },
+     {
+      "condition": "beet",
+      "expression": "2"
+     },
+     {
+      "condition": "wart",
+      "expression": "2"
+     },
+     {
+      "condition": "cocoa",
+      "expression": "2"
+     }
+    ]
+   }
+  },
+  {
+   "type": "puffish_skills:increase_stat",
+   "data": {
+    "variables": {
+     "s0": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.animals_bred"
+        }
+       }
+      ]
+     },
+     "s1": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.fish_caught"
+        }
+       }
+      ]
+     }
+    },
+    "experience": [
+     {
+      "condition": "s0",
+      "expression": "6"
+     },
+     {
+      "condition": "s1",
+      "expression": "6"
+     }
+    ]
+   }
+  },
+  {
+   "type": "puffish_skills:eat_food",
+   "data": {
+    "variables": {
+     "i0": {
+      "operations": [
+       {
+        "type": "get_eaten_item_stack"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "item": "#c:foods"
+        }
+       }
+      ]
+     }
+    },
+    "experience": [
+     {
+      "condition": "i0",
+      "expression": "1"
+     }
+    ]
+   }
+  },
+  {
+   "type": "puffish_skills:craft_item",
+   "data": {
+    "variables": {
+     "i0": {
+      "operations": [
+       {
+        "type": "get_crafted_item_stack"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "item": "#c:foods"
+        }
+       }
+      ]
+     }
+    },
+    "experience": [
+     {
+      "condition": "i0",
+      "expression": "1"
+     }
+    ]
+   }
+  },
+  {
+   "type": "puffish_skills:smelt_item",
+   "data": {
+    "variables": {
+     "i0": {
+      "operations": [
+       {
+        "type": "get_smelted_item_stack"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "item": "#c:foods"
+        }
+       }
+      ]
+     }
+    },
+    "experience": [
+     {
+      "condition": "i0",
+      "expression": "1"
+     }
+    ]
+   }
+  }
+ ]
+}

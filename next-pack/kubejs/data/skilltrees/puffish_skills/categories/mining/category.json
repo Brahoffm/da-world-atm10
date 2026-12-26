@@ -1,0 +1,13 @@
+{
+ "title": "Mining",
+ "description": "Mine ores to earn Mining points. Tiers 2 and 3 open through Links between neighbouring branches.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:iron_pickaxe"
+  }
+ },
+ "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+ "unlocked_by_default": true,
+ "starting_points": 1
+}

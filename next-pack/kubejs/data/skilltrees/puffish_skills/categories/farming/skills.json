@@ -1,0 +1,368 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "gourmet_t1_1": {
+  "definition": "gourmet_t1_1",
+  "x": 0,
+  "y": -70,
+  "root": false
+ },
+ "gourmet_t1_2": {
+  "definition": "gourmet_t1_2",
+  "x": 0,
+  "y": -112,
+  "root": false
+ },
+ "gourmet_t1_3": {
+  "definition": "gourmet_t1_3",
+  "x": 0,
+  "y": -154,
+  "root": false
+ },
+ "gourmet_t1_god": {
+  "definition": "gourmet_t1_god",
+  "x": 0,
+  "y": -196,
+  "root": false
+ },
+ "gourmet_t2_1": {
+  "definition": "gourmet_t2_1",
+  "x": 0,
+  "y": -291,
+  "root": false
+ },
+ "gourmet_t2_2": {
+  "definition": "gourmet_t2_2",
+  "x": 0,
+  "y": -333,
+  "root": false
+ },
+ "gourmet_t2_3": {
+  "definition": "gourmet_t2_3",
+  "x": 0,
+  "y": -375,
+  "root": false
+ },
+ "gourmet_t2_god": {
+  "definition": "gourmet_t2_god",
+  "x": 0,
+  "y": -417,
+  "root": false
+ },
+ "gourmet_t3_1": {
+  "definition": "gourmet_t3_1",
+  "x": 0,
+  "y": -512,
+  "root": false
+ },
+ "gourmet_t3_c1": {
+  "definition": "gourmet_t3_c1",
+  "x": 30,
+  "y": -554,
+  "root": false
+ },
+ "gourmet_t3_c2": {
+  "definition": "gourmet_t3_c2",
+  "x": -30,
+  "y": -554,
+  "root": false
+ },
+ "gourmet_t3_god": {
+  "definition": "gourmet_t3_god",
+  "x": 0,
+  "y": -596,
+  "root": false
+ },
+ "gourmet_cap": {
+  "definition": "gourmet_cap",
+  "x": 0,
+  "y": -701,
+  "root": false
+ },
+ "harvest_t1_1": {
+  "definition": "harvest_t1_1",
+  "x": 70,
+  "y": 0,
+  "root": false
+ },
+ "harvest_t1_2": {
+  "definition": "harvest_t1_2",
+  "x": 112,
+  "y": 0,
+  "root": false
+ },
+ "harvest_t1_3": {
+  "definition": "harvest_t1_3",
+  "x": 154,
+  "y": 0,
+  "root": false
+ },
+ "harvest_t1_god": {
+  "definition": "harvest_t1_god",
+  "x": 196,
+  "y": 0,
+  "root": false
+ },
+ "harvest_t2_1": {
+  "definition": "harvest_t2_1",
+  "x": 291,
+  "y": 0,
+  "root": false
+ },
+ "harvest_t2_2": {
+  "definition": "harvest_t2_2",
+  "x": 333,
+  "y": 0,
+  "root": false
+ },
+ "harvest_t2_3": {
+  "definition": "harvest_t2_3",
+  "x": 375,
+  "y": 0,
+  "root": false
+ },
+ "harvest_t2_god": {
+  "definition": "harvest_t2_god",
+  "x": 417,
+  "y": 0,
+  "root": false
+ },
+ "harvest_t3_1": {
+  "definition": "harvest_t3_1",
+  "x": 512,
+  "y": 0,
+  "root": false
+ },
+ "harvest_t3_c1": {
+  "definition": "harvest_t3_c1",
+  "x": 554,
+  "y": 30,
+  "root": false
+ },
+ "harvest_t3_c2": {
+  "definition": "harvest_t3_c2",
+  "x": 554,
+  "y": -30,
+  "root": false
+ },
+ "harvest_t3_god": {
+  "definition": "harvest_t3_god",
+  "x": 596,
+  "y": 0,
+  "root": false
+ },
+ "harvest_cap": {
+  "definition": "harvest_cap",
+  "x": 701,
+  "y": 0,
+  "root": false
+ },
+ "angler_t1_1": {
+  "definition": "angler_t1_1",
+  "x": 0,
+  "y": 70,
+  "root": false
+ },
+ "angler_t1_2": {
+  "definition": "angler_t1_2",
+  "x": 0,
+  "y": 112,
+  "root": false
+ },
+ "angler_t1_3": {
+  "definition": "angler_t1_3",
+  "x": 0,
+  "y": 154,
+  "root": false
+ },
+ "angler_t1_god": {
+  "definition": "angler_t1_god",
+  "x": 0,
+  "y": 196,
+  "root": false
+ },
+ "angler_t2_1": {
+  "definition": "angler_t2_1",
+  "x": 0,
+  "y": 291,
+  "root": false
+ },
+ "angler_t2_2": {
+  "definition": "angler_t2_2",
+  "x": 0,
+  "y": 333,
+  "root": false
+ },
+ "angler_t2_3": {
+  "definition": "angler_t2_3",
+  "x": 0,
+  "y": 375,
+  "root": false
+ },
+ "angler_t2_god": {
+  "definition": "angler_t2_god",
+  "x": 0,
+  "y": 417,
+  "root": false
+ },
+ "angler_t3_1": {
+  "definition": "angler_t3_1",
+  "x": 0,
+  "y": 512,
+  "root": false
+ },
+ "angler_t3_c1": {
+  "definition": "angler_t3_c1",
+  "x": -30,
+  "y": 554,
+  "root": false
+ },
+ "angler_t3_c2": {
+  "definition": "angler_t3_c2",
+  "x": 30,
+  "y": 554,
+  "root": false
+ },
+ "angler_t3_god": {
+  "definition": "angler_t3_god",
+  "x": 0,
+  "y": 596,
+  "root": false
+ },
+ "angler_cap": {
+  "definition": "angler_cap",
+  "x": 0,
+  "y": 701,
+  "root": false
+ },
+ "rancher_t1_1": {
+  "definition": "rancher_t1_1",
+  "x": -70,
+  "y": 0,
+  "root": false
+ },
+ "rancher_t1_2": {
+  "definition": "rancher_t1_2",
+  "x": -112,
+  "y": 0,
+  "root": false
+ },
+ "rancher_t1_3": {
+  "definition": "rancher_t1_3",
+  "x": -154,
+  "y": 0,
+  "root": false
+ },
+ "rancher_t1_god": {
+  "definition": "rancher_t1_god",
+  "x": -196,
+  "y": 0,
+  "root": false
+ },
+ "rancher_t2_1": {
+  "definition": "rancher_t2_1",
+  "x": -291,
+  "y": 0,
+  "root": false
+ },
+ "rancher_t2_2": {
+  "definition": "rancher_t2_2",
+  "x": -333,
+  "y": 0,
+  "root": false
+ },
+ "rancher_t2_3": {
+  "definition": "rancher_t2_3",
+  "x": -375,
+  "y": 0,
+  "root": false
+ },
+ "rancher_t2_god": {
+  "definition": "rancher_t2_god",
+  "x": -417,
+  "y": 0,
+  "root": false
+ },
+ "rancher_t3_1": {
+  "definition": "rancher_t3_1",
+  "x": -512,
+  "y": 0,
+  "root": false
+ },
+ "rancher_t3_c1": {
+  "definition": "rancher_t3_c1",
+  "x": -554,
+  "y": -30,
+  "root": false
+ },
+ "rancher_t3_c2": {
+  "definition": "rancher_t3_c2",
+  "x": -554,
+  "y": 30,
+  "root": false
+ },
+ "rancher_t3_god": {
+  "definition": "rancher_t3_god",
+  "x": -596,
+  "y": 0,
+  "root": false
+ },
+ "rancher_cap": {
+  "definition": "rancher_cap",
+  "x": -701,
+  "y": 0,
+  "root": false
+ },
+ "link_t2_gourmet_harvest": {
+  "definition": "link_t2_gourmet_harvest",
+  "x": 141,
+  "y": -141,
+  "root": false
+ },
+ "link_t2_harvest_angler": {
+  "definition": "link_t2_harvest_angler",
+  "x": 141,
+  "y": 141,
+  "root": false
+ },
+ "link_t2_angler_rancher": {
+  "definition": "link_t2_angler_rancher",
+  "x": -141,
+  "y": 141,
+  "root": false
+ },
+ "link_t2_rancher_gourmet": {
+  "definition": "link_t2_rancher_gourmet",
+  "x": -141,
+  "y": -141,
+  "root": false
+ },
+ "link_t3_gourmet_harvest": {
+  "definition": "link_t3_gourmet_harvest",
+  "x": 300,
+  "y": -300,
+  "root": false
+ },
+ "link_t3_harvest_angler": {
+  "definition": "link_t3_harvest_angler",
+  "x": 300,
+  "y": 300,
+  "root": false
+ },
+ "link_t3_angler_rancher": {
+  "definition": "link_t3_angler_rancher",
+  "x": -300,
+  "y": 300,
+  "root": false
+ },
+ "link_t3_rancher_gourmet": {
+  "definition": "link_t3_rancher_gourmet",
+  "x": -300,
+  "y": -300,
+  "root": false
+ }
+}

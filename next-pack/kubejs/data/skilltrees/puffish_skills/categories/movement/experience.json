@@ -1,0 +1,139 @@
+{
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "min(30 + 6 * level + 0.08 * level ^ 2, 3000) * 2.857"
+  }
+ },
+ "level_limit": 136,
+ "sources": [
+  {
+   "type": "puffish_skills:increase_stat",
+   "data": {
+    "variables": {
+     "s0": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.sprint_one_cm"
+        }
+       }
+      ]
+     },
+     "s1": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.swim_one_cm"
+        }
+       }
+      ]
+     },
+     "s2": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.climb_one_cm"
+        }
+       }
+      ]
+     },
+     "s3": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.jump"
+        }
+       }
+      ]
+     },
+     "s4": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.aviate_one_cm"
+        }
+       }
+      ]
+     },
+     "s5": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.horse_one_cm"
+        }
+       }
+      ]
+     },
+     "s6": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.boat_one_cm"
+        }
+       }
+      ]
+     }
+    },
+    "experience": [
+     {
+      "condition": "s0",
+      "expression": "0.1"
+     },
+     {
+      "condition": "s1",
+      "expression": "0.1"
+     },
+     {
+      "condition": "s2",
+      "expression": "0.3"
+     },
+     {
+      "condition": "s3",
+      "expression": "0.3"
+     },
+     {
+      "condition": "s4",
+      "expression": "0.05"
+     },
+     {
+      "condition": "s5",
+      "expression": "0.05"
+     },
+     {
+      "condition": "s6",
+      "expression": "0.03"
+     }
+    ]
+   }
+  }
+ ]
+}

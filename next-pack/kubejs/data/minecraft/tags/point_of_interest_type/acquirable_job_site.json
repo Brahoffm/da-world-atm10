@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "dwquests:engineer",
+  "dwquests:network_tech",
+  "dwquests:technician"
+ ]
+}

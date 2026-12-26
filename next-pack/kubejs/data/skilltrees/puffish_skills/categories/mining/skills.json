@@ -1,0 +1,368 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "excavation_t1_1": {
+  "definition": "excavation_t1_1",
+  "x": 0,
+  "y": -70,
+  "root": false
+ },
+ "excavation_t1_2": {
+  "definition": "excavation_t1_2",
+  "x": 0,
+  "y": -112,
+  "root": false
+ },
+ "excavation_t1_3": {
+  "definition": "excavation_t1_3",
+  "x": 0,
+  "y": -154,
+  "root": false
+ },
+ "excavation_t1_god": {
+  "definition": "excavation_t1_god",
+  "x": 0,
+  "y": -196,
+  "root": false
+ },
+ "excavation_t2_1": {
+  "definition": "excavation_t2_1",
+  "x": 0,
+  "y": -291,
+  "root": false
+ },
+ "excavation_t2_2": {
+  "definition": "excavation_t2_2",
+  "x": 0,
+  "y": -333,
+  "root": false
+ },
+ "excavation_t2_3": {
+  "definition": "excavation_t2_3",
+  "x": 0,
+  "y": -375,
+  "root": false
+ },
+ "excavation_t2_god": {
+  "definition": "excavation_t2_god",
+  "x": 0,
+  "y": -417,
+  "root": false
+ },
+ "excavation_t3_1": {
+  "definition": "excavation_t3_1",
+  "x": 0,
+  "y": -512,
+  "root": false
+ },
+ "excavation_t3_c1": {
+  "definition": "excavation_t3_c1",
+  "x": 30,
+  "y": -554,
+  "root": false
+ },
+ "excavation_t3_c2": {
+  "definition": "excavation_t3_c2",
+  "x": -30,
+  "y": -554,
+  "root": false
+ },
+ "excavation_t3_god": {
+  "definition": "excavation_t3_god",
+  "x": 0,
+  "y": -596,
+  "root": false
+ },
+ "excavation_cap": {
+  "definition": "excavation_cap",
+  "x": 0,
+  "y": -701,
+  "root": false
+ },
+ "ultimine_t1_1": {
+  "definition": "ultimine_t1_1",
+  "x": 70,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_t1_2": {
+  "definition": "ultimine_t1_2",
+  "x": 112,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_t1_3": {
+  "definition": "ultimine_t1_3",
+  "x": 154,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_t1_god": {
+  "definition": "ultimine_t1_god",
+  "x": 196,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_t2_1": {
+  "definition": "ultimine_t2_1",
+  "x": 291,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_t2_2": {
+  "definition": "ultimine_t2_2",
+  "x": 333,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_t2_3": {
+  "definition": "ultimine_t2_3",
+  "x": 375,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_t2_god": {
+  "definition": "ultimine_t2_god",
+  "x": 417,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_t3_1": {
+  "definition": "ultimine_t3_1",
+  "x": 512,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_t3_c1": {
+  "definition": "ultimine_t3_c1",
+  "x": 554,
+  "y": 30,
+  "root": false
+ },
+ "ultimine_t3_c2": {
+  "definition": "ultimine_t3_c2",
+  "x": 554,
+  "y": -30,
+  "root": false
+ },
+ "ultimine_t3_god": {
+  "definition": "ultimine_t3_god",
+  "x": 596,
+  "y": 0,
+  "root": false
+ },
+ "ultimine_cap": {
+  "definition": "ultimine_cap",
+  "x": 701,
+  "y": 0,
+  "root": false
+ },
+ "prospector_t1_1": {
+  "definition": "prospector_t1_1",
+  "x": 0,
+  "y": 70,
+  "root": false
+ },
+ "prospector_t1_2": {
+  "definition": "prospector_t1_2",
+  "x": 0,
+  "y": 112,
+  "root": false
+ },
+ "prospector_t1_3": {
+  "definition": "prospector_t1_3",
+  "x": 0,
+  "y": 154,
+  "root": false
+ },
+ "prospector_t1_god": {
+  "definition": "prospector_t1_god",
+  "x": 0,
+  "y": 196,
+  "root": false
+ },
+ "prospector_t2_1": {
+  "definition": "prospector_t2_1",
+  "x": 0,
+  "y": 291,
+  "root": false
+ },
+ "prospector_t2_2": {
+  "definition": "prospector_t2_2",
+  "x": 0,
+  "y": 333,
+  "root": false
+ },
+ "prospector_t2_3": {
+  "definition": "prospector_t2_3",
+  "x": 0,
+  "y": 375,
+  "root": false
+ },
+ "prospector_t2_god": {
+  "definition": "prospector_t2_god",
+  "x": 0,
+  "y": 417,
+  "root": false
+ },
+ "prospector_t3_1": {
+  "definition": "prospector_t3_1",
+  "x": 0,
+  "y": 512,
+  "root": false
+ },
+ "prospector_t3_c1": {
+  "definition": "prospector_t3_c1",
+  "x": -30,
+  "y": 554,
+  "root": false
+ },
+ "prospector_t3_c2": {
+  "definition": "prospector_t3_c2",
+  "x": 30,
+  "y": 554,
+  "root": false
+ },
+ "prospector_t3_god": {
+  "definition": "prospector_t3_god",
+  "x": 0,
+  "y": 596,
+  "root": false
+ },
+ "prospector_cap": {
+  "definition": "prospector_cap",
+  "x": 0,
+  "y": 701,
+  "root": false
+ },
+ "delver_t1_1": {
+  "definition": "delver_t1_1",
+  "x": -70,
+  "y": 0,
+  "root": false
+ },
+ "delver_t1_2": {
+  "definition": "delver_t1_2",
+  "x": -112,
+  "y": 0,
+  "root": false
+ },
+ "delver_t1_3": {
+  "definition": "delver_t1_3",
+  "x": -154,
+  "y": 0,
+  "root": false
+ },
+ "delver_t1_god": {
+  "definition": "delver_t1_god",
+  "x": -196,
+  "y": 0,
+  "root": false
+ },
+ "delver_t2_1": {
+  "definition": "delver_t2_1",
+  "x": -291,
+  "y": 0,
+  "root": false
+ },
+ "delver_t2_2": {
+  "definition": "delver_t2_2",
+  "x": -333,
+  "y": 0,
+  "root": false
+ },
+ "delver_t2_3": {
+  "definition": "delver_t2_3",
+  "x": -375,
+  "y": 0,
+  "root": false
+ },
+ "delver_t2_god": {
+  "definition": "delver_t2_god",
+  "x": -417,
+  "y": 0,
+  "root": false
+ },
+ "delver_t3_1": {
+  "definition": "delver_t3_1",
+  "x": -512,
+  "y": 0,
+  "root": false
+ },
+ "delver_t3_c1": {
+  "definition": "delver_t3_c1",
+  "x": -554,
+  "y": -30,
+  "root": false
+ },
+ "delver_t3_c2": {
+  "definition": "delver_t3_c2",
+  "x": -554,
+  "y": 30,
+  "root": false
+ },
+ "delver_t3_god": {
+  "definition": "delver_t3_god",
+  "x": -596,
+  "y": 0,
+  "root": false
+ },
+ "delver_cap": {
+  "definition": "delver_cap",
+  "x": -701,
+  "y": 0,
+  "root": false
+ },
+ "link_t2_excavation_ultimine": {
+  "definition": "link_t2_excavation_ultimine",
+  "x": 141,
+  "y": -141,
+  "root": false
+ },
+ "link_t2_ultimine_prospector": {
+  "definition": "link_t2_ultimine_prospector",
+  "x": 141,
+  "y": 141,
+  "root": false
+ },
+ "link_t2_prospector_delver": {
+  "definition": "link_t2_prospector_delver",
+  "x": -141,
+  "y": 141,
+  "root": false
+ },
+ "link_t2_delver_excavation": {
+  "definition": "link_t2_delver_excavation",
+  "x": -141,
+  "y": -141,
+  "root": false
+ },
+ "link_t3_excavation_ultimine": {
+  "definition": "link_t3_excavation_ultimine",
+  "x": 300,
+  "y": -300,
+  "root": false
+ },
+ "link_t3_ultimine_prospector": {
+  "definition": "link_t3_ultimine_prospector",
+  "x": 300,
+  "y": 300,
+  "root": false
+ },
+ "link_t3_prospector_delver": {
+  "definition": "link_t3_prospector_delver",
+  "x": -300,
+  "y": 300,
+  "root": false
+ },
+ "link_t3_delver_excavation": {
+  "definition": "link_t3_delver_excavation",
+  "x": -300,
+  "y": -300,
+  "root": false
+ }
+}

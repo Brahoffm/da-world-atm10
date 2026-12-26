@@ -23,7 +23,8 @@ final class Tour {
 
     private static void tick(Minecraft mc) {
         if (mc.player == null) {
-            in = 0; if (busy || mc.getOverlay() != null || mc.screen == null || ++wait < 60) return;
+            if (mc.screen instanceof net.minecraft.client.gui.screens.DatapackLoadFailureScreen) { log("FAILED to load the world"); end(mc); return; }
+            in = 0; if (busy || mc.getOverlay() != null || mc.screen == null || ++wait < 80) return;
             if (title == rounds) { title++; log("title screen, round {}, at {} s, {} MB used, still held: {}", rounds, up(), used(), Leaks.held()); }
             if (rounds == 3) { end(mc); return; }
             busy = true; since = System.nanoTime(); mc.options.pauseOnLostFocus = false; mc.options.onboardAccessibility = false;
@@ -32,6 +33,14 @@ final class Tour {
             return;
         }
         if (++in == 1) log("in the world, round {}, after {} s, at {} s", rounds + 1, (System.nanoTime() - since) / 100_000_000 / 10.0, up());
+        if (in == 100 && rounds == 0 && mc.getSingleplayerServer() != null) {
+            var s = mc.getSingleplayerServer(); var per = new java.util.TreeMap<String, Integer>(); for (var r : s.getRecipeManager().getRecipes()) per.merge(r.id().getNamespace(), 1, Integer::sum);
+            log("recipes of ours: {}", per.entrySet().stream().filter(e -> java.util.List.of("dwquests", "dwvault", "stellarores", "ironstar", "starwrought", "startouched", "stararmory", "starhold").contains(e.getKey())).toList());
+            log("of the ATM team in recipes or items: {}", java.util.stream.Stream.concat(per.keySet().stream(), net.minecraft.core.registries.BuiltInRegistries.ITEM.keySet().stream().map(net.minecraft.resources.ResourceLocation::getNamespace)).filter(n -> n.startsWith("allthe") || n.startsWith("atm")).distinct().toList());
+            log("enchantments of ours: {}", s.registryAccess().registryOrThrow(Registries.ENCHANTMENT).keySet().stream().filter(k -> k.getNamespace().equals("dwquests")).toList());
+            log("village houses of ours: {}", s.registryAccess().registryOrThrow(Registries.TEMPLATE_POOL).entrySet().stream().filter(e -> e.getKey().location().getPath().matches("village/\\w+/houses")).map(e -> e.getKey().location().getPath() + " " + e.getValue().getShuffledTemplates(net.minecraft.util.RandomSource.create(1)).stream().map(Object::toString).filter(t -> t.contains("dwquests")).distinct().count()).toList());
+            for (String c : new String[]{"puffish_skills category list @s", "gateways list"}) s.getCommands().performPrefixedCommand(mc.getSingleplayerServer().createCommandSourceStack(), c);
+        }
         if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null);
         if (in == 400) { log("leaving, at {} s, {} MB used", up(), used()); rounds++; wait = 0; busy = false; mc.level.disconnect(); mc.disconnect(new TitleScreen()); }
     }

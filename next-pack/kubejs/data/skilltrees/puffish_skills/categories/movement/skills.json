@@ -1,0 +1,368 @@
+{
+ "root": {
+  "definition": "root",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "sprinter_t1_1": {
+  "definition": "sprinter_t1_1",
+  "x": 0,
+  "y": -70,
+  "root": false
+ },
+ "sprinter_t1_2": {
+  "definition": "sprinter_t1_2",
+  "x": 0,
+  "y": -112,
+  "root": false
+ },
+ "sprinter_t1_3": {
+  "definition": "sprinter_t1_3",
+  "x": 0,
+  "y": -154,
+  "root": false
+ },
+ "sprinter_t1_god": {
+  "definition": "sprinter_t1_god",
+  "x": 0,
+  "y": -196,
+  "root": false
+ },
+ "sprinter_t2_1": {
+  "definition": "sprinter_t2_1",
+  "x": 0,
+  "y": -291,
+  "root": false
+ },
+ "sprinter_t2_2": {
+  "definition": "sprinter_t2_2",
+  "x": 0,
+  "y": -333,
+  "root": false
+ },
+ "sprinter_t2_3": {
+  "definition": "sprinter_t2_3",
+  "x": 0,
+  "y": -375,
+  "root": false
+ },
+ "sprinter_t2_god": {
+  "definition": "sprinter_t2_god",
+  "x": 0,
+  "y": -417,
+  "root": false
+ },
+ "sprinter_t3_1": {
+  "definition": "sprinter_t3_1",
+  "x": 0,
+  "y": -512,
+  "root": false
+ },
+ "sprinter_t3_c1": {
+  "definition": "sprinter_t3_c1",
+  "x": 30,
+  "y": -554,
+  "root": false
+ },
+ "sprinter_t3_c2": {
+  "definition": "sprinter_t3_c2",
+  "x": -30,
+  "y": -554,
+  "root": false
+ },
+ "sprinter_t3_god": {
+  "definition": "sprinter_t3_god",
+  "x": 0,
+  "y": -596,
+  "root": false
+ },
+ "sprinter_cap": {
+  "definition": "sprinter_cap",
+  "x": 0,
+  "y": -701,
+  "root": false
+ },
+ "acrobat_t1_1": {
+  "definition": "acrobat_t1_1",
+  "x": 70,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_t1_2": {
+  "definition": "acrobat_t1_2",
+  "x": 112,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_t1_3": {
+  "definition": "acrobat_t1_3",
+  "x": 154,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_t1_god": {
+  "definition": "acrobat_t1_god",
+  "x": 196,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_t2_1": {
+  "definition": "acrobat_t2_1",
+  "x": 291,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_t2_2": {
+  "definition": "acrobat_t2_2",
+  "x": 333,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_t2_3": {
+  "definition": "acrobat_t2_3",
+  "x": 375,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_t2_god": {
+  "definition": "acrobat_t2_god",
+  "x": 417,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_t3_1": {
+  "definition": "acrobat_t3_1",
+  "x": 512,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_t3_c1": {
+  "definition": "acrobat_t3_c1",
+  "x": 554,
+  "y": 30,
+  "root": false
+ },
+ "acrobat_t3_c2": {
+  "definition": "acrobat_t3_c2",
+  "x": 554,
+  "y": -30,
+  "root": false
+ },
+ "acrobat_t3_god": {
+  "definition": "acrobat_t3_god",
+  "x": 596,
+  "y": 0,
+  "root": false
+ },
+ "acrobat_cap": {
+  "definition": "acrobat_cap",
+  "x": 701,
+  "y": 0,
+  "root": false
+ },
+ "swimmer_t1_1": {
+  "definition": "swimmer_t1_1",
+  "x": 0,
+  "y": 70,
+  "root": false
+ },
+ "swimmer_t1_2": {
+  "definition": "swimmer_t1_2",
+  "x": 0,
+  "y": 112,
+  "root": false
+ },
+ "swimmer_t1_3": {
+  "definition": "swimmer_t1_3",
+  "x": 0,
+  "y": 154,
+  "root": false
+ },
+ "swimmer_t1_god": {
+  "definition": "swimmer_t1_god",
+  "x": 0,
+  "y": 196,
+  "root": false
+ },
+ "swimmer_t2_1": {
+  "definition": "swimmer_t2_1",
+  "x": 0,
+  "y": 291,
+  "root": false
+ },
+ "swimmer_t2_2": {
+  "definition": "swimmer_t2_2",
+  "x": 0,
+  "y": 333,
+  "root": false
+ },
+ "swimmer_t2_3": {
+  "definition": "swimmer_t2_3",
+  "x": 0,
+  "y": 375,
+  "root": false
+ },
+ "swimmer_t2_god": {
+  "definition": "swimmer_t2_god",
+  "x": 0,
+  "y": 417,
+  "root": false
+ },
+ "swimmer_t3_1": {
+  "definition": "swimmer_t3_1",
+  "x": 0,
+  "y": 512,
+  "root": false
+ },
+ "swimmer_t3_c1": {
+  "definition": "swimmer_t3_c1",
+  "x": -30,
+  "y": 554,
+  "root": false
+ },
+ "swimmer_t3_c2": {
+  "definition": "swimmer_t3_c2",
+  "x": 30,
+  "y": 554,
+  "root": false
+ },
+ "swimmer_t3_god": {
+  "definition": "swimmer_t3_god",
+  "x": 0,
+  "y": 596,
+  "root": false
+ },
+ "swimmer_cap": {
+  "definition": "swimmer_cap",
+  "x": 0,
+  "y": 701,
+  "root": false
+ },
+ "traveler_t1_1": {
+  "definition": "traveler_t1_1",
+  "x": -70,
+  "y": 0,
+  "root": false
+ },
+ "traveler_t1_2": {
+  "definition": "traveler_t1_2",
+  "x": -112,
+  "y": 0,
+  "root": false
+ },
+ "traveler_t1_3": {
+  "definition": "traveler_t1_3",
+  "x": -154,
+  "y": 0,
+  "root": false
+ },
+ "traveler_t1_god": {
+  "definition": "traveler_t1_god",
+  "x": -196,
+  "y": 0,
+  "root": false
+ },
+ "traveler_t2_1": {
+  "definition": "traveler_t2_1",
+  "x": -291,
+  "y": 0,
+  "root": false
+ },
+ "traveler_t2_2": {
+  "definition": "traveler_t2_2",
+  "x": -333,
+  "y": 0,
+  "root": false
+ },
+ "traveler_t2_3": {
+  "definition": "traveler_t2_3",
+  "x": -375,
+  "y": 0,
+  "root": false
+ },
+ "traveler_t2_god": {
+  "definition": "traveler_t2_god",
+  "x": -417,
+  "y": 0,
+  "root": false
+ },
+ "traveler_t3_1": {
+  "definition": "traveler_t3_1",
+  "x": -512,
+  "y": 0,
+  "root": false
+ },
+ "traveler_t3_c1": {
+  "definition": "traveler_t3_c1",
+  "x": -554,
+  "y": -30,
+  "root": false
+ },
+ "traveler_t3_c2": {
+  "definition": "traveler_t3_c2",
+  "x": -554,
+  "y": 30,
+  "root": false
+ },
+ "traveler_t3_god": {
+  "definition": "traveler_t3_god",
+  "x": -596,
+  "y": 0,
+  "root": false
+ },
+ "traveler_cap": {
+  "definition": "traveler_cap",
+  "x": -701,
+  "y": 0,
+  "root": false
+ },
+ "link_t2_sprinter_acrobat": {
+  "definition": "link_t2_sprinter_acrobat",
+  "x": 141,
+  "y": -141,
+  "root": false
+ },
+ "link_t2_acrobat_swimmer": {
+  "definition": "link_t2_acrobat_swimmer",
+  "x": 141,
+  "y": 141,
+  "root": false
+ },
+ "link_t2_swimmer_traveler": {
+  "definition": "link_t2_swimmer_traveler",
+  "x": -141,
+  "y": 141,
+  "root": false
+ },
+ "link_t2_traveler_sprinter": {
+  "definition": "link_t2_traveler_sprinter",
+  "x": -141,
+  "y": -141,
+  "root": false
+ },
+ "link_t3_sprinter_acrobat": {
+  "definition": "link_t3_sprinter_acrobat",
+  "x": 300,
+  "y": -300,
+  "root": false
+ },
+ "link_t3_acrobat_swimmer": {
+  "definition": "link_t3_acrobat_swimmer",
+  "x": 300,
+  "y": 300,
+  "root": false
+ },
+ "link_t3_swimmer_traveler": {
+  "definition": "link_t3_swimmer_traveler",
+  "x": -300,
+  "y": 300,
+  "root": false
+ },
+ "link_t3_traveler_sprinter": {
+  "definition": "link_t3_traveler_sprinter",
+  "x": -300,
+  "y": -300,
+  "root": false
+ }
+}

@@ -259,9 +259,8 @@ for x in range(VX - HUB_R, VX + HUB_R + 1):
                         put(x, y, z, "eternal_starlight:glowing_voidstone" if random.random() < 0.12 else
                             ("eternal_starlight:nebulaite" if random.random() < 0.6 else "eternal_starlight:nebulaite_bricks"))
 
-# the cost ladder: one pillar per tab tier, on the gold ring at the back (netherite -> ATM Star), on void-stone plinths
-LADDER = ["netherite_block", "allthemodium:allthemodium_block", "allthemodium:vibranium_allthemodium_alloy_block",
-          "allthemodium:unobtainium_vibranium_alloy_block", "allthetweaks:atm_star_block"]
+# the cost ladder: one pillar per tab tier, on the gold ring at the back (netherite -> Cosmic Black Hole, shown by a Void Crystal), on void-stone plinths
+LADDER = ["netherite_block", "ironstar:beltium_block", "ironstar:shadesteel_block", "ironstar:faultsteel_block", "starwrought:void_crystal"]
 for i, blk in enumerate(LADDER):
     a = math.radians(-60 + i * 30)                       # spread across the back, centred on the far side
     bx = round(VX + 8.0 * (UX * math.cos(a) - UZ * math.sin(a))); bz = round(VZ + 8.0 * (UZ * math.cos(a) + UX * math.sin(a)))

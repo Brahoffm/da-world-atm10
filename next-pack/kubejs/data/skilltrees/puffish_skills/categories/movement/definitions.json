@@ -1,0 +1,1711 @@
+{
+ "root": {
+  "title": "Movement",
+  "description": "Sprint, swim, climb, jump, ride and fly to earn Movement points.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.7,
+  "cost": 1,
+  "rewards": []
+ },
+ "sprinter_t1_1": {
+  "title": "Fleet Foot",
+  "description": "+5% sprint speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "sprinter_t1_2": {
+  "title": "Brisk Pace",
+  "description": "+3% walk speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "sprinter_t1_3": {
+  "title": "Light Step",
+  "description": "-10% hunger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stamina",
+     "value": 0.444,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "sprinter_t1_god": {
+  "title": "Adrenaline I",
+  "description": "5% chance when hit to gain Speed II for 5s",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_adrenaline_5_mov_sprinter_t1_god"
+    }
+   }
+  ]
+ },
+ "sprinter_t2_1": {
+  "title": "Fleet Foot II",
+  "description": "+8% sprint speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "sprinter_t2_2": {
+  "title": "Sure Footed",
+  "description": "Less slowdown on soul sand, honey and cobwebs",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:soul_sand"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_efficiency",
+     "value": 0.33,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "sprinter_t2_3": {
+  "title": "Runner's High",
+  "description": "Regeneration I for 3s every 30s while sprinting",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glistering_melon_slice"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_runnershigh_1_mov_sprinter_t2_3"
+    }
+   }
+  ]
+ },
+ "sprinter_t2_god": {
+  "title": "Adrenaline II",
+  "description": "10% chance when hit to gain Speed II for 5s",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_adrenaline_10_mov_sprinter_t2_god"
+    }
+   }
+  ]
+ },
+ "sprinter_t3_1": {
+  "title": "Fleet Foot III",
+  "description": "+10% sprint speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "sprinter_t3_c1": {
+  "title": "Marathoner",
+  "description": "-20% hunger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_beef"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stamina",
+     "value": 1.0,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "sprinter_t3_c2": {
+  "title": "Blur",
+  "description": "+5% sprint speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:phantom_membrane"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "sprinter_t3_god": {
+  "title": "Adrenaline III",
+  "description": "20% chance when hit to gain Speed II for 5s",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:potion"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_adrenaline_20_mov_sprinter_t3_god"
+    }
+   }
+  ]
+ },
+ "sprinter_cap": {
+  "title": "Wind Runner",
+  "description": "+8% sprint and +3% walk speed. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "acrobat_t1_1": {
+  "title": "Spring Step",
+  "description": "Jump higher",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "value": 0.04,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "acrobat_t1_2": {
+  "title": "Soft Landing",
+  "description": "+3 blocks safe fall distance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:white_wool"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "acrobat_t1_3": {
+  "title": "Cushioned",
+  "description": "-15% fall damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:slime_ball"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.fall_damage_multiplier",
+     "value": -0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "acrobat_t1_god": {
+  "title": "Featherfall I",
+  "description": "10% chance to take no fall damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_featherfall_10_mov_acrobat_t1_god"
+    }
+   }
+  ]
+ },
+ "acrobat_t2_1": {
+  "title": "Spring Step II",
+  "description": "Jump higher",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "value": 0.04,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "acrobat_t2_2": {
+  "title": "Step Up",
+  "description": "Walk up full blocks without jumping",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_stairs"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.step_height",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "acrobat_t2_3": {
+  "title": "Feather Fall",
+  "description": "+2 blocks safe fall distance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "acrobat_t2_god": {
+  "title": "Featherfall II",
+  "description": "25% chance to take no fall damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_featherfall_25_mov_acrobat_t2_god"
+    }
+   }
+  ]
+ },
+ "acrobat_t3_1": {
+  "title": "Cushioned II",
+  "description": "-20% fall damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:slime_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.fall_damage_multiplier",
+     "value": -0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "acrobat_t3_c1": {
+  "title": "Leaper",
+  "description": "Jump higher",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_hide"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "acrobat_t3_c2": {
+  "title": "Stuntman",
+  "description": "+4 blocks safe fall distance",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 4,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "acrobat_t3_god": {
+  "title": "Featherfall III",
+  "description": "50% chance to take no fall damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:phantom_membrane"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_featherfall_50_mov_acrobat_t3_god"
+    }
+   }
+  ]
+ },
+ "acrobat_cap": {
+  "title": "Sky Dancer",
+  "description": "Elytra flight without wearing an elytra. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:elytra"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:elytra_flight",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "swimmer_t1_1": {
+  "title": "Strong Strokes",
+  "description": "+10% swim speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "swimmer_t1_2": {
+  "title": "Lungs of Steel",
+  "description": "Hold your breath longer",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:pufferfish"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "swimmer_t1_3": {
+  "title": "Current Rider",
+  "description": "Move faster through water",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:prismarine_shard"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.water_movement_efficiency",
+     "value": 0.33,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "swimmer_t1_god": {
+  "title": "Gills I",
+  "description": "5% chance each second underwater to regain a bubble of air",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:kelp"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_gills_5_mov_swimmer_t1_god"
+    }
+   }
+  ]
+ },
+ "swimmer_t2_1": {
+  "title": "Strong Strokes II",
+  "description": "+15% swim speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:salmon"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "swimmer_t2_2": {
+  "title": "Aquatic Eyes",
+  "description": "Night vision while underwater",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sea_lantern"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_aquaeyes_1_mov_swimmer_t2_2"
+    }
+   }
+  ]
+ },
+ "swimmer_t2_3": {
+  "title": "Deep Diver",
+  "description": "Hold your breath longer",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nautilus_shell"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "swimmer_t2_god": {
+  "title": "Gills II",
+  "description": "10% chance each second to regain a bubble of air",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:kelp"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_gills_10_mov_swimmer_t2_god"
+    }
+   }
+  ]
+ },
+ "swimmer_t3_1": {
+  "title": "Dolphin Kick",
+  "description": "Dolphin's Grace while in water",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:heart_of_the_sea"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_dolphin_1_mov_swimmer_t3_1"
+    }
+   }
+  ]
+ },
+ "swimmer_t3_c1": {
+  "title": "Tide Rider",
+  "description": "+15% swim speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tropical_fish"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "swimmer_t3_c2": {
+  "title": "Pearl Diver",
+  "description": "Hold your breath much longer",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nautilus_shell"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "swimmer_t3_god": {
+  "title": "Gills III",
+  "description": "20% chance each second to regain a bubble of air",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:conduit"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_gills_20_mov_swimmer_t3_god"
+    }
+   }
+  ]
+ },
+ "swimmer_cap": {
+  "title": "Tidecaller",
+  "description": "+15% swim speed and water breathing. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:trident"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.15,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_waterbreathing_1_mov_swimmer_cap"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "traveler_t1_1": {
+  "title": "Horsemanship",
+  "description": "+10% mount speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:saddle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:mount_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "traveler_t1_2": {
+  "title": "Sneaky",
+  "description": "+15% sneak speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:black_wool"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "traveler_t1_3": {
+  "title": "Wanderer's Luck",
+  "description": "+0.5 luck",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:map"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "traveler_t1_god": {
+  "title": "Loyal Steed I",
+  "description": "5% chance your mount ignores a hit",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lead"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_steed_5_mov_traveler_t1_god"
+    }
+   }
+  ]
+ },
+ "traveler_t2_1": {
+  "title": "Shadow Step",
+  "description": "Mobs notice you 2 blocks later",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stealth",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "traveler_t2_2": {
+  "title": "Horsemanship II",
+  "description": "+10% mount speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:saddle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:mount_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "traveler_t2_3": {
+  "title": "Saddle Bond",
+  "description": "Your mount regenerates while you ride it",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_saddlebond_1_mov_traveler_t2_3"
+    }
+   }
+  ]
+ },
+ "traveler_t2_god": {
+  "title": "Loyal Steed II",
+  "description": "10% chance your mount ignores a hit",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lead"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_steed_10_mov_traveler_t2_god"
+    }
+   }
+  ]
+ },
+ "traveler_t3_1": {
+  "title": "Ghost Walk",
+  "description": "Mobs notice you 2 more blocks later",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:phantom_membrane"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stealth",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "traveler_t3_c1": {
+  "title": "Cavalier",
+  "description": "+15% mount speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_horse_armor"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:mount_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "traveler_t3_c2": {
+  "title": "Rogue",
+  "description": "+20% sneak speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:black_dye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "traveler_t3_god": {
+  "title": "Loyal Steed III",
+  "description": "20% chance your mount ignores a hit",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_horse_armor"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_steed_20_mov_traveler_t3_god"
+    }
+   }
+  ]
+ },
+ "traveler_cap": {
+  "title": "Pathfinder",
+  "description": "+10% mount speed and +0.5 luck. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:compass"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:mount_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "link_t2_sprinter_acrobat": {
+  "title": "Sprinter & Acrobat Link",
+  "description": "+3% sprint speed. Opens tier 2 of Sprinter and Acrobat; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:sprinting_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_acrobat_swimmer": {
+  "title": "Acrobat & Swimmer Link",
+  "description": "-10% fall damage. Opens tier 2 of Acrobat and Swimmer; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:slime_ball"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.fall_damage_multiplier",
+     "value": -0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_swimmer_traveler": {
+  "title": "Swimmer & Traveler Link",
+  "description": "+10% mount speed. Opens tier 2 of Swimmer and Traveler; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:saddle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:mount_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_traveler_sprinter": {
+  "title": "Traveler & Sprinter Link",
+  "description": "+2% walk speed. Opens tier 2 of Traveler and Sprinter; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_sprinter_acrobat": {
+  "title": "Sprinter & Acrobat Link",
+  "description": "+2 blocks safe fall distance. Opens tier 3 of Sprinter and Acrobat; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_acrobat_swimmer": {
+  "title": "Acrobat & Swimmer Link",
+  "description": "+10% swim speed. Opens tier 3 of Acrobat and Swimmer; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_swimmer_traveler": {
+  "title": "Swimmer & Traveler Link",
+  "description": "Hold your breath longer and +5% swim speed. Opens tier 3 of Swimmer and Traveler; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nautilus_shell"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "neoforge:swim_speed",
+     "value": 0.05,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_traveler_sprinter": {
+  "title": "Traveler & Sprinter Link",
+  "description": "-10% hunger. Opens tier 3 of Traveler and Sprinter; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stamina",
+     "value": 0.444,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ }
+}

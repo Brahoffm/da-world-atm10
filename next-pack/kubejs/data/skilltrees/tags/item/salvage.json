@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "#skilltrees:energy_t1",
+  "#skilltrees:energy_t2",
+  "#skilltrees:energy_t3"
+ ]
+}

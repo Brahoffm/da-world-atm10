@@ -1,0 +1,53 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "mekanism:basic_control_circuit",
+   "required": false
+  },
+  {
+   "id": "mekanism:advanced_control_circuit",
+   "required": false
+  },
+  {
+   "id": "mekanism:elite_control_circuit",
+   "required": false
+  },
+  {
+   "id": "mekanism:ultimate_control_circuit",
+   "required": false
+  },
+  {
+   "id": "mekanism:basic_universal_cable",
+   "required": false
+  },
+  {
+   "id": "mekanism:advanced_universal_cable",
+   "required": false
+  },
+  {
+   "id": "powah:capacitor_basic",
+   "required": false
+  },
+  {
+   "id": "powah:capacitor_hardened",
+   "required": false
+  },
+  {
+   "id": "powah:capacitor_blazing",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:wirecoil_copper",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:wirecoil_electrum",
+   "required": false
+  },
+  {
+   "id": "fluxnetworks:flux_core",
+   "required": false
+  }
+ ]
+}

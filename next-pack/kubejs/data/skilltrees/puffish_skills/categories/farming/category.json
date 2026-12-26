@@ -1,0 +1,13 @@
+{
+ "title": "Farming & Food",
+ "description": "Harvest crops, breed animals, fish and cook to earn Farming points.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "farmersdelight:cooking_pot"
+  }
+ },
+ "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png",
+ "unlocked_by_default": true,
+ "starting_points": 1
+}

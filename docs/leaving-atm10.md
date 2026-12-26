@@ -14,7 +14,22 @@ A separate copy of the pack ran without the eleven mods of section 2 and without
   - [x] Painted planks, prismaglass, metro windows, menril resin, crushed coke and the Niter Bee: old names and spellings, put right in Star Links
   - [x] Seeds for Entro, Sky Steel and seven more were settings of theirs: now our own, in `next-pack/config/mysticalcustomization`
   - [x] Quests that asked for one mod's version of a shared part take any (`tools/merged_items.py`)
-- Not tried: hours of play, several players at once, the current world carried over, and a day without All the Leaks
+- Not tried: hours of play, several players at once, and the current world carried over
+
+## Memory, 2026-12-25
+
+All the Leaks can't come along, so Steady Star (`steady-mod/`) does that work with code of our own. Tried in the full pack on a laptop with 8 GB for the game, one world opened and left three times (`tools/steady_run.py`):
+
+| In the menu | Without | With Steady Star |
+| --- | --- | --- |
+| Before the first world | 5.4 GB | 5.0 GB |
+| After one | 7.1 GB, every closed world kept | 6.3 GB, none kept |
+| After two | out of memory while opening the second | 6.1 GB, none kept |
+| After three | | 6.6 GB, none kept |
+
+- Where to let go is a list, `steady-mod/src/main/resources/steadystar/holders.txt`. JEI's old recipe lists, about 1.4 GB in all after three worlds, are emptied for every mod at once
+- When mods change, take a snapshot of the memory with the tour and read it with `tools/HeldWorlds.java`: it names what still holds on
+- Not tried: a server, going from server to server, `/reload`, and long play. It does not make the game load faster
 
 To do it again: a copy of the pack without those mods, `next-pack/` laid over it, only our own `dw_*` scripts; then `gradlew runServer -PdwPack=<folder>` in `stellarores-mod` (leave out Stellar Ores itself and the mods that only draw), and the tours of Starwrought in the game.
 
@@ -56,10 +71,10 @@ No other mod needs any of these to start.
 | All the Tweaks | The ATM Star and its parts | Replaced by the Cosmic Black Hole |
 | Wizard Gear, Arcanist Gear | Armour for two magic mods | Goes, or we make our own |
 | Potions Master | Potions that show ores | The scanners of IronStar Industries |
-| ATM Compat, KubeJS Tweaks, All the Leaks | Glue, and fixes for memory leaks | Test the server for a day without All the Leaks |
+| ATM Compat, KubeJS Tweaks, All the Leaks | Glue, and fixes for memory leaks | All the Leaks: replaced by our Steady Star. The rest goes |
 | Quests Lang Splitter | Joins our quest texts | Our own quest mod, or write the texts into one file |
 
-KubeJS Tweaks, All the Leaks and the Lang Splitter are open (MIT), so they could legally stay.
+KubeJS Tweaks, All the Leaks and the Lang Splitter are open (MIT), but we do without them.
 
 ## 3. Ores and metals
 
@@ -84,11 +99,13 @@ Left without a recipe, and fine that way:
 
 ## 5. Our own mods still use ATM
 
-- [ ] The Vault: tab prices (`Banks.java`)
-- [ ] Hollow Merchant: two gifts he seeks (`MerchantData.java`)
-- [ ] Void Ingot recipe: 4x compressed obsidian (`void_ingot.json`)
-- [ ] Skill trees: three metals (`skilltrees_perks.js`)
-- [ ] Spawn hub: four display blocks (`make_spawnhub.py`)
+Done 2026-12-25. The Vault, the merchant and the void metal were built and tested by themselves; their new materials are not yet tried by hand in the game.
+
+- [x] The Vault: tab prices (`Banks.java`): Beltium, Shadesteel, Faultsteel, Cosmic Black Holes
+- [x] Hollow Merchant: two gifts he seeks (`MerchantData.java`): Shadesteel and Faultsteel
+- [x] Void Ingot recipe with 4x compressed obsidian: taken out. Void metal has a tool tier of its own
+- [x] Skill trees: the Mining tree pays for Beltium ore, Iridium ore and Abyssite clusters. With the old names the game refused all five trees
+- [x] Spawn hub: four display blocks (`make_spawnhub.py`). `server/datapacks/SpawnHub.zip` is still the live server's, with the old ones
 - [ ] Our server scripts run on KubeJS itself, which may stay
 
 ## 6. The world on the server

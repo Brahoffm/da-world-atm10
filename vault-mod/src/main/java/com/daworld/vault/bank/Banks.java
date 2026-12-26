@@ -34,16 +34,10 @@ public final class Banks {
     static final int[] DEFAULT_ACCESS = {LIMITED, DEPOSIT, DEPOSIT, DEPOSIT, DEPOSIT, DEPOSIT};
 
     public record Cost(int count, String id, String name, String brief) {}
-    /** what the later tabs cost, by what the pack has: its own rare metals and star, else IronStar's metals and the Cosmic Black Hole, else Nether Stars */
-    private static final boolean RARE = has("allthemodium") && has("allthetweaks"), OURS = has("ironstar") && has("starwrought");
+    /** what the later tabs cost, IronStar's metals and the Cosmic Black Hole, or Nether Stars without those mods */
+    private static final boolean OURS = has("ironstar") && has("starwrought");
     private static boolean has(String mod) { return net.neoforged.fml.ModList.get().isLoaded(mod); }
     private static Cost metal(int step, int count) {
-        if (RARE) return switch (step) {
-            case 1 -> new Cost(count, "allthemodium:allthemodium_ingot", "Allthemodium Ingot", count + " ATM");
-            case 2 -> new Cost(count, "allthemodium:vibranium_allthemodium_alloy_ingot", "Vibranium-Allthemodium Alloy", count + (count > 99 ? " Vibran." : " Vibranium"));
-            case 3 -> new Cost(count, "allthemodium:unobtainium_vibranium_alloy_ingot", "Unobtainium-Vibranium Alloy", count + (count > 99 ? " Unobt." : " Unobtain."));
-            default -> new Cost(count, "allthetweaks:atm_star", "ATM Star", count + (count > 1 ? " ATM Stars" : " ATM Star"));
-        };
         if (OURS) return switch (step) {
             case 1 -> new Cost(count, "ironstar:beltium_ingot", "Beltium Ingot", count + " Beltium");
             case 2 -> new Cost(count, "ironstar:shadesteel_ingot", "Shadesteel Ingot", count + " Shadesteel");

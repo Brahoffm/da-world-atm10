@@ -1,0 +1,13 @@
+{
+ "title": "Combat",
+ "description": "Fight to earn Combat points. Tiers 2 and 3 open through Links between neighbouring branches.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:iron_sword"
+  }
+ },
+ "background": "minecraft:textures/gui/advancements/backgrounds/nether.png",
+ "unlocked_by_default": true,
+ "starting_points": 1
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Movement",
+ "description": "Sprint, swim, climb, jump, ride and fly to earn Movement points.",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:leather_boots"
+  }
+ },
+ "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+ "unlocked_by_default": true,
+ "starting_points": 1
+}

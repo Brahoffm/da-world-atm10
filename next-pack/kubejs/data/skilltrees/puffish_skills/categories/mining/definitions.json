@@ -1,0 +1,1721 @@
+{
+ "root": {
+  "title": "Mining",
+  "description": "Mine ores to earn Mining points. Tiers 2 and 3 open through Links between neighbouring branches.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.7,
+  "cost": 1,
+  "rewards": []
+ },
+ "excavation_t1_1": {
+  "title": "Swift Pick",
+  "description": "+10% pickaxe speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:pickaxe_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "excavation_t1_2": {
+  "title": "Digger",
+  "description": "+15% shovel speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:shovel_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "excavation_t1_3": {
+  "title": "Honed Edge",
+  "description": "+5% mining speed with the right tool",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:grindstone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:mining_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "excavation_t1_god": {
+  "title": "Instabreak I",
+  "description": "5% chance to break a block instantly",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tnt"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_instabreak_5_min_excavation_t1_god"
+    }
+   }
+  ]
+ },
+ "excavation_t2_1": {
+  "title": "Demolisher",
+  "description": "+10% breaking speed with any tool",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:piston"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:breaking_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "excavation_t2_2": {
+  "title": "Lumberjack",
+  "description": "+15% axe speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "excavation_t2_3": {
+  "title": "Aquatic Miner",
+  "description": "+50% mining speed underwater",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:prismarine_shard"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.submerged_mining_speed",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "excavation_t2_god": {
+  "title": "Instabreak II",
+  "description": "10% chance to break a block instantly",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tnt"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_instabreak_10_min_excavation_t2_god"
+    }
+   }
+  ]
+ },
+ "excavation_t3_1": {
+  "title": "Swift Pick II",
+  "description": "+15% pickaxe speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:pickaxe_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "excavation_t3_c1": {
+  "title": "Precision",
+  "description": "+1 block reach",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:end_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "excavation_t3_c2": {
+  "title": "Brute Force",
+  "description": "+15% breaking speed with any tool",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:anvil"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:breaking_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "excavation_t3_god": {
+  "title": "Instabreak III",
+  "description": "20% chance to break a block instantly",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tnt"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_instabreak_20_min_excavation_t3_god"
+    }
+   }
+  ]
+ },
+ "excavation_cap": {
+  "title": "Excavator",
+  "description": "+15% pickaxe speed and Haste I while holding a pickaxe. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:pickaxe_speed",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_pickhaste_1_min_excavation_cap"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "ultimine_t1_1": {
+  "title": "Vein Mastery",
+  "description": "+8 Ultimine blocks",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:raw_iron"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:max_blocks_modifier",
+     "value": 8,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ultimine_t1_2": {
+  "title": "Efficient Veins",
+  "description": "-10% Ultimine hunger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bread"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:exhaustion_modifier",
+     "value": -2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ultimine_t1_3": {
+  "title": "Long Arm",
+  "description": "+0.5 block reach",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stick"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ultimine_t1_god": {
+  "title": "Smelting Touch I",
+  "description": "5% chance mined ores drop smelted",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:furnace"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_smelt_5_min_ultimine_t1_god"
+    }
+   }
+  ]
+ },
+ "ultimine_t2_1": {
+  "title": "Vein Mastery II",
+  "description": "+16 Ultimine blocks",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:raw_gold"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:max_blocks_modifier",
+     "value": 16,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ultimine_t2_2": {
+  "title": "Tunnel Rat",
+  "description": "+8 Ultimine blocks and +10% pickaxe speed",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rail"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:max_blocks_modifier",
+     "value": 8,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:pickaxe_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "ultimine_t2_3": {
+  "title": "Efficient Veins II",
+  "description": "-20% Ultimine hunger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_beef"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:exhaustion_modifier",
+     "value": -4,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ultimine_t2_god": {
+  "title": "Smelting Touch II",
+  "description": "10% chance mined ores drop smelted",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blast_furnace"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_smelt_10_min_ultimine_t2_god"
+    }
+   }
+  ]
+ },
+ "ultimine_t3_1": {
+  "title": "Vein Mastery III",
+  "description": "+24 Ultimine blocks",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:raw_copper_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:max_blocks_modifier",
+     "value": 24,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ultimine_t3_c1": {
+  "title": "Strip Miner",
+  "description": "+16 Ultimine blocks",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tnt_minecart"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:max_blocks_modifier",
+     "value": 16,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ultimine_t3_c2": {
+  "title": "Frugal",
+  "description": "-15% Ultimine hunger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:exhaustion_modifier",
+     "value": -3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ultimine_t3_god": {
+  "title": "Smelting Touch III",
+  "description": "20% chance mined ores drop smelted",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blast_furnace"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_smelt_20_min_ultimine_t3_god"
+    }
+   }
+  ]
+ },
+ "ultimine_cap": {
+  "title": "Mountain Mover",
+  "description": "+32 Ultimine blocks and -15% Ultimine hunger. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tnt"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:max_blocks_modifier",
+     "value": 32,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:exhaustion_modifier",
+     "value": -3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "prospector_t1_1": {
+  "title": "Fortune I",
+  "description": "+1 Fortune",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fortune",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "prospector_t1_2": {
+  "title": "Ore Wisdom",
+  "description": "+15% XP from orbs",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:experience",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "prospector_t1_3": {
+  "title": "Lucky Strike",
+  "description": "+1 luck",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "prospector_t1_god": {
+  "title": "Gem Hunter I",
+  "description": "2% chance an ore also drops a gem",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_gem_2_min_prospector_t1_god"
+    }
+   }
+  ]
+ },
+ "prospector_t2_1": {
+  "title": "Fortune II",
+  "description": "+1.5 Fortune",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fortune",
+     "value": 1.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "prospector_t2_2": {
+  "title": "Scholar",
+  "description": "+10% experience gained",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "prospector_t2_3": {
+  "title": "Keen Eye",
+  "description": "+0.5 Fortune and +10% XP from orbs",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spyglass"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fortune",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:experience",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "prospector_t2_god": {
+  "title": "Gem Hunter II",
+  "description": "4% chance an ore also drops a gem",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_gem_4_min_prospector_t2_god"
+    }
+   }
+  ]
+ },
+ "prospector_t3_1": {
+  "title": "Fortune III",
+  "description": "+1.5 Fortune",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fortune",
+     "value": 1.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "prospector_t3_c1": {
+  "title": "Geologist",
+  "description": "+0.5 Fortune",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fortune",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "prospector_t3_c2": {
+  "title": "Sage",
+  "description": "+20% experience gained",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "prospector_t3_god": {
+  "title": "Gem Hunter III",
+  "description": "7% chance an ore also drops a gem",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_gem_7_min_prospector_t3_god"
+    }
+   }
+  ]
+ },
+ "prospector_cap": {
+  "title": "Motherlode",
+  "description": "+1 Fortune and +10% XP from orbs. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fortune",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:experience",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "delver_t1_1": {
+  "title": "Reinforced Tools",
+  "description": "10% chance a mined block costs no durability",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_ingot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_reinforced_10_min_delver_t1_1"
+    }
+   }
+  ]
+ },
+ "delver_t1_2": {
+  "title": "Dark Sight",
+  "description": "Night vision below Y=40",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spider_eye"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_darksight_1_min_delver_t1_2"
+    }
+   }
+  ]
+ },
+ "delver_t1_3": {
+  "title": "Deep Breath",
+  "description": "Hold your breath longer",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:pufferfish"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "delver_t1_god": {
+  "title": "Alloy Find I",
+  "description": "2% chance iron, copper or gold ore also drops steel, bronze or electrum",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_alloy_2_min_delver_t1_god"
+    }
+   }
+  ]
+ },
+ "delver_t2_1": {
+  "title": "Reinforced Tools II",
+  "description": "+10% chance (20% total) a block costs no durability",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_reinforced_10_min_delver_t2_1"
+    }
+   }
+  ]
+ },
+ "delver_t2_2": {
+  "title": "Endurance",
+  "description": "-15% hunger",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_porkchop"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:stamina",
+     "value": 0.706,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "delver_t2_3": {
+  "title": "Cave Diver",
+  "description": "Ignore 3 blocks of fall damage",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "delver_t2_god": {
+  "title": "Alloy Find II",
+  "description": "5% chance to find an alloy ingot",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_block"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_alloy_5_min_delver_t2_god"
+    }
+   }
+  ]
+ },
+ "delver_t3_1": {
+  "title": "Reinforced Tools III",
+  "description": "+10% chance (30% total)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:anvil"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_reinforced_10_min_delver_t3_1"
+    }
+   }
+  ]
+ },
+ "delver_t3_c1": {
+  "title": "Bedrock Born",
+  "description": "Resistance I below Y=0",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:deepslate"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_bedrockborn_1_min_delver_t3_c1"
+    }
+   }
+  ]
+ },
+ "delver_t3_c2": {
+  "title": "Lantern Eyes",
+  "description": "+1 block reach",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lantern"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "size": 1.0,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "delver_t3_god": {
+  "title": "Alloy Find III",
+  "description": "10% chance to find an alloy ingot",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_ingot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.35,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_alloy_10_min_delver_t3_god"
+    }
+   }
+  ]
+ },
+ "delver_cap": {
+  "title": "Lord of the Deep",
+  "description": "+10% durability saving (40% total) and longer breath. Needs 75 points spent in this tree.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:deepslate_diamond_ore"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "size": 1.8,
+  "cost": 5,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_reinforced_10_min_delver_cap"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_spent_points": 75
+ },
+ "link_t2_excavation_ultimine": {
+  "title": "Excavation & Ultimine Link",
+  "description": "+8 Ultimine blocks. Opens tier 2 of Excavation and Ultimine; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:raw_iron"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ftbultimine:max_blocks_modifier",
+     "value": 8,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_ultimine_prospector": {
+  "title": "Ultimine & Prospector Link",
+  "description": "+0.5 Fortune. Opens tier 2 of Ultimine and Prospector; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fortune",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_prospector_delver": {
+  "title": "Prospector & Delver Link",
+  "description": "+10% experience gained. Opens tier 2 of Prospector and Deep Delver; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t2_delver_excavation": {
+  "title": "Delver & Excavation Link",
+  "description": "+5% pickaxe speed. Opens tier 2 of Deep Delver and Excavation; needs tier 1 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:pickaxe_speed",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_excavation_ultimine": {
+  "title": "Excavation & Ultimine Link",
+  "description": "+0.5 block reach. Opens tier 3 of Excavation and Ultimine; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:end_rod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_ultimine_prospector": {
+  "title": "Ultimine & Prospector Link",
+  "description": "+10% experience gained. Opens tier 3 of Ultimine and Prospector; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_prospector_delver": {
+  "title": "Prospector & Delver Link",
+  "description": "+0.5 Fortune. Opens tier 3 of Prospector and Deep Delver; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:fortune",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ],
+  "required_skills": 2
+ },
+ "link_t3_delver_excavation": {
+  "title": "Delver & Excavation Link",
+  "description": "Haste I below Y=0. Opens tier 3 of Deep Delver and Excavation; needs tier 2 of both.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_pickaxe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  },
+  "size": 1.4,
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:tag",
+    "data": {
+     "tag": "st_spelunker_1_min_link_t3_delver_excavation"
+    }
+   }
+  ],
+  "required_skills": 2
+ }
+}
